@@ -10,7 +10,12 @@
       "text": "“Now, you priests, this commandment is for you.",
       "understanding": "The disputes so far have swept up the whole nation, but now God narrows His aim and names the defendants directly — the priests. This “commandment” is a formal legal charge, and everything through verse 9 is addressed to the men who stand at the altar.",
       "words": [
-        { "strongs": "H3548", "hebrew": "כֹּהֵן", "translit": "kohen", "english": "priest" }
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kohen",
+          "english": "priest"
+        }
       ]
     },
     {
@@ -18,7 +23,12 @@
       "text": "If you will not listen, and if you will not take it to heart, to give glory to my name,” says Yahweh of Armies, “then will I send the curse on you, and I will curse your blessings. Indeed, I have cursed them already, because you do not take it to heart.",
       "understanding": "God gives them a fork in the road: honor His name or be cursed. Then comes the terrifying twist — the curse is not a distant threat but a present reality (“I have cursed them already”). He will reverse the very benedictions the priests pronounce over the people, turning their blessings sour because their hearts are absent from the words.",
       "words": [
-        { "strongs": "H1288", "hebrew": "בָרַךְ", "translit": "barak", "english": "bless / curse" }
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "barak",
+          "english": "bless / curse"
+        }
       ]
     },
     {
@@ -31,7 +41,12 @@
       "text": "You will know that I have sent this commandment to you, that my covenant may be with Levi,” says Yahweh of Armies.",
       "understanding": "The purpose behind the whole terrifying warning is restorative, not merely punitive. God is acting so that His covenant with Levi may survive and be honored again — He is disciplining the priesthood back toward the covenant, not abolishing it.",
       "words": [
-        { "strongs": "H1285", "hebrew": "בְּרִית", "translit": "berith", "english": "covenant" }
+        {
+          "strongs": "H1285",
+          "hebrew": "בְּרִית",
+          "translit": "berith",
+          "english": "covenant"
+        }
       ]
     },
     {
@@ -39,17 +54,37 @@
       "text": "“My covenant was with him of life and peace; and I gave them to him that he might be reverent toward me; and he was reverent toward me, and stood in awe of my name.",
       "understanding": "God describes the covenant of Levi as it was designed to be — a covenant of life and peace (shalom), given so that Levi would revere Him. And Levi did: he stood in awe of God's name. Notice the contrast with verse 2 — the priests who now refuse to give glory to His name once trembled before it.",
       "words": [
-        { "strongs": "H7965", "hebrew": "שָׁלוֹם", "translit": "shalom", "english": "peace" },
-        { "strongs": "H3372", "hebrew": "יָרֵא", "translit": "yare", "english": "reverent / stood in awe" }
+        {
+          "strongs": "H7965",
+          "hebrew": "שָׁלוֹם",
+          "translit": "shalom",
+          "english": "peace"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yare",
+          "english": "reverent / stood in awe"
+        }
       ]
     },
     {
       "v": 6,
       "text": "The law of truth was in his mouth, and unrighteousness was not found in his lips. He walked with me in peace and uprightness, and turned many away from iniquity.",
-      "understanding": "The ideal priest is painted in a single stroke: true instruction (torah) in his mouth, no falsehood on his lips, a life walked with God in peace and uprightness — and the fruit of it, turning many away from iniquity. This is the messenger's entire job in one verse: right words, right walk, rescued people.",
+      "understanding": "The ideal priest is painted in a single stroke: true instruction (torah) in his mouth, no falsehood on his lips, a life walked with God in peace and uprightness — and the fruit of it, turning many away from iniquity. This is the messenger's entire job in one verse: right words, right walk, rescued people. עָוֺן is from the Hebrew sin family — iniquity — twistedness, perversity, and the guilt it carries.",
       "words": [
-        { "strongs": "H8451", "hebrew": "תּוֹרָה", "translit": "torah", "english": "law / instruction" },
-        { "strongs": "H5771", "hebrew": "עָוֺן", "translit": "avon", "english": "iniquity" }
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "torah",
+          "english": "law / instruction"
+        },
+        {
+          "strongs": "H5771",
+          "hebrew": "עָוֺן",
+          "translit": "avon",
+          "english": "iniquity"
+        }
       ]
     },
     {
@@ -57,8 +92,18 @@
       "text": "For the priest’s lips should keep knowledge, and they should seek the law at his mouth; for he is the messenger of Yahweh of Armies.",
       "understanding": "Here is the theological heart of the priesthood. The priest's lips are meant to be a treasury of knowledge, and people are meant to come to his mouth to find God's law — “for he is the messenger (mal'ak) of Yahweh of Armies.” The priest is a walking mailbag of God, and this word mal'ak is the very pulse of the whole book named “my messenger.”",
       "words": [
-        { "strongs": "H4397", "hebrew": "מֲלְאָךְ", "translit": "mal'ak", "english": "messenger" },
-        { "strongs": "H8451", "hebrew": "תּוֹרָה", "translit": "torah", "english": "law" }
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mal'ak",
+          "english": "messenger"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "torah",
+          "english": "law"
+        }
       ]
     },
     {
@@ -66,7 +111,12 @@
       "text": "But you have turned away from the path. You have caused many to stumble in the law. You have corrupted the covenant of Levi,” says Yahweh of Armies.",
       "understanding": "The indictment lands with “But you.” At every point they are Levi's mirror image: instead of turning many from iniquity, they have caused many to stumble; instead of guarding the torah, they have corrupted the covenant. The messengers have poisoned the message they were entrusted to carry.",
       "words": [
-        { "strongs": "H1285", "hebrew": "בְּרִית", "translit": "berith", "english": "covenant" }
+        {
+          "strongs": "H1285",
+          "hebrew": "בְּרִית",
+          "translit": "berith",
+          "english": "covenant"
+        }
       ]
     },
     {
@@ -79,8 +129,18 @@
       "text": "Don’t we all have one father? Hasn’t one God created us? Why do we deal treacherously every man against his brother, profaning the covenant of our fathers?",
       "understanding": "The prophet pivots from the priests to the whole community with a piercing appeal to their shared origin — one father, one Creator. Therefore treachery against a brother is a violation of the family covenant itself. The word “treacherously” (bagad) enters here and will hammer five times through this section.",
       "words": [
-        { "strongs": "H898", "hebrew": "בָּגַד", "translit": "bagad", "english": "deal treacherously" },
-        { "strongs": "H1285", "hebrew": "בְּרִית", "translit": "berith", "english": "covenant" }
+        {
+          "strongs": "H898",
+          "hebrew": "בָּגַד",
+          "translit": "bagad",
+          "english": "deal treacherously"
+        },
+        {
+          "strongs": "H1285",
+          "hebrew": "בְּרִית",
+          "translit": "berith",
+          "english": "covenant"
+        }
       ]
     },
     {
@@ -88,8 +148,18 @@
       "text": "Judah has dealt treacherously, and an abomination is committed in Israel and in Jerusalem; for Judah has profaned the holiness of Yahweh which he loves, and has married the daughter of a foreign god.",
       "understanding": "The treachery gets a name: intermarriage with pagan worship. “The daughter of a foreign god” is not merely a foreign woman but one bound to a foreign deity — and by marrying into idolatry Judah has profaned (chalal) the very holiness God loves, committing an “abomination” (to'ebah), the word Scripture reserves for idolatry.",
       "words": [
-        { "strongs": "H2490", "hebrew": "חָלַל", "translit": "chalal", "english": "profaned" },
-        { "strongs": "H8441", "hebrew": "תּוֹעֵבַה", "translit": "to'ebah", "english": "abomination" }
+        {
+          "strongs": "H2490",
+          "hebrew": "חָלַל",
+          "translit": "chalal",
+          "english": "profaned"
+        },
+        {
+          "strongs": "H8441",
+          "hebrew": "תּוֹעֵבַה",
+          "translit": "to'ebah",
+          "english": "abomination"
+        }
       ]
     },
     {
@@ -107,8 +177,18 @@
       "text": "Yet you say, ‘Why?’ Because Yahweh has been witness between you and the wife of your youth, against whom you have dealt treacherously, though she is your companion, and the wife of your covenant.",
       "understanding": "God finally answers their bewildered “Why?” The reason their worship is refused is at home. God Himself was the witness at their weddings, and they have dealt treacherously (bagad) against the wife of their youth — the companion, the wife of their covenant (berith). To break a marriage is to break a covenant God personally stood witness to.",
       "words": [
-        { "strongs": "H898", "hebrew": "בָּגַד", "translit": "bagad", "english": "dealt treacherously" },
-        { "strongs": "H1285", "hebrew": "בְּרִית", "translit": "berith", "english": "covenant" }
+        {
+          "strongs": "H898",
+          "hebrew": "בָּגַד",
+          "translit": "bagad",
+          "english": "dealt treacherously"
+        },
+        {
+          "strongs": "H1285",
+          "hebrew": "בְּרִית",
+          "translit": "berith",
+          "english": "covenant"
+        }
       ]
     },
     {
@@ -116,7 +196,12 @@
       "text": "Did he not make you one, although he had the residue of the Spirit? Why one? He sought godly offspring. Therefore take heed to your spirit, and let no one deal treacherously against the wife of his youth.",
       "understanding": "A famously dense verse, but its thrust is clear. God made husband and wife “one” — an echo of Genesis 2:24 — and though He had the residue of the Spirit, the power to have made many, He made one, because He seeks godly offspring. The strongest reading: God designed marriage as a lifelong union precisely so that children could be raised toward Him. So guard your spirit and stay faithful.",
       "words": [
-        { "strongs": "H898", "hebrew": "בָּגַד", "translit": "bagad", "english": "deal treacherously" }
+        {
+          "strongs": "H898",
+          "hebrew": "בָּגַד",
+          "translit": "bagad",
+          "english": "deal treacherously"
+        }
       ]
     },
     {
@@ -124,7 +209,12 @@
       "text": "For I hate divorce”, says Yahweh, the God of Israel, “and him who covers his garment with violence!” says Yahweh of Armies. “Therefore take heed to your spirit, that you don’t deal treacherously.",
       "understanding": "The verdict: God hates divorce, and hates the violence a man “covers his garment” with when he discards his wife — her wrong staining his clothes like blood. The Hebrew is difficult (some render it “he who hates and divorces covers his garment with violence”), but either way the sentence falls squarely on the treachery. Twice now the command lands: take heed to your spirit.",
       "words": [
-        { "strongs": "H898", "hebrew": "בָּגַד", "translit": "bagad", "english": "deal treacherously" }
+        {
+          "strongs": "H898",
+          "hebrew": "בָּגַד",
+          "translit": "bagad",
+          "english": "deal treacherously"
+        }
       ]
     },
     {
@@ -161,12 +251,30 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Sentence on the Priests (vv. 1-4)", "body": "God issues a formal charge to the priests: honor My name or I will curse your blessings and smear the dung of your sacrifices on your faces — all so My covenant with Levi may be restored." },
-      { "label": "The Covenant of Levi As It Was Meant to Be (vv. 5-7)", "body": "A portrait of the true priest: a covenant of life and peace, reverence for God's name, true instruction in his mouth, a life that turned many from sin — the messenger of Yahweh." },
-      { "label": "The Covenant of Levi Corrupted (vv. 8-9)", "body": "The reversal: they turned from the path, caused many to stumble, corrupted the covenant, and showed partiality — so God made them contemptible before all the people." },
-      { "label": "One Father, Many Traitors (vv. 10-12)", "body": "The prophet turns to the whole community: with one Father and one Creator, why deal treacherously? Judah has profaned God's holiness by marrying the daughter of a foreign god." },
-      { "label": "The Flooded Altar and the Wife of Your Youth (vv. 13-16)", "body": "Their offerings are refused because they have betrayed the wives of their covenant. God made them one, seeking godly offspring — and He hates the treachery of divorce." },
-      { "label": "Wearying God With Words (v. 17)", "body": "The chapter closes on jaded cynicism — “Where is the God of justice?” — the complaint that sets up the sudden coming of the Lord in chapter 3." }
+      {
+        "label": "The Sentence on the Priests (vv. 1-4)",
+        "body": "God issues a formal charge to the priests: honor My name or I will curse your blessings and smear the dung of your sacrifices on your faces — all so My covenant with Levi may be restored."
+      },
+      {
+        "label": "The Covenant of Levi As It Was Meant to Be (vv. 5-7)",
+        "body": "A portrait of the true priest: a covenant of life and peace, reverence for God's name, true instruction in his mouth, a life that turned many from sin — the messenger of Yahweh."
+      },
+      {
+        "label": "The Covenant of Levi Corrupted (vv. 8-9)",
+        "body": "The reversal: they turned from the path, caused many to stumble, corrupted the covenant, and showed partiality — so God made them contemptible before all the people."
+      },
+      {
+        "label": "One Father, Many Traitors (vv. 10-12)",
+        "body": "The prophet turns to the whole community: with one Father and one Creator, why deal treacherously? Judah has profaned God's holiness by marrying the daughter of a foreign god."
+      },
+      {
+        "label": "The Flooded Altar and the Wife of Your Youth (vv. 13-16)",
+        "body": "Their offerings are refused because they have betrayed the wives of their covenant. God made them one, seeking godly offspring — and He hates the treachery of divorce."
+      },
+      {
+        "label": "Wearying God With Words (v. 17)",
+        "body": "The chapter closes on jaded cynicism — “Where is the God of justice?” — the complaint that sets up the sudden coming of the Lord in chapter 3."
+      }
     ],
     "sections": [
       {

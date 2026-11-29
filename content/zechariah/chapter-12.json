@@ -10,8 +10,18 @@
       "text": "A revelation, Yahweh’s word concerning Israel. Yahweh, who stretches out the heavens, and lays the foundation of the earth, and forms the spirit of man within him says:",
       "understanding": "This is the title-deed of the second burden, and before Yahweh utters a single word about armies He stakes His authority on three creative acts: He stretches out the heavens, lays the foundation of the earth, and forms the spirit of a human being inside the body. The God who is about to reshape the history of the nations is the same God who shaped the breath in your chest — the credentials are cosmic and personal at once.",
       "words": [
-        { "strongs": "H3335", "hebrew": "יָצַר", "translit": "yatsar", "english": "forms" },
-        { "strongs": "H7307", "hebrew": "רוּחַ", "translit": "ruach", "english": "spirit" }
+        {
+          "strongs": "H3335",
+          "hebrew": "יָצַר",
+          "translit": "yatsar",
+          "english": "forms"
+        },
+        {
+          "strongs": "H7307",
+          "hebrew": "רוּחַ",
+          "translit": "ruach",
+          "english": "spirit"
+        }
       ]
     },
     {
@@ -19,8 +29,18 @@
       "text": "“Behold, I will make Jerusalem a cup of reeling to all the surrounding peoples, and it will also be on Judah in the siege against Jerusalem.",
       "understanding": "Yahweh turns Jerusalem into a cup of reeling — a goblet of intoxicating drink set before the nations. The armies that gather to gulp the city down will instead stagger away drunk and dizzy from the very cup they thought was theirs to drink.",
       "words": [
-        { "strongs": "H5592", "hebrew": "סַף", "translit": "saph", "english": "cup" },
-        { "strongs": "H7478", "hebrew": "רַעַל", "translit": "ra'al", "english": "reeling" }
+        {
+          "strongs": "H5592",
+          "hebrew": "סַף",
+          "translit": "saph",
+          "english": "cup"
+        },
+        {
+          "strongs": "H7478",
+          "hebrew": "רַעַל",
+          "translit": "ra'al",
+          "english": "reeling"
+        }
       ]
     },
     {
@@ -28,7 +48,12 @@
       "text": "It will happen in that day, that I will make Jerusalem a burdensome stone for all the peoples. All who burden themselves with it will be severely wounded, and all the nations of the earth will be gathered together against it.",
       "understanding": "Jerusalem becomes an immovable boulder that every nation tries to heave out of its place. In the ancient world men proved their strength by lifting a great stone; here everyone who bends to lift this one tears himself open in the effort. The city cannot be moved, and the movers are the ones who bleed.",
       "words": [
-        { "strongs": "H4614", "hebrew": "מַעֲמָסָה", "translit": "ma'amasah", "english": "burdensome" }
+        {
+          "strongs": "H4614",
+          "hebrew": "מַעֲמָסָה",
+          "translit": "ma'amasah",
+          "english": "burdensome"
+        }
       ]
     },
     {
@@ -56,7 +81,12 @@
       "text": "In that day Yahweh will defend the inhabitants of Jerusalem. He who is feeble among them at that day will be like David, and David’s house will be like God, like Yahweh’s angel before them.",
       "understanding": "Yahweh throws a shield around the city so total that the weakest man in it — the one who stumbles and totters — fights like David the giant-killer, and the royal house fights like God Himself, like the Angel of Yahweh leading them. The measure of the defender, not the defended, decides the outcome.",
       "words": [
-        { "strongs": "H3782", "hebrew": "כָּשַׁל", "translit": "kashal", "english": "feeble" }
+        {
+          "strongs": "H3782",
+          "hebrew": "כָּשַׁל",
+          "translit": "kashal",
+          "english": "feeble"
+        }
       ]
     },
     {
@@ -67,13 +97,38 @@
     {
       "v": 10,
       "text": "I will pour on David’s house, and on the inhabitants of Jerusalem, the spirit of grace and of supplication; and they will look to me whom they have pierced; and they shall mourn for him, as one mourns for his only son, and will grieve bitterly for him, as one grieves for his firstborn.",
-      "understanding": "This is the summit of the chapter and one of the highest peaks in the whole Old Testament. Yahweh pours out the Spirit of grace and supplication, and then says the staggering thing: they will look to Me — Yahweh, the Speaker — whom they have pierced. The One thrust through is Yahweh Himself, and yet He is mourned as “him,” as a father weeps over an only son. Grace comes first, then the look, then the tears.",
+      "understanding": "This is the summit of the chapter and one of the highest peaks in the whole Old Testament. Yahweh pours out the Spirit of grace and supplication, and then says the staggering thing: they will look to Me — Yahweh, the Speaker — whom they have pierced. The One thrust through is Yahweh Himself, and yet He is mourned as “him,” as a father weeps over an only son. Grace comes first, then the look, then the tears. חֵן is from the Hebrew love family — grace, favour — kindness shown to the undeserving.",
       "words": [
-        { "strongs": "H2580", "hebrew": "חֵן", "translit": "chen", "english": "grace" },
-        { "strongs": "H8469", "hebrew": "תַּחֲנוּן", "translit": "tachanun", "english": "supplication" },
-        { "strongs": "H5027", "hebrew": "נָבַט", "translit": "nabat", "english": "look" },
-        { "strongs": "H1856", "hebrew": "דָּקַר", "translit": "daqar", "english": "pierced" },
-        { "strongs": "H3173", "hebrew": "יָחִיד", "translit": "yachid", "english": "only son" }
+        {
+          "strongs": "H2580",
+          "hebrew": "חֵן",
+          "translit": "chen",
+          "english": "grace"
+        },
+        {
+          "strongs": "H8469",
+          "hebrew": "תַּחֲנוּן",
+          "translit": "tachanun",
+          "english": "supplication"
+        },
+        {
+          "strongs": "H5027",
+          "hebrew": "נָבַט",
+          "translit": "nabat",
+          "english": "look"
+        },
+        {
+          "strongs": "H1856",
+          "hebrew": "דָּקַר",
+          "translit": "daqar",
+          "english": "pierced"
+        },
+        {
+          "strongs": "H3173",
+          "hebrew": "יָחִיד",
+          "translit": "yachid",
+          "english": "only son"
+        }
       ]
     },
     {
@@ -81,7 +136,12 @@
       "text": "In that day there will be a great mourning in Jerusalem, like the mourning of Hadadrimmon in the valley of Megiddon.",
       "understanding": "The lamentation is measured against the deepest national grief in living memory — the mourning at Hadadrimmon in the plain of Megiddo, the place where good king Josiah fell and the whole nation wept inconsolably. The weeping over the Pierced One will be even greater than that.",
       "words": [
-        { "strongs": "H4553", "hebrew": "מִסְפֵּד", "translit": "misped", "english": "mourning" }
+        {
+          "strongs": "H4553",
+          "hebrew": "מִסְפֵּד",
+          "translit": "misped",
+          "english": "mourning"
+        }
       ]
     },
     {
@@ -89,7 +149,12 @@
       "text": "The land will mourn, every family apart; the family of David’s house apart, and their wives apart; the family of the house of Nathan apart, and their wives apart;",
       "understanding": "The grief is not a crowd swept along by a mood — it is intensely private, each family mourning alone, even husbands and wives separated in their weeping. The royal line of David and the line of Nathan are named first: repentance begins in the house of the king.",
       "words": [
-        { "strongs": "H5594", "hebrew": "סָפַד", "translit": "saphad", "english": "mourn" }
+        {
+          "strongs": "H5594",
+          "hebrew": "סָפַד",
+          "translit": "saphad",
+          "english": "mourn"
+        }
       ]
     },
     {
@@ -131,10 +196,22 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Author of History (v. 1)", "body": "The superscription grounds the whole burden in the God who stretches the heavens, founds the earth, and forms the human spirit." },
-      { "label": "Jerusalem Besieged and Immovable (v. 2–9)", "body": "The nations gather; Jerusalem becomes a cup of reeling and an unliftable stone; Yahweh strikes the cavalry, makes the feeble fight like David, and turns to destroy the attackers." },
-      { "label": "The Spirit Poured and the Pierced One (v. 10)", "body": "The hinge of the chapter: Yahweh pours out grace and supplication, and the delivered people look on the One they pierced and begin to mourn." },
-      { "label": "The Mourning of Every Family (v. 11–14)", "body": "The lament of Hadadrimmon is surpassed; king and priest and every remaining family mourn apart, house by house." }
+      {
+        "label": "The Author of History (v. 1)",
+        "body": "The superscription grounds the whole burden in the God who stretches the heavens, founds the earth, and forms the human spirit."
+      },
+      {
+        "label": "Jerusalem Besieged and Immovable (v. 2–9)",
+        "body": "The nations gather; Jerusalem becomes a cup of reeling and an unliftable stone; Yahweh strikes the cavalry, makes the feeble fight like David, and turns to destroy the attackers."
+      },
+      {
+        "label": "The Spirit Poured and the Pierced One (v. 10)",
+        "body": "The hinge of the chapter: Yahweh pours out grace and supplication, and the delivered people look on the One they pierced and begin to mourn."
+      },
+      {
+        "label": "The Mourning of Every Family (v. 11–14)",
+        "body": "The lament of Hadadrimmon is surpassed; king and priest and every remaining family mourn apart, house by house."
+      }
     ],
     "sections": [
       {

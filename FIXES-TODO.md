@@ -172,7 +172,7 @@ these need no change. Glance at each; fix only where the reference really is wro
 - [x] `romans/chapter-8.json storyConnections[1].summary` — “Abba, Father, all things are possible to you. Please remove this cup from me. However, not…” → Hebrews 5:7
 - [x] `romans/chapter-15.json storyConnections[2].summary` — “Away with him!” → Romans 15:31
 
-## 5. Word-family names in older notes (open)
+## 5. Word-family names in older notes (done)
 
 The family-claim audit (every tagged family member's note says "<family> family") was introduced
 with James. James through Revelation and the four one-chapter books are 0 / 0. Books written before
@@ -183,7 +183,11 @@ Colossians 135, Matthew 133, 1 Timothy 131, 2 Timothy 101, Luke 101, 1 Thessalon
 Philippians 95, Galatians 83, Mark 71, Acts 69, 2 Thessalonians 62, Titus 43, Zechariah 14,
 Zephaniah 3, Malachi 2, Haggai 1. A few claim a family with no tagged member (2 Corinthians 1,
 2 Thessalonians 1, Hebrews 2, John 1, Luke 1).
-- [ ] Name the families in these notes, book by book, and fix the unbacked claims.
+- [x] Name the families in these notes, book by book, and fix the unbacked claims. Done 2026-11-29: 2,251 family
+  sentences added (each names the family and gives the word's own sense, and where two or more members meet in one
+  verse it sets them side by side); Hebrew families are written ‘the Hebrew love family’ etc. The six unbacked claims
+  were ordinary prose (‘the holy family goes home’, ‘a new family is born’) or a root inside a compound word, and were
+  reworded. The family-claim audit is now 0 / 0 in every book.
 
 ---
 

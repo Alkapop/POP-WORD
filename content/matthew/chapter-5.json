@@ -20,9 +20,24 @@
       "text": "“Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.",
       "understanding": "The first Beatitude sets the doorway to the whole Kingdom. The “poor in spirit” are the spiritually bankrupt — those who know they own nothing before God — and it is to these beggars, not the self-sufficient, that the Kingdom is handed.",
       "words": [
-        { "strongs": "G3107", "hebrew": "μακάριος", "translit": "makários", "english": "blessed" },
-        { "strongs": "G4434", "hebrew": "πτωχός", "translit": "ptōchós", "english": "poor" },
-        { "strongs": "G932", "hebrew": "βασιλεία", "translit": "basileía", "english": "kingdom" }
+        {
+          "strongs": "G3107",
+          "hebrew": "μακάριος",
+          "translit": "makários",
+          "english": "blessed"
+        },
+        {
+          "strongs": "G4434",
+          "hebrew": "πτωχός",
+          "translit": "ptōchós",
+          "english": "poor"
+        },
+        {
+          "strongs": "G932",
+          "hebrew": "βασιλεία",
+          "translit": "basileía",
+          "english": "kingdom"
+        }
       ]
     },
     {
@@ -30,18 +45,43 @@
       "text": "Blessed are those who mourn, for they shall be comforted.",
       "understanding": "Those who grieve — over their own sin and over a broken world — are the ones God comes alongside to comfort. Kingdom comfort is promised to the weeping, not the numb.",
       "words": [
-        { "strongs": "G3996", "hebrew": "πενθέω", "translit": "penthéō", "english": "mourn" },
-        { "strongs": "G3870", "hebrew": "παρακαλέω", "translit": "parakaléō", "english": "be comforted" }
+        {
+          "strongs": "G3996",
+          "hebrew": "πενθέω",
+          "translit": "penthéō",
+          "english": "mourn"
+        },
+        {
+          "strongs": "G3870",
+          "hebrew": "παρακαλέω",
+          "translit": "parakaléō",
+          "english": "be comforted"
+        }
       ]
     },
     {
       "v": 5,
       "text": "Blessed are the gentle, for they shall inherit the earth.",
-      "understanding": "The gentle (meek) are not the weak but the strong under control — power harnessed like a broken warhorse. The world says the aggressive seize the earth; the King says the meek inherit it.",
+      "understanding": "The gentle (meek) are not the weak but the strong under control — power harnessed like a broken warhorse. The world says the aggressive seize the earth; the King says the meek inherit it. πραΰς is from the humble family — meek, gentle — strong but not self-assertive. γῆ is from the world family — earth, land, ground — the physical earth or a territory.",
       "words": [
-        { "strongs": "G4239", "hebrew": "πραΰς", "translit": "praÿs", "english": "gentle" },
-        { "strongs": "G2816", "hebrew": "κληρονομέω", "translit": "klēronoméō", "english": "inherit" },
-        { "strongs": "G1093", "hebrew": "γῆ", "translit": "gē", "english": "earth" }
+        {
+          "strongs": "G4239",
+          "hebrew": "πραΰς",
+          "translit": "praÿs",
+          "english": "gentle"
+        },
+        {
+          "strongs": "G2816",
+          "hebrew": "κληρονομέω",
+          "translit": "klēronoméō",
+          "english": "inherit"
+        },
+        {
+          "strongs": "G1093",
+          "hebrew": "γῆ",
+          "translit": "gē",
+          "english": "earth"
+        }
       ]
     },
     {
@@ -49,7 +89,12 @@
       "text": "Blessed are those who hunger and thirst after righteousness, for they shall be filled.",
       "understanding": "This is not a mild preference but a starving, parched craving for right standing and right living. The King promises that such hunger is the one appetite that will be completely satisfied.",
       "words": [
-        { "strongs": "G1343", "hebrew": "δικαιοσύνη", "translit": "dikaiosýnē", "english": "righteousness" }
+        {
+          "strongs": "G1343",
+          "hebrew": "δικαιοσύνη",
+          "translit": "dikaiosýnē",
+          "english": "righteousness"
+        }
       ]
     },
     {
@@ -57,7 +102,12 @@
       "text": "Blessed are the merciful, for they shall obtain mercy.",
       "understanding": "The merciful are actively compassionate — mercy that moves, not merely feels. The measure of mercy you extend is the measure you will receive.",
       "words": [
-        { "strongs": "G1655", "hebrew": "ἐλεήμων", "translit": "eleḗmōn", "english": "merciful" }
+        {
+          "strongs": "G1655",
+          "hebrew": "ἐλεήμων",
+          "translit": "eleḗmōn",
+          "english": "merciful"
+        }
       ]
     },
     {
@@ -65,7 +115,12 @@
       "text": "Blessed are the pure in heart, for they shall see God.",
       "understanding": "The “pure” heart is the unmixed, unalloyed heart — a single, undivided loyalty with no hidden agenda. Only the clean and single heart is granted the vision of God Himself.",
       "words": [
-        { "strongs": "G2513", "hebrew": "καθαρός", "translit": "katharós", "english": "pure" }
+        {
+          "strongs": "G2513",
+          "hebrew": "καθαρός",
+          "translit": "katharós",
+          "english": "pure"
+        }
       ]
     },
     {
@@ -73,7 +128,12 @@
       "text": "Blessed are the peacemakers, for they shall be called children of God.",
       "understanding": "Peacemakers do not merely avoid conflict; they actively build reconciliation between the estranged. In doing so they bear the family likeness of the God of peace and are named His children.",
       "words": [
-        { "strongs": "G1518", "hebrew": "εἰρηνοποιός", "translit": "eirēnopoiós", "english": "peacemakers" }
+        {
+          "strongs": "G1518",
+          "hebrew": "εἰρηνοποιός",
+          "translit": "eirēnopoiós",
+          "english": "peacemakers"
+        }
       ]
     },
     {
@@ -81,8 +141,18 @@
       "text": "Blessed are those who have been persecuted for righteousness’ sake, for theirs is the Kingdom of Heaven.",
       "understanding": "The eighth Beatitude returns to the exact reward of the first — the Kingdom of Heaven — bracketing the whole list. Righteousness in a hostile world will draw persecution, and that persecution is itself a badge of belonging to the King.",
       "words": [
-        { "strongs": "G1343", "hebrew": "δικαιοσύνη", "translit": "dikaiosýnē", "english": "righteousness" },
-        { "strongs": "G932", "hebrew": "βασιλεία", "translit": "basileía", "english": "kingdom" }
+        {
+          "strongs": "G1343",
+          "hebrew": "δικαιοσύνη",
+          "translit": "dikaiosýnē",
+          "english": "righteousness"
+        },
+        {
+          "strongs": "G932",
+          "hebrew": "βασιλεία",
+          "translit": "basileía",
+          "english": "kingdom"
+        }
       ]
     },
     {
@@ -90,8 +160,18 @@
       "text": "“Blessed are you when people reproach you, persecute you, and say all kinds of evil against you falsely, for my sake.",
       "understanding": "Jesus turns from the third person to a direct “you.” The blessing now hinges on one thing — that the reproach and slander come “for my sake,” tying the whole reward to personal loyalty to Christ Himself.",
       "words": [
-        { "strongs": "G3107", "hebrew": "μακάριος", "translit": "makários", "english": "blessed" },
-        { "strongs": "G5484", "hebrew": "χάριν", "translit": "chárin", "english": "for … sake" }
+        {
+          "strongs": "G3107",
+          "hebrew": "μακάριος",
+          "translit": "makários",
+          "english": "blessed"
+        },
+        {
+          "strongs": "G5484",
+          "hebrew": "χάριν",
+          "translit": "chárin",
+          "english": "for … sake"
+        }
       ]
     },
     {
@@ -104,7 +184,12 @@
       "text": "“You are the salt of the earth, but if the salt has lost its flavor, with what will it be salted? It is then good for nothing, but to be cast out and trodden under the feet of men.",
       "understanding": "You do not merely add salt — you ARE the salt, God's preservative and flavor against a decaying world. But a disciple who has lost his distinctiveness is as useless as savorless salt: fit only to be thrown out and trampled.",
       "words": [
-        { "strongs": "G217", "hebrew": "ἅλας", "translit": "hálas", "english": "salt" }
+        {
+          "strongs": "G217",
+          "hebrew": "ἅλας",
+          "translit": "hálas",
+          "english": "salt"
+        }
       ]
     },
     {
@@ -112,7 +197,12 @@
       "text": "You are the light of the world. A city located on a hill can’t be hidden.",
       "understanding": "You are the light of the world — the Kingdom is not a private hobby but a public reality. Like a city set on a hill, the disciple's life is inescapably visible.",
       "words": [
-        { "strongs": "G5457", "hebrew": "φῶς", "translit": "phōs", "english": "light" }
+        {
+          "strongs": "G5457",
+          "hebrew": "φῶς",
+          "translit": "phōs",
+          "english": "light"
+        }
       ]
     },
     {
@@ -125,15 +215,25 @@
       "text": "Even so, let your light shine before men; that they may see your good works, and glorify your Father who is in heaven.",
       "understanding": "The visible good works of a disciple have one intended destination: not applause for you, but glory redirected to your Father in heaven. Kingdom light is meant to be seen, but always so that God is praised.",
       "words": [
-        { "strongs": "G5457", "hebrew": "φῶς", "translit": "phōs", "english": "light" }
+        {
+          "strongs": "G5457",
+          "hebrew": "φῶς",
+          "translit": "phōs",
+          "english": "light"
+        }
       ]
     },
     {
       "v": 17,
       "text": "“Don’t think that I came to destroy the law or the prophets. I didn’t come to destroy, but to fulfill.",
-      "understanding": "Jesus flatly denies any intent to abolish the Law or the Prophets. He came to fulfill them — to fill them full of their intended meaning and bring the entire Old Testament to its goal in Himself.",
+      "understanding": "Jesus flatly denies any intent to abolish the Law or the Prophets. He came to fulfill them — to fill them full of their intended meaning and bring the entire Old Testament to its goal in Himself. πληρόω is from the perfect family — to fill full — to fulfil a word or promise by filling up its meaning.",
       "words": [
-        { "strongs": "G4137", "hebrew": "πληρόω", "translit": "plēróō", "english": "fulfill" }
+        {
+          "strongs": "G4137",
+          "hebrew": "πληρόω",
+          "translit": "plēróō",
+          "english": "fulfill"
+        }
       ]
     },
     {
@@ -146,7 +246,12 @@
       "text": "Whoever, therefore, shall break one of these least commandments, and teach others to do so, shall be called least in the Kingdom of Heaven; but whoever shall do and teach them shall be called great in the Kingdom of Heaven.",
       "understanding": "How you handle even the “least” commandment determines your standing in the Kingdom. Those who loosen God's Word and teach others to do the same are counted least; those who obey and teach it are counted great.",
       "words": [
-        { "strongs": "G932", "hebrew": "βασιλεία", "translit": "basileía", "english": "kingdom" }
+        {
+          "strongs": "G932",
+          "hebrew": "βασιλεία",
+          "translit": "basileía",
+          "english": "kingdom"
+        }
       ]
     },
     {
@@ -154,8 +259,18 @@
       "text": "For I tell you that unless your righteousness exceeds that of the scribes and Pharisees, there is no way you will enter into the Kingdom of Heaven.",
       "understanding": "This is the thesis of everything that follows. A righteousness that merely matches the meticulous external code of the scribes and Pharisees is not enough — Kingdom entry requires a deeper, heart-level righteousness they never reached.",
       "words": [
-        { "strongs": "G1343", "hebrew": "δικαιοσύνη", "translit": "dikaiosýnē", "english": "righteousness" },
-        { "strongs": "G932", "hebrew": "βασιλεία", "translit": "basileía", "english": "kingdom" }
+        {
+          "strongs": "G1343",
+          "hebrew": "δικαιοσύνη",
+          "translit": "dikaiosýnē",
+          "english": "righteousness"
+        },
+        {
+          "strongs": "G932",
+          "hebrew": "βασιλεία",
+          "translit": "basileía",
+          "english": "kingdom"
+        }
       ]
     },
     {
@@ -166,10 +281,20 @@
     {
       "v": 22,
       "text": "But I tell you, that everyone who is angry with his brother without a cause will be in danger of the judgment; and whoever says to his brother, ‘Raca!’ will be in danger of the council; and whoever says, ‘You fool!’ will be in danger of the fire of Gehenna.",
-      "understanding": "With the authority of “But I tell you,” Jesus drives the command to its root: unjust anger, the contemptuous “Raca” (empty-head), and the scornful “You fool!” already carry the guilt of murder. Killing begins in the heart, and unchecked contempt puts a person in danger of the fire of Gehenna.",
+      "understanding": "With the authority of “But I tell you,” Jesus drives the command to its root: unjust anger, the contemptuous “Raca” (empty-head), and the scornful “You fool!” already carry the guilt of murder. Killing begins in the heart, and unchecked contempt puts a person in danger of the fire of Gehenna. ὀργίζω is from the wrath family — to be angry, to become enraged.",
       "words": [
-        { "strongs": "G3710", "hebrew": "ὀργίζω", "translit": "orgízō", "english": "angry" },
-        { "strongs": "G1067", "hebrew": "γέεννα", "translit": "géenna", "english": "Gehenna" }
+        {
+          "strongs": "G3710",
+          "hebrew": "ὀργίζω",
+          "translit": "orgízō",
+          "english": "angry"
+        },
+        {
+          "strongs": "G1067",
+          "hebrew": "γέεννα",
+          "translit": "géenna",
+          "english": "Gehenna"
+        }
       ]
     },
     {
@@ -182,7 +307,12 @@
       "text": "leave your gift there before the altar, and go your way. First be reconciled to your brother, and then come and offer your gift.",
       "understanding": "The stunning command: abandon the gift mid-worship, go, and be reconciled first. Reconciliation with people takes priority over ritual with God — God will not accept worship offered over an unaddressed wound.",
       "words": [
-        { "strongs": "G1259", "hebrew": "διαλλάσσω", "translit": "diallássō", "english": "be reconciled" }
+        {
+          "strongs": "G1259",
+          "hebrew": "διαλλάσσω",
+          "translit": "diallássō",
+          "english": "be reconciled"
+        }
       ]
     },
     {
@@ -200,7 +330,12 @@
       "text": "“You have heard that it was said, ‘You shall not commit adultery;’",
       "understanding": "The second antithesis begins by citing the seventh commandment. Again the traditional reading had shrunk the command to the physical act alone.",
       "words": [
-        { "strongs": "G3431", "hebrew": "μοιχεύω", "translit": "moicheúō", "english": "commit adultery" }
+        {
+          "strongs": "G3431",
+          "hebrew": "μοιχεύω",
+          "translit": "moicheúō",
+          "english": "commit adultery"
+        }
       ]
     },
     {
@@ -208,8 +343,18 @@
       "text": "but I tell you that everyone who gazes at a woman to lust after her has committed adultery with her already in his heart.",
       "understanding": "Jesus locates adultery not first in the bed but in the eyes and the heart. The deliberate, lingering gaze that sets the heart on lust has already committed the sin — purity is a matter of inner desire, not just outward action.",
       "words": [
-        { "strongs": "G1937", "hebrew": "ἐπιθυμέω", "translit": "epithyméō", "english": "lust after" },
-        { "strongs": "G3431", "hebrew": "μοιχεύω", "translit": "moicheúō", "english": "adultery" }
+        {
+          "strongs": "G1937",
+          "hebrew": "ἐπιθυμέω",
+          "translit": "epithyméō",
+          "english": "lust after"
+        },
+        {
+          "strongs": "G3431",
+          "hebrew": "μοιχεύω",
+          "translit": "moicheúō",
+          "english": "adultery"
+        }
       ]
     },
     {
@@ -217,7 +362,12 @@
       "text": "If your right eye causes you to stumble, pluck it out and throw it away from you. For it is more profitable for you that one of your members should perish, than for your whole body to be cast into Gehenna.",
       "understanding": "In violent hyperbole, Jesus demands radical, decisive war on whatever leads you into sin — even something as precious as the right eye. Better to lose a member than to let sin drag the whole body into Gehenna.",
       "words": [
-        { "strongs": "G1067", "hebrew": "γέεννα", "translit": "géenna", "english": "Gehenna" }
+        {
+          "strongs": "G1067",
+          "hebrew": "γέεννα",
+          "translit": "géenna",
+          "english": "Gehenna"
+        }
       ]
     },
     {
@@ -225,7 +375,12 @@
       "text": "If your right hand causes you to stumble, cut it off, and throw it away from you. For it is more profitable for you that one of your members should perish, than for your whole body to be cast into Gehenna.",
       "understanding": "The same drastic surgery applies to the right hand — the strongest, most useful member. Nothing you own, no matter how valuable, is worth keeping if it costs you your soul in hell.",
       "words": [
-        { "strongs": "G1067", "hebrew": "γέεννα", "translit": "géenna", "english": "Gehenna" }
+        {
+          "strongs": "G1067",
+          "hebrew": "γέεννα",
+          "translit": "géenna",
+          "english": "Gehenna"
+        }
       ]
     },
     {
@@ -296,9 +451,14 @@
     {
       "v": 44,
       "text": "But I tell you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you,",
-      "understanding": "Here is the summit of the whole Sermon: a deliberate, willed love (agapaō) aimed directly at your enemies. It is spelled out in concrete acts — bless the ones who curse you, do good to the ones who hate you, and pray for the ones who persecute you.",
+      "understanding": "Here is the summit of the whole Sermon: a deliberate, willed love (agapaō) aimed directly at your enemies. It is spelled out in concrete acts — bless the ones who curse you, do good to the ones who hate you, and pray for the ones who persecute you. ἀγαπάω is from the love family — to love by choice and commitment — self-giving love that seeks the other's good, the love God shows.",
       "words": [
-        { "strongs": "G25", "hebrew": "ἀγαπάω", "translit": "agapáō", "english": "love" }
+        {
+          "strongs": "G25",
+          "hebrew": "ἀγαπάω",
+          "translit": "agapáō",
+          "english": "love"
+        }
       ]
     },
     {
@@ -309,9 +469,14 @@
     {
       "v": 46,
       "text": "For if you love those who love you, what reward do you have? Don’t even the tax collectors do the same?",
-      "understanding": "Loving only those who love you back earns no reward — even the despised tax collectors manage that much. Reciprocal love is merely natural; it does not distinguish a citizen of the Kingdom.",
+      "understanding": "Loving only those who love you back earns no reward — even the despised tax collectors manage that much. Reciprocal love is merely natural; it does not distinguish a citizen of the Kingdom. ἀγαπάω is from the love family — to love by choice and commitment — self-giving love that seeks the other's good, the love God shows.",
       "words": [
-        { "strongs": "G25", "hebrew": "ἀγαπάω", "translit": "agapáō", "english": "love" }
+        {
+          "strongs": "G25",
+          "hebrew": "ἀγαπάω",
+          "translit": "agapáō",
+          "english": "love"
+        }
       ]
     },
     {
@@ -322,9 +487,14 @@
     {
       "v": 48,
       "text": "Therefore you shall be perfect, just as your Father in heaven is perfect.",
-      "understanding": "The chapter's summit and summary: be perfect (teleios) — whole, complete, mature — as your heavenly Father is perfect. This is not flawless sinlessness by willpower but an all-embracing, undivided love that reaches even enemies, reflecting the very completeness of God.",
+      "understanding": "The chapter's summit and summary: be perfect (teleios) — whole, complete, mature — as your heavenly Father is perfect. This is not flawless sinlessness by willpower but an all-embracing, undivided love that reaches even enemies, reflecting the very completeness of God. τέλειος is from the perfect family — complete, mature, full-grown — having reached the goal.",
       "words": [
-        { "strongs": "G5046", "hebrew": "τέλειος", "translit": "téleios", "english": "perfect" }
+        {
+          "strongs": "G5046",
+          "hebrew": "τέλειος",
+          "translit": "téleios",
+          "english": "perfect"
+        }
       ]
     }
   ],
@@ -356,11 +526,26 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The King Ascends the Mountain (v. 1-2)", "body": "The greater Moses takes His seat on a new Sinai to proclaim the constitution of His Kingdom." },
-      { "label": "The Beatitudes (v. 3-12)", "body": "Eight portraits of the blessed citizen of the Kingdom — a blessedness the world would call weakness." },
-      { "label": "Salt and Light (v. 13-16)", "body": "The public identity and mission of the Kingdom's people: to preserve, to flavor, to shine so God is glorified." },
-      { "label": "Not to Abolish but to Fulfill (v. 17-20)", "body": "Jesus' relationship to the Law and the thesis of a righteousness that must exceed the Pharisees'." },
-      { "label": "The Six Antitheses (v. 21-48)", "body": "“You have heard… but I say to you” — Jesus drives murder, adultery, divorce, oaths, retaliation, and love down to the heart, ending at the summit: love your enemies and be perfect as your Father." }
+      {
+        "label": "The King Ascends the Mountain (v. 1-2)",
+        "body": "The greater Moses takes His seat on a new Sinai to proclaim the constitution of His Kingdom."
+      },
+      {
+        "label": "The Beatitudes (v. 3-12)",
+        "body": "Eight portraits of the blessed citizen of the Kingdom — a blessedness the world would call weakness."
+      },
+      {
+        "label": "Salt and Light (v. 13-16)",
+        "body": "The public identity and mission of the Kingdom's people: to preserve, to flavor, to shine so God is glorified."
+      },
+      {
+        "label": "Not to Abolish but to Fulfill (v. 17-20)",
+        "body": "Jesus' relationship to the Law and the thesis of a righteousness that must exceed the Pharisees'."
+      },
+      {
+        "label": "The Six Antitheses (v. 21-48)",
+        "body": "“You have heard… but I say to you” — Jesus drives murder, adultery, divorce, oaths, retaliation, and love down to the heart, ending at the summit: love your enemies and be perfect as your Father."
+      }
     ],
     "sections": [
       {

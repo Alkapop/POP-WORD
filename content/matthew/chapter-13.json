@@ -18,10 +18,20 @@
     {
       "v": 3,
       "text": "He spoke to them many things in parables, saying, “Behold, a farmer went out to sow.",
-      "understanding": "Matthew's first great block of parables begins. A parabolē lays an earthly picture beside a heavenly truth so it can be seen — and so it can be hidden from the unwilling. The image is ordinary: a farmer scattering seed by hand across a Galilean field. Everything about the Kingdom is about to be told through dirt and grain.",
+      "understanding": "Matthew's first great block of parables begins. A parabolē lays an earthly picture beside a heavenly truth so it can be seen — and so it can be hidden from the unwilling. The image is ordinary: a farmer scattering seed by hand across a Galilean field. Everything about the Kingdom is about to be told through dirt and grain. παραβολή is from the pattern family — symbol, comparison — something set alongside to illustrate.",
       "words": [
-        { "strongs": "G3850", "hebrew": "παραβολή", "translit": "parabolē", "english": "parables" },
-        { "strongs": "G4687", "hebrew": "σπείρω", "translit": "speirō", "english": "to sow" }
+        {
+          "strongs": "G3850",
+          "hebrew": "παραβολή",
+          "translit": "parabolē",
+          "english": "parables"
+        },
+        {
+          "strongs": "G4687",
+          "hebrew": "σπείρω",
+          "translit": "speirō",
+          "english": "to sow"
+        }
       ]
     },
     {
@@ -49,7 +59,12 @@
       "text": "Others fell on good soil, and yielded fruit: some one hundred times as much, some sixty, and some thirty.",
       "understanding": "The fourth soil receives, retains, and returns. It bears karpos — fruit — the only proof that hearing became life. Note the graded harvest: a hundred, sixty, thirty. Good soil is not uniform, but it is always fruitful.",
       "words": [
-        { "strongs": "G2590", "hebrew": "καρπός", "translit": "karpos", "english": "fruit" }
+        {
+          "strongs": "G2590",
+          "hebrew": "καρπός",
+          "translit": "karpos",
+          "english": "fruit"
+        }
       ]
     },
     {
@@ -67,8 +82,18 @@
       "text": "He answered them, “To you it is given to know the mysteries of the Kingdom of Heaven, but it is not given to them.",
       "understanding": "A mystērion in Scripture is not a riddle that stumps the clever; it is a secret God keeps hidden until He chooses to reveal it. The Kingdom's inner workings are a gift ('it is given'), granted to the disciples and withheld from the hardened crowd. Revelation is grace, not achievement.",
       "words": [
-        { "strongs": "G3466", "hebrew": "μυστήριον", "translit": "mystērion", "english": "mysteries" },
-        { "strongs": "G932", "hebrew": "βασιλεία", "translit": "basileia", "english": "Kingdom" }
+        {
+          "strongs": "G3466",
+          "hebrew": "μυστήριον",
+          "translit": "mystērion",
+          "english": "mysteries"
+        },
+        {
+          "strongs": "G932",
+          "hebrew": "βασιλεία",
+          "translit": "basileia",
+          "english": "Kingdom"
+        }
       ]
     },
     {
@@ -81,15 +106,25 @@
       "text": "Therefore I speak to them in parables, because seeing they don’t see, and hearing, they don’t hear, neither do they understand.",
       "understanding": "The parables both reveal and conceal. To the willing they open the Kingdom; to those who have already closed their eyes they become a veil that confirms the choice. They do not understand — ou syniousin, they refuse to put the pieces together — so the truth is spoken in a form that leaves the hardened heart exactly where it insisted on standing.",
       "words": [
-        { "strongs": "G4920", "hebrew": "συνίημι", "translit": "syniēmi", "english": "understand" }
+        {
+          "strongs": "G4920",
+          "hebrew": "συνίημι",
+          "translit": "syniēmi",
+          "english": "understand"
+        }
       ]
     },
     {
       "v": 14,
       "text": "In them the prophecy of Isaiah is fulfilled, which says, ‘By hearing you will hear, and will in no way understand; Seeing you will see, and will in no way perceive:",
-      "understanding": "Jesus reaches back seven centuries to Isaiah 6:9-10, the commission God gave Isaiah to preach to a nation that would not listen. The word plēroō means the prophecy is now brought to full measure — the hardening Isaiah described is happening in the flesh, in front of these very crowds.",
+      "understanding": "Jesus reaches back seven centuries to Isaiah 6:9-10, the commission God gave Isaiah to preach to a nation that would not listen. The word plēroō means the prophecy is now brought to full measure — the hardening Isaiah described is happening in the flesh, in front of these very crowds. πληρόω is from the perfect family — to fill full — to fulfil a word or promise by filling up its meaning.",
       "words": [
-        { "strongs": "G4137", "hebrew": "πληρόω", "translit": "plēroō", "english": "is fulfilled" }
+        {
+          "strongs": "G4137",
+          "hebrew": "πληρόω",
+          "translit": "plēroō",
+          "english": "is fulfilled"
+        }
       ]
     },
     {
@@ -97,7 +132,12 @@
       "text": "for this people’s heart has grown callous, their ears are dull of hearing, they have closed their eyes; or else perhaps they might perceive with their eyes, hear with their ears, understand with their heart, and would turn again; and I would heal them.’",
       "understanding": "The diagnosis is self-inflicted: the heart has grown thick (pachynō — fattened, calloused over), the ears made heavy, the eyes deliberately shut. The tragedy is in the last line — they closed their own eyes lest they should see and turn and be healed. God stands ready to heal; the barrier is the shut eyelid, not a withheld cure.",
       "words": [
-        { "strongs": "G3975", "hebrew": "παχύνω", "translit": "pachynō", "english": "grown callous" }
+        {
+          "strongs": "G3975",
+          "hebrew": "παχύνω",
+          "translit": "pachynō",
+          "english": "grown callous"
+        }
       ]
     },
     {
@@ -118,9 +158,14 @@
     {
       "v": 19,
       "text": "When anyone hears the word of the Kingdom, and doesn’t understand it, the evil one comes, and snatches away that which has been sown in his heart. This is what was sown by the roadside.",
-      "understanding": "The path is the heart too hard for the logos — the Word of the Kingdom — to sink in. Because it never penetrates to understanding, the evil one swoops like the birds and carries it off before it can take. The problem is not the seed's power but the surface's resistance.",
+      "understanding": "The path is the heart too hard for the logos — the Word of the Kingdom — to sink in. Because it never penetrates to understanding, the evil one swoops like the birds and carries it off before it can take. The problem is not the seed's power but the surface's resistance. λόγος is from the word family — word, message, reasoned account — and Jesus Himself, the Word.",
       "words": [
-        { "strongs": "G3056", "hebrew": "λόγος", "translit": "logos", "english": "word" }
+        {
+          "strongs": "G3056",
+          "hebrew": "λόγος",
+          "translit": "logos",
+          "english": "word"
+        }
       ]
     },
     {
@@ -143,8 +188,18 @@
       "text": "What was sown on the good ground, this is he who hears the word, and understands it, who most certainly bears fruit, and produces, some one hundred times as much, some sixty, and some thirty.”",
       "understanding": "The good soil hears AND understands — syniēmi, the missing verb of verse 13 now supplied. Understanding that reaches the heart always ends in karpos, fruit that multiplies far beyond the single seed sown. The evidence of true hearing is not emotion or knowledge but a harvest.",
       "words": [
-        { "strongs": "G4920", "hebrew": "συνίημι", "translit": "syniēmi", "english": "understands" },
-        { "strongs": "G2590", "hebrew": "καρπός", "translit": "karpos", "english": "bears fruit" }
+        {
+          "strongs": "G4920",
+          "hebrew": "συνίημι",
+          "translit": "syniēmi",
+          "english": "understands"
+        },
+        {
+          "strongs": "G2590",
+          "hebrew": "καρπός",
+          "translit": "karpos",
+          "english": "bears fruit"
+        }
       ]
     },
     {
@@ -152,8 +207,18 @@
       "text": "He set another parable before them, saying, “The Kingdom of Heaven is like a man who sowed good seed in his field,",
       "understanding": "A new parable, and now the Kingdom is not the seed but the whole field with its Owner. The Son of Man scatters only good seed. Whatever evil appears in the field did not come from His hand.",
       "words": [
-        { "strongs": "G932", "hebrew": "βασιλεία", "translit": "basileia", "english": "Kingdom" },
-        { "strongs": "G4687", "hebrew": "σπείρω", "translit": "speirō", "english": "sowed" }
+        {
+          "strongs": "G932",
+          "hebrew": "βασιλεία",
+          "translit": "basileia",
+          "english": "Kingdom"
+        },
+        {
+          "strongs": "G4687",
+          "hebrew": "σπείρω",
+          "translit": "speirō",
+          "english": "sowed"
+        }
       ]
     },
     {
@@ -161,7 +226,12 @@
       "text": "but while people slept, his enemy came and sowed darnel weeds also among the wheat, and went away.",
       "understanding": "Under cover of darkness the enemy commits an act of agricultural sabotage: he sows zizanion — darnel — a poisonous weed that looks exactly like wheat in its early growth. This was a real and prosecutable crime in the ancient world. Evil is not the Owner's mistake; it is an enemy's deliberate counter-planting while the world sleeps.",
       "words": [
-        { "strongs": "G2215", "hebrew": "ζιζάνιον", "translit": "zizanion", "english": "darnel weeds" }
+        {
+          "strongs": "G2215",
+          "hebrew": "ζιζάνιον",
+          "translit": "zizanion",
+          "english": "darnel weeds"
+        }
       ]
     },
     {
@@ -194,8 +264,18 @@
       "text": "He set another parable before them, saying, “The Kingdom of Heaven is like a grain of mustard seed, which a man took, and sowed in his field;",
       "understanding": "From the mixed field to the smallest of seeds. The Kingdom that looks so insignificant now — a wandering rabbi and a handful of fishermen — is compared to a proverbially tiny mustard seed. Do not despise the size of its beginning.",
       "words": [
-        { "strongs": "G4615", "hebrew": "σίναπι", "translit": "sinapi", "english": "mustard" },
-        { "strongs": "G932", "hebrew": "βασιλεία", "translit": "basileia", "english": "Kingdom" }
+        {
+          "strongs": "G4615",
+          "hebrew": "σίναπι",
+          "translit": "sinapi",
+          "english": "mustard"
+        },
+        {
+          "strongs": "G932",
+          "hebrew": "βασιλεία",
+          "translit": "basileia",
+          "english": "Kingdom"
+        }
       ]
     },
     {
@@ -208,7 +288,12 @@
       "text": "He spoke another parable to them. “The Kingdom of Heaven is like yeast, which a woman took, and hid in three measures of meal, until it was all leavened.”",
       "understanding": "A paired parable: the Kingdom is like zymē — leaven — hidden in a huge batch of flour (three measures is enough to feed a hundred people). Unseen, silent, working from the inside out, it does not rest until the whole lump is transformed. The Kingdom spreads not by external force but by internal, permeating, unstoppable influence.",
       "words": [
-        { "strongs": "G2219", "hebrew": "ζύμη", "translit": "zymē", "english": "yeast" }
+        {
+          "strongs": "G2219",
+          "hebrew": "ζύμη",
+          "translit": "zymē",
+          "english": "yeast"
+        }
       ]
     },
     {
@@ -239,10 +324,20 @@
     {
       "v": 39,
       "text": "The enemy who sowed them is the devil. The harvest is the end of the age, and the reapers are angels.",
-      "understanding": "The saboteur is named: the devil. The harvest is the synteleia tou aiōnos — the consummation of the age — the fixed end toward which history is running. The reapers are not zealous humans but angels, who make no mistakes in the sorting.",
+      "understanding": "The saboteur is named: the devil. The harvest is the synteleia tou aiōnos — the consummation of the age — the fixed end toward which history is running. The reapers are not zealous humans but angels, who make no mistakes in the sorting. αἰών is from the time family — age, era — a long period with its own character (‘this present evil age’), and in the plural, eternity. αἰών is from the world family — the age — the present era with its values and spirit.",
       "words": [
-        { "strongs": "G4930", "hebrew": "συντέλεια", "translit": "synteleia", "english": "end (consummation)" },
-        { "strongs": "G165", "hebrew": "αἰών", "translit": "aiōn", "english": "age" }
+        {
+          "strongs": "G4930",
+          "hebrew": "συντέλεια",
+          "translit": "synteleia",
+          "english": "end (consummation)"
+        },
+        {
+          "strongs": "G165",
+          "hebrew": "αἰών",
+          "translit": "aiōn",
+          "english": "age"
+        }
       ]
     },
     {
@@ -270,7 +365,12 @@
       "text": "“Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found, and hid. In his joy, he goes and sells all that he has, and buys that field.",
       "understanding": "Now the Kingdom's worth. A man stumbles upon buried thēsauros — treasure hidden in a field — and in his joy liquidates everything he owns to buy that field. The selling is not grim sacrifice; it is driven by joy, because he has found something worth infinitely more than all he gives up. The Kingdom is a bargain that looks like everything and costs like nothing.",
       "words": [
-        { "strongs": "G2344", "hebrew": "θησαυρός", "translit": "thēsauros", "english": "treasure" }
+        {
+          "strongs": "G2344",
+          "hebrew": "θησαυρός",
+          "translit": "thēsauros",
+          "english": "treasure"
+        }
       ]
     },
     {
@@ -283,7 +383,12 @@
       "text": "who having found one pearl of great price, he went and sold all that he had, and bought it.",
       "understanding": "One pearl of surpassing value ends the search. The merchant sells his entire inventory — everything that made him a merchant — to possess this single, incomparable pearl. The Kingdom, and the King at its center, is worth the total liquidation of every lesser treasure.",
       "words": [
-        { "strongs": "G3135", "hebrew": "μαργαρίτης", "translit": "margaritēs", "english": "pearl" }
+        {
+          "strongs": "G3135",
+          "hebrew": "μαργαρίτης",
+          "translit": "margaritēs",
+          "english": "pearl"
+        }
       ]
     },
     {
@@ -291,7 +396,12 @@
       "text": "“Again, the Kingdom of Heaven is like a dragnet, that was cast into the sea, and gathered some fish of every kind,",
       "understanding": "The final Kingdom parable returns to the sea beside them. A great dragnet is dropped and dragged, sweeping up fish of every kind indiscriminately — good and bad together. Like the field of wheat and weeds, the net gathers a mixed catch that must one day be sorted.",
       "words": [
-        { "strongs": "G932", "hebrew": "βασιλεία", "translit": "basileia", "english": "Kingdom" }
+        {
+          "strongs": "G932",
+          "hebrew": "βασιλεία",
+          "translit": "basileia",
+          "english": "Kingdom"
+        }
       ]
     },
     {
@@ -319,7 +429,12 @@
       "text": "He said to them, “Therefore every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings out of his treasure new and old things.”",
       "understanding": "A discipled scribe — one trained in the old Scriptures and now schooled in the Kingdom — is like a householder who pulls from his storeroom both new treasures and old. The disciple does not throw away the Old Testament for the new; he holds both, the old promises and their new fulfillment in Christ, and brings out whichever the moment needs.",
       "words": [
-        { "strongs": "G2344", "hebrew": "θησαυρός", "translit": "thēsauros", "english": "treasure" }
+        {
+          "strongs": "G2344",
+          "hebrew": "θησαυρός",
+          "translit": "thēsauros",
+          "english": "treasure"
+        }
       ]
     },
     {
@@ -347,8 +462,18 @@
       "text": "They were offended by him. But Jesus said to them, “A prophet is not without honor, except in his own country, and in his own house.”",
       "understanding": "They were 'offended' — eskandalisthēsan, they tripped over Him as over a stumbling-block. Jesus states the sober proverb: a prophet is denied timē, honor, in exactly the place that should have prized him most — his hometown and his own household. Proximity without faith is the surest path to missing Him.",
       "words": [
-        { "strongs": "G4624", "hebrew": "σκανδαλίζω", "translit": "skandalizō", "english": "were offended" },
-        { "strongs": "G5092", "hebrew": "τιμή", "translit": "timē", "english": "honor" }
+        {
+          "strongs": "G4624",
+          "hebrew": "σκανδαλίζω",
+          "translit": "skandalizō",
+          "english": "were offended"
+        },
+        {
+          "strongs": "G5092",
+          "hebrew": "τιμή",
+          "translit": "timē",
+          "english": "honor"
+        }
       ]
     },
     {
@@ -356,7 +481,12 @@
       "text": "He didn’t do many mighty works there because of their unbelief.",
       "understanding": "The chapter ends on a staggering line: the Almighty restrains His power in the face of apistia — unbelief. Not that He could not, but that unbelief forfeits what faith would have received. Nazareth had the King in their synagogue and walked away nearly empty, because the hardest soil in the whole chapter was the ground He grew up on.",
       "words": [
-        { "strongs": "G570", "hebrew": "ἀπιστία", "translit": "apistia", "english": "unbelief" }
+        {
+          "strongs": "G570",
+          "hebrew": "ἀπιστία",
+          "translit": "apistia",
+          "english": "unbelief"
+        }
       ]
     }
   ],
@@ -388,17 +518,50 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Setting: Teaching from the Boat (v. 1-3a)", "body": "After being rejected by the leaders, Jesus leaves the house, sits in a boat, and begins to teach the shore-crowd in parables." },
-      { "label": "The Parable of the Sower and the Four Soils (v. 3b-9)", "body": "One seed, four kinds of ground — path, rock, thorns, good soil — ending in the summons to hear." },
-      { "label": "Why Parables? Mystery and Judgment (v. 10-17)", "body": "Parables reveal the Kingdom's secrets to the given and veil them from the hardened, fulfilling Isaiah 6." },
-      { "label": "The Sower Explained (v. 18-23)", "body": "Jesus decodes the four soils as four ways the Word of the Kingdom is heard, ending in the fruitful heart." },
-      { "label": "The Weeds Among the Wheat (v. 24-30)", "body": "An enemy sows darnel among the wheat; the Owner forbids an early purge and waits for the harvest." },
-      { "label": "The Mustard Seed and the Leaven (v. 31-33)", "body": "Two paired parables of small beginnings and vast, permeating growth — the Kingdom's outer expansion and inner transformation." },
-      { "label": "Speaking to Fulfill the Prophet (v. 34-35)", "body": "Matthew notes that teaching only in parables fulfills Psalm 78:2 — unveiling things hidden from the world's foundation." },
-      { "label": "The Weeds Explained (v. 36-43)", "body": "In the house, Jesus decodes the field, the two seeds, the enemy, the harvest, the furnace, and the shining of the righteous." },
-      { "label": "Treasure, Pearl, and Dragnet (v. 44-50)", "body": "The Kingdom's incomparable worth (treasure and pearl) and its final sorting (the dragnet), ending again at the furnace." },
-      { "label": "The Discipled Scribe (v. 51-52)", "body": "The trained disciple brings out of his treasure both new and old — Scripture fulfilled in Christ." },
-      { "label": "Rejection at Nazareth (v. 53-58)", "body": "In His own hometown, familiarity breeds offense, and unbelief limits the mighty works — the hardest soil of all." }
+      {
+        "label": "The Setting: Teaching from the Boat (v. 1-3a)",
+        "body": "After being rejected by the leaders, Jesus leaves the house, sits in a boat, and begins to teach the shore-crowd in parables."
+      },
+      {
+        "label": "The Parable of the Sower and the Four Soils (v. 3b-9)",
+        "body": "One seed, four kinds of ground — path, rock, thorns, good soil — ending in the summons to hear."
+      },
+      {
+        "label": "Why Parables? Mystery and Judgment (v. 10-17)",
+        "body": "Parables reveal the Kingdom's secrets to the given and veil them from the hardened, fulfilling Isaiah 6."
+      },
+      {
+        "label": "The Sower Explained (v. 18-23)",
+        "body": "Jesus decodes the four soils as four ways the Word of the Kingdom is heard, ending in the fruitful heart."
+      },
+      {
+        "label": "The Weeds Among the Wheat (v. 24-30)",
+        "body": "An enemy sows darnel among the wheat; the Owner forbids an early purge and waits for the harvest."
+      },
+      {
+        "label": "The Mustard Seed and the Leaven (v. 31-33)",
+        "body": "Two paired parables of small beginnings and vast, permeating growth — the Kingdom's outer expansion and inner transformation."
+      },
+      {
+        "label": "Speaking to Fulfill the Prophet (v. 34-35)",
+        "body": "Matthew notes that teaching only in parables fulfills Psalm 78:2 — unveiling things hidden from the world's foundation."
+      },
+      {
+        "label": "The Weeds Explained (v. 36-43)",
+        "body": "In the house, Jesus decodes the field, the two seeds, the enemy, the harvest, the furnace, and the shining of the righteous."
+      },
+      {
+        "label": "Treasure, Pearl, and Dragnet (v. 44-50)",
+        "body": "The Kingdom's incomparable worth (treasure and pearl) and its final sorting (the dragnet), ending again at the furnace."
+      },
+      {
+        "label": "The Discipled Scribe (v. 51-52)",
+        "body": "The trained disciple brings out of his treasure both new and old — Scripture fulfilled in Christ."
+      },
+      {
+        "label": "Rejection at Nazareth (v. 53-58)",
+        "body": "In His own hometown, familiarity breeds offense, and unbelief limits the mighty works — the hardest soil of all."
+      }
     ],
     "sections": [
       {
@@ -420,7 +583,7 @@
       "heading": "New Testament Connection",
       "paragraphs": [
         "In verses 14-15 Jesus quotes Isaiah 6:9-10 — the commission God gave Isaiah to preach to a nation that would look but never see. This passage becomes one of the load-bearing texts of the entire New Testament, quoted to explain the mystery of Israel's unbelief again and again (Mark 4, Luke 8, John 12:40, Romans 11:8). Its most striking reappearance is at the very end of the book of Acts. In Acts 28:26-27, the apostle Paul — after a full day of preaching Christ from the Law and the Prophets to the Jewish leaders in Rome — watches most of them reject the message, and pronounces over them the exact same words Jesus quoted here: 'Go to this people and say, You will keep on hearing, but will in no way understand... for this people's heart has grown callous.'",
-          "The line runs unbroken from Isaiah's throne room, through Jesus' boat on the Sea of Galilee, to Paul's rented house in Rome. The same hardening that met the prophet met the Messiah and met the apostle. But Paul adds the hinge that turns the whole story: 'Be it known therefore to you that the salvation of God is sent to the nations, and they will listen' (Acts 28:28). The good soil the prophets longed to see (v. 17) turned out to include the Gentiles — the mustard-seed Kingdom growing into a tree where the birds of every nation come and lodge. What Jesus sowed by the seaside, Paul was still reaping at the ends of the earth."
+        "The line runs unbroken from Isaiah's throne room, through Jesus' boat on the Sea of Galilee, to Paul's rented house in Rome. The same hardening that met the prophet met the Messiah and met the apostle. But Paul adds the hinge that turns the whole story: 'Be it known therefore to you that the salvation of God is sent to the nations, and they will listen' (Acts 28:28). The good soil the prophets longed to see (v. 17) turned out to include the Gentiles — the mustard-seed Kingdom growing into a tree where the birds of every nation come and lodge. What Jesus sowed by the seaside, Paul was still reaping at the ends of the earth."
       ]
     }
   },

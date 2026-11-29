@@ -13,9 +13,14 @@
     {
       "v": 2,
       "text": "Now when John heard in the prison the works of Christ, he sent two of his disciples",
-      "understanding": "John the Baptizer, now shut in Herod's fortress at Machaerus, hears reports of the 'works of the Christ' — the Messianic deeds themselves. Note Matthew's word choice: the works OF THE CHRIST. The evidence of the title is already piling up outside John's cell.",
+      "understanding": "John the Baptizer, now shut in Herod's fortress at Machaerus, hears reports of the 'works of the Christ' — the Messianic deeds themselves. Note Matthew's word choice: the works OF THE CHRIST. The evidence of the title is already piling up outside John's cell. ἔργον is from the work family — work, deed — an action or task, what a person does (the root of ‘ergonomics’).",
       "words": [
-        { "strongs": "G2041", "hebrew": "ἔργον", "translit": "ergon", "english": "works" }
+        {
+          "strongs": "G2041",
+          "hebrew": "ἔργον",
+          "translit": "ergon",
+          "english": "works"
+        }
       ]
     },
     {
@@ -38,7 +43,12 @@
       "text": "Blessed is he who finds no occasion for stumbling in me.”",
       "understanding": "A gentle warning wrapped in a beatitude, aimed straight at John's chains: makarios — blessed — is the one who does not trip over a Messiah who refuses to act the way he expected. The Greek skandalizo means to be snared, tripped by a hidden stick. Jesus blesses the faith that does not stumble when He does not perform on cue.",
       "words": [
-        { "strongs": "G4624", "hebrew": "σκανδαλίζω", "translit": "skandalizo", "english": "finds occasion for stumbling" }
+        {
+          "strongs": "G4624",
+          "hebrew": "σκανδαλίζω",
+          "translit": "skandalizo",
+          "english": "finds occasion for stumbling"
+        }
       ]
     },
     {
@@ -61,7 +71,12 @@
       "text": "For this is he, of whom it is written, ‘Behold, I send my messenger before your face, who will prepare your way before you.’",
       "understanding": "Jesus fuses Malachi 3:1 with Exodus 23:20. John is the promised messenger who ends the four hundred silent years since Malachi. And note the collision: the prophecy said the messenger prepares the way of YHWH — and Jesus applies it to Himself. The One John prepares for is God come near.",
       "words": [
-        { "strongs": "G32", "hebrew": "ἄγγελος", "translit": "angelos", "english": "messenger" }
+        {
+          "strongs": "G32",
+          "hebrew": "ἄγγελος",
+          "translit": "angelos",
+          "english": "messenger"
+        }
       ]
     },
     {
@@ -74,8 +89,18 @@
       "text": "From the days of John the Baptizer until now, the Kingdom of Heaven suffers violence, and the violent take it by force.",
       "understanding": "A famously dense verse. From John's arrival the Kingdom 'suffers violence' (biazetai) and 'the violent seize it' (harpazousin). Two edges: the Kingdom advances against ferocious opposition — John himself sits in a cell — yet it is also laid hold of by those who press in with holy, desperate force. The Kingdom is not for the casual.",
       "words": [
-        { "strongs": "G971", "hebrew": "βιάζω", "translit": "biazo", "english": "suffers violence" },
-        { "strongs": "G726", "hebrew": "ἁρπάζω", "translit": "harpazo", "english": "take by force" }
+        {
+          "strongs": "G971",
+          "hebrew": "βιάζω",
+          "translit": "biazo",
+          "english": "suffers violence"
+        },
+        {
+          "strongs": "G726",
+          "hebrew": "ἁρπάζω",
+          "translit": "harpazo",
+          "english": "take by force"
+        }
       ]
     },
     {
@@ -116,10 +141,20 @@
     {
       "v": 20,
       "text": "Then he began to denounce the cities in which most of his mighty works had been done, because they didn’t repent.",
-      "understanding": "Now the tone turns to thunder. Jesus begins to denounce the towns that saw the most of His mighty works (dynameis) and yet did not repent (metanoeo — change the mind). Privilege that produces no repentance becomes indictment.",
+      "understanding": "Now the tone turns to thunder. Jesus begins to denounce the towns that saw the most of His mighty works (dynameis) and yet did not repent (metanoeo — change the mind). Privilege that produces no repentance becomes indictment. δύναμις is from the power family — inherent ability — the capacity to act and to accomplish. Also used for miracles (‘mighty works’), because a miracle is power on display.",
       "words": [
-        { "strongs": "G1411", "hebrew": "δύναμις", "translit": "dynamis", "english": "mighty works" },
-        { "strongs": "G3340", "hebrew": "μετανοέω", "translit": "metanoeo", "english": "repent" }
+        {
+          "strongs": "G1411",
+          "hebrew": "δύναμις",
+          "translit": "dynamis",
+          "english": "mighty works"
+        },
+        {
+          "strongs": "G3340",
+          "hebrew": "μετανοέω",
+          "translit": "metanoeo",
+          "english": "repent"
+        }
       ]
     },
     {
@@ -127,7 +162,12 @@
       "text": "“Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works had been done in Tyre and Sidon which were done in you, they would have repented long ago in sackcloth and ashes.",
       "understanding": "'Woe' (ouai — a cry of grief, not mere anger) falls on Chorazin and Bethsaida. Even pagan Tyre and Sidon — the Old Testament's bywords for arrogance and judgment — would have collapsed into sackcloth and ashes had they seen what these Galilean towns saw and yawned at.",
       "words": [
-        { "strongs": "G3759", "hebrew": "οὐαί", "translit": "ouai", "english": "woe" }
+        {
+          "strongs": "G3759",
+          "hebrew": "οὐαί",
+          "translit": "ouai",
+          "english": "woe"
+        }
       ]
     },
     {
@@ -148,10 +188,20 @@
     {
       "v": 25,
       "text": "At that time, Jesus answered, “I thank you, Father, Lord of heaven and earth, that you hid these things from the wise and understanding, and revealed them to infants.",
-      "understanding": "Abruptly the thunder becomes worship. Jesus thanks the Father — 'Lord of heaven and earth' — that these things are hidden from the self-assured wise and unveiled (apokalypto) to 'infants' (nepios), the small and childlike. The Kingdom is caught by the humble, not decoded by the clever.",
+      "understanding": "Abruptly the thunder becomes worship. Jesus thanks the Father — 'Lord of heaven and earth' — that these things are hidden from the self-assured wise and unveiled (apokalypto) to 'infants' (nepios), the small and childlike. The Kingdom is caught by the humble, not decoded by the clever. ἀποκαλύπτω is from the appear family — to unveil, take the cover off — revelation of what only God can show.",
       "words": [
-        { "strongs": "G601", "hebrew": "ἀποκαλύπτω", "translit": "apokalypto", "english": "revealed" },
-        { "strongs": "G3516", "hebrew": "νήπιος", "translit": "nepios", "english": "infants" }
+        {
+          "strongs": "G601",
+          "hebrew": "ἀποκαλύπτω",
+          "translit": "apokalypto",
+          "english": "revealed"
+        },
+        {
+          "strongs": "G3516",
+          "hebrew": "νήπιος",
+          "translit": "nepios",
+          "english": "infants"
+        }
       ]
     },
     {
@@ -167,29 +217,64 @@
     {
       "v": 28,
       "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
-      "understanding": "The invitation the whole chapter has been climbing toward. 'Come to me' — not to a system, a temple, or a rule — 'all you who labor (kopiao, worn out to exhaustion) and are heavily burdened (phortizo, loaded like a pack-animal), and I will give you rest.' The King who just pronounced woes now opens His arms.",
+      "understanding": "The invitation the whole chapter has been climbing toward. 'Come to me' — not to a system, a temple, or a rule — 'all you who labor (kopiao, worn out to exhaustion) and are heavily burdened (phortizo, loaded like a pack-animal), and I will give you rest.' The King who just pronounced woes now opens His arms. κοπιάω is from the work family — to labour, to toil to weariness — the verb of κόπος, used of those who work hard in ministry.",
       "words": [
-        { "strongs": "G2872", "hebrew": "κοπιάω", "translit": "kopiao", "english": "labor" },
-        { "strongs": "G5412", "hebrew": "φορτίζω", "translit": "phortizo", "english": "heavily burdened" }
+        {
+          "strongs": "G2872",
+          "hebrew": "κοπιάω",
+          "translit": "kopiao",
+          "english": "labor"
+        },
+        {
+          "strongs": "G5412",
+          "hebrew": "φορτίζω",
+          "translit": "phortizo",
+          "english": "heavily burdened"
+        }
       ]
     },
     {
       "v": 29,
       "text": "Take my yoke upon you, and learn from me, for I am gentle and humble in heart; and you will find rest for your souls.",
-      "understanding": "'Take my yoke (zygos) upon you.' Not the crushing yoke of the Pharisees' rules, but the yoke of a Master who is 'gentle (praus) and humble (tapeinos) in heart.' This is the only place in the Gospels Jesus describes His own heart — and it is meek. The promise echoes Jeremiah 6:16: 'you will find rest for your souls.'",
+      "understanding": "'Take my yoke (zygos) upon you.' Not the crushing yoke of the Pharisees' rules, but the yoke of a Master who is 'gentle (praus) and humble (tapeinos) in heart.' This is the only place in the Gospels Jesus describes His own heart — and it is meek. The promise echoes Jeremiah 6:16: 'you will find rest for your souls.' Two words from the humble family meet here: πραΰς, meek, gentle — strong but not self-assertive; ταπεινός, low, lowly, humble — low in position or in one’s own estimate.",
       "words": [
-        { "strongs": "G2218", "hebrew": "ζυγός", "translit": "zygos", "english": "yoke" },
-        { "strongs": "G4239", "hebrew": "πραΰς", "translit": "praus", "english": "gentle" },
-        { "strongs": "G5011", "hebrew": "ταπεινός", "translit": "tapeinos", "english": "humble" }
+        {
+          "strongs": "G2218",
+          "hebrew": "ζυγός",
+          "translit": "zygos",
+          "english": "yoke"
+        },
+        {
+          "strongs": "G4239",
+          "hebrew": "πραΰς",
+          "translit": "praus",
+          "english": "gentle"
+        },
+        {
+          "strongs": "G5011",
+          "hebrew": "ταπεινός",
+          "translit": "tapeinos",
+          "english": "humble"
+        }
       ]
     },
     {
       "v": 30,
       "text": "For my yoke is easy, and my burden is light.”",
-      "understanding": "The paradox of grace. 'My yoke is easy' — chrestos, the very word for kind, well-fitting, gracious. It does not chafe, because it is custom-shaped to the neck it rests on. And the burden (phortion) is light — because the Gentle One pulls it beside you.",
+      "understanding": "The paradox of grace. 'My yoke is easy' — chrestos, the very word for kind, well-fitting, gracious. It does not chafe, because it is custom-shaped to the neck it rests on. And the burden (phortion) is light — because the Gentle One pulls it beside you. χρηστός is from the good family — kind, gracious — good in its kindness, easy and pleasant.",
       "words": [
-        { "strongs": "G5543", "hebrew": "χρηστός", "translit": "chrestos", "english": "easy" },
-        { "strongs": "G5413", "hebrew": "φορτίον", "translit": "phortion", "english": "burden" }
+        {
+          "strongs": "G5543",
+          "hebrew": "χρηστός",
+          "translit": "chrestos",
+          "english": "easy"
+        },
+        {
+          "strongs": "G5413",
+          "hebrew": "φορτίον",
+          "translit": "phortion",
+          "english": "burden"
+        }
       ]
     }
   ],
@@ -221,12 +306,30 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "John's Question from the Prison (v. 1-6)", "body": "The forerunner, chained in Machaerus, sends to ask if Jesus is truly the Coming One; Jesus answers with the works of Isaiah's Messiah and a beatitude on those who do not stumble." },
-      { "label": "Jesus' Tribute to John (v. 7-15)", "body": "Before the crowd Jesus honors John as more than a prophet, the promised messenger of Malachi, the Elijah to come — and yet says the least in the Kingdom is greater than he." },
-      { "label": "The Petulant Generation (v. 16-19)", "body": "Jesus likens the age to sulking children who reject both John's fast and His own feast; wisdom is vindicated by its fruit, not its critics." },
-      { "label": "Woes on the Unrepentant Cities (v. 20-24)", "body": "Chorazin, Bethsaida, and Capernaum saw the most mighty works and repented the least; pagan Tyre, Sidon, and even Sodom will fare better on the day of judgment." },
-      { "label": "The Father Revealed to Infants (v. 25-27)", "body": "Jesus turns from woes to worship, thanking the Father who hides the Kingdom from the wise and reveals it to the childlike, and claims exclusive knowledge of the Father." },
-      { "label": "The Great Invitation (v. 28-30)", "body": "The King who pronounced the woes opens His arms to the exhausted and heavy-laden, offering His own gentle yoke and rest for the soul." }
+      {
+        "label": "John's Question from the Prison (v. 1-6)",
+        "body": "The forerunner, chained in Machaerus, sends to ask if Jesus is truly the Coming One; Jesus answers with the works of Isaiah's Messiah and a beatitude on those who do not stumble."
+      },
+      {
+        "label": "Jesus' Tribute to John (v. 7-15)",
+        "body": "Before the crowd Jesus honors John as more than a prophet, the promised messenger of Malachi, the Elijah to come — and yet says the least in the Kingdom is greater than he."
+      },
+      {
+        "label": "The Petulant Generation (v. 16-19)",
+        "body": "Jesus likens the age to sulking children who reject both John's fast and His own feast; wisdom is vindicated by its fruit, not its critics."
+      },
+      {
+        "label": "Woes on the Unrepentant Cities (v. 20-24)",
+        "body": "Chorazin, Bethsaida, and Capernaum saw the most mighty works and repented the least; pagan Tyre, Sidon, and even Sodom will fare better on the day of judgment."
+      },
+      {
+        "label": "The Father Revealed to Infants (v. 25-27)",
+        "body": "Jesus turns from woes to worship, thanking the Father who hides the Kingdom from the wise and reveals it to the childlike, and claims exclusive knowledge of the Father."
+      },
+      {
+        "label": "The Great Invitation (v. 28-30)",
+        "body": "The King who pronounced the woes opens His arms to the exhausted and heavy-laden, offering His own gentle yoke and rest for the soul."
+      }
     ],
     "sections": [
       {

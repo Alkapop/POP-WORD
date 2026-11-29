@@ -574,3 +574,17 @@ of these books still verifies. `build/fetch-nt.mjs` now asks for the right verse
 | 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
 | — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
 | — | Other Old Testament books | waiting for their WEB text; the Revelation and Jude Road Ahead point to Genesis |
+
+## 2026-11-29 — Word-family names in the older books (FIXES-TODO §5)
+
+Philemon–Jude merged (POP-WORD b0a0d57, Pages 30aaeec; Pages deploy ✅). Then, as the owner asked, the older books were
+brought up to the family rule used since James: every tagged family word's note names its family.
+
+- **Added:** 2,251 family sentences across Matthew – Hebrews and Haggai, Zechariah, Zephaniah, Malachi (Titus 42; the rest
+  2,209). Each gives the word's sense from `sources/word-families.json`; where two or three members of one family meet in
+  a verse, the sentence sets them side by side (‘Two words from the love family meet here: …’).
+- **Hebrew families** are written ‘the Hebrew love / sin / power / time family’.
+- **Six unbacked claims reworded:** 2 Corinthians 1:4, 2 Thessalonians 3:13, Hebrews 7:26, Hebrews 13:7, Luke 2:39, John 19:27.
+- **Family-claim audit:** 0 / 0 in every book (31 books).
+- **G1** exit 0. **G2 all books `--strict`:** exit 0. **G3** ✅ every document of the 22 changed books. Word-study regression passed.
+  Cyrillic scan: 0.

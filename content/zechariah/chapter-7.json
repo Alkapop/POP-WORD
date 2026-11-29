@@ -30,7 +30,12 @@
       "text": "“Speak to all the people of the land, and to the priests, saying, ‘When you fasted and mourned in the fifth and in the seventh month for these seventy years, did you at all fast to me, really to me?",
       "understanding": "God widens the audience from one delegation to the whole nation and its priests, adds the seventh-month fast (mourning Gedaliah's assassination, 2 Kings 25:25), and answers their question with a question. The Hebrew doubles the verb and then doubles the pronoun — 'fasting, did you fast to me — me?' Seventy years of ritual tears, and God asks whether He was ever actually in the room.",
       "words": [
-        { "strongs": "H6684", "hebrew": "צוּם", "translit": "tsum", "english": "fast" }
+        {
+          "strongs": "H6684",
+          "hebrew": "צוּם",
+          "translit": "tsum",
+          "english": "fast"
+        }
       ]
     },
     {
@@ -51,11 +56,26 @@
     {
       "v": 9,
       "text": "“Thus has Yahweh of Armies spoken, saying, ‘Execute true judgment, and show kindness and compassion every man to his brother.",
-      "understanding": "Here is the entire message of the former prophets compressed into one sentence: true judgment (mishpat emet — verdicts that match reality no matter who benefits), chesed (loyal covenant-love), and racham (womb-deep compassion) — aimed at your brother. God's first requirement was never a ritual; it was a courtroom, a covenant, and a gut that can still feel.",
+      "understanding": "Here is the entire message of the former prophets compressed into one sentence: true judgment (mishpat emet — verdicts that match reality no matter who benefits), chesed (loyal covenant-love), and racham (womb-deep compassion) — aimed at your brother. God's first requirement was never a ritual; it was a courtroom, a covenant, and a gut that can still feel. Two words from the Hebrew love family meet here: חֵסֵד, chesed — steadfast, loyal covenant love; kindness that keeps its promises; רַחַם, compassion — tender mercy; related to the word for womb.",
       "words": [
-        { "strongs": "H4941", "hebrew": "מִשְׁפָּט", "translit": "mishpat", "english": "judgment" },
-        { "strongs": "H2617", "hebrew": "חֵסֵד", "translit": "chesed", "english": "kindness" },
-        { "strongs": "H7356", "hebrew": "רַחַם", "translit": "racham", "english": "compassion" }
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpat",
+          "english": "judgment"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chesed",
+          "english": "kindness"
+        },
+        {
+          "strongs": "H7356",
+          "hebrew": "רַחַם",
+          "translit": "racham",
+          "english": "compassion"
+        }
       ]
     },
     {
@@ -73,7 +93,12 @@
       "text": "Yes, they made their hearts as hard as flint, lest they might hear the law, and the words which Yahweh of Armies had sent by his Spirit by the former prophets. Therefore great wrath came from Yahweh of Armies.",
       "understanding": "The final stage: they made their own hearts shamir — adamant, the engraver's stone, the hardest substance the ancient world knew. And mark the doctrine hiding in this verse: the prophets' words were sent 'by his Spirit' — Zechariah's own testimony that Scripture is God's Spirit speaking through men (2 Peter 1:21). Hardening yourself against that Word has a price tag: 'therefore great wrath.'",
       "words": [
-        { "strongs": "H8068", "hebrew": "שָׁמִיר", "translit": "shamir", "english": "flint / adamant" }
+        {
+          "strongs": "H8068",
+          "hebrew": "שָׁמִיר",
+          "translit": "shamir",
+          "english": "flint / adamant"
+        }
       ]
     },
     {
@@ -115,10 +140,22 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Question from Bethel (v. 1-3)", "body": "Two years into the temple rebuild, a delegation from Bethel asks the priests and prophets: now that the house is rising, can we stop the fifth-month fast we have kept since it burned?" },
-      { "label": "God's Counter-Questions (v. 4-7)", "body": "God takes the question Himself and turns it around: was seventy years of fasting ever really for Me — and wasn't your feasting for yourselves too? The former prophets already told you what I wanted." },
-      { "label": "What He Asked All Along (v. 8-10)", "body": "God restates the entire preaching of the former prophets in two verses: true judgment, chesed, and compassion toward your brother; no oppression of the defenseless; no evil devised even in the heart." },
-      { "label": "The Refusal and the Whirlwind (v. 11-14)", "body": "The fathers refused in four escalating stages — refusal, stubborn shoulder, stopped ears, flint heart — so God matched their deafness with His silence and scattered them with a whirlwind, leaving the pleasant land desolate." }
+      {
+        "label": "The Question from Bethel (v. 1-3)",
+        "body": "Two years into the temple rebuild, a delegation from Bethel asks the priests and prophets: now that the house is rising, can we stop the fifth-month fast we have kept since it burned?"
+      },
+      {
+        "label": "God's Counter-Questions (v. 4-7)",
+        "body": "God takes the question Himself and turns it around: was seventy years of fasting ever really for Me — and wasn't your feasting for yourselves too? The former prophets already told you what I wanted."
+      },
+      {
+        "label": "What He Asked All Along (v. 8-10)",
+        "body": "God restates the entire preaching of the former prophets in two verses: true judgment, chesed, and compassion toward your brother; no oppression of the defenseless; no evil devised even in the heart."
+      },
+      {
+        "label": "The Refusal and the Whirlwind (v. 11-14)",
+        "body": "The fathers refused in four escalating stages — refusal, stubborn shoulder, stopped ears, flint heart — so God matched their deafness with His silence and scattered them with a whirlwind, leaving the pleasant land desolate."
+      }
     ],
     "sections": [
       {

@@ -15,7 +15,12 @@
       "text": "He said to me, “What do you see?”\nI said, “I have seen, and behold, a lamp stand all of gold, with its bowl on the top of it, and its seven lamps on it; there are seven pipes to each of the lamps, which are on the top of it;",
       "understanding": "What Zechariah sees is a menorah — but not the one he knows from his priestly training. This one is solid gold with a reservoir bowl mounted on top and, on the WEB's reading, seven pipes running to each of the seven lamps — forty-nine channels of supply. The design has one obsession: flow. Nothing about this lampstand is built to run dry.",
       "words": [
-        { "strongs": "H4501", "hebrew": "מְנוֹרָה", "translit": "menorah", "english": "lamp stand" }
+        {
+          "strongs": "H4501",
+          "hebrew": "מְנוֹרָה",
+          "translit": "menorah",
+          "english": "lamp stand"
+        }
       ]
     },
     {
@@ -36,19 +41,39 @@
     {
       "v": 6,
       "text": "Then he answered and spoke to me, saying, “This is Yahweh’s word to Zerubbabel, saying, ‘Not by might, nor by power, but by my Spirit,’ says Yahweh of Armies.",
-      "understanding": "The answer to 'What are these?' is not a diagram — it is a word to a discouraged builder, and it is the thesis verse of the whole book. Chayil is collective strength: armies, wealth, numbers, resources — everything Persia had. Koach is individual strength: one man's vigor, talent, willpower — everything Zerubbabel was running out of. God strikes through both and writes one word over the project: ruach — wind, breath, Spirit. The temple will rise the way those lamps burn: on a supply no human hand provides.",
+      "understanding": "The answer to 'What are these?' is not a diagram — it is a word to a discouraged builder, and it is the thesis verse of the whole book. Chayil is collective strength: armies, wealth, numbers, resources — everything Persia had. Koach is individual strength: one man's vigor, talent, willpower — everything Zerubbabel was running out of. God strikes through both and writes one word over the project: ruach — wind, breath, Spirit. The temple will rise the way those lamps burn: on a supply no human hand provides. Two words from the Hebrew power family meet here: חַיִל, might — force, army, wealth; the strength of resources and numbers; כֹּחַ, power — personal strength, the ability to do.",
       "words": [
-        { "strongs": "H2428", "hebrew": "חַיִל", "translit": "chayil", "english": "might" },
-        { "strongs": "H3581", "hebrew": "כֹּחַ", "translit": "koach", "english": "power" },
-        { "strongs": "H7307", "hebrew": "רוּחַ", "translit": "ruach", "english": "Spirit" }
+        {
+          "strongs": "H2428",
+          "hebrew": "חַיִל",
+          "translit": "chayil",
+          "english": "might"
+        },
+        {
+          "strongs": "H3581",
+          "hebrew": "כֹּחַ",
+          "translit": "koach",
+          "english": "power"
+        },
+        {
+          "strongs": "H7307",
+          "hebrew": "רוּחַ",
+          "translit": "ruach",
+          "english": "Spirit"
+        }
       ]
     },
     {
       "v": 7,
       "text": "Who are you, great mountain? Before Zerubbabel you are a plain; and he will bring out the capstone with shouts of ‘Grace, grace, to it!’”",
-      "understanding": "God does not describe the obstacle to Zerubbabel — He addresses it, with contempt: 'Who are you, great mountain?' Sixteen years of rubble, opposition, and imperial injunction get demoted to a flat road, and the governor carries out the final stone while the crowd shouts the only fitting word — not 'Heave!' and not 'We did it!' but 'Grace, grace, to it!' What grace starts, grace finishes.",
+      "understanding": "God does not describe the obstacle to Zerubbabel — He addresses it, with contempt: 'Who are you, great mountain?' Sixteen years of rubble, opposition, and imperial injunction get demoted to a flat road, and the governor carries out the final stone while the crowd shouts the only fitting word — not 'Heave!' and not 'We did it!' but 'Grace, grace, to it!' What grace starts, grace finishes. חֵן is from the Hebrew love family — grace, favour — kindness shown to the undeserving.",
       "words": [
-        { "strongs": "H2580", "hebrew": "חֵן", "translit": "chen", "english": "grace" }
+        {
+          "strongs": "H2580",
+          "hebrew": "חֵן",
+          "translit": "chen",
+          "english": "grace"
+        }
       ]
     },
     {
@@ -86,7 +111,12 @@
       "text": "Then he said, “These are the two anointed ones who stand by the Lord\n of the whole earth.”",
       "understanding": "'Anointed ones' is literally 'sons of fresh oil' — bene ha-yitshar — not men once smeared with oil in a ceremony, but men so saturated with it that it pours out of them. In 519 BC they are Joshua the high priest (chapter 3) and Zerubbabel the Davidic governor: priest and royal line, the two offices ordained to channel God's Spirit to His people — and the two offices that finally fuse in one Person, Jesus the Anointed King-Priest. Their power is their position: they 'stand by the Lord of the whole earth.'",
       "words": [
-        { "strongs": "H3323", "hebrew": "יִצְהָר", "translit": "yitshar", "english": "fresh oil" }
+        {
+          "strongs": "H3323",
+          "hebrew": "יִצְהָר",
+          "translit": "yitshar",
+          "english": "fresh oil"
+        }
       ]
     }
   ],
@@ -118,10 +148,22 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Prophet Wakened for the Fifth Vision (v. 1)", "body": "After four visions in one night, the angel shakes a drowsy Zechariah awake — the word carrying the book's thesis will not be slept through." },
-      { "label": "The Vision: A Lampstand Fed by Living Trees (v. 2-5)", "body": "A solid-gold menorah with a reservoir bowl and forty-nine supply pipes, flanked by two olive trees — and a priest-prophet who twice must confess he cannot interpret it." },
-      { "label": "The Word to Zerubbabel (v. 6-10a)", "body": "The oracle that is the vision's meaning: not by might, nor by power, but by my Spirit; the mountain flattened to a plain; the capstone brought out to shouts of 'Grace, grace!'; the hands that began will finish; heaven rejoicing over the day of small things." },
-      { "label": "The Two Sons of Fresh Oil (v. 10b-14)", "body": "The seven lamps are Yahweh's eyes ranging the whole earth; the two trees are the two anointed ones — priest and Davidic governor — standing by the Lord of the whole earth, pouring the golden oil out of themselves." }
+      {
+        "label": "The Prophet Wakened for the Fifth Vision (v. 1)",
+        "body": "After four visions in one night, the angel shakes a drowsy Zechariah awake — the word carrying the book's thesis will not be slept through."
+      },
+      {
+        "label": "The Vision: A Lampstand Fed by Living Trees (v. 2-5)",
+        "body": "A solid-gold menorah with a reservoir bowl and forty-nine supply pipes, flanked by two olive trees — and a priest-prophet who twice must confess he cannot interpret it."
+      },
+      {
+        "label": "The Word to Zerubbabel (v. 6-10a)",
+        "body": "The oracle that is the vision's meaning: not by might, nor by power, but by my Spirit; the mountain flattened to a plain; the capstone brought out to shouts of 'Grace, grace!'; the hands that began will finish; heaven rejoicing over the day of small things."
+      },
+      {
+        "label": "The Two Sons of Fresh Oil (v. 10b-14)",
+        "body": "The seven lamps are Yahweh's eyes ranging the whole earth; the two trees are the two anointed ones — priest and Davidic governor — standing by the Lord of the whole earth, pouring the golden oil out of themselves."
+      }
     ],
     "sections": [
       {

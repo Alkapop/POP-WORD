@@ -10,7 +10,12 @@
       "text": "In those days, John the Baptizer came, preaching in the wilderness of Judea, saying,",
       "understanding": "After four hundred years of prophetic silence, God's voice returns — not in a palace or a temple, but in the wilderness. Matthew jumps from Jesus as a child in Nazareth (chapter 2) to a grown man's forerunner, because the next thing worth reporting is the moment the silence breaks.",
       "words": [
-        { "strongs": "G2048", "hebrew": "ἔρημος", "translit": "érēmos", "english": "wilderness" }
+        {
+          "strongs": "G2048",
+          "hebrew": "ἔρημος",
+          "translit": "érēmos",
+          "english": "wilderness"
+        }
       ]
     },
     {
@@ -18,8 +23,18 @@
       "text": "“Repent, for the Kingdom of Heaven is at hand!”",
       "understanding": "The first recorded sermon of the New Covenant era is a single command with a single reason. 'Repent' — change your mind and turn — because the reign of God has come near enough to touch. Matthew calls it 'the Kingdom of Heaven,' his reverent way of naming God's rule without writing the divine name.",
       "words": [
-        { "strongs": "G3340", "hebrew": "μετανοέω", "translit": "metanoéō", "english": "repent" },
-        { "strongs": "G932", "hebrew": "βασιλεία", "translit": "basileía", "english": "kingdom" }
+        {
+          "strongs": "G3340",
+          "hebrew": "μετανοέω",
+          "translit": "metanoéō",
+          "english": "repent"
+        },
+        {
+          "strongs": "G932",
+          "hebrew": "βασιλεία",
+          "translit": "basileía",
+          "english": "kingdom"
+        }
       ]
     },
     {
@@ -42,17 +57,37 @@
       "text": "They were baptized by him in the Jordan, confessing their sins.",
       "understanding": "Baptism here is public, physical, and honest — you go down into the water while your mouth speaks your sin out loud. Repentance is not a private sentiment; it is confession that leaves you visibly wet and openly changed.",
       "words": [
-        { "strongs": "G907", "hebrew": "βαπτίζω", "translit": "baptízō", "english": "baptized" },
-        { "strongs": "G1843", "hebrew": "ἐξομολογέω", "translit": "exomologéō", "english": "confessing" }
+        {
+          "strongs": "G907",
+          "hebrew": "βαπτίζω",
+          "translit": "baptízō",
+          "english": "baptized"
+        },
+        {
+          "strongs": "G1843",
+          "hebrew": "ἐξομολογέω",
+          "translit": "exomologéō",
+          "english": "confessing"
+        }
       ]
     },
     {
       "v": 7,
       "text": "But when he saw many of the Pharisees and Sadducees coming for his baptism, he said to them, “You offspring of vipers, who warned you to flee from the wrath to come?",
-      "understanding": "John does not flatter the religious elite; he calls them a nest of snakes. The image is brutal and deliberate: they look holy but carry venom, and they are slithering to the water not to repent but to be seen. He asks who tipped them off about the coming wrath — because their hearts show no real fear of it.",
+      "understanding": "John does not flatter the religious elite; he calls them a nest of snakes. The image is brutal and deliberate: they look holy but carry venom, and they are slithering to the water not to repent but to be seen. He asks who tipped them off about the coming wrath — because their hearts show no real fear of it. ὀργή is from the wrath family — wrath — settled, purposeful anger against evil that leads to judgement.",
       "words": [
-        { "strongs": "G2191", "hebrew": "ἔχιδνα", "translit": "échidna", "english": "vipers" },
-        { "strongs": "G3709", "hebrew": "ὀργή", "translit": "orgḗ", "english": "wrath" }
+        {
+          "strongs": "G2191",
+          "hebrew": "ἔχιδνα",
+          "translit": "échidna",
+          "english": "vipers"
+        },
+        {
+          "strongs": "G3709",
+          "hebrew": "ὀργή",
+          "translit": "orgḗ",
+          "english": "wrath"
+        }
       ]
     },
     {
@@ -60,7 +95,12 @@
       "text": "Therefore produce fruit worthy of repentance!",
       "understanding": "Real repentance is not measured by tears at the altar but by a harvest in the life. John demands evidence — fruit heavy enough to prove the root has actually turned.",
       "words": [
-        { "strongs": "G2590", "hebrew": "καρπός", "translit": "karpós", "english": "fruit" }
+        {
+          "strongs": "G2590",
+          "hebrew": "καρπός",
+          "translit": "karpós",
+          "english": "fruit"
+        }
       ]
     },
     {
@@ -78,8 +118,18 @@
       "text": "I indeed baptize you in water for repentance, but he who comes after me is mightier than I, whose shoes I am not worthy to carry. He will baptize you in the Holy Spirit.",
       "understanding": "John draws the sharpest line of his ministry: his baptism is water, an outward washing that points forward; the Coming One's baptism is Spirit, an inward flood that transforms. John says he is not fit even to do a slave's lowest job — carry the Master's sandals — for the One who follows him.",
       "words": [
-        { "strongs": "G907", "hebrew": "βαπτίζω", "translit": "baptízō", "english": "baptize" },
-        { "strongs": "G4151", "hebrew": "πνεῦμα", "translit": "pneûma", "english": "Spirit" }
+        {
+          "strongs": "G907",
+          "hebrew": "βαπτίζω",
+          "translit": "baptízō",
+          "english": "baptize"
+        },
+        {
+          "strongs": "G4151",
+          "hebrew": "πνεῦμα",
+          "translit": "pneûma",
+          "english": "Spirit"
+        }
       ]
     },
     {
@@ -100,10 +150,20 @@
     {
       "v": 15,
       "text": "But Jesus, answering, said to him,\n“Allow it now, for this is the fitting way for us to fulfill all righteousness.” Then he allowed him.",
-      "understanding": "Jesus is not baptized because He needs cleansing; He is baptized to fulfill all righteousness — to step down into the sinner's place and identify completely with the people He came to save. This one sentence unlocks His whole mission: the Righteous One stands where the guilty stand.",
+      "understanding": "Jesus is not baptized because He needs cleansing; He is baptized to fulfill all righteousness — to step down into the sinner's place and identify completely with the people He came to save. This one sentence unlocks His whole mission: the Righteous One stands where the guilty stand. πληρόω is from the perfect family — to fill full — to fulfil a word or promise by filling up its meaning.",
       "words": [
-        { "strongs": "G4137", "hebrew": "πληρόω", "translit": "plēróō", "english": "fulfill" },
-        { "strongs": "G1343", "hebrew": "δικαιοσύνη", "translit": "dikaiosýnē", "english": "righteousness" }
+        {
+          "strongs": "G4137",
+          "hebrew": "πληρόω",
+          "translit": "plēróō",
+          "english": "fulfill"
+        },
+        {
+          "strongs": "G1343",
+          "hebrew": "δικαιοσύνη",
+          "translit": "dikaiosýnē",
+          "english": "righteousness"
+        }
       ]
     },
     {
@@ -111,16 +171,31 @@
       "text": "Jesus, when he was baptized, went up directly from the water: and behold, the heavens were opened to him. He saw the Spirit of God descending as a dove, and coming on him.",
       "understanding": "As the King rises from the river the sky is torn open, and the Holy Spirit settles on Him visibly, gently, like a dove alighting. Heaven is publicly commissioning its Messiah for the work ahead.",
       "words": [
-        { "strongs": "G4151", "hebrew": "πνεῦμα", "translit": "pneûma", "english": "Spirit" }
+        {
+          "strongs": "G4151",
+          "hebrew": "πνεῦμα",
+          "translit": "pneûma",
+          "english": "Spirit"
+        }
       ]
     },
     {
       "v": 17,
       "text": "Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.”",
-      "understanding": "For the first time in the Gospel all three Persons of the Godhead act in one frame: the Son in the water, the Spirit descending, the Father speaking from Heaven. The 400 years of silence end with the Father breaking His own quiet to declare His delight in the Son — before Jesus has preached a single sermon or worked a single miracle.",
+      "understanding": "For the first time in the Gospel all three Persons of the Godhead act in one frame: the Son in the water, the Spirit descending, the Father speaking from Heaven. The 400 years of silence end with the Father breaking His own quiet to declare His delight in the Son — before Jesus has preached a single sermon or worked a single miracle. ἀγαπητός is from the love family — beloved — one who is loved with ἀγάπη.",
       "words": [
-        { "strongs": "G27", "hebrew": "ἀγαπητός", "translit": "agapētós", "english": "beloved" },
-        { "strongs": "G2106", "hebrew": "εὐδοκέω", "translit": "eudokéō", "english": "well pleased" }
+        {
+          "strongs": "G27",
+          "hebrew": "ἀγαπητός",
+          "translit": "agapētós",
+          "english": "beloved"
+        },
+        {
+          "strongs": "G2106",
+          "hebrew": "εὐδοκέω",
+          "translit": "eudokéō",
+          "english": "well pleased"
+        }
       ]
     }
   ],
@@ -152,10 +227,22 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Voice in the Wilderness (v. 1-6)", "body": "Malachi's promised messenger arrives, fulfilling Isaiah, and Judea empties into the desert to repent and be baptized." },
-      { "label": "The Warning to the Brood of Vipers (v. 7-10)", "body": "John confronts the religious elite: bloodline saves no one, only fruit-bearing repentance does, and the ax is already at the root." },
-      { "label": "The Greater One and the Two Baptisms (v. 11-12)", "body": "John contrasts his water baptism with the coming Messiah's baptism of Holy Spirit and fire, who will gather wheat and burn chaff." },
-      { "label": "The Baptism of the King (v. 13-17)", "body": "Jesus steps into the sinner's water to fulfill all righteousness, and the whole Trinity is revealed at the Jordan." }
+      {
+        "label": "The Voice in the Wilderness (v. 1-6)",
+        "body": "Malachi's promised messenger arrives, fulfilling Isaiah, and Judea empties into the desert to repent and be baptized."
+      },
+      {
+        "label": "The Warning to the Brood of Vipers (v. 7-10)",
+        "body": "John confronts the religious elite: bloodline saves no one, only fruit-bearing repentance does, and the ax is already at the root."
+      },
+      {
+        "label": "The Greater One and the Two Baptisms (v. 11-12)",
+        "body": "John contrasts his water baptism with the coming Messiah's baptism of Holy Spirit and fire, who will gather wheat and burn chaff."
+      },
+      {
+        "label": "The Baptism of the King (v. 13-17)",
+        "body": "Jesus steps into the sinner's water to fulfill all righteousness, and the whole Trinity is revealed at the Jordan."
+      }
     ],
     "sections": [
       {
