@@ -3152,7 +3152,8 @@
         "feasts",
         "forever",
         "years",
-        "generation"
+        "generation",
+        "week"
       ],
       "intro": "Hebrew distinguishes the season for something, the day, the appointed time and the long age.",
       "members": [
@@ -3191,6 +3192,12 @@
           "sense": "Generation — the people living at one time; an age.",
           "anchor": "Genesis 6:9",
           "en": "time"
+        },
+        {
+          "strongs": "H7620",
+          "sense": "A week, a period of seven (days or years).",
+          "anchor": "Genesis 29:27",
+          "en": "week"
         }
       ]
     },
@@ -4580,6 +4587,30 @@
           "sense": "A congregation, the appointed community.",
           "anchor": "Exodus 12:3",
           "en": "congregation"
+        }
+      ]
+    },
+    {
+      "id": "praise-hebrew",
+      "name": "Praise & Give Thanks",
+      "lang": "Hebrew",
+      "english": [
+        "praise",
+        "praised"
+      ],
+      "intro": "הָלַל (halal) is to praise, to boast, to make a shining show of someone — the root of ‘hallelujah’: Pharaoh’s princes ‘praised’ Sarai’s beauty (12:15). יָדָה (yadah) is to praise by confessing, to give thanks — at root ‘to throw out the hand’, acknowledging openly: ‘This time will I praise Yahweh’ (29:35), and so Judah’s name; ‘Judah, your brothers will praise you’ (49:8). halal celebrates; yadah confesses and thanks.",
+      "members": [
+        {
+          "strongs": "H1984",
+          "sense": "To praise, to boast of, to celebrate — the root of hallelujah.",
+          "anchor": "Genesis 12:15",
+          "en": "praised"
+        },
+        {
+          "strongs": "H3034",
+          "sense": "To praise, to give thanks, to confess openly.",
+          "anchor": "Genesis 29:35",
+          "en": "praise"
         }
       ]
     },
