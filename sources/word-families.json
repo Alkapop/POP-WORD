@@ -3386,7 +3386,8 @@
         "cursed",
         "curse",
         "contempt",
-        "blessing"
+        "blessing",
+        "happy"
       ],
       "intro": "בָרַךְ (barak) is to bless — to speak and give good, fruitfulness and life. Its opposite comes in two words. אָרַר (arar) is to curse, to bind under a curse; קָלַל (qalal) is to make light of, to treat with contempt. In Genesis 12:3 God uses both: He will curse (arar) the one who treats Abram lightly (qalal).",
       "members": [
@@ -3419,6 +3420,18 @@
           "sense": "A blessing — the spoken gift of good, and the prosperity it brings.",
           "anchor": "Genesis 27:12",
           "en": "blessing"
+        },
+        {
+          "strongs": "H833",
+          "sense": "To call happy, to pronounce blessed — the ‘blessed’ of ‘blessed is the man’.",
+          "anchor": "Genesis 30:13",
+          "en": "call me happy"
+        },
+        {
+          "strongs": "H837",
+          "sense": "Happiness, good fortune.",
+          "anchor": "Genesis 30:13",
+          "en": "Happy"
         }
       ]
     },
@@ -4615,6 +4628,31 @@
       ]
     },
     {
+      "id": "wages-hebrew",
+      "name": "Wages, Hire & Reward",
+      "lang": "Hebrew",
+      "english": [
+        "wages",
+        "hire",
+        "reward"
+      ],
+      "intro": "שָׂכָר (sakar) is pay for work done, hire — and so ‘reward’: God tells Abram, ‘I am your shield, your exceedingly great reward’ (15:1); Leah calls her son Issachar because ‘God has given me my hire’ (30:18). מַשְׂכֹּרֶת (maskoret) is wages, the agreed payment, the word of Laban’s bargaining: ‘what will your wages be?’ (29:15), wages he ‘changed ten times’ (31:7). God Himself is the reward no employer can cheat.",
+      "members": [
+        {
+          "strongs": "H7939",
+          "sense": "Hire, wages, reward — payment for work.",
+          "anchor": "Genesis 30:18",
+          "en": "hire"
+        },
+        {
+          "strongs": "H4909",
+          "sense": "Wages, the agreed payment; a reward.",
+          "anchor": "Genesis 29:15",
+          "en": "wages"
+        }
+      ]
+    },
+    {
       "id": "oath-hebrew",
       "name": "Swear & Oath",
       "lang": "Hebrew",
@@ -4699,7 +4737,8 @@
       "english": [
         "lamb",
         "lambs",
-        "ewe lambs"
+        "ewe lambs",
+        "sheep"
       ],
       "intro": "שֶׂה (seh) is a single animal of the flock, a lamb or kid: ‘where is the lamb for a burnt offering?’ (22:7). כֶּבֶשׂ (kebes) is a young male lamb, the lamb of the daily sacrifice: ‘two lambs a year old day by day’ (Exodus 29:38). כִּבְשָׂה (kibsah) is a ewe lamb — the seven ewe lambs of Beersheba (21:28). The question of 22:7 runs through the whole Bible until John says, ‘Behold, the Lamb of God.’",
       "members": [
@@ -4720,6 +4759,12 @@
           "sense": "A ewe lamb.",
           "anchor": "Genesis 21:28",
           "en": "ewe lambs"
+        },
+        {
+          "strongs": "H3775",
+          "sense": "A young sheep, a lamb.",
+          "anchor": "Genesis 30:32",
+          "en": "sheep"
         }
       ]
     },
