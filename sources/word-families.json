@@ -2918,7 +2918,8 @@
         "Lord",
         "Armies",
         "Almighty",
-        "Most High"
+        "Most High",
+        "Yahweh Will Provide"
       ],
       "intro": "The Old Testament uses several names and titles for God, and English Bibles often hide them behind ‘LORD’, ‘Lord’ and ‘God’. The WEB writes the personal name as ‘Yahweh’.",
       "members": [
@@ -2969,6 +2970,12 @@
           "sense": "Yahweh — the divine name as written after Adonai, ‘Lord Yahweh’ (Adonai Yahweh).",
           "anchor": "Genesis 15:2",
           "en": "Yahweh"
+        },
+        {
+          "strongs": "H3070",
+          "sense": "Yahweh-jireh, ‘Yahweh will see / provide’ — the name Abraham gave Moriah.",
+          "anchor": "Genesis 22:14",
+          "en": "Yahweh Will Provide"
         }
       ]
     },
@@ -3723,6 +3730,12 @@
           "sense": "To murder — the deliberate killing of a person.",
           "anchor": "Exodus 20:13",
           "en": "murder"
+        },
+        {
+          "strongs": "H7819",
+          "sense": "To slaughter, especially an animal in sacrifice.",
+          "anchor": "Genesis 22:10",
+          "en": "kill"
         }
       ]
     },
@@ -3846,6 +3859,12 @@
           "strongs": "H3374",
           "sense": "Fear, reverence — ‘the fear of God’, awe that shapes how one lives.",
           "anchor": "Genesis 20:11",
+          "en": "fear"
+        },
+        {
+          "strongs": "H3373",
+          "sense": "Fearing, reverent — one who fears God.",
+          "anchor": "Genesis 22:12",
           "en": "fear"
         }
       ]
@@ -4316,6 +4335,61 @@
           "sense": "Testimony, a witness-token.",
           "anchor": "Genesis 21:30",
           "en": "witness"
+        }
+      ]
+    },
+    {
+      "id": "test-hebrew",
+      "name": "Test & Prove",
+      "lang": "Hebrew",
+      "english": [
+        "tested",
+        "test"
+      ],
+      "intro": "נָסָה (nasah) is to test, to put to the proof — to find out what is really there: ‘God tested Abraham’ (22:1). It is never temptation to sin from God’s side; it is proving faith. בָּחַן (bachan) is to test as metal is assayed, to examine closely: Joseph says to his brothers, ‘By this you shall be tested’ (42:15). nasah looks at the trial set; bachan at the close examination of what is inside.",
+      "members": [
+        {
+          "strongs": "H5254",
+          "sense": "To test, to prove, to put to the trial — to find out what is truly there.",
+          "anchor": "Genesis 22:1",
+          "en": "tested"
+        },
+        {
+          "strongs": "H974",
+          "sense": "To test, to examine as metal is assayed; to prove.",
+          "anchor": "Genesis 42:15",
+          "en": "tested"
+        }
+      ]
+    },
+    {
+      "id": "lamb-hebrew",
+      "name": "Lamb, Sheep & Ewe",
+      "lang": "Hebrew",
+      "english": [
+        "lamb",
+        "lambs",
+        "ewe lambs"
+      ],
+      "intro": "שֶׂה (seh) is a single animal of the flock, a lamb or kid: ‘where is the lamb for a burnt offering?’ (22:7). כֶּבֶשׂ (kebes) is a young male lamb, the lamb of the daily sacrifice: ‘two lambs a year old day by day’ (Exodus 29:38). כִּבְשָׂה (kibsah) is a ewe lamb — the seven ewe lambs of Beersheba (21:28). The question of 22:7 runs through the whole Bible until John says, ‘Behold, the Lamb of God.’",
+      "members": [
+        {
+          "strongs": "H7716",
+          "sense": "A lamb or kid — one animal of the flock, sheep or goat.",
+          "anchor": "Genesis 22:7",
+          "en": "lamb"
+        },
+        {
+          "strongs": "H3532",
+          "sense": "A young male lamb, especially for sacrifice.",
+          "anchor": "Exodus 29:38",
+          "en": "lambs"
+        },
+        {
+          "strongs": "H3535",
+          "sense": "A ewe lamb.",
+          "anchor": "Genesis 21:28",
+          "en": "ewe lambs"
         }
       ]
     }
