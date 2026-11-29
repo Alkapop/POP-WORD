@@ -3520,7 +3520,8 @@
       "english": [
         "man",
         "Man",
-        "woman"
+        "woman",
+        "men"
       ],
       "intro": "English ‘man’ hides two Hebrew words. אָדָם (adam) is a human being, humanity — and the first man’s name — linked to אֲדָמָה, the ground he came from. אִישׁ (ish) is a man as an individual, a husband. אִשָּׁה (ishshah), woman, sounds like ish: ‘She will be called ‘woman,’ because she was taken out of Man’ (Genesis 2:23).",
       "members": [
@@ -3541,6 +3542,12 @@
           "sense": "Woman, wife — from ish, ‘taken out of Man’.",
           "anchor": "Genesis 2:23",
           "en": "woman"
+        },
+        {
+          "strongs": "H582",
+          "sense": "Man, men — mortal humanity, often in the plural ‘men’ of a place.",
+          "anchor": "Genesis 24:13",
+          "en": "men"
         }
       ]
     },
@@ -4288,6 +4295,38 @@
           "sense": "A boy, a youth — a lad from infancy to young manhood, often a servant.",
           "anchor": "Genesis 21:12",
           "en": "boy"
+        }
+      ]
+    },
+    {
+      "id": "maiden-hebrew",
+      "name": "Young Woman, Virgin & Maiden",
+      "lang": "Hebrew",
+      "english": [
+        "young lady",
+        "virgin",
+        "maiden",
+        "ladies"
+      ],
+      "intro": "נַעֲרָה (naarah) is a girl, a young woman — the feminine of נַעַר, boy: ‘the young lady to whom I will say’ (24:14). בְּתוּלָה (betulah) is a virgin, a young woman not yet married: ‘a virgin. No man had known her’ (24:16). עַלְמָה (almah) is a maiden of marriageable age (24:43) — the word of Isaiah’s sign, ‘the almah shall conceive’, which Matthew reads with the Greek παρθένος, virgin. Genesis 24 uses all three of Rebekah.",
+      "members": [
+        {
+          "strongs": "H5291",
+          "sense": "A girl, a young woman — the feminine of naar.",
+          "anchor": "Genesis 24:14",
+          "en": "young lady"
+        },
+        {
+          "strongs": "H1330",
+          "sense": "A virgin; a young woman not yet married.",
+          "anchor": "Genesis 24:16",
+          "en": "virgin"
+        },
+        {
+          "strongs": "H5959",
+          "sense": "A maiden, a young woman of marriageable age.",
+          "anchor": "Genesis 24:43",
+          "en": "maiden"
         }
       ]
     },
