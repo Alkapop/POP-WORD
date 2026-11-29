@@ -4238,6 +4238,86 @@
           "en": "entreated"
         }
       ]
+    },
+    {
+      "id": "children-hebrew",
+      "name": "Child, Boy & Youth",
+      "lang": "Hebrew",
+      "english": [
+        "child",
+        "boy",
+        "young man",
+        "young men"
+      ],
+      "intro": "יֶלֶד (yeled) is ‘one born’ — a child, seen from the side of birth and family: ‘The child grew, and was weaned’ (21:8). נַעַר (naar) is a boy or youth, seen from the side of age and activity — a lad, often a young servant: God ‘heard the voice of the boy’ (21:17). Genesis 21 uses both of Ishmael: yeled when Hagar cannot bear to watch her child die (21:16), naar when God hears and answers.",
+      "members": [
+        {
+          "strongs": "H3206",
+          "sense": "A child, one born — offspring, a lad, seen in relation to birth and family.",
+          "anchor": "Genesis 21:8",
+          "en": "child"
+        },
+        {
+          "strongs": "H5288",
+          "sense": "A boy, a youth — a lad from infancy to young manhood, often a servant.",
+          "anchor": "Genesis 21:12",
+          "en": "boy"
+        }
+      ]
+    },
+    {
+      "id": "oath-hebrew",
+      "name": "Swear & Oath",
+      "lang": "Hebrew",
+      "english": [
+        "swear",
+        "swore",
+        "oath"
+      ],
+      "intro": "שָׁבַע (shava) is to swear — related to שֶׁבַע (sheva), seven, as if ‘to seven oneself’: at Beersheba, ‘the well of the oath’ or ‘of seven’, Abraham gives seven ewe lambs and says “I will swear” (21:24). שְׁבוּעָה (shevuah) is the oath sworn (24:8). אָלָה (alah) is an oath with a curse attached — the penalty invoked on the one who breaks it (24:41).",
+      "members": [
+        {
+          "strongs": "H7650",
+          "sense": "To swear, to bind oneself by an oath — as if by repeating it seven times.",
+          "anchor": "Genesis 21:24",
+          "en": "swear"
+        },
+        {
+          "strongs": "H7621",
+          "sense": "An oath, something sworn.",
+          "anchor": "Genesis 24:8",
+          "en": "oath"
+        },
+        {
+          "strongs": "H423",
+          "sense": "An oath with a curse attached; an imprecation.",
+          "anchor": "Genesis 24:41",
+          "en": "oath"
+        }
+      ]
+    },
+    {
+      "id": "witness-hebrew",
+      "name": "Witness & Testimony",
+      "lang": "Hebrew",
+      "english": [
+        "witness"
+      ],
+      "intro": "עֵד (ed) is a witness — a person or thing that stands as evidence: the covenant heap of Jacob and Laban is ‘a witness between me and you’ (31:44). עֵדָה (edah) is testimony, a witness-token — the seven ewe lambs Abraham gives so ‘that it may be a witness to me, that I have dug this well’ (21:30).",
+      "members": [
+        {
+          "strongs": "H5707",
+          "sense": "A witness — a person or thing that gives evidence.",
+          "anchor": "Genesis 31:44",
+          "en": "witness"
+        },
+        {
+          "strongs": "H5713",
+          "sense": "Testimony, a witness-token.",
+          "anchor": "Genesis 21:30",
+          "en": "witness"
+        }
+      ]
     }
   ]
 }
