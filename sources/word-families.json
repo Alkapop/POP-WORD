@@ -3020,7 +3020,8 @@
         "loved",
         "kindness",
         "compassion",
-        "grace"
+        "grace",
+        "merciful"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3053,6 +3054,12 @@
           "sense": "Grace, favour — kindness shown to the undeserving.",
           "anchor": "Zechariah 12:10",
           "en": "grace"
+        },
+        {
+          "strongs": "H2551",
+          "sense": "Compassion, pity — sparing mercy shown to the helpless.",
+          "anchor": "Genesis 19:16",
+          "en": "merciful"
         }
       ]
     },
