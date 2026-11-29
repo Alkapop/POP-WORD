@@ -10,8 +10,18 @@
       "text": "Again I lifted up my eyes, and saw, and behold, four chariots came out from between two mountains; and the mountains were mountains of brass.",
       "understanding": "The eighth and final night vision — and the tone has changed. The first vision (1:8) showed horses standing quietly among myrtle trees, gathering intelligence; the last vision shows war chariots bursting out from between two mountains of bronze. The night that began with reconnaissance ends with deployment: heaven is no longer just watching — it is riding out.",
       "words": [
-        { "strongs": "H4818", "hebrew": "מֶרְכָּבָה", "translit": "merkabah", "english": "chariot" },
-        { "strongs": "H5178", "hebrew": "נְחֹשֶׁת", "translit": "nechosheth", "english": "brass, bronze" }
+        {
+          "strongs": "H4818",
+          "hebrew": "מֶרְכָּבָה",
+          "translit": "merkabah",
+          "english": "chariot"
+        },
+        {
+          "strongs": "H5178",
+          "hebrew": "נְחֹשֶׁת",
+          "translit": "nechosheth",
+          "english": "brass, bronze"
+        }
       ]
     },
     {
@@ -32,9 +42,14 @@
     {
       "v": 5,
       "text": "The angel answered me, “These are the four winds of the sky, which go out from standing before the Lord of all the earth.",
-      "understanding": "The Hebrew ruach means both “wind” and “spirit” — these are the four spirits of heaven, angelic task forces. Notice their posture before their mission: they “go out from standing before the Lord of all the earth.” Heaven's agents stand in the throne room before they ride into history — deployment always follows attendance.",
+      "understanding": "The Hebrew ruach means both “wind” and “spirit” — these are the four spirits of heaven, angelic task forces. Notice their posture before their mission: they “go out from standing before the Lord of all the earth.” Heaven's agents stand in the throne room before they ride into history — deployment always follows attendance. רוּחַ is from the Hebrew spirit family — spirit, wind, breath — the moving air, and God’s own Spirit.",
       "words": [
-        { "strongs": "H7307", "hebrew": "רוּחַ", "translit": "ruach", "english": "wind, spirit" }
+        {
+          "strongs": "H7307",
+          "hebrew": "רוּחַ",
+          "translit": "ruach",
+          "english": "wind, spirit"
+        }
       ]
     },
     {
@@ -67,7 +82,12 @@
       "text": "Yes, take silver and gold, and make crowns, and set them on the head of Joshua the son of Jehozadak, the high priest;",
       "understanding": "Here is the shock of the chapter. The Hebrew “crowns” (atarot) is plural — likely one ornate crown of multiple circlets, silver braided with gold — and it is set not on Zerubbabel, the Davidic governor, but on Joshua the high priest. In Israel's constitution a royal crown on a priest's head was unthinkable — kings came from Judah, priests from Levi, and the two lines were walled apart by law. God just commanded the scandal.",
       "words": [
-        { "strongs": "H5850", "hebrew": "עֲטָרָה", "translit": "atarah", "english": "crown" }
+        {
+          "strongs": "H5850",
+          "hebrew": "עֲטָרָה",
+          "translit": "atarah",
+          "english": "crown"
+        }
       ]
     },
     {
@@ -75,7 +95,12 @@
       "text": "and speak to him, saying, ‘Yahweh of Armies says, “Behold, the man whose name is the Branch: and he shall grow up out of his place; and he shall build Yahweh’s temple;",
       "understanding": "The crowned priest is not the fulfillment — he is the sign. “Behold, the man whose name is the Branch” points past Joshua to the Sprout from David's felled stump (3:8; Jeremiah 23:5; Isaiah 11:1). “He shall grow up out of his place” — from beneath, organically, unimpressively, like a shoot from the ground — and this lowly Branch will build the true temple of Yahweh.",
       "words": [
-        { "strongs": "H6780", "hebrew": "צֶמַח", "translit": "tsemach", "english": "Branch, sprout" }
+        {
+          "strongs": "H6780",
+          "hebrew": "צֶמַח",
+          "translit": "tsemach",
+          "english": "Branch, sprout"
+        }
       ]
     },
     {
@@ -83,9 +108,24 @@
       "text": "even he shall build Yahweh’s temple; and he shall bear the glory, and shall sit and rule on his throne; and he shall be a priest on his throne; and the counsel of peace shall be between them both.",
       "understanding": "The fullest single-verse portrait of the Messiah's offices in the Old Testament: he builds the temple, he bears the glory, he sits and rules on his throne — and he is a priest on that same throne. Two offices that God's own law kept fatally separated are fused in one Man, and “the counsel of peace shall be between them both”: kingship and priesthood, rule and mercy, at perfect peace in one person.",
       "words": [
-        { "strongs": "H3548", "hebrew": "כֹּהֵן", "translit": "kohen", "english": "priest" },
-        { "strongs": "H3678", "hebrew": "כִּסֵּא", "translit": "kisse", "english": "throne" },
-        { "strongs": "H7965", "hebrew": "שָׁלוֹם", "translit": "shalom", "english": "peace" }
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kohen",
+          "english": "priest"
+        },
+        {
+          "strongs": "H3678",
+          "hebrew": "כִּסֵּא",
+          "translit": "kisse",
+          "english": "throne"
+        },
+        {
+          "strongs": "H7965",
+          "hebrew": "שָׁלוֹם",
+          "translit": "shalom",
+          "english": "peace"
+        }
       ]
     },
     {
@@ -127,10 +167,22 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Eighth Vision: Four Chariots from the Bronze Mountains (vv. 1-8)", "body": "Heaven's war chariots deploy to the four compass points from the presence of the Lord of all the earth — and Babylon's road is specifically pacified: God's Spirit is given rest in the north country." },
-      { "label": "The Sign-Act Commanded: Exile Gold Becomes a Crown (vv. 9-11)", "body": "Zechariah must take silver and gold from three men just arrived from Babylon and crown — not the governor — but Joshua the high priest." },
-      { "label": "The Oracle: Behold, the Man Whose Name Is the Branch (vv. 12-13)", "body": "The crowned priest is a living prophecy of the Branch, who will build Yahweh's temple, bear the glory, and be a priest on his throne — the counsel of peace between both offices." },
-      { "label": "The Memorial and the Far-Off Builders (vv. 14-15)", "body": "The crown is stored in the temple as a waiting witness, and those who are far off will one day come and build — a doorway flung open toward the Gentiles." }
+      {
+        "label": "The Eighth Vision: Four Chariots from the Bronze Mountains (vv. 1-8)",
+        "body": "Heaven's war chariots deploy to the four compass points from the presence of the Lord of all the earth — and Babylon's road is specifically pacified: God's Spirit is given rest in the north country."
+      },
+      {
+        "label": "The Sign-Act Commanded: Exile Gold Becomes a Crown (vv. 9-11)",
+        "body": "Zechariah must take silver and gold from three men just arrived from Babylon and crown — not the governor — but Joshua the high priest."
+      },
+      {
+        "label": "The Oracle: Behold, the Man Whose Name Is the Branch (vv. 12-13)",
+        "body": "The crowned priest is a living prophecy of the Branch, who will build Yahweh's temple, bear the glory, and be a priest on his throne — the counsel of peace between both offices."
+      },
+      {
+        "label": "The Memorial and the Far-Off Builders (vv. 14-15)",
+        "body": "The crown is stored in the temple as a waiting witness, and those who are far off will one day come and build — a doorway flung open toward the Gentiles."
+      }
     ],
     "sections": [
       {
