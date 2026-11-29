@@ -4581,7 +4581,8 @@
       "english": [
         "deceived",
         "deceiver",
-        "deceit"
+        "deceit",
+        "conspired"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -4614,6 +4615,12 @@
           "sense": "To deceive by trifling, to cheat repeatedly.",
           "anchor": "Genesis 31:7",
           "en": "deceived"
+        },
+        {
+          "strongs": "H5230",
+          "sense": "To act treacherously, to plot, to defraud.",
+          "anchor": "Genesis 37:18",
+          "en": "conspired"
         }
       ]
     },
@@ -4959,6 +4966,12 @@
           "strongs": "H60",
           "sense": "Mourning, a time of grief.",
           "anchor": "Genesis 27:41",
+          "en": "mourning"
+        },
+        {
+          "strongs": "H57",
+          "sense": "Mourning, lamenting — in grief.",
+          "anchor": "Genesis 37:35",
           "en": "mourning"
         }
       ]
