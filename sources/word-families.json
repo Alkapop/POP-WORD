@@ -3378,7 +3378,8 @@
         "bless",
         "cursed",
         "curse",
-        "contempt"
+        "contempt",
+        "blessing"
       ],
       "intro": "בָרַךְ (barak) is to bless — to speak and give good, fruitfulness and life. Its opposite comes in two words. אָרַר (arar) is to curse, to bind under a curse; קָלַל (qalal) is to make light of, to treat with contempt. In Genesis 12:3 God uses both: He will curse (arar) the one who treats Abram lightly (qalal).",
       "members": [
@@ -3399,6 +3400,18 @@
           "sense": "To treat lightly, to treat with contempt — to make light of someone.",
           "anchor": "Genesis 12:3",
           "en": "contempt"
+        },
+        {
+          "strongs": "H7045",
+          "sense": "A curse, a word of contempt — the opposite of blessing.",
+          "anchor": "Genesis 27:12",
+          "en": "curse"
+        },
+        {
+          "strongs": "H1293",
+          "sense": "A blessing — the spoken gift of good, and the prosperity it brings.",
+          "anchor": "Genesis 27:12",
+          "en": "blessing"
         }
       ]
     },
@@ -3841,7 +3854,8 @@
         "afraid",
         "fear",
         "dread",
-        "terror"
+        "terror",
+        "trembled"
       ],
       "intro": "Hebrew has many words for fear. יָרֵא (yare) is the common verb: to be afraid — and also to revere, as in ‘the fear of the LORD’. מוֹרָא (mora) is fear, awe, the fear something inspires. חַת (chath) is dread, terror that shatters. פַּחַד (pachad) is sudden alarm, trembling — Jacob even calls God ‘the Fear of Isaac’ (31:42). אֵימָה (eymah) is terror, horror, like the darkness that fell on Abram (15:12).",
       "members": [
@@ -3886,6 +3900,12 @@
           "sense": "Fearing, reverent — one who fears God.",
           "anchor": "Genesis 22:12",
           "en": "fear"
+        },
+        {
+          "strongs": "H2729",
+          "sense": "To tremble, to shudder with fear.",
+          "anchor": "Genesis 27:33",
+          "en": "trembled"
         }
       ]
     },
@@ -4447,6 +4467,98 @@
       ]
     },
     {
+      "id": "deceive-hebrew",
+      "name": "Deceive, Trick & Mislead",
+      "lang": "Hebrew",
+      "english": [
+        "deceived",
+        "deceiver",
+        "deceit"
+      ],
+      "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
+      "members": [
+        {
+          "strongs": "H5377",
+          "sense": "To beguile, to deceive, to lead astray by false hope.",
+          "anchor": "Genesis 3:13",
+          "en": "deceived"
+        },
+        {
+          "strongs": "H8591",
+          "sense": "To mock, to deceive — to play the trickster.",
+          "anchor": "Genesis 27:12",
+          "en": "deceiver"
+        },
+        {
+          "strongs": "H4820",
+          "sense": "Deceit, fraud, treachery.",
+          "anchor": "Genesis 27:35",
+          "en": "deceit"
+        },
+        {
+          "strongs": "H7411",
+          "sense": "To deceive, to betray, to cheat.",
+          "anchor": "Genesis 29:25",
+          "en": "deceived"
+        },
+        {
+          "strongs": "H2048",
+          "sense": "To deceive by trifling, to cheat repeatedly.",
+          "anchor": "Genesis 31:7",
+          "en": "deceived"
+        }
+      ]
+    },
+    {
+      "id": "hate-hebrew",
+      "name": "Hate & Hold a Grudge",
+      "lang": "Hebrew",
+      "english": [
+        "hate",
+        "hated",
+        "hate us"
+      ],
+      "intro": "שָׂנֵא (sane) is to hate — the common word for active dislike and rejection: Joseph’s brothers ‘hated him’ (37:4). It can also mean ‘to love less’, to set aside in favour of another. שָׂטַם (satam) is to hold a grudge, to nurse a lasting hostility — related to שָׂטַן (satan), to oppose: ‘Esau hated Jacob’ (27:41), and the brothers fear ‘Joseph will hate us’ (50:15). sane is the feeling; satam is the grudge kept.",
+      "members": [
+        {
+          "strongs": "H8130",
+          "sense": "To hate; to reject, to love less.",
+          "anchor": "Genesis 37:4",
+          "en": "hated"
+        },
+        {
+          "strongs": "H7852",
+          "sense": "To hold a grudge, to bear lasting hostility against someone.",
+          "anchor": "Genesis 27:41",
+          "en": "hated"
+        }
+      ]
+    },
+    {
+      "id": "wine-hebrew",
+      "name": "Wine & New Wine",
+      "lang": "Hebrew",
+      "english": [
+        "wine",
+        "new wine"
+      ],
+      "intro": "יַיִן (yayin) is wine, fermented — the drink of feasts and offerings, and of drunkenness: Noah ‘drank of the wine’ (9:21); Melchizedek brought bread and wine (14:18). תִּירוֹשׁ (tirosh) is new wine, fresh grape juice just pressed — a sign of the harvest blessing: ‘plenty of grain and new wine’ (27:28). yayin is in the cup; tirosh is in the vat.",
+      "members": [
+        {
+          "strongs": "H3196",
+          "sense": "Wine, fermented; by extension, drunkenness.",
+          "anchor": "Genesis 27:25",
+          "en": "wine"
+        },
+        {
+          "strongs": "H8492",
+          "sense": "New wine, fresh grape juice — the harvest’s blessing.",
+          "anchor": "Genesis 27:28",
+          "en": "new wine"
+        }
+      ]
+    },
+    {
       "id": "oath-hebrew",
       "name": "Swear & Oath",
       "lang": "Hebrew",
@@ -4563,7 +4675,8 @@
         "mourn",
         "mourned",
         "weep",
-        "wept"
+        "wept",
+        "mourning"
       ],
       "intro": "סָפַד (saphad) is to mourn aloud, to lament — the public rites of grief, beating the breast: Abraham came ‘to mourn for Sarah’ (23:2). בָּכָה (bakah) is to weep, the tears themselves: ‘and to weep for her’ (23:2). אָבַל (abal) is to mourn as a state, a period of grief lived through: Jacob ‘mourned for his son many days’ (37:34). Genesis gives grief all three — the cry, the tears and the long sorrow.",
       "members": [
@@ -4584,6 +4697,12 @@
           "sense": "To mourn, to be in mourning — grief lived over a period of time.",
           "anchor": "Genesis 37:34",
           "en": "mourned"
+        },
+        {
+          "strongs": "H60",
+          "sense": "Mourning, a time of grief.",
+          "anchor": "Genesis 27:41",
+          "en": "mourning"
         }
       ]
     }
