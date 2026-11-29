@@ -3895,6 +3895,31 @@
           "en": "peoples"
         }
       ]
+    },
+    {
+      "id": "language-hebrew",
+      "name": "Language, Tongue & Lip",
+      "lang": "Hebrew",
+      "english": [
+        "language",
+        "languages",
+        "speech"
+      ],
+      "intro": "English ‘language’ hides two Hebrew pictures. לָשׁוֹן (lashon) is the tongue, and so a language — the word in the Table of Nations, where each people has its own tongue (10:5, 20, 31). שָׂפָה (saphah) is the lip, and so speech or language — the word at Babel, where ‘the whole earth was of one language’ until God confused their lip (11:1–9). Zephaniah promises that God will give the peoples ‘a pure language’ (saphah) to call on His name.",
+      "members": [
+        {
+          "strongs": "H3956",
+          "sense": "Tongue, language — the speech of a people.",
+          "anchor": "Genesis 10:5",
+          "en": "language"
+        },
+        {
+          "strongs": "H8193",
+          "sense": "Lip, and so speech, language; also an edge or shore.",
+          "anchor": "Genesis 11:1",
+          "en": "language"
+        }
+      ]
     }
   ]
 }

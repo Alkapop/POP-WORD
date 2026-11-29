@@ -1,0 +1,1751 @@
+{
+  "type": "chapterStudy",
+  "book": "Genesis",
+  "chapter": 11,
+  "chapterTitle": "The Tower of Babel and the Line to Abram",
+  "themeTitle": "“Let’s Make a Name for Ourselves”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "The whole earth was of one language and of one speech.",
+      "understanding": "וַיְהִי כָל־הָאָרֶץ שָׂפָה אֶחָת וּדְבָרִים אֲחָדִים, “The whole earth was of one language and of one speech.” — אֶרֶץ, from the Hebrew earth family: here ‘the whole earth’ means all people; שָׂפָה (saphah), from the Hebrew language family: lip, language, as distinct from לָשׁוֹן (lashon, 10:5), tongue; אֶחָד, one; דָּבָר (davar), word, speech. This story explains how the many languages of chapter 10 came about.",
+      "words": [
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H8193",
+          "hebrew": "שָׂפָה",
+          "translit": "sâphâh",
+          "english": "language"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "speech"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "As they traveled from the east, they found a plain in the land of Shinar, and they lived there.",
+      "understanding": "וַיְהִי בְּנָסְעָם מִקֶּדֶם, “As they traveled from the east, they found a plain in the land of Shinar, and they lived there.” — נָסַע, to journey; קֶדֶם, east (or ‘eastward’) — the direction of exile from Eden (3:24) and of Cain (4:16); מָצָא, found; בִּקְעָה, plain, valley; אֶרֶץ, from the Hebrew earth family: land; שִׁנְעָר, Shinar, Babylonia; יָשַׁב, settled. God told humanity to fill the earth (9:1); they settle in one place instead.",
+      "words": [
+        {
+          "strongs": "H5265",
+          "hebrew": "נָסַע",
+          "translit": "nâçaʻ",
+          "english": "traveled"
+        },
+        {
+          "strongs": "H6924",
+          "hebrew": "קֶדֶם",
+          "translit": "qedem",
+          "english": "east"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "found"
+        },
+        {
+          "strongs": "H1237",
+          "hebrew": "בִּקְעָה",
+          "translit": "biqʻâh",
+          "english": "plain"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H8152",
+          "hebrew": "שִׁנְעָר",
+          "translit": "Shinʻâr",
+          "english": "Shinar"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "lived"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "They said to one another, “Come, let’s make bricks, and burn them thoroughly.” They had brick for stone, and they used tar for mortar.",
+      "understanding": "וַיֹּאמְרוּ אִישׁ אֶל־רֵעֵהוּ הָבָה נִלְבְּנָה לְבֵנִים, “They said to one another, “Come, let’s make bricks, and burn them thoroughly.”” — אִישׁ, from the Hebrew man family; לְבֵנָה, brick — the Hebrew has a play on sounds: ‘let us brick bricks’; שָׂרַף, burn. וַתְּהִי לָהֶם הַלְּבֵנָה לְאָבֶן וְהַחֵמָר הָיָה לָהֶם לַחֹמֶר, “They had brick for stone, and they used tar for mortar.” — אֶבֶן, stone; חֵמָר, tar, bitumen; חֹמֶר, mortar — another sound-play. Mesopotamia had no stone, so they invented new technology: fired brick. The skill is good; the purpose is not.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "one"
+        },
+        {
+          "strongs": "H3843",
+          "hebrew": "לְבֵנָה",
+          "translit": "lᵉbênâh",
+          "english": "bricks"
+        },
+        {
+          "strongs": "H8313",
+          "hebrew": "שָׂרַף",
+          "translit": "sâraph",
+          "english": "burn"
+        },
+        {
+          "strongs": "H68",
+          "hebrew": "אֶבֶן",
+          "translit": "ʼeben",
+          "english": "stone"
+        },
+        {
+          "strongs": "H2564",
+          "hebrew": "חֵמָר",
+          "translit": "chêmâr",
+          "english": "tar"
+        },
+        {
+          "strongs": "H2563",
+          "hebrew": "חֹמֶר",
+          "translit": "chômer",
+          "english": "mortar"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "They said, “Come, let’s build ourselves a city, and a tower whose top reaches to the sky, and let’s make a name for ourselves, lest we be scattered abroad on the surface of the whole earth.”",
+      "understanding": "הָבָה נִבְנֶה־לָּנוּ עִיר וּמִגְדָּל וְרֹאשׁוֹ בַשָּׁמַיִם, “They said, “Come, let’s build ourselves a city, and a tower whose top reaches to the sky” — בָּנָה, build; עִיר, city; מִגְדָּל, tower — probably a ziggurat, a stepped temple-mountain meant to link earth and heaven; רֹאשׁ, top; שָׁמַיִם, sky, heavens. וְנַעֲשֶׂה־לָּנוּ שֵׁם, “and let’s make a name for ourselves” — עָשָׂה, from the Hebrew create family: make — the Creator's verb, now used by people to create their own glory; שֵׁם (shem), name. פֶּן־נָפוּץ עַל־פְּנֵי כָל־הָאָרֶץ, “lest we be scattered abroad on the surface of the whole earth.”” — פּוּץ, to scatter; אֶרֶץ, from the Hebrew earth family. Pride and fear together: they want a great name, and they want security apart from God.",
+      "words": [
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "build"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H4026",
+          "hebrew": "מִגְדָּל",
+          "translit": "migdâl",
+          "english": "tower"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "top"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H6327",
+          "hebrew": "פּוּץ",
+          "translit": "pûwts",
+          "english": "scattered abroad"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "surface"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "Yahweh came down to see the city and the tower, which the children of men built.",
+      "understanding": "וַיֵּרֶד יְהוָה לִרְאֹת אֶת־הָעִיר וְאֶת־הַמִּגְדָּל, “Yahweh came down to see the city and the tower” — יָרַד, came down; יְהוָה, from the god-names family; רָאָה, to see; עִיר, city; מִגְדָּל, tower. Gentle irony: the tower meant to reach heaven is so small that God must ‘come down’ to see it. אֲשֶׁר בָּנוּ בְּנֵי הָאָדָם, “which the children of men built.” — בָּנָה, built; בֵּן, children; אָדָם, from the Hebrew man family: humanity, the earthlings — not gods.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "came down"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H4026",
+          "hebrew": "מִגְדָּל",
+          "translit": "migdâl",
+          "english": "tower"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "men"
+        },
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "built"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Yahweh said, “Behold, they are one people, and they have all one language, and this is what they begin to do. Now nothing will be withheld from them, which they intend to do.",
+      "understanding": "וַיֹּאמֶר יְהוָה הֵן עַם אֶחָד וְשָׂפָה אַחַת לְכֻלָּם, “Yahweh said, “Behold, they are one people, and they have all one language” — יְהוָה, from the god-names family; עַם (am), from the Hebrew nation family: a people bound together, as distinct from גּוֹי (goy, 10:5), a nation with its own land; שָׂפָה, from the Hebrew language family. וְזֶה הַחִלָּם לַעֲשׂוֹת, “and this is what they begin to do.” — חָלַל, begin; עָשָׂה, from the Hebrew create family. וְעַתָּה לֹא־יִבָּצֵר מֵהֶם כֹּל אֲשֶׁר יָזְמוּ לַעֲשׂוֹת, “Now nothing will be withheld from them, which they intend to do.” — בָּצַר, to be withheld, impossible; זָמַם, to plan, to scheme. United humanity, organised against God, would have no limit to its pride. The scattering is both judgement and mercy.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H8193",
+          "hebrew": "שָׂפָה",
+          "translit": "sâphâh",
+          "english": "language"
+        },
+        {
+          "strongs": "H2490",
+          "hebrew": "חָלַל",
+          "translit": "châlal",
+          "english": "begin"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H1219",
+          "hebrew": "בָּצַר",
+          "translit": "bâtsar",
+          "english": "withheld"
+        },
+        {
+          "strongs": "H2161",
+          "hebrew": "זָמַם",
+          "translit": "zâmam",
+          "english": "intend"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Come, let’s go down, and there confuse their language, that they may not understand one another’s speech.”",
+      "understanding": "הָבָה נֵרְדָה וְנָבְלָה שָׁם שְׂפָתָם, “Come, let’s go down, and there confuse their language” — ‘Come, let us’: God answers their ‘Come, let us build’ (v. 4) with His own ‘Come, let us’ — echoing the ‘let us’ of 1:26; יָרַד, go down; בָּלַל (balal), to confuse, to mix up; שָׂפָה, from the Hebrew language family. אֲשֶׁר לֹא יִשְׁמְעוּ אִישׁ שְׂפַת רֵעֵהוּ, “that they may not understand one another’s speech.”” — שָׁמַע, to hear, to understand; אִישׁ, from the Hebrew man family; שָׂפָה again. The unity that served pride is broken.",
+      "words": [
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "go down"
+        },
+        {
+          "strongs": "H1101",
+          "hebrew": "בָּלַל",
+          "translit": "bâlal",
+          "english": "confuse"
+        },
+        {
+          "strongs": "H8193",
+          "hebrew": "שָׂפָה",
+          "translit": "sâphâh",
+          "english": "language"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "understand"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "one another’s"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "So Yahweh scattered them abroad from there on the surface of all the earth. They stopped building the city.",
+      "understanding": "וַיָּפֶץ יְהוָה אֹתָם מִשָּׁם עַל־פְּנֵי כָל־הָאָרֶץ, “So Yahweh scattered them abroad from there on the surface of all the earth.” — פּוּץ, scattered — exactly what they feared (v. 4); יְהוָה, from the god-names family; אֶרֶץ, from the Hebrew earth family. וַיַּחְדְּלוּ לִבְנֹת הָעִיר, “They stopped building the city.” — חָדַל, to stop; בָּנָה, build; עִיר, city. God's purpose — that humanity fill the earth — is accomplished in spite of their resistance.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6327",
+          "hebrew": "פּוּץ",
+          "translit": "pûwts",
+          "english": "scattered"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "surface"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H2308",
+          "hebrew": "חָדַל",
+          "translit": "châdal",
+          "english": "stopped"
+        },
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "building"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Therefore its name was called Babel, because there Yahweh confused the language of all the earth. From there, Yahweh scattered them abroad on the surface of all the earth.",
+      "understanding": "עַל־כֵּן קָרָא שְׁמָהּ בָּבֶל, “Therefore its name was called Babel” — קָרָא, called; שֵׁם, name: they wanted to make a name; they got the name ‘Confusion’; בָּבֶל (Babel) — in Babylonian, bab-ili, ‘gate of the gods’; Genesis plays on it with בָּלַל, to confuse: not the gate of God but the place of babble. כִּי־שָׁם בָּלַל יְהוָה שְׂפַת כָּל־הָאָרֶץ, “because there Yahweh confused the language of all the earth.” — בָּלַל; יְהוָה, from the god-names family; שָׂפָה, from the Hebrew language family; אֶרֶץ, from the Hebrew earth family. וּמִשָּׁם הֱפִיצָם יְהוָה, “From there, Yahweh scattered them abroad on the surface of all the earth.” — פּוּץ, scattered.",
+      "words": [
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "called"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H894",
+          "hebrew": "בָּבֶל",
+          "translit": "Bâbel",
+          "english": "Babel"
+        },
+        {
+          "strongs": "H1101",
+          "hebrew": "בָּלַל",
+          "translit": "bâlal",
+          "english": "confused"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H8193",
+          "hebrew": "שָׂפָה",
+          "translit": "sâphâh",
+          "english": "language"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H6327",
+          "hebrew": "פּוּץ",
+          "translit": "pûwts",
+          "english": "scattered"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "surface"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "This is the history of the generations of Shem: Shem was one hundred years old when he became the father of Arpachshad two years after the flood.",
+      "understanding": "אֵלֶּה תּוֹלְדֹת שֵׁם, “This is the history of the generations of Shem” — תּוֹלְדוֹת: the fifth toledot heading, turning from the scattered nations to the line that leads to Abram. Shem's name means ‘name’: the builders sought a שֵׁם; God will give a great name through the line of Shem (12:2). שֵׁם בֶּן־מְאַת שָׁנָה, “Shem was one hundred years old when he became the father of Arpachshad two years after the flood.” — שָׁנָה, from the Hebrew time family; יָלַד, became the father; מַבּוּל, flood.",
+      "words": [
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H8035",
+          "hebrew": "שֵׁם",
+          "translit": "Shêm",
+          "english": "Shem"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H775",
+          "hebrew": "אַרְפַּכְשַׁד",
+          "translit": "ʼArpakshad",
+          "english": "Arpachshad"
+        },
+        {
+          "strongs": "H3999",
+          "hebrew": "מַבּוּל",
+          "translit": "mabbûwl",
+          "english": "flood"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "Shem lived five hundred years after he became the father of Arpachshad, and became the father of more sons and daughters.",
+      "understanding": "וַיְחִי־שֵׁם, “Shem lived five hundred years after he became the father of Arpachshad, and became the father of more sons and daughters.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family; בֵּן and בַּת, sons and daughters. Unlike chapter 5, this genealogy has no ‘and he died’ refrain; it hurries towards Abram.",
+      "words": [
+        {
+          "strongs": "H8035",
+          "hebrew": "שֵׁם",
+          "translit": "Shêm",
+          "english": "Shem"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Arpachshad lived thirty-five years and became the father of Shelah.",
+      "understanding": "וְאַרְפַּכְשַׁד חַי, “Arpachshad lived thirty-five years and became the father of Shelah.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family. Notice how much younger fathers become, and how lifespans shrink after the flood: from Shem's 600 years to Terah's 205.",
+      "words": [
+        {
+          "strongs": "H775",
+          "hebrew": "אַרְפַּכְשַׁד",
+          "translit": "ʼArpakshad",
+          "english": "Arpachshad"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H7974",
+          "hebrew": "שֶׁלַח",
+          "translit": "Shelach",
+          "english": "Shelah"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "Arpachshad lived four hundred three years after he became the father of Shelah, and became the father of more sons and daughters.",
+      "understanding": "וַיְחִי אַרְפַּכְשַׁד, “Arpachshad lived four hundred three years after he became the father of Shelah, and became the father of more sons and daughters.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family.",
+      "words": [
+        {
+          "strongs": "H775",
+          "hebrew": "אַרְפַּכְשַׁד",
+          "translit": "ʼArpakshad",
+          "english": "Arpachshad"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "father"
+        },
+        {
+          "strongs": "H7974",
+          "hebrew": "שֶׁלַח",
+          "translit": "Shelach",
+          "english": "Shelah"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "Shelah lived thirty years, and became the father of Eber.",
+      "understanding": "וְשֶׁלַח חַי, “Shelah lived thirty years, and became the father of Eber.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family; עֵבֶר, Eber, ancestor of the ‘Hebrews’.",
+      "words": [
+        {
+          "strongs": "H7974",
+          "hebrew": "שֶׁלַח",
+          "translit": "Shelach",
+          "english": "Shelah"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H5677",
+          "hebrew": "עֵבֵר",
+          "translit": "ʻÊbêr",
+          "english": "Eber"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "Shelah lived four hundred three years after he became the father of Eber, and became the father of more sons and daughters.",
+      "understanding": "וַיְחִי־שֶׁלַח, “Shelah lived four hundred three years after he became the father of Eber, and became the father of more sons and daughters.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family.",
+      "words": [
+        {
+          "strongs": "H7974",
+          "hebrew": "שֶׁלַח",
+          "translit": "Shelach",
+          "english": "Shelah"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "father"
+        },
+        {
+          "strongs": "H5677",
+          "hebrew": "עֵבֵר",
+          "translit": "ʻÊbêr",
+          "english": "Eber"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "Eber lived thirty-four years, and became the father of Peleg.",
+      "understanding": "וַיְחִי־עֵבֶר, “Eber lived thirty-four years, and became the father of Peleg.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family; פֶּלֶג, Peleg, ‘division’ — in whose days the earth was divided (10:25), probably at Babel.",
+      "words": [
+        {
+          "strongs": "H5677",
+          "hebrew": "עֵבֵר",
+          "translit": "ʻÊbêr",
+          "english": "Eber"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H6389",
+          "hebrew": "פֶּלֶג",
+          "translit": "Peleg",
+          "english": "Peleg"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "Eber lived four hundred thirty years after he became the father of Peleg, and became the father of more sons and daughters.",
+      "understanding": "וַיְחִי־עֵבֶר, “Eber lived four hundred thirty years after he became the father of Peleg, and became the father of more sons and daughters.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family.",
+      "words": [
+        {
+          "strongs": "H5677",
+          "hebrew": "עֵבֵר",
+          "translit": "ʻÊbêr",
+          "english": "Eber"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "father"
+        },
+        {
+          "strongs": "H6389",
+          "hebrew": "פֶּלֶג",
+          "translit": "Peleg",
+          "english": "Peleg"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "Peleg lived thirty years, and became the father of Reu.",
+      "understanding": "וַיְחִי־פֶלֶג, “Peleg lived thirty years, and became the father of Reu.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family; רְעוּ, Reu, perhaps ‘friend’.",
+      "words": [
+        {
+          "strongs": "H6389",
+          "hebrew": "פֶּלֶג",
+          "translit": "Peleg",
+          "english": "Peleg"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H7466",
+          "hebrew": "רְעוּ",
+          "translit": "Rᵉʻûw",
+          "english": "Reu"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "Peleg lived two hundred nine years after he became the father of Reu, and became the father of more sons and daughters.",
+      "understanding": "וַיְחִי־פֶלֶג, “Peleg lived two hundred nine years after he became the father of Reu, and became the father of more sons and daughters.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family.",
+      "words": [
+        {
+          "strongs": "H6389",
+          "hebrew": "פֶּלֶג",
+          "translit": "Peleg",
+          "english": "Peleg"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "father"
+        },
+        {
+          "strongs": "H7466",
+          "hebrew": "רְעוּ",
+          "translit": "Rᵉʻûw",
+          "english": "Reu"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Reu lived thirty-two years, and became the father of Serug.",
+      "understanding": "וַיְחִי רְעוּ, “Reu lived thirty-two years, and became the father of Serug.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family; שְׂרוּג, Serug — a name also known as a town near Haran.",
+      "words": [
+        {
+          "strongs": "H7466",
+          "hebrew": "רְעוּ",
+          "translit": "Rᵉʻûw",
+          "english": "Reu"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H8286",
+          "hebrew": "שְׂרוּג",
+          "translit": "Sᵉrûwg",
+          "english": "Serug"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "Reu lived two hundred seven years after he became the father of Serug, and became the father of more sons and daughters.",
+      "understanding": "וַיְחִי רְעוּ, “Reu lived two hundred seven years after he became the father of Serug, and became the father of more sons and daughters.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family.",
+      "words": [
+        {
+          "strongs": "H7466",
+          "hebrew": "רְעוּ",
+          "translit": "Rᵉʻûw",
+          "english": "Reu"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "father"
+        },
+        {
+          "strongs": "H8286",
+          "hebrew": "שְׂרוּג",
+          "translit": "Sᵉrûwg",
+          "english": "Serug"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Serug lived thirty years, and became the father of Nahor.",
+      "understanding": "וַיְחִי שְׂרוּג, “Serug lived thirty years, and became the father of Nahor.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family; נָחוֹר, Nahor — Abram's grandfather; Abram's brother will bear the same name.",
+      "words": [
+        {
+          "strongs": "H8286",
+          "hebrew": "שְׂרוּג",
+          "translit": "Sᵉrûwg",
+          "english": "Serug"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H5152",
+          "hebrew": "נָחוֹר",
+          "translit": "Nâchôwr",
+          "english": "Nahor"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "Serug lived two hundred years after he became the father of Nahor, and became the father of more sons and daughters.",
+      "understanding": "וַיְחִי שְׂרוּג, “Serug lived two hundred years after he became the father of Nahor, and became the father of more sons and daughters.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family.",
+      "words": [
+        {
+          "strongs": "H8286",
+          "hebrew": "שְׂרוּג",
+          "translit": "Sᵉrûwg",
+          "english": "Serug"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "father"
+        },
+        {
+          "strongs": "H5152",
+          "hebrew": "נָחוֹר",
+          "translit": "Nâchôwr",
+          "english": "Nahor"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "Nahor lived twenty-nine years, and became the father of Terah.",
+      "understanding": "וַיְחִי נָחוֹר, “Nahor lived twenty-nine years, and became the father of Terah.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family; תֶּרַח, Terah. Joshua later reminds Israel that ‘Terah, the father of Abraham… served other gods’ beyond the River: Abram's family were idol-worshippers when God called him.",
+      "words": [
+        {
+          "strongs": "H5152",
+          "hebrew": "נָחוֹר",
+          "translit": "Nâchôwr",
+          "english": "Nahor"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H8646",
+          "hebrew": "תֶּרַח",
+          "translit": "Terach",
+          "english": "Terah"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "Nahor lived one hundred nineteen years after he became the father of Terah, and became the father of more sons and daughters.",
+      "understanding": "וַיְחִי נָחוֹר, “Nahor lived one hundred nineteen years after he became the father of Terah, and became the father of more sons and daughters.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family.",
+      "words": [
+        {
+          "strongs": "H5152",
+          "hebrew": "נָחוֹר",
+          "translit": "Nâchôwr",
+          "english": "Nahor"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "father"
+        },
+        {
+          "strongs": "H8646",
+          "hebrew": "תֶּרַח",
+          "translit": "Terach",
+          "english": "Terah"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "Terah lived seventy years, and became the father of Abram, Nahor, and Haran.",
+      "understanding": "וַיְחִי־תֶרַח שִׁבְעִים שָׁנָה, “Terah lived seventy years, and became the father of Abram, Nahor, and Haran.” — חָיָה, from the Hebrew life family; שָׁנָה, from the Hebrew time family; אַבְרָם (Abram), ‘exalted father’; נָחוֹר, Nahor; הָרָן, Haran. The ten generations from Shem to Abram match the ten from Adam to Noah: Abram is a new beginning, like Noah.",
+      "words": [
+        {
+          "strongs": "H8646",
+          "hebrew": "תֶּרַח",
+          "translit": "Terach",
+          "english": "Terah"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "lived"
+        },
+        {
+          "strongs": "H7657",
+          "hebrew": "שִׁבְעִים",
+          "translit": "shibʻîym",
+          "english": "seventy"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H87",
+          "hebrew": "אַבְרָם",
+          "translit": "ʼAbrâm",
+          "english": "Abram"
+        },
+        {
+          "strongs": "H5152",
+          "hebrew": "נָחוֹר",
+          "translit": "Nâchôwr",
+          "english": "Nahor"
+        },
+        {
+          "strongs": "H2039",
+          "hebrew": "הָרָן",
+          "translit": "Hârân",
+          "english": "Haran"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "Now this is the history of the generations of Terah. Terah became the father of Abram, Nahor, and Haran. Haran became the father of Lot.",
+      "understanding": "וְאֵלֶּה תּוֹלְדֹת תֶּרַח, “Now this is the history of the generations of Terah.” — the sixth toledot heading: the story of Abraham is ‘the generations of Terah’. Terah became the father of Abram, Nahor, and Haran. וְהָרָן הוֹלִיד אֶת־לוֹט, “Haran became the father of Lot.” — לוֹט, Lot, who will travel with Abram.",
+      "words": [
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H8646",
+          "hebrew": "תֶּרַח",
+          "translit": "Terach",
+          "english": "Terah"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "became the father"
+        },
+        {
+          "strongs": "H87",
+          "hebrew": "אַבְרָם",
+          "translit": "ʼAbrâm",
+          "english": "Abram"
+        },
+        {
+          "strongs": "H5152",
+          "hebrew": "נָחוֹר",
+          "translit": "Nâchôwr",
+          "english": "Nahor"
+        },
+        {
+          "strongs": "H2039",
+          "hebrew": "הָרָן",
+          "translit": "Hârân",
+          "english": "Haran"
+        },
+        {
+          "strongs": "H3876",
+          "hebrew": "לוֹט",
+          "translit": "Lôwṭ",
+          "english": "Lot"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "Haran died before his father Terah in the land of his birth, in Ur of the Chaldees.",
+      "understanding": "וַיָּמָת הָרָן עַל־פְּנֵי תֶּרַח אָבִיו, “Haran died before his father Terah in the land of his birth, in Ur of the Chaldees.” — מוּת, died; אָב, father; פָּנִים, before — in his father's lifetime: the first time a son dies before his father in Genesis; אֶרֶץ, from the Hebrew earth family: land; מוֹלֶדֶת, birth, kindred; אוּר כַּשְׂדִּים, Ur of the Chaldeans — a great city of southern Mesopotamia, with a famous ziggurat to the moon god.",
+      "words": [
+        {
+          "strongs": "H2039",
+          "hebrew": "הָרָן",
+          "translit": "Hârân",
+          "english": "Haran"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "died"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H8646",
+          "hebrew": "תֶּרַח",
+          "translit": "Terach",
+          "english": "Terah"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4138",
+          "hebrew": "מוֹלֶדֶת",
+          "translit": "môwledeth",
+          "english": "birth"
+        },
+        {
+          "strongs": "H218",
+          "hebrew": "אוּר",
+          "translit": "ʼÛwr",
+          "english": "Ur"
+        },
+        {
+          "strongs": "H3778",
+          "hebrew": "כַּשְׂדִּי",
+          "translit": "Kasdîy",
+          "english": "Chaldees"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "Abram and Nahor married wives. The name of Abram’s wife was Sarai, and the name of Nahor’s wife was Milcah, the daughter of Haran who was also the father of Iscah.",
+      "understanding": "וַיִּקַּח אַבְרָם וְנָחוֹר לָהֶם נָשִׁים, “Abram and Nahor married wives.” — לָקַח, took; אִשָּׁה, from the Hebrew man family: wives. שֵׁם אֵשֶׁת־אַבְרָם שָׂרָי, “The name of Abram’s wife was Sarai” — שָׂרַי, Sarai, ‘princess’; מִלְכָּה, Milcah, ‘queen’, Nahor's wife and Haran's daughter, grandmother of Rebekah (22:20–23); בַּת, daughter; אָב, father; יִסְכָּה, Iscah.",
+      "words": [
+        {
+          "strongs": "H87",
+          "hebrew": "אַבְרָם",
+          "translit": "ʼAbrâm",
+          "english": "Abram"
+        },
+        {
+          "strongs": "H5152",
+          "hebrew": "נָחוֹר",
+          "translit": "Nâchôwr",
+          "english": "Nahor"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "married"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "wives"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H8297",
+          "hebrew": "שָׂרַי",
+          "translit": "Sâray",
+          "english": "Sarai"
+        },
+        {
+          "strongs": "H4435",
+          "hebrew": "מִלְכָּה",
+          "translit": "Milkâh",
+          "english": "Milcah"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughter"
+        },
+        {
+          "strongs": "H2039",
+          "hebrew": "הָרָן",
+          "translit": "Hârân",
+          "english": "Haran"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H3252",
+          "hebrew": "יִסְכָּה",
+          "translit": "Yiçkâh",
+          "english": "Iscah"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "Sarai was barren. She had no child.",
+      "understanding": "וַתְּהִי שָׂרַי עֲקָרָה אֵין לָהּ וָלָד, “Sarai was barren. She had no child.” — עָקָר (aqar), barren; וָלָד, child; אַיִן, there is not. The verse says it twice for emphasis. The line of promise has run from Adam through Seth, Noah and Shem — and now reaches a dead end in a barren woman. Into this impossibility God will speak His promise of a great nation (12:2). Hebrews: “By faith, even Sarah herself received power to conceive” (Hebrews 11:11).",
+      "words": [
+        {
+          "strongs": "H8297",
+          "hebrew": "שָׂרַי",
+          "translit": "Sâray",
+          "english": "Sarai"
+        },
+        {
+          "strongs": "H6135",
+          "hebrew": "עָקָר",
+          "translit": "ʻâqâr",
+          "english": "barren"
+        },
+        {
+          "strongs": "H369",
+          "hebrew": "אַיִן",
+          "translit": "ʼayin",
+          "english": "no"
+        },
+        {
+          "strongs": "H2056",
+          "hebrew": "וָלָד",
+          "translit": "vâlâd",
+          "english": "child"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "Terah took Abram his son, Lot the son of Haran, his son’s son, and Sarai his daughter-in-law, his son Abram’s wife. They went from Ur of the Chaldees, to go into the land of Canaan. They came to Haran and lived there.",
+      "understanding": "וַיִּקַּח תֶּרַח אֶת־אַבְרָם בְּנוֹ, “Terah took Abram his son, Lot the son of Haran, his son’s son, and Sarai his daughter-in-law, his son Abram’s wife.” — לָקַח, took; בֵּן, son; כַּלָּה, daughter-in-law; אִשָּׁה, from the Hebrew man family: wife. וַיֵּצְאוּ אִתָּם מֵאוּר כַּשְׂדִּים לָלֶכֶת אַרְצָה כְּנַעַן, “They went from Ur of the Chaldees, to go into the land of Canaan.” — יָצָא, went out; הָלַךְ, to go; אֶרֶץ, from the Hebrew earth family: land; כְּנַעַן, Canaan. וַיָּבֹאוּ עַד־חָרָן וַיֵּשְׁבוּ שָׁם, “They came to Haran and lived there.” — בּוֹא, came; חָרָן, Haran (the city, a different word from the man's name); יָשַׁב, settled. Stephen says God appeared to Abram in Mesopotamia before he lived in Haran (Acts 7:2): the journey began with God's call. The family sets out for Canaan but stops halfway.",
+      "words": [
+        {
+          "strongs": "H8646",
+          "hebrew": "תֶּרַח",
+          "translit": "Terach",
+          "english": "Terah"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        },
+        {
+          "strongs": "H87",
+          "hebrew": "אַבְרָם",
+          "translit": "ʼAbrâm",
+          "english": "Abram"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H3876",
+          "hebrew": "לוֹט",
+          "translit": "Lôwṭ",
+          "english": "Lot"
+        },
+        {
+          "strongs": "H2039",
+          "hebrew": "הָרָן",
+          "translit": "Hârân",
+          "english": "Haran"
+        },
+        {
+          "strongs": "H8297",
+          "hebrew": "שָׂרַי",
+          "translit": "Sâray",
+          "english": "Sarai"
+        },
+        {
+          "strongs": "H3618",
+          "hebrew": "כַּלָּה",
+          "translit": "kallâh",
+          "english": "daughter-in-law"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "wife"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "went"
+        },
+        {
+          "strongs": "H218",
+          "hebrew": "אוּר",
+          "translit": "ʼÛwr",
+          "english": "Ur"
+        },
+        {
+          "strongs": "H3778",
+          "hebrew": "כַּשְׂדִּי",
+          "translit": "Kasdîy",
+          "english": "Chaldees"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "go"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H3667",
+          "hebrew": "כְּנַעַן",
+          "translit": "Kᵉnaʻan",
+          "english": "Canaan"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H2771",
+          "hebrew": "חָרָן",
+          "translit": "Chârân",
+          "english": "Haran"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "lived"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "The days of Terah were two hundred five years. Terah died in Haran.",
+      "understanding": "וַיִּהְיוּ יְמֵי־תֶרַח, “The days of Terah were two hundred five years. Terah died in Haran.” — יוֹם and שָׁנָה, from the Hebrew time family; מוּת, died; חָרָן, Haran. Terah dies on the way, short of Canaan. The next chapter begins with God's word to Abram: ‘Leave…’",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H8646",
+          "hebrew": "תֶּרַח",
+          "translit": "Terach",
+          "english": "Terah"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "died"
+        },
+        {
+          "strongs": "H2771",
+          "hebrew": "חָרָן",
+          "translit": "Chârân",
+          "english": "Haran"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Tower That God Came Down to See",
+      "verseRef": "v. 4-5",
+      "image": "Picture a vast brick ziggurat rising out of the flat plain of Babylon, its builders shouting with pride as it climbs towards the sky. Then picture God, so high above it that He has to ‘come down’ just to see it.",
+      "meaning": "“Yahweh came down to see the city and the tower, which the children of men built” (v. 5). Human pride always overestimates itself. The greatest towers of human achievement look tiny to God."
+    },
+    {
+      "title": "Babble",
+      "verseRef": "v. 7-9",
+      "image": "Picture a busy building site where suddenly no one can understand anyone else. Orders turn into noise; workers put down their tools; groups who can understand each other drift away in different directions, leaving the half-built tower in silence.",
+      "meaning": "“there Yahweh confused the language of all the earth” (v. 9). They wanted a name; they got the name ‘Babel’ — confusion. At Pentecost, God reverses Babel: the Spirit gives languages so that every nation can hear the gospel."
+    },
+    {
+      "title": "A Barren Woman",
+      "verseRef": "v. 30",
+      "image": "Picture a long family tree drawn on a scroll, generation after generation, from Shem down through the centuries — and at the very bottom, a woman's name with no line beneath it.",
+      "meaning": "“Sarai was barren. She had no child” (v. 30). The line of promise seems to end in a dead end. That is exactly where God begins. He loves to work where human hope runs out."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "One Language, One Plan (v. 1-4)",
+        "body": "The whole earth has one language. People settle in Shinar, invent fired brick, and decide to build a city and a tower reaching to heaven, to make a name for themselves and avoid being scattered."
+      },
+      {
+        "label": "God Comes Down (v. 5-9)",
+        "body": "The LORD comes down to see the tower, confuses their language so they cannot understand one another, and scatters them over the earth. The city is called Babel."
+      },
+      {
+        "label": "From Shem to Terah (v. 10-26)",
+        "body": "The generations of Shem: ten generations from Shem to Terah, with lifespans falling, ending with Terah fathering Abram, Nahor and Haran."
+      },
+      {
+        "label": "Terah's Family (v. 27-32)",
+        "body": "The generations of Terah: Haran dies in Ur; Abram marries Sarai, who is barren. Terah takes Abram, Sarai and Lot from Ur towards Canaan, but they settle in Haran, where Terah dies."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The City of Human Pride",
+        "paragraphs": [
+          "After the flood God had commanded humanity to “fill the earth” (9:1). Instead, the people settle on the plain of Shinar and say, “Come, let’s build ourselves a city, and a tower whose top reaches to the sky, and let’s make a name for ourselves, lest we be scattered abroad on the surface of the whole earth” (v. 4). The tower was probably a ziggurat, a stepped temple meant to be a stairway between earth and heaven.",
+          "Their motives are pride and fear. They want a ‘name’, a reputation, built by their own effort — the same desire as the ‘men of renown’ before the flood (6:4). And they want security in one place, resisting God's plan to spread them across the earth. Their new technology, fired brick and bitumen (v. 3), is impressive, but it serves a godless purpose.",
+          "The story is told with irony. They build a tower to reach heaven, but “Yahweh came down to see the city and the tower” (v. 5) — it is so small He must come down to look at it. They say ‘Come, let us build’; God says ‘Come, let us go down’ (v. 7). They want to make a name; the place is named Babel, ‘confusion’ (v. 9). They fear being scattered; they are scattered."
+        ]
+      },
+      {
+        "heading": "Judgement and Mercy at Babel",
+        "paragraphs": [
+          "God's verdict is sobering: “Behold, they are one people, and they have all one language, and this is what they begin to do. Now nothing will be withheld from them, which they intend to do” (v. 6). United humanity, organised in pride against God, would have no limit to its rebellion. The confusion of languages restrains evil, as the flood had, but without destroying life.",
+          "The scattering also fulfils God's purpose: humanity spreads out and fills the earth, forming the nations of chapter 10. And Babel becomes Babylon — the city that will later destroy Jerusalem and that Revelation uses as the symbol of every proud, godless world-system. Its end is announced: ‘Fallen, fallen is Babylon the great.’"
+        ]
+      },
+      {
+        "heading": "From Babel to Abram",
+        "paragraphs": [
+          "Right after the failure of Babel, Genesis turns to a genealogy: “This is the history of the generations of Shem” (v. 10). The name Shem means ‘name’. The builders tried to make a name for themselves; God will give a great name through the line of Shem: “I will make of you a great nation. I will bless you and make your name great” (12:2). God's answer to Babel is not another tower, but a man called by grace.",
+          "Ten generations lead from Shem to Terah, mirroring the ten from Adam to Noah. Lifespans fall steadily, and the pace quickens towards one family. Then the camera stops on Terah's household in Ur of the Chaldees — a city whose people worshipped the moon. Joshua later reminds Israel that Terah's family “served other gods” beyond the Euphrates. Abram was not chosen because he was already godly; God's call came to an idol-worshipping family by grace alone."
+        ]
+      },
+      {
+        "heading": "Sarai Was Barren",
+        "paragraphs": [
+          "The chapter ends with two hard facts. First, “Sarai was barren. She had no child” (v. 30). The whole line of promise, carried from Adam through Seth, Noah and Shem, now rests on a couple who cannot have children. Humanly speaking, the story has reached a dead end.",
+          "Second, Terah sets out for Canaan but stops at Haran, and dies there (vv. 31–32). Stephen tells us that God had already appeared to Abram in Mesopotamia (Acts 7:2–4). The journey towards the promised land has begun, but it is unfinished. The stage is set for the greatest turning point in Genesis: God's call and promise to Abram."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Babel Reversed",
+      "paragraphs": [
+        "At Pentecost the confusion of Babel is reversed. The disciples “were all filled with the Holy Spirit, and began to speak with other languages, as the Spirit gave them the ability to speak” (Acts 2:4). The crowd “were bewildered, because everyone heard them speaking in his own language” (Acts 2:6). God does not restore one language; He makes every language a vessel for the gospel.",
+        "The builders tried to make a name for themselves; God gave Jesus “the name which is above every name” (Philippians 2:9). And Abraham, unlike the builders of Babel, “looked for the city which has the foundations, whose builder and maker is God” (Hebrews 11:10)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "Language / Lip",
+      "hebrew": "שָׂפָה",
+      "translit": "sâphâh",
+      "strongs": "H8193 (language לָשׁוֹן, lâshôwn, H3956)",
+      "verses": "v. 1, 6, 7, 9",
+      "insight": "Strong's: “the lip (as a natural boundary); by implication, language; by analogy, a margin (of a vessel, water, cloth, etc.).” שָׂפָה (saphah), from the Hebrew language family, is literally ‘lip’. At Babel the whole earth had one ‘lip’, and God confused it. Its sibling לָשׁוֹן (lashon), tongue, describes the languages of the nations in chapter 10. Zephaniah promises a reversal: God will give the peoples ‘a pure lip’ to call on His name."
+    },
+    {
+      "english": "Confuse",
+      "hebrew": "בָּלַל",
+      "translit": "bâlal",
+      "strongs": "H1101 (Babel בָּבֶל, Bâbel, H894)",
+      "verses": "v. 7, 9",
+      "insight": "Strong's: “to overflow (specifically with oil.); by implication, to mix; to fodder.” בָּלַל (balal) means to mix or mingle — in Leviticus, flour mixed with oil. Genesis plays on the sound of Babel (בָּבֶל): the Babylonians called their city ‘the gate of god’, but Genesis says it is the place where God ‘mixed up’ the language. Human glory is turned into babble."
+    },
+    {
+      "english": "Tower",
+      "hebrew": "מִגְדָּל",
+      "translit": "migdâl",
+      "strongs": "H4026 (city עִיר, ʻîyr, H5892)",
+      "verses": "v. 4, 5",
+      "insight": "Strong's: “a tower (from its size or height); by analogy, a rostrum; figuratively, a (pyramidal) bed of flowers.” מִגְדָּל (migdal) comes from גָּדַל, to be great. The builders wanted greatness. Proverbs offers a better refuge: ‘The name of the LORD is a strong tower; the righteous run to it and are safe.’"
+    },
+    {
+      "english": "Name",
+      "hebrew": "שֵׁם",
+      "translit": "shêm",
+      "strongs": "H8034 (Shem שֵׁם, Shêm, H8035)",
+      "verses": "v. 4, 9",
+      "insight": "Strong's: “an appellation, as amark or memorial of individuality; by implication honor, authority, character.” שֵׁם (shem) is a name — and reputation, honour, character. The builders want to ‘make a name for ourselves’. The genealogy that follows is the line of Shem (שֵׁם), whose very name is ‘Name’. God will make Abram's name great (12:2), and every knee will bow at the name of Jesus."
+    },
+    {
+      "english": "Barren",
+      "hebrew": "עָקָר",
+      "translit": "ʻâqâr",
+      "strongs": "H6135 (child וָלָד, vâlâd, H2056)",
+      "verses": "v. 30",
+      "insight": "Strong's: “sterile (as if extirpated in the generative organs).” עָקָר (aqar) describes Sarai, and later Rebekah and Rachel: all three mothers of Israel begin barren. God chooses to build His people through impossible births, so that the promise is clearly His work. The pattern runs on to Hannah, Elizabeth — and to the virgin birth of Jesus."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "Between the tower of pride and the barren tent, the Holy Spirit speaks about humility, unity and hope.",
+    "items": [
+      {
+        "title": "Let God Make Your Name",
+        "body": "“let’s make a name for ourselves” (v. 4). The Spirit exposes every tower you are building for your own glory. Lay it down, and let God give you the name He chooses."
+      },
+      {
+        "title": "Unity That Honours God",
+        "body": "Babel's unity served pride; Pentecost's unity serves Christ. The Spirit wants to unite you with believers of every language — not around your projects, but around His name."
+      },
+      {
+        "title": "God Begins at the Dead End",
+        "body": "“Sarai was barren” (v. 30). Whatever looks hopeless in your life, the Spirit reminds you that God loves to begin where human possibility ends."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Tower Check",
+        "body": "What are you building to make a name for yourself — a career, an image, a ministry (v. 4)?"
+      },
+      {
+        "title": "The Security Check",
+        "body": "Where are you seeking safety in your own structures instead of trusting God's direction (v. 4)?"
+      },
+      {
+        "title": "The Barren Check",
+        "body": "What ‘barren’ situation in your life needs God's promise rather than your effort (v. 30)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Lay Down a Tower",
+        "body": "Identify one way you seek recognition or control. This week, deliberately serve someone in secret, with no credit."
+      },
+      {
+        "title": "Pray in Another Language's Name",
+        "body": "Learn how believers in another language say ‘Jesus is Lord’, and pray for that language group by name."
+      }
+    ]
+  },
+  "prayerReflection": "“Lord, forgive me for every tower I have built to make a name for myself, and every wall I have raised to feel safe without You. Thank You that You came down — not only to judge at Babel, but in Jesus to save. Thank You for Pentecost, where Your Spirit turned confusion into praise in every language. Let Your name be great in my life, not mine. And where my life feels barren, speak Your promise, as You did to Abram and Sarai. Amen.”",
+  "storyConnections": [
+    {
+      "title": "Pentecost Reverses Babel",
+      "ref": "Acts 2:1-12",
+      "relatedVerses": "v. 1, 7-9",
+      "summary": "The Spirit falls on the disciples with tongues as of fire, and they speak in other languages. Visitors from every nation hear the mighty works of God in their own languages. At Babel God confused language to scatter proud humanity; at Pentecost He gives language to gather a humble people around Christ."
+    },
+    {
+      "title": "Babylon the Great Falls",
+      "ref": "Revelation 18:1-10",
+      "relatedVerses": "v. 4-9",
+      "summary": "An angel cries out, ‘Fallen, fallen is Babylon the great!’ The proud city that glorified herself, saying ‘I sit as a queen’, is judged in a single hour. The tower of Babel was the first step of a rebellion that Revelation brings to its end."
+    },
+    {
+      "title": "The Call of Abram",
+      "ref": "Acts 7:2-4",
+      "relatedVerses": "v. 31",
+      "summary": "Stephen tells the council that the God of glory appeared to Abraham while he was in Mesopotamia, before he lived in Haran, and said, ‘Leave your land and your relatives, and come into the land that I will show you.’ Abraham left the land of the Chaldeans and lived in Haran, and after his father died God brought him into the land. The journey of faith began with God's call."
+    }
+  ]
+}
