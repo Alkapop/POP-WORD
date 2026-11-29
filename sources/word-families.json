@@ -2967,7 +2967,8 @@
         "sin",
         "iniquity",
         "transgression",
-        "transgressions"
+        "transgressions",
+        "sinners"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -2988,6 +2989,12 @@
           "sense": "Transgression — rebellion, deliberate revolt against God's authority.",
           "anchor": "Psalm 32:5",
           "en": "transgressions"
+        },
+        {
+          "strongs": "H2400",
+          "sense": "Sinner — one who misses the mark, an offender.",
+          "anchor": "Genesis 13:13",
+          "en": "sinners"
         }
       ]
     },
@@ -3956,6 +3963,30 @@
           "sense": "Sojourning, pilgrimage — a life lived as a guest.",
           "anchor": "Genesis 47:9",
           "en": "pilgrimage"
+        }
+      ]
+    },
+    {
+      "id": "strife-hebrew",
+      "name": "Strife, Quarrel & Contention",
+      "lang": "Hebrew",
+      "english": [
+        "strife",
+        "quarrel"
+      ],
+      "intro": "רִיב (riv) is a quarrel, a dispute — even a lawsuit; the herdsmen of Abram and Lot had riv over pasture (13:7). מְרִיבָה (merivah), from the same root, is strife, contention — the word that names Meribah, the place where Israel quarrelled with God over water (Exodus 17:7). Abram’s answer to strife is to yield: ‘let there be no strife between you and me’.",
+      "members": [
+        {
+          "strongs": "H7379",
+          "sense": "A quarrel, a dispute, a contention — also a legal case.",
+          "anchor": "Genesis 13:7",
+          "en": "strife"
+        },
+        {
+          "strongs": "H4808",
+          "sense": "Strife, contention, quarrelling.",
+          "anchor": "Genesis 13:8",
+          "en": "strife"
         }
       ]
     }
