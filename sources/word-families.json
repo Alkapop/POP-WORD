@@ -3833,6 +3833,68 @@
           "en": "servant"
         }
       ]
+    },
+    {
+      "id": "divide-hebrew",
+      "name": "Divide, Separate & Spread",
+      "lang": "Hebrew",
+      "english": [
+        "divided",
+        "divide",
+        "separated"
+      ],
+      "intro": "English ‘divide’ hides three Hebrew words in Genesis. בָּדַל (badal) is to separate, to set apart — God divides light from darkness and the waters from the waters, bringing order (1:4–7). פָּרַד (parad) is to spread apart, to branch off — the nations ‘divided’ and spread over the earth (10:5, 32), and two peoples ‘separated’ from Rebekah’s womb (25:23). פָּלַג (palag) is to split — in Peleg’s days ‘the earth was divided’ (10:25), perhaps by the scattering at Babel.",
+      "members": [
+        {
+          "strongs": "H914",
+          "sense": "To separate, to set apart — dividing to bring order.",
+          "anchor": "Genesis 1:4",
+          "en": "divided"
+        },
+        {
+          "strongs": "H6504",
+          "sense": "To spread apart, to branch off, to separate.",
+          "anchor": "Genesis 10:5",
+          "en": "divided"
+        },
+        {
+          "strongs": "H6385",
+          "sense": "To split, to divide.",
+          "anchor": "Genesis 10:25",
+          "en": "divided"
+        }
+      ]
+    },
+    {
+      "id": "nation-hebrew",
+      "name": "Nation, People & Peoples",
+      "lang": "Hebrew",
+      "english": [
+        "nations",
+        "people",
+        "peoples"
+      ],
+      "intro": "גּוֹי (goy) is a nation — a people with its own land and government; in the plural, ‘the nations’, it comes to mean the Gentiles. עַם (am) is a people bound by kinship and belonging — later ‘my people’ Israel. לְאֹם (leom) is a people or population, often in poetry. Rebekah hears of two goyim and two leummim in her womb (25:23).",
+      "members": [
+        {
+          "strongs": "H1471",
+          "sense": "Nation — a people with its own land; ‘the nations’, the Gentiles.",
+          "anchor": "Genesis 10:5",
+          "en": "nations"
+        },
+        {
+          "strongs": "H5971",
+          "sense": "People — those bound by kinship and belonging; ‘my people’.",
+          "anchor": "Genesis 11:6",
+          "en": "people"
+        },
+        {
+          "strongs": "H3816",
+          "sense": "A people, a population (often poetic).",
+          "anchor": "Genesis 25:23",
+          "en": "peoples"
+        }
+      ]
     }
   ]
 }
