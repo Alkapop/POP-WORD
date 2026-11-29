@@ -3320,6 +3320,142 @@
           "en": "contempt"
         }
       ]
+    },
+    {
+      "id": "rest-hebrew",
+      "name": "Rest & Sabbath",
+      "lang": "Hebrew",
+      "english": [
+        "rested",
+        "rest"
+      ],
+      "intro": "Hebrew has two main words for rest. שָׁבַת (shabat) is to stop, to cease from work — the root of ‘Sabbath’: God ‘rested’ on the seventh day because His work was complete, not because He was tired. נוּחַ (nuach) is to settle down, to come to rest and stay — the ark ‘rested’ on Ararat, and the name Noah comes from the same root.",
+      "members": [
+        {
+          "strongs": "H7673",
+          "sense": "To cease, to stop working — the Sabbath rest of completed work.",
+          "anchor": "Genesis 2:2",
+          "en": "rested"
+        },
+        {
+          "strongs": "H5117",
+          "sense": "To settle, to come to rest and stay there.",
+          "anchor": "Genesis 8:4",
+          "en": "rested"
+        }
+      ]
+    },
+    {
+      "id": "holy-hebrew",
+      "name": "Holy & Set Apart",
+      "lang": "Hebrew",
+      "english": [
+        "holy",
+        "sanctify"
+      ],
+      "intro": "קָדַשׁ (qadash) is to make holy, to set apart for God; קֹדֶשׁ (qodesh) is holiness, a holy thing or place. The first thing in the Bible God makes holy is not a place or a person but a day: the seventh day (Genesis 2:3). At the burning bush the ground itself is holy because God is there (Exodus 3:5).",
+      "members": [
+        {
+          "strongs": "H6942",
+          "sense": "To make holy, to set apart for God.",
+          "anchor": "Genesis 2:3",
+          "en": "holy"
+        },
+        {
+          "strongs": "H6944",
+          "sense": "Holiness; a holy place or thing.",
+          "anchor": "Exodus 3:5",
+          "en": "holy"
+        }
+      ]
+    },
+    {
+      "id": "work-hebrew",
+      "name": "Work, Labour & Service",
+      "lang": "Hebrew",
+      "english": [
+        "work",
+        "cultivate",
+        "service",
+        "serve"
+      ],
+      "intro": "מְלָאכָה (melakah) is work, a task or craft — the word for God’s work of creation and for the work forbidden on the Sabbath. עָבַד (avad) is to work and to serve: to till the ground, and to serve God in worship — Adam was put in the garden to ‘cultivate’ (avad) and ‘keep’ it, the same pair of verbs later used for the priests’ service in the tabernacle. עֲבֹדָה (avodah) is work or service, from hard slavery in Egypt to the service of God.",
+      "members": [
+        {
+          "strongs": "H4399",
+          "sense": "Work, a task or craft — what is done and completed.",
+          "anchor": "Genesis 2:2",
+          "en": "work"
+        },
+        {
+          "strongs": "H5647",
+          "sense": "To work, to serve — to till the ground, and to serve God.",
+          "anchor": "Genesis 2:15",
+          "en": "cultivate"
+        },
+        {
+          "strongs": "H5656",
+          "sense": "Work, service — labour, slavery, or the service of God.",
+          "anchor": "Exodus 1:14",
+          "en": "service"
+        }
+      ]
+    },
+    {
+      "id": "know-hebrew",
+      "name": "Know & Knowledge",
+      "lang": "Hebrew",
+      "english": [
+        "knowledge",
+        "knew",
+        "know"
+      ],
+      "intro": "יָדַע (yada) is to know — not only facts, but by experience and relationship; it is used of the closest knowing between husband and wife (‘The man knew Eve his wife’, 4:1) and of God knowing His people. דַּעַת (daat) is knowledge, from the same root: the tree of ‘the knowledge of good and evil’ offered a knowing that only God should define.",
+      "members": [
+        {
+          "strongs": "H3045",
+          "sense": "To know — by experience and relationship, not only by information.",
+          "anchor": "Genesis 4:1",
+          "en": "knew"
+        },
+        {
+          "strongs": "H1847",
+          "sense": "Knowledge — what is known, understanding.",
+          "anchor": "Genesis 2:9",
+          "en": "knowledge"
+        }
+      ]
+    },
+    {
+      "id": "man-hebrew",
+      "name": "Man, Woman & Humanity",
+      "lang": "Hebrew",
+      "english": [
+        "man",
+        "Man",
+        "woman"
+      ],
+      "intro": "English ‘man’ hides two Hebrew words. אָדָם (adam) is a human being, humanity — and the first man’s name — linked to אֲדָמָה, the ground he came from. אִישׁ (ish) is a man as an individual, a husband. אִשָּׁה (ishshah), woman, sounds like ish: ‘She will be called ‘woman,’ because she was taken out of Man’ (Genesis 2:23).",
+      "members": [
+        {
+          "strongs": "H120",
+          "sense": "Man, humanity, a human being — and Adam’s name; from the ground (adamah).",
+          "anchor": "Genesis 2:7",
+          "en": "man"
+        },
+        {
+          "strongs": "H376",
+          "sense": "Man as an individual, a male, a husband.",
+          "anchor": "Genesis 2:23",
+          "en": "Man"
+        },
+        {
+          "strongs": "H802",
+          "sense": "Woman, wife — from ish, ‘taken out of Man’.",
+          "anchor": "Genesis 2:23",
+          "en": "woman"
+        }
+      ]
     }
   ]
 }
