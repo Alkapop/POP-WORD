@@ -2920,7 +2920,8 @@
         "Almighty",
         "Most High",
         "Yahweh Will Provide",
-        "El Elohe Israel"
+        "El Elohe Israel",
+        "El Beth El"
       ],
       "intro": "The Old Testament uses several names and titles for God, and English Bibles often hide them behind ‘LORD’, ‘Lord’ and ‘God’. The WEB writes the personal name as ‘Yahweh’.",
       "members": [
@@ -2983,6 +2984,12 @@
           "sense": "El-Elohe-Israel, ‘God, the God of Israel’ — the name of Jacob’s altar at Shechem.",
           "anchor": "Genesis 33:20",
           "en": "El Elohe Israel"
+        },
+        {
+          "strongs": "H416",
+          "sense": "El-Bethel, ‘the God of Bethel’ — Jacob’s name for the altar at Bethel.",
+          "anchor": "Genesis 35:7",
+          "en": "El Beth El"
         }
       ]
     },
@@ -3713,7 +3720,8 @@
         "offering",
         "burnt offering",
         "sacrifice",
-        "offered"
+        "offered",
+        "drink offering"
       ],
       "intro": "מִנְחָה (minchah) is a gift, a tribute — Cain and Abel’s ‘offering’, and later the grain offering. עֹלָה (olah) is the burnt offering, ‘that which goes up’, wholly given to God in smoke — Noah’s offering after the flood and the offering Abraham was told to make of Isaac. זֶבַח (zevach) is a sacrifice, an animal slaughtered and often shared in a meal before God.",
       "members": [
@@ -3740,6 +3748,12 @@
           "sense": "To sacrifice, to slaughter an offering.",
           "anchor": "Genesis 31:54",
           "en": "offered"
+        },
+        {
+          "strongs": "H5262",
+          "sense": "A drink offering, a libation poured out.",
+          "anchor": "Genesis 35:14",
+          "en": "drink offering"
         }
       ]
     },
@@ -3961,6 +3975,12 @@
           "sense": "To tremble, to shudder with fear.",
           "anchor": "Genesis 27:33",
           "en": "trembled"
+        },
+        {
+          "strongs": "H2847",
+          "sense": "Terror, dread — a fear that paralyses.",
+          "anchor": "Genesis 35:5",
+          "en": "terror"
         }
       ]
     },
@@ -4265,7 +4285,8 @@
         "affliction",
         "poor",
         "dealt harshly",
-        "submit"
+        "submit",
+        "distress"
       ],
       "intro": "עָנָה (anah) is to press down, to afflict, to humble — Egypt will ‘afflict’ Israel (15:13); Sarai ‘dealt harshly’ with Hagar (16:6); and in its reflexive form it means to humble oneself, to ‘submit’ (16:9). עֳנִי (oni) is affliction, misery — the LORD ‘heard your affliction’ (16:11) and ‘saw the affliction of my people’ in Egypt (Exodus 3:7). עָנִי (ani) is the poor, the afflicted one, whom God’s law protects (Exodus 22:25). The God of the Bible hears the afflicted.",
       "members": [
@@ -4286,6 +4307,12 @@
           "sense": "Poor, afflicted, humble — the one who is pressed down.",
           "anchor": "Exodus 22:25",
           "en": "poor"
+        },
+        {
+          "strongs": "H6869",
+          "sense": "Distress, trouble — tightness, a narrow place.",
+          "anchor": "Genesis 35:3",
+          "en": "distress"
         }
       ]
     },
@@ -4743,7 +4770,8 @@
       "english": [
         "clean",
         "unclean",
-        "defiled"
+        "defiled",
+        "purify"
       ],
       "intro": "טָהוֹר (tahor) is clean, pure — fit to come near God: Noah took seven pairs of ‘every clean animal’ (7:2). טָמֵא (tame) is the opposite: as an adjective, unclean, unfit for God’s presence (Haggai 2:13); as a verb, to defile, to make unclean — the word used three times of what Shechem did to Dinah (34:5, 13, 27). Clean and unclean are not about hygiene but about fitness to belong to the holy God.",
       "members": [
@@ -4764,6 +4792,12 @@
           "sense": "Unclean, defiled — unfit for God’s presence.",
           "anchor": "Haggai 2:13",
           "en": "unclean"
+        },
+        {
+          "strongs": "H2891",
+          "sense": "To be clean; to purify, to make oneself clean.",
+          "anchor": "Genesis 35:2",
+          "en": "purify"
         }
       ]
     },
