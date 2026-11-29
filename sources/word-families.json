@@ -4070,6 +4070,39 @@
           "en": "justice"
         }
       ]
+    },
+    {
+      "id": "afflict-hebrew",
+      "name": "Afflict, Affliction & the Poor",
+      "lang": "Hebrew",
+      "english": [
+        "afflict",
+        "affliction",
+        "poor",
+        "dealt harshly",
+        "submit"
+      ],
+      "intro": "עָנָה (anah) is to press down, to afflict, to humble — Egypt will ‘afflict’ Israel (15:13); Sarai ‘dealt harshly’ with Hagar (16:6); and in its reflexive form it means to humble oneself, to ‘submit’ (16:9). עֳנִי (oni) is affliction, misery — the LORD ‘heard your affliction’ (16:11) and ‘saw the affliction of my people’ in Egypt (Exodus 3:7). עָנִי (ani) is the poor, the afflicted one, whom God’s law protects (Exodus 22:25). The God of the Bible hears the afflicted.",
+      "members": [
+        {
+          "strongs": "H6031",
+          "sense": "To press down, to afflict, to humble; (reflexive) to humble oneself, submit.",
+          "anchor": "Genesis 15:13",
+          "en": "afflict"
+        },
+        {
+          "strongs": "H6040",
+          "sense": "Affliction, misery, being pressed down.",
+          "anchor": "Genesis 16:11",
+          "en": "affliction"
+        },
+        {
+          "strongs": "H6041",
+          "sense": "Poor, afflicted, humble — the one who is pressed down.",
+          "anchor": "Exodus 22:25",
+          "en": "poor"
+        }
+      ]
     }
   ]
 }
