@@ -4004,7 +4004,8 @@
       "english": [
         "servant",
         "servants",
-        "household"
+        "household",
+        "ministered"
       ],
       "intro": "English ‘servant’ hides three words in Genesis. עֶבֶד (eved), from עָבַד, to work and serve, is a servant or slave — and also a title of honour: Abraham, Moses and David are called ‘the servant of the LORD’. שִׁפְחָה (shiphchah) is a female servant of the household, like Hagar (16:1). אָמָה (amah) is a maidservant or slave woman, often one who could become a wife (21:10).",
       "members": [
@@ -4031,6 +4032,12 @@
           "sense": "Service; a household of servants.",
           "anchor": "Genesis 26:14",
           "en": "household"
+        },
+        {
+          "strongs": "H8334",
+          "sense": "To minister, to serve as an attendant — personal service, later of priests before God.",
+          "anchor": "Genesis 39:4",
+          "en": "ministered"
         }
       ]
     },
