@@ -4240,7 +4240,8 @@
       "english": [
         "pray",
         "prayed",
-        "entreated"
+        "entreated",
+        "entreat"
       ],
       "intro": "פָּלַל (palal) is to pray, to intercede — at root, to bring a case before a judge for someone: Abraham, as a prophet, ‘will pray for you’ (20:7, 17). עָתַר (atar) is to entreat, to plead earnestly — Isaac ‘entreated’ Yahweh for barren Rebekah, and God ‘was entreated’ (25:21). Both show prayer as pleading with a God who listens.",
       "members": [
@@ -4255,6 +4256,12 @@
           "sense": "To entreat, to plead earnestly in prayer.",
           "anchor": "Genesis 25:21",
           "en": "entreated"
+        },
+        {
+          "strongs": "H6293",
+          "sense": "To meet; to intercede, to press a request on someone’s behalf.",
+          "anchor": "Genesis 23:8",
+          "en": "entreat"
         }
       ]
     },
@@ -4390,6 +4397,38 @@
           "sense": "A ewe lamb.",
           "anchor": "Genesis 21:28",
           "en": "ewe lambs"
+        }
+      ]
+    },
+    {
+      "id": "mourn-hebrew",
+      "name": "Mourn, Lament & Weep",
+      "lang": "Hebrew",
+      "english": [
+        "mourn",
+        "mourned",
+        "weep",
+        "wept"
+      ],
+      "intro": "סָפַד (saphad) is to mourn aloud, to lament — the public rites of grief, beating the breast: Abraham came ‘to mourn for Sarah’ (23:2). בָּכָה (bakah) is to weep, the tears themselves: ‘and to weep for her’ (23:2). אָבַל (abal) is to mourn as a state, a period of grief lived through: Jacob ‘mourned for his son many days’ (37:34). Genesis gives grief all three — the cry, the tears and the long sorrow.",
+      "members": [
+        {
+          "strongs": "H5594",
+          "sense": "To mourn, to lament aloud — the public expression of grief.",
+          "anchor": "Genesis 23:2",
+          "en": "mourn"
+        },
+        {
+          "strongs": "H1058",
+          "sense": "To weep, to shed tears; to bewail.",
+          "anchor": "Genesis 23:2",
+          "en": "weep"
+        },
+        {
+          "strongs": "H56",
+          "sense": "To mourn, to be in mourning — grief lived over a period of time.",
+          "anchor": "Genesis 37:34",
+          "en": "mourned"
         }
       ]
     }
