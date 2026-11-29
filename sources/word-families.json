@@ -4544,7 +4544,8 @@
         "boy",
         "young man",
         "young men",
-        "little ones"
+        "little ones",
+        "youth"
       ],
       "intro": "יֶלֶד (yeled) is ‘one born’ — a child, seen from the side of birth and family: ‘The child grew, and was weaned’ (21:8). נַעַר (naar) is a boy or youth, seen from the side of age and activity — a lad, often a young servant: God ‘heard the voice of the boy’ (21:17). Genesis 21 uses both of Ishmael: yeled when Hagar cannot bear to watch her child die (21:16), naar when God hears and answers.",
       "members": [
@@ -4565,6 +4566,12 @@
           "sense": "Little ones — the small children of a household.",
           "anchor": "Genesis 34:29",
           "en": "little ones"
+        },
+        {
+          "strongs": "H5271",
+          "sense": "Youth — the years of boyhood and early life.",
+          "anchor": "Genesis 46:34",
+          "en": "youth"
         }
       ]
     },
