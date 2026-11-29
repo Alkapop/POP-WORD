@@ -4142,6 +4142,44 @@
           "en": "full"
         }
       ]
+    },
+    {
+      "id": "cry-hebrew",
+      "name": "Cry, Outcry & Call for Help",
+      "lang": "Hebrew",
+      "english": [
+        "cries",
+        "cry",
+        "cried",
+        "reports"
+      ],
+      "intro": "Hebrew has two closely related pairs for crying out in distress. צָעַק (tsaaq) is to cry out, to shriek for help — Abel’s blood ‘cries’ from the ground (4:10); צְעָקָה (tseaqah) is the outcry, the cry of the oppressed reaching God (18:21; Exodus 3:9). זָעַק (zaaq) is to cry out, call for help — Israel ‘cried’ in Egypt (Exodus 2:23); זְעָקָה (zeaqah) is the outcry — ‘the cry of Sodom and Gomorrah is great’ (18:20). In every case God hears the cry and acts.",
+      "members": [
+        {
+          "strongs": "H6817",
+          "sense": "To cry out, to shriek for help.",
+          "anchor": "Genesis 4:10",
+          "en": "cries"
+        },
+        {
+          "strongs": "H6818",
+          "sense": "An outcry, a cry of distress.",
+          "anchor": "Genesis 18:21",
+          "en": "reports"
+        },
+        {
+          "strongs": "H2201",
+          "sense": "An outcry, a cry for help.",
+          "anchor": "Genesis 18:20",
+          "en": "cry"
+        },
+        {
+          "strongs": "H2199",
+          "sense": "To cry out, to call for help.",
+          "anchor": "Exodus 2:23",
+          "en": "cried"
+        }
+      ]
     }
   ]
 }
