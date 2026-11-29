@@ -2989,7 +2989,8 @@
         "transgression",
         "transgressions",
         "sinners",
-        "sinning"
+        "sinning",
+        "guilt"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -3028,6 +3029,12 @@
           "sense": "Sin, an offence; a sin offering.",
           "anchor": "Genesis 20:9",
           "en": "sin"
+        },
+        {
+          "strongs": "H817",
+          "sense": "Guilt, a fault; a guilt offering.",
+          "anchor": "Genesis 26:10",
+          "en": "guilt"
         }
       ]
     },
@@ -3265,6 +3272,12 @@
           "sense": "Ground, soil — the red earth that is tilled, from which אָדָם (man) was formed.",
           "anchor": "Genesis 2:7",
           "en": "ground"
+        },
+        {
+          "strongs": "H6083",
+          "sense": "Dust, dry earth — loose soil, the stuff of the grave.",
+          "anchor": "Genesis 26:15",
+          "en": "earth"
         }
       ]
     },
@@ -3882,7 +3895,8 @@
       "lang": "Hebrew",
       "english": [
         "servant",
-        "servants"
+        "servants",
+        "household"
       ],
       "intro": "English ‘servant’ hides three words in Genesis. עֶבֶד (eved), from עָבַד, to work and serve, is a servant or slave — and also a title of honour: Abraham, Moses and David are called ‘the servant of the LORD’. שִׁפְחָה (shiphchah) is a female servant of the household, like Hagar (16:1). אָמָה (amah) is a maidservant or slave woman, often one who could become a wife (21:10).",
       "members": [
@@ -3903,6 +3917,12 @@
           "sense": "A maidservant, a slave woman.",
           "anchor": "Genesis 21:10",
           "en": "servant"
+        },
+        {
+          "strongs": "H5657",
+          "sense": "Service; a household of servants.",
+          "anchor": "Genesis 26:14",
+          "en": "household"
         }
       ]
     },
@@ -4061,7 +4081,9 @@
       "lang": "Hebrew",
       "english": [
         "strife",
-        "quarrel"
+        "quarrel",
+        "argued",
+        "contended"
       ],
       "intro": "רִיב (riv) is a quarrel, a dispute — even a lawsuit; the herdsmen of Abram and Lot had riv over pasture (13:7). מְרִיבָה (merivah), from the same root, is strife, contention — the word that names Meribah, the place where Israel quarrelled with God over water (Exodus 17:7). Abram’s answer to strife is to yield: ‘let there be no strife between you and me’.",
       "members": [
@@ -4076,6 +4098,18 @@
           "sense": "Strife, contention, quarrelling.",
           "anchor": "Genesis 13:8",
           "en": "strife"
+        },
+        {
+          "strongs": "H7378",
+          "sense": "To strive, to quarrel, to contend — to bring a dispute.",
+          "anchor": "Genesis 26:20",
+          "en": "argued"
+        },
+        {
+          "strongs": "H6229",
+          "sense": "To quarrel, to press upon someone in dispute.",
+          "anchor": "Genesis 26:20",
+          "en": "contended"
         }
       ]
     },
@@ -4178,7 +4212,8 @@
         "full",
         "perfect",
         "complete",
-        "integrity"
+        "integrity",
+        "peace"
       ],
       "intro": "תָּמִים (tamim) is whole, complete, without blemish — used of sacrificial animals ‘without defect’, and of people who are wholehearted and blameless before God: Noah (6:9), and Abram, told ‘walk before me, and be blameless’ (17:1). It does not mean sinless, but undivided. תָּם (tam) is plain, simple, whole-hearted — Jacob was ‘a quiet man’ (25:27); Job was ‘blameless’. שָׁלֵם (shalem) is whole, complete, full, at peace — the root of shalom: the Amorites’ iniquity was ‘not yet full’ (15:16).",
       "members": [
@@ -4205,6 +4240,12 @@
           "sense": "Integrity, completeness, innocence — wholeness of heart.",
           "anchor": "Genesis 20:5",
           "en": "integrity"
+        },
+        {
+          "strongs": "H7965",
+          "sense": "Peace, wholeness, well-being — shalom: everything as it should be.",
+          "anchor": "Genesis 26:29",
+          "en": "peace"
         }
       ]
     },
@@ -4333,6 +4374,75 @@
           "sense": "A maiden, a young woman of marriageable age.",
           "anchor": "Genesis 24:43",
           "en": "maiden"
+        }
+      ]
+    },
+    {
+      "id": "law-hebrew",
+      "name": "Law, Commandment & Statute",
+      "lang": "Hebrew",
+      "english": [
+        "laws",
+        "commandments",
+        "statutes",
+        "requirements",
+        "statute"
+      ],
+      "intro": "Genesis 26:5 lists four words for God’s will that Abraham kept. תּוֹרָה (torah) is instruction, teaching — a father’s direction, later the Law of Moses: ‘my laws’. מִצְוָה (mitsvah) is a command, a specific order: ‘my commandments’. חֻקָּה (chuqqah) and חֹק (choq) are statutes, fixed decrees engraved and settled (Exodus 15:25). מִשְׁמֶרֶת (mishmeret) is a charge to be guarded, an obligation: ‘my requirements’. Together they describe a life shaped by God’s word — centuries before Sinai.",
+      "members": [
+        {
+          "strongs": "H8451",
+          "sense": "Instruction, teaching, law — torah; later the Law of Moses.",
+          "anchor": "Genesis 26:5",
+          "en": "laws"
+        },
+        {
+          "strongs": "H4687",
+          "sense": "A command, a commandment — a specific order to be obeyed.",
+          "anchor": "Genesis 26:5",
+          "en": "commandments"
+        },
+        {
+          "strongs": "H2708",
+          "sense": "A statute, a fixed decree or ordinance.",
+          "anchor": "Genesis 26:5",
+          "en": "statutes"
+        },
+        {
+          "strongs": "H2706",
+          "sense": "A statute, a decree; a fixed portion or limit.",
+          "anchor": "Exodus 15:25",
+          "en": "statute"
+        },
+        {
+          "strongs": "H4931",
+          "sense": "A charge, an obligation to be kept; a watch, a guard.",
+          "anchor": "Genesis 26:5",
+          "en": "requirements"
+        }
+      ]
+    },
+    {
+      "id": "jealous-hebrew",
+      "name": "Jealousy, Envy & Zeal",
+      "lang": "Hebrew",
+      "english": [
+        "envied",
+        "jealous"
+      ],
+      "intro": "קָנָא (qana) is to be zealous, burning with intense feeling for what one considers one’s own — for good (zeal) or for ill (envy): ‘The Philistines envied him’ (26:14). קַנָּא (qanna) describes God Himself as ‘a jealous God’ (Exodus 20:5) — not petty envy but the exclusive, protective love of a husband for his covenant people. One root covers human envy, holy zeal and divine jealousy; the context tells which.",
+      "members": [
+        {
+          "strongs": "H7065",
+          "sense": "To be zealous or jealous; in a bad sense, to envy.",
+          "anchor": "Genesis 26:14",
+          "en": "envied"
+        },
+        {
+          "strongs": "H7067",
+          "sense": "Jealous — used only of God’s exclusive covenant love.",
+          "anchor": "Exodus 20:5",
+          "en": "jealous"
         }
       ]
     },
