@@ -3005,7 +3005,8 @@
         "sinners",
         "sinning",
         "guilt",
-        "faults"
+        "faults",
+        "guilty"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -3056,6 +3057,12 @@
           "sense": "A sin, a fault — the offence and its guilt.",
           "anchor": "Genesis 41:9",
           "en": "faults"
+        },
+        {
+          "strongs": "H818",
+          "sense": "Guilty — bearing guilt that must be paid.",
+          "anchor": "Genesis 42:21",
+          "en": "guilty"
         }
       ]
     },
@@ -3324,7 +3331,8 @@
         "dominion",
         "subdue",
         "rule",
-        "reigned"
+        "reigned",
+        "governor"
       ],
       "intro": "Genesis 1 uses three words for ruling. מָשַׁל (mashal) is the general word: to rule, to govern, used of the sun and moon ruling day and night. רָדָה (radah) is to have dominion, to tread down — the word for humanity’s rule over the creatures. כָּבַשׁ (kabash) is to subdue, to bring under control. The commission to rule is given to the image of God, so it is rule that reflects His care, not tyranny.",
       "members": [
@@ -3351,6 +3359,12 @@
           "sense": "To reign as king, to become king.",
           "anchor": "Genesis 36:31",
           "en": "reigned"
+        },
+        {
+          "strongs": "H7989",
+          "sense": "A ruler, a governor — one who holds power.",
+          "anchor": "Genesis 42:6",
+          "en": "governor"
         }
       ]
     },
@@ -3672,7 +3686,8 @@
         "pain",
         "labor",
         "toil",
-        "grieved"
+        "grieved",
+        "sorrow"
       ],
       "intro": "After the fall two related words describe life’s hardness. עִצָּבוֹן (itsavon) is painful toil, sorrow — the same word is used for the woman’s ‘pain’ in childbirth (3:16) and the man’s ‘labor’ on the cursed ground (3:17): both kinds of fruitfulness now come with suffering. עֶצֶב (etsev) is pain, a pang, hard toil. Lamech names Noah hoping for relief from this ‘toil’ (5:29).",
       "members": [
@@ -3699,6 +3714,12 @@
           "sense": "Toil, wearisome labour; trouble.",
           "anchor": "Genesis 41:51",
           "en": "toil"
+        },
+        {
+          "strongs": "H3015",
+          "sense": "Sorrow, grief.",
+          "anchor": "Genesis 42:38",
+          "en": "sorrow"
         }
       ]
     },
