@@ -3090,7 +3090,8 @@
         "day",
         "feasts",
         "forever",
-        "years"
+        "years",
+        "generation"
       ],
       "intro": "Hebrew distinguishes the season for something, the day, the appointed time and the long age.",
       "members": [
@@ -3123,6 +3124,12 @@
           "sense": "Year — a full cycle of the seasons.",
           "anchor": "Genesis 1:14",
           "en": "years"
+        },
+        {
+          "strongs": "H1755",
+          "sense": "Generation — the people living at one time; an age.",
+          "anchor": "Genesis 6:9",
+          "en": "time"
         }
       ]
     },
@@ -3405,6 +3412,12 @@
           "sense": "Work, service — labour, slavery, or the service of God.",
           "anchor": "Exodus 1:14",
           "en": "service"
+        },
+        {
+          "strongs": "H4639",
+          "sense": "Work, deed — what someone does or makes; the product of labour.",
+          "anchor": "Genesis 5:29",
+          "en": "work"
         }
       ]
     },
@@ -3503,7 +3516,8 @@
       "english": [
         "pain",
         "labor",
-        "toil"
+        "toil",
+        "grieved"
       ],
       "intro": "After the fall two related words describe life’s hardness. עִצָּבוֹן (itsavon) is painful toil, sorrow — the same word is used for the woman’s ‘pain’ in childbirth (3:16) and the man’s ‘labor’ on the cursed ground (3:17): both kinds of fruitfulness now come with suffering. עֶצֶב (etsev) is pain, a pang, hard toil. Lamech names Noah hoping for relief from this ‘toil’ (5:29).",
       "members": [
@@ -3518,6 +3532,12 @@
           "sense": "Pain, a pang; hard toil.",
           "anchor": "Genesis 3:16",
           "en": "pain"
+        },
+        {
+          "strongs": "H6087",
+          "sense": "To grieve, to hurt, to be pained — the verb behind עִצָּבוֹן.",
+          "anchor": "Genesis 6:6",
+          "en": "grieved"
         }
       ]
     },
@@ -3548,6 +3568,175 @@
           "sense": "Wisdom — the skill of living well, and skill in craft.",
           "anchor": "Exodus 31:3",
           "en": "wisdom"
+        }
+      ]
+    },
+    {
+      "id": "offering-hebrew",
+      "name": "Offering & Sacrifice",
+      "lang": "Hebrew",
+      "english": [
+        "offering",
+        "burnt offering",
+        "sacrifice"
+      ],
+      "intro": "מִנְחָה (minchah) is a gift, a tribute — Cain and Abel’s ‘offering’, and later the grain offering. עֹלָה (olah) is the burnt offering, ‘that which goes up’, wholly given to God in smoke — Noah’s offering after the flood and the offering Abraham was told to make of Isaac. זֶבַח (zevach) is a sacrifice, an animal slaughtered and often shared in a meal before God.",
+      "members": [
+        {
+          "strongs": "H4503",
+          "sense": "A gift, a tribute — an offering brought to honour God.",
+          "anchor": "Genesis 4:3",
+          "en": "offering"
+        },
+        {
+          "strongs": "H5930",
+          "sense": "Burnt offering — ‘what goes up’, wholly given to God.",
+          "anchor": "Genesis 22:2",
+          "en": "burnt offering"
+        },
+        {
+          "strongs": "H2077",
+          "sense": "Sacrifice — an animal slaughtered and shared before God.",
+          "anchor": "Genesis 31:54",
+          "en": "sacrifice"
+        }
+      ]
+    },
+    {
+      "id": "anger-hebrew",
+      "name": "Anger, Wrath & Fury",
+      "lang": "Hebrew",
+      "english": [
+        "angry",
+        "anger",
+        "fury"
+      ],
+      "intro": "Hebrew pictures anger as heat. חָרָה (charah) is to burn, to blaze up — Cain ‘was very angry’, literally ‘it burned to him’. אַף (aph) is the nose or nostrils, and so anger, from the flaring of the nostrils; the same word is used for God breathing life into the man’s nostrils (2:7). חֵמָה (chemah) is heat, fury, rage that boils over.",
+      "members": [
+        {
+          "strongs": "H2734",
+          "sense": "To burn, to blaze up in anger.",
+          "anchor": "Genesis 4:5",
+          "en": "angry"
+        },
+        {
+          "strongs": "H639",
+          "sense": "Nose, nostrils; and so anger, from the flaring of the nostrils; also face.",
+          "anchor": "Genesis 27:45",
+          "en": "anger"
+        },
+        {
+          "strongs": "H2534",
+          "sense": "Heat, fury, rage.",
+          "anchor": "Genesis 27:44",
+          "en": "fury"
+        }
+      ]
+    },
+    {
+      "id": "kill-hebrew",
+      "name": "Kill, Strike & Murder",
+      "lang": "Hebrew",
+      "english": [
+        "killed",
+        "strike",
+        "murder",
+        "slain",
+        "slays"
+      ],
+      "intro": "הָרַג (harag) is to kill, to slay with intent — Cain killed Abel. נָכָה (nakah) is to strike, to hit, which may or may not kill. רָצַח (ratsach) is to murder, the word of the sixth commandment: the deliberate taking of a human life.",
+      "members": [
+        {
+          "strongs": "H2026",
+          "sense": "To kill, to slay — with intent to kill.",
+          "anchor": "Genesis 4:8",
+          "en": "killed"
+        },
+        {
+          "strongs": "H5221",
+          "sense": "To strike, to hit; sometimes to kill.",
+          "anchor": "Genesis 4:15",
+          "en": "strike"
+        },
+        {
+          "strongs": "H7523",
+          "sense": "To murder — the deliberate killing of a person.",
+          "anchor": "Exodus 20:13",
+          "en": "murder"
+        }
+      ]
+    },
+    {
+      "id": "keep-hebrew",
+      "name": "Keep, Guard & Tend",
+      "lang": "Hebrew",
+      "english": [
+        "keeper",
+        "keep",
+        "guard"
+      ],
+      "intro": "English ‘keeper’ hides two Hebrew words in Genesis 4. רָעָה (raah) is to tend a flock, to shepherd — Abel was a ‘keeper’ of sheep. שָׁמַר (shamar) is to keep, to guard, to watch over — Adam was to ‘keep’ the garden (2:15), the cherubim ‘guard’ the way to the tree of life (3:24), and Cain asks, ‘Am I my brother’s keeper?’ (4:9).",
+      "members": [
+        {
+          "strongs": "H8104",
+          "sense": "To keep, to guard, to watch over.",
+          "anchor": "Genesis 4:9",
+          "en": "keeper"
+        },
+        {
+          "strongs": "H7462",
+          "sense": "To tend a flock, to shepherd, to feed.",
+          "anchor": "Genesis 4:2",
+          "en": "keeper"
+        }
+      ]
+    },
+    {
+      "id": "destroy-hebrew",
+      "name": "Destroy, Corrupt & Blot Out",
+      "lang": "Hebrew",
+      "english": [
+        "destroy",
+        "corrupt",
+        "corrupted"
+      ],
+      "intro": "English ‘destroy’ hides two different Hebrew pictures in the flood story. מָחָה (machah) is to wipe away, to blot out, like wiping writing off a tablet (6:7; 7:4, 23). שָׁחַת (shachat) is to ruin, to spoil, to corrupt — and it is used both for what people did and for what God does: the earth ‘was corrupt’ (shachat), all flesh ‘had corrupted’ (shachat) its way, so God will ‘destroy’ (shachat) it (6:11–13). Judgement gives sin its own result.",
+      "members": [
+        {
+          "strongs": "H4229",
+          "sense": "To wipe out, to blot out — to erase completely.",
+          "anchor": "Genesis 6:7",
+          "en": "destroy"
+        },
+        {
+          "strongs": "H7843",
+          "sense": "To ruin, to spoil, to corrupt; to destroy.",
+          "anchor": "Genesis 6:13",
+          "en": "destroy"
+        }
+      ]
+    },
+    {
+      "id": "righteous-hebrew",
+      "name": "Righteous & Righteousness",
+      "lang": "Hebrew",
+      "english": [
+        "righteous",
+        "righteousness"
+      ],
+      "intro": "צַדִּיק (tsaddiq) is righteous, just — someone who is in the right before God and lives rightly with others. צְדָקָה (tsedaqah) is righteousness, right standing and right living. Noah is the first person called tsaddiq (6:9); Abraham’s faith is ‘credited to him for righteousness’ (tsedaqah, 15:6) — the verse Paul builds on in Romans 4.",
+      "members": [
+        {
+          "strongs": "H6662",
+          "sense": "Righteous, just — in the right, and living rightly.",
+          "anchor": "Genesis 6:9",
+          "en": "righteous"
+        },
+        {
+          "strongs": "H6666",
+          "sense": "Righteousness — right standing and right conduct.",
+          "anchor": "Genesis 15:6",
+          "en": "righteousness"
         }
       ]
     }
