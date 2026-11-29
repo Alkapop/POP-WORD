@@ -3851,7 +3851,8 @@
         "strike",
         "murder",
         "slain",
-        "slays"
+        "slays",
+        "butcher"
       ],
       "intro": "הָרַג (harag) is to kill, to slay with intent — Cain killed Abel. נָכָה (nakah) is to strike, to hit, which may or may not kill. רָצַח (ratsach) is to murder, the word of the sixth commandment: the deliberate taking of a human life.",
       "members": [
@@ -3878,6 +3879,12 @@
           "sense": "To slaughter, especially an animal in sacrifice.",
           "anchor": "Genesis 22:10",
           "en": "kill"
+        },
+        {
+          "strongs": "H2873",
+          "sense": "To slaughter, to butcher an animal for food.",
+          "anchor": "Genesis 43:16",
+          "en": "butcher"
         }
       ]
     },
@@ -4975,7 +4982,8 @@
       "name": "Witness & Testimony",
       "lang": "Hebrew",
       "english": [
-        "witness"
+        "witness",
+        "solemnly warned"
       ],
       "intro": "עֵד (ed) is a witness — a person or thing that stands as evidence: the covenant heap of Jacob and Laban is ‘a witness between me and you’ (31:44). עֵדָה (edah) is testimony, a witness-token — the seven ewe lambs Abraham gives so ‘that it may be a witness to me, that I have dug this well’ (21:30).",
       "members": [
@@ -4990,6 +4998,12 @@
           "sense": "Testimony, a witness-token.",
           "anchor": "Genesis 21:30",
           "en": "witness"
+        },
+        {
+          "strongs": "H5749",
+          "sense": "To testify, to warn solemnly — to bear witness, protest.",
+          "anchor": "Genesis 43:3",
+          "en": "solemnly warned"
         }
       ]
     },
