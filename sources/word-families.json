@@ -3919,6 +3919,12 @@
           "sense": "Righteousness — right standing and right conduct.",
           "anchor": "Genesis 15:6",
           "en": "righteousness"
+        },
+        {
+          "strongs": "H6663",
+          "sense": "To be righteous, to be in the right; to justify.",
+          "anchor": "Genesis 38:26",
+          "en": "more righteous"
         }
       ]
     },
@@ -4812,6 +4818,37 @@
           "sense": "To be clean; to purify, to make oneself clean.",
           "anchor": "Genesis 35:2",
           "en": "purify"
+        }
+      ]
+    },
+    {
+      "id": "harlot-hebrew",
+      "name": "Prostitute & Prostitution",
+      "lang": "Hebrew",
+      "english": [
+        "prostitute",
+        "prostitution",
+        "played the prostitute"
+      ],
+      "intro": "זָנָה (zanah) is to commit sexual immorality, to prostitute oneself — Judah ‘thought that she was a prostitute’ (38:15); the prophets use it of Israel’s unfaithfulness to God. זְנוּנִים (zenunim) is prostitution, whoredom (38:24). קְדֵשָׁה (qedeshah) is literally ‘a consecrated woman’, from the root of holy — a shrine prostitute of the Canaanite cults: Hirah asks politely for ‘the qedeshah’ (38:21). The same root that means holy is twisted into its opposite.",
+      "members": [
+        {
+          "strongs": "H2181",
+          "sense": "To commit sexual immorality; to be a prostitute.",
+          "anchor": "Genesis 38:15",
+          "en": "prostitute"
+        },
+        {
+          "strongs": "H2183",
+          "sense": "Prostitution, whoredom; figuratively, idolatry.",
+          "anchor": "Genesis 38:24",
+          "en": "prostitution"
+        },
+        {
+          "strongs": "H6948",
+          "sense": "A shrine prostitute — a woman ‘consecrated’ to a Canaanite cult.",
+          "anchor": "Genesis 38:21",
+          "en": "prostitute"
         }
       ]
     },
