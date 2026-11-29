@@ -538,3 +538,39 @@ introduction carries on from the 1 John Road Ahead instead.
 | 65 | Jude (1 ch.) | waiting for the standard WEB text (npm stand-in on disk) |
 | 66 | Revelation | ✅ built & verified |
 | — | — | **Paused by the owner after Revelation.** Changes to come later (e.g. the Revelation Road Ahead, the bridges around the one-chapter books) |
+
+## 2026-11-29 — Philemon, 2 John, 3 John, Jude
+
+The standard WEB text for the four one-chapter books was fetched from bible-api.com (the owner allowed the host)
+and replaced the partial/stand-in files: Philemon 25, 2 John 13, 3 John 14, Jude 25 verses. Every existing quotation
+of these books still verifies. `build/fetch-nt.mjs` now asks for the right verse ranges.
+
+| Book | Document | Size | Tagged | G2 | G3 | Notes |
+|------|----------|------|--------|----|----|-------|
+| Philemon | Master Introduction | 8KB | — | ✅ | ✅ | Bridge from Titus (its Road Ahead) |
+| Philemon | Chapter 1 | 61KB | 25/25 | ✅ | ✅ | 156 words; εὐχαριστέω + προσευχή (pray); ὥρα + αἰώνιος (time); σπλάγχνα (mercy) |
+| Philemon | Final Masterclass Review | 11KB | — | ✅ | ✅ | Road Ahead → Hebrews, James |
+| 2 John | Master Introduction | 7KB | — | ✅ | ✅ | Bridge from 1 John |
+| 2 John | Chapter 1 | 42KB | 13/13 | ✅ | ✅ | 98 words; καινός (new); πονηρός (evil); the 'chosen lady' read both ways |
+| 2 John | Final Masterclass Review | 9KB | — | ✅ | ✅ | Road Ahead → 3 John, Jude |
+| 3 John | Master Introduction | 7KB | — | ✅ | ✅ | Bridge from 2 John |
+| 3 John | Chapter 1 | 45KB | 14/14 | ✅ | ✅ | 100 words; κακός / ἀγαθός, κακοποιέω / ἀγαθοποιέω (v. 11); witness family |
+| 3 John | Final Masterclass Review | 8KB | — | ✅ | ✅ | Road Ahead → Jude, Revelation |
+| Jude | Master Introduction | 8KB | — | ✅ | ✅ | Bridge from 3 John |
+| Jude | Chapter 1 | 81KB | 25/25 | ✅ | ✅ | 237 words; τηρέω vs φυλάσσω (hold); ἀΐδιος vs αἰώνιος (time); ζόφος + σκότος; οἶδα vs ἐπίσταμαι; ἀσεβής / ἀσέβεια / ἀσεβέω; κράτος + ἐξουσία. Michael and Moses' body, the Enoch quotation and the angels of v. 6 treated honestly |
+| Jude | Final Masterclass Review | 9KB | — | ✅ | ✅ | Road Ahead → Revelation, Genesis |
+
+- **Bridges fixed:** Hebrews now carries on from Philemon (its Road Ahead), and Revelation from Jude, so the canon
+  runs Titus → Philemon → Hebrews and 1 John → 2 John → 3 John → Jude → Revelation.
+- **Quotations:** Philemon 65, 2 John 66, 3 John 58, Jude 71 (exit 0). Lexicon Strong's quotes checked word for word (0 mismatches).
+- **Word families:** 56 families, 380 words. New member: time +ἀΐδιος (everlasting, Jude 1:6).
+- **Family-claim audit:** all four books 0 / 0. Older books' notes listed in FIXES-TODO §5.
+- **G1** exit 0. **G2 all books `--strict`:** exit 0, 5526 referenced quotations. **G3** ✅ all documents of the four books, Hebrews
+  and Revelation. Word-panel spot checks 16/16. Word-study regression passed. Cyrillic scan: 0.
+
+### Book queue
+| # | Book | Status |
+|---|------|--------|
+| 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
+| — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
+| — | Other Old Testament books | waiting for their WEB text; the Revelation and Jude Road Ahead point to Genesis |

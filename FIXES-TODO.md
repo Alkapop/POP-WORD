@@ -8,7 +8,9 @@ The lists are kept as a record of what was fixed. Add new items here if a check 
 
 ## 1. Re-fetch the one-chapter books (do this before Philemon, 2 John, 3 John, Jude)
 
-**Done 2026-11-23 with a stand-in.** bible-api.com is blocked from the cloud session, so the four files were filled
+**Done properly 2026-11-29.** bible-api.com was allowed for the cloud session, and `NODE_USE_ENV_PROXY=1 node build/fetch-nt.mjs` replaced the four stand-ins with the same WEB edition as the other books. bible-api also numbers 3 John with **14** verses, so the script now asks for 1:1-14 (it had asked for 15 and got a 404). Every existing quotation still matched (G2 all books exit 0).
+
+**Earlier, 2026-11-23, with a stand-in.** bible-api.com is blocked from the cloud session, so the four files were filled
 from the `world-english-bible` npm package 1.0.1 (a newer WEB revision; each file's `source` says so). That edition
 has **14** verses in 3 John (it joins the old 14–15). Running `node build/fetch-nt.mjs` anywhere bible-api.com can be
 reached replaces these stand-ins with the same edition as the other books — do that before or soon after writing them.
@@ -30,7 +32,7 @@ node -e "for (const b of ['philemon','2john','3john','jude']) console.log(b, req
 
 - [x] Philemon has 25 verses
 - [x] 2 John has 13 verses
-- [x] 3 John has 14 verses (npm edition; bible-api has 15)
+- [x] 3 John has 14 verses (both editions)
 - [x] Jude has 25 verses
 
 ---
@@ -169,6 +171,19 @@ these need no change. Glance at each; fix only where the reference really is wro
 - [x] `romans/chapter-8.json commentary.ntConnection.paragraphs[2]` — “in this we groan, longing to be clothed with our habitation which is from heaven” → Revelation 21:4
 - [x] `romans/chapter-8.json storyConnections[1].summary` — “Abba, Father, all things are possible to you. Please remove this cup from me. However, not…” → Hebrews 5:7
 - [x] `romans/chapter-15.json storyConnections[2].summary` — “Away with him!” → Romans 15:31
+
+## 5. Word-family names in older notes (open)
+
+The family-claim audit (every tagged family member's note says "<family> family") was introduced
+with James. James through Revelation and the four one-chapter books are 0 / 0. Books written before
+that predate many families, so their notes often do not name the family of a tagged word (the app
+still shows the family when the word is tapped). Counts of unnamed tags on 2026-11-29:
+1 Corinthians 302, Hebrews 295, 2 Corinthians 179, John 173, Ephesians 142, Romans 138,
+Colossians 135, Matthew 133, 1 Timothy 131, 2 Timothy 101, Luke 101, 1 Thessalonians 97,
+Philippians 95, Galatians 83, Mark 71, Acts 69, 2 Thessalonians 62, Titus 43, Zechariah 14,
+Zephaniah 3, Malachi 2, Haggai 1. A few claim a family with no tagged member (2 Corinthians 1,
+2 Thessalonians 1, Hebrews 2, John 1, Luke 1).
+- [ ] Name the families in these notes, book by book, and fix the unbacked claims.
 
 ---
 

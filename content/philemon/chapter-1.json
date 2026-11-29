@@ -1,0 +1,1316 @@
+{
+  "type": "chapterStudy",
+  "book": "Philemon",
+  "chapter": 1,
+  "chapterTitle": "A Plea for Onesimus",
+  "themeTitle": "“Receive Him as You Would Receive Me”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Paul, a prisoner of Christ Jesus, and Timothy our brother, to Philemon, our beloved fellow worker,",
+      "understanding": "Παῦλος δέσμιος Χριστοῦ Ἰησοῦ, “Paul, a prisoner of Christ Jesus” — δέσμιος, a prisoner in chains. In every other letter Paul introduces himself as an apostle; here, writing to ask a favour, he lays down his authority and calls himself Christ's prisoner. καὶ Τιμόθεος ὁ ἀδελφός, “and Timothy our brother” — Φιλήμονι τῷ ἀγαπητῷ καὶ συνεργῷ ἡμῶν, “to Philemon, our beloved fellow worker” — ἀγαπητός, from the love family: dearly loved; συνεργός, a co-worker. Paul begins by honouring Philemon.",
+      "words": [
+        {
+          "strongs": "G3972",
+          "hebrew": "Παῦλος",
+          "translit": "Paûlos",
+          "english": "Paul"
+        },
+        {
+          "strongs": "G1198",
+          "hebrew": "δέσμιος",
+          "translit": "désmios",
+          "english": "prisoner"
+        },
+        {
+          "strongs": "G5547",
+          "hebrew": "Χριστός",
+          "translit": "Christós",
+          "english": "Christ"
+        },
+        {
+          "strongs": "G2424",
+          "hebrew": "Ἰησοῦς",
+          "translit": "Iēsoûs",
+          "english": "Jesus"
+        },
+        {
+          "strongs": "G5095",
+          "hebrew": "Τιμόθεος",
+          "translit": "Timótheos",
+          "english": "Timothy"
+        },
+        {
+          "strongs": "G80",
+          "hebrew": "ἀδελφός",
+          "translit": "adelphós",
+          "english": "brother"
+        },
+        {
+          "strongs": "G5371",
+          "hebrew": "Φιλήμων",
+          "translit": "Philḗmōn",
+          "english": "Philemon"
+        },
+        {
+          "strongs": "G27",
+          "hebrew": "ἀγαπητός",
+          "translit": "agapētós",
+          "english": "beloved"
+        },
+        {
+          "strongs": "G4904",
+          "hebrew": "συνεργός",
+          "translit": "synergós",
+          "english": "fellow worker"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "to the beloved Apphia, to Archippus, our fellow soldier, and to the assembly in your house:",
+      "understanding": "καὶ Ἀπφίᾳ τῇ ἀδελφῇ, “to the beloved Apphia” — probably Philemon's wife. The WEB follows manuscripts reading ἀγαπητῇ, ‘beloved’ — ἀγαπητός, from the love family; the oldest read ‘sister’. In a Roman household the wife managed the slaves; her welcome matters too. καὶ Ἀρχίππῳ τῷ συστρατιώτῃ ἡμῶν, “to Archippus, our fellow soldier” — perhaps their son, who had a ministry in the church (Colossians 4:17). καὶ τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ, “and to the assembly in your house” — ἐκκλησία: the church met in Philemon's home. The letter is personal, but not private: the whole church will hear how Philemon responds.",
+      "words": [
+        {
+          "strongs": "G682",
+          "hebrew": "Ἀπφία",
+          "translit": "Apphía",
+          "english": "Apphia"
+        },
+        {
+          "strongs": "G27",
+          "hebrew": "ἀγαπητός",
+          "translit": "agapētós",
+          "english": "beloved"
+        },
+        {
+          "strongs": "G751",
+          "hebrew": "Ἄρχιππος",
+          "translit": "Árchippos",
+          "english": "Archippus"
+        },
+        {
+          "strongs": "G4961",
+          "hebrew": "συστρατιώτης",
+          "translit": "systratiṓtēs",
+          "english": "fellow soldier"
+        },
+        {
+          "strongs": "G1577",
+          "hebrew": "ἐκκλησία",
+          "translit": "ekklēsía",
+          "english": "assembly"
+        },
+        {
+          "strongs": "G3624",
+          "hebrew": "οἶκος",
+          "translit": "oîkos",
+          "english": "house"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Grace to you and peace from God our Father and the Lord Jesus Christ.",
+      "understanding": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ, “Grace to you and peace from God our Father and the Lord Jesus Christ” — χάρις, God's undeserved favour; εἰρήνη, the peace that flows from it. The whole letter is about grace producing peace between two estranged people.",
+      "words": [
+        {
+          "strongs": "G5485",
+          "hebrew": "χάρις",
+          "translit": "cháris",
+          "english": "Grace"
+        },
+        {
+          "strongs": "G1515",
+          "hebrew": "εἰρήνη",
+          "translit": "eirḗnē",
+          "english": "peace"
+        },
+        {
+          "strongs": "G2316",
+          "hebrew": "θεός",
+          "translit": "theós",
+          "english": "God"
+        },
+        {
+          "strongs": "G3962",
+          "hebrew": "πατήρ",
+          "translit": "patḗr",
+          "english": "Father"
+        },
+        {
+          "strongs": "G2962",
+          "hebrew": "κύριος",
+          "translit": "kýrios",
+          "english": "Lord"
+        },
+        {
+          "strongs": "G2424",
+          "hebrew": "Ἰησοῦς",
+          "translit": "Iēsoûs",
+          "english": "Jesus"
+        },
+        {
+          "strongs": "G5547",
+          "hebrew": "Χριστός",
+          "translit": "Christós",
+          "english": "Christ"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "I thank my God always, making mention of you in my prayers,",
+      "understanding": "Εὐχαριστῶ τῷ θεῷ μου πάντοτε, “I thank my God always” — εὐχαριστέω, from the pray family: to give thanks. μνείαν σου ποιούμενος ἐπὶ τῶν προσευχῶν μου, “making mention of you in my prayers” — μνεία, remembrance; προσευχή, also from the pray family: prayer addressed to God. Thanksgiving and intercession together: Paul prays for Philemon before he asks anything of him.",
+      "words": [
+        {
+          "strongs": "G2168",
+          "hebrew": "εὐχαριστέω",
+          "translit": "eucharistéō",
+          "english": "thank"
+        },
+        {
+          "strongs": "G2316",
+          "hebrew": "θεός",
+          "translit": "theós",
+          "english": "God"
+        },
+        {
+          "strongs": "G3842",
+          "hebrew": "πάντοτε",
+          "translit": "pántote",
+          "english": "always"
+        },
+        {
+          "strongs": "G3417",
+          "hebrew": "μνεία",
+          "translit": "mneía",
+          "english": "mention"
+        },
+        {
+          "strongs": "G4160",
+          "hebrew": "ποιέω",
+          "translit": "poiéō",
+          "english": "making"
+        },
+        {
+          "strongs": "G4335",
+          "hebrew": "προσευχή",
+          "translit": "proseuchḗ",
+          "english": "prayers"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "hearing of your love, and of the faith which you have toward the Lord Jesus, and toward all the saints;",
+      "understanding": "ἀκούων σου τὴν ἀγάπην καὶ τὴν πίστιν, “hearing of your love, and of the faith” — ἀγάπη, from the love family: committed, self-giving love. ἣν ἔχεις πρὸς τὸν κύριον Ἰησοῦν καὶ εἰς πάντας τοὺς ἁγίους, “which you have toward the Lord Jesus, and toward all the saints” — ἅγιος, from the holy family: God's holy people. ‘All the saints’ — Paul is about to ask Philemon to include one more.",
+      "words": [
+        {
+          "strongs": "G191",
+          "hebrew": "ἀκούω",
+          "translit": "akoúō",
+          "english": "hearing"
+        },
+        {
+          "strongs": "G26",
+          "hebrew": "ἀγάπη",
+          "translit": "agápē",
+          "english": "love"
+        },
+        {
+          "strongs": "G4102",
+          "hebrew": "πίστις",
+          "translit": "pístis",
+          "english": "faith"
+        },
+        {
+          "strongs": "G2192",
+          "hebrew": "ἔχω",
+          "translit": "échō",
+          "english": "have"
+        },
+        {
+          "strongs": "G2962",
+          "hebrew": "κύριος",
+          "translit": "kýrios",
+          "english": "Lord"
+        },
+        {
+          "strongs": "G2424",
+          "hebrew": "Ἰησοῦς",
+          "translit": "Iēsoûs",
+          "english": "Jesus"
+        },
+        {
+          "strongs": "G40",
+          "hebrew": "ἅγιος",
+          "translit": "hágios",
+          "english": "saints"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "that the fellowship of your faith may become effective, in the knowledge of every good thing which is in us in Christ Jesus.",
+      "understanding": "ὅπως ἡ κοινωνία τῆς πίστεώς σου ἐνεργὴς γένηται, “that the fellowship of your faith may become effective” — κοινωνία, sharing, partnership; ἐνεργής, from the power family: active, operative, at work, as distinct from δύναμις, latent ability. Paul prays that Philemon's shared faith will show itself in action. ἐν ἐπιγνώσει παντὸς ἀγαθοῦ τοῦ ἐν ἡμῖν εἰς Χριστόν, “in the knowledge of every good thing which is in us in Christ Jesus” — ἐπίγνωσις, from the know family: full, personal knowledge; ἀγαθός, from the good family: what is good in itself and does good.",
+      "words": [
+        {
+          "strongs": "G2842",
+          "hebrew": "κοινωνία",
+          "translit": "koinōnía",
+          "english": "fellowship"
+        },
+        {
+          "strongs": "G4102",
+          "hebrew": "πίστις",
+          "translit": "pístis",
+          "english": "faith"
+        },
+        {
+          "strongs": "G1756",
+          "hebrew": "ἐνεργής",
+          "translit": "energḗs",
+          "english": "effective"
+        },
+        {
+          "strongs": "G1922",
+          "hebrew": "ἐπίγνωσις",
+          "translit": "epígnōsis",
+          "english": "knowledge"
+        },
+        {
+          "strongs": "G18",
+          "hebrew": "ἀγαθός",
+          "translit": "agathós",
+          "english": "good"
+        },
+        {
+          "strongs": "G5547",
+          "hebrew": "Χριστός",
+          "translit": "Christós",
+          "english": "Christ"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "For we have much joy and comfort in your love, because the hearts of the saints have been refreshed through you, brother.",
+      "understanding": "χαρὰν γὰρ πολλὴν ἔσχον καὶ παράκλησιν ἐπὶ τῇ ἀγάπῃ σου, “For we have much joy and comfort in your love” — ἀγάπη, from the love family. ὅτι τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται διὰ σοῦ, ἀδελφέ, “because the hearts of the saints have been refreshed through you, brother” — σπλάγχνα, from the mercy family: literally the inward parts, the seat of deep feeling, as distinct from ἔλεος, mercy as an act; ἅγιος, from the holy family; ἀναπαύω, from the rest family: to give rest, relief, refreshment. Philemon is known for refreshing people. Paul will ask him to do it once more (v. 20).",
+      "words": [
+        {
+          "strongs": "G5479",
+          "hebrew": "χαρά",
+          "translit": "chará",
+          "english": "joy"
+        },
+        {
+          "strongs": "G4183",
+          "hebrew": "πολύς",
+          "translit": "polýs",
+          "english": "much"
+        },
+        {
+          "strongs": "G3874",
+          "hebrew": "παράκλησις",
+          "translit": "paráklēsis",
+          "english": "comfort"
+        },
+        {
+          "strongs": "G26",
+          "hebrew": "ἀγάπη",
+          "translit": "agápē",
+          "english": "love"
+        },
+        {
+          "strongs": "G4698",
+          "hebrew": "σπλάγχνον",
+          "translit": "splánchnon",
+          "english": "hearts"
+        },
+        {
+          "strongs": "G40",
+          "hebrew": "ἅγιος",
+          "translit": "hágios",
+          "english": "saints"
+        },
+        {
+          "strongs": "G373",
+          "hebrew": "ἀναπαύω",
+          "translit": "anapaúō",
+          "english": "refreshed"
+        },
+        {
+          "strongs": "G80",
+          "hebrew": "ἀδελφός",
+          "translit": "adelphós",
+          "english": "brother"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Therefore though I have all boldness in Christ to command you that which is appropriate,",
+      "understanding": "Διὸ πολλὴν ἐν Χριστῷ παρρησίαν ἔχων ἐπιτάσσειν σοι τὸ ἀνῆκον, “Therefore though I have all boldness in Christ to command you that which is appropriate” — παρρησία, freedom of speech; ἐπιτάσσω, to give an order. As an apostle Paul could command. τὸ ἀνῆκον, what is fitting, right.",
+      "words": [
+        {
+          "strongs": "G1352",
+          "hebrew": "διό",
+          "translit": "dió",
+          "english": "Therefore"
+        },
+        {
+          "strongs": "G4183",
+          "hebrew": "πολύς",
+          "translit": "polýs",
+          "english": "all"
+        },
+        {
+          "strongs": "G5547",
+          "hebrew": "Χριστός",
+          "translit": "Christós",
+          "english": "Christ"
+        },
+        {
+          "strongs": "G3954",
+          "hebrew": "παῤῥησία",
+          "translit": "parrhēsía",
+          "english": "boldness"
+        },
+        {
+          "strongs": "G2192",
+          "hebrew": "ἔχω",
+          "translit": "échō",
+          "english": "have"
+        },
+        {
+          "strongs": "G2004",
+          "hebrew": "ἐπιτάσσω",
+          "translit": "epitássō",
+          "english": "command"
+        },
+        {
+          "strongs": "G433",
+          "hebrew": "ἀνήκω",
+          "translit": "anḗkō",
+          "english": "appropriate"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "yet for love’s sake I rather beg, being such a one as Paul, the aged, but also a prisoner of Jesus Christ.",
+      "understanding": "διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ, “yet for love’s sake I rather beg” — ἀγάπη, from the love family; παρακαλέω, to appeal, to urge. Love does not force; it asks. τοιοῦτος ὢν ὡς Παῦλος πρεσβύτης, νυνὶ δὲ καὶ δέσμιος Χριστοῦ Ἰησοῦ, “being such a one as Paul, the aged, but also a prisoner of Jesus Christ” — πρεσβύτης, an old man (some read πρεσβευτής, ‘ambassador’): Paul appeals as an elderly prisoner, not as an apostle in power.",
+      "words": [
+        {
+          "strongs": "G26",
+          "hebrew": "ἀγάπη",
+          "translit": "agápē",
+          "english": "love’s"
+        },
+        {
+          "strongs": "G3123",
+          "hebrew": "μᾶλλον",
+          "translit": "mâllon",
+          "english": "rather"
+        },
+        {
+          "strongs": "G3870",
+          "hebrew": "παρακαλέω",
+          "translit": "parakaléō",
+          "english": "beg"
+        },
+        {
+          "strongs": "G3972",
+          "hebrew": "Παῦλος",
+          "translit": "Paûlos",
+          "english": "Paul"
+        },
+        {
+          "strongs": "G4246",
+          "hebrew": "πρεσβύτης",
+          "translit": "presbýtēs",
+          "english": "aged"
+        },
+        {
+          "strongs": "G1198",
+          "hebrew": "δέσμιος",
+          "translit": "désmios",
+          "english": "prisoner"
+        },
+        {
+          "strongs": "G2424",
+          "hebrew": "Ἰησοῦς",
+          "translit": "Iēsoûs",
+          "english": "Jesus"
+        },
+        {
+          "strongs": "G5547",
+          "hebrew": "Χριστός",
+          "translit": "Christós",
+          "english": "Christ"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "I beg you for my child, whom I have become the father of in my chains, Onesimus,",
+      "understanding": "παρακαλῶ σε περὶ τοῦ ἐμοῦ τέκνου, “I beg you for my child” — τέκνον, from the children family: a child by birth. ὃν ἐγέννησα ἐν τοῖς δεσμοῖς Ὀνήσιμον, “whom I have become the father of in my chains, Onesimus” — γεννάω, from the birth family: to beget. Paul led Onesimus to Christ in prison; he is Paul's spiritual son. The name comes last in the sentence, held back until Paul has called him ‘my child’.",
+      "words": [
+        {
+          "strongs": "G3870",
+          "hebrew": "παρακαλέω",
+          "translit": "parakaléō",
+          "english": "beg"
+        },
+        {
+          "strongs": "G1699",
+          "hebrew": "ἐμός",
+          "translit": "emós",
+          "english": "my"
+        },
+        {
+          "strongs": "G5043",
+          "hebrew": "τέκνον",
+          "translit": "téknon",
+          "english": "child"
+        },
+        {
+          "strongs": "G1080",
+          "hebrew": "γεννάω",
+          "translit": "gennáō",
+          "english": "become the father"
+        },
+        {
+          "strongs": "G1199",
+          "hebrew": "δεσμόν",
+          "translit": "desmón",
+          "english": "chains"
+        },
+        {
+          "strongs": "G3682",
+          "hebrew": "Ὀνήσιμος",
+          "translit": "Onḗsimos",
+          "english": "Onesimus"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "who once was useless to you, but now is useful to you and to me.",
+      "understanding": "τόν ποτέ σοι ἄχρηστον, νυνὶ δὲ καὶ σοὶ καὶ ἐμοὶ εὔχρηστον, “who once was useless to you, but now is useful to you and to me” — a play on words: Ὀνήσιμος means ‘useful, profitable’. ἄχρηστος, useless; εὔχρηστος, very useful. There may also be a pun on Χριστός: once ‘without Christ’ (a-chrestos), now ‘good in Christ’ (eu-chrestos). The gospel lives up to his name.",
+      "words": [
+        {
+          "strongs": "G4218",
+          "hebrew": "ποτέ",
+          "translit": "poté",
+          "english": "once"
+        },
+        {
+          "strongs": "G890",
+          "hebrew": "ἄχρηστος",
+          "translit": "áchrēstos",
+          "english": "useless"
+        },
+        {
+          "strongs": "G3568",
+          "hebrew": "νῦν",
+          "translit": "nŷn",
+          "english": "now"
+        },
+        {
+          "strongs": "G2173",
+          "hebrew": "εὔχρηστος",
+          "translit": "eúchrēstos",
+          "english": "useful"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "I am sending him back. Therefore receive him, that is, my own heart,",
+      "understanding": "ὃν ἀνέπεμψά σοι, αὐτόν, τοῦτ᾽ ἔστιν τὰ ἐμὰ σπλάγχνα, “I am sending him back. Therefore receive him, that is, my own heart” — ἀναπέμπω, to send back; σπλάγχνα, from the mercy family: Onesimus is ‘my very heart’. (Many manuscripts lack ‘receive him’ here; the request comes in v. 17.) Sending him back was costly for both: for Onesimus, who faced his master's rights under Roman law, and for Paul, who loved him.",
+      "words": [
+        {
+          "strongs": "G375",
+          "hebrew": "ἀναπέμπω",
+          "translit": "anapémpō",
+          "english": "sending back"
+        },
+        {
+          "strongs": "G846",
+          "hebrew": "αὐτός",
+          "translit": "autós",
+          "english": "him"
+        },
+        {
+          "strongs": "G1699",
+          "hebrew": "ἐμός",
+          "translit": "emós",
+          "english": "my own"
+        },
+        {
+          "strongs": "G4698",
+          "hebrew": "σπλάγχνον",
+          "translit": "splánchnon",
+          "english": "heart"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "whom I desired to keep with me, that on your behalf he might serve me in my chains for the Good News.",
+      "understanding": "ὃν ἐγὼ ἐβουλόμην πρὸς ἐμαυτὸν κατέχειν, “whom I desired to keep with me” — κατέχω, from the hold family: to hold back, to retain, as distinct from τηρέω, to guard. ἵνα ὑπὲρ σοῦ μοι διακονῇ ἐν τοῖς δεσμοῖς τοῦ εὐαγγελίου, “that on your behalf he might serve me in my chains for the Good News” — διακονέω, from the servant family: practical service, as distinct from δουλεύω, a slave's service. The runaway slave had become a willing servant of the gospel.",
+      "words": [
+        {
+          "strongs": "G1014",
+          "hebrew": "βούλομαι",
+          "translit": "boúlomai",
+          "english": "desired"
+        },
+        {
+          "strongs": "G2722",
+          "hebrew": "κατέχω",
+          "translit": "katéchō",
+          "english": "keep"
+        },
+        {
+          "strongs": "G1683",
+          "hebrew": "ἐμαυτοῦ",
+          "translit": "emautoû",
+          "english": "with me"
+        },
+        {
+          "strongs": "G1247",
+          "hebrew": "διακονέω",
+          "translit": "diakonéō",
+          "english": "serve"
+        },
+        {
+          "strongs": "G1199",
+          "hebrew": "δεσμόν",
+          "translit": "desmón",
+          "english": "chains"
+        },
+        {
+          "strongs": "G2098",
+          "hebrew": "εὐαγγέλιον",
+          "translit": "euangélion",
+          "english": "Good News"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "But I was willing to do nothing without your consent, that your goodness would not be as of necessity, but of free will.",
+      "understanding": "χωρὶς δὲ τῆς σῆς γνώμης οὐδὲν ἠθέλησα ποιῆσαι, “But I was willing to do nothing without your consent” — γνώμη, judgement, consent. Paul respects Philemon's rights and his freedom. ἵνα μὴ ὡς κατὰ ἀνάγκην τὸ ἀγαθόν σου ᾖ ἀλλὰ κατὰ ἑκούσιον, “that your goodness would not be as of necessity, but of free will” — ἀγαθός, from the good family; ἀνάγκη, compulsion; ἑκούσιος, voluntary. A good deed done under pressure is not the goodness Paul wants.",
+      "words": [
+        {
+          "strongs": "G5565",
+          "hebrew": "χωρίς",
+          "translit": "chōrís",
+          "english": "without"
+        },
+        {
+          "strongs": "G4674",
+          "hebrew": "σός",
+          "translit": "sós",
+          "english": "your"
+        },
+        {
+          "strongs": "G1106",
+          "hebrew": "γνώμη",
+          "translit": "gnṓmē",
+          "english": "consent"
+        },
+        {
+          "strongs": "G2309",
+          "hebrew": "θέλω",
+          "translit": "thélō",
+          "english": "willing"
+        },
+        {
+          "strongs": "G4160",
+          "hebrew": "ποιέω",
+          "translit": "poiéō",
+          "english": "do"
+        },
+        {
+          "strongs": "G318",
+          "hebrew": "ἀνάγκη",
+          "translit": "anánkē",
+          "english": "necessity"
+        },
+        {
+          "strongs": "G18",
+          "hebrew": "ἀγαθός",
+          "translit": "agathós",
+          "english": "goodness"
+        },
+        {
+          "strongs": "G1595",
+          "hebrew": "ἑκούσιον",
+          "translit": "hekoúsion",
+          "english": "free will"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "For perhaps he was therefore separated from you for a while, that you would have him forever,",
+      "understanding": "τάχα γὰρ διὰ τοῦτο ἐχωρίσθη πρὸς ὥραν, “For perhaps he was therefore separated from you for a while” — τάχα, perhaps: Paul speaks carefully about God's purposes; χωρίζω, passive: ‘he was separated’ — not ‘he ran away’. God was at work even in the wrong. ὥρα, from the time family: literally ‘for an hour’, a short time. ἵνα αἰώνιον αὐτὸν ἀπέχῃς, “that you would have him forever” — αἰώνιος, also from the time family: eternal. Two members of one family, in contrast: Philemon lost a slave for an hour and gained a brother for eternity. Joseph said to his brothers, ‘You meant evil against me, but God meant it for good.’",
+      "words": [
+        {
+          "strongs": "G5029",
+          "hebrew": "τάχα",
+          "translit": "tácha",
+          "english": "perhaps"
+        },
+        {
+          "strongs": "G5563",
+          "hebrew": "χωρίζω",
+          "translit": "chōrízō",
+          "english": "separated"
+        },
+        {
+          "strongs": "G5610",
+          "hebrew": "ὥρα",
+          "translit": "hṓra",
+          "english": "while"
+        },
+        {
+          "strongs": "G166",
+          "hebrew": "αἰώνιος",
+          "translit": "aiṓnios",
+          "english": "forever"
+        },
+        {
+          "strongs": "G568",
+          "hebrew": "ἀπέχω",
+          "translit": "apéchō",
+          "english": "have"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "no longer as a slave, but more than a slave, a beloved brother, especially to me, but how much rather to you, both in the flesh and in the Lord.",
+      "understanding": "οὐκέτι ὡς δοῦλον, ἀλλ᾽ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν, “no longer as a slave, but more than a slave, a beloved brother” — δοῦλος, from the servant family, twice; ἀγαπητός, from the love family. The heart of the letter: in Christ, a new relationship that transcends the old. μάλιστα ἐμοί, πόσῳ δὲ μᾶλλον σοὶ καὶ ἐν σαρκὶ καὶ ἐν κυρίῳ, “especially to me, but how much rather to you, both in the flesh and in the Lord” — σάρξ: as a member of his household and as a fellow believer, Onesimus is now Philemon's brother in every sphere of life.",
+      "words": [
+        {
+          "strongs": "G3765",
+          "hebrew": "οὐκέτι",
+          "translit": "oukéti",
+          "english": "no longer"
+        },
+        {
+          "strongs": "G1401",
+          "hebrew": "δοῦλος",
+          "translit": "doûlos",
+          "english": "slave"
+        },
+        {
+          "strongs": "G5228",
+          "hebrew": "ὑπέρ",
+          "translit": "hypér",
+          "english": "more than"
+        },
+        {
+          "strongs": "G80",
+          "hebrew": "ἀδελφός",
+          "translit": "adelphós",
+          "english": "brother"
+        },
+        {
+          "strongs": "G27",
+          "hebrew": "ἀγαπητός",
+          "translit": "agapētós",
+          "english": "beloved"
+        },
+        {
+          "strongs": "G3122",
+          "hebrew": "μάλιστα",
+          "translit": "málista",
+          "english": "especially"
+        },
+        {
+          "strongs": "G4561",
+          "hebrew": "σάρξ",
+          "translit": "sárx",
+          "english": "flesh"
+        },
+        {
+          "strongs": "G2962",
+          "hebrew": "κύριος",
+          "translit": "kýrios",
+          "english": "Lord"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "If then you count me a partner, receive him as you would receive me.",
+      "understanding": "Εἰ οὖν με ἔχεις κοινωνόν, “If then you count me a partner” — κοινωνός, a partner, a sharer, from κοινωνία (v. 6). προσλαβοῦ αὐτὸν ὡς ἐμέ, “receive him as you would receive me” — προσλαμβάνω, to welcome into one's company. Paul identifies completely with Onesimus. Christ says the same: ‘He who receives you receives me.’",
+      "words": [
+        {
+          "strongs": "G2192",
+          "hebrew": "ἔχω",
+          "translit": "échō",
+          "english": "count"
+        },
+        {
+          "strongs": "G2844",
+          "hebrew": "κοινωνός",
+          "translit": "koinōnós",
+          "english": "partner"
+        },
+        {
+          "strongs": "G4355",
+          "hebrew": "προσλαμβάνω",
+          "translit": "proslambánō",
+          "english": "receive"
+        },
+        {
+          "strongs": "G846",
+          "hebrew": "αὐτός",
+          "translit": "autós",
+          "english": "him"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "But if he has wronged you at all, or owes you anything, put that to my account.",
+      "understanding": "εἰ δέ τι ἠδίκησέν σε ἢ ὀφείλει, “But if he has wronged you at all, or owes you anything” — ἀδικέω, to do wrong; ὀφείλω, to owe: Onesimus probably stole from Philemon when he fled. Paul does not hide it. τοῦτο ἐμοὶ ἐλλόγα, “put that to my account” — ἐλλογάω, an accounting term: ‘charge it to me’. Paul takes Onesimus's debt as his own — a living picture of the gospel, in which our debt is charged to Christ and His righteousness credited to us (2 Corinthians 5:21).",
+      "words": [
+        {
+          "strongs": "G91",
+          "hebrew": "ἀδικέω",
+          "translit": "adikéō",
+          "english": "wronged"
+        },
+        {
+          "strongs": "G3784",
+          "hebrew": "ὀφείλω",
+          "translit": "opheílō",
+          "english": "owes"
+        },
+        {
+          "strongs": "G1698",
+          "hebrew": "ἐμοί",
+          "translit": "emoí",
+          "english": "my"
+        },
+        {
+          "strongs": "G1677",
+          "hebrew": "ἐλλογέω",
+          "translit": "ellogéō",
+          "english": "account"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "I, Paul, write this with my own hand: I will repay it (not to mention to you that you owe to me even your own self besides).",
+      "understanding": "ἐγὼ Παῦλος ἔγραψα τῇ ἐμῇ χειρί, ἐγὼ ἀποτίσω, “I, Paul, write this with my own hand: I will repay it” — γράφω; ἀποτίνω, to pay in full: a legally binding IOU in Paul's own handwriting. ἵνα μὴ λέγω σοι ὅτι καὶ σεαυτόν μοι προσοφείλεις, “(not to mention to you that you owe to me even your own self besides)” — προσοφείλω, to owe in addition: Philemon came to faith through Paul. He owes Paul his very life in Christ. A gentle, smiling reminder.",
+      "words": [
+        {
+          "strongs": "G3972",
+          "hebrew": "Παῦλος",
+          "translit": "Paûlos",
+          "english": "Paul"
+        },
+        {
+          "strongs": "G1125",
+          "hebrew": "γράφω",
+          "translit": "gráphō",
+          "english": "write"
+        },
+        {
+          "strongs": "G1699",
+          "hebrew": "ἐμός",
+          "translit": "emós",
+          "english": "my own"
+        },
+        {
+          "strongs": "G5495",
+          "hebrew": "χείρ",
+          "translit": "cheír",
+          "english": "hand"
+        },
+        {
+          "strongs": "G661",
+          "hebrew": "ἀποτίνω",
+          "translit": "apotínō",
+          "english": "repay"
+        },
+        {
+          "strongs": "G4359",
+          "hebrew": "προσοφείλω",
+          "translit": "prosopheílō",
+          "english": "owe"
+        },
+        {
+          "strongs": "G4572",
+          "hebrew": "σεαυτοῦ",
+          "translit": "seautoû",
+          "english": "your own self"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Yes, brother, let me have joy from you in the Lord. Refresh my heart in the Lord.",
+      "understanding": "ναί, ἀδελφέ, ἐγώ σου ὀναίμην ἐν κυρίῳ, “Yes, brother, let me have joy from you in the Lord” — ὀνίνημι, to benefit, to have profit: the root of the name Onesimus. Another pun: ‘let me have some Onesimus from you’. ἀνάπαυσόν μου τὰ σπλάγχνα ἐν Χριστῷ, “Refresh my heart in the Lord” — ἀναπαύω, from the rest family; σπλάγχνα, from the mercy family: the very words of verse 7. Philemon has refreshed the hearts of the saints; Paul asks him to refresh his. Onesimus is Paul's ‘heart’ (v. 12): refreshing Onesimus refreshes Paul.",
+      "words": [
+        {
+          "strongs": "G3483",
+          "hebrew": "ναί",
+          "translit": "naí",
+          "english": "Yes"
+        },
+        {
+          "strongs": "G80",
+          "hebrew": "ἀδελφός",
+          "translit": "adelphós",
+          "english": "brother"
+        },
+        {
+          "strongs": "G3685",
+          "hebrew": "ὀνίνημι",
+          "translit": "onínēmi",
+          "english": "have joy"
+        },
+        {
+          "strongs": "G2962",
+          "hebrew": "κύριος",
+          "translit": "kýrios",
+          "english": "Lord"
+        },
+        {
+          "strongs": "G373",
+          "hebrew": "ἀναπαύω",
+          "translit": "anapaúō",
+          "english": "Refresh"
+        },
+        {
+          "strongs": "G4698",
+          "hebrew": "σπλάγχνον",
+          "translit": "splánchnon",
+          "english": "heart"
+        },
+        {
+          "strongs": "G5547",
+          "hebrew": "Χριστός",
+          "translit": "Christós",
+          "english": "Lord"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "Having confidence in your obedience, I write to you, knowing that you will do even beyond what I say.",
+      "understanding": "Πεποιθὼς τῇ ὑπακοῇ σου ἔγραψά σοι, “Having confidence in your obedience, I write to you” — πείθω; ὑπακοή, obedience. εἰδὼς ὅτι καὶ ὑπὲρ ἃ λέγω ποιήσεις, “knowing that you will do even beyond what I say” — οἶδα, from the know family and the see family: settled confidence. ‘Beyond what I say’ may hint that Paul hopes Philemon will free Onesimus, or send him back to serve Paul. Tradition later named an Onesimus as bishop of Ephesus.",
+      "words": [
+        {
+          "strongs": "G3982",
+          "hebrew": "πείθω",
+          "translit": "peíthō",
+          "english": "confidence"
+        },
+        {
+          "strongs": "G5218",
+          "hebrew": "ὑπακοή",
+          "translit": "hypakoḗ",
+          "english": "obedience"
+        },
+        {
+          "strongs": "G1125",
+          "hebrew": "γράφω",
+          "translit": "gráphō",
+          "english": "write"
+        },
+        {
+          "strongs": "G1492",
+          "hebrew": "εἴδω",
+          "translit": "eídō",
+          "english": "knowing"
+        },
+        {
+          "strongs": "G5228",
+          "hebrew": "ὑπέρ",
+          "translit": "hypér",
+          "english": "beyond"
+        },
+        {
+          "strongs": "G3004",
+          "hebrew": "λέγω",
+          "translit": "légō",
+          "english": "say"
+        },
+        {
+          "strongs": "G4160",
+          "hebrew": "ποιέω",
+          "translit": "poiéō",
+          "english": "do"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Also, prepare a guest room for me, for I hope that through your prayers I will be restored to you.",
+      "understanding": "ἅμα δὲ καὶ ἑτοίμαζέ μοι ξενίαν, “Also, prepare a guest room for me” — ξενία, hospitality, a guest room. Paul expects to visit — and to see how Onesimus has been received. ἐλπίζω γὰρ ὅτι διὰ τῶν προσευχῶν ὑμῶν χαρισθήσομαι ὑμῖν, “for I hope that through your prayers I will be restored to you” — προσευχή, from the pray family; χαρίζομαι, to give as a gift of grace: Paul's release would be God's gracious gift in answer to prayer.",
+      "words": [
+        {
+          "strongs": "G260",
+          "hebrew": "ἅμα",
+          "translit": "háma",
+          "english": "Also"
+        },
+        {
+          "strongs": "G2090",
+          "hebrew": "ἑτοιμάζω",
+          "translit": "hetoimázō",
+          "english": "prepare"
+        },
+        {
+          "strongs": "G3578",
+          "hebrew": "ξενία",
+          "translit": "xenía",
+          "english": "guest room"
+        },
+        {
+          "strongs": "G1679",
+          "hebrew": "ἐλπίζω",
+          "translit": "elpízō",
+          "english": "hope"
+        },
+        {
+          "strongs": "G4335",
+          "hebrew": "προσευχή",
+          "translit": "proseuchḗ",
+          "english": "prayers"
+        },
+        {
+          "strongs": "G5483",
+          "hebrew": "χαρίζομαι",
+          "translit": "charízomai",
+          "english": "restored"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "Epaphras, my fellow prisoner in Christ Jesus, greets you,",
+      "understanding": "Ἀσπάζεταί σε Ἐπαφρᾶς ὁ συναιχμάλωτός μου ἐν Χριστῷ Ἰησοῦ, “Epaphras, my fellow prisoner in Christ Jesus, greets you” — Epaphras founded the church at Colossae (Colossians 1:7); συναιχμάλωτος, a fellow prisoner of war. Philemon's own pastor joins the request.",
+      "words": [
+        {
+          "strongs": "G782",
+          "hebrew": "ἀσπάζομαι",
+          "translit": "aspázomai",
+          "english": "greets"
+        },
+        {
+          "strongs": "G1889",
+          "hebrew": "Ἐπαφρᾶς",
+          "translit": "Epaphrâs",
+          "english": "Epaphras"
+        },
+        {
+          "strongs": "G4869",
+          "hebrew": "συναιχμάλωτος",
+          "translit": "synaichmálōtos",
+          "english": "fellow prisoner"
+        },
+        {
+          "strongs": "G5547",
+          "hebrew": "Χριστός",
+          "translit": "Christós",
+          "english": "Christ"
+        },
+        {
+          "strongs": "G2424",
+          "hebrew": "Ἰησοῦς",
+          "translit": "Iēsoûs",
+          "english": "Jesus"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "as do Mark, Aristarchus, Demas, and Luke, my fellow workers.",
+      "understanding": "Μᾶρκος, Ἀρίσταρχος, Δημᾶς, Λουκᾶς, οἱ συνεργοί μου, “as do Mark, Aristarchus, Demas, and Luke, my fellow workers” — συνεργός, as Philemon was (v. 1). Mark, who once deserted Paul and was restored, is a living witness that failures can become useful (2 Timothy 4:11). Sadly Demas later left Paul, ‘having loved this present world’ (2 Timothy 4:10).",
+      "words": [
+        {
+          "strongs": "G3138",
+          "hebrew": "Μάρκος",
+          "translit": "Márkos",
+          "english": "Mark"
+        },
+        {
+          "strongs": "G708",
+          "hebrew": "Ἀρίσταρχος",
+          "translit": "Arístarchos",
+          "english": "Aristarchus"
+        },
+        {
+          "strongs": "G1214",
+          "hebrew": "Δημᾶς",
+          "translit": "Dēmâs",
+          "english": "Demas"
+        },
+        {
+          "strongs": "G3065",
+          "hebrew": "Λουκᾶς",
+          "translit": "Loukâs",
+          "english": "Luke"
+        },
+        {
+          "strongs": "G4904",
+          "hebrew": "συνεργός",
+          "translit": "synergós",
+          "english": "fellow workers"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "The grace of our Lord Jesus Christ be with your spirit. Amen.",
+      "understanding": "Ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν, “The grace of our Lord Jesus Christ be with your spirit” — χάρις: the letter begins (v. 3) and ends with grace, the only power that can reconcile a master and a runaway slave. ὑμῶν, ‘your’ plural: the whole house church. ἀμήν, “Amen.”",
+      "words": [
+        {
+          "strongs": "G5485",
+          "hebrew": "χάρις",
+          "translit": "cháris",
+          "english": "grace"
+        },
+        {
+          "strongs": "G2962",
+          "hebrew": "κύριος",
+          "translit": "kýrios",
+          "english": "Lord"
+        },
+        {
+          "strongs": "G2424",
+          "hebrew": "Ἰησοῦς",
+          "translit": "Iēsoûs",
+          "english": "Jesus"
+        },
+        {
+          "strongs": "G5547",
+          "hebrew": "Χριστός",
+          "translit": "Christós",
+          "english": "Christ"
+        },
+        {
+          "strongs": "G4151",
+          "hebrew": "πνεῦμα",
+          "translit": "pneûma",
+          "english": "spirit"
+        },
+        {
+          "strongs": "G281",
+          "hebrew": "ἀμήν",
+          "translit": "amḗn",
+          "english": "Amen"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Knock at the Door",
+      "verseRef": "v. 10-12",
+      "image": "Picture a young man standing outside a large house in Colossae, his heart pounding. He ran away from this house; he took what wasn't his. Under the law, the master inside could have him flogged or branded. In his hand is a small folded letter. He lifts his hand and knocks.",
+      "meaning": "“I beg you for my child, whom I have become the father of in my chains, Onesimus, who once was useless to you, but now is useful to you and to me. I am sending him back” (vv. 10–12). Coming home to the one we have wronged takes courage — and grace on both sides."
+    },
+    {
+      "title": "Put It on My Account",
+      "verseRef": "v. 17-19",
+      "image": "Picture Paul in chains, taking the pen from his secretary and writing in his own large letters at the bottom of the page: ‘Whatever he owes you, charge it to me. I, Paul, will repay it.’",
+      "meaning": "“If then you count me a partner, receive him as you would receive me. But if he has wronged you at all, or owes you anything, put that to my account. I, Paul, write this with my own hand: I will repay it” (vv. 17–19). This is what Christ has done for you before the Father."
+    },
+    {
+      "title": "Separated for an Hour, Received Forever",
+      "verseRef": "v. 15-16",
+      "image": "Picture Philemon reading the letter, his face hardening at the name Onesimus — and then softening as he reads ‘for a while... forever... a beloved brother’. He looks up at the young man in the doorway, and opens his arms.",
+      "meaning": "“For perhaps he was therefore separated from you for a while, that you would have him forever, no longer as a slave, but more than a slave, a beloved brother” (vv. 15–16). God can weave even our wrongs into His purposes of reconciliation."
+    },
+    {
+      "title": "Refresh My Heart",
+      "verseRef": "v. 7, 20",
+      "image": "Picture a weary traveller coming into a house where there is always a warm welcome, a meal and a bed. The host is known for it. Now an old friend writes: ‘You have refreshed so many. Refresh my heart too — by welcoming the one I love.’",
+      "meaning": "“The hearts of the saints have been refreshed through you, brother” (v. 7). “Refresh my heart in the Lord” (v. 20). Our kindness is tested most not with those we like, but with those who have hurt us."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Greeting (v. 1-3)",
+        "body": "Paul, a prisoner of Christ Jesus, with Timothy, greets Philemon, Apphia, Archippus and the church that meets in Philemon's house with grace and peace."
+      },
+      {
+        "label": "Thanksgiving and Prayer (v. 4-7)",
+        "body": "Paul thanks God for Philemon's love and faith toward the Lord and all the saints, prays that his shared faith will become effective, and rejoices that Philemon has refreshed the hearts of God's people."
+      },
+      {
+        "label": "The Appeal for Onesimus (v. 8-20)",
+        "body": "Though Paul could command, he appeals in love for his spiritual son Onesimus, once useless and now useful; he is sending him back, though he wanted to keep him; perhaps he was parted for a while so that Philemon might have him forever as a beloved brother; Paul asks Philemon to receive him as he would receive Paul, and to charge any debt to Paul's account; he asks Philemon to refresh his heart."
+      },
+      {
+        "label": "Closing (v. 21-25)",
+        "body": "Paul expresses confidence that Philemon will do even more than he asks, requests a guest room, sends greetings from Epaphras, Mark, Aristarchus, Demas and Luke, and closes with grace."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "A Personal Letter with a Public Audience",
+        "paragraphs": [
+          "Philemon is the most personal of Paul's letters, but it is not private. It is addressed to Philemon, “to the beloved Apphia, to Archippus, our fellow soldier, and to the assembly in your house” (v. 2). The whole church that met in Philemon's home would hear it read. How Philemon treated Onesimus would be a test of the gospel in front of everyone.",
+          "Paul's opening is full of warmth and honour. He thanks God for Philemon's “love, and of the faith which you have toward the Lord Jesus, and toward all the saints” (v. 5). He prays “that the fellowship of your faith may become effective” (v. 6) — that what Philemon believes would show itself in what he does. And he rejoices that “the hearts of the saints have been refreshed through you, brother” (v. 7). Philemon was a generous host and a kind brother. Paul is about to ask him to extend that kindness to someone who had wronged him.",
+          "The word for ‘fellowship’ (κοινωνία) in verse 6 returns as ‘partner’ (κοινωνός) in verse 17. Christian fellowship is not just friendship among people we like; it is a partnership in the gospel that includes everyone Christ has received."
+        ]
+      },
+      {
+        "heading": "Appealing in Love",
+        "paragraphs": [
+          "Paul could have ordered Philemon to obey: “Therefore though I have all boldness in Christ to command you that which is appropriate, yet for love’s sake I rather beg” (vv. 8–9). He chooses persuasion over command, because forced kindness is not true kindness: “that your goodness would not be as of necessity, but of free will” (v. 14).",
+          "Notice how carefully Paul builds his appeal. He describes himself as “Paul, the aged, but also a prisoner of Jesus Christ” (v. 9). He calls Onesimus “my child, whom I have become the father of in my chains” (v. 10). He plays on Onesimus's name, which means ‘useful’: “who once was useless to you, but now is useful to you and to me” (v. 11). He calls him “my own heart” (v. 12). He admits he wanted to keep him (v. 13). Every line makes it harder for Philemon to refuse — not by pressure, but by love.",
+          "Paul even suggests a providential purpose: “For perhaps he was therefore separated from you for a while, that you would have him forever” (v. 15). The word ‘perhaps’ is important. Paul does not claim to know God's purposes for certain, nor does he excuse what Onesimus did. But he sees that God can use even wrong choices to bring about good — as He did with Joseph, whose brothers sold him into slavery."
+        ]
+      },
+      {
+        "heading": "No Longer a Slave, but a Brother",
+        "paragraphs": [
+          "The heart of the letter is verse 16: Philemon is to receive Onesimus “no longer as a slave, but more than a slave, a beloved brother, especially to me, but how much rather to you, both in the flesh and in the Lord.” The relationship between master and slave is not merely softened; it is transformed. In the household and in the church, Onesimus is now a brother. Paul wrote to the same church at Colossae: “where there can’t be Greek and Jew... bondservant, freeman; but Christ is all, and in all” (Colossians 3:11).",
+          "Why doesn't Paul simply demand that Philemon free Onesimus? The letter does not say, and Christians have discussed it ever since. Paul was writing to a small, vulnerable church in an empire where perhaps a third of the population were slaves; a call for immediate abolition would have been heard as revolution. What he does is plant something more powerful: a new relationship that makes slavery impossible to sustain. If a slave is truly a ‘beloved brother’, how long can he remain property? Verse 21 — “you will do even beyond what I say” — may be a quiet hint. Over the centuries, the seed planted here and in Galatians 3:28 helped Christians to fight for the abolition of slavery.",
+          "For today's reader, the lesson reaches into every relationship of power: employer and employee, rich and poor, powerful and powerless. In Christ the person beneath us is our brother or sister. Paul told masters, “Masters, give to your servants that which is just and equal, knowing that you also have a Master in heaven” (Colossians 4:1)."
+        ]
+      },
+      {
+        "heading": "Put That to My Account",
+        "paragraphs": [
+          "Paul then makes the most remarkable offer in the letter: “If then you count me a partner, receive him as you would receive me. But if he has wronged you at all, or owes you anything, put that to my account. I, Paul, write this with my own hand: I will repay it” (vv. 17–19). Paul identifies himself with Onesimus completely: receive him as me; charge his debt to me.",
+          "This is the gospel in miniature. We were runaways from God, guilty and in debt. Christ stands between us and the Father and says, in effect, ‘Receive them as you would receive Me. Whatever they owe, put it to My account.’ Paul wrote, “For him who knew no sin he made to be sin on our behalf; so that in him we might become the righteousness of God” (2 Corinthians 5:21). Our debt was charged to Christ; His righteousness was credited to us. Luther said, ‘We are all his Onesimi.’",
+          "And then Paul gently reminds Philemon of his own debt: “you owe to me even your own self besides” (v. 19). Philemon had come to Christ through Paul. Those who have been forgiven an infinite debt can hardly refuse to forgive a small one. Jesus told a parable about exactly this. Paul ends by asking, “Refresh my heart in the Lord” (v. 20) — the very thing Philemon was famous for doing (v. 7)."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Onesimus in Colossians and the Gospel of Reconciliation",
+      "paragraphs": [
+        "Colossians was carried by the same messengers. Paul writes there of “Tychicus, the beloved brother, faithful servant, and fellow bondservant in the Lord” (Colossians 4:7), sent “together with Onesimus, the faithful and beloved brother, who is one of you” (Colossians 4:9). The church at Colossae heard Onesimus described as ‘one of you’ before Philemon's letter was even read. He also mentions Archippus: “Take heed to the ministry which you have received in the Lord, that you fulfill it” (Colossians 4:17).",
+        "The letter is a living illustration of Paul's teaching: “namely, that God was in Christ reconciling the world to himself, not reckoning to them their trespasses, and having committed to us the word of reconciliation” (2 Corinthians 5:19). And of his call: “And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you” (Ephesians 4:32).",
+        "Mark, who once abandoned Paul and was later restored, sends greetings (v. 24); Paul later wrote of him, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11) — another ‘useless’ man made useful. Demas, also named here, later “left me, having loved this present world” (2 Timothy 4:10): a sober reminder that we must keep going."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "Onesimus",
+      "hebrew": "Ὀνήσιμος",
+      "translit": "Onḗsimos",
+      "strongs": "G3682 (useful εὔχρηστος, eúchrēstos, G2173; useless ἄχρηστος, áchrēstos, G890)",
+      "verses": "v. 10, 11, 20",
+      "insight": "Strong's: “profitable; Onesimus, a Christian.” Ὀνήσιμος was a common slave name meaning ‘useful’ or ‘profitable’ — a name that expressed what a master wanted from a slave. Paul plays on it twice: Onesimus was ‘useless’ (ἄχρηστος) but is now ‘useful’ (εὔχρηστος), and Paul asks, ‘let me have joy (ὀναίμην, from the same root) from you’. The gospel did not abolish his name; it fulfilled it. Christ makes the unprofitable profitable."
+    },
+    {
+      "english": "Put to my account",
+      "hebrew": "ἐλλογέω",
+      "translit": "ellogéō",
+      "strongs": "G1677 (owes ὀφείλω, opheílō, G3784)",
+      "verses": "v. 18",
+      "insight": "Strong's: “to reckon in, i.e. attribute.” ἐλλογάω (or ἐλλογέω) is a commercial word: to enter a charge in an account. It appears only here and in Romans 5:13, where ‘sin is not charged when there is no law’. Paul takes Onesimus's debt onto his own account. It is the language of substitution: Christ takes our debt, and His righteousness is reckoned to us (Romans 4:3–8, where the related λογίζομαι means ‘credited’)."
+    },
+    {
+      "english": "Heart",
+      "hebrew": "σπλάγχνον",
+      "translit": "splánchnon",
+      "strongs": "G4698 (refreshed ἀναπαύω, anapaúō, G373)",
+      "verses": "v. 7, 12, 20",
+      "insight": "Strong's: “an intestine (plural); figuratively, pity or sympathy.” σπλάγχνα, from the mercy family, literally means the inner organs — heart, liver, lungs — which ancient people saw as the seat of deep emotion, much as we speak of the heart. It is the word used for Jesus being ‘moved with compassion’. Paul uses it three times in Philemon: Philemon refreshes the saints' σπλάγχνα (v. 7); Onesimus is Paul's very σπλάγχνα (v. 12); ‘refresh my σπλάγχνα’ (v. 20). The letter is an appeal from heart to heart."
+    },
+    {
+      "english": "Partner",
+      "hebrew": "κοινωνός",
+      "translit": "koinōnós",
+      "strongs": "G2844 (fellowship κοινωνία, koinōnía, G2842)",
+      "verses": "v. 17; v. 6",
+      "insight": "Strong's: “a sharer, i.e. associate.” κοινωνός is a partner, someone who shares something in common — business partners, or partners in faith. In verse 6 Paul prays that Philemon's κοινωνία, fellowship or partnership in the faith, will become effective; in verse 17 he asks, ‘If you count me a κοινωνός, receive him as me.’ Gospel partnership is the basis of the appeal: if we share Christ, we share each other."
+    },
+    {
+      "english": "Keep",
+      "hebrew": "κατέχω",
+      "translit": "katéchō",
+      "strongs": "G2722 (serve διακονέω, diakonéō, G1247)",
+      "verses": "v. 13",
+      "insight": "Strong's: “to hold down (fast), in various applications (literally or figuratively).” That explains Paul's longing in verse 13: he wanted to hold on to Onesimus, to keep him as a helper. κατέχω, from the hold family, means to hold back, retain or possess, as distinct from τηρέω (to guard) and κρατέω (to grip). Paul had a good reason and a right to keep him, but he let him go, because doing right by Philemon mattered more than his own comfort."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In this short letter the Holy Spirit invites you to see yourself in Onesimus, and to become like Paul and Philemon.",
+    "items": [
+      {
+        "title": "You Are Onesimus",
+        "body": "Like Onesimus, we ran from God and owed a debt we could not pay. Christ found us, made us His children, and said to the Father, ‘Put that to my account.’ The Spirit wants you to know that you are received not as a slave, but as a beloved child."
+      },
+      {
+        "title": "Become a Paul",
+        "body": "Paul stood between two people and paid the cost of their reconciliation. The Spirit asks: is there someone you can speak for, stand with, or help to come home? Be a peacemaker who is willing to pay."
+      },
+      {
+        "title": "Become a Philemon",
+        "body": "The hardest part belonged to Philemon: to receive the one who had wronged him “no longer as a slave, but more than a slave, a beloved brother” (v. 16). The Spirit may be bringing someone to your door. Receive them as you would receive Christ."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Forgiveness Check",
+        "body": "Is there someone who has wronged you whom you have not yet ‘received’ — forgiven, welcomed back, treated as a brother or sister (v. 17)?"
+      },
+      {
+        "title": "The Power Check",
+        "body": "Are there people ‘under’ you — employees, workers, family members — whom you treat as useful rather than as brothers and sisters (v. 16)?"
+      },
+      {
+        "title": "The Coming-Home Check",
+        "body": "Have you wronged someone and never gone back to make it right (vv. 10–12, 18)? What would it take to knock on their door?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Write a Philemon Letter",
+        "body": "Think of two people who are estranged — perhaps in your family or church. If it would help, write a gentle, honest letter to one of them, like Paul's, appealing in love for reconciliation. Pray before you send it."
+      },
+      {
+        "title": "Pay Someone's Debt",
+        "body": "This week, quietly take on a cost for someone else — pay a bill, cover a mistake, make up for someone's failure — as a picture of what Christ has done for you (v. 18)."
+      }
+    ]
+  },
+  "prayerReflection": "“Lord Jesus Christ, I was Onesimus — useless to You, running away, in debt. You found me and made me Your child. Thank You that You said to the Father, ‘Receive them as you would receive me; put that to my account.’ Thank You that I am no longer a slave, but a beloved brother. Give me the heart of Philemon, to receive and forgive those who have wronged me, not out of compulsion but freely. Give me the heart of Paul, to stand with the weak and to pay the cost of peace. Show me the people You are bringing to my door. Let my home be a place where the hearts of Your people are refreshed. Make my faith effective in love. The grace of our Lord Jesus Christ be with my spirit. Amen.”",
+  "storyConnections": [
+    {
+      "title": "Joseph Forgives His Brothers",
+      "ref": "Genesis 45:1-15; 50:15-21",
+      "relatedVerses": "v. 15-16",
+      "summary": "Joseph's brothers sold him into slavery in Egypt. Years later, when they came to buy grain, they found him ruling Egypt. Instead of revenge, Joseph wept and embraced them: ‘Don’t be grieved or angry with yourselves, that you sold me here, for God sent me before you to preserve life.’ After their father died, he told them, ‘You meant evil against me, but God meant it for good.’ Paul sees the same hand of God in Onesimus's story: ‘perhaps he was therefore separated from you for a while, that you would have him forever’."
+    },
+    {
+      "title": "The Prodigal Son",
+      "ref": "Luke 15:11-32",
+      "relatedVerses": "v. 10-17",
+      "summary": "A younger son demanded his inheritance, ran off to a far country and wasted it all. Starving, he came to his senses and went home, rehearsing a speech: ‘Make me as one of your hired servants.’ But while he was still far off, his father ran to him, embraced him, and gave him a robe, a ring and a feast. ‘This, my son, was dead, and is alive again.’ Onesimus came home expecting to be a slave; Paul asks Philemon to welcome him as a brother — just as the Father welcomes every returning sinner."
+    },
+    {
+      "title": "The Unforgiving Servant",
+      "ref": "Matthew 18:21-35",
+      "relatedVerses": "v. 18-19",
+      "summary": "Jesus told of a servant whose master forgave him an enormous debt — ten thousand talents. That same servant then seized a fellow servant who owed him a hundred denarii and threw him into prison. When the master heard, he was furious: ‘Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?’ Paul gently reminds Philemon that ‘you owe to me even your own self besides’ (v. 19). Those forgiven so much must forgive."
+    }
+  ]
+}
