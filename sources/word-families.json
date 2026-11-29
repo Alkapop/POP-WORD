@@ -5007,6 +5007,62 @@
       ]
     },
     {
+      "id": "sick-hebrew",
+      "name": "Sick, Disease & Heal",
+      "lang": "Hebrew",
+      "english": [
+        "sick",
+        "diseases",
+        "healed",
+        "heals"
+      ],
+      "intro": "חָלָה (chalah) is to be sick, weak, worn down: ‘your father is sick’ (48:1). מַחֲלֶה (machaleh) is sickness, disease: ‘I will put none of the diseases on you’ (Exodus 15:26). רָפָא (rapha) is to heal — properly to mend, to stitch together: ‘God healed Abimelech’ (20:17), and ‘I am Yahweh who heals you’ (Exodus 15:26). Weakness and disease are real; the God who heals is greater.",
+      "members": [
+        {
+          "strongs": "H2470",
+          "sense": "To be sick, weak, worn.",
+          "anchor": "Genesis 48:1",
+          "en": "sick"
+        },
+        {
+          "strongs": "H4245",
+          "sense": "Sickness, disease.",
+          "anchor": "Exodus 15:26",
+          "en": "diseases"
+        },
+        {
+          "strongs": "H7495",
+          "sense": "To heal, to mend, to make whole.",
+          "anchor": "Genesis 20:17",
+          "en": "healed"
+        }
+      ]
+    },
+    {
+      "id": "redeem-hebrew",
+      "name": "Redeem & Ransom",
+      "lang": "Hebrew",
+      "english": [
+        "redeemed",
+        "redeem"
+      ],
+      "intro": "גָּאַל (gaal) is to redeem as the next of kin — the family redeemer (goel) who buys back a relative’s land, frees him from slavery, or avenges his blood: Jacob calls God ‘the angel who has redeemed me from all evil’ (48:16). פָּדָה (padah) is to ransom, to release by paying a price: ‘you shall redeem all the firstborn of man among your sons’ (Exodus 13:13). gaal stresses the relationship; padah the price paid.",
+      "members": [
+        {
+          "strongs": "H1350",
+          "sense": "To redeem as next of kin; to buy back, avenge, deliver.",
+          "anchor": "Genesis 48:16",
+          "en": "redeemed"
+        },
+        {
+          "strongs": "H6299",
+          "sense": "To ransom, to redeem by paying a price; to release.",
+          "anchor": "Exodus 13:13",
+          "en": "redeem"
+        }
+      ]
+    },
+    {
       "id": "oath-hebrew",
       "name": "Swear & Oath",
       "lang": "Hebrew",
