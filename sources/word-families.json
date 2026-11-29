@@ -3045,7 +3045,8 @@
         "power",
         "mighty",
         "strong",
-        "strength"
+        "strength",
+        "prevailed"
       ],
       "intro": "Zechariah 4:6 sets two Hebrew strength-words against the Spirit: ‘Not by might, nor by power’.",
       "members": [
@@ -3078,6 +3079,12 @@
           "sense": "Strength — might, security, stronghold.",
           "anchor": "Psalm 46:1",
           "en": "strength"
+        },
+        {
+          "strongs": "H1396",
+          "sense": "To be strong, to prevail, to rise in strength — the verb behind גִּבּוֹר, a mighty man.",
+          "anchor": "Genesis 7:18",
+          "en": "rose"
         }
       ]
     },
