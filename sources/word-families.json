@@ -3089,7 +3089,8 @@
         "time",
         "day",
         "feasts",
-        "forever"
+        "forever",
+        "years"
       ],
       "intro": "Hebrew distinguishes the season for something, the day, the appointed time and the long age.",
       "members": [
@@ -3116,6 +3117,207 @@
           "sense": "Olam — age, long duration, forever.",
           "anchor": "Malachi 1:4",
           "en": "forever"
+        },
+        {
+          "strongs": "H8141",
+          "sense": "Year — a full cycle of the seasons.",
+          "anchor": "Genesis 1:14",
+          "en": "years"
+        }
+      ]
+    },
+    {
+      "id": "create-hebrew",
+      "name": "Create, Make & Form",
+      "lang": "Hebrew",
+      "english": [
+        "created",
+        "made",
+        "formed",
+        "make"
+      ],
+      "intro": "Genesis uses three Hebrew verbs for God’s work of creation. בָּרָא (bara) is used in the Old Testament only with God as its subject: to create, to bring into being what was not there. עָשָׂה (asah) is the ordinary word for making or doing, used of God and of people alike. יָצַר (yatsar) is the potter’s word: to form, to mould by hand. Genesis 1 alternates bara and asah; Genesis 2:7 shows God as the potter who forms man from the ground.",
+      "members": [
+        {
+          "strongs": "H1254",
+          "sense": "To create — used only of God: to bring into being what did not exist.",
+          "anchor": "Genesis 1:1",
+          "en": "created"
+        },
+        {
+          "strongs": "H6213",
+          "sense": "To make, to do — the everyday word for making, used of God and people.",
+          "anchor": "Genesis 1:7",
+          "en": "made"
+        },
+        {
+          "strongs": "H3335",
+          "sense": "To form, to mould — the potter shaping clay with his hands.",
+          "anchor": "Genesis 2:7",
+          "en": "formed"
+        }
+      ]
+    },
+    {
+      "id": "image-hebrew",
+      "name": "Image & Likeness",
+      "lang": "Hebrew",
+      "english": [
+        "image",
+        "likeness"
+      ],
+      "intro": "Genesis 1:26–27 uses two words for what makes humanity unique. צֶלֶם (tselem) is an image, a representation — the word used for statues that stand for a king or a god. דְּמוּת (demuth) is a likeness, a resemblance. Together they say that people are made to represent God on earth and to resemble Him.",
+      "members": [
+        {
+          "strongs": "H6754",
+          "sense": "Image — a representation, like a statue standing for a king.",
+          "anchor": "Genesis 1:27",
+          "en": "image"
+        },
+        {
+          "strongs": "H1823",
+          "sense": "Likeness — a resemblance, what something is like.",
+          "anchor": "Genesis 1:26",
+          "en": "likeness"
+        }
+      ]
+    },
+    {
+      "id": "earth-hebrew",
+      "name": "Earth, Land & Ground",
+      "lang": "Hebrew",
+      "english": [
+        "earth",
+        "ground",
+        "land"
+      ],
+      "intro": "English ‘earth’ hides two Hebrew words. אֶרֶץ (erets) is the earth as a whole, or a land or country. אֲדָמָה (adamah) is the ground, the soil that is farmed — and it gives its name to אָדָם (adam), man, who was formed from it (Genesis 2:7).",
+      "members": [
+        {
+          "strongs": "H776",
+          "sense": "Earth, land — the whole earth, or a particular land or country.",
+          "anchor": "Genesis 1:1",
+          "en": "earth"
+        },
+        {
+          "strongs": "H127",
+          "sense": "Ground, soil — the red earth that is tilled, from which אָדָם (man) was formed.",
+          "anchor": "Genesis 2:7",
+          "en": "ground"
+        }
+      ]
+    },
+    {
+      "id": "rule-hebrew",
+      "name": "Rule, Dominion & Subdue",
+      "lang": "Hebrew",
+      "english": [
+        "dominion",
+        "subdue",
+        "rule"
+      ],
+      "intro": "Genesis 1 uses three words for ruling. מָשַׁל (mashal) is the general word: to rule, to govern, used of the sun and moon ruling day and night. רָדָה (radah) is to have dominion, to tread down — the word for humanity’s rule over the creatures. כָּבַשׁ (kabash) is to subdue, to bring under control. The commission to rule is given to the image of God, so it is rule that reflects His care, not tyranny.",
+      "members": [
+        {
+          "strongs": "H4910",
+          "sense": "To rule, to govern — the general word for ruling.",
+          "anchor": "Genesis 1:16",
+          "en": "rule"
+        },
+        {
+          "strongs": "H7287",
+          "sense": "To have dominion — to tread down, to hold sway over.",
+          "anchor": "Genesis 1:26",
+          "en": "dominion"
+        },
+        {
+          "strongs": "H3533",
+          "sense": "To subdue — to bring under control.",
+          "anchor": "Genesis 1:28",
+          "en": "subdue"
+        }
+      ]
+    },
+    {
+      "id": "spirit-hebrew",
+      "name": "Spirit, Breath & Wind",
+      "lang": "Hebrew",
+      "english": [
+        "Spirit",
+        "breath",
+        "wind"
+      ],
+      "intro": "רוּחַ (ruach) means wind, breath and spirit — the same word for all three, so that God’s Spirit is His living breath and power. נְשָׁמָה (neshamah) is breath, the breath of life that God breathed into the first man.",
+      "members": [
+        {
+          "strongs": "H7307",
+          "sense": "Spirit, wind, breath — the moving air, and God’s own Spirit.",
+          "anchor": "Genesis 1:2",
+          "en": "Spirit"
+        },
+        {
+          "strongs": "H5397",
+          "sense": "Breath — the breath of life, given by God.",
+          "anchor": "Genesis 2:7",
+          "en": "breath"
+        }
+      ]
+    },
+    {
+      "id": "life-hebrew",
+      "name": "Life, Living & Soul",
+      "lang": "Hebrew",
+      "english": [
+        "living",
+        "life",
+        "soul"
+      ],
+      "intro": "נֶפֶשׁ (nephesh) is a living, breathing being — often translated ‘soul’, but meaning the whole living person or creature, not a part inside it. חַי (chay) is alive, living, and as a noun ‘life’. Genesis calls both animals and the first man נֶפֶשׁ חַיָּה, ‘a living creature’ / ‘a living soul’ (1:20; 2:7).",
+      "members": [
+        {
+          "strongs": "H5315",
+          "sense": "Soul, living being — the whole breathing creature or person.",
+          "anchor": "Genesis 2:7",
+          "en": "soul"
+        },
+        {
+          "strongs": "H2416",
+          "sense": "Living, alive; life — what has life in it.",
+          "anchor": "Genesis 1:20",
+          "en": "living"
+        }
+      ]
+    },
+    {
+      "id": "bless-hebrew",
+      "name": "Bless & Curse",
+      "lang": "Hebrew",
+      "english": [
+        "blessed",
+        "bless",
+        "cursed",
+        "curse",
+        "contempt"
+      ],
+      "intro": "בָרַךְ (barak) is to bless — to speak and give good, fruitfulness and life. Its opposite comes in two words. אָרַר (arar) is to curse, to bind under a curse; קָלַל (qalal) is to make light of, to treat with contempt. In Genesis 12:3 God uses both: He will curse (arar) the one who treats Abram lightly (qalal).",
+      "members": [
+        {
+          "strongs": "H1288",
+          "sense": "To bless — to speak and give good, fruitfulness and life.",
+          "anchor": "Genesis 1:22",
+          "en": "blessed"
+        },
+        {
+          "strongs": "H779",
+          "sense": "To curse — to bind under a curse, the opposite of blessing.",
+          "anchor": "Genesis 3:14",
+          "en": "cursed"
+        },
+        {
+          "strongs": "H7043",
+          "sense": "To treat lightly, to treat with contempt — to make light of someone.",
+          "anchor": "Genesis 12:3",
+          "en": "contempt"
         }
       ]
     }
