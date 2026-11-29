@@ -8,7 +8,9 @@ The lists are kept as a record of what was fixed. Add new items here if a check 
 
 ## 1. Re-fetch the one-chapter books (do this before Philemon, 2 John, 3 John, Jude)
 
-**Done 2026-11-23 with a stand-in.** bible-api.com is blocked from the cloud session, so the four files were filled
+**Done properly 2026-11-29.** bible-api.com was allowed for the cloud session, and `NODE_USE_ENV_PROXY=1 node build/fetch-nt.mjs` replaced the four stand-ins with the same WEB edition as the other books. bible-api also numbers 3 John with **14** verses, so the script now asks for 1:1-14 (it had asked for 15 and got a 404). Every existing quotation still matched (G2 all books exit 0).
+
+**Earlier, 2026-11-23, with a stand-in.** bible-api.com is blocked from the cloud session, so the four files were filled
 from the `world-english-bible` npm package 1.0.1 (a newer WEB revision; each file's `source` says so). That edition
 has **14** verses in 3 John (it joins the old 14–15). Running `node build/fetch-nt.mjs` anywhere bible-api.com can be
 reached replaces these stand-ins with the same edition as the other books — do that before or soon after writing them.
@@ -30,7 +32,7 @@ node -e "for (const b of ['philemon','2john','3john','jude']) console.log(b, req
 
 - [x] Philemon has 25 verses
 - [x] 2 John has 13 verses
-- [x] 3 John has 14 verses (npm edition; bible-api has 15)
+- [x] 3 John has 14 verses (both editions)
 - [x] Jude has 25 verses
 
 ---

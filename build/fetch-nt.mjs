@@ -29,7 +29,7 @@ const API = {
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // Single-chapter books: bible-api reads "jude 1" as Jude 1:1 (one verse), so ask for the full range.
-const SINGLE = { philemon: 25, '2john': 13, '3john': 15, jude: 25 };
+const SINGLE = { philemon: 25, '2john': 13, '3john': 14, jude: 25 };
 
 async function fetchChapter(id, ch) {
   const ref = SINGLE[id] ? `${ch}:1-${SINGLE[id]}` : String(ch);
