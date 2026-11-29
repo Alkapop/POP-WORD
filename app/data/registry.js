@@ -13,27 +13,64 @@ window.POP_REGISTER_CONTENT = function (bookId, content) {
   if (b) b.available = true;
 };
 
-/* ── The shelf ─────────────────────────────────────────────── */
-window.POP_REGISTER_BOOK({
-  id: 'zephaniah', name: 'Zephaniah', order: 36, testament: 'OT', chapters: 3,
-  tagline: 'The Day of the LORD — and the God who sings over His remnant.',
-  available: false
+/* ── The Old Testament — one scroll, five sections ────────────
+   Every book is listed from the start; a book stays sealed until its
+   data file registers content (POP_REGISTER_CONTENT sets available). */
+[
+  ['genesis', 'Genesis', 1, 50, 'law', 'In the beginning — creation, the fall, and the promise to Abraham.'],
+  ['exodus', 'Exodus', 2, 40, 'law', 'Out of Egypt — the God who redeems, gives His law, and comes to dwell.'],
+  ['leviticus', 'Leviticus', 3, 27, 'law', 'Be holy, for I am holy — the way into the presence of God.'],
+  ['numbers', 'Numbers', 4, 36, 'law', 'Forty years in the wilderness — unbelief, faithfulness, and the road home.'],
+  ['deuteronomy', 'Deuteronomy', 5, 34, 'law', 'Hear, O Israel — love the LORD your God with all your heart.'],
+  ['joshua', 'Joshua', 6, 24, 'history', 'Be strong and courageous — the land of promise is taken.'],
+  ['judges', 'Judges', 7, 21, 'history', 'Everyone did what was right in his own eyes — and God still raised deliverers.'],
+  ['ruth', 'Ruth', 8, 4, 'history', 'Your people shall be my people — the kinsman-redeemer.'],
+  ['1samuel', '1 Samuel', 9, 31, 'history', 'From the last judge to the first kings — the LORD looks at the heart.'],
+  ['2samuel', '2 Samuel', 10, 24, 'history', 'David’s throne — a covenant forever, and the cost of sin.'],
+  ['1kings', '1 Kings', 11, 22, 'history', 'Solomon’s glory, a divided kingdom, and Elijah on Carmel.'],
+  ['2kings', '2 Kings', 12, 25, 'history', 'Kings who turned away, prophets who called back — and exile.'],
+  ['1chronicles', '1 Chronicles', 13, 29, 'history', 'The line of promise and David’s preparation for the house of God.'],
+  ['2chronicles', '2 Chronicles', 14, 36, 'history', 'If My people humble themselves and pray — the temple and its kings.'],
+  ['ezra', 'Ezra', 15, 10, 'history', 'Return and rebuild — the altar, the temple, and the Law restored.'],
+  ['nehemiah', 'Nehemiah', 16, 13, 'history', 'The joy of the LORD is your strength — the walls rise again.'],
+  ['esther', 'Esther', 17, 10, 'history', 'For such a time as this — the hidden hand of God.'],
+  ['job', 'Job', 18, 42, 'poetry', 'Where were you when I laid the foundations of the earth?'],
+  ['psalms', 'Psalms', 19, 150, 'poetry', 'The prayer book of God’s people — every cry, every song.'],
+  ['proverbs', 'Proverbs', 20, 31, 'poetry', 'The fear of the LORD is the beginning of wisdom.'],
+  ['ecclesiastes', 'Ecclesiastes', 21, 12, 'poetry', 'Vanity under the sun — fear God and keep His commandments.'],
+  ['songofsolomon', 'Song of Solomon', 22, 8, 'poetry', 'Love as strong as death — the song of songs.'],
+  ['isaiah', 'Isaiah', 23, 66, 'major', 'Holy, holy, holy — the Servant who was pierced for our transgressions.'],
+  ['jeremiah', 'Jeremiah', 24, 52, 'major', 'The weeping prophet and the promise of a new covenant.'],
+  ['lamentations', 'Lamentations', 25, 5, 'major', 'His mercies are new every morning — grief over a fallen city.'],
+  ['ezekiel', 'Ezekiel', 26, 48, 'major', 'Dry bones live — the glory departs and returns.'],
+  ['daniel', 'Daniel', 27, 12, 'major', 'Faithful in Babylon — the kingdom that will never be destroyed.'],
+  ['hosea', 'Hosea', 28, 14, 'minor', 'A faithful husband and an unfaithful bride — the LORD’s relentless love.'],
+  ['joel', 'Joel', 29, 3, 'minor', 'I will pour out My Spirit on all flesh — the Day of the LORD.'],
+  ['amos', 'Amos', 30, 9, 'minor', 'Let justice roll down like waters.'],
+  ['obadiah', 'Obadiah', 31, 1, 'minor', 'The pride of Edom brought low — the kingdom shall be the LORD’s.'],
+  ['jonah', 'Jonah', 32, 4, 'minor', 'A runaway prophet and a God who relents over a repentant city.'],
+  ['micah', 'Micah', 33, 7, 'minor', 'Do justly, love mercy, walk humbly — a ruler from Bethlehem.'],
+  ['nahum', 'Nahum', 34, 3, 'minor', 'The LORD is slow to anger — and Nineveh falls.'],
+  ['habakkuk', 'Habakkuk', 35, 3, 'minor', 'The righteous will live by faith — waiting on the watchtower.'],
+  ['zephaniah', 'Zephaniah', 36, 3, 'minor', 'The Day of the LORD — and the God who sings over His remnant.'],
+  ['haggai', 'Haggai', 37, 2, 'minor', 'Consider your ways — build the house of the LORD.'],
+  ['zechariah', 'Zechariah', 38, 14, 'minor', 'Visions in the night — your King is coming to you.'],
+  ['malachi', 'Malachi', 39, 4, 'minor', 'The final burden — before four hundred years of silence.']
+].forEach(function (b) {
+  window.POP_REGISTER_BOOK({
+    id: b[0], name: b[1], order: b[2], testament: 'OT', chapters: b[3],
+    section: b[4], tagline: b[5], available: false
+  });
 });
-window.POP_REGISTER_BOOK({
-  id: 'haggai', name: 'Haggai', order: 37, testament: 'OT', chapters: 2,
-  tagline: 'Consider your ways — build the house of the LORD.',
-  available: false
-});
-window.POP_REGISTER_BOOK({
-  id: 'zechariah', name: 'Zechariah', order: 38, testament: 'OT', chapters: 14,
-  tagline: 'Visions in the night — your King is coming to you.',
-  available: false
-});
-window.POP_REGISTER_BOOK({
-  id: 'malachi', name: 'Malachi', order: 39, testament: 'OT', chapters: 4,
-  tagline: 'The final burden — before four hundred years of silence.',
-  available: false
-});
+
+/* The five sections of the Old Testament scroll, in canonical order. */
+window.POP.otSections = [
+  { id: 'law', title: 'The Law', sub: 'Torah · the five books of Moses' },
+  { id: 'history', title: 'History', sub: 'From the conquest to the return' },
+  { id: 'poetry', title: 'Poetry & Wisdom', sub: 'Songs, prayers and the fear of the LORD' },
+  { id: 'major', title: 'The Major Prophets', sub: 'The great scrolls of the prophets' },
+  { id: 'minor', title: 'The Minor Prophets', sub: 'The Book of the Twelve' }
+];
 
 /* ── The New Testament ─────────────────────────────────────── */
 [

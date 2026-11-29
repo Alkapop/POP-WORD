@@ -656,3 +656,150 @@ body::after {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
   html { scroll-behavior: auto; }
 }
+
+/* ═══ The Old Testament scroll (home) ═══════════════════════════════
+   Parchment between two wooden rods. The sheet is clipped to --reveal
+   (set by js/scroll.js as the page scrolls) and the lower rod rides on
+   the edge of what is unrolled. Without JS or with reduced motion the
+   scroll is simply open. */
+body[data-theme="dark"] {
+  --parch: #2b2318; --parch-2: #241d14; --parch-edge: rgba(0,0,0,0.55);
+  --parch-ink: #eadfc7; --parch-soft: #bfae8c; --parch-line: rgba(201,164,92,0.22);
+  --wood: #5a3d22; --wood-2: #2e1e10; --wood-hi: #8a6239;
+  --wax: #8e2a1f; --wax-2: #5e150f; --wax-hi: #c4553f;
+}
+body[data-theme="light"] {
+  --parch: #efe1bf; --parch-2: #e4d1a6; --parch-edge: rgba(110,80,30,0.38);
+  --parch-ink: #3a2c17; --parch-soft: #6f5a36; --parch-line: rgba(120,90,35,0.28);
+  --wood: #7a5230; --wood-2: #4a2f17; --wood-hi: #b08455;
+  --wax: #a3301f; --wax-2: #6e1a10; --wax-hi: #d8644a;
+}
+
+.ot-scroll { --reveal: 100%; position: relative; margin: 3.2rem auto 2.4rem; max-width: 60rem; padding: 0 0.6rem; }
+.scroll-rod {
+  position: relative; z-index: 3; height: 1.35rem; margin: 0 -0.6rem;
+  border-radius: 0.7rem;
+  background: linear-gradient(180deg, var(--wood-hi) 0%, var(--wood) 38%, var(--wood-2) 100%);
+  box-shadow: 0 6px 14px -6px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.12);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.scroll-rod .knob {
+  width: 1.9rem; height: 1.9rem; margin: 0 -0.95rem; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, var(--gold-bright), var(--gold) 45%, var(--wood-2) 100%);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.55);
+}
+.scroll-rod.bottom { position: absolute; left: 0.6rem; right: 0.6rem; margin: 0 -0.6rem; bottom: -0.85rem; }
+/* while js/scroll.js drives the unroll, the lower rod rides on the unrolled edge */
+.ot-scroll.rolling .scroll-rod.bottom { bottom: auto; top: calc(0.8rem + var(--reveal) - 0.55rem); }
+.ot-scroll.rolling.unrolled .scroll-rod.bottom { top: auto; bottom: -0.85rem; }
+
+.scroll-sheet {
+  position: relative; z-index: 1;
+  margin-top: -0.55rem;
+  color: var(--parch-ink);
+  background:
+    radial-gradient(120% 60% at 0% 0%, rgba(0,0,0,0.10), transparent 55%),
+    radial-gradient(90% 70% at 100% 100%, rgba(0,0,0,0.12), transparent 60%),
+    radial-gradient(30% 18% at 72% 22%, rgba(120,80,20,0.08), transparent 70%),
+    repeating-linear-gradient(0deg, transparent 0 3px, rgba(0,0,0,0.018) 3px 4px),
+    linear-gradient(90deg, var(--parch-2), var(--parch) 12%, var(--parch) 88%, var(--parch-2));
+  box-shadow: inset 0 0 40px var(--parch-edge), var(--card-shadow);
+  clip-path: inset(0 0 calc(100% - var(--reveal)) 0);
+}
+.scroll-inner { padding: clamp(1.6rem, 4vw, 2.8rem) clamp(1.1rem, 4vw, 3rem) 2.6rem; }
+
+.scroll-head { text-align: center; padding-bottom: 1rem; border-bottom: 1px solid var(--parch-line); margin-bottom: 0.6rem; }
+.scroll-kicker { font-family: var(--font-ui); font-size: 0.68rem; letter-spacing: 0.45em; text-transform: uppercase; color: var(--parch-soft); }
+.scroll-head h2 { font-family: var(--font-display); font-size: clamp(1.9rem, 5vw, 2.8rem); letter-spacing: 0.08em; margin: 0.2rem 0 0.3rem; }
+.scroll-count { font-family: var(--font-ui); font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--wax-hi); }
+
+.scroll-sec { margin-top: 1.8rem; }
+.scroll-sec-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1rem; margin-bottom: 0.9rem; }
+.scroll-sec-head h3 { font-family: var(--font-display); font-size: 1.35rem; letter-spacing: 0.05em; }
+.scroll-sec-head span { font-style: italic; color: var(--parch-soft); font-size: 0.9rem; }
+.scroll-sec-head::after { content: ""; flex: 1 1 4rem; height: 1px; background: linear-gradient(90deg, var(--parch-line), transparent); }
+
+.scroll-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.7rem 1rem; }
+.scroll-book {
+  display: flex; gap: 0.85rem; align-items: flex-start; text-align: left;
+  font-family: var(--font-body); color: inherit; background: transparent;
+  border: 0; border-bottom: 1px dashed var(--parch-line); padding: 0.55rem 0.2rem 0.75rem;
+}
+.scroll-book.open { cursor: pointer; transition: transform 0.35s var(--ease-lux); }
+.scroll-book.open:hover, .scroll-book.open:focus-visible { transform: translateX(4px); }
+.scroll-book.open:hover .sb-name { color: var(--wax); }
+.scroll-book.sealed { opacity: 0.78; }
+.sb-body { display: flex; flex-direction: column; min-width: 0; }
+.sb-num { font-family: var(--font-ui); font-size: 0.62rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--parch-soft); }
+.sb-name { font-family: var(--font-display); font-size: 1.22rem; letter-spacing: 0.03em; line-height: 1.25; transition: color 0.3s; }
+.sb-tag { font-size: 0.84rem; font-style: italic; color: var(--parch-soft); line-height: 1.45; }
+.sb-meta { margin-top: 0.25rem; font-family: var(--font-ui); font-size: 0.66rem; letter-spacing: 0.12em; color: var(--parch-soft); }
+.scroll-book.open .sb-meta { color: var(--wax-hi); }
+
+/* the wax seal; a broken seal is two halves drawn apart */
+.seal { position: relative; flex: 0 0 2.5rem; width: 2.5rem; height: 2.5rem; margin-top: 0.15rem; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.35)); }
+.seal svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.seal .seal-wax { fill: var(--wax); }
+.seal .seal-ring { fill: none; stroke: var(--wax-2); stroke-width: 1.6; }
+.seal .seal-mark { fill: var(--wax-hi); }
+.seal.broken svg:first-child { clip-path: polygon(0 0, 56% 0, 44% 46%, 58% 100%, 0 100%); }
+.seal.broken svg:last-child { clip-path: polygon(56% 0, 100% 0, 100% 100%, 58% 100%, 44% 46%); }
+.scroll-sec.seen .seal.broken svg:first-child { animation: seal-l 0.9s var(--ease-lux) calc(var(--i, 0) * 80ms + 0.25s) both; }
+.scroll-sec.seen .seal.broken svg:last-child { animation: seal-r 0.9s var(--ease-lux) calc(var(--i, 0) * 80ms + 0.25s) both; }
+@keyframes seal-l { from { transform: none; } to { transform: translate(-3px, 2px) rotate(-14deg); } }
+@keyframes seal-r { from { transform: none; } to { transform: translate(3px, -1px) rotate(11deg); } }
+.scroll-sec.seen .scroll-book { animation: ink-in 0.8s var(--ease-lux) calc(var(--i, 0) * 60ms) both; }
+
+/* ═══ Old Testament reading — parchment, ink and the progress rod ═══ */
+#view[data-testament="OT"] .doc,
+#view[data-testament="OT"] .path { position: relative; }
+#view[data-testament="OT"] .doc::before {
+  content: ""; position: absolute; inset: -1rem -1.2rem; z-index: -1; border-radius: 6px; pointer-events: none;
+  background:
+    radial-gradient(110% 40% at 50% 0%, rgba(0,0,0,0.06), transparent 60%),
+    repeating-linear-gradient(0deg, transparent 0 3px, rgba(0,0,0,0.015) 3px 4px),
+    linear-gradient(90deg, var(--parch-2), var(--parch) 10%, var(--parch) 90%, var(--parch-2));
+  box-shadow: inset 0 0 60px var(--parch-edge);
+  opacity: 0.38;
+}
+/* sections unroll downward instead of sliding up. The clip sits on the
+   section's contents, not on the observed .reveal itself: an element clipped
+   to nothing never counts as intersecting, so it would never unroll. */
+#view[data-testament="OT"] .reveal { transform: none; opacity: 0; transition: opacity 0.6s ease; }
+#view[data-testament="OT"] .reveal > * { clip-path: inset(0 0 100% 0); transition: clip-path 1.15s var(--ease-lux); }
+#view[data-testament="OT"] .reveal.seen { opacity: 1; }
+#view[data-testament="OT"] .reveal.seen > * { clip-path: inset(-3rem -3rem -3rem -3rem); }
+/* verses ink in, a wave at a time */
+#view[data-testament="OT"] .reveal.seen .scripture-frame .verse { animation: ink-in 0.9s var(--ease-lux) calc(var(--i, 0) * 70ms) both; }
+@keyframes ink-in {
+  from { opacity: 0; filter: blur(3px); letter-spacing: 0.02em; }
+  to { opacity: 1; filter: none; letter-spacing: normal; }
+}
+/* the title drifts and fades as you scroll (parallax) */
+#view[data-testament="OT"] .doc-title,
+#view[data-testament="OT"] .journey-head {
+  transform: translateY(var(--py, 0)); opacity: var(--pf, 1); will-change: transform;
+}
+
+#scroll-rod { position: fixed; left: clamp(0.35rem, 1.2vw, 1rem); top: 5rem; bottom: 2rem; width: 0.9rem; z-index: 5; pointer-events: none; --p: 0; }
+#scroll-rod .rod-track { position: absolute; left: 50%; top: 0; bottom: 0; width: 3px; transform: translateX(-50%); border-radius: 2px; background: var(--hairline); overflow: hidden; }
+#scroll-rod .rod-fill { position: absolute; left: 0; right: 0; top: 0; height: calc(var(--p) * 100%); background: linear-gradient(180deg, var(--gold-dim), var(--gold)); }
+#scroll-rod .rod-knob {
+  position: absolute; left: 0; width: 0.9rem; height: 1.6rem; border-radius: 0.45rem;
+  top: calc(var(--p) * (100% - 1.6rem));
+  background: linear-gradient(90deg, var(--wood-2), var(--wood-hi) 45%, var(--wood) 70%, var(--wood-2));
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5), 0 0 0 1px var(--gold-dim);
+}
+@media (max-width: 640px) { #scroll-rod { left: 0.15rem; width: 0.6rem; } #scroll-rod .rod-knob { width: 0.6rem; height: 1.2rem; top: calc(var(--p) * (100% - 1.2rem)); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-sheet { clip-path: none; }
+  .scroll-sec.seen .seal.broken svg, .scroll-sec.seen .scroll-book,
+  #view[data-testament="OT"] .reveal.seen .scripture-frame .verse { animation: none; }
+  .scroll-sec.seen .seal.broken svg:first-child { transform: translate(-3px, 2px) rotate(-14deg); }
+  .scroll-sec.seen .seal.broken svg:last-child { transform: translate(3px, -1px) rotate(11deg); }
+  #view[data-testament="OT"] .reveal { opacity: 1; transition: none; }
+  #view[data-testament="OT"] .reveal > * { clip-path: none; transition: none; }
+  #view[data-testament="OT"] .doc-title, #view[data-testament="OT"] .journey-head { transform: none; opacity: 1; }
+}
+@media (max-width: 640px) { #view[data-testament="OT"] .doc::before { inset: -0.6rem -0.5rem; } }
