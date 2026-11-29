@@ -3004,7 +3004,8 @@
         "transgressions",
         "sinners",
         "sinning",
-        "guilt"
+        "guilt",
+        "faults"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -3049,6 +3050,12 @@
           "sense": "Guilt, a fault; a guilt offering.",
           "anchor": "Genesis 26:10",
           "en": "guilt"
+        },
+        {
+          "strongs": "H2399",
+          "sense": "A sin, a fault — the offence and its guilt.",
+          "anchor": "Genesis 41:9",
+          "en": "faults"
         }
       ]
     },
@@ -3686,6 +3693,12 @@
           "sense": "To grieve, to hurt, to be pained — the verb behind עִצָּבוֹן.",
           "anchor": "Genesis 6:6",
           "en": "grieved"
+        },
+        {
+          "strongs": "H5999",
+          "sense": "Toil, wearisome labour; trouble.",
+          "anchor": "Genesis 41:51",
+          "en": "toil"
         }
       ]
     },
@@ -3695,7 +3708,8 @@
       "lang": "Hebrew",
       "english": [
         "wise",
-        "wisdom"
+        "wisdom",
+        "discreet"
       ],
       "intro": "שָׂכַל (sakal) is to be prudent, to have insight, to act wisely — the fruit seemed ‘to be desired to make one wise’ (3:6). חָכָם (chakam) is wise, skilful; חׇכְמָה (chokmah) is wisdom, the skill of living well — and of craftsmanship, filled by God’s Spirit (Exodus 31:3). True wisdom begins with the fear of the LORD; the wisdom grasped in the garden was wisdom without Him.",
       "members": [
@@ -3716,6 +3730,12 @@
           "sense": "Wisdom — the skill of living well, and skill in craft.",
           "anchor": "Exodus 31:3",
           "en": "wisdom"
+        },
+        {
+          "strongs": "H995",
+          "sense": "To discern, to understand — to separate mentally, to see clearly.",
+          "anchor": "Genesis 41:33",
+          "en": "discreet"
         }
       ]
     },
@@ -4869,6 +4889,32 @@
           "sense": "A shrine prostitute — a woman ‘consecrated’ to a Canaanite cult.",
           "anchor": "Genesis 38:21",
           "en": "prostitute"
+        }
+      ]
+    },
+    {
+      "id": "forget-hebrew",
+      "name": "Forget & Neglect",
+      "lang": "Hebrew",
+      "english": [
+        "forgot",
+        "forget",
+        "forgets",
+        "forgotten"
+      ],
+      "intro": "שָׁכַח (shakach) is to forget through inattention, to let something slip from mind: the cupbearer ‘forgot’ Joseph (40:23); the years of plenty ‘will be forgotten’ (41:30). נָשָׁה (nashah) is to make forget, to cause something to recede: Joseph names Manasseh because ‘God has made me forget all my toil’ (41:51). One forgetting is neglect; the other is healing.",
+      "members": [
+        {
+          "strongs": "H7911",
+          "sense": "To forget, to be oblivious through neglect or inattention.",
+          "anchor": "Genesis 40:23",
+          "en": "forgot"
+        },
+        {
+          "strongs": "H5382",
+          "sense": "To forget; causatively, to make forget, to cause to recede from memory.",
+          "anchor": "Genesis 41:51",
+          "en": "forget"
         }
       ]
     },
