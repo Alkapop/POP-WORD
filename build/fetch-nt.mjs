@@ -1,6 +1,8 @@
-/* Fetch the World English Bible text for every New Testament chapter into
-   sources/bible/<book>-<n>.json. Polite, rate-limit-aware, resumable
-   (skips chapters already on disk). Run: node build/fetch-nt.mjs */
+/* Fetch the World English Bible text into sources/bible/<book>-<n>.json.
+   Polite, rate-limit-aware, resumable (skips chapters already on disk).
+   Run: node build/fetch-nt.mjs                    — every New Testament chapter
+        node build/fetch-nt.mjs genesis:50 exodus:40 — any books, as id:chapters
+   Behind the session proxy, set NODE_USE_ENV_PROXY=1. */
 import { writeFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +11,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'sources', 'bible');
 mkdirSync(OUT, { recursive: true });
 
-const BOOKS = [
+const NT_BOOKS = [
   ['matthew', 28], ['mark', 16], ['luke', 24], ['john', 21], ['acts', 28],
   ['romans', 16], ['1corinthians', 16], ['2corinthians', 13], ['galatians', 6],
   ['ephesians', 6], ['philippians', 4], ['colossians', 4], ['1thessalonians', 5],
@@ -17,6 +19,10 @@ const BOOKS = [
   ['philemon', 1], ['hebrews', 13], ['james', 5], ['1peter', 5], ['2peter', 3],
   ['1john', 5], ['2john', 1], ['3john', 1], ['jude', 1], ['revelation', 22]
 ];
+const ARGS = process.argv.slice(2).map(a => { const [id, n] = a.split(':'); return [id, Number(n)]; });
+if (ARGS.some(([id, n]) => !id || !(n > 0))) { console.error('usage: node build/fetch-nt.mjs <book>:<chapters> ...'); process.exit(2); }
+const BOOKS = ARGS.length ? ARGS : NT_BOOKS;
+
 // bible-api slugs use spaces/words; map our file ids to its query form.
 const API = {
   '1corinthians': '1 corinthians', '2corinthians': '2 corinthians',

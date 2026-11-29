@@ -48,8 +48,10 @@ window.POPRender = (function () {
       { t: 'NT', title: 'The New Testament' }
     ];
     groups.forEach(function (g) {
-      var list = window.POP.books.filter(function (b) { return (b.testament || 'OT') === g.t; });
+      var list = window.POP.books.filter(function (b) { return (b.testament || 'OT') === g.t; })
+        .sort(function (a, b) { return a.order - b.order; });
       if (!list.length) return;
+      if (g.t === 'OT') { h += otScroll(list, progress); return; }
       var live = list.filter(function (b) { return b.available; }).length;
       h += '<div class="shelf-title rise">' + esc(g.title) +
         '<span class="shelf-count">' + live + ' / ' + list.length + ' ready</span></div>';
@@ -71,6 +73,59 @@ window.POPRender = (function () {
       });
       h += '</div>';
     });
+    return h;
+  }
+
+  /* ── The Old Testament scroll ─────────────────────────────────
+     One parchment scroll between two rods. It unrolls as the reader
+     scrolls (app.js sets --reveal). Books are grouped in five sections;
+     an unbuilt book carries a wax seal, a built one shows the seal broken. */
+  var SEAL = '<svg viewBox="0 0 40 40" aria-hidden="true">' +
+    '<path class="seal-wax" d="M20 2.5c2.6 0 3.6 2.2 5.9 2.9 2.4.7 4.6-.6 6.3 1.1 1.7 1.7.4 3.9 1.1 6.3.7 2.3 2.9 3.3 2.9 5.9s-2.2 3.6-2.9 5.9c-.7 2.4.6 4.6-1.1 6.3-1.7 1.7-3.9.4-6.3 1.1-2.3.7-3.3 2.9-5.9 2.9s-3.6-2.2-5.9-2.9c-2.4-.7-4.6.6-6.3-1.1-1.7-1.7-.4-3.9-1.1-6.3C4.7 23.3 2.5 22.3 2.5 19.7s2.2-3.6 2.9-5.9c.7-2.4-.6-4.6 1.1-6.3 1.7-1.7 3.9-.4 6.3-1.1C16.4 4.7 17.4 2.5 20 2.5z"/>' +
+    '<circle class="seal-ring" cx="20" cy="19.7" r="10.2"/>' +
+    '<path class="seal-mark" d="M20 12.2c.5 3.6 1.8 4.9 5.4 5.4-3.6.5-4.9 1.8-5.4 5.4-.5-3.6-1.8-4.9-5.4-5.4 3.6-.5 4.9-1.8 5.4-5.4z"/>' +
+    '</svg>';
+
+  function otScroll(list, progress) {
+    var live = list.filter(function (b) { return b.available; }).length;
+    var secs = window.POP.otSections || [{ id: '', title: 'The Old Testament', sub: '' }];
+    var h = '<section class="ot-scroll" aria-label="The Old Testament scroll">';
+    h += '<div class="scroll-rod top" aria-hidden="true"><span class="knob"></span><span class="knob"></span></div>';
+    h += '<div class="scroll-sheet"><div class="scroll-inner">';
+    h += '<header class="scroll-head rise"><span class="scroll-kicker">The Scroll of the</span>' +
+      '<h2>Old Testament</h2><span class="scroll-count">' + live + ' of ' + list.length + ' unsealed</span></header>';
+    secs.forEach(function (sec) {
+      var books = list.filter(function (b) { return !sec.id || b.section === sec.id; });
+      if (!books.length) return;
+      h += '<div class="scroll-sec reveal" data-sec="' + esc(sec.id) + '">';
+      h += '<div class="scroll-sec-head"><h3>' + esc(sec.title) + '</h3><span>' + esc(sec.sub) + '</span></div>';
+      h += '<div class="scroll-list">';
+      books.forEach(function (b, i) {
+        var d = 'style="--i:' + i + '"';
+        var ch = b.chapters + ' chapter' + (b.chapters === 1 ? '' : 's');
+        if (b.available) {
+          var docs = bookDocKeys(b);
+          var done = docs.filter(function (k) { return progress[b.id + ':' + k]; }).length;
+          h += '<button class="scroll-book open" ' + d + ' data-book="' + b.id + '">';
+          h += '<span class="seal broken">' + SEAL + SEAL + '</span>';
+          h += '<span class="sb-body"><span class="sb-num">Book ' + b.order + ' · ' + ch + '</span>';
+          h += '<span class="sb-name">' + esc(b.name) + '</span><span class="sb-tag">' + esc(b.tagline) + '</span>';
+          h += '<span class="sb-meta">' + (done === docs.length ? 'Mastered' : done + ' / ' + docs.length + ' walked') + '</span></span>';
+          h += '</button>';
+        } else {
+          h += '<div class="scroll-book sealed" ' + d + ' role="note" aria-label="' + esc(b.name) + ' — sealed, coming soon">';
+          h += '<span class="seal">' + SEAL + '</span>';
+          h += '<span class="sb-body"><span class="sb-num">Book ' + b.order + ' · ' + ch + '</span>';
+          h += '<span class="sb-name">' + esc(b.name) + '</span><span class="sb-tag">' + esc(b.tagline) + '</span>';
+          h += '<span class="sb-meta">Sealed · coming soon</span></span>';
+          h += '</div>';
+        }
+      });
+      h += '</div></div>';
+    });
+    h += '</div></div>';
+    h += '<div class="scroll-rod bottom" aria-hidden="true"><span class="knob"></span><span class="knob"></span></div>';
+    h += '</section>';
     return h;
   }
 

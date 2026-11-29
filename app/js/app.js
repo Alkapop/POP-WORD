@@ -45,6 +45,7 @@
       view.focus({ preventScroll: true });
       window.scrollTo(0, 0);
       observeReveals();
+      POPScroll.mount(view);
       if (parts[0] === 'read' && parts[3]) focusVerse(parts[3]);
     }, 180);
   }
@@ -71,6 +72,7 @@
   /* ── Views ────────────────────────────────────────────────── */
   function renderHome() {
     view.innerHTML = POPRender.home(progress());
+    view.removeAttribute('data-testament');
   }
 
   function getBook(id) {
@@ -82,6 +84,7 @@
     if (!b) return renderHome();
     view.innerHTML = POPRender.journey(b, window.POP.content[bookId], progress());
     view.setAttribute('data-book', bookId);
+    view.setAttribute('data-testament', b.testament || 'OT');
   }
 
   function docSeq(b, content) {
@@ -118,6 +121,7 @@
     view.innerHTML = html;
     view.setAttribute('data-book', bookId);
     view.setAttribute('data-doc', docKey);
+    view.setAttribute('data-testament', b.testament || 'OT');
   }
 
   /* ── Reveal on scroll ─────────────────────────────────────── */
@@ -193,7 +197,7 @@
       if (!isOpen && window.POPSound) POPSound.tick();
       return;
     }
-    if ((t = e.target.closest('.book-card')) && t.getAttribute('data-book')) {
+    if ((t = e.target.closest('.book-card, .scroll-book.open')) && t.getAttribute('data-book')) {
       go('#/book/' + t.getAttribute('data-book'));
       return;
     }
