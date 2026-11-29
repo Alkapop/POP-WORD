@@ -3401,7 +3401,8 @@
         "living",
         "life",
         "soul",
-        "live"
+        "live",
+        "preserve life"
       ],
       "intro": "נֶפֶשׁ (nephesh) is a living, breathing being — often translated ‘soul’, but meaning the whole living person or creature, not a part inside it. חַי (chay) is alive, living, and as a noun ‘life’. Genesis calls both animals and the first man נֶפֶשׁ חַיָּה, ‘a living creature’ / ‘a living soul’ (1:20; 2:7).",
       "members": [
@@ -3422,6 +3423,12 @@
           "sense": "To live, to stay alive; to keep alive.",
           "anchor": "Genesis 3:22",
           "en": "live"
+        },
+        {
+          "strongs": "H4241",
+          "sense": "Preservation of life; sustenance.",
+          "anchor": "Genesis 45:5",
+          "en": "preserve life"
         }
       ]
     },
@@ -3998,7 +4005,8 @@
         "fear",
         "dread",
         "terror",
-        "trembled"
+        "trembled",
+        "terrified"
       ],
       "intro": "Hebrew has many words for fear. יָרֵא (yare) is the common verb: to be afraid — and also to revere, as in ‘the fear of the LORD’. מוֹרָא (mora) is fear, awe, the fear something inspires. חַת (chath) is dread, terror that shatters. פַּחַד (pachad) is sudden alarm, trembling — Jacob even calls God ‘the Fear of Isaac’ (31:42). אֵימָה (eymah) is terror, horror, like the darkness that fell on Abram (15:12).",
       "members": [
@@ -4055,6 +4063,12 @@
           "sense": "Terror, dread — a fear that paralyses.",
           "anchor": "Genesis 35:5",
           "en": "terror"
+        },
+        {
+          "strongs": "H926",
+          "sense": "To be terrified, dismayed, suddenly alarmed.",
+          "anchor": "Genesis 45:3",
+          "en": "terrified"
         }
       ]
     },
@@ -4954,6 +4968,31 @@
       ]
     },
     {
+      "id": "remnant-hebrew",
+      "name": "Remain, Left & Remnant",
+      "lang": "Hebrew",
+      "english": [
+        "remained",
+        "left",
+        "remnant"
+      ],
+      "intro": "שָׁאַר (shaar) is to remain, to be left over: after the flood ‘only Noah was left’ (7:23). שְׁאֵרִית (sheerit) is the remnant — the part that survives disaster and carries the future: ‘God sent me before you to preserve for you a remnant in the earth’ (45:7). The prophets build on it: God always keeps a remnant through judgement.",
+      "members": [
+        {
+          "strongs": "H7604",
+          "sense": "To remain, to be left over; to leave behind.",
+          "anchor": "Genesis 7:23",
+          "en": "left"
+        },
+        {
+          "strongs": "H7611",
+          "sense": "A remnant, a surviving portion.",
+          "anchor": "Genesis 45:7",
+          "en": "remnant"
+        }
+      ]
+    },
+    {
       "id": "oath-hebrew",
       "name": "Swear & Oath",
       "lang": "Hebrew",
@@ -5118,6 +5157,12 @@
           "sense": "Mourning, lamenting — in grief.",
           "anchor": "Genesis 37:35",
           "en": "mourning"
+        },
+        {
+          "strongs": "H1065",
+          "sense": "Weeping, tears — the noun of בָּכָה.",
+          "anchor": "Genesis 45:2",
+          "en": "wept"
         }
       ]
     }

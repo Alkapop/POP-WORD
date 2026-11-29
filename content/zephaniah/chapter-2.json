@@ -10,7 +10,12 @@
       "text": "Gather yourselves together, yes, gather together, you nation that has no shame,",
       "understanding": "After the terror of chapter 1, the first word is not 'run' but 'gather' — a verb built from the Hebrew for stubble, as if God is saying: see yourselves as dry straw before the fire, and huddle low together. The 'nation that has no shame' has lost the ability to blush at its own sin — and a nation that cannot blush will not repent on its own.",
       "words": [
-        { "strongs": "H7197", "hebrew": "קָשַׁשׁ", "translit": "qashash", "english": "gather (as stubble)" }
+        {
+          "strongs": "H7197",
+          "hebrew": "קָשַׁשׁ",
+          "translit": "qashash",
+          "english": "gather (as stubble)"
+        }
       ]
     },
     {
@@ -23,9 +28,24 @@
       "text": "Seek Yahweh, all you humble of the land, who have kept his ordinances. Seek righteousness. Seek humility. It may be that you will be hidden in the day of Yahweh’s anger.",
       "understanding": "This is the hinge verse of the whole book: a threefold command — seek the LORD Himself, seek righteousness, seek humility — addressed to the anavim, the bowed-low ones who still keep His word. The promise — 'it may be that you will be hidden' (sathar) — carries the prophet's own name inside it: Tsephanyah, 'the LORD has hidden/treasured.' The name is the sermon.",
       "words": [
-        { "strongs": "H1245", "hebrew": "בָּקַשׁ", "translit": "baqash", "english": "seek" },
-        { "strongs": "H6035", "hebrew": "עָנָו", "translit": "anav", "english": "humble, meek" },
-        { "strongs": "H5641", "hebrew": "סָתַר", "translit": "sathar", "english": "be hidden" }
+        {
+          "strongs": "H1245",
+          "hebrew": "בָּקַשׁ",
+          "translit": "baqash",
+          "english": "seek"
+        },
+        {
+          "strongs": "H6035",
+          "hebrew": "עָנָו",
+          "translit": "anav",
+          "english": "humble, meek"
+        },
+        {
+          "strongs": "H5641",
+          "hebrew": "סָתַר",
+          "translit": "sathar",
+          "english": "be hidden"
+        }
       ]
     },
     {
@@ -46,10 +66,20 @@
     {
       "v": 7,
       "text": "The coast will be for the remnant of the house of Judah. They will find pasture. In the houses of Ashkelon, they will lie down in the evening, for Yahweh, their God, will visit them, and restore them.",
-      "understanding": "Here the remnant theme surfaces: the she'erith, the surviving portion, will graze flocks on Philistia's coast and sleep unafraid in the very houses of Ashkelon. 'Visit' is paqad — God personally coming to attend to His people's case. Judgment on the nations turns out to be the clearing of ground for the humble.",
+      "understanding": "Here the remnant theme surfaces: the she'erith, the surviving portion, will graze flocks on Philistia's coast and sleep unafraid in the very houses of Ashkelon. 'Visit' is paqad — God personally coming to attend to His people's case. Judgment on the nations turns out to be the clearing of ground for the humble. שְׁאֵרִית is from the Hebrew remnant family — a remnant, a surviving portion.",
       "words": [
-        { "strongs": "H7611", "hebrew": "שְׁאֵרִית", "translit": "she'erith", "english": "remnant" },
-        { "strongs": "H6485", "hebrew": "פָּקַד", "translit": "paqad", "english": "visit" }
+        {
+          "strongs": "H7611",
+          "hebrew": "שְׁאֵרִית",
+          "translit": "she'erith",
+          "english": "remnant"
+        },
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "paqad",
+          "english": "visit"
+        }
       ]
     },
     {
@@ -60,9 +90,14 @@
     {
       "v": 9,
       "text": "Therefore as I live, says Yahweh of Armies, the God of Israel, surely Moab will be as Sodom, and the children of Ammon as Gomorrah, a possession of nettles, and salt pits, and a perpetual desolation. The remnant of my people will plunder them, and the survivors of my nation will inherit them.",
-      "understanding": "God swears by His own life — the strongest oath in existence — and the sentence is drenched in irony: Moab and Ammon were born from Lot's family after God rescued them out of Sodom (Genesis 19). The children of the rescued become the very wasteland their ancestor fled — and again the remnant inherits what the proud lose.",
+      "understanding": "God swears by His own life — the strongest oath in existence — and the sentence is drenched in irony: Moab and Ammon were born from Lot's family after God rescued them out of Sodom (Genesis 19). The children of the rescued become the very wasteland their ancestor fled — and again the remnant inherits what the proud lose. שְׁאֵרִית is from the Hebrew remnant family — a remnant, a surviving portion.",
       "words": [
-        { "strongs": "H7611", "hebrew": "שְׁאֵרִית", "translit": "she'erith", "english": "remnant" }
+        {
+          "strongs": "H7611",
+          "hebrew": "שְׁאֵרִית",
+          "translit": "she'erith",
+          "english": "remnant"
+        }
       ]
     },
     {
@@ -70,7 +105,12 @@
       "text": "This they will have for their pride, because they have reproached and magnified themselves against the people of Yahweh of Armies.",
       "understanding": "The charge-sheet is one word: gaon — swelling pride. They mocked 'the people of Yahweh of Armies,' and God takes that personally: to sneer at God's people is to magnify yourself against God Himself.",
       "words": [
-        { "strongs": "H1347", "hebrew": "גָּאוֹן", "translit": "gaon", "english": "pride" }
+        {
+          "strongs": "H1347",
+          "hebrew": "גָּאוֹן",
+          "translit": "gaon",
+          "english": "pride"
+        }
       ]
     },
     {
@@ -127,12 +167,30 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Summons to the Shameless (v. 1-2)", "body": "Gather yourselves like stubble before the fire — three 'befores' mark a real but closing window of repentance." },
-      { "label": "The Threefold Seek (v. 3)", "body": "Seek the LORD, seek righteousness, seek humility — the humble of the land are offered hiddenness in the day of anger." },
-      { "label": "West — Philistia (v. 4-7)", "body": "The four cities fall in a chant of wordplays, and the coast becomes pasture for the remnant of Judah." },
-      { "label": "East — Moab and Ammon (v. 8-11)", "body": "Sodom's fate for the proud children of Sodom's survivor; God famishes the idols and gathers worship from every shore." },
-      { "label": "South — Cush (v. 12)", "body": "One verse, one sword — distance is no defense against 'my sword.'" },
-      { "label": "North — Assyria and Nineveh (v. 13-15)", "body": "The superpower that said 'I am, and there is no one besides me' becomes a dry ruin where animals lie down." }
+      {
+        "label": "The Summons to the Shameless (v. 1-2)",
+        "body": "Gather yourselves like stubble before the fire — three 'befores' mark a real but closing window of repentance."
+      },
+      {
+        "label": "The Threefold Seek (v. 3)",
+        "body": "Seek the LORD, seek righteousness, seek humility — the humble of the land are offered hiddenness in the day of anger."
+      },
+      {
+        "label": "West — Philistia (v. 4-7)",
+        "body": "The four cities fall in a chant of wordplays, and the coast becomes pasture for the remnant of Judah."
+      },
+      {
+        "label": "East — Moab and Ammon (v. 8-11)",
+        "body": "Sodom's fate for the proud children of Sodom's survivor; God famishes the idols and gathers worship from every shore."
+      },
+      {
+        "label": "South — Cush (v. 12)",
+        "body": "One verse, one sword — distance is no defense against 'my sword.'"
+      },
+      {
+        "label": "North — Assyria and Nineveh (v. 13-15)",
+        "body": "The superpower that said 'I am, and there is no one besides me' becomes a dry ruin where animals lie down."
+      }
     ],
     "sections": [
       {
