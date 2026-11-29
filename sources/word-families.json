@@ -3852,7 +3852,8 @@
       "english": [
         "destroy",
         "corrupt",
-        "corrupted"
+        "corrupted",
+        "destroyed"
       ],
       "intro": "English ‘destroy’ hides two different Hebrew pictures in the flood story. מָחָה (machah) is to wipe away, to blot out, like wiping writing off a tablet (6:7; 7:4, 23). שָׁחַת (shachat) is to ruin, to spoil, to corrupt — and it is used both for what people did and for what God does: the earth ‘was corrupt’ (shachat), all flesh ‘had corrupted’ (shachat) its way, so God will ‘destroy’ (shachat) it (6:11–13). Judgement gives sin its own result.",
       "members": [
@@ -3867,6 +3868,12 @@
           "sense": "To ruin, to spoil, to corrupt; to destroy.",
           "anchor": "Genesis 6:13",
           "en": "destroy"
+        },
+        {
+          "strongs": "H8045",
+          "sense": "To destroy, to wipe out completely.",
+          "anchor": "Genesis 34:30",
+          "en": "destroyed"
         }
       ]
     },
@@ -4407,7 +4414,8 @@
         "child",
         "boy",
         "young man",
-        "young men"
+        "young men",
+        "little ones"
       ],
       "intro": "יֶלֶד (yeled) is ‘one born’ — a child, seen from the side of birth and family: ‘The child grew, and was weaned’ (21:8). נַעַר (naar) is a boy or youth, seen from the side of age and activity — a lad, often a young servant: God ‘heard the voice of the boy’ (21:17). Genesis 21 uses both of Ishmael: yeled when Hagar cannot bear to watch her child die (21:16), naar when God hears and answers.",
       "members": [
@@ -4422,6 +4430,12 @@
           "sense": "A boy, a youth — a lad from infancy to young manhood, often a servant.",
           "anchor": "Genesis 21:12",
           "en": "boy"
+        },
+        {
+          "strongs": "H2945",
+          "sense": "Little ones — the small children of a household.",
+          "anchor": "Genesis 34:29",
+          "en": "little ones"
         }
       ]
     },
@@ -4719,6 +4733,37 @@
           "sense": "To strive, to persist, to prevail — the root of Israel.",
           "anchor": "Genesis 32:28",
           "en": "fought"
+        }
+      ]
+    },
+    {
+      "id": "clean-hebrew",
+      "name": "Clean, Unclean & Defile",
+      "lang": "Hebrew",
+      "english": [
+        "clean",
+        "unclean",
+        "defiled"
+      ],
+      "intro": "טָהוֹר (tahor) is clean, pure — fit to come near God: Noah took seven pairs of ‘every clean animal’ (7:2). טָמֵא (tame) is the opposite: as an adjective, unclean, unfit for God’s presence (Haggai 2:13); as a verb, to defile, to make unclean — the word used three times of what Shechem did to Dinah (34:5, 13, 27). Clean and unclean are not about hygiene but about fitness to belong to the holy God.",
+      "members": [
+        {
+          "strongs": "H2889",
+          "sense": "Clean, pure — ceremonially and morally fit for God.",
+          "anchor": "Genesis 7:2",
+          "en": "clean"
+        },
+        {
+          "strongs": "H2930",
+          "sense": "To be or make unclean; to defile.",
+          "anchor": "Genesis 34:5",
+          "en": "defiled"
+        },
+        {
+          "strongs": "H2931",
+          "sense": "Unclean, defiled — unfit for God’s presence.",
+          "anchor": "Haggai 2:13",
+          "en": "unclean"
         }
       ]
     },
