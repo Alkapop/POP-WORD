@@ -3988,6 +3988,12 @@
           "sense": "Sojourning, pilgrimage — a life lived as a guest.",
           "anchor": "Genesis 47:9",
           "en": "pilgrimage"
+        },
+        {
+          "strongs": "H5236",
+          "sense": "Foreignness, foreign — an outsider from another people (‘son of a foreigner’).",
+          "anchor": "Genesis 17:12",
+          "en": "foreigner"
         }
       ]
     },
@@ -4101,6 +4107,39 @@
           "sense": "Poor, afflicted, humble — the one who is pressed down.",
           "anchor": "Exodus 22:25",
           "en": "poor"
+        }
+      ]
+    },
+    {
+      "id": "whole-hebrew",
+      "name": "Whole, Blameless & Complete",
+      "lang": "Hebrew",
+      "english": [
+        "blameless",
+        "quiet",
+        "full",
+        "perfect",
+        "complete"
+      ],
+      "intro": "תָּמִים (tamim) is whole, complete, without blemish — used of sacrificial animals ‘without defect’, and of people who are wholehearted and blameless before God: Noah (6:9), and Abram, told ‘walk before me, and be blameless’ (17:1). It does not mean sinless, but undivided. תָּם (tam) is plain, simple, whole-hearted — Jacob was ‘a quiet man’ (25:27); Job was ‘blameless’. שָׁלֵם (shalem) is whole, complete, full, at peace — the root of shalom: the Amorites’ iniquity was ‘not yet full’ (15:16).",
+      "members": [
+        {
+          "strongs": "H8549",
+          "sense": "Whole, complete, without blemish; blameless, wholehearted.",
+          "anchor": "Genesis 17:1",
+          "en": "blameless"
+        },
+        {
+          "strongs": "H8535",
+          "sense": "Plain, simple, whole-hearted; complete, blameless.",
+          "anchor": "Genesis 25:27",
+          "en": "quiet"
+        },
+        {
+          "strongs": "H8003",
+          "sense": "Whole, complete, full; at peace — the root of shalom.",
+          "anchor": "Genesis 15:16",
+          "en": "full"
         }
       ]
     }
