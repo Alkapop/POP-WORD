@@ -1,0 +1,902 @@
+{
+  "type": "chapterStudy",
+  "book": "3 John",
+  "chapter": 1,
+  "chapterTitle": "Gaius, Diotrephes and Demetrius",
+  "themeTitle": "“That We May Be Fellow Workers for the Truth”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "The elder to Gaius the beloved, whom I love in truth.",
+      "understanding": "Ὁ πρεσβύτερος Γαΐῳ τῷ ἀγαπητῷ, “The elder to Gaius the beloved” — πρεσβύτερος; Γάϊος, one of the commonest Roman names (several Christians bore it: Romans 16:23; Acts 19:29). ἀγαπητός, from the love family: dearly loved. ὃν ἐγὼ ἀγαπῶ ἐν ἀληθείᾳ, “whom I love in truth” — ἀγαπάω, also from the love family; ἀλήθεια: the opening words of 2 John (2 John 1:1). Four times the elder calls him ‘beloved’ (vv. 1, 2, 5, 11).",
+      "words": [
+        {
+          "strongs": "G4245",
+          "hebrew": "πρεσβύτερος",
+          "translit": "presbýteros",
+          "english": "elder"
+        },
+        {
+          "strongs": "G1050",
+          "hebrew": "Γάϊος",
+          "translit": "Gáïos",
+          "english": "Gaius"
+        },
+        {
+          "strongs": "G27",
+          "hebrew": "ἀγαπητός",
+          "translit": "agapētós",
+          "english": "beloved"
+        },
+        {
+          "strongs": "G25",
+          "hebrew": "ἀγαπάω",
+          "translit": "agapáō",
+          "english": "love"
+        },
+        {
+          "strongs": "G225",
+          "hebrew": "ἀλήθεια",
+          "translit": "alḗtheia",
+          "english": "truth"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers.",
+      "understanding": "Ἀγαπητέ, περὶ πάντων εὔχομαί σε εὐοδοῦσθαι καὶ ὑγιαίνειν, “Beloved, I pray that you may prosper in all things and be healthy” — ἀγαπητός, from the love family; εὔχομαι, from the pray family: to wish or pray, the general word, as distinct from προσεύχομαι, prayer addressed to God; εὐοδόω, literally ‘to have a good journey’, to go well; ὑγιαίνω, to be in good health. A common letter greeting, but sincere. καθὼς εὐοδοῦταί σου ἡ ψυχή, “even as your soul prospers” — ψυχή, from the life family: the inner person. The elder wants Gaius's outward life to match the health of his soul — not the other way round. This verse is no promise that every believer will be wealthy; it is a pastor's prayer for a friend.",
+      "words": [
+        {
+          "strongs": "G27",
+          "hebrew": "ἀγαπητός",
+          "translit": "agapētós",
+          "english": "Beloved"
+        },
+        {
+          "strongs": "G2172",
+          "hebrew": "εὔχομαι",
+          "translit": "eúchomai",
+          "english": "pray"
+        },
+        {
+          "strongs": "G2137",
+          "hebrew": "εὐοδόω",
+          "translit": "euodóō",
+          "english": "prosper"
+        },
+        {
+          "strongs": "G5198",
+          "hebrew": "ὑγιαίνω",
+          "translit": "hygiaínō",
+          "english": "healthy"
+        },
+        {
+          "strongs": "G5590",
+          "hebrew": "ψυχή",
+          "translit": "psychḗ",
+          "english": "soul"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "For I rejoiced greatly, when brothers came and testified about your truth, even as you walk in truth.",
+      "understanding": "ἐχάρην γὰρ λίαν ἐρχομένων ἀδελφῶν καὶ μαρτυρούντων σου τῇ ἀληθείᾳ, “For I rejoiced greatly, when brothers came and testified about your truth” — μαρτυρέω, from the witness family: returning travellers bore witness to Gaius's faithfulness. καθὼς σὺ ἐν ἀληθείᾳ περιπατεῖς, “even as you walk in truth” — περιπατέω: truth lived out, day by day.",
+      "words": [
+        {
+          "strongs": "G5463",
+          "hebrew": "χαίρω",
+          "translit": "chaírō",
+          "english": "rejoiced"
+        },
+        {
+          "strongs": "G3029",
+          "hebrew": "λίαν",
+          "translit": "lían",
+          "english": "greatly"
+        },
+        {
+          "strongs": "G2064",
+          "hebrew": "ἔρχομαι",
+          "translit": "érchomai",
+          "english": "came"
+        },
+        {
+          "strongs": "G80",
+          "hebrew": "ἀδελφός",
+          "translit": "adelphós",
+          "english": "brothers"
+        },
+        {
+          "strongs": "G3140",
+          "hebrew": "μαρτυρέω",
+          "translit": "martyréō",
+          "english": "testified"
+        },
+        {
+          "strongs": "G225",
+          "hebrew": "ἀλήθεια",
+          "translit": "alḗtheia",
+          "english": "truth"
+        },
+        {
+          "strongs": "G4043",
+          "hebrew": "περιπατέω",
+          "translit": "peripatéō",
+          "english": "walk"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "I have no greater joy than this, to hear about my children walking in truth.",
+      "understanding": "μειζοτέραν τούτων οὐκ ἔχω χαράν, “I have no greater joy than this” — χαρά. ἵνα ἀκούω τὰ ἐμὰ τέκνα ἐν τῇ ἀληθείᾳ περιπατοῦντα, “to hear about my children walking in truth” — τέκνον, from the children family: Gaius may have come to faith through the elder. The greatest joy of a spiritual parent is not success, numbers or comfort, but faithfulness in those they love.",
+      "words": [
+        {
+          "strongs": "G3186",
+          "hebrew": "μειζότερος",
+          "translit": "meizóteros",
+          "english": "greater"
+        },
+        {
+          "strongs": "G2192",
+          "hebrew": "ἔχω",
+          "translit": "échō",
+          "english": "have"
+        },
+        {
+          "strongs": "G5479",
+          "hebrew": "χαρά",
+          "translit": "chará",
+          "english": "joy"
+        },
+        {
+          "strongs": "G191",
+          "hebrew": "ἀκούω",
+          "translit": "akoúō",
+          "english": "hear"
+        },
+        {
+          "strongs": "G1699",
+          "hebrew": "ἐμός",
+          "translit": "emós",
+          "english": "my"
+        },
+        {
+          "strongs": "G5043",
+          "hebrew": "τέκνον",
+          "translit": "téknon",
+          "english": "children"
+        },
+        {
+          "strongs": "G4043",
+          "hebrew": "περιπατέω",
+          "translit": "peripatéō",
+          "english": "walking"
+        },
+        {
+          "strongs": "G225",
+          "hebrew": "ἀλήθεια",
+          "translit": "alḗtheia",
+          "english": "truth"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "Beloved, you do a faithful work in whatever you accomplish for those who are brothers and strangers.",
+      "understanding": "Ἀγαπητέ, πιστὸν ποιεῖς ὃ ἐὰν ἐργάσῃ εἰς τοὺς ἀδελφοὺς καὶ τοῦτο ξένους, “Beloved, you do a faithful work in whatever you accomplish for those who are brothers and strangers” — ἀγαπητός, from the love family; πιστός, faithful; ἐργάζομαι, from the work family: whatever work he does for them; ξένος, a stranger. Gaius welcomed believers he had never met before. Hospitality to strangers is a work of faith.",
+      "words": [
+        {
+          "strongs": "G27",
+          "hebrew": "ἀγαπητός",
+          "translit": "agapētós",
+          "english": "Beloved"
+        },
+        {
+          "strongs": "G4103",
+          "hebrew": "πιστός",
+          "translit": "pistós",
+          "english": "faithful"
+        },
+        {
+          "strongs": "G4160",
+          "hebrew": "ποιέω",
+          "translit": "poiéō",
+          "english": "do"
+        },
+        {
+          "strongs": "G2038",
+          "hebrew": "ἐργάζομαι",
+          "translit": "ergázomai",
+          "english": "accomplish"
+        },
+        {
+          "strongs": "G80",
+          "hebrew": "ἀδελφός",
+          "translit": "adelphós",
+          "english": "brothers"
+        },
+        {
+          "strongs": "G3581",
+          "hebrew": "ξένος",
+          "translit": "xénos",
+          "english": "strangers"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "They have testified about your love before the assembly. You will do well to send them forward on their journey in a way worthy of God,",
+      "understanding": "οἳ ἐμαρτύρησάν σου τῇ ἀγάπῃ ἐνώπιον ἐκκλησίας, “They have testified about your love before the assembly” — μαρτυρέω, from the witness family; ἀγάπη, from the love family; ἐκκλησία: the church where the elder lives heard the report. οὓς καλῶς ποιήσεις προπέμψας ἀξίως τοῦ θεοῦ, “You will do well to send them forward on their journey in a way worthy of God” — καλῶς, from the good family: well, rightly, beautifully, as distinct from ἀγαθός, good in itself; προπέμπω, to send on: a technical term in the early church for supplying travellers with food, money and companions for the next stage; ἀξίως τοῦ θεοῦ, worthy of God: treat God's messengers as you would treat God.",
+      "words": [
+        {
+          "strongs": "G3140",
+          "hebrew": "μαρτυρέω",
+          "translit": "martyréō",
+          "english": "testified"
+        },
+        {
+          "strongs": "G26",
+          "hebrew": "ἀγάπη",
+          "translit": "agápē",
+          "english": "love"
+        },
+        {
+          "strongs": "G1577",
+          "hebrew": "ἐκκλησία",
+          "translit": "ekklēsía",
+          "english": "assembly"
+        },
+        {
+          "strongs": "G2573",
+          "hebrew": "καλῶς",
+          "translit": "kalōs",
+          "english": "well"
+        },
+        {
+          "strongs": "G4160",
+          "hebrew": "ποιέω",
+          "translit": "poiéō",
+          "english": "do"
+        },
+        {
+          "strongs": "G4311",
+          "hebrew": "προπέμπω",
+          "translit": "propémpō",
+          "english": "send them forward"
+        },
+        {
+          "strongs": "G516",
+          "hebrew": "ἀξίως",
+          "translit": "axíōs",
+          "english": "worthy"
+        },
+        {
+          "strongs": "G2316",
+          "hebrew": "θεός",
+          "translit": "theós",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "because for the sake of the Name they went out, taking nothing from the Gentiles.",
+      "understanding": "ὑπὲρ γὰρ τοῦ ὀνόματος ἐξῆλθαν, “because for the sake of the Name they went out” — ὄνομα: the Name of Jesus, so sacred it needs no further description (Acts 5:41). μηδὲν λαμβάνοντες ἀπὸ τῶν ἐθνικῶν, “taking nothing from the Gentiles” — ἐθνικός, pagans, unbelievers. Unlike the travelling philosophers and religious beggars of the day, these missionaries refused to take money from those they preached to, so that the gospel would be free (1 Corinthians 9:18). They depended on the church.",
+      "words": [
+        {
+          "strongs": "G5228",
+          "hebrew": "ὑπέρ",
+          "translit": "hypér",
+          "english": "for the sake"
+        },
+        {
+          "strongs": "G3686",
+          "hebrew": "ὄνομα",
+          "translit": "ónoma",
+          "english": "Name"
+        },
+        {
+          "strongs": "G1831",
+          "hebrew": "ἐξέρχομαι",
+          "translit": "exérchomai",
+          "english": "went out"
+        },
+        {
+          "strongs": "G3367",
+          "hebrew": "μηδείς",
+          "translit": "mēdeís",
+          "english": "nothing"
+        },
+        {
+          "strongs": "G2983",
+          "hebrew": "λαμβάνω",
+          "translit": "lambánō",
+          "english": "taking"
+        },
+        {
+          "strongs": "G1482",
+          "hebrew": "ἐθνικός",
+          "translit": "ethnikós",
+          "english": "Gentiles"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "We therefore ought to receive such, that we may be fellow workers for the truth.",
+      "understanding": "ἡμεῖς οὖν ὀφείλομεν ὑπολαμβάνειν τοὺς τοιούτους, “We therefore ought to receive such” — ὀφείλω, to owe: it is a debt, a duty; ὑπολαμβάνω, to take up, to support. The opposite of 2 John 10: welcome the true workers. ἵνα συνεργοὶ γινώμεθα τῇ ἀληθείᾳ, “that we may be fellow workers for the truth” — συνεργός, a co-worker. Those who send and support share in the work of those who go.",
+      "words": [
+        {
+          "strongs": "G2249",
+          "hebrew": "ἡμεῖς",
+          "translit": "hēmeîs",
+          "english": "We"
+        },
+        {
+          "strongs": "G3784",
+          "hebrew": "ὀφείλω",
+          "translit": "opheílō",
+          "english": "ought"
+        },
+        {
+          "strongs": "G5274",
+          "hebrew": "ὑπολαμβάνω",
+          "translit": "hypolambánō",
+          "english": "receive"
+        },
+        {
+          "strongs": "G5108",
+          "hebrew": "τοιοῦτος",
+          "translit": "toioûtos",
+          "english": "such"
+        },
+        {
+          "strongs": "G4904",
+          "hebrew": "συνεργός",
+          "translit": "synergós",
+          "english": "fellow workers"
+        },
+        {
+          "strongs": "G225",
+          "hebrew": "ἀλήθεια",
+          "translit": "alḗtheia",
+          "english": "truth"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "I wrote to the assembly, but Diotrephes, who loves to be first among them, doesn’t accept what we say.",
+      "understanding": "Ἔγραψά τι τῇ ἐκκλησίᾳ, “I wrote to the assembly” — perhaps a letter now lost, or 2 John. ἀλλ᾽ ὁ φιλοπρωτεύων αὐτῶν Διοτρέφης οὐκ ἐπιδέχεται ἡμᾶς, “but Diotrephes, who loves to be first among them, doesn’t accept what we say” — φιλοπρωτεύω, ‘first-loving’, found only here: ambitious for the top place. His name means ‘nourished by Zeus’. ἐπιδέχομαι, to accept, to receive: he refuses both the elder's authority and his messengers. Jesus said, ‘whoever desires to be first among you shall be your bondservant’.",
+      "words": [
+        {
+          "strongs": "G1125",
+          "hebrew": "γράφω",
+          "translit": "gráphō",
+          "english": "wrote"
+        },
+        {
+          "strongs": "G1577",
+          "hebrew": "ἐκκλησία",
+          "translit": "ekklēsía",
+          "english": "assembly"
+        },
+        {
+          "strongs": "G5383",
+          "hebrew": "φιλοπρωτεύω",
+          "translit": "philoprōteúō",
+          "english": "loves to be first"
+        },
+        {
+          "strongs": "G1361",
+          "hebrew": "Διοτρεφής",
+          "translit": "Diotrephḗs",
+          "english": "Diotrephes"
+        },
+        {
+          "strongs": "G1926",
+          "hebrew": "ἐπιδέχομαι",
+          "translit": "epidéchomai",
+          "english": "accept"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Therefore if I come, I will call attention to his deeds which he does, unjustly accusing us with wicked words. Not content with this, neither does he himself receive the brothers, and those who would, he forbids and throws out of the assembly.",
+      "understanding": "διὰ τοῦτο, ἐὰν ἔλθω, ὑπομνήσω αὐτοῦ τὰ ἔργα ἃ ποιεῖ, “Therefore if I come, I will call attention to his deeds which he does” — ἔργον, from the work family. The elder will deal with it openly. λόγοις πονηροῖς φλυαρῶν ἡμᾶς, “unjustly accusing us with wicked words” — λόγος, from the word family; πονηρός, from the evil family: malicious; φλυαρέω, to talk nonsense, to gossip maliciously. καὶ μὴ ἀρκούμενος ἐπὶ τούτοις οὔτε αὐτὸς ἐπιδέχεται τοὺς ἀδελφούς, “Not content with this, neither does he himself receive the brothers” — καὶ τοὺς βουλομένους κωλύει καὶ ἐκ τῆς ἐκκλησίας ἐκβάλλει, “and those who would, he forbids and throws out of the assembly” — ἐκβάλλω, to drive out: four sins — refusing authority, slander, inhospitality, and expelling the faithful.",
+      "words": [
+        {
+          "strongs": "G2064",
+          "hebrew": "ἔρχομαι",
+          "translit": "érchomai",
+          "english": "come"
+        },
+        {
+          "strongs": "G5279",
+          "hebrew": "ὑπομιμνήσκω",
+          "translit": "hypomimnḗskō",
+          "english": "call attention"
+        },
+        {
+          "strongs": "G2041",
+          "hebrew": "ἔργον",
+          "translit": "érgon",
+          "english": "deeds"
+        },
+        {
+          "strongs": "G4160",
+          "hebrew": "ποιέω",
+          "translit": "poiéō",
+          "english": "does"
+        },
+        {
+          "strongs": "G3056",
+          "hebrew": "λόγος",
+          "translit": "lógos",
+          "english": "words"
+        },
+        {
+          "strongs": "G4190",
+          "hebrew": "πονηρός",
+          "translit": "ponērós",
+          "english": "wicked"
+        },
+        {
+          "strongs": "G5396",
+          "hebrew": "φλυαρέω",
+          "translit": "phlyaréō",
+          "english": "accusing"
+        },
+        {
+          "strongs": "G714",
+          "hebrew": "ἀρκέω",
+          "translit": "arkéō",
+          "english": "content"
+        },
+        {
+          "strongs": "G1926",
+          "hebrew": "ἐπιδέχομαι",
+          "translit": "epidéchomai",
+          "english": "receive"
+        },
+        {
+          "strongs": "G80",
+          "hebrew": "ἀδελφός",
+          "translit": "adelphós",
+          "english": "brothers"
+        },
+        {
+          "strongs": "G1014",
+          "hebrew": "βούλομαι",
+          "translit": "boúlomai",
+          "english": "would"
+        },
+        {
+          "strongs": "G2967",
+          "hebrew": "κωλύω",
+          "translit": "kōlýō",
+          "english": "forbids"
+        },
+        {
+          "strongs": "G1544",
+          "hebrew": "ἐκβάλλω",
+          "translit": "ekbállō",
+          "english": "throws out"
+        },
+        {
+          "strongs": "G1577",
+          "hebrew": "ἐκκλησία",
+          "translit": "ekklēsía",
+          "english": "assembly"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "Beloved, don’t imitate that which is evil, but that which is good. He who does good is of God. He who does evil hasn’t seen God.",
+      "understanding": "Ἀγαπητέ, μὴ μιμοῦ τὸ κακὸν ἀλλὰ τὸ ἀγαθόν, “Beloved, don’t imitate that which is evil, but that which is good” — ἀγαπητός, from the love family; μιμέομαι, to imitate (our ‘mimic’); κακός, from the evil family: bad in itself, as distinct from πονηρός, actively malicious (v. 10); ἀγαθός, from the good family: good in itself and doing good. Don't copy Diotrephes. ὁ ἀγαθοποιῶν ἐκ τοῦ θεοῦ ἐστιν· ὁ κακοποιῶν οὐχ ἑώρακεν τὸν θεόν, “He who does good is of God. He who does evil hasn’t seen God” — ἀγαθοποιέω, from the good family, and κακοποιέω, from the evil family: two verbs, set in exact contrast; ὁράω, from the see family. The test of 1 John in one line: conduct reveals whether a person truly knows God.",
+      "words": [
+        {
+          "strongs": "G27",
+          "hebrew": "ἀγαπητός",
+          "translit": "agapētós",
+          "english": "Beloved"
+        },
+        {
+          "strongs": "G3401",
+          "hebrew": "μιμέομαι",
+          "translit": "miméomai",
+          "english": "imitate"
+        },
+        {
+          "strongs": "G2556",
+          "hebrew": "κακός",
+          "translit": "kakós",
+          "english": "evil"
+        },
+        {
+          "strongs": "G18",
+          "hebrew": "ἀγαθός",
+          "translit": "agathós",
+          "english": "good"
+        },
+        {
+          "strongs": "G15",
+          "hebrew": "ἀγαθοποιέω",
+          "translit": "agathopoiéō",
+          "english": "does good"
+        },
+        {
+          "strongs": "G2316",
+          "hebrew": "θεός",
+          "translit": "theós",
+          "english": "God"
+        },
+        {
+          "strongs": "G2554",
+          "hebrew": "κακοποιέω",
+          "translit": "kakopoiéō",
+          "english": "does evil"
+        },
+        {
+          "strongs": "G3708",
+          "hebrew": "ὁράω",
+          "translit": "horáō",
+          "english": "seen"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Demetrius has the testimony of all, and of the truth itself; yes, we also testify, and you know that our testimony is true.",
+      "understanding": "Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας, “Demetrius has the testimony of all, and of the truth itself” — μαρτυρέω, from the witness family: probably the carrier of this letter, a good example to set beside Diotrephes. Everyone speaks well of him, and his life matches the truth. καὶ ἡμεῖς δὲ μαρτυροῦμεν, καὶ οἶδας ὅτι ἡ μαρτυρία ἡμῶν ἀληθής ἐστιν, “yes, we also testify, and you know that our testimony is true” — μαρτυρέω and μαρτυρία, two members of the witness family; οἶδα, from the know family and the see family; John's own words (John 21:24).",
+      "words": [
+        {
+          "strongs": "G1216",
+          "hebrew": "Δημήτριος",
+          "translit": "Dēmḗtrios",
+          "english": "Demetrius"
+        },
+        {
+          "strongs": "G3140",
+          "hebrew": "μαρτυρέω",
+          "translit": "martyréō",
+          "english": "testimony"
+        },
+        {
+          "strongs": "G225",
+          "hebrew": "ἀλήθεια",
+          "translit": "alḗtheia",
+          "english": "truth"
+        },
+        {
+          "strongs": "G3140",
+          "hebrew": "μαρτυρέω",
+          "translit": "martyréō",
+          "english": "testify"
+        },
+        {
+          "strongs": "G1492",
+          "hebrew": "εἴδω",
+          "translit": "eídō",
+          "english": "know"
+        },
+        {
+          "strongs": "G3141",
+          "hebrew": "μαρτυρία",
+          "translit": "martyría",
+          "english": "testimony"
+        },
+        {
+          "strongs": "G227",
+          "hebrew": "ἀληθής",
+          "translit": "alēthḗs",
+          "english": "true"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "I had many things to write to you, but I am unwilling to write to you with ink and pen;",
+      "understanding": "Πολλὰ εἶχον γράψαι σοι, “I had many things to write to you” — ἀλλ᾽ οὐ θέλω διὰ μέλανος καὶ καλάμου σοι γράφειν, “but I am unwilling to write to you with ink and pen” — μέλαν, ink; κάλαμος, a reed pen: the same word as the measuring reed of Revelation 11:1. Almost the same words as 2 John 12.",
+      "words": [
+        {
+          "strongs": "G4183",
+          "hebrew": "πολύς",
+          "translit": "polýs",
+          "english": "many"
+        },
+        {
+          "strongs": "G2192",
+          "hebrew": "ἔχω",
+          "translit": "échō",
+          "english": "had"
+        },
+        {
+          "strongs": "G1125",
+          "hebrew": "γράφω",
+          "translit": "gráphō",
+          "english": "write"
+        },
+        {
+          "strongs": "G2309",
+          "hebrew": "θέλω",
+          "translit": "thélō",
+          "english": "unwilling"
+        },
+        {
+          "strongs": "G3189",
+          "hebrew": "μέλας",
+          "translit": "mélas",
+          "english": "ink"
+        },
+        {
+          "strongs": "G2563",
+          "hebrew": "κάλαμος",
+          "translit": "kálamos",
+          "english": "pen"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "but I hope to see you soon, and we will speak face to face. Peace be to you. The friends greet you. Greet the friends by name.",
+      "understanding": "ἐλπίζω δὲ εὐθέως σε ἰδεῖν, “but I hope to see you soon” — εἴδω, from the see family (and the know family). καὶ στόμα πρὸς στόμα λαλήσομεν, “and we will speak face to face” — literally ‘mouth to mouth’. Εἰρήνη σοι. ἀσπάζονταί σε οἱ φίλοι. ἀσπάζου τοὺς φίλους κατ᾽ ὄνομα, “Peace be to you. The friends greet you. Greet the friends by name” — εἰρήνη; φίλος, from the love family: a friend, one bound by affection, as distinct from ἀδελφός, a brother. Jesus called His disciples ‘friends’ (John 15:15). ‘By name’: each one known personally, as the Good Shepherd calls His sheep by name. (Some editions number the last sentence as verse 15.)",
+      "words": [
+        {
+          "strongs": "G1679",
+          "hebrew": "ἐλπίζω",
+          "translit": "elpízō",
+          "english": "hope"
+        },
+        {
+          "strongs": "G2112",
+          "hebrew": "εὐθέως",
+          "translit": "euthéōs",
+          "english": "soon"
+        },
+        {
+          "strongs": "G1492",
+          "hebrew": "εἴδω",
+          "translit": "eídō",
+          "english": "see"
+        },
+        {
+          "strongs": "G4750",
+          "hebrew": "στόμα",
+          "translit": "stóma",
+          "english": "face"
+        },
+        {
+          "strongs": "G2980",
+          "hebrew": "λαλέω",
+          "translit": "laléō",
+          "english": "speak"
+        },
+        {
+          "strongs": "G1515",
+          "hebrew": "εἰρήνη",
+          "translit": "eirḗnē",
+          "english": "Peace"
+        },
+        {
+          "strongs": "G782",
+          "hebrew": "ἀσπάζομαι",
+          "translit": "aspázomai",
+          "english": "greet"
+        },
+        {
+          "strongs": "G5384",
+          "hebrew": "φίλος",
+          "translit": "phílos",
+          "english": "friends"
+        },
+        {
+          "strongs": "G3686",
+          "hebrew": "ὄνομα",
+          "translit": "ónoma",
+          "english": "name"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "No Greater Joy",
+      "verseRef": "v. 3-4",
+      "image": "Picture an elderly pastor sitting by a window when travellers arrive with news of a man he led to faith years ago: ‘He is still walking with Christ. His home is open to everyone.’ Tears fill the old man's eyes.",
+      "meaning": "“For I rejoiced greatly, when brothers came and testified about your truth, even as you walk in truth. I have no greater joy than this, to hear about my children walking in truth” (vv. 3–4). The greatest reward of ministry is faithfulness in those you love."
+    },
+    {
+      "title": "Send Them Forward",
+      "verseRef": "v. 5-8",
+      "image": "Picture Gaius at his door at dawn, loading the missionaries' bags with bread, dried fruit and coins, embracing each one and praying over them before they set off down the road toward the next town.",
+      "meaning": "“You will do well to send them forward on their journey in a way worthy of God, because for the sake of the Name they went out” (vv. 6–7). “We therefore ought to receive such, that we may be fellow workers for the truth” (v. 8). Those who send share the reward of those who go."
+    },
+    {
+      "title": "The Man Who Loved to Be First",
+      "verseRef": "v. 9-10",
+      "image": "Picture a church meeting where one man stands at the front, arms folded, blocking the door against the travellers and pointing to members who had welcomed them: ‘Out.’ His voice is loud; the room is silent.",
+      "meaning": "“Diotrephes, who loves to be first among them, doesn’t accept what we say” (v. 9). The love of being first is a poison in any church. Jesus said, ‘If any man wants to be first, he shall be last of all, and servant of all.’"
+    },
+    {
+      "title": "Imitate the Good",
+      "verseRef": "v. 11-12",
+      "image": "Picture two portraits side by side: Diotrephes, proud and controlling; Demetrius, humble and trusted by all. Beneath them, a single word: ‘Imitate.’",
+      "meaning": "“Beloved, don’t imitate that which is evil, but that which is good. He who does good is of God. He who does evil hasn’t seen God” (v. 11). Every Christian becomes like someone. Choose your examples well."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Greeting and Prayer (v. 1-4)",
+        "body": "The elder greets Gaius, whom he loves in truth, prays for his prosperity and health as his soul prospers, and rejoices at reports that he walks in truth; there is no greater joy than to hear that his children walk in truth."
+      },
+      {
+        "label": "Gaius's Hospitality (v. 5-8)",
+        "body": "Gaius is faithful in serving travelling brothers, even strangers, who have spoken of his love before the church; he should send them on in a way worthy of God, because they went out for the Name and took nothing from pagans; believers ought to support such people, to be fellow workers for the truth."
+      },
+      {
+        "label": "Diotrephes' Pride (v. 9-10)",
+        "body": "The elder wrote to the church, but Diotrephes, who loves to be first, rejects his authority; when the elder comes he will expose his deeds — slandering, refusing the brothers, and expelling those who welcome them."
+      },
+      {
+        "label": "Imitate the Good; Demetrius; Closing (v. 11-14)",
+        "body": "Gaius should imitate good, not evil, for whoever does good is from God; Demetrius is well spoken of by all and by the truth itself; the elder has much more to say but hopes to see Gaius soon face to face; peace, and greetings from and to the friends by name."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Gaius: Walking in Truth",
+        "paragraphs": [
+          "3 John is a letter to a friend. “The elder to Gaius the beloved, whom I love in truth” (v. 1). The elder prays for him: “Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers” (v. 2). This was a common greeting in ancient letters, but here it is full of affection. Notice the order: the elder assumes Gaius's soul is healthy and prays that the rest of his life will match it. Some have taken this verse as a promise that God always wants believers to be wealthy and healthy; that reads too much into a friend's prayer. But it does show that God cares for the whole person.",
+          "The elder's joy comes from reports about Gaius's faithfulness: “For I rejoiced greatly, when brothers came and testified about your truth, even as you walk in truth. I have no greater joy than this, to hear about my children walking in truth” (vv. 3–4). For John, truth is not only believed; it is walked in. Gaius's life matched his confession."
+        ]
+      },
+      {
+        "heading": "Fellow Workers for the Truth",
+        "paragraphs": [
+          "Gaius showed his faith especially in hospitality: “Beloved, you do a faithful work in whatever you accomplish for those who are brothers and strangers” (v. 5). In the first century there were few inns, and those that existed were often unsafe and immoral. Travelling Christian workers relied on believers' homes. Gaius welcomed them, even when he did not know them.",
+          "The elder asks him to keep doing it: “You will do well to send them forward on their journey in a way worthy of God” (v. 6). To ‘send forward’ meant to provide food, money and sometimes companions for the next part of the journey. Why? “Because for the sake of the Name they went out, taking nothing from the Gentiles” (v. 7). These missionaries refused to accept money from the pagans they evangelised, so that no one could think the gospel was for sale. That made them dependent on the church.",
+          "And so: “We therefore ought to receive such, that we may be fellow workers for the truth” (v. 8). This is one of the clearest New Testament principles of mission. Not everyone goes, but everyone can share in the work. Those who welcome, feed, fund and pray for gospel workers become their partners. It is the opposite of 2 John 10: true workers must be supported as generously as false teachers must be refused."
+        ]
+      },
+      {
+        "heading": "Diotrephes: Loving to Be First",
+        "paragraphs": [
+          "Not everyone in the church was like Gaius. “I wrote to the assembly, but Diotrephes, who loves to be first among them, doesn’t accept what we say” (v. 9). The Greek word φιλοπρωτεύω means ‘to love being first’. Diotrephes was not a false teacher; there is no hint that his doctrine was wrong. His problem was his heart: he wanted control.",
+          "His pride showed in four ways (v. 10). He rejected the elder's authority. He slandered him “with wicked words”. He refused to welcome the travelling brothers. And he expelled from the church those who did welcome them. Pride always isolates: it refuses those above, slanders those around and excludes those below.",
+          "Jesus had warned against exactly this: “Whoever desires to be first among you shall be your bondservant, even as the Son of Man came not to be served, but to serve” (Matthew 20:27–28). Peter told elders to lead “neither as lording it over those entrusted to you, but making yourselves examples to the flock” (1 Peter 5:3). The elder says he will deal with Diotrephes openly when he comes (v. 10). Pride in leadership must be confronted, not ignored."
+        ]
+      },
+      {
+        "heading": "Imitate the Good",
+        "paragraphs": [
+          "The elder draws the lesson: “Beloved, don’t imitate that which is evil, but that which is good. He who does good is of God. He who does evil hasn’t seen God” (v. 11). This is 1 John in one verse: conduct reveals relationship. Those who truly know God do good; those who persistently do evil show that they have never truly seen Him.",
+          "Then he gives a good example: “Demetrius has the testimony of all, and of the truth itself; yes, we also testify, and you know that our testimony is true” (v. 12). Demetrius was probably the one carrying this letter, perhaps one of the travelling workers. His reputation was good with everyone, his life matched the truth, and the elder vouched for him. Gaius had a choice of examples: Diotrephes or Demetrius.",
+          "The letter closes as 2 John did, with a longing to meet in person, and with peace: “Peace be to you. The friends greet you. Greet the friends by name” (v. 14). ‘Friends’ is the word Jesus used: ‘I have called you friends’. And ‘by name’ — each one personally known and loved. The Christian church is not an institution of positions, as Diotrephes thought, but a family of friends."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Gaius, Hospitality and the First Who Are Last",
+      "paragraphs": [
+        "Several Christians named Gaius appear in the New Testament. Paul wrote from Corinth, “Gaius, my host and host of the whole assembly, greets you” (Romans 16:23) — another generous host. There was also a Gaius among Paul's travelling companions: “having seized Gaius and Aristarchus, men of Macedonia, Paul’s companions in travel” (Acts 19:29). We cannot be sure any of them is the Gaius of 3 John, but they show how much the early church depended on such people.",
+        "Jesus said, “If any man wants to be first, he shall be last of all, and servant of all” (Mark 9:35). Paul urged believers to be “doing nothing through rivalry or through conceit, but in humility, each counting others better than himself” (Philippians 2:3). Diotrephes did the opposite.",
+        "And the hospitality Gaius showed reflects Jesus' words: “He who receives you receives me, and he who receives me receives him who sent me” (Matthew 10:40)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "Loves to be first",
+      "hebrew": "φιλοπρωτεύω",
+      "translit": "philoprōteúō",
+      "strongs": "G5383 (Diotrephes Διοτρεφής, Diotrephḗs, G1361)",
+      "verses": "v. 9",
+      "insight": "Strong's: “to be fond of being first, i.e. ambitious of distinction.” φιλοπρωτεύω combines φίλος (fond of) and πρῶτος (first). It appears nowhere else in the New Testament. Diotrephes loved the top position more than he loved the brothers or the truth. It is the opposite of Jesus, who though first of all made Himself last of all. The love of being first is one of the most common sins of leadership, and one of the most destructive."
+    },
+    {
+      "english": "Send forward",
+      "hebrew": "προπέμπω",
+      "translit": "propémpō",
+      "strongs": "G4311 (worthy ἀξίως, axíōs, G516)",
+      "verses": "v. 6",
+      "insight": "Strong's: “to send forward, i.e. escort or aid in travel.” προπέμπω was a regular term for equipping travelling missionaries: providing food, money, letters of introduction and sometimes companions. Paul hoped the Romans would ‘send me forward’ to Spain (Romans 15:24), and Titus was told to send Zenas and Apollos on their way ‘that nothing may be lacking for them’ (Titus 3:13). Sending ‘in a way worthy of God’ means treating God's workers as one would treat God Himself."
+    },
+    {
+      "english": "Prosper",
+      "hebrew": "εὐοδόω",
+      "translit": "euodóō",
+      "strongs": "G2137 (healthy ὑγιαίνω, hygiaínō, G5198)",
+      "verses": "v. 2",
+      "insight": "Strong's: “to help on the road, i.e. (passively) succeed in reaching; figuratively, to succeed in business affairs.” εὐοδόω comes from εὖ (well) and ὁδός (road): literally, ‘to have a good journey’. It came to mean to go well, to prosper. The elder prays that Gaius's life will go well ‘even as your soul prospers’ — the soul's journey with God comes first. The verse is a warm prayer, not a guarantee of wealth; Paul uses the same word of God's timing for his travels (Romans 1:10)."
+    },
+    {
+      "english": "Imitate",
+      "hebrew": "μιμέομαι",
+      "translit": "miméomai",
+      "strongs": "G3401 (evil κακός, kakós, G2556; good ἀγαθός, agathós, G18)",
+      "verses": "v. 11",
+      "insight": "Strong's: “to imitate.” μιμέομαι gives us ‘mimic’. Everyone imitates someone. Paul said, ‘Be imitators of me, even as I also am of Christ’ (1 Corinthians 11:1), and Hebrews urges believers to imitate the faith of their leaders (Hebrews 13:7). Gaius is given two models — Diotrephes and Demetrius — and told to copy the good. The verse sets two words from the evil family (κακός, κακοποιέω) against two from the good family (ἀγαθός, ἀγαθοποιέω)."
+    },
+    {
+      "english": "Unjustly accusing",
+      "hebrew": "φλυαρέω",
+      "translit": "phlyaréō",
+      "strongs": "G5396 (wicked πονηρός, ponērós, G4190)",
+      "verses": "v. 10",
+      "insight": "Strong's: “to be a babbler or trifler, i.e. (by implication) to berate idly or mischievously.” φλυαρέω means to talk nonsense, to gossip, to run someone down with empty words. Paul uses the related noun for idle ‘gossips’ (1 Timothy 5:13). Diotrephes' words were empty of truth but full of malice — πονηρός, actively wicked. Slander is never harmless; it is one of the ways pride protects its position."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In this personal letter the Holy Spirit asks whose example you are following.",
+    "items": [
+      {
+        "title": "Your Soul's Health Comes First",
+        "body": "The elder prays that Gaius will prosper “even as your soul prospers” (v. 2). The Spirit invites you to care for your soul as diligently as your body, your work and your finances. Is your soul healthy?"
+      },
+      {
+        "title": "Become a Sender",
+        "body": "“We therefore ought to receive such, that we may be fellow workers for the truth” (v. 8). The Spirit may be calling you to support someone who has gone out for the sake of the Name — with hospitality, money, encouragement or prayer."
+      },
+      {
+        "title": "Lay Down the Love of Being First",
+        "body": "Diotrephes ‘loves to be first’ (v. 9). The Spirit gently asks where you need to be in control, recognised or in charge. Ask Him for the humility of Jesus, who came to serve."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Joy Check",
+        "body": "What gives you your greatest joy? Would you say, like the elder, that nothing gives you more joy than seeing others walk in the truth (v. 4)?"
+      },
+      {
+        "title": "The Hospitality Check",
+        "body": "When did you last open your home or resources to a believer in need, especially someone you did not know well (v. 5)?"
+      },
+      {
+        "title": "The Pride Check",
+        "body": "Do you resist correction, talk others down, or exclude people who threaten your position (vv. 9–10)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Adopt a Missionary",
+        "body": "Choose one missionary or gospel worker. This month, write to them, ask how to pray, and give something toward their work. Pray for them by name each week (vv. 6–8)."
+      },
+      {
+        "title": "Greet the Friends by Name",
+        "body": "This Sunday, learn and use the name of at least three people in your church you do not know well. Ask how you can pray for them (v. 14)."
+      }
+    ]
+  },
+  "prayerReflection": "“Lord, thank You for the truth that I may walk in and work for. Let my soul prosper in You, and let the rest of my life follow. Give me the joy of seeing others walk in truth. Make me like Gaius — faithful in hospitality, generous to strangers, eager to send Your workers on their way in a manner worthy of You. Make me a fellow worker for the truth. Search my heart for any love of being first, any desire to control, any habit of slander, and humble me. Help me imitate what is good and not what is evil, and let my life show that I have seen You. Give me friends in Christ, and teach me to know and greet them by name. Peace be with Your people. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Abraham Welcomes Three Strangers",
+      "ref": "Genesis 18:1-15",
+      "relatedVerses": "v. 5-8",
+      "summary": "In the heat of the day, Abraham saw three men standing near his tent. He ran to meet them, bowed, and begged them to rest, wash their feet and eat. He hurried Sarah to bake bread and chose a calf for a meal. The visitors turned out to be the Lord and two angels, bringing the promise that Sarah would have a son. Hebrews says that by such hospitality some ‘have entertained angels without knowing it’. Gaius's welcome to strangers follows Abraham's example."
+    },
+    {
+      "title": "The Disciples Argue About Greatness",
+      "ref": "Mark 10:35-45",
+      "relatedVerses": "v. 9-10",
+      "summary": "James and John — the young John who later wrote this letter — asked Jesus to let them sit at His right and left in His glory. The other disciples were indignant. Jesus called them together and said that among the Gentiles rulers lord it over others, ‘but it shall not be so among you... whoever wants to be first among you shall be bondservant of all. For the Son of Man also came not to be served, but to serve.’ The elder had learned that lesson; Diotrephes had not."
+    },
+    {
+      "title": "The Philippians Partner in the Gospel",
+      "ref": "Philippians 4:10-20",
+      "relatedVerses": "v. 6-8",
+      "summary": "Paul thanked the believers in Philippi for supporting him again and again while he travelled and preached. They had sent gifts to Thessalonica and to Rome. Paul called their gift ‘a sweet-smelling fragrance, an acceptable and well-pleasing sacrifice to God’, and promised that God would supply all their needs. The Philippians were fellow workers for the truth, as 3 John urges every church to be."
+    }
+  ]
+}
