@@ -2963,6 +2963,12 @@
           "sense": "Elyon, Most High — God above all gods and nations; El Elyon, ‘God Most High’.",
           "anchor": "Genesis 14:18",
           "en": "Most High"
+        },
+        {
+          "strongs": "H3069",
+          "sense": "Yahweh — the divine name as written after Adonai, ‘Lord Yahweh’ (Adonai Yahweh).",
+          "anchor": "Genesis 15:2",
+          "en": "Yahweh"
         }
       ]
     },
@@ -3882,6 +3888,12 @@
           "sense": "To divide, to share out, to apportion — also to divide forces for battle.",
           "anchor": "Genesis 14:15",
           "en": "divided"
+        },
+        {
+          "strongs": "H1334",
+          "sense": "To cut in two, to cut in pieces — as in cutting a covenant.",
+          "anchor": "Genesis 15:10",
+          "en": "divided"
         }
       ]
     },
@@ -4000,6 +4012,62 @@
           "sense": "Strife, contention, quarrelling.",
           "anchor": "Genesis 13:8",
           "en": "strife"
+        }
+      ]
+    },
+    {
+      "id": "word-hebrew",
+      "name": "Word, Speech & Saying",
+      "lang": "Hebrew",
+      "english": [
+        "word",
+        "speech",
+        "because"
+      ],
+      "intro": "דָּבָר (davar) is a word — and also a thing, a matter, an event: in Hebrew thought a word spoken by God is an action that happens. ‘The word of Yahweh came to Abram’ (15:1) is the great prophetic formula. אִמְרָה (imrah) is a saying, an utterance, speech — Lamech’s ‘speech’ (4:23), and in the Psalms ‘the word of the LORD is tried’.",
+      "members": [
+        {
+          "strongs": "H1697",
+          "sense": "Word, matter, thing — a spoken word, or the event it speaks of.",
+          "anchor": "Genesis 15:1",
+          "en": "word"
+        },
+        {
+          "strongs": "H565",
+          "sense": "A saying, an utterance, speech.",
+          "anchor": "Genesis 4:23",
+          "en": "speech"
+        }
+      ]
+    },
+    {
+      "id": "judge-hebrew",
+      "name": "Judge, Judgement & Justice",
+      "lang": "Hebrew",
+      "english": [
+        "judge",
+        "Judge",
+        "justice"
+      ],
+      "intro": "דִּין (din) is to judge, to plead a cause, to vindicate — God will ‘judge’ the nation that enslaves Abram’s offspring (15:14). שָׁפַט (shaphat) is to judge, to rule, to put right — Abraham calls God ‘the Judge of all the earth’ (18:25). מִשְׁפָּט (mishpat) is justice, a just decision, what is right — Abraham’s household is to keep the way of the LORD ‘to do righteousness and justice’ (18:19).",
+      "members": [
+        {
+          "strongs": "H1777",
+          "sense": "To judge, to plead a cause, to vindicate.",
+          "anchor": "Genesis 15:14",
+          "en": "judge"
+        },
+        {
+          "strongs": "H8199",
+          "sense": "To judge, to govern, to put right; a judge.",
+          "anchor": "Genesis 18:25",
+          "en": "Judge"
+        },
+        {
+          "strongs": "H4941",
+          "sense": "Justice, judgement — a right decision, what is right.",
+          "anchor": "Genesis 18:19",
+          "en": "justice"
         }
       ]
     }
