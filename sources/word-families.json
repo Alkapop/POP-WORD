@@ -4559,6 +4559,31 @@
       ]
     },
     {
+      "id": "assembly-hebrew",
+      "name": "Assembly, Company & Congregation",
+      "lang": "Hebrew",
+      "english": [
+        "company",
+        "congregation",
+        "assembly"
+      ],
+      "intro": "קָהָל (qahal) is an assembly called together — a gathered company: Isaac prays that Jacob will become ‘a company of peoples’ (28:3). In the Greek Old Testament it is usually ἐκκλησία, the word the New Testament uses for the church. עֵדָה (edah) is the congregation as a standing community, appointed and accountable: ‘all the congregation of Israel’ (Exodus 12:3). Exodus 12:6 puts both together: ‘the whole assembly of the congregation’.",
+      "members": [
+        {
+          "strongs": "H6951",
+          "sense": "An assembly, a company called together; the gathered people.",
+          "anchor": "Genesis 28:3",
+          "en": "company"
+        },
+        {
+          "strongs": "H5712",
+          "sense": "A congregation, the appointed community.",
+          "anchor": "Exodus 12:3",
+          "en": "congregation"
+        }
+      ]
+    },
+    {
       "id": "oath-hebrew",
       "name": "Swear & Oath",
       "lang": "Hebrew",
