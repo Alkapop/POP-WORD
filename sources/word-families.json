@@ -3316,7 +3316,8 @@
       "english": [
         "dominion",
         "subdue",
-        "rule"
+        "rule",
+        "reigned"
       ],
       "intro": "Genesis 1 uses three words for ruling. מָשַׁל (mashal) is the general word: to rule, to govern, used of the sun and moon ruling day and night. רָדָה (radah) is to have dominion, to tread down — the word for humanity’s rule over the creatures. כָּבַשׁ (kabash) is to subdue, to bring under control. The commission to rule is given to the image of God, so it is rule that reflects His care, not tyranny.",
       "members": [
@@ -3337,6 +3338,12 @@
           "sense": "To subdue — to bring under control.",
           "anchor": "Genesis 1:28",
           "en": "subdue"
+        },
+        {
+          "strongs": "H4427",
+          "sense": "To reign as king, to become king.",
+          "anchor": "Genesis 36:31",
+          "en": "reigned"
         }
       ]
     },
