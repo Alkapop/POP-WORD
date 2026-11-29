@@ -2919,7 +2919,8 @@
         "Armies",
         "Almighty",
         "Most High",
-        "Yahweh Will Provide"
+        "Yahweh Will Provide",
+        "El Elohe Israel"
       ],
       "intro": "The Old Testament uses several names and titles for God, and English Bibles often hide them behind ‘LORD’, ‘Lord’ and ‘God’. The WEB writes the personal name as ‘Yahweh’.",
       "members": [
@@ -2976,6 +2977,12 @@
           "sense": "Yahweh-jireh, ‘Yahweh will see / provide’ — the name Abraham gave Moriah.",
           "anchor": "Genesis 22:14",
           "en": "Yahweh Will Provide"
+        },
+        {
+          "strongs": "H415",
+          "sense": "El-Elohe-Israel, ‘God, the God of Israel’ — the name of Jacob’s altar at Shechem.",
+          "anchor": "Genesis 33:20",
+          "en": "El Elohe Israel"
         }
       ]
     },
@@ -3048,7 +3055,8 @@
         "kindness",
         "compassion",
         "grace",
-        "merciful"
+        "merciful",
+        "graciously"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3087,6 +3095,12 @@
           "sense": "Compassion, pity — sparing mercy shown to the helpless.",
           "anchor": "Genesis 19:16",
           "en": "merciful"
+        },
+        {
+          "strongs": "H2603",
+          "sense": "To be gracious, to show favour — to stoop in kindness to one who has no claim.",
+          "anchor": "Genesis 33:5",
+          "en": "graciously given"
         }
       ]
     },
