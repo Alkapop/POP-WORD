@@ -4020,6 +4020,12 @@
           "sense": "To cut in two, to cut in pieces — as in cutting a covenant.",
           "anchor": "Genesis 15:10",
           "en": "divided"
+        },
+        {
+          "strongs": "H2673",
+          "sense": "To divide in two, to halve.",
+          "anchor": "Genesis 32:7",
+          "en": "divided"
         }
       ]
     },
@@ -4669,6 +4675,36 @@
           "sense": "Wages, the agreed payment; a reward.",
           "anchor": "Genesis 29:15",
           "en": "wages"
+        }
+      ]
+    },
+    {
+      "id": "wrestle-hebrew",
+      "name": "Wrestle, Struggle & Strive",
+      "lang": "Hebrew",
+      "english": [
+        "wrestled",
+        "fought"
+      ],
+      "intro": "פָּתַל (patal) is to twist, to struggle — Rachel’s ‘wrestlings’ with her sister (30:8), a contest of rivalry. אָבַק (avaq) is to grapple in the dust, hand to hand — Jacob ‘wrestled with a man’ at the Jabbok (32:24), a play on Jacob (Yaaqov) and Jabbok (Yabboq). שָׂרָה (sarah) is to strive, to persist and prevail — ‘you have fought with God and with men, and have prevailed’ (32:28), the root of the name Israel.",
+      "members": [
+        {
+          "strongs": "H6617",
+          "sense": "To twist, to struggle — to wrestle in rivalry.",
+          "anchor": "Genesis 30:8",
+          "en": "wrestled"
+        },
+        {
+          "strongs": "H79",
+          "sense": "To grapple, to wrestle hand to hand in the dust.",
+          "anchor": "Genesis 32:24",
+          "en": "wrestled"
+        },
+        {
+          "strongs": "H8280",
+          "sense": "To strive, to persist, to prevail — the root of Israel.",
+          "anchor": "Genesis 32:28",
+          "en": "fought"
         }
       ]
     },
