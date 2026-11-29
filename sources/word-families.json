@@ -3759,6 +3759,80 @@
           "en": "righteousness"
         }
       ]
+    },
+    {
+      "id": "fear-hebrew",
+      "name": "Fear, Dread & Terror",
+      "lang": "Hebrew",
+      "english": [
+        "afraid",
+        "fear",
+        "dread",
+        "terror"
+      ],
+      "intro": "Hebrew has many words for fear. יָרֵא (yare) is the common verb: to be afraid — and also to revere, as in ‘the fear of the LORD’. מוֹרָא (mora) is fear, awe, the fear something inspires. חַת (chath) is dread, terror that shatters. פַּחַד (pachad) is sudden alarm, trembling — Jacob even calls God ‘the Fear of Isaac’ (31:42). אֵימָה (eymah) is terror, horror, like the darkness that fell on Abram (15:12).",
+      "members": [
+        {
+          "strongs": "H3372",
+          "sense": "To fear, to be afraid; also to revere — the fear of the LORD.",
+          "anchor": "Genesis 3:10",
+          "en": "afraid"
+        },
+        {
+          "strongs": "H4172",
+          "sense": "Fear, awe — the fear something inspires.",
+          "anchor": "Genesis 9:2",
+          "en": "fear"
+        },
+        {
+          "strongs": "H2844",
+          "sense": "Dread, terror that shatters.",
+          "anchor": "Genesis 9:2",
+          "en": "dread"
+        },
+        {
+          "strongs": "H6343",
+          "sense": "Sudden alarm, trembling; the object of reverent fear.",
+          "anchor": "Genesis 31:42",
+          "en": "fear"
+        },
+        {
+          "strongs": "H367",
+          "sense": "Terror, horror.",
+          "anchor": "Genesis 15:12",
+          "en": "terror"
+        }
+      ]
+    },
+    {
+      "id": "servant-hebrew",
+      "name": "Servant, Maidservant & Slave",
+      "lang": "Hebrew",
+      "english": [
+        "servant",
+        "servants"
+      ],
+      "intro": "English ‘servant’ hides three words in Genesis. עֶבֶד (eved), from עָבַד, to work and serve, is a servant or slave — and also a title of honour: Abraham, Moses and David are called ‘the servant of the LORD’. שִׁפְחָה (shiphchah) is a female servant of the household, like Hagar (16:1). אָמָה (amah) is a maidservant or slave woman, often one who could become a wife (21:10).",
+      "members": [
+        {
+          "strongs": "H5650",
+          "sense": "Servant, slave — and the honour title ‘servant of the LORD’.",
+          "anchor": "Genesis 9:25",
+          "en": "servant"
+        },
+        {
+          "strongs": "H8198",
+          "sense": "A female servant of the household, a maid.",
+          "anchor": "Genesis 16:1",
+          "en": "servant"
+        },
+        {
+          "strongs": "H519",
+          "sense": "A maidservant, a slave woman.",
+          "anchor": "Genesis 21:10",
+          "en": "servant"
+        }
+      ]
     }
   ]
 }
