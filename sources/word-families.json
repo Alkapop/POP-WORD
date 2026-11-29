@@ -3270,7 +3270,8 @@
       "english": [
         "living",
         "life",
-        "soul"
+        "soul",
+        "live"
       ],
       "intro": "נֶפֶשׁ (nephesh) is a living, breathing being — often translated ‘soul’, but meaning the whole living person or creature, not a part inside it. חַי (chay) is alive, living, and as a noun ‘life’. Genesis calls both animals and the first man נֶפֶשׁ חַיָּה, ‘a living creature’ / ‘a living soul’ (1:20; 2:7).",
       "members": [
@@ -3285,6 +3286,12 @@
           "sense": "Living, alive; life — what has life in it.",
           "anchor": "Genesis 1:20",
           "en": "living"
+        },
+        {
+          "strongs": "H2421",
+          "sense": "To live, to stay alive; to keep alive.",
+          "anchor": "Genesis 3:22",
+          "en": "live"
         }
       ]
     },
@@ -3454,6 +3461,93 @@
           "sense": "Woman, wife — from ish, ‘taken out of Man’.",
           "anchor": "Genesis 2:23",
           "en": "woman"
+        }
+      ]
+    },
+    {
+      "id": "desire-hebrew",
+      "name": "Desire, Delight & Longing",
+      "lang": "Hebrew",
+      "english": [
+        "desired",
+        "delight",
+        "desire",
+        "pleasant"
+      ],
+      "intro": "Genesis 3 uses three words for wanting. חָמַד (chamad) is to delight in, to desire something as attractive — the trees were ‘pleasant’ (2:9) and the fruit was ‘to be desired’ (3:6); the tenth commandment uses it: ‘you shall not covet’. תַּאֲוָה (taavah) is a longing, a craving, a delight to the senses. תְּשׁוּקָה (teshuqah) is a longing that reaches towards someone — used of the woman’s desire for her husband (3:16) and of sin’s desire for Cain (4:7).",
+      "members": [
+        {
+          "strongs": "H2530",
+          "sense": "To desire, to delight in — wanting what is attractive; also ‘to covet’.",
+          "anchor": "Genesis 3:6",
+          "en": "desired"
+        },
+        {
+          "strongs": "H8378",
+          "sense": "A longing, a craving; a delight to the senses.",
+          "anchor": "Genesis 3:6",
+          "en": "delight"
+        },
+        {
+          "strongs": "H8669",
+          "sense": "A longing that reaches towards someone, to have or to master them.",
+          "anchor": "Genesis 3:16",
+          "en": "desire"
+        }
+      ]
+    },
+    {
+      "id": "pain-hebrew",
+      "name": "Pain, Toil & Sorrow",
+      "lang": "Hebrew",
+      "english": [
+        "pain",
+        "labor",
+        "toil"
+      ],
+      "intro": "After the fall two related words describe life’s hardness. עִצָּבוֹן (itsavon) is painful toil, sorrow — the same word is used for the woman’s ‘pain’ in childbirth (3:16) and the man’s ‘labor’ on the cursed ground (3:17): both kinds of fruitfulness now come with suffering. עֶצֶב (etsev) is pain, a pang, hard toil. Lamech names Noah hoping for relief from this ‘toil’ (5:29).",
+      "members": [
+        {
+          "strongs": "H6093",
+          "sense": "Painful toil, sorrow — the hardship of bearing children and of working the ground.",
+          "anchor": "Genesis 3:17",
+          "en": "labor"
+        },
+        {
+          "strongs": "H6089",
+          "sense": "Pain, a pang; hard toil.",
+          "anchor": "Genesis 3:16",
+          "en": "pain"
+        }
+      ]
+    },
+    {
+      "id": "wisdom-hebrew",
+      "name": "Wisdom, Wise & Insight",
+      "lang": "Hebrew",
+      "english": [
+        "wise",
+        "wisdom"
+      ],
+      "intro": "שָׂכַל (sakal) is to be prudent, to have insight, to act wisely — the fruit seemed ‘to be desired to make one wise’ (3:6). חָכָם (chakam) is wise, skilful; חׇכְמָה (chokmah) is wisdom, the skill of living well — and of craftsmanship, filled by God’s Spirit (Exodus 31:3). True wisdom begins with the fear of the LORD; the wisdom grasped in the garden was wisdom without Him.",
+      "members": [
+        {
+          "strongs": "H7919",
+          "sense": "To be prudent, to have insight; to make wise.",
+          "anchor": "Genesis 3:6",
+          "en": "wise"
+        },
+        {
+          "strongs": "H2450",
+          "sense": "Wise, skilful — a wise person.",
+          "anchor": "Genesis 41:8",
+          "en": "wise"
+        },
+        {
+          "strongs": "H2451",
+          "sense": "Wisdom — the skill of living well, and skill in craft.",
+          "anchor": "Exodus 31:3",
+          "en": "wisdom"
         }
       ]
     }
