@@ -3698,7 +3698,8 @@
       "english": [
         "offering",
         "burnt offering",
-        "sacrifice"
+        "sacrifice",
+        "offered"
       ],
       "intro": "מִנְחָה (minchah) is a gift, a tribute — Cain and Abel’s ‘offering’, and later the grain offering. עֹלָה (olah) is the burnt offering, ‘that which goes up’, wholly given to God in smoke — Noah’s offering after the flood and the offering Abraham was told to make of Isaac. זֶבַח (zevach) is a sacrifice, an animal slaughtered and often shared in a meal before God.",
       "members": [
@@ -3719,6 +3720,12 @@
           "sense": "Sacrifice — an animal slaughtered and shared before God.",
           "anchor": "Genesis 31:54",
           "en": "sacrifice"
+        },
+        {
+          "strongs": "H2076",
+          "sense": "To sacrifice, to slaughter an offering.",
+          "anchor": "Genesis 31:54",
+          "en": "offered"
         }
       ]
     },
@@ -3799,7 +3806,8 @@
       "english": [
         "keeper",
         "keep",
-        "guard"
+        "guard",
+        "watch"
       ],
       "intro": "English ‘keeper’ hides two Hebrew words in Genesis 4. רָעָה (raah) is to tend a flock, to shepherd — Abel was a ‘keeper’ of sheep. שָׁמַר (shamar) is to keep, to guard, to watch over — Adam was to ‘keep’ the garden (2:15), the cherubim ‘guard’ the way to the tree of life (3:24), and Cain asks, ‘Am I my brother’s keeper?’ (4:9).",
       "members": [
@@ -3814,6 +3822,12 @@
           "sense": "To tend a flock, to shepherd, to feed.",
           "anchor": "Genesis 4:2",
           "en": "keeper"
+        },
+        {
+          "strongs": "H6822",
+          "sense": "To watch, to keep watch, to look out — as a watchman on a tower.",
+          "anchor": "Genesis 31:49",
+          "en": "watch"
         }
       ]
     },
@@ -4112,6 +4126,12 @@
           "sense": "Foreignness, foreign — an outsider from another people (‘son of a foreigner’).",
           "anchor": "Genesis 17:12",
           "en": "foreigner"
+        },
+        {
+          "strongs": "H5237",
+          "sense": "Foreign, a foreigner — a stranger who does not belong.",
+          "anchor": "Genesis 31:15",
+          "en": "foreigners"
         }
       ]
     },
