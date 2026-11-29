@@ -20,15 +20,25 @@
       "text": "‘Who is left among you who saw this house in its former glory? How do you see it now? Isn’t it in your eyes as nothing?",
       "understanding": "God says the unspoken thing out loud. Anyone past seventy remembered Solomon's temple — destroyed sixty-six years earlier — and against that memory the new work looks 'as nothing.' God does not pretend the comparison isn't happening; He names it before He heals it.",
       "words": [
-        { "strongs": "H3519", "hebrew": "כָּבוֹד", "translit": "kabod", "english": "glory" }
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kabod",
+          "english": "glory"
+        }
       ]
     },
     {
       "v": 4,
       "text": "Yet now be strong, Zerubbabel,’ says Yahweh. ‘Be strong, Joshua, son of Jehozadak, the high priest. Be strong, all you people of the land,’ says Yahweh, ‘and work, for I am with you,’ says Yahweh of Armies.",
-      "understanding": "The triple 'be strong' — chazaq, the same word God hammered into Joshua at the Jordan (Joshua 1:6-9) — spoken to governor, priest, and people, then sealed with a verb: 'work.' And notice the reason given: not a bigger budget, not a better blueprint — 'for I am with you.' Presence is the argument.",
+      "understanding": "The triple 'be strong' — chazaq, the same word God hammered into Joshua at the Jordan (Joshua 1:6-9) — spoken to governor, priest, and people, then sealed with a verb: 'work.' And notice the reason given: not a bigger budget, not a better blueprint — 'for I am with you.' Presence is the argument. חָזַק is from the Hebrew power family — to be strong — to take hold, be firm, be courageous.",
       "words": [
-        { "strongs": "H2388", "hebrew": "חָזַק", "translit": "chazaq", "english": "be strong" }
+        {
+          "strongs": "H2388",
+          "hebrew": "חָזַק",
+          "translit": "chazaq",
+          "english": "be strong"
+        }
       ]
     },
     {
@@ -41,7 +51,12 @@
       "text": "For this is what Yahweh of Armies says: ‘Yet once, it is a little while, and I will shake the heavens, the earth, the sea, and the dry land;",
       "understanding": "'Yet once, it is a little while' — one more decisive shaking, cosmic in scope: heavens, earth, sea, dry land. The God who shook Sinai when He came down on it (Exodus 19:18) announces He will shake everything — and Hebrews 12:26 quotes this very line as the charter of the unshakable Kingdom.",
       "words": [
-        { "strongs": "H7493", "hebrew": "רָעַשׁ", "translit": "ra'ash", "english": "shake" }
+        {
+          "strongs": "H7493",
+          "hebrew": "רָעַשׁ",
+          "translit": "ra'ash",
+          "english": "shake"
+        }
       ]
     },
     {
@@ -49,8 +64,18 @@
       "text": "and I will shake all nations. The precious things of all nations will come, and I will fill this house with glory, says Yahweh of Armies.",
       "understanding": "The shaking has a destination: the nations are rattled until their chemdah — their precious things, their desire, their treasure — flows toward this small house on a hill. And the filling verb belongs to God alone: 'I will fill this house with glory.' Men can stack stones; only God can supply weight.",
       "words": [
-        { "strongs": "H2532", "hebrew": "חֶמְדָּה", "translit": "chemdah", "english": "precious things, desire" },
-        { "strongs": "H3519", "hebrew": "כָּבוֹד", "translit": "kabod", "english": "glory" }
+        {
+          "strongs": "H2532",
+          "hebrew": "חֶמְדָּה",
+          "translit": "chemdah",
+          "english": "precious things, desire"
+        },
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kabod",
+          "english": "glory"
+        }
       ]
     },
     {
@@ -63,8 +88,18 @@
       "text": "‘The latter glory of this house will be greater than the former,’ says Yahweh of Armies; ‘and in this place will I give peace,’ says Yahweh of Armies.”",
       "understanding": "The staggering promise: this smaller, plainer house will outweigh Solomon's gold in glory — and 'in this place' God will give shalom. It came true to the letter: five centuries later the Lord of the temple walked into this very house — in its later Herodian expansion — on two human feet, and Peace Himself was given there.",
       "words": [
-        { "strongs": "H3519", "hebrew": "כָּבוֹד", "translit": "kabod", "english": "glory" },
-        { "strongs": "H7965", "hebrew": "שָׁלוֹם", "translit": "shalom", "english": "peace" }
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kabod",
+          "english": "glory"
+        },
+        {
+          "strongs": "H7965",
+          "hebrew": "שָׁלוֹם",
+          "translit": "shalom",
+          "english": "peace"
+        }
       ]
     },
     {
@@ -82,7 +117,12 @@
       "text": "‘If someone carries holy meat in the fold of his garment, and with his fold touches bread, stew, wine, oil, or any food, will it become holy?’”\nThe priests answered, “No.”",
       "understanding": "Case one: consecrated sacrificial meat, carried in the fold of a robe, brushes ordinary food — does holiness transfer? The priests rule correctly: No. Under the law the garment itself becomes holy (Leviticus 6:27), but it cannot pass that holiness one step further. Holiness is not contagious.",
       "words": [
-        { "strongs": "H6944", "hebrew": "קֹדֶשׁ", "translit": "qodesh", "english": "holy" }
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qodesh",
+          "english": "holy"
+        }
       ]
     },
     {
@@ -90,7 +130,12 @@
       "text": "Then Haggai said, “If one who is unclean by reason of a dead body touch any of these, will it be unclean?”\nThe priests answered, “It will be unclean.”",
       "understanding": "Case two: a person defiled by contact with a corpse (Numbers 19:11-13) touches the same food — does defilement transfer? Instantly: 'It will be unclean.' The contagion runs one way only. Defilement spreads by contact; holiness does not.",
       "words": [
-        { "strongs": "H2931", "hebrew": "טָמֵא", "translit": "tame", "english": "unclean" }
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "tame",
+          "english": "unclean"
+        }
       ]
     },
     {
@@ -123,7 +168,12 @@
       "text": "Is the seed yet in the barn? Yes, the vine, the fig tree, the pomegranate, and the olive tree haven’t produced. From today I will bless you.’”",
       "understanding": "Look at the timing: the barns are empty, the vine, fig, pomegranate, and olive show nothing, and harvest is months away — there is not one grain of evidence that anything has changed. Into that zero-evidence moment God speaks: 'From today I will bless you.' Blessing is dated to the day of obedience, not the day of harvest.",
       "words": [
-        { "strongs": "H1288", "hebrew": "בָרַךְ", "translit": "barak", "english": "bless" }
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "barak",
+          "english": "bless"
+        }
       ]
     },
     {
@@ -136,7 +186,12 @@
       "text": "“Speak to Zerubbabel, governor of Judah, saying, ‘I will shake the heavens and the earth.",
       "understanding": "The cosmic shaking of verse 6 is repeated — but now to one man. The message underneath: every empire that looks permanent, Persia included, is shakable; what God is building on this hill through this discouraged governor is not.",
       "words": [
-        { "strongs": "H7493", "hebrew": "רָעַשׁ", "translit": "ra'ash", "english": "shake" }
+        {
+          "strongs": "H7493",
+          "hebrew": "רָעַשׁ",
+          "translit": "ra'ash",
+          "english": "shake"
+        }
       ]
     },
     {
@@ -144,7 +199,12 @@
       "text": "I will overthrow the throne of kingdoms. I will destroy the strength of the kingdoms of the nations. I will overthrow the chariots, and those who ride in them. The horses and their riders will come down, everyone by the sword of his brother.",
       "understanding": "'Overthrow' is haphak — the very verb of Sodom's overthrow (Genesis 19:25). Chariots, horses, riders — the military technology of empire — come down 'everyone by the sword of his brother,' the way Gideon's Midianites fell on each other in the dark (Judges 7:22). God does not need an army to end an empire.",
       "words": [
-        { "strongs": "H2015", "hebrew": "הָפַךְ", "translit": "haphak", "english": "overthrow" }
+        {
+          "strongs": "H2015",
+          "hebrew": "הָפַךְ",
+          "translit": "haphak",
+          "english": "overthrow"
+        }
       ]
     },
     {
@@ -152,8 +212,18 @@
       "text": "In that day, says Yahweh of Armies, will I take you, Zerubbabel, my servant, the son of Shealtiel,’ says Yahweh, ‘and will make you as a signet, for I have chosen you,’ says Yahweh of Armies.”",
       "understanding": "The finale of the whole book: 'I will take you... and will make you as a signet, for I have chosen you.' In Jeremiah 22:24 God tore Zerubbabel's own grandfather Jeconiah off His hand like a signet ring; here He deliberately, publicly puts the ring back on. The royal highway to the Messiah reopens — Zerubbabel stands in both genealogies of Jesus (Matthew 1:12; Luke 3:27).",
       "words": [
-        { "strongs": "H2368", "hebrew": "חוֹתָם", "translit": "chotham", "english": "signet" },
-        { "strongs": "H977", "hebrew": "בָּחַר", "translit": "bachar", "english": "chosen" }
+        {
+          "strongs": "H2368",
+          "hebrew": "חוֹתָם",
+          "translit": "chotham",
+          "english": "signet"
+        },
+        {
+          "strongs": "H977",
+          "hebrew": "בָּחַר",
+          "translit": "bachar",
+          "english": "chosen"
+        }
       ]
     }
   ],
@@ -185,9 +255,18 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Second Message — Courage Against Comparison (v. 1-9)", "body": "At the Feast of Tabernacles God names the discouragement out loud ('as nothing'), answers it with presence ('be strong... work, for I am with you'), and promises a shaking of all nations that will fill this lesser house with greater glory and peace." },
-      { "label": "The Third Message — The Torah Ruling and the Dated Blessing (v. 10-19)", "body": "Two legal questions to the priests establish that holiness is not transferable by contact but defilement is; God applies the verdict to sixteen years of defiled work, reviews the failed harvests, and then dates His grace: 'From today I will bless you.'" },
-      { "label": "The Fourth Message — The Overthrow and the Signet (v. 20-23)", "body": "A private word to Zerubbabel on the same day: thrones overthrown, chariots down, brother's sword against brother — and one man taken, chosen, and made the signet ring on God's hand, reversing Jeconiah's curse and reopening the royal line to the Messiah." }
+      {
+        "label": "The Second Message — Courage Against Comparison (v. 1-9)",
+        "body": "At the Feast of Tabernacles God names the discouragement out loud ('as nothing'), answers it with presence ('be strong... work, for I am with you'), and promises a shaking of all nations that will fill this lesser house with greater glory and peace."
+      },
+      {
+        "label": "The Third Message — The Torah Ruling and the Dated Blessing (v. 10-19)",
+        "body": "Two legal questions to the priests establish that holiness is not transferable by contact but defilement is; God applies the verdict to sixteen years of defiled work, reviews the failed harvests, and then dates His grace: 'From today I will bless you.'"
+      },
+      {
+        "label": "The Fourth Message — The Overthrow and the Signet (v. 20-23)",
+        "body": "A private word to Zerubbabel on the same day: thrones overthrown, chariots down, brother's sword against brother — and one man taken, chosen, and made the signet ring on God's hand, reversing Jeconiah's curse and reopening the royal line to the Messiah."
+      }
     ],
     "sections": [
       {

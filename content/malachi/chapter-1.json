@@ -10,15 +10,25 @@
       "text": "A revelation, Yahweh’s word to Israel by Malachi.",
       "understanding": "The final book of the Old Testament opens by naming itself a “revelation”—literally a burden, a heavy word laid down—delivered through Malachi, whose name means “my messenger.” From the first line this is not casual correspondence; it is the weight of God pressed into a nation that has stopped listening, the last prophetic voice before four centuries of silence.",
       "words": [
-        { "strongs": "H4397", "hebrew": "מַלְאָךְ", "translit": "mal’ak", "english": "messenger" }
+        {
+          "strongs": "H4397",
+          "hebrew": "מַלְאָךְ",
+          "translit": "mal’ak",
+          "english": "messenger"
+        }
       ]
     },
     {
       "v": 2,
       "text": "“I have loved you,” says Yahweh. Yet you say, “How have you loved us?” “Wasn’t Esau Jacob’s brother?” says Yahweh, “Yet I loved Jacob;",
-      "understanding": "God opens the entire book not with a rebuke but with a declaration of love—and His people answer their Maker with a cynical shrug: “How have you loved us?” His proof begins in history, not in feeling: Esau and Jacob were twin brothers with equal claim, yet God set His covenant love on Jacob.",
+      "understanding": "God opens the entire book not with a rebuke but with a declaration of love—and His people answer their Maker with a cynical shrug: “How have you loved us?” His proof begins in history, not in feeling: Esau and Jacob were twin brothers with equal claim, yet God set His covenant love on Jacob. אָהַב is from the Hebrew love family — to love — to choose and hold dear (God's love for Israel).",
       "words": [
-        { "strongs": "H157", "hebrew": "אָהַב", "translit": "aheb", "english": "loved" }
+        {
+          "strongs": "H157",
+          "hebrew": "אָהַב",
+          "translit": "aheb",
+          "english": "loved"
+        }
       ]
     },
     {
@@ -26,7 +36,12 @@
       "text": "but Esau I hated, and made his mountains a desolation, and gave his heritage to the jackals of the wilderness.”",
       "understanding": "“Esau I hated” is covenant language—God chose Jacob’s line and rejected Esau’s—and the proof is written on the map: Edom’s rugged mountains lie in ruins, abandoned to desert scavengers. Where Israel was carried home and rebuilt after exile, Edom was left a permanent wasteland.",
       "words": [
-        { "strongs": "H8130", "hebrew": "שָׂנֵא", "translit": "sane", "english": "hated" }
+        {
+          "strongs": "H8130",
+          "hebrew": "שָׂנֵא",
+          "translit": "sane",
+          "english": "hated"
+        }
       ]
     },
     {
@@ -39,7 +54,12 @@
       "text": "Your eyes will see, and you will say, “Yahweh is great—even beyond the border of Israel!”",
       "understanding": "The intended response is worship: when Israel sees Edom’s permanent ruin standing beside their own survival, they will confess that Yahweh’s greatness reaches far past their own borders. His love for Jacob is measured against His justice on Esau.",
       "words": [
-        { "strongs": "H1419", "hebrew": "גָּדוֹל", "translit": "gadol", "english": "great" }
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gadol",
+          "english": "great"
+        }
       ]
     },
     {
@@ -47,8 +67,18 @@
       "text": "“A son honors his father, and a servant his master. If I am a father, then where is my honor? And if I am a master, where is the respect due me? Says Yahweh of Armies to you, priests, who despise my name. You say, ‘How have we despised your name?’",
       "understanding": "Now God turns to the priests with a father’s wound and a master’s authority: honor and respect are the bare minimum a son or servant owes, yet He receives neither. And when He names their contempt, they feign innocence—“How have we despised your name?”—the same jaded deflection as verse 2.",
       "words": [
-        { "strongs": "H3519", "hebrew": "כָּבוֹד", "translit": "kabod", "english": "honor" },
-        { "strongs": "H959", "hebrew": "בָּזָה", "translit": "bazah", "english": "despise" }
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kabod",
+          "english": "honor"
+        },
+        {
+          "strongs": "H959",
+          "hebrew": "בָּזָה",
+          "translit": "bazah",
+          "english": "despise"
+        }
       ]
     },
     {
@@ -56,7 +86,12 @@
       "text": "You offer polluted bread on my altar. You say, ‘How have we polluted you?’ In that you say, ‘Yahweh’s table is contemptible.’",
       "understanding": "The answer to their innocent question: defiled food laid on His altar. The priests treat the Lord’s table as something cheap and beneath serious care—and that very carelessness in worship is the contempt they swear they never showed.",
       "words": [
-        { "strongs": "H1351", "hebrew": "גָּאַל", "translit": "ga’al", "english": "polluted" }
+        {
+          "strongs": "H1351",
+          "hebrew": "גָּאַל",
+          "translit": "ga’al",
+          "english": "polluted"
+        }
       ]
     },
     {
@@ -69,7 +104,12 @@
       "text": "“Now, please entreat the favor of God, that he may be gracious to us. With this, will he accept any of you?” says Yahweh of Armies.",
       "understanding": "The line drips with irony—“now beg God to be gracious to us”—spoken while their hands are still full of rejected offerings. With gifts like these, God asks, on what possible basis would He show them favor?",
       "words": [
-        { "strongs": "H2603", "hebrew": "חָנַן", "translit": "chanan", "english": "gracious" }
+        {
+          "strongs": "H2603",
+          "hebrew": "חָנַן",
+          "translit": "chanan",
+          "english": "gracious"
+        }
       ]
     },
     {
@@ -82,8 +122,18 @@
       "text": "For from the rising of the sun even to the going down of the same, my name is great among the nations, and in every place incense will be offered to my name, and a pure offering: for my name is great among the nations,” says Yahweh of Armies.",
       "understanding": "In stunning contrast to Israel’s corrupt altar, God foresees a day when His name is great from sunrise to sunset, worshiped in every place with pure offerings among the nations. While His own people cheapen His name at home, the whole Gentile world will one day lift it high.",
       "words": [
-        { "strongs": "H6999", "hebrew": "קָטַר", "translit": "qatar", "english": "incense offered" },
-        { "strongs": "H4503", "hebrew": "מִנְחָה", "translit": "minchah", "english": "offering" }
+        {
+          "strongs": "H6999",
+          "hebrew": "קָטַר",
+          "translit": "qatar",
+          "english": "incense offered"
+        },
+        {
+          "strongs": "H4503",
+          "hebrew": "מִנְחָה",
+          "translit": "minchah",
+          "english": "offering"
+        }
       ]
     },
     {
@@ -91,7 +141,12 @@
       "text": "“But you profane it, in that you say, ‘Yahweh’s table is polluted, and its fruit, even its food, is contemptible.’",
       "understanding": "The charge is repeated and sharpened: they profane God’s name by treating His table and its provision as polluted and worthless. What they dismiss as beneath them, God calls holy.",
       "words": [
-        { "strongs": "H2490", "hebrew": "חָלַל", "translit": "chalal", "english": "profane" }
+        {
+          "strongs": "H2490",
+          "hebrew": "חָלַל",
+          "translit": "chalal",
+          "english": "profane"
+        }
       ]
     },
     {
@@ -99,8 +154,18 @@
       "text": "You say also, ‘Behold, what a weariness it is!’ and you have sniffed at it”, says Yahweh of Armies; “and you have brought that which was taken by violence, the lame, and the sick; thus you bring the offering. Should I accept this at your hand?” says Yahweh.",
       "understanding": "They sigh over worship as if it were a tiresome burden, literally sniffing at it in disdain, and then hand God stolen, injured, and diseased animals. His question cuts to the bone: should He accept an offering that costs the giver nothing and insults the receiver?",
       "words": [
-        { "strongs": "H3811", "hebrew": "לָאָה", "translit": "la’ah", "english": "weariness" },
-        { "strongs": "H5301", "hebrew": "נָפַח", "translit": "naphach", "english": "sniffed" }
+        {
+          "strongs": "H3811",
+          "hebrew": "לָאָה",
+          "translit": "la’ah",
+          "english": "weariness"
+        },
+        {
+          "strongs": "H5301",
+          "hebrew": "נָפַח",
+          "translit": "naphach",
+          "english": "sniffed"
+        }
       ]
     },
     {
@@ -108,9 +173,24 @@
       "text": "“But the deceiver is cursed, who has in his flock a male, and vows, and sacrifices to the Lord a defective thing; for I am a great King,” says Yahweh of Armies, “and my name is awesome among the nations.”",
       "understanding": "A curse falls on the cheat who owns a healthy male animal, vows it to God, then swaps in a defective one on the altar—because the God being defrauded is a great King whose name is feared among the nations. You cannot short-change the King of kings and dress it up as worship.",
       "words": [
-        { "strongs": "H5230", "hebrew": "נָכַל", "translit": "nakal", "english": "deceiver" },
-        { "strongs": "H779", "hebrew": "אָרַר", "translit": "arar", "english": "cursed" },
-        { "strongs": "H3372", "hebrew": "יָרֵא", "translit": "yare", "english": "awesome" }
+        {
+          "strongs": "H5230",
+          "hebrew": "נָכַל",
+          "translit": "nakal",
+          "english": "deceiver"
+        },
+        {
+          "strongs": "H779",
+          "hebrew": "אָרַר",
+          "translit": "arar",
+          "english": "cursed"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yare",
+          "english": "awesome"
+        }
       ]
     }
   ],
@@ -142,11 +222,26 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Superscription (v. 1)", "body": "The heavy word of Yahweh delivered through “my messenger”—the last prophet before 400 years of silence." },
-      { "label": "First Dispute — “How have you loved us?” (v. 2–5)", "body": "God grounds the whole book on covenant election love, proven by Jacob’s survival and Edom’s permanent ruin." },
-      { "label": "Second Dispute — “How have we despised your name?” (v. 6–9)", "body": "The priests dishonor their Father and Master with blind, lame, and sick sacrifices they’d never give the governor." },
-      { "label": "God’s Verdict and the Global Vision (v. 10–11)", "body": "He would rather the doors be shut than accept this—yet His name will be great among the nations, worshiped in every place." },
-      { "label": "Third Dispute — “What a weariness!” and the Curse (v. 12–14)", "body": "Worship treated as boredom, and a curse on the cheat who vows the best but sacrifices the defective." }
+      {
+        "label": "The Superscription (v. 1)",
+        "body": "The heavy word of Yahweh delivered through “my messenger”—the last prophet before 400 years of silence."
+      },
+      {
+        "label": "First Dispute — “How have you loved us?” (v. 2–5)",
+        "body": "God grounds the whole book on covenant election love, proven by Jacob’s survival and Edom’s permanent ruin."
+      },
+      {
+        "label": "Second Dispute — “How have we despised your name?” (v. 6–9)",
+        "body": "The priests dishonor their Father and Master with blind, lame, and sick sacrifices they’d never give the governor."
+      },
+      {
+        "label": "God’s Verdict and the Global Vision (v. 10–11)",
+        "body": "He would rather the doors be shut than accept this—yet His name will be great among the nations, worshiped in every place."
+      },
+      {
+        "label": "Third Dispute — “What a weariness!” and the Curse (v. 12–14)",
+        "body": "Worship treated as boredom, and a curse on the cheat who vows the best but sacrifices the defective."
+      }
     ],
     "sections": [
       {

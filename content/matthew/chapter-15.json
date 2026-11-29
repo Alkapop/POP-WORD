@@ -15,7 +15,12 @@
       "text": "“Why do your disciples disobey the tradition of the elders? For they don’t wash their hands when they eat bread.”",
       "understanding": "Notice the charge: not that the disciples broke Moses' law, but that they broke the tradition of the elders — a body of oral rules built up around the law. The complaint is about ceremonial hand-washing, not hygiene. They have made a man-made ritual the measuring rod of holiness.",
       "words": [
-        { "strongs": "G3862", "hebrew": "παράδοσις", "translit": "parádosis", "english": "tradition" }
+        {
+          "strongs": "G3862",
+          "hebrew": "παράδοσις",
+          "translit": "parádosis",
+          "english": "tradition"
+        }
       ]
     },
     {
@@ -23,7 +28,12 @@
       "text": "He answered them, “Why do you also disobey the commandment of God because of your tradition?",
       "understanding": "Jesus does not defend on their terms; He counter-attacks. He draws the line they have blurred: on one side stands the commandment of God, on the other their tradition. Their little rule has become a lever that pries them off God's actual command.",
       "words": [
-        { "strongs": "G1785", "hebrew": "ἐντολή", "translit": "entolḗ", "english": "commandment" }
+        {
+          "strongs": "G1785",
+          "hebrew": "ἐντολή",
+          "translit": "entolḗ",
+          "english": "commandment"
+        }
       ]
     },
     {
@@ -31,15 +41,25 @@
       "text": "For God commanded, ‘Honor your father and your mother,’ and, ‘He who speaks evil of father or mother, let him be put to death.’",
       "understanding": "Jesus reaches for the fifth commandment and the Mosaic penalty attached to it. God takes the honoring of parents so seriously that its violation was a capital matter. This is the weight of the command they are about to be shown evading.",
       "words": [
-        { "strongs": "G5091", "hebrew": "τιμάω", "translit": "timáō", "english": "honor" }
+        {
+          "strongs": "G5091",
+          "hebrew": "τιμάω",
+          "translit": "timáō",
+          "english": "honor"
+        }
       ]
     },
     {
       "v": 5,
       "text": "But you say, ‘Whoever may tell his father or his mother, “Whatever help you might otherwise have gotten from me is a gift devoted to God,”",
-      "understanding": "Here is the loophole. A man could declare his money 'Corban' — a gift dedicated to God — and thereby freeze it out of his parents' reach. The vow sounded pious, but its real function was to legally starve an aging mother and father while keeping the money for himself.",
+      "understanding": "Here is the loophole. A man could declare his money 'Corban' — a gift dedicated to God — and thereby freeze it out of his parents' reach. The vow sounded pious, but its real function was to legally starve an aging mother and father while keeping the money for himself. δῶρον is from the offering family — a gift — an offering presented to God. δῶρον is from the gift family — a gift, an offering presented.",
       "words": [
-        { "strongs": "G1435", "hebrew": "δῶρον", "translit": "dōron", "english": "gift" }
+        {
+          "strongs": "G1435",
+          "hebrew": "δῶρον",
+          "translit": "dōron",
+          "english": "gift"
+        }
       ]
     },
     {
@@ -47,7 +67,12 @@
       "text": "he shall not honor his father or mother.’ You have made the commandment of God void because of your tradition.",
       "understanding": "The verdict lands. Their tradition does not merely add to God's word; it cancels it. The Greek says they made the command powerless, stripped of its authority — a signed law with its force torn out, all in the name of devotion.",
       "words": [
-        { "strongs": "G208", "hebrew": "ἀκυρόω", "translit": "akyróō", "english": "made void" }
+        {
+          "strongs": "G208",
+          "hebrew": "ἀκυρόω",
+          "translit": "akyróō",
+          "english": "made void"
+        }
       ]
     },
     {
@@ -55,7 +80,12 @@
       "text": "You hypocrites! Well did Isaiah prophesy of you, saying,",
       "understanding": "Jesus names it. The word means an actor — a man performing a part behind a mask. Their religion is a stage play, and Isaiah, seven centuries earlier, already wrote the script and read them their lines.",
       "words": [
-        { "strongs": "G5273", "hebrew": "ὑποκριτής", "translit": "hypokritḗs", "english": "hypocrites" }
+        {
+          "strongs": "G5273",
+          "hebrew": "ὑποκριτής",
+          "translit": "hypokritḗs",
+          "english": "hypocrites"
+        }
       ]
     },
     {
@@ -63,7 +93,12 @@
       "text": "‘These people draw near to me with their mouth, and honor me with their lips; but their heart is far from me.",
       "understanding": "This is the diagnosis of the whole chapter. The mouth is at the altar; the heart is on another continent. Worship can be geographically present and spiritually absent, and God measures the distance not by the lips but by the heart.",
       "words": [
-        { "strongs": "G2588", "hebrew": "καρδία", "translit": "kardía", "english": "heart" }
+        {
+          "strongs": "G2588",
+          "hebrew": "καρδία",
+          "translit": "kardía",
+          "english": "heart"
+        }
       ]
     },
     {
@@ -71,7 +106,12 @@
       "text": "And in vain do they worship me, teaching as doctrine rules made by men.’”",
       "understanding": "Empty worship. The word means to no purpose, for nothing. When human rules are promoted to the rank of divine doctrine, the worship built on them collapses into wasted motion — sincere, strenuous, and hollow.",
       "words": [
-        { "strongs": "G3155", "hebrew": "μάτην", "translit": "mátēn", "english": "in vain" }
+        {
+          "strongs": "G3155",
+          "hebrew": "μάτην",
+          "translit": "mátēn",
+          "english": "in vain"
+        }
       ]
     },
     {
@@ -79,7 +119,12 @@
       "text": "He summoned the multitude, and said to them, “Hear, and understand.",
       "understanding": "Jesus turns from the officials to the crowd. He wants this heard by ordinary people, not left in a scholars' debate. 'Understand' means to put the pieces together — He is about to overturn a whole system of thinking about clean and unclean.",
       "words": [
-        { "strongs": "G4920", "hebrew": "συνίημι", "translit": "syníēmi", "english": "understand" }
+        {
+          "strongs": "G4920",
+          "hebrew": "συνίημι",
+          "translit": "syníēmi",
+          "english": "understand"
+        }
       ]
     },
     {
@@ -87,7 +132,12 @@
       "text": "That which enters into the mouth doesn’t defile the man; but that which proceeds out of the mouth, this defiles the man.”",
       "understanding": "A revolution in one sentence. Defilement does not travel inward through food; it travels outward through speech and the heart behind it. He relocates uncleanness from the plate to the person, from the stomach to the soul.",
       "words": [
-        { "strongs": "G2840", "hebrew": "κοινόω", "translit": "koinóō", "english": "defile" }
+        {
+          "strongs": "G2840",
+          "hebrew": "κοινόω",
+          "translit": "koinóō",
+          "english": "defile"
+        }
       ]
     },
     {
@@ -100,8 +150,18 @@
       "text": "But he answered, “Every plant which my heavenly Father didn’t plant will be uprooted.",
       "understanding": "Jesus is unmoved by their offense. He treats the Pharisees' whole system as a plant God never planted, and its destiny is settled: it will be torn up by the roots. What the Father did not plant, He will not protect.",
       "words": [
-        { "strongs": "G5451", "hebrew": "φυτεία", "translit": "phyteía", "english": "plant" },
-        { "strongs": "G1610", "hebrew": "ἐκριζόω", "translit": "ekrizóō", "english": "uprooted" }
+        {
+          "strongs": "G5451",
+          "hebrew": "φυτεία",
+          "translit": "phyteía",
+          "english": "plant"
+        },
+        {
+          "strongs": "G1610",
+          "hebrew": "ἐκριζόω",
+          "translit": "ekrizóō",
+          "english": "uprooted"
+        }
       ]
     },
     {
@@ -109,8 +169,18 @@
       "text": "Leave them alone. They are blind guides of the blind. If the blind guide the blind, both will fall into a pit.”",
       "understanding": "A devastating picture. The men appointed to lead the nation to God cannot see God themselves. When the sightless follow the sightless, the ditch is not a risk — it is the itinerary. Both go down together.",
       "words": [
-        { "strongs": "G3595", "hebrew": "ὁδηγός", "translit": "hodēgós", "english": "guides" },
-        { "strongs": "G5185", "hebrew": "τυφλός", "translit": "typhlós", "english": "blind" }
+        {
+          "strongs": "G3595",
+          "hebrew": "ὁδηγός",
+          "translit": "hodēgós",
+          "english": "guides"
+        },
+        {
+          "strongs": "G5185",
+          "hebrew": "τυφλός",
+          "translit": "typhlós",
+          "english": "blind"
+        }
       ]
     },
     {
@@ -123,7 +193,12 @@
       "text": "So Jesus said, “Do you also still not understand?",
       "understanding": "There is a gentle grief in the question. 'You also' — even you, who have walked with Me, still think like the crowd. He expected His own to have crossed over by now from ritual thinking to heart thinking.",
       "words": [
-        { "strongs": "G4920", "hebrew": "συνίημι", "translit": "syníēmi", "english": "understand" }
+        {
+          "strongs": "G4920",
+          "hebrew": "συνίημι",
+          "translit": "syníēmi",
+          "english": "understand"
+        }
       ]
     },
     {
@@ -136,7 +211,12 @@
       "text": "But the things which proceed out of the mouth come out of the heart, and they defile the man.",
       "understanding": "Here is the true source. Words are not born in the mouth; they are born in the heart and merely delivered by the mouth. Speech is the heart made audible, and that is why it defiles — it carries the heart's contents into the open.",
       "words": [
-        { "strongs": "G2588", "hebrew": "καρδία", "translit": "kardía", "english": "heart" }
+        {
+          "strongs": "G2588",
+          "hebrew": "καρδία",
+          "translit": "kardía",
+          "english": "heart"
+        }
       ]
     },
     {
@@ -144,7 +224,12 @@
       "text": "For out of the heart come evil thoughts, murders, adulteries, sexual sins, thefts, false testimony, and blasphemies.",
       "understanding": "Jesus opens the human heart and names what pours out of it. Murder, adultery, theft, lies, blasphemy — these are not intrusions from the outside world; they are exports from within. The heart is not a victim of sin; it is a factory of it.",
       "words": [
-        { "strongs": "G2588", "hebrew": "καρδία", "translit": "kardía", "english": "heart" }
+        {
+          "strongs": "G2588",
+          "hebrew": "καρδία",
+          "translit": "kardía",
+          "english": "heart"
+        }
       ]
     },
     {
@@ -152,7 +237,12 @@
       "text": "These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man.”",
       "understanding": "The verdict returns to the exact charge that started it all. The Pharisees' whole complaint about unwashed hands is dismissed in a single clause. The peril is never the dirt on your hands; it is the corruption in your heart.",
       "words": [
-        { "strongs": "G2840", "hebrew": "κοινόω", "translit": "koinóō", "english": "defile" }
+        {
+          "strongs": "G2840",
+          "hebrew": "κοινόω",
+          "translit": "koinóō",
+          "english": "defile"
+        }
       ]
     },
     {
@@ -163,9 +253,14 @@
     {
       "v": 22,
       "text": "Behold, a Canaanite woman came out from those borders, and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”",
-      "understanding": "Everything about her should disqualify her — a woman, a Gentile, a Canaanite, from the very people Israel was told to drive out. Yet she cries out with a Messianic title, 'son of David,' that many Israelites never confessed. Desperation for her daughter has driven her to the right door.",
+      "understanding": "Everything about her should disqualify her — a woman, a Gentile, a Canaanite, from the very people Israel was told to drive out. Yet she cries out with a Messianic title, 'son of David,' that many Israelites never confessed. Desperation for her daughter has driven her to the right door. ἐλεέω is from the mercy family — to have mercy, to show mercy in word or deed.",
       "words": [
-        { "strongs": "G1653", "hebrew": "ἐλεέω", "translit": "eleéō", "english": "have mercy" }
+        {
+          "strongs": "G1653",
+          "hebrew": "ἐλεέω",
+          "translit": "eleéō",
+          "english": "have mercy"
+        }
       ]
     },
     {
@@ -183,7 +278,12 @@
       "text": "But she came and worshiped him, saying, “Lord, help me.”",
       "understanding": "She does not argue, sulk, or leave. She comes closer and falls down. Stripped to three words — 'Lord, help me' — her plea is now pure worship and pure need. Silence and delay did not drive her off; they drove her to her knees.",
       "words": [
-        { "strongs": "G4352", "hebrew": "προσκυνέω", "translit": "proskynéō", "english": "worshiped" }
+        {
+          "strongs": "G4352",
+          "hebrew": "προσκυνέω",
+          "translit": "proskynéō",
+          "english": "worshiped"
+        }
       ]
     },
     {
@@ -191,7 +291,12 @@
       "text": "But he answered, “It is not appropriate to take the children’s bread and throw it to the dogs.”",
       "understanding": "The hardest word yet. But listen closely: the term Jesus uses is not the wild scavenger dog of the streets; it is the little house-dog, the family pet under the table. Even His hard saying has a doorway hidden in it, and she is sharp enough with faith to find it.",
       "words": [
-        { "strongs": "G2952", "hebrew": "κυνάριον", "translit": "kynárion", "english": "little dogs" }
+        {
+          "strongs": "G2952",
+          "hebrew": "κυνάριον",
+          "translit": "kynárion",
+          "english": "little dogs"
+        }
       ]
     },
     {
@@ -199,7 +304,12 @@
       "text": "But she said, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table.”",
       "understanding": "This is one of the great replies in all of Scripture. She accepts the whole picture — yes, I am only a little dog — and turns it into a claim: even the pup gets the crumbs. She does not dispute His order of grace; she simply asks for the overflow of it, and a crumb from His table is more than enough.",
       "words": [
-        { "strongs": "G5589", "hebrew": "ψιχίον", "translit": "psichíon", "english": "crumbs" }
+        {
+          "strongs": "G5589",
+          "hebrew": "ψιχίον",
+          "translit": "psichíon",
+          "english": "crumbs"
+        }
       ]
     },
     {
@@ -207,8 +317,18 @@
       "text": "Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour.",
       "understanding": "The delay was never disdain — it was the setting for a jewel. Jesus calls her faith 'great,' the same word He used for the storm and the crowds. Only twice in the Gospels does He marvel at faith this large, and both times it is a Gentile. The healing is instant, at a distance, complete.",
       "words": [
-        { "strongs": "G3173", "hebrew": "μέγας", "translit": "mégas", "english": "great" },
-        { "strongs": "G4102", "hebrew": "πίστις", "translit": "pístis", "english": "faith" }
+        {
+          "strongs": "G3173",
+          "hebrew": "μέγας",
+          "translit": "mégas",
+          "english": "great"
+        },
+        {
+          "strongs": "G4102",
+          "hebrew": "πίστις",
+          "translit": "pístis",
+          "english": "faith"
+        }
       ]
     },
     {
@@ -229,9 +349,14 @@
     {
       "v": 32,
       "text": "Jesus summoned his disciples and said, “I have compassion on the multitude, because they continue with me now three days and have nothing to eat. I don’t want to send them away fasting, or they might faint on the way.”",
-      "understanding": "The initiative is entirely His. No one asks Him to feed them; His own compassion moves first. The word is visceral — His inward being is stirred at the sight of their hunger. The King who reads hearts also feels bodies.",
+      "understanding": "The initiative is entirely His. No one asks Him to feed them; His own compassion moves first. The word is visceral — His inward being is stirred at the sight of their hunger. The King who reads hearts also feels bodies. σπλαγχνίζομαι is from the mercy family — to be moved with compassion — to feel it in the gut.",
       "words": [
-        { "strongs": "G4697", "hebrew": "σπλαγχνίζομαι", "translit": "splanchnízomai", "english": "compassion" }
+        {
+          "strongs": "G4697",
+          "hebrew": "σπλαγχνίζομαι",
+          "translit": "splanchnízomai",
+          "english": "compassion"
+        }
       ]
     },
     {
@@ -298,10 +423,22 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Clash Over Tradition (v. 1-9)", "body": "Jerusalem's officials accuse the disciples of breaking tradition; Jesus exposes how their tradition cancels God's own commandment and brands them hypocrites through Isaiah." },
-      { "label": "The True Source of Defilement (v. 10-20)", "body": "Jesus relocates uncleanness from the plate to the person: nothing entering the mouth defiles a man; what proceeds from the heart does." },
-      { "label": "The Canaanite Woman's Great Faith (v. 21-28)", "body": "A Gentile mother meets silence, delay, and a hard word — and turns each one into deeper worship, drawing from Jesus the rare praise 'great is your faith.'" },
-      { "label": "The Feeding of the Four Thousand (v. 29-39)", "body": "On largely Gentile ground, Jesus heals multitudes and, moved by compassion, multiplies seven loaves and a few fish to feed four thousand men with baskets to spare." }
+      {
+        "label": "The Clash Over Tradition (v. 1-9)",
+        "body": "Jerusalem's officials accuse the disciples of breaking tradition; Jesus exposes how their tradition cancels God's own commandment and brands them hypocrites through Isaiah."
+      },
+      {
+        "label": "The True Source of Defilement (v. 10-20)",
+        "body": "Jesus relocates uncleanness from the plate to the person: nothing entering the mouth defiles a man; what proceeds from the heart does."
+      },
+      {
+        "label": "The Canaanite Woman's Great Faith (v. 21-28)",
+        "body": "A Gentile mother meets silence, delay, and a hard word — and turns each one into deeper worship, drawing from Jesus the rare praise 'great is your faith.'"
+      },
+      {
+        "label": "The Feeding of the Four Thousand (v. 29-39)",
+        "body": "On largely Gentile ground, Jesus heals multitudes and, moved by compassion, multiplies seven loaves and a few fish to feed four thousand men with baskets to spare."
+      }
     ],
     "sections": [
       {

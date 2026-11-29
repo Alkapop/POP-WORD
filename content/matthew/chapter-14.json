@@ -10,7 +10,12 @@
       "text": "At that time, Herod the tetrarch heard the report concerning Jesus,",
       "understanding": "Herod Antipas, ruler of Galilee, hears the reports of Jesus' miracles spreading through his territory. A guilty conscience is already leaning in to listen — the name of Jesus reaches even the palace.",
       "words": [
-        { "strongs": "G5076", "hebrew": "τετράρχης", "translit": "tetrárchēs", "english": "tetrarch" }
+        {
+          "strongs": "G5076",
+          "hebrew": "τετράρχης",
+          "translit": "tetrárchēs",
+          "english": "tetrarch"
+        }
       ]
     },
     {
@@ -33,7 +38,12 @@
       "text": "When he would have put him to death, he feared the multitude, because they counted him as a prophet.",
       "understanding": "Herod wanted John dead but was restrained only by fear of the crowd who honored John as a prophet. Not the fear of God but the fear of man governed the king — and fear of man is a fragile leash.",
       "words": [
-        { "strongs": "G4396", "hebrew": "προφήτης", "translit": "prophḗtēs", "english": "prophet" }
+        {
+          "strongs": "G4396",
+          "hebrew": "προφήτης",
+          "translit": "prophḗtēs",
+          "english": "prophet"
+        }
       ]
     },
     {
@@ -41,7 +51,12 @@
       "text": "But when Herod’s birthday came, the daughter of Herodias danced among them and pleased Herod.",
       "understanding": "At the king's birthday banquet, Herodias' daughter dances before the drunken guests and delights Herod. A trap is being sprung, dressed as entertainment.",
       "words": [
-        { "strongs": "G3738", "hebrew": "ὀρχέομαι", "translit": "orchéomai", "english": "danced" }
+        {
+          "strongs": "G3738",
+          "hebrew": "ὀρχέομαι",
+          "translit": "orchéomai",
+          "english": "danced"
+        }
       ]
     },
     {
@@ -49,7 +64,12 @@
       "text": "Whereupon he promised with an oath to give her whatever she should ask.",
       "understanding": "Intoxicated by the moment and eager to impress his guests, Herod swears an open-ended oath. A rash vow made to look great in front of men becomes the noose.",
       "words": [
-        { "strongs": "G3727", "hebrew": "ὅρκος", "translit": "hórkos", "english": "oath" }
+        {
+          "strongs": "G3727",
+          "hebrew": "ὅρκος",
+          "translit": "hórkos",
+          "english": "oath"
+        }
       ]
     },
     {
@@ -82,16 +102,31 @@
       "text": "Now when Jesus heard this, he withdrew from there in a boat, to a deserted place apart. When the multitudes heard it, they followed him on foot from the cities.",
       "understanding": "Hearing that His cousin and forerunner is dead, Jesus withdraws by boat to a solitary place — He, too, needs to grieve and pray. But the crowds pursue Him on foot, following the man of sorrows into His sorrow.",
       "words": [
-        { "strongs": "G402", "hebrew": "ἀναχωρέω", "translit": "anachōréō", "english": "withdrew" },
-        { "strongs": "G2048", "hebrew": "ἔρημος", "translit": "érēmos", "english": "deserted place" }
+        {
+          "strongs": "G402",
+          "hebrew": "ἀναχωρέω",
+          "translit": "anachōréō",
+          "english": "withdrew"
+        },
+        {
+          "strongs": "G2048",
+          "hebrew": "ἔρημος",
+          "translit": "érēmos",
+          "english": "deserted place"
+        }
       ]
     },
     {
       "v": 14,
       "text": "Jesus went out, and he saw a great multitude. He had compassion on them, and healed their sick.",
-      "understanding": "Grieving Himself, Jesus steps out, sees the vast crowd, and is moved with compassion — a gut-deep mercy — and heals their sick. His own grief bends outward toward theirs; He gives from the very place He is hurting.",
+      "understanding": "Grieving Himself, Jesus steps out, sees the vast crowd, and is moved with compassion — a gut-deep mercy — and heals their sick. His own grief bends outward toward theirs; He gives from the very place He is hurting. σπλαγχνίζομαι is from the mercy family — to be moved with compassion — to feel it in the gut.",
       "words": [
-        { "strongs": "G4697", "hebrew": "σπλαγχνίζομαι", "translit": "splanchnízomai", "english": "had compassion" }
+        {
+          "strongs": "G4697",
+          "hebrew": "σπλαγχνίζομαι",
+          "translit": "splanchnízomai",
+          "english": "had compassion"
+        }
       ]
     },
     {
@@ -109,8 +144,18 @@
       "text": "They told him, “We only have here five loaves and two fish.”",
       "understanding": "The disciples inventory their poverty: five loaves, two fish, and the word 'only.' They measure the need against their supply and see nothing but lack.",
       "words": [
-        { "strongs": "G740", "hebrew": "ἄρτος", "translit": "ártos", "english": "loaves" },
-        { "strongs": "G2486", "hebrew": "ἰχθύς", "translit": "ichthýs", "english": "fish" }
+        {
+          "strongs": "G740",
+          "hebrew": "ἄρτος",
+          "translit": "ártos",
+          "english": "loaves"
+        },
+        {
+          "strongs": "G2486",
+          "hebrew": "ἰχθύς",
+          "translit": "ichthýs",
+          "english": "fish"
+        }
       ]
     },
     {
@@ -128,8 +173,18 @@
       "text": "They all ate, and were filled. They took up twelve baskets full of that which remained left over from the broken pieces.",
       "understanding": "Everyone ate and was gorged — not merely fed but satisfied to the full — and twelve baskets of surplus remained, one for every disciple who doubted. Christ's provision does not just meet the need; it overflows it and hands the leftovers back to the ones who said 'only.'",
       "words": [
-        { "strongs": "G5526", "hebrew": "χορτάζω", "translit": "chortázō", "english": "were filled" },
-        { "strongs": "G2894", "hebrew": "κόφινος", "translit": "kóphinos", "english": "baskets" }
+        {
+          "strongs": "G5526",
+          "hebrew": "χορτάζω",
+          "translit": "chortázō",
+          "english": "were filled"
+        },
+        {
+          "strongs": "G2894",
+          "hebrew": "κόφινος",
+          "translit": "kóphinos",
+          "english": "baskets"
+        }
       ]
     },
     {
@@ -157,7 +212,12 @@
       "text": "In the fourth watch of the night, Jesus came to them, walking on the sea.",
       "understanding": "In the fourth watch — the blackest, most exhausted hours between three and six in the morning — Jesus comes, walking on top of the very waves that are drowning them. What terrifies them is His footpath. He treads the sea as the God who alone tramples the waves.",
       "words": [
-        { "strongs": "G5438", "hebrew": "φυλακή", "translit": "phylakḗ", "english": "watch" }
+        {
+          "strongs": "G5438",
+          "hebrew": "φυλακή",
+          "translit": "phylakḗ",
+          "english": "watch"
+        }
       ]
     },
     {
@@ -165,7 +225,12 @@
       "text": "When the disciples saw him walking on the sea, they were troubled, saying, “It’s a ghost!” and they cried out for fear.",
       "understanding": "When they see Him, they do not recognize deliverance — they scream that it is a ghost. In the dark, exhausted and afraid, they mistake their rescuer for a terror. Fear distorts even the coming of Christ.",
       "words": [
-        { "strongs": "G5326", "hebrew": "φάντασμα", "translit": "phántasma", "english": "ghost" }
+        {
+          "strongs": "G5326",
+          "hebrew": "φάντασμα",
+          "translit": "phántasma",
+          "english": "ghost"
+        }
       ]
     },
     {
@@ -173,8 +238,18 @@
       "text": "But immediately Jesus spoke to them, saying, “Cheer up! It is I! Don’t be afraid.”",
       "understanding": "Immediately He answers their terror with His voice: Take courage — it is I — stop being afraid. 'It is I' is ego eimi, the very words God spoke from the burning bush: I AM. The One walking on the storm names Himself with the divine name.",
       "words": [
-        { "strongs": "G2293", "hebrew": "θαρσέω", "translit": "tharséō", "english": "cheer up" },
-        { "strongs": "G1510", "hebrew": "εἰμί", "translit": "eimí", "english": "It is I / I AM" }
+        {
+          "strongs": "G2293",
+          "hebrew": "θαρσέω",
+          "translit": "tharséō",
+          "english": "cheer up"
+        },
+        {
+          "strongs": "G1510",
+          "hebrew": "εἰμί",
+          "translit": "eimí",
+          "english": "It is I / I AM"
+        }
       ]
     },
     {
@@ -190,9 +265,14 @@
     {
       "v": 30,
       "text": "But when he saw that the wind was strong, he was afraid, and beginning to sink, he cried out, saying, “Lord, save me!”",
-      "understanding": "The instant Peter looks away from Christ to the strength of the wind, fear returns and he starts to sink. But even sinking, he prays the shortest and truest prayer in the storm: 'Lord, save me!'",
+      "understanding": "The instant Peter looks away from Christ to the strength of the wind, fear returns and he starts to sink. But even sinking, he prays the shortest and truest prayer in the storm: 'Lord, save me!' σώζω is from the heal family — to save, rescue, make whole — in body and in soul.",
       "words": [
-        { "strongs": "G4982", "hebrew": "σώζω", "translit": "sṓzō", "english": "save" }
+        {
+          "strongs": "G4982",
+          "hebrew": "σώζω",
+          "translit": "sṓzō",
+          "english": "save"
+        }
       ]
     },
     {
@@ -200,8 +280,18 @@
       "text": "Immediately Jesus stretched out his hand, took hold of him, and said to him, “You of little faith, why did you doubt?”",
       "understanding": "Immediately — before the lecture — Jesus' hand shoots out and seizes him. Only then comes the tender rebuke: little-faith one, why did you waver? The rescue always precedes the correction. He catches first and questions second.",
       "words": [
-        { "strongs": "G3640", "hebrew": "ὀλιγόπιστος", "translit": "oligópistos", "english": "of little faith" },
-        { "strongs": "G1365", "hebrew": "διστάζω", "translit": "distázō", "english": "did you doubt" }
+        {
+          "strongs": "G3640",
+          "hebrew": "ὀλιγόπιστος",
+          "translit": "oligópistos",
+          "english": "of little faith"
+        },
+        {
+          "strongs": "G1365",
+          "hebrew": "διστάζω",
+          "translit": "distázō",
+          "english": "did you doubt"
+        }
       ]
     },
     {
@@ -214,9 +304,24 @@
       "text": "Those who were in the boat came and worshiped him, saying, “You are truly the Son of God!”",
       "understanding": "For the first time in Matthew, the disciples fall down and worship Jesus with a full confession of His deity: 'You are truly the Son of God.' The walk on the water and the stilled storm draw out of them the very worship due to God alone.",
       "words": [
-        { "strongs": "G4352", "hebrew": "προσκυνέω", "translit": "proskynéō", "english": "worshiped" },
-        { "strongs": "G5207", "hebrew": "υἱός", "translit": "huiós", "english": "Son" },
-        { "strongs": "G2316", "hebrew": "θεός", "translit": "theós", "english": "God" }
+        {
+          "strongs": "G4352",
+          "hebrew": "προσκυνέω",
+          "translit": "proskynéō",
+          "english": "worshiped"
+        },
+        {
+          "strongs": "G5207",
+          "hebrew": "υἱός",
+          "translit": "huiós",
+          "english": "Son"
+        },
+        {
+          "strongs": "G2316",
+          "hebrew": "θεός",
+          "translit": "theós",
+          "english": "God"
+        }
       ]
     },
     {
@@ -234,8 +339,18 @@
       "text": "and they begged him that they might just touch the fringe of his garment. As many as touched it were made whole.",
       "understanding": "They beg only to touch the tassel of His robe — and every single one who touches it is thoroughly healed. Even the hem of Jesus carries the full power to save completely; no faith that reaches for Him goes away empty.",
       "words": [
-        { "strongs": "G2899", "hebrew": "κράσπεδον", "translit": "kráspedon", "english": "fringe" },
-        { "strongs": "G1295", "hebrew": "διασώζω", "translit": "diasṓzō", "english": "made whole" }
+        {
+          "strongs": "G2899",
+          "hebrew": "κράσπεδον",
+          "translit": "kráspedon",
+          "english": "fringe"
+        },
+        {
+          "strongs": "G1295",
+          "hebrew": "διασώζω",
+          "translit": "diasṓzō",
+          "english": "made whole"
+        }
       ]
     }
   ],
@@ -267,10 +382,22 @@
   ],
   "commentary": {
     "structure": [
-      { "label": "The Martyrdom of the Forerunner (v. 1-12)", "body": "Herod's guilty conscience, the flashback of John's arrest, and the banquet where a rash oath and wounded pride cost the greatest prophet his head." },
-      { "label": "The Feeding of the Five Thousand (v. 13-21)", "body": "Grieving, Jesus has compassion on the crowd, takes five loaves and two fish, and feeds thousands with twelve baskets to spare." },
-      { "label": "The Walk on the Water (v. 22-33)", "body": "The disciples sent into the storm, Jesus walking on the sea in the fourth watch, Peter's step of faith and sinking, and the boat's confession: 'You are truly the Son of God.'" },
-      { "label": "Healings at Gennesaret (v. 34-36)", "body": "On the far shore the sick of the whole region reach for the fringe of His garment, and all who touch it are made completely whole." }
+      {
+        "label": "The Martyrdom of the Forerunner (v. 1-12)",
+        "body": "Herod's guilty conscience, the flashback of John's arrest, and the banquet where a rash oath and wounded pride cost the greatest prophet his head."
+      },
+      {
+        "label": "The Feeding of the Five Thousand (v. 13-21)",
+        "body": "Grieving, Jesus has compassion on the crowd, takes five loaves and two fish, and feeds thousands with twelve baskets to spare."
+      },
+      {
+        "label": "The Walk on the Water (v. 22-33)",
+        "body": "The disciples sent into the storm, Jesus walking on the sea in the fourth watch, Peter's step of faith and sinking, and the boat's confession: 'You are truly the Son of God.'"
+      },
+      {
+        "label": "Healings at Gennesaret (v. 34-36)",
+        "body": "On the far shore the sick of the whole region reach for the fringe of His garment, and all who touch it are made completely whole."
+      }
     ],
     "sections": [
       {
