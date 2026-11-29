@@ -2981,7 +2981,8 @@
         "iniquity",
         "transgression",
         "transgressions",
-        "sinners"
+        "sinners",
+        "sinning"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -3008,6 +3009,18 @@
           "sense": "Sinner — one who misses the mark, an offender.",
           "anchor": "Genesis 13:13",
           "en": "sinners"
+        },
+        {
+          "strongs": "H2398",
+          "sense": "To sin, to miss the mark — the verb behind חַטָּאת.",
+          "anchor": "Genesis 20:6",
+          "en": "sinning"
+        },
+        {
+          "strongs": "H2401",
+          "sense": "Sin, an offence; a sin offering.",
+          "anchor": "Genesis 20:9",
+          "en": "sin"
         }
       ]
     },
@@ -3828,6 +3841,12 @@
           "sense": "Terror, horror.",
           "anchor": "Genesis 15:12",
           "en": "terror"
+        },
+        {
+          "strongs": "H3374",
+          "sense": "Fear, reverence — ‘the fear of God’, awe that shapes how one lives.",
+          "anchor": "Genesis 20:11",
+          "en": "fear"
         }
       ]
     },
@@ -4126,7 +4145,8 @@
         "quiet",
         "full",
         "perfect",
-        "complete"
+        "complete",
+        "integrity"
       ],
       "intro": "תָּמִים (tamim) is whole, complete, without blemish — used of sacrificial animals ‘without defect’, and of people who are wholehearted and blameless before God: Noah (6:9), and Abram, told ‘walk before me, and be blameless’ (17:1). It does not mean sinless, but undivided. תָּם (tam) is plain, simple, whole-hearted — Jacob was ‘a quiet man’ (25:27); Job was ‘blameless’. שָׁלֵם (shalem) is whole, complete, full, at peace — the root of shalom: the Amorites’ iniquity was ‘not yet full’ (15:16).",
       "members": [
@@ -4147,6 +4167,12 @@
           "sense": "Whole, complete, full; at peace — the root of shalom.",
           "anchor": "Genesis 15:16",
           "en": "full"
+        },
+        {
+          "strongs": "H8537",
+          "sense": "Integrity, completeness, innocence — wholeness of heart.",
+          "anchor": "Genesis 20:5",
+          "en": "integrity"
         }
       ]
     },
@@ -4185,6 +4211,31 @@
           "sense": "To cry out, to call for help.",
           "anchor": "Exodus 2:23",
           "en": "cried"
+        }
+      ]
+    },
+    {
+      "id": "pray-hebrew",
+      "name": "Pray, Plead & Entreat",
+      "lang": "Hebrew",
+      "english": [
+        "pray",
+        "prayed",
+        "entreated"
+      ],
+      "intro": "פָּלַל (palal) is to pray, to intercede — at root, to bring a case before a judge for someone: Abraham, as a prophet, ‘will pray for you’ (20:7, 17). עָתַר (atar) is to entreat, to plead earnestly — Isaac ‘entreated’ Yahweh for barren Rebekah, and God ‘was entreated’ (25:21). Both show prayer as pleading with a God who listens.",
+      "members": [
+        {
+          "strongs": "H6419",
+          "sense": "To pray, to intercede — to plead a case before God for someone.",
+          "anchor": "Genesis 20:7",
+          "en": "pray"
+        },
+        {
+          "strongs": "H6279",
+          "sense": "To entreat, to plead earnestly in prayer.",
+          "anchor": "Genesis 25:21",
+          "en": "entreated"
         }
       ]
     }
