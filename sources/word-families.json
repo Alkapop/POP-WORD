@@ -2917,7 +2917,8 @@
         "God",
         "Lord",
         "Armies",
-        "Almighty"
+        "Almighty",
+        "Most High"
       ],
       "intro": "The Old Testament uses several names and titles for God, and English Bibles often hide them behind ‘LORD’, ‘Lord’ and ‘God’. The WEB writes the personal name as ‘Yahweh’.",
       "members": [
@@ -2956,6 +2957,12 @@
           "sense": "Shaddai — the Almighty; God all-sufficient.",
           "anchor": "Genesis 17:1",
           "en": "Almighty"
+        },
+        {
+          "strongs": "H5945",
+          "sense": "Elyon, Most High — God above all gods and nations; El Elyon, ‘God Most High’.",
+          "anchor": "Genesis 14:18",
+          "en": "Most High"
         }
       ]
     },
@@ -3868,6 +3875,12 @@
           "strongs": "H6385",
           "sense": "To split, to divide.",
           "anchor": "Genesis 10:25",
+          "en": "divided"
+        },
+        {
+          "strongs": "H2505",
+          "sense": "To divide, to share out, to apportion — also to divide forces for battle.",
+          "anchor": "Genesis 14:15",
           "en": "divided"
         }
       ]
