@@ -3348,7 +3348,8 @@
       "lang": "Hebrew",
       "english": [
         "rested",
-        "rest"
+        "rest",
+        "pleasant"
       ],
       "intro": "Hebrew has two main words for rest. שָׁבַת (shabat) is to stop, to cease from work — the root of ‘Sabbath’: God ‘rested’ on the seventh day because His work was complete, not because He was tired. נוּחַ (nuach) is to settle down, to come to rest and stay — the ark ‘rested’ on Ararat, and the name Noah comes from the same root.",
       "members": [
@@ -3363,6 +3364,18 @@
           "sense": "To settle, to come to rest and stay there.",
           "anchor": "Genesis 8:4",
           "en": "rested"
+        },
+        {
+          "strongs": "H4494",
+          "sense": "A resting place, a place to settle — what the dove could not find.",
+          "anchor": "Genesis 8:9",
+          "en": "rest"
+        },
+        {
+          "strongs": "H5207",
+          "sense": "Soothing, restful, pleasing — a ‘restful’ aroma that gives God rest.",
+          "anchor": "Genesis 8:21",
+          "en": "pleasant"
         }
       ]
     },
