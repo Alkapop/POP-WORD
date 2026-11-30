@@ -3530,6 +3530,12 @@
           "sense": "A worthless thing, a nothing; an idol.",
           "anchor": "Leviticus 19:4",
           "en": "idols"
+        },
+        {
+          "strongs": "H1544",
+          "sense": "Idols — ‘dung-things’, a contemptuous word for idols.",
+          "anchor": "Leviticus 26:30",
+          "en": "idols"
         }
       ]
     },
@@ -4796,7 +4802,10 @@
         "corrupt",
         "corrupted",
         "destroyed",
-        "destroyer"
+        "destroyer",
+        "desolate",
+        "desolation",
+        "waste"
       ],
       "intro": "English ‘destroy’ hides two different Hebrew pictures in the flood story. מָחָה (machah) is to wipe away, to blot out, like wiping writing off a tablet (6:7; 7:4, 23). שָׁחַת (shachat) is to ruin, to spoil, to corrupt — and it is used both for what people did and for what God does: the earth ‘was corrupt’ (shachat), all flesh ‘had corrupted’ (shachat) its way, so God will ‘destroy’ (shachat) it (6:11–13). Judgement gives sin its own result.",
       "members": [
@@ -4841,6 +4850,24 @@
           "sense": "A thing devoted to destruction; the ban; a curse.",
           "anchor": "Malachi 4:6",
           "en": "curse"
+        },
+        {
+          "strongs": "H8074",
+          "sense": "To be desolate — laid waste, stunned, appalled.",
+          "anchor": "Leviticus 26:22",
+          "en": "desolate"
+        },
+        {
+          "strongs": "H8077",
+          "sense": "Desolation — a devastated waste.",
+          "anchor": "Leviticus 26:33",
+          "en": "desolation"
+        },
+        {
+          "strongs": "H2723",
+          "sense": "A waste, ruin — a place laid waste.",
+          "anchor": "Leviticus 26:31",
+          "en": "waste"
         }
       ]
     },
@@ -6293,7 +6320,8 @@
       "english": [
         "hate",
         "hated",
-        "hate us"
+        "hate us",
+        "abhor"
       ],
       "intro": "שָׂנֵא (sane) is to hate — the common word for active dislike and rejection: Joseph’s brothers ‘hated him’ (37:4). It can also mean ‘to love less’, to set aside in favour of another. שָׂטַם (satam) is to hold a grudge, to nurse a lasting hostility — related to שָׂטַן (satan), to oppose: ‘Esau hated Jacob’ (27:41), and the brothers fear ‘Joseph will hate us’ (50:15). sane is the feeling; satam is the grudge kept.",
       "members": [
@@ -6308,6 +6336,12 @@
           "sense": "To hold a grudge, to bear lasting hostility against someone.",
           "anchor": "Genesis 27:41",
           "en": "hated"
+        },
+        {
+          "strongs": "H1602",
+          "sense": "To abhor — to loathe, reject with disgust.",
+          "anchor": "Leviticus 26:11",
+          "en": "abhor"
         }
       ]
     },
@@ -7500,6 +7534,12 @@
           "sense": "A blow, a plague; a stumbling.",
           "anchor": "Exodus 12:13",
           "en": "plague"
+        },
+        {
+          "strongs": "H4347",
+          "sense": "A blow, wound, plague — a stroke of judgment.",
+          "anchor": "Leviticus 26:21",
+          "en": "plagues"
         }
       ]
     },
@@ -7774,6 +7814,31 @@
           "sense": "To test, to examine as metal is assayed; to prove.",
           "anchor": "Genesis 42:15",
           "en": "tested"
+        }
+      ]
+    },
+    {
+      "id": "discipline-hebrew",
+      "name": "Discipline & Chastise",
+      "lang": "Hebrew",
+      "english": [
+        "discipline",
+        "chastise",
+        "chastisement"
+      ],
+      "intro": "Hebrew יָסַר (yasar) is to discipline — to correct, instruct and, when needed, chastise, as a father trains a son (Deuteronomy 8:5). מוּסָר (musar) is the discipline itself: correction, instruction, warning. In Leviticus 26 God disciplines Israel step by step, each time aiming at repentance, not destruction.",
+      "members": [
+        {
+          "strongs": "H3256",
+          "sense": "To discipline, chastise — to correct and instruct, by words or by blows.",
+          "anchor": "Leviticus 26:18",
+          "en": "chastise"
+        },
+        {
+          "strongs": "H4148",
+          "sense": "Discipline, chastisement — correction and instruction.",
+          "anchor": "Deuteronomy 11:2",
+          "en": "chastisement"
         }
       ]
     },
