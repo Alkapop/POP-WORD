@@ -3937,7 +3937,9 @@
       "english": [
         "holy",
         "sanctify",
-        "sanctuary"
+        "sanctuary",
+        "common",
+        "profane"
       ],
       "intro": "קָדַשׁ (qadash) is to make holy, to set apart for God; קֹדֶשׁ (qodesh) is holiness, a holy thing or place. The first thing in the Bible God makes holy is not a place or a person but a day: the seventh day (Genesis 2:3). At the burning bush the ground itself is holy because God is there (Exodus 3:5).",
       "members": [
@@ -3964,6 +3966,18 @@
           "sense": "Holy, set apart; the Holy One.",
           "anchor": "Exodus 19:6",
           "en": "holy"
+        },
+        {
+          "strongs": "H2455",
+          "sense": "Common, profane — what is not set apart; ordinary, open to everyday use.",
+          "anchor": "Leviticus 10:10",
+          "en": "common"
+        },
+        {
+          "strongs": "H2490",
+          "sense": "To profane — to treat a holy thing as common; also, from the sense ‘to open up’, to begin.",
+          "anchor": "Exodus 31:14",
+          "en": "profanes"
         }
       ]
     },
@@ -5193,7 +5207,8 @@
         "stranger",
         "pilgrimage",
         "foreigners",
-        "born in the land"
+        "born in the land",
+        "strange"
       ],
       "intro": "Abraham’s family live as guests in a land not yet theirs, and Hebrew has several words for it. גּוּר (gur) is to sojourn, to live as a foreigner (12:10). גֵּר (ger) is a stranger, a resident alien without land rights. תּוֹשָׁב (toshav) is a temporary resident, a settler — Abraham calls himself both ger and toshav (23:4). מָגוּר (magor) is the place or time of sojourning — Jacob calls his whole life ‘my pilgrimage’ (47:9). Hebrews 11:13 picks up the theme: they confessed they were ‘strangers and pilgrims on the earth’.",
       "members": [
@@ -5238,6 +5253,12 @@
           "sense": "A native, one born in the land.",
           "anchor": "Exodus 12:19",
           "en": "born in the land"
+        },
+        {
+          "strongs": "H2114",
+          "sense": "Strange, foreign — an outsider; what does not belong, unauthorized.",
+          "anchor": "Leviticus 10:1",
+          "en": "strange"
         }
       ]
     },
@@ -6207,7 +6228,8 @@
       "lang": "Hebrew",
       "english": [
         "wine",
-        "new wine"
+        "new wine",
+        "strong drink"
       ],
       "intro": "יַיִן (yayin) is wine, fermented — the drink of feasts and offerings, and of drunkenness: Noah ‘drank of the wine’ (9:21); Melchizedek brought bread and wine (14:18). תִּירוֹשׁ (tirosh) is new wine, fresh grape juice just pressed — a sign of the harvest blessing: ‘plenty of grain and new wine’ (27:28). yayin is in the cup; tirosh is in the vat.",
       "members": [
@@ -6222,6 +6244,12 @@
           "sense": "New wine, fresh grape juice — the harvest’s blessing.",
           "anchor": "Genesis 27:28",
           "en": "new wine"
+        },
+        {
+          "strongs": "H7941",
+          "sense": "Strong drink — any intoxicating drink other than grape wine, such as beer.",
+          "anchor": "Leviticus 10:9",
+          "en": "strong drink"
         }
       ]
     },
