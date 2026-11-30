@@ -3074,6 +3074,32 @@
       ]
     },
     {
+      "id": "evil-hebrew",
+      "name": "Evil & Harm",
+      "lang": "Hebrew",
+      "english": [
+        "evil",
+        "wicked",
+        "harm",
+        "bad"
+      ],
+      "intro": "Hebrew has one wide root for everything bad. רַע (ra) is bad in every sense: moral evil (‘the knowledge of good and evil’, 2:9), wickedness, harm and disaster, even what is ugly, sad or displeasing. Its verb רָעַע (ra‘a) is to be evil, to do harm, to treat badly — or to be ‘evil in one’s eyes’, displeasing. English has to choose between evil, wicked, harm, bad, ugly, sad; Hebrew hears one word. Genesis ends with the great reversal: ‘you meant evil (ra‘ah) against me, but God meant it for good (tovah)’ (50:20).",
+      "members": [
+        {
+          "strongs": "H7451",
+          "sense": "Bad, evil — moral evil, wickedness, harm, misfortune; also ugly, sad, displeasing.",
+          "anchor": "Genesis 2:9",
+          "en": "evil"
+        },
+        {
+          "strongs": "H7489",
+          "sense": "To be evil, to do harm, to treat badly; to be displeasing.",
+          "anchor": "Genesis 19:7",
+          "en": "act so wickedly"
+        }
+      ]
+    },
+    {
       "id": "love-hebrew",
       "name": "Love, Kindness & Compassion",
       "lang": "Hebrew",
@@ -5308,7 +5334,9 @@
         "mourned",
         "weep",
         "wept",
-        "mourning"
+        "mourning",
+        "lamentation",
+        "weeping"
       ],
       "intro": "סָפַד (saphad) is to mourn aloud, to lament — the public rites of grief, beating the breast: Abraham came ‘to mourn for Sarah’ (23:2). בָּכָה (bakah) is to weep, the tears themselves: ‘and to weep for her’ (23:2). אָבַל (abal) is to mourn as a state, a period of grief lived through: Jacob ‘mourned for his son many days’ (37:34). Genesis gives grief all three — the cry, the tears and the long sorrow.",
       "members": [
@@ -5347,6 +5375,18 @@
           "sense": "Weeping, tears — the noun of בָּכָה.",
           "anchor": "Genesis 45:2",
           "en": "wept"
+        },
+        {
+          "strongs": "H4553",
+          "sense": "Lamentation, wailing — the loud public mourning of סָפַד.",
+          "anchor": "Genesis 50:10",
+          "en": "lamentation"
+        },
+        {
+          "strongs": "H1068",
+          "sense": "Weeping, a time of weeping.",
+          "anchor": "Genesis 50:4",
+          "en": "weeping"
         }
       ]
     }
