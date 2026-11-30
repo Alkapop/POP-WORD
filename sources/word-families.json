@@ -3124,7 +3124,8 @@
         "merciful",
         "graciously",
         "womb",
-        "gracious"
+        "gracious",
+        "mercy"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3187,6 +3188,47 @@
           "sense": "Gracious, merciful.",
           "anchor": "Exodus 22:27",
           "en": "gracious"
+        },
+        {
+          "strongs": "H7355",
+          "sense": "To love tenderly, to have compassion, to show mercy.",
+          "anchor": "Exodus 33:19",
+          "en": "show mercy"
+        }
+      ]
+    },
+    {
+      "id": "good-hebrew",
+      "name": "Good, Goodness & Do Well",
+      "lang": "Hebrew",
+      "english": [
+        "good",
+        "goodness",
+        "well",
+        "better",
+        "best",
+        "pleasant",
+        "fair"
+      ],
+      "intro": "טוֹב (tov) is good — the word of creation: ‘God saw the light, and saw that it was good’ (Genesis 1:4), and at the end ‘very good’ (1:31). It covers what is pleasant, beautiful, useful and morally right; its first opposite in Scripture is ‘not good’ — ‘It is not good for the man to be alone’ (2:18) — and then the tree of ‘the knowledge of good and evil’ (2:9). טוּב (tuv) is goodness, the good things themselves — the ‘good things of Egypt’ (Genesis 45:18), and God's own goodness: ‘I will make all my goodness pass before you’ (Exodus 33:19). יָטַב (yatav) is to be good, do well, deal well — ‘it went well with Abram’ (Genesis 12:16). God's goodness is not only what He does but who He is; when Moses asks to see His glory, God shows His goodness.",
+      "members": [
+        {
+          "strongs": "H2896",
+          "sense": "Good: pleasant, beautiful, useful, right.",
+          "anchor": "Genesis 1:4",
+          "en": "good"
+        },
+        {
+          "strongs": "H2898",
+          "sense": "Goodness; good things.",
+          "anchor": "Exodus 33:19",
+          "en": "goodness"
+        },
+        {
+          "strongs": "H3190",
+          "sense": "To be good, to do well, to deal well; to make good.",
+          "anchor": "Genesis 12:16",
+          "en": "well"
         }
       ]
     },
@@ -3687,6 +3729,12 @@
           "sense": "Preservation of life; sustenance.",
           "anchor": "Genesis 45:5",
           "en": "preserve life"
+        },
+        {
+          "strongs": "H2425",
+          "sense": "To live.",
+          "anchor": "Exodus 33:20",
+          "en": "live"
         }
       ]
     },
@@ -5513,7 +5561,8 @@
         "prayed",
         "entreated",
         "entreat",
-        "inquire"
+        "inquire",
+        "seek"
       ],
       "intro": "פָּלַל (palal) is to pray, to intercede — at root, to bring a case before a judge for someone: Abraham, as a prophet, ‘will pray for you’ (20:7, 17). עָתַר (atar) is to entreat, to plead earnestly — Isaac ‘entreated’ Yahweh for barren Rebekah, and God ‘was entreated’ (25:21). Both show prayer as pleading with a God who listens.",
       "members": [
@@ -5540,6 +5589,12 @@
           "sense": "To seek, to inquire (of God), to consult.",
           "anchor": "Exodus 18:15",
           "en": "inquire"
+        },
+        {
+          "strongs": "H1245",
+          "sense": "To seek, to search for; to seek God's face.",
+          "anchor": "Exodus 33:7",
+          "en": "sought"
         }
       ]
     },
