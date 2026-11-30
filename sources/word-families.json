@@ -5414,7 +5414,8 @@
         "statutes",
         "requirements",
         "statute",
-        "ruler’s staff"
+        "ruler’s staff",
+        "teach"
       ],
       "intro": "Genesis 26:5 lists four words for God’s will that Abraham kept. תּוֹרָה (torah) is instruction, teaching — a father’s direction, later the Law of Moses: ‘my laws’. מִצְוָה (mitsvah) is a command, a specific order: ‘my commandments’. חֻקָּה (chuqqah) and חֹק (choq) are statutes, fixed decrees engraved and settled (Exodus 15:25). מִשְׁמֶרֶת (mishmeret) is a charge to be guarded, an obligation: ‘my requirements’. Together they describe a life shaped by God’s word — centuries before Sinai.",
       "members": [
@@ -5453,6 +5454,12 @@
           "sense": "To engrave, to decree; as a noun, a lawgiver, a ruler’s staff.",
           "anchor": "Genesis 49:10",
           "en": "ruler’s staff"
+        },
+        {
+          "strongs": "H3384",
+          "sense": "To throw, to shoot, to point out; to teach, instruct — the root of תּוֹרָה (torah).",
+          "anchor": "Exodus 24:12",
+          "en": "teach"
         }
       ]
     },
@@ -6053,6 +6060,12 @@
           "sense": "An abomination, something detestable.",
           "anchor": "Exodus 8:26",
           "en": "abomination"
+        },
+        {
+          "strongs": "H2892",
+          "sense": "Brightness, clearness; purity, purification.",
+          "anchor": "Exodus 24:10",
+          "en": "clearness"
         }
       ]
     },
