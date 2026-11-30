@@ -3239,7 +3239,8 @@
         "forever",
         "years",
         "generation",
-        "week"
+        "week",
+        "month"
       ],
       "intro": "Hebrew distinguishes the season for something, the day, the appointed time and the long age.",
       "members": [
@@ -3284,6 +3285,12 @@
           "sense": "A week, a period of seven (days or years).",
           "anchor": "Genesis 29:27",
           "en": "week"
+        },
+        {
+          "strongs": "H2320",
+          "sense": "A new moon; a month.",
+          "anchor": "Exodus 12:2",
+          "en": "months"
         }
       ]
     },
@@ -4014,7 +4021,8 @@
         "keep",
         "guard",
         "watch",
-        "custody"
+        "custody",
+        "observed"
       ],
       "intro": "English ‘keeper’ hides two Hebrew words in Genesis 4. רָעָה (raah) is to tend a flock, to shepherd — Abel was a ‘keeper’ of sheep. שָׁמַר (shamar) is to keep, to guard, to watch over — Adam was to ‘keep’ the garden (2:15), the cherubim ‘guard’ the way to the tree of life (3:24), and Cain asks, ‘Am I my brother’s keeper?’ (4:9).",
       "members": [
@@ -4041,6 +4049,12 @@
           "sense": "Custody, a guard, a watch — from שָׁמַר, to keep.",
           "anchor": "Genesis 40:3",
           "en": "custody"
+        },
+        {
+          "strongs": "H8107",
+          "sense": "A night of watching, a vigil kept.",
+          "anchor": "Exodus 12:42",
+          "en": "observed"
         }
       ]
     },
@@ -4052,7 +4066,8 @@
         "destroy",
         "corrupt",
         "corrupted",
-        "destroyed"
+        "destroyed",
+        "destroyer"
       ],
       "intro": "English ‘destroy’ hides two different Hebrew pictures in the flood story. מָחָה (machah) is to wipe away, to blot out, like wiping writing off a tablet (6:7; 7:4, 23). שָׁחַת (shachat) is to ruin, to spoil, to corrupt — and it is used both for what people did and for what God does: the earth ‘was corrupt’ (shachat), all flesh ‘had corrupted’ (shachat) its way, so God will ‘destroy’ (shachat) it (6:11–13). Judgement gives sin its own result.",
       "members": [
@@ -4079,6 +4094,12 @@
           "sense": "To perish, to be lost; to destroy.",
           "anchor": "Exodus 10:7",
           "en": "destroyed"
+        },
+        {
+          "strongs": "H4889",
+          "sense": "A destroyer; destruction.",
+          "anchor": "Exodus 12:23",
+          "en": "destroyer"
         }
       ]
     },
@@ -4404,7 +4425,8 @@
         "foreigner",
         "stranger",
         "pilgrimage",
-        "foreigners"
+        "foreigners",
+        "born in the land"
       ],
       "intro": "Abraham’s family live as guests in a land not yet theirs, and Hebrew has several words for it. גּוּר (gur) is to sojourn, to live as a foreigner (12:10). גֵּר (ger) is a stranger, a resident alien without land rights. תּוֹשָׁב (toshav) is a temporary resident, a settler — Abraham calls himself both ger and toshav (23:4). מָגוּר (magor) is the place or time of sojourning — Jacob calls his whole life ‘my pilgrimage’ (47:9). Hebrews 11:13 picks up the theme: they confessed they were ‘strangers and pilgrims on the earth’.",
       "members": [
@@ -4443,6 +4465,12 @@
           "sense": "Foreign, a foreigner — a stranger who does not belong.",
           "anchor": "Genesis 31:15",
           "en": "foreigners"
+        },
+        {
+          "strongs": "H249",
+          "sense": "A native, one born in the land.",
+          "anchor": "Exodus 12:19",
+          "en": "born in the land"
         }
       ]
     },
@@ -4999,7 +5027,8 @@
       "english": [
         "company",
         "congregation",
-        "assembly"
+        "assembly",
+        "convocation"
       ],
       "intro": "קָהָל (qahal) is an assembly called together — a gathered company: Isaac prays that Jacob will become ‘a company of peoples’ (28:3). In the Greek Old Testament it is usually ἐκκλησία, the word the New Testament uses for the church. עֵדָה (edah) is the congregation as a standing community, appointed and accountable: ‘all the congregation of Israel’ (Exodus 12:3). Exodus 12:6 puts both together: ‘the whole assembly of the congregation’.",
       "members": [
@@ -5014,6 +5043,12 @@
           "sense": "A congregation, the appointed community.",
           "anchor": "Exodus 12:3",
           "en": "congregation"
+        },
+        {
+          "strongs": "H4744",
+          "sense": "A convocation, a sacred assembly called together.",
+          "anchor": "Exodus 12:16",
+          "en": "convocation"
         }
       ]
     },
@@ -5149,13 +5184,75 @@
       ]
     },
     {
+      "id": "passover-hebrew",
+      "name": "Passover",
+      "lang": "Hebrew",
+      "english": [
+        "Passover",
+        "pass over"
+      ],
+      "intro": "פָּסַח (pasach) is to pass over, to spare by skipping over — ‘when I see the blood, I will pass over you’ (Exodus 12:13); Isaiah uses it of God hovering over Jerusalem to protect it. Its noun פֶּסַח (pesach) is the Passover — the lamb, the meal and the feast: ‘it is Yahweh’s Passover’ (12:11). The name of the feast is the story of the night: God passed over the houses marked with blood.",
+      "members": [
+        {
+          "strongs": "H6452",
+          "sense": "To pass over, to spare; to hover over protectively.",
+          "anchor": "Exodus 12:13",
+          "en": "pass over"
+        },
+        {
+          "strongs": "H6453",
+          "sense": "The Passover — the lamb, the meal and the feast.",
+          "anchor": "Exodus 12:11",
+          "en": "Passover"
+        }
+      ]
+    },
+    {
+      "id": "leaven-hebrew",
+      "name": "Leaven & Unleavened",
+      "lang": "Hebrew",
+      "english": [
+        "unleavened bread",
+        "leavened",
+        "yeast"
+      ],
+      "intro": "מַצָּה (matsah) is unleavened bread — flat bread baked in haste, the bread of the exodus night (Exodus 12:8, 39). שְׂאֹר (seor) is yeast, the sourdough starter that makes a lump rise (12:15). חָמֵץ (chamets) is what is leavened, fermented bread (12:15); its verb חָמֵץ (chamets) is to be leavened, soured (12:34). For seven days Israel must remove every trace of yeast — a picture of leaving the old life behind. Jesus and Paul use leaven as a picture of hidden corruption: ‘Purge out the old yeast’ (1 Corinthians 5:7).",
+      "members": [
+        {
+          "strongs": "H4682",
+          "sense": "Unleavened bread; a flat cake without yeast.",
+          "anchor": "Exodus 12:8",
+          "en": "unleavened bread"
+        },
+        {
+          "strongs": "H7603",
+          "sense": "Yeast, leaven, sourdough.",
+          "anchor": "Exodus 12:15",
+          "en": "yeast"
+        },
+        {
+          "strongs": "H2557",
+          "sense": "What is leavened, fermented bread.",
+          "anchor": "Exodus 12:15",
+          "en": "leavened"
+        },
+        {
+          "strongs": "H2556",
+          "sense": "To be leavened, soured, fermented.",
+          "anchor": "Exodus 12:34",
+          "en": "leavened"
+        }
+      ]
+    },
+    {
       "id": "wages-hebrew",
       "name": "Wages, Hire & Reward",
       "lang": "Hebrew",
       "english": [
         "wages",
         "hire",
-        "reward"
+        "reward",
+        "hired servant"
       ],
       "intro": "שָׂכָר (sakar) is pay for work done, hire — and so ‘reward’: God tells Abram, ‘I am your shield, your exceedingly great reward’ (15:1); Leah calls her son Issachar because ‘God has given me my hire’ (30:18). מַשְׂכֹּרֶת (maskoret) is wages, the agreed payment, the word of Laban’s bargaining: ‘what will your wages be?’ (29:15), wages he ‘changed ten times’ (31:7). God Himself is the reward no employer can cheat.",
       "members": [
@@ -5170,6 +5267,12 @@
           "sense": "Wages, the agreed payment; a reward.",
           "anchor": "Genesis 29:15",
           "en": "wages"
+        },
+        {
+          "strongs": "H7916",
+          "sense": "A hired worker, one paid wages.",
+          "anchor": "Exodus 12:45",
+          "en": "hired servant"
         }
       ]
     },
@@ -5609,6 +5712,12 @@
           "sense": "Pestilence, a deadly disease.",
           "anchor": "Exodus 9:3",
           "en": "pestilence"
+        },
+        {
+          "strongs": "H5063",
+          "sense": "A blow, a plague; a stumbling.",
+          "anchor": "Exodus 12:13",
+          "en": "plague"
         }
       ]
     },
