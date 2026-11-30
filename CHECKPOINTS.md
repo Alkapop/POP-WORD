@@ -630,3 +630,47 @@ The first Old Testament book written at full MASTER-FORMAT depth, on branch `ccr
 | 2 | Exodus | next — WEB text already on disk |
 | 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
 | — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
+
+## 2026-11-30 — Exodus
+
+The second Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 12KB | bridges from Genesis' Road Ahead (the names of the sons of Israel, the Pharaoh who didn't know Joseph, God remembering His covenant) |
+| Chapters 1–40 | 3.0MB in all (36–124KB each) | every verse tagged; 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter. The building chapters (35–39) point back to the command verses of 25–31 and note what is new |
+| Final Masterclass Review | 16KB | Road Ahead → Leviticus and Numbers, both quoted exactly from the WEB (fetched this session) |
+
+- **Hard passages** get the strongest reading plus one honest sentence: the date of the exodus, the midwives, the bridegroom
+  of blood (4:24–26), the hardening of Pharaoh's heart (with Romans 9), the name not known (6:3), the death of the firstborn,
+  600,000 men and the 430 years, the Yam Suph, 17:16, the iniquity of the fathers (20:5; 34:7), the slavery laws and
+  ‘eye for eye’ (21), the unborn child (21:22–23), the sorceress (22:18), the kid in its mother's milk, the conquest of
+  Canaan (23), ‘they saw God’ (24:10–11), the Levites at the golden calf (32:27–29), God relenting (32:14) and ‘you will see
+  my back’ (33:23).
+- **Hebrew word families:** 102 Hebrew families (153 in all, 845 words). Exodus added multiply, remember, sign, harden,
+  believe, joy, flee, feast, magic, serpent, plague, darkness & light, leaven, passover, glory, silence, song, deep, inherit,
+  grumble, book, help, priest, cloud, trumpet, idol, atone, enemy, firstborn, dwell, ark, veil, garment, burn, laugh, good
+  and willing. It extended many others (oath + covenant, afflict + oppress, love + mercy, law + yarah, time + toledot …).
+  Earlier Genesis and Exodus notes were patched whenever a word they already tagged joined a family; `name-fams.py` named
+  the new families in Haggai, Zechariah, Zephaniah and Malachi.
+- **Quote references:** the verifier now checks Old Testament references too (all 39 OT book names). New check `noref`:
+  commentary quotes in “…” must carry a reference. 24 older NT/OT quotes and 70 Genesis commentary quotes were fixed
+  (reference added, or single quotes for a paraphrase).
+- **Text fetched:** Leviticus 1–27 and Numbers 1–36 (WEB), ready for the next books.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 34 books: exit 0, 7,453 referenced quotations.
+  - G3 ✅ all 42 Exodus documents and all 52 Genesis documents, plus Zechariah, Malachi and Zephaniah.
+  - Scroll test 23/23 (6 OT books open, 33 sealed). Word-study regression 21/21.
+  - English-in-verse: 22,071 tags across the six OT books, 0 bad. Cyrillic scan 0.
+  - Family audit 0 / 0 and Strong's-definition check 0 in all six OT books.
+
+### Book queue
+| # | Book | Status |
+|---|------|--------|
+| 1 | Genesis | ✅ built & verified |
+| 2 | Exodus | ✅ built & verified |
+| 3 | Leviticus | next — WEB text already on disk |
+| 4 | Numbers | WEB text already on disk |
+| 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
+| — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
