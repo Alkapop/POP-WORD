@@ -4117,7 +4117,8 @@
         "wisdom",
         "discreet",
         "deal wisely",
-        "counsel"
+        "counsel",
+        "understanding"
       ],
       "intro": "שָׂכַל (sakal) is to be prudent, to have insight, to act wisely — the fruit seemed ‘to be desired to make one wise’ (3:6). חָכָם (chakam) is wise, skilful; חׇכְמָה (chokmah) is wisdom, the skill of living well — and of craftsmanship, filled by God’s Spirit (Exodus 31:3). True wisdom begins with the fear of the LORD; the wisdom grasped in the garden was wisdom without Him.",
       "members": [
@@ -4156,6 +4157,12 @@
           "sense": "To counsel, to advise; to deliberate.",
           "anchor": "Exodus 18:19",
           "en": "counsel"
+        },
+        {
+          "strongs": "H8394",
+          "sense": "Understanding, discernment, skill.",
+          "anchor": "Exodus 31:3",
+          "en": "understanding"
         }
       ]
     },
