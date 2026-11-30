@@ -5478,6 +5478,69 @@
       ]
     },
     {
+      "id": "serpent-hebrew",
+      "name": "Serpent & Dragon",
+      "lang": "Hebrew",
+      "english": [
+        "serpent",
+        "snake",
+        "serpents"
+      ],
+      "intro": "נָחָשׁ (nachash) is a snake, a serpent — the serpent of Eden (Genesis 3:1), the snake Moses’ rod became at the bush (Exodus 4:3), and the bronze serpent in the wilderness (Numbers 21:9). תַּנִּין (tannin) is a larger monster — a sea creature (Genesis 1:21), a dragon, a crocodile-like beast; it is the word for Aaron’s rod before Pharaoh (Exodus 7:9–12), a fitting sign for Egypt, whose king the prophets call the great ‘monster’ of the Nile. Nachash recalls the tempter; tannin recalls chaos and empire. God masters both.",
+      "members": [
+        {
+          "strongs": "H5175",
+          "sense": "A snake, a serpent.",
+          "anchor": "Exodus 4:3",
+          "en": "snake"
+        },
+        {
+          "strongs": "H8577",
+          "sense": "A great serpent, sea-monster, dragon.",
+          "anchor": "Exodus 7:9",
+          "en": "serpent"
+        }
+      ]
+    },
+    {
+      "id": "magic-hebrew",
+      "name": "Magic & Sorcery",
+      "lang": "Hebrew",
+      "english": [
+        "magicians",
+        "sorcerers",
+        "enchantments",
+        "sorceress"
+      ],
+      "intro": "Egypt’s court had its experts in the occult, and Hebrew names them precisely. חַרְטֹם (chartom) is a magician-priest, a scribe skilled in sacred writings and omens — Pharaoh’s ‘magicians’ who could not interpret his dreams (Genesis 41:8) and who imitate Moses’ signs (Exodus 7:11). כָּשַׁף (kashaph) is to practise sorcery, to whisper spells — ‘sorcerers’ (Exodus 7:11), and Israel must ‘not allow a sorceress to live’ (Exodus 22:18). לַהַט (lahat) and לָט (lat) are ‘secret arts’, hidden enchantments (Exodus 7:11, 22; 8:7). The magicians copy God’s signs for a while — but they cannot reverse them, and soon they confess ‘This is God’s finger’ (8:19).",
+      "members": [
+        {
+          "strongs": "H2748",
+          "sense": "A magician, a sacred scribe skilled in omens.",
+          "anchor": "Exodus 7:11",
+          "en": "magicians"
+        },
+        {
+          "strongs": "H3784",
+          "sense": "To practise sorcery, to cast spells.",
+          "anchor": "Exodus 7:11",
+          "en": "sorcerers"
+        },
+        {
+          "strongs": "H3858",
+          "sense": "Secret arts, enchantment (also a flame).",
+          "anchor": "Exodus 7:11",
+          "en": "enchantments"
+        },
+        {
+          "strongs": "H3909",
+          "sense": "Secrecy; secret arts, enchantments.",
+          "anchor": "Exodus 7:22",
+          "en": "enchantments"
+        }
+      ]
+    },
+    {
       "id": "harden-hebrew",
       "name": "Strong, Heavy & Hard — the Hardened Heart",
       "lang": "Hebrew",
@@ -5486,7 +5549,8 @@
         "hardened",
         "mighty",
         "hard",
-        "cruel"
+        "cruel",
+        "stubborn"
       ],
       "intro": "Exodus describes Pharaoh’s hardened heart with three different Hebrew words, each a picture. חָזַק (chazaq) is to be strong, firm, to grip — a heart made strong, stubborn, resolved in its own way: ‘I will harden his heart’ (Exodus 4:21); its adjective חָזָק (chazaq) is ‘strong’, as in God’s ‘mighty hand’ (3:19). כָּבַד (kaved) is to be heavy — weighty, honoured, or dull and insensitive: ‘he hardened (made heavy) his heart’ (8:15); its noun is כָּבוֹד, glory. קָשָׁה (qashah) is to be hard, severe, stubborn: ‘I will harden (make hard) Pharaoh’s heart’ (7:3) — the root of ‘stiff-necked’. Strong, heavy, hard: three ways a heart resists God. Sometimes Pharaoh hardens his own heart, sometimes God hardens it, sometimes it simply ‘was hardened’ — Exodus holds all three together.",
       "members": [
@@ -5519,6 +5583,12 @@
           "sense": "Hard, severe, stubborn, cruel.",
           "anchor": "Exodus 6:9",
           "en": "cruel"
+        },
+        {
+          "strongs": "H3515",
+          "sense": "Heavy — weighty, great, severe; dull, stubborn.",
+          "anchor": "Exodus 7:14",
+          "en": "stubborn"
         }
       ]
     },
