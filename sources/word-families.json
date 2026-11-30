@@ -4176,6 +4176,38 @@
       ]
     },
     {
+      "id": "believe-hebrew",
+      "name": "Believe, Faithful & True",
+      "lang": "Hebrew",
+      "english": [
+        "believe",
+        "believed",
+        "truth",
+        "steady"
+      ],
+      "intro": "One Hebrew root, אמן (the root of ‘Amen’), means to be firm, solid, reliable. אָמַן (aman) is to believe — to lean your weight on something firm and find it holds: Abram ‘believed in Yahweh’ (Genesis 15:6); the people ‘believed’ Moses and God (Exodus 4:31; 14:31). אֱמוּנָה (emunah) is firmness, steadiness, faithfulness — Moses’ hands were ‘steady’ (Exodus 17:12), and ‘the righteous will live by his faith’ (Habakkuk 2:4). אֱמֶת (emet) is truth, reliability — God is ‘abundant in loving kindness and truth’ (Exodus 34:6). Faith is leaning on the One who is faithful and true.",
+      "members": [
+        {
+          "strongs": "H539",
+          "sense": "To be firm, trustworthy; to believe, to trust.",
+          "anchor": "Genesis 15:6",
+          "en": "believed"
+        },
+        {
+          "strongs": "H530",
+          "sense": "Firmness, steadiness, faithfulness.",
+          "anchor": "Exodus 17:12",
+          "en": "steady"
+        },
+        {
+          "strongs": "H571",
+          "sense": "Truth, faithfulness, reliability.",
+          "anchor": "Exodus 34:6",
+          "en": "truth"
+        }
+      ]
+    },
+    {
       "id": "servant-hebrew",
       "name": "Servant, Maidservant & Slave",
       "lang": "Hebrew",
@@ -4987,6 +5019,58 @@
       ]
     },
     {
+      "id": "joy-hebrew",
+      "name": "Joy & Rejoicing",
+      "lang": "Hebrew",
+      "english": [
+        "glad",
+        "rejoice",
+        "joy",
+        "sing",
+        "singing",
+        "mirth"
+      ],
+      "intro": "Hebrew has a whole choir of joy words. שָׂמַח (samach) is to be glad, to brighten up — Aaron ‘will be glad in his heart’ (Exodus 4:14); its noun שִׂמְחָה (simchah) is gladness, festive joy, ‘mirth’ (Genesis 31:27). שׂוּשׂ (sus) is to be bright, cheerful, exultant. גִּיל (gil) is to spin round, to leap with joy. רָנַן (ranan) is to shout or sing aloud for joy, and רִנָּה (rinnah) is the ringing cry. Zephaniah gathers them as God Himself rejoices: ‘He will rejoice over you with joy… He will rejoice over you with singing’ (Zephaniah 3:17).",
+      "members": [
+        {
+          "strongs": "H8055",
+          "sense": "To be glad, to rejoice, to make glad.",
+          "anchor": "Exodus 4:14",
+          "en": "glad"
+        },
+        {
+          "strongs": "H8057",
+          "sense": "Gladness, joy, mirth, festivity.",
+          "anchor": "Genesis 31:27",
+          "en": "mirth"
+        },
+        {
+          "strongs": "H7797",
+          "sense": "To be bright, cheerful; to rejoice.",
+          "anchor": "Zephaniah 3:17",
+          "en": "rejoice"
+        },
+        {
+          "strongs": "H1523",
+          "sense": "To spin round with emotion; to rejoice, to exult.",
+          "anchor": "Zephaniah 3:17",
+          "en": "rejoice"
+        },
+        {
+          "strongs": "H7442",
+          "sense": "To shout aloud, to sing for joy.",
+          "anchor": "Zephaniah 3:14",
+          "en": "Sing"
+        },
+        {
+          "strongs": "H7440",
+          "sense": "A ringing cry, a shout of joy, singing.",
+          "anchor": "Zephaniah 3:17",
+          "en": "singing"
+        }
+      ]
+    },
+    {
       "id": "wages-hebrew",
       "name": "Wages, Hire & Reward",
       "lang": "Hebrew",
@@ -5200,7 +5284,8 @@
         "sick",
         "diseases",
         "healed",
-        "heals"
+        "heals",
+        "leprous"
       ],
       "intro": "חָלָה (chalah) is to be sick, weak, worn down: ‘your father is sick’ (48:1). מַחֲלֶה (machaleh) is sickness, disease: ‘I will put none of the diseases on you’ (Exodus 15:26). רָפָא (rapha) is to heal — properly to mend, to stitch together: ‘God healed Abimelech’ (20:17), and ‘I am Yahweh who heals you’ (Exodus 15:26). Weakness and disease are real; the God who heals is greater.",
       "members": [
@@ -5221,6 +5306,12 @@
           "sense": "To heal, to mend, to make whole.",
           "anchor": "Genesis 20:17",
           "en": "healed"
+        },
+        {
+          "strongs": "H6879",
+          "sense": "To be stricken with a skin disease, leprous.",
+          "anchor": "Exodus 4:6",
+          "en": "leprous"
         }
       ]
     },
@@ -5280,6 +5371,31 @@
       ]
     },
     {
+      "id": "flee-hebrew",
+      "name": "Flee & Escape",
+      "lang": "Hebrew",
+      "english": [
+        "fled",
+        "flee",
+        "ran away"
+      ],
+      "intro": "Two Hebrew verbs for running away. בָּרַח (barach) is to bolt, to flee suddenly — Hagar ‘fled’ from Sarai (Genesis 16:6), Jacob fled from Esau and from Laban, Moses ‘fled from the face of Pharaoh’ (Exodus 2:15). נוּס (nus) is to flee, to escape, to run for refuge — the kings of Sodom ‘fled’ (Genesis 14:10), Joseph ‘ran outside’ from Potiphar’s wife (39:12), Moses ‘ran away’ from the snake (Exodus 4:3). Barach is the sudden bolt; nus is running to escape danger.",
+      "members": [
+        {
+          "strongs": "H1272",
+          "sense": "To bolt, to flee suddenly.",
+          "anchor": "Exodus 2:15",
+          "en": "fled"
+        },
+        {
+          "strongs": "H5127",
+          "sense": "To flee, to escape, to run away.",
+          "anchor": "Exodus 4:3",
+          "en": "ran away"
+        }
+      ]
+    },
+    {
       "id": "sign-hebrew",
       "name": "Signs & Wonders",
       "lang": "Hebrew",
@@ -5307,6 +5423,44 @@
           "sense": "To be extraordinary, wonderful, too hard; as a noun, wonders.",
           "anchor": "Exodus 3:20",
           "en": "wonders"
+        }
+      ]
+    },
+    {
+      "id": "harden-hebrew",
+      "name": "Strong, Heavy & Hard — the Hardened Heart",
+      "lang": "Hebrew",
+      "english": [
+        "harden",
+        "hardened",
+        "mighty",
+        "hard"
+      ],
+      "intro": "Exodus describes Pharaoh’s hardened heart with three different Hebrew words, each a picture. חָזַק (chazaq) is to be strong, firm, to grip — a heart made strong, stubborn, resolved in its own way: ‘I will harden his heart’ (Exodus 4:21); its adjective חָזָק (chazaq) is ‘strong’, as in God’s ‘mighty hand’ (3:19). כָּבַד (kaved) is to be heavy — weighty, honoured, or dull and insensitive: ‘he hardened (made heavy) his heart’ (8:15); its noun is כָּבוֹד, glory. קָשָׁה (qashah) is to be hard, severe, stubborn: ‘I will harden (make hard) Pharaoh’s heart’ (7:3) — the root of ‘stiff-necked’. Strong, heavy, hard: three ways a heart resists God. Sometimes Pharaoh hardens his own heart, sometimes God hardens it, sometimes it simply ‘was hardened’ — Exodus holds all three together.",
+      "members": [
+        {
+          "strongs": "H2388",
+          "sense": "To be strong, firm; to seize; to harden (the heart).",
+          "anchor": "Exodus 4:21",
+          "en": "harden"
+        },
+        {
+          "strongs": "H2389",
+          "sense": "Strong, mighty; hard.",
+          "anchor": "Exodus 3:19",
+          "en": "mighty"
+        },
+        {
+          "strongs": "H3513",
+          "sense": "To be heavy — weighty, honoured; or dull, hardened.",
+          "anchor": "Exodus 8:15",
+          "en": "hardened"
+        },
+        {
+          "strongs": "H7185",
+          "sense": "To be hard, severe, stubborn; to make hard.",
+          "anchor": "Exodus 7:3",
+          "en": "harden"
         }
       ]
     },
