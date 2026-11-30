@@ -4305,6 +4305,38 @@
       ]
     },
     {
+      "id": "willing-hebrew",
+      "name": "Willing, Freewill & Noble",
+      "lang": "Hebrew",
+      "english": [
+        "willing",
+        "freewill",
+        "willing-hearted",
+        "noble"
+      ],
+      "intro": "נָדַב (nadav) is to be moved freely, to volunteer — ‘From everyone whose heart makes him willing you shall take my offering’ (Exodus 25:2). Its noun נְדָבָה (nedavah) is a freewill offering, given beyond what is required — ‘The children of Israel brought a freewill offering to Yahweh’ (35:29). נָדִיב (nadiv) is one who is willing, generous of heart — and so ‘noble’: the ‘willing-hearted’ of 35:22. In God's economy true nobility is a willing heart; God's house is built from gifts nobody demanded. ‘God loves a cheerful giver’ (2 Corinthians 9:7).",
+      "members": [
+        {
+          "strongs": "H5068",
+          "sense": "To volunteer, to be moved freely, to offer willingly.",
+          "anchor": "Exodus 25:2",
+          "en": "makes him willing"
+        },
+        {
+          "strongs": "H5071",
+          "sense": "A freewill offering; spontaneity, plenty.",
+          "anchor": "Exodus 35:29",
+          "en": "freewill offering"
+        },
+        {
+          "strongs": "H5081",
+          "sense": "Willing, generous; noble, a noble.",
+          "anchor": "Exodus 35:22",
+          "en": "willing-hearted"
+        }
+      ]
+    },
+    {
       "id": "burn-hebrew",
       "name": "Burn, Smoke & Kindle",
       "lang": "Hebrew",
