@@ -5598,6 +5598,18 @@
           "sense": "Weak, thin, low; the poor and powerless.",
           "anchor": "Exodus 23:3",
           "en": "poor man"
+        },
+        {
+          "strongs": "H6231",
+          "sense": "To oppress — to press upon, defraud, extort, especially the weak.",
+          "anchor": "Leviticus 19:13",
+          "en": "oppress"
+        },
+        {
+          "strongs": "H6233",
+          "sense": "Oppression, extortion — what is gained by pressing others.",
+          "anchor": "Leviticus 6:4",
+          "en": "oppression"
         }
       ]
     },
@@ -5982,7 +5994,8 @@
         "deceit",
         "conspired",
         "lying",
-        "treacherously"
+        "treacherously",
+        "deal falsely"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -6033,6 +6046,56 @@
           "sense": "To deal treacherously, to betray a trust.",
           "anchor": "Malachi 2:10",
           "en": "deal treacherously"
+        },
+        {
+          "strongs": "H3584",
+          "sense": "To deal falsely, deny, lie — to be untrue in word.",
+          "anchor": "Leviticus 6:2",
+          "en": "deals falsely"
+        }
+      ]
+    },
+    {
+      "id": "steal-hebrew",
+      "name": "Steal & Rob",
+      "lang": "Hebrew",
+      "english": [
+        "steal",
+        "thief",
+        "rob",
+        "robbery"
+      ],
+      "intro": "Hebrew separates taking by stealth from taking by force. גָּנַב (ganav) is to steal secretly — and, figuratively, to ‘steal the heart’, to deceive; גַּנָּב (gannav) is the thief. גָּזַל (gazal) is to seize openly, to rob by force, with its nouns גָּזֵל and גְּזֵלָה, robbery. The law treats both as sins against God as well as the neighbor, to be repaired with restitution (Leviticus 6:1–7).",
+      "members": [
+        {
+          "strongs": "H1589",
+          "sense": "To steal — to take secretly; figuratively, to deceive (‘steal the heart’).",
+          "anchor": "Exodus 20:15",
+          "en": "steal"
+        },
+        {
+          "strongs": "H1590",
+          "sense": "A thief — one who steals by stealth.",
+          "anchor": "Exodus 22:2",
+          "en": "thief"
+        },
+        {
+          "strongs": "H1497",
+          "sense": "To rob — to seize by force, openly.",
+          "anchor": "Leviticus 19:13",
+          "en": "rob"
+        },
+        {
+          "strongs": "H1498",
+          "sense": "Robbery — what is seized by force.",
+          "anchor": "Leviticus 6:2",
+          "en": "robbery"
+        },
+        {
+          "strongs": "H1500",
+          "sense": "Robbery, plunder — the thing taken by force.",
+          "anchor": "Leviticus 6:4",
+          "en": "robbery"
         }
       ]
     },
