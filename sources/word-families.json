@@ -3916,7 +3916,8 @@
         "angry",
         "anger",
         "fury",
-        "wrath"
+        "wrath",
+        "hot anger"
       ],
       "intro": "Hebrew pictures anger as heat. חָרָה (charah) is to burn, to blaze up — Cain ‘was very angry’, literally ‘it burned to him’. אַף (aph) is the nose or nostrils, and so anger, from the flaring of the nostrils; the same word is used for God breathing life into the man’s nostrils (2:7). חֵמָה (chemah) is heat, fury, rage that boils over.",
       "members": [
@@ -3949,6 +3950,12 @@
           "sense": "Wrath, an outburst of fury that overflows.",
           "anchor": "Genesis 49:7",
           "en": "wrath"
+        },
+        {
+          "strongs": "H2750",
+          "sense": "Burning, intense heat of anger.",
+          "anchor": "Exodus 11:8",
+          "en": "hot"
         }
       ]
     },
