@@ -2921,7 +2921,8 @@
         "Most High",
         "Yahweh Will Provide",
         "El Elohe Israel",
-        "El Beth El"
+        "El Beth El",
+        "Mighty One"
       ],
       "intro": "The Old Testament uses several names and titles for God, and English Bibles often hide them behind ‘LORD’, ‘Lord’ and ‘God’. The WEB writes the personal name as ‘Yahweh’.",
       "members": [
@@ -2990,6 +2991,12 @@
           "sense": "El-Bethel, ‘the God of Bethel’ — Jacob’s name for the altar at Bethel.",
           "anchor": "Genesis 35:7",
           "en": "El Beth El"
+        },
+        {
+          "strongs": "H46",
+          "sense": "The Mighty One — Abir, a title of God: ‘the Mighty One of Jacob’.",
+          "anchor": "Genesis 49:24",
+          "en": "Mighty One"
         }
       ]
     },
@@ -3174,6 +3181,18 @@
           "sense": "To be strong, to prevail, to rise in strength — the verb behind גִּבּוֹר, a mighty man.",
           "anchor": "Genesis 7:18",
           "en": "rose"
+        },
+        {
+          "strongs": "H202",
+          "sense": "Strength, vigour, ability — especially generative power.",
+          "anchor": "Genesis 49:3",
+          "en": "strength"
+        },
+        {
+          "strongs": "H5794",
+          "sense": "Strong, fierce, vehement — power that is hard and forceful.",
+          "anchor": "Genesis 49:3",
+          "en": "power"
         }
       ]
     },
@@ -3498,7 +3517,8 @@
       "english": [
         "rested",
         "rest",
-        "pleasant"
+        "pleasant",
+        "resting place"
       ],
       "intro": "Hebrew has two main words for rest. שָׁבַת (shabat) is to stop, to cease from work — the root of ‘Sabbath’: God ‘rested’ on the seventh day because His work was complete, not because He was tired. נוּחַ (nuach) is to settle down, to come to rest and stay — the ark ‘rested’ on Ararat, and the name Noah comes from the same root.",
       "members": [
@@ -3525,6 +3545,12 @@
           "sense": "Soothing, restful, pleasing — a ‘restful’ aroma that gives God rest.",
           "anchor": "Genesis 8:21",
           "en": "pleasant"
+        },
+        {
+          "strongs": "H4496",
+          "sense": "Rest, repose, a quiet resting place.",
+          "anchor": "Genesis 49:15",
+          "en": "resting place"
         }
       ]
     },
@@ -3819,7 +3845,8 @@
       "english": [
         "angry",
         "anger",
-        "fury"
+        "fury",
+        "wrath"
       ],
       "intro": "Hebrew pictures anger as heat. חָרָה (charah) is to burn, to blaze up — Cain ‘was very angry’, literally ‘it burned to him’. אַף (aph) is the nose or nostrils, and so anger, from the flaring of the nostrils; the same word is used for God breathing life into the man’s nostrils (2:7). חֵמָה (chemah) is heat, fury, rage that boils over.",
       "members": [
@@ -3846,6 +3873,12 @@
           "sense": "To be angry, to burst out in rage.",
           "anchor": "Genesis 40:2",
           "en": "angry"
+        },
+        {
+          "strongs": "H5678",
+          "sense": "Wrath, an outburst of fury that overflows.",
+          "anchor": "Genesis 49:7",
+          "en": "wrath"
         }
       ]
     },
@@ -4623,7 +4656,8 @@
         "commandments",
         "statutes",
         "requirements",
-        "statute"
+        "statute",
+        "ruler’s staff"
       ],
       "intro": "Genesis 26:5 lists four words for God’s will that Abraham kept. תּוֹרָה (torah) is instruction, teaching — a father’s direction, later the Law of Moses: ‘my laws’. מִצְוָה (mitsvah) is a command, a specific order: ‘my commandments’. חֻקָּה (chuqqah) and חֹק (choq) are statutes, fixed decrees engraved and settled (Exodus 15:25). מִשְׁמֶרֶת (mishmeret) is a charge to be guarded, an obligation: ‘my requirements’. Together they describe a life shaped by God’s word — centuries before Sinai.",
       "members": [
@@ -4656,6 +4690,12 @@
           "sense": "A charge, an obligation to be kept; a watch, a guard.",
           "anchor": "Genesis 26:5",
           "en": "requirements"
+        },
+        {
+          "strongs": "H2710",
+          "sense": "To engrave, to decree; as a noun, a lawgiver, a ruler’s staff.",
+          "anchor": "Genesis 49:10",
+          "en": "ruler’s staff"
         }
       ]
     },
@@ -4804,6 +4844,31 @@
           "sense": "A congregation, the appointed community.",
           "anchor": "Exodus 12:3",
           "en": "congregation"
+        }
+      ]
+    },
+    {
+      "id": "gather-hebrew",
+      "name": "Gather & Assemble",
+      "lang": "Hebrew",
+      "english": [
+        "gather",
+        "gathered",
+        "assemble"
+      ],
+      "intro": "Two Hebrew verbs gather. אָסַף (asaph) is to gather in, to collect and take to oneself — food into the ark, flocks at the well, and, most tenderly, a man ‘gathered to his people’ at death (25:8). קָבַץ (qavats) is to grasp together, to assemble scattered things into one place — Joseph ‘gathered up’ grain (41:48), and the prophets use it for God regathering His scattered people. Jacob uses both in one breath: ‘Gather yourselves together… Assemble yourselves’ (49:1–2).",
+      "members": [
+        {
+          "strongs": "H622",
+          "sense": "To gather in, collect, take to oneself; to be gathered to one’s people in death.",
+          "anchor": "Genesis 25:8",
+          "en": "gathered"
+        },
+        {
+          "strongs": "H6908",
+          "sense": "To grasp together, assemble, collect into one place.",
+          "anchor": "Genesis 41:48",
+          "en": "gathered up"
         }
       ]
     },
@@ -5059,6 +5124,55 @@
           "sense": "To ransom, to redeem by paying a price; to release.",
           "anchor": "Exodus 13:13",
           "en": "redeem"
+        }
+      ]
+    },
+    {
+      "id": "salvation-hebrew",
+      "name": "Save & Salvation",
+      "lang": "Hebrew",
+      "english": [
+        "salvation",
+        "saved"
+      ],
+      "intro": "יָשַׁע (yasha) is to save, to deliver into a wide, safe place: ‘Yahweh saved Israel that day out of the hand of the Egyptians’ (Exodus 14:30). יְשׁוּעָה (yeshuah) is salvation, deliverance, victory — the noun: ‘I have waited for your salvation, Yahweh’ (49:18); ‘He has become my salvation’ (Exodus 15:2). The name Joshua — and Jesus — comes from this root: ‘Yahweh saves’.",
+      "members": [
+        {
+          "strongs": "H3444",
+          "sense": "Salvation, deliverance, victory.",
+          "anchor": "Genesis 49:18",
+          "en": "salvation"
+        },
+        {
+          "strongs": "H3467",
+          "sense": "To save, to deliver, to bring to safety.",
+          "anchor": "Exodus 14:30",
+          "en": "saved"
+        }
+      ]
+    },
+    {
+      "id": "tribe-hebrew",
+      "name": "Rod, Staff & Tribe",
+      "lang": "Hebrew",
+      "english": [
+        "tribes",
+        "scepter",
+        "staff"
+      ],
+      "intro": "Hebrew uses the word for a rod or staff to mean a tribe — the branch of a family, marked by its leader’s staff. שֵׁבֶט (shevet) is a rod, a sceptre, and a tribe: ‘The scepter will not depart from Judah’ (49:10); ‘one of the tribes of Israel’ (49:16). מַטֶּה (matteh) is a staff — Judah’s staff left with Tamar (38:18) — and later also a tribe. The sceptre of rule and the staff of identity belong together.",
+      "members": [
+        {
+          "strongs": "H7626",
+          "sense": "A rod, a sceptre; a tribe.",
+          "anchor": "Genesis 49:16",
+          "en": "tribes"
+        },
+        {
+          "strongs": "H4294",
+          "sense": "A staff, a rod; a branch; a tribe.",
+          "anchor": "Genesis 38:18",
+          "en": "staff"
         }
       ]
     },
