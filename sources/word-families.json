@@ -3025,7 +3025,8 @@
         "sinning",
         "guilt",
         "faults",
-        "guilty"
+        "guilty",
+        "unintentionally"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -3082,6 +3083,24 @@
           "sense": "Guilty — bearing guilt that must be paid.",
           "anchor": "Genesis 42:21",
           "en": "guilty"
+        },
+        {
+          "strongs": "H7684",
+          "sense": "An unintentional sin, an error, a mistake.",
+          "anchor": "Leviticus 4:2",
+          "en": "unintentionally"
+        },
+        {
+          "strongs": "H816",
+          "sense": "To be guilty, to incur guilt; to be held responsible.",
+          "anchor": "Leviticus 4:13",
+          "en": "guilty"
+        },
+        {
+          "strongs": "H819",
+          "sense": "Guiltiness, guilt incurred.",
+          "anchor": "Leviticus 4:3",
+          "en": "guilt"
         }
       ]
     },
@@ -4476,6 +4495,37 @@
           "sense": "The priesthood, the priest’s office.",
           "anchor": "Exodus 29:9",
           "en": "priesthood"
+        }
+      ]
+    },
+    {
+      "id": "anoint-hebrew",
+      "name": "Anoint, Anointing & Messiah",
+      "lang": "Hebrew",
+      "english": [
+        "anoint",
+        "anointed",
+        "anointing"
+      ],
+      "intro": "מָשַׁח (mashach) is to smear with oil, to anoint — setting a person or thing apart for God: Jacob ‘anointed a pillar’ at Bethel (Genesis 31:13), and Moses anoints the tabernacle and the priests (Exodus 40:9–15). מִשְׁחָה (mishchah) is the anointing, the holy anointing oil (Exodus 30:25). מָשִׁיחַ (mashiach) is the anointed one — ‘the anointed priest’ (Leviticus 4:3), later the anointed king (1 Samuel 24:6), and finally the Messiah. Its Greek translation is Χριστός, Christ: ‘God anointed him with the Holy Spirit and with power’ (Acts 10:38).",
+      "members": [
+        {
+          "strongs": "H4886",
+          "sense": "To anoint, to smear with oil; to consecrate.",
+          "anchor": "Exodus 40:9",
+          "en": "anoint"
+        },
+        {
+          "strongs": "H4888",
+          "sense": "Anointing; the holy anointing oil.",
+          "anchor": "Exodus 30:25",
+          "en": "anointing"
+        },
+        {
+          "strongs": "H4899",
+          "sense": "Anointed; the anointed one, Messiah.",
+          "anchor": "Leviticus 4:3",
+          "en": "anointed"
         }
       ]
     },
