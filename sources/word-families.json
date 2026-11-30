@@ -3580,7 +3580,8 @@
         "inheritance",
         "possession",
         "heritage",
-        "own possession"
+        "own possession",
+        "lot"
       ],
       "intro": "Four Hebrew words describe the land God gives. יָרַשׁ (yarash) is to take possession, to inherit — and so also to dispossess, to drive out the previous occupants: ‘to give you this land to inherit it’ (Genesis 15:7); in the enemy's mouth it is ‘my hand shall destroy them’ (Exodus 15:9). נַחֲלָה (nachalah) is an inheritance, a family's allotted portion passed down — ‘the mountain of your inheritance’ (15:17). מוֹרָשָׁה (morashah) is a heritage, a possession to inherit (6:8). אֲחֻזָּה (achuzzah) is a holding, land seized and held — ‘an everlasting possession’ (Genesis 17:8). Yarash is the taking, nachalah the share, achuzzah the holding, morashah the heritage.",
       "members": [
@@ -3619,6 +3620,12 @@
           "sense": "To inherit, to receive as a possession.",
           "anchor": "Exodus 23:30",
           "en": "inherit"
+        },
+        {
+          "strongs": "H1486",
+          "sense": "A lot — a pebble cast to decide; hence a portion or destiny allotted by God.",
+          "anchor": "Leviticus 16:8",
+          "en": "lot"
         }
       ]
     },
