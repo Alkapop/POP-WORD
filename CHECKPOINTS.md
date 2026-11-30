@@ -588,3 +588,45 @@ brought up to the family rule used since James: every tagged family word's note 
 - **Family-claim audit:** 0 / 0 in every book (31 books).
 - **G1** exit 0. **G2 all books `--strict`:** exit 0. **G3** ✅ every document of the 22 changed books. Word-study regression passed.
   Cyrillic scan: 0.
+
+## 2026-11-30 — Genesis
+
+The first Old Testament book written at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 9KB | bridges from Revelation's Road Ahead (tree of life, God dwelling with people) |
+| Chapters 1–50 | 3.6MB in all (37–80KB each) | every verse tagged; 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter |
+| Final Masterclass Review | 15KB | Road Ahead → Exodus (quoted exactly) and Leviticus (single quotes; not on disk yet) |
+
+- **Hard passages** get the strongest reading plus one honest sentence: the days of creation, the sons of God, the flood,
+  Babel, Melchizedek, the binding of Isaac, Jacob and Esau, the stolen blessing, the peeled rods, Jacob's wrestling, Dinah,
+  Tamar, the 70 vs 75 count, Joseph's famine policy, Shiloh (49:10), and 50:20.
+- **Hebrew word families:** 65 Hebrew families (116 families in all, 618 words). Genesis added the families create, image,
+  earth, rule, spirit, life, bless, rest, holy, work, know, man, desire, pain, wisdom, offering, anger, kill, keep, destroy,
+  righteous, fear, servant, divide, nation, language, sojourn, strife, word, judge, afflict, whole, cry, pray, children,
+  oath, witness, test, lamb, mourn, maiden, law, jealous, deceive, hate, wine, assembly, gather, praise, wages, wrestle,
+  clean, harlot, forget, remnant, sick, redeem, salvation, tribe and evil. It also extended sin, love, power, time and
+  god-names. Earlier Genesis notes were patched whenever a word they already tagged joined a new family. `name-fams.py`
+  named the new families in Haggai, Zechariah, Zephaniah and Malachi.
+- **New gate — English in the verse:** every tag's `english` must appear in its WEB verse.
+  - Genesis has 0 mismatches.
+  - The four older OT books had 120 gloss-style values (e.g. ‘paneled / ceiled’). Each now names the exact WEB word.
+  - Malachi 2:2 is retagged as the noun בְּרָכָה ‘blessings’.
+  - 12,076 tags across the five OT books, 0 bad.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 32 books: exit 0, 6,543 referenced quotations.
+  - G3 ✅ all 52 Genesis documents, plus Haggai, Zechariah, Zephaniah and Malachi.
+  - Scroll test 23/23 (5 OT books open, 34 sealed).
+  - Word-study regression passed.
+  - Cyrillic scan 0. Family audit 0 / 0 and Strong's-definition check 0 in all five OT books.
+- **Licence:** MIT (`LICENSE`, “Copyright (c) 2026 Alkapop”); the WEB text is public domain.
+
+### Book queue
+| # | Book | Status |
+|---|------|--------|
+| 1 | Genesis | ✅ built & verified |
+| 2 | Exodus | next — WEB text already on disk |
+| 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
+| — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
