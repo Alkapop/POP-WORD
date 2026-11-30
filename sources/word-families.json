@@ -5280,6 +5280,37 @@
       ]
     },
     {
+      "id": "sign-hebrew",
+      "name": "Signs & Wonders",
+      "lang": "Hebrew",
+      "english": [
+        "sign",
+        "token",
+        "wonders"
+      ],
+      "intro": "Three Hebrew words describe God’s marvellous acts. אוֹת (ot) is a sign, a token, a signal that points beyond itself — the lights ‘for signs’ (Genesis 1:14), the rainbow as the ‘token’ of the covenant (9:12), and the sign God gives Moses (Exodus 3:12; 4:8). מוֹפֵת (mopheth) is a wonder, a portent, a startling event that shows God’s power — ‘all the wonders’ Moses must do before Pharaoh (Exodus 4:21). פָּלָא (pala) is to be extraordinary, beyond human ability — ‘Is anything too hard for Yahweh?’ (Genesis 18:14), and God’s ‘wonders’ in Egypt (Exodus 3:20). A sign teaches, a wonder startles, and pala marks what only God can do.",
+      "members": [
+        {
+          "strongs": "H226",
+          "sense": "A sign, token, signal or mark that points to something.",
+          "anchor": "Exodus 3:12",
+          "en": "token"
+        },
+        {
+          "strongs": "H4159",
+          "sense": "A wonder, a portent, a miraculous sign.",
+          "anchor": "Exodus 4:21",
+          "en": "wonders"
+        },
+        {
+          "strongs": "H6381",
+          "sense": "To be extraordinary, wonderful, too hard; as a noun, wonders.",
+          "anchor": "Exodus 3:20",
+          "en": "wonders"
+        }
+      ]
+    },
+    {
       "id": "tribe-hebrew",
       "name": "Rod, Staff & Tribe",
       "lang": "Hebrew",
