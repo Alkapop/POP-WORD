@@ -3323,6 +3323,12 @@
           "sense": "Perpetuity, ever.",
           "anchor": "Exodus 15:18",
           "en": "ever"
+        },
+        {
+          "strongs": "H8435",
+          "sense": "Generations, family history; the order of birth.",
+          "anchor": "Genesis 2:4",
+          "en": "generations"
         }
       ]
     },
@@ -4974,6 +4980,65 @@
       ]
     },
     {
+      "id": "garment-hebrew",
+      "name": "Garment, Coat & Robe",
+      "lang": "Hebrew",
+      "english": [
+        "garment",
+        "garments",
+        "clothes",
+        "clothing",
+        "coat",
+        "robe",
+        "clothed"
+      ],
+      "intro": "English ‘garment’ and ‘clothes’ hide several Hebrew words. בֶּגֶד (beged) is the general word for a garment — Joseph left his ‘garment’ in the hand of Potiphar's wife (Genesis 39:12), and Aaron's ‘holy garments’ are made ‘for glory and for beauty’ (Exodus 28:2); its root also means to deal treacherously, as clothes can cover a lie. שִׂמְלָה (simlah) and שַׂלְמָה (salmah) are the outer mantle, a poor man's blanket by night (22:26–27). כְּתֹנֶת (kuttonet) is the tunic worn next to the body: God made Adam and Eve ‘coats of skins’ (Genesis 3:21), Israel gave Joseph ‘a coat of many colors’ (37:3), and the priests wear linen coats (Exodus 28:4). מְעִיל (meil) is the robe over the tunic, the high priest's blue robe (28:31). לְבוּשׁ (levush) is clothing, and לָבַשׁ (lavash) is to put on, to clothe. Scripture begins with God clothing the shamed and ends with the saints clothed in white.",
+      "members": [
+        {
+          "strongs": "H899",
+          "sense": "A garment, clothing in general.",
+          "anchor": "Exodus 28:2",
+          "en": "garments"
+        },
+        {
+          "strongs": "H8071",
+          "sense": "An outer mantle, a cloak.",
+          "anchor": "Exodus 22:27",
+          "en": "garment"
+        },
+        {
+          "strongs": "H8008",
+          "sense": "An outer garment, a cloak.",
+          "anchor": "Exodus 22:26",
+          "en": "garment"
+        },
+        {
+          "strongs": "H3801",
+          "sense": "A tunic, a coat worn next to the body.",
+          "anchor": "Genesis 37:3",
+          "en": "coat"
+        },
+        {
+          "strongs": "H4598",
+          "sense": "A robe, the outer garment over the tunic.",
+          "anchor": "Exodus 28:31",
+          "en": "robe"
+        },
+        {
+          "strongs": "H3830",
+          "sense": "Clothing, garments.",
+          "anchor": "Genesis 49:11",
+          "en": "robes"
+        },
+        {
+          "strongs": "H3847",
+          "sense": "To put on, to clothe, to wear.",
+          "anchor": "Exodus 28:41",
+          "en": "put"
+        }
+      ]
+    },
+    {
       "id": "ark-hebrew",
       "name": "Ark & Chest",
       "lang": "Hebrew",
@@ -5301,6 +5366,12 @@
           "sense": "To be complete, to come to an end; to be finished — the verb of תָּמִים.",
           "anchor": "Genesis 47:15",
           "en": "spent"
+        },
+        {
+          "strongs": "H8550",
+          "sense": "Thummim, ‘perfections’: the oracle kept in the breastplate.",
+          "anchor": "Exodus 28:30",
+          "en": "Thummim"
         }
       ]
     },
@@ -6597,6 +6668,12 @@
           "sense": "To shine, to give light, to make bright.",
           "anchor": "Exodus 13:21",
           "en": "give them light"
+        },
+        {
+          "strongs": "H224",
+          "sense": "Urim, ‘lights’: the oracle kept in the breastplate.",
+          "anchor": "Exodus 28:30",
+          "en": "Urim"
         }
       ]
     },
