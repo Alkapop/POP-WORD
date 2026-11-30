@@ -3428,7 +3428,8 @@
         "inherit",
         "inheritance",
         "possession",
-        "heritage"
+        "heritage",
+        "own possession"
       ],
       "intro": "Four Hebrew words describe the land God gives. יָרַשׁ (yarash) is to take possession, to inherit — and so also to dispossess, to drive out the previous occupants: ‘to give you this land to inherit it’ (Genesis 15:7); in the enemy's mouth it is ‘my hand shall destroy them’ (Exodus 15:9). נַחֲלָה (nachalah) is an inheritance, a family's allotted portion passed down — ‘the mountain of your inheritance’ (15:17). מוֹרָשָׁה (morashah) is a heritage, a possession to inherit (6:8). אֲחֻזָּה (achuzzah) is a holding, land seized and held — ‘an everlasting possession’ (Genesis 17:8). Yarash is the taking, nachalah the share, achuzzah the holding, morashah the heritage.",
       "members": [
@@ -3455,6 +3456,12 @@
           "sense": "A possession, a holding of land.",
           "anchor": "Genesis 17:8",
           "en": "possession"
+        },
+        {
+          "strongs": "H5459",
+          "sense": "A treasured possession, a special personal treasure.",
+          "anchor": "Exodus 19:5",
+          "en": "own possession"
         }
       ]
     },
@@ -3492,7 +3499,8 @@
         "subdue",
         "rule",
         "reigned",
-        "governor"
+        "governor",
+        "kingdom"
       ],
       "intro": "Genesis 1 uses three words for ruling. מָשַׁל (mashal) is the general word: to rule, to govern, used of the sun and moon ruling day and night. רָדָה (radah) is to have dominion, to tread down — the word for humanity’s rule over the creatures. כָּבַשׁ (kabash) is to subdue, to bring under control. The commission to rule is given to the image of God, so it is rule that reflects His care, not tyranny.",
       "members": [
@@ -3525,6 +3533,12 @@
           "sense": "A ruler, a governor — one who holds power.",
           "anchor": "Genesis 42:6",
           "en": "governor"
+        },
+        {
+          "strongs": "H4467",
+          "sense": "A kingdom, a dominion.",
+          "anchor": "Exodus 19:6",
+          "en": "kingdom"
         }
       ]
     },
@@ -3768,6 +3782,12 @@
           "sense": "A sanctuary, a holy place.",
           "anchor": "Exodus 15:17",
           "en": "sanctuary"
+        },
+        {
+          "strongs": "H6918",
+          "sense": "Holy, set apart; the Holy One.",
+          "anchor": "Exodus 19:6",
+          "en": "holy"
         }
       ]
     },
@@ -4105,6 +4125,37 @@
           "sense": "An altar, a place of sacrifice.",
           "anchor": "Exodus 17:15",
           "en": "altar"
+        }
+      ]
+    },
+    {
+      "id": "priest-hebrew",
+      "name": "Priest & Priesthood",
+      "lang": "Hebrew",
+      "english": [
+        "priest",
+        "priests",
+        "priesthood"
+      ],
+      "intro": "כֹּהֵן (kohen) is a priest, one who officiates before God on behalf of others — Melchizedek ‘was priest of God Most High’ (Genesis 14:18), and Jethro was ‘the priest of Midian’ (Exodus 2:16). God calls all Israel ‘a kingdom of priests’ (19:6), and sets apart Aaron's family. Its verb כָּהַן (kahan) is to serve as priest — ‘that he may minister to me in the priest’s office’ (28:1); its noun כְּהֻנָּה (kehunnah) is the priesthood, given ‘by a perpetual statute’ (29:9). A priest stands between God and people, bringing their offerings to God and God's blessing to them.",
+      "members": [
+        {
+          "strongs": "H3548",
+          "sense": "A priest — one who serves before God for others.",
+          "anchor": "Exodus 19:6",
+          "en": "priests"
+        },
+        {
+          "strongs": "H3547",
+          "sense": "To serve as a priest.",
+          "anchor": "Exodus 28:1",
+          "en": "priest"
+        },
+        {
+          "strongs": "H3550",
+          "sense": "The priesthood, the priest’s office.",
+          "anchor": "Exodus 29:9",
+          "en": "priesthood"
         }
       ]
     },
@@ -5565,6 +5616,35 @@
       ]
     },
     {
+      "id": "trumpet-hebrew",
+      "name": "Trumpet & Horn",
+      "lang": "Hebrew",
+      "english": [
+        "trumpet"
+      ],
+      "intro": "שׁוֹפָר (shophar) is a ram's horn trumpet — its ‘exceedingly loud’ blast shook Sinai (Exodus 19:16). יוֹבֵל (yovel) is a ram's horn, the long blast — ‘When the trumpet sounds long, they shall come up’ (19:13); it gives its name to the Jubilee, the year of release announced by the horn. חֲצֹצְרָה (chatsotserah) is a silver trumpet made for calling the assembly and sounding the march (Numbers 10:2). The trumpet in Scripture announces God's presence, His call and His coming.",
+      "members": [
+        {
+          "strongs": "H7782",
+          "sense": "A ram’s horn trumpet, the shofar.",
+          "anchor": "Exodus 19:16",
+          "en": "trumpet"
+        },
+        {
+          "strongs": "H3104",
+          "sense": "A ram’s horn; the long blast; the Jubilee.",
+          "anchor": "Exodus 19:13",
+          "en": "trumpet"
+        },
+        {
+          "strongs": "H2689",
+          "sense": "A silver trumpet.",
+          "anchor": "Numbers 10:2",
+          "en": "trumpets"
+        }
+      ]
+    },
+    {
       "id": "feast-hebrew",
       "name": "Feast & Festival",
       "lang": "Hebrew",
@@ -6117,6 +6197,30 @@
           "sense": "To shine, to give light, to make bright.",
           "anchor": "Exodus 13:21",
           "en": "give them light"
+        }
+      ]
+    },
+    {
+      "id": "cloud-hebrew",
+      "name": "Cloud",
+      "lang": "Hebrew",
+      "english": [
+        "cloud",
+        "thick cloud"
+      ],
+      "intro": "עָנָן (anan) is a cloud — the rainbow's cloud (Genesis 9:13) and above all the cloud of God's presence: the pillar of cloud (Exodus 13:21), the glory appearing ‘in the cloud’ (16:10), the cloud that will cover the tent (40:34). עָב (av) is a thick, dark cloud, a dense mass — ‘I come to you in a thick cloud’ (19:9). Anan reveals and conceals at once: it is where God is present yet hidden.",
+      "members": [
+        {
+          "strongs": "H6051",
+          "sense": "A cloud; especially the cloud of God’s presence.",
+          "anchor": "Exodus 13:21",
+          "en": "cloud"
+        },
+        {
+          "strongs": "H5645",
+          "sense": "A thick, dense cloud.",
+          "anchor": "Exodus 19:9",
+          "en": "thick cloud"
         }
       ]
     },
