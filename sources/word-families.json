@@ -3123,7 +3123,8 @@
         "grace",
         "merciful",
         "graciously",
-        "womb"
+        "womb",
+        "gracious"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3180,6 +3181,12 @@
           "sense": "The womb — the place of tender, protective love.",
           "anchor": "Exodus 13:2",
           "en": "womb"
+        },
+        {
+          "strongs": "H2587",
+          "sense": "Gracious, merciful.",
+          "anchor": "Exodus 22:27",
+          "en": "gracious"
         }
       ]
     },
@@ -3544,7 +3551,8 @@
         "rule",
         "reigned",
         "governor",
-        "kingdom"
+        "kingdom",
+        "ruler"
       ],
       "intro": "Genesis 1 uses three words for ruling. מָשַׁל (mashal) is the general word: to rule, to govern, used of the sun and moon ruling day and night. רָדָה (radah) is to have dominion, to tread down — the word for humanity’s rule over the creatures. כָּבַשׁ (kabash) is to subdue, to bring under control. The commission to rule is given to the image of God, so it is rule that reflects His care, not tyranny.",
       "members": [
@@ -3583,6 +3591,12 @@
           "sense": "A kingdom, a dominion.",
           "anchor": "Exodus 19:6",
           "en": "kingdom"
+        },
+        {
+          "strongs": "H5387",
+          "sense": "A prince, a ruler, a chief.",
+          "anchor": "Exodus 16:22",
+          "en": "rulers"
         }
       ]
     },
@@ -4407,6 +4421,18 @@
           "sense": "A destroyer; destruction.",
           "anchor": "Exodus 12:23",
           "en": "destroyer"
+        },
+        {
+          "strongs": "H2763",
+          "sense": "To devote to destruction, to put under the ban.",
+          "anchor": "Exodus 22:20",
+          "en": "utterly destroyed"
+        },
+        {
+          "strongs": "H2764",
+          "sense": "A thing devoted to destruction; the ban; a curse.",
+          "anchor": "Malachi 4:6",
+          "en": "curse"
         }
       ]
     },
@@ -5020,7 +5046,7 @@
     },
     {
       "id": "afflict-hebrew",
-      "name": "Afflict, Affliction & the Poor",
+      "name": "Afflict, Oppress & the Poor",
       "lang": "Hebrew",
       "english": [
         "afflict",
@@ -5028,7 +5054,10 @@
         "poor",
         "dealt harshly",
         "submit",
-        "distress"
+        "distress",
+        "oppress",
+        "oppression",
+        "taskmasters"
       ],
       "intro": "עָנָה (anah) is to press down, to afflict, to humble — Egypt will ‘afflict’ Israel (15:13); Sarai ‘dealt harshly’ with Hagar (16:6); and in its reflexive form it means to humble oneself, to ‘submit’ (16:9). עֳנִי (oni) is affliction, misery — the LORD ‘heard your affliction’ (16:11) and ‘saw the affliction of my people’ in Egypt (Exodus 3:7). עָנִי (ani) is the poor, the afflicted one, whom God’s law protects (Exodus 22:25). The God of the Bible hears the afflicted.",
       "members": [
@@ -5055,6 +5084,30 @@
           "sense": "Distress, trouble — tightness, a narrow place.",
           "anchor": "Genesis 35:3",
           "en": "distress"
+        },
+        {
+          "strongs": "H3905",
+          "sense": "To press, to oppress, to squeeze.",
+          "anchor": "Exodus 22:21",
+          "en": "oppress"
+        },
+        {
+          "strongs": "H3906",
+          "sense": "Oppression, distress, pressure.",
+          "anchor": "Exodus 3:9",
+          "en": "oppression"
+        },
+        {
+          "strongs": "H3238",
+          "sense": "To wrong, to oppress with violence, to maltreat.",
+          "anchor": "Exodus 22:21",
+          "en": "wrong"
+        },
+        {
+          "strongs": "H5065",
+          "sense": "To drive hard, to exact; a taskmaster, an oppressor.",
+          "anchor": "Exodus 3:7",
+          "en": "taskmasters"
         }
       ]
     },
