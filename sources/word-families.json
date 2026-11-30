@@ -3992,6 +3992,12 @@
           "sense": "To profane — to treat a holy thing as common; also, from the sense ‘to open up’, to begin.",
           "anchor": "Exodus 31:14",
           "en": "profanes"
+        },
+        {
+          "strongs": "H2491",
+          "sense": "Profaned, defiled — literally ‘pierced’, the slain; figuratively, a woman made common, unfit for a priest.",
+          "anchor": "Leviticus 21:7",
+          "en": "profane"
         }
       ]
     },
@@ -6012,7 +6018,8 @@
         "young lady",
         "virgin",
         "maiden",
-        "ladies"
+        "ladies",
+        "virginity"
       ],
       "intro": "נַעֲרָה (naarah) is a girl, a young woman — the feminine of נַעַר, boy: ‘the young lady to whom I will say’ (24:14). בְּתוּלָה (betulah) is a virgin, a young woman not yet married: ‘a virgin. No man had known her’ (24:16). עַלְמָה (almah) is a maiden of marriageable age (24:43) — the word of Isaiah’s sign, ‘the almah shall conceive’, which Matthew reads with the Greek παρθένος, virgin. Genesis 24 uses all three of Rebekah.",
       "members": [
@@ -6033,6 +6040,12 @@
           "sense": "A maiden, a young woman of marriageable age.",
           "anchor": "Genesis 24:43",
           "en": "maiden"
+        },
+        {
+          "strongs": "H1331",
+          "sense": "Virginity — the state of a maiden not yet married.",
+          "anchor": "Leviticus 21:13",
+          "en": "virginity"
         }
       ]
     },
