@@ -4221,6 +4221,50 @@
           "sense": "A contribution, a heave offering — something lifted up for God.",
           "anchor": "Exodus 25:2",
           "en": "offering"
+        },
+        {
+          "strongs": "H8573",
+          "sense": "A wave offering, waved before God.",
+          "anchor": "Exodus 29:24",
+          "en": "wave offering"
+        },
+        {
+          "strongs": "H801",
+          "sense": "An offering made by fire.",
+          "anchor": "Exodus 29:18",
+          "en": "offering made by fire"
+        }
+      ]
+    },
+    {
+      "id": "burn-hebrew",
+      "name": "Burn, Smoke & Kindle",
+      "lang": "Hebrew",
+      "english": [
+        "burn",
+        "burned",
+        "burning",
+        "kindled"
+      ],
+      "intro": "English ‘burn’ hides several Hebrew verbs. קָטַר (qatar) is to make smoke rise, to burn as an offering or as incense, turning a gift into fragrance that goes up to God — the fat of the ordination bull is ‘burned on the altar’ (Exodus 29:13); its noun is קְטֹרֶת (qetoret), incense. שָׂרַף (saraph) is to burn up, consume, destroy — the flesh of the sin offering is ‘burned with fire outside of the camp’ (29:14), and Judah said of Tamar ‘let her be burned’ (Genesis 38:24). בָּעַר (baar) is to kindle, to blaze, and also to consume by grazing — ‘the bush burned with fire, and the bush was not consumed’ (Exodus 3:2). Side by side in Exodus 29:13–14 the contrast is the point: what is offered goes up as a sweet smell; what bears sin is taken outside and destroyed — where Jesus ‘suffered outside of the gate’ (Hebrews 13:12).",
+      "members": [
+        {
+          "strongs": "H6999",
+          "sense": "To burn as an offering; to make smoke rise; to burn incense.",
+          "anchor": "Exodus 29:13",
+          "en": "burn"
+        },
+        {
+          "strongs": "H8313",
+          "sense": "To burn up, to consume with fire.",
+          "anchor": "Exodus 29:14",
+          "en": "burn"
+        },
+        {
+          "strongs": "H1197",
+          "sense": "To kindle, to burn, to blaze; to consume.",
+          "anchor": "Exodus 3:2",
+          "en": "burned"
         }
       ]
     },
@@ -6206,7 +6250,8 @@
         "unclean",
         "defiled",
         "purify",
-        "abomination"
+        "abomination",
+        "wash"
       ],
       "intro": "טָהוֹר (tahor) is clean, pure — fit to come near God: Noah took seven pairs of ‘every clean animal’ (7:2). טָמֵא (tame) is the opposite: as an adjective, unclean, unfit for God’s presence (Haggai 2:13); as a verb, to defile, to make unclean — the word used three times of what Shechem did to Dinah (34:5, 13, 27). Clean and unclean are not about hygiene but about fitness to belong to the holy God. תּוֹעֵבָה (toevah) is an abomination — something detestable, morally or ritually abhorrent: shepherds were ‘an abomination to the Egyptians’ (Genesis 46:34), and Israel’s sacrifices would be one too (Exodus 8:26).",
       "members": [
@@ -6251,6 +6296,18 @@
           "sense": "Clear, pure — unmixed, refined.",
           "anchor": "Exodus 27:20",
           "en": "pure"
+        },
+        {
+          "strongs": "H7364",
+          "sense": "To wash, to bathe the body.",
+          "anchor": "Exodus 29:4",
+          "en": "wash"
+        },
+        {
+          "strongs": "H3526",
+          "sense": "To wash clothes, to launder (by treading).",
+          "anchor": "Exodus 19:10",
+          "en": "wash"
         }
       ]
     },
