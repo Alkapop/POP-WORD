@@ -4396,6 +4396,30 @@
       ]
     },
     {
+      "id": "tithe-hebrew",
+      "name": "Tithe & Tenth",
+      "lang": "Hebrew",
+      "english": [
+        "tithe",
+        "tenth"
+      ],
+      "intro": "Hebrew מַעֲשֵׂר (maaser) is the tithe — a tenth given to God, and עָשַׂר (asar) the verb, to give or take a tenth. Abram gave Melchizedek a tenth of everything (Genesis 14:20); Jacob vowed a tenth at Bethel (Genesis 28:22); the law declares the tithe holy to Yahweh (Leviticus 27:30); Malachi calls withholding it robbing God (Malachi 3:8).",
+      "members": [
+        {
+          "strongs": "H4643",
+          "sense": "A tithe — a tenth part, given to God.",
+          "anchor": "Leviticus 27:30",
+          "en": "tithe"
+        },
+        {
+          "strongs": "H6237",
+          "sense": "To tithe — to give or take a tenth.",
+          "anchor": "Genesis 28:22",
+          "en": "give a tenth"
+        }
+      ]
+    },
+    {
       "id": "near-hebrew",
       "name": "Near, Draw Near & Offering",
       "lang": "Hebrew",
@@ -6066,6 +6090,12 @@
           "sense": "That which first opens the womb; a firstling.",
           "anchor": "Exodus 34:19",
           "en": "opens"
+        },
+        {
+          "strongs": "H1069",
+          "sense": "To make firstborn — to give the birthright, or to bear the first fruit.",
+          "anchor": "Leviticus 27:26",
+          "en": "made"
         }
       ]
     },
