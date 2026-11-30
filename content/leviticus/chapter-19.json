@@ -1,0 +1,2012 @@
+{
+  "type": "chapterStudy",
+  "book": "Leviticus",
+  "chapter": 19,
+  "chapterTitle": "Holiness in Everyday Life",
+  "themeTitle": "“You Shall Love Your Neighbor as Yourself”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Yahweh spoke to Moses, saying,",
+      "understanding": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה, “Yahweh spoke to Moses, saying,” — יְהֹוָה, from the god-names family: Yahweh; דָבַר, spoke; מֹשֶׁה, Moses; אָמַר, saying.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "“Speak to all the congregation of the children of Israel, and tell them, ‘You shall be holy; for I, Yahweh your God, am holy.",
+      "understanding": "קְדֹשִׁים תִּהְיוּ כִּי קָדוֹשׁ אֲנִי, ““Speak to all the congregation of the children of Israel, and tell them, ‘You shall be holy; for I, Yahweh your God, am holy.” — דָבַר, Speak; עֵדָה (edah), from the Hebrew assembly family: congregation — ‘all’ of it: holiness is for everyone, not only priests; בֵּן, children; יִשְׂרָאֵל, Israel; אָמַר, tell; קָדוֹשׁ (qadosh), from the Hebrew holy family: holy — twice: ‘be holy, for I am holy’, the heading of the chapter; יְהֹוָה, from the god-names family: Yahweh; אֱלֹהִים (elohim), from the god-names family: God.",
+      "words": [
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "Speak"
+        },
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "tell"
+        },
+        {
+          "strongs": "H6918",
+          "hebrew": "קָדוֹשׁ",
+          "translit": "qâdôwsh",
+          "english": "holy"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "“‘Each one of you shall respect his mother and his father. You shall keep my Sabbaths. I am Yahweh your God.",
+      "understanding": "אִישׁ אִמּוֹ וְאָבִיו תִּירָאוּ, ““‘Each one of you shall respect his mother and his father. You shall keep my Sabbaths. I am Yahweh your God.” — אִישׁ (ish), from the Hebrew man family: Each one; יָרֵא (yare), from the Hebrew fear family: respect — ‘fear’, the same verb used for God (v. 14); אֵם, mother — named first here; אָב, father; שָׁמַר (shamar), from the Hebrew keep family: keep; שַׁבָּת (shabbat), from the Hebrew rest family: Sabbaths; יְהֹוָה, from the god-names family: Yahweh; אֱלֹהִים (elohim), from the god-names family: God. Holiness begins at home and in time.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "Each one"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "respect"
+        },
+        {
+          "strongs": "H517",
+          "hebrew": "אֵם",
+          "translit": "ʼêm",
+          "english": "mother"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "keep"
+        },
+        {
+          "strongs": "H7676",
+          "hebrew": "שַׁבָּת",
+          "translit": "shabbâth",
+          "english": "Sabbaths"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "“‘Don’t turn to idols, nor make molten gods for yourselves. I am Yahweh your God.",
+      "understanding": "אַל־תִּפְנוּ אֶל־הָאֱלִילִם, ““‘Don’t turn to idols, nor make molten gods for yourselves. I am Yahweh your God.” — פָּנָה, turn; אֱלִיל (elil), from the Hebrew idol family: idols — ‘nothings’, worthless things, as distinct from מַסֵּכָה (massekah), from the Hebrew idol family: molten — cast images; אֱלֹהִים (elohim), from the god-names family: gods — and God; עָשָׂה (asah), from the Hebrew create family: make; יְהֹוָה, from the god-names family: Yahweh.",
+      "words": [
+        {
+          "strongs": "H6437",
+          "hebrew": "פָּנָה",
+          "translit": "pânâh",
+          "english": "turn"
+        },
+        {
+          "strongs": "H457",
+          "hebrew": "אֱלִיל",
+          "translit": "ʼĕlîyl",
+          "english": "idols"
+        },
+        {
+          "strongs": "H4541",
+          "hebrew": "מַסֵּכָה",
+          "translit": "maççêkâh",
+          "english": "molten"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "gods"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "“‘When you offer a sacrifice of peace offerings to Yahweh, you shall offer it so that you may be accepted.",
+      "understanding": "לִרְצֹנְכֶם תִּזְבָּחֻהוּ, ““‘When you offer a sacrifice of peace offerings to Yahweh, you shall offer it so that you may be accepted.” — זָבַח (zavach), from the Hebrew offering family: offer — twice; זֶבַח (zevach), from the Hebrew offering family: sacrifice; שֶׁלֶם (shelem), from the Hebrew offering family: peace offerings; יְהֹוָה, from the god-names family: Yahweh; רָצוֹן (ratson), from the Hebrew accept family: accepted — as 7:15–18.",
+      "words": [
+        {
+          "strongs": "H2076",
+          "hebrew": "זָבַח",
+          "translit": "zâbach",
+          "english": "offer"
+        },
+        {
+          "strongs": "H2077",
+          "hebrew": "זֶבַח",
+          "translit": "zebach",
+          "english": "sacrifice"
+        },
+        {
+          "strongs": "H8002",
+          "hebrew": "שֶׁלֶם",
+          "translit": "shelem",
+          "english": "peace offerings"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7522",
+          "hebrew": "רָצוֹן",
+          "translit": "râtsôwn",
+          "english": "accepted"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "It shall be eaten the same day you offer it, and on the next day: and if anything remains until the third day, it shall be burned with fire.",
+      "understanding": "בְּיוֹם זִבְחֲכֶם יֵאָכֵל, “It shall be eaten the same day you offer it, and on the next day: and if anything remains until the third day, it shall be burned with fire.” — יוֹם (yom), from the Hebrew time family: day — three times; זֶבַח (zevach), from the Hebrew offering family: offer; אָכַל, eaten; מׇחֳרָת, next day; יָתַר, remains; שְׁלִישִׁי, third; אֵשׁ, fire; שָׂרַף (saraph), from the Hebrew burn family: burned.",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H2077",
+          "hebrew": "זֶבַח",
+          "translit": "zebach",
+          "english": "offer"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eaten"
+        },
+        {
+          "strongs": "H4283",
+          "hebrew": "מׇחֳרָת",
+          "translit": "mochŏrâth",
+          "english": "next day"
+        },
+        {
+          "strongs": "H3498",
+          "hebrew": "יָתַר",
+          "translit": "yâthar",
+          "english": "remains"
+        },
+        {
+          "strongs": "H7992",
+          "hebrew": "שְׁלִישִׁי",
+          "translit": "shᵉlîyshîy",
+          "english": "third"
+        },
+        {
+          "strongs": "H784",
+          "hebrew": "אֵשׁ",
+          "translit": "ʼêsh",
+          "english": "fire"
+        },
+        {
+          "strongs": "H8313",
+          "hebrew": "שָׂרַף",
+          "translit": "sâraph",
+          "english": "burned"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "If it is eaten at all on the third day, it is an abomination. It will not be accepted;",
+      "understanding": "פִּגּוּל הוּא לֹא יֵרָצֶה, “If it is eaten at all on the third day, it is an abomination. It will not be accepted;” — אָכַל, eaten — doubled; שְׁלִישִׁי, third; יוֹם (yom), from the Hebrew time family: day; פִּגּוּל (piggul), from the Hebrew clean family: abomination — spoiled holy meat; רָצָה (ratsah), from the Hebrew accept family: accepted.",
+      "words": [
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eaten"
+        },
+        {
+          "strongs": "H7992",
+          "hebrew": "שְׁלִישִׁי",
+          "translit": "shᵉlîyshîy",
+          "english": "third"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H6292",
+          "hebrew": "פִּגּוּל",
+          "translit": "piggûwl",
+          "english": "abomination"
+        },
+        {
+          "strongs": "H7521",
+          "hebrew": "רָצָה",
+          "translit": "râtsâh",
+          "english": "accepted"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "but everyone who eats it shall bear his iniquity, because he has profaned the holy thing of Yahweh, and that soul shall be cut off from his people.",
+      "understanding": "כִּי־אֶת־קֹדֶשׁ יְהוָה חִלֵּל, “but everyone who eats it shall bear his iniquity, because he has profaned the holy thing of Yahweh, and that soul shall be cut off from his people.” — אָכַל, eats; נָשָׂא, bear; עָוֺן (avon), from the Hebrew sin family: iniquity; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy thing — as distinct from חָלַל (chalal), from the Hebrew holy family: profaned — made common; יְהֹוָה, from the god-names family: Yahweh; נֶפֶשׁ (nephesh), from the Hebrew life family: soul; כָּרַת, cut off; עַם (am), from the Hebrew nation family: people.",
+      "words": [
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eats"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "bear"
+        },
+        {
+          "strongs": "H5771",
+          "hebrew": "עָוֺן",
+          "translit": "ʻâvôn",
+          "english": "iniquity"
+        },
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qôdesh",
+          "english": "holy thing"
+        },
+        {
+          "strongs": "H2490",
+          "hebrew": "חָלַל",
+          "translit": "châlal",
+          "english": "profaned"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        },
+        {
+          "strongs": "H3772",
+          "hebrew": "כָּרַת",
+          "translit": "kârath",
+          "english": "cut off"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "“‘When you reap the harvest of your land, you shall not wholly reap the corners of your field, neither shall you gather the gleanings of your harvest.",
+      "understanding": "לֹא תְכַלֶּה פְּאַת שָׂדְךָ לִקְצֹר, ““‘When you reap the harvest of your land, you shall not wholly reap the corners of your field, neither shall you gather the gleanings of your harvest.” — קָצַר, reap — twice; קָצִיר, harvest — twice; אֶרֶץ (erets), from the Hebrew earth family: land; כָּלָה, wholly — ‘finish off’; פֵּאָה, corners; שָׂדֶה, field; לָקַט (laqat), from the Hebrew gather family: gather — pick up one by one, as distinct from אָסַף (asaph), to gather in; לֶקֶט, gleanings — what falls behind the reapers. Holiness reaches the farm: the poor have a right to a share. Ruth gleaned under this law (Ruth 2).",
+      "words": [
+        {
+          "strongs": "H7114",
+          "hebrew": "קָצַר",
+          "translit": "qâtsar",
+          "english": "reap"
+        },
+        {
+          "strongs": "H7105",
+          "hebrew": "קָצִיר",
+          "translit": "qâtsîyr",
+          "english": "harvest"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H3615",
+          "hebrew": "כָּלָה",
+          "translit": "kâlâh",
+          "english": "wholly"
+        },
+        {
+          "strongs": "H6285",
+          "hebrew": "פֵּאָה",
+          "translit": "pêʼâh",
+          "english": "corners"
+        },
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "field"
+        },
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "gather"
+        },
+        {
+          "strongs": "H3951",
+          "hebrew": "לֶקֶט",
+          "translit": "leqeṭ",
+          "english": "gleanings"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "You shall not glean your vineyard, neither shall you gather the fallen grapes of your vineyard. You shall leave them for the poor and for the foreigner. I am Yahweh your God.",
+      "understanding": "לֶעָנִי וְלַגֵּר תַּעֲזֹב אֹתָם, “You shall not glean your vineyard, neither shall you gather the fallen grapes of your vineyard. You shall leave them for the poor and for the foreigner. I am Yahweh your God.” — עָלַל, glean — go over again; כֶּרֶם, vineyard — twice; פֶּרֶט, fallen grapes; לָקַט (laqat), from the Hebrew gather family: gather; עָזַב, leave; עָנִי (ani), from the Hebrew afflict family: poor — the humbled, as distinct from דַּל (dal), the weak; גֵּר (ger), from the Hebrew sojourn family: foreigner; יְהֹוָה, from the god-names family: Yahweh; אֱלֹהִים (elohim), from the god-names family: God.",
+      "words": [
+        {
+          "strongs": "H5953",
+          "hebrew": "עָלַל",
+          "translit": "ʻâlal",
+          "english": "glean"
+        },
+        {
+          "strongs": "H3754",
+          "hebrew": "כֶּרֶם",
+          "translit": "kerem",
+          "english": "vineyard"
+        },
+        {
+          "strongs": "H6528",
+          "hebrew": "פֶּרֶט",
+          "translit": "pereṭ",
+          "english": "fallen grapes"
+        },
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "gather"
+        },
+        {
+          "strongs": "H5800",
+          "hebrew": "עָזַב",
+          "translit": "ʻâzab",
+          "english": "leave"
+        },
+        {
+          "strongs": "H6041",
+          "hebrew": "עָנִי",
+          "translit": "ʻânîy",
+          "english": "poor"
+        },
+        {
+          "strongs": "H1616",
+          "hebrew": "גֵּר",
+          "translit": "gêr",
+          "english": "foreigner"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "“‘You shall not steal. “‘You shall not lie. “‘You shall not deceive one another.",
+      "understanding": "לֹא תִּגְנֹבוּ וְלֹא־תְכַחֲשׁוּ, ““‘You shall not steal.\n“‘You shall not lie.\n“‘You shall not deceive one another.” — גָּנַב (ganav), from the Hebrew steal family: steal — the eighth commandment; two words from the Hebrew deceive family: כָּחַשׁ (kachash), from the Hebrew deceive family: lie — deny, as distinct from שָׁקַר (shaqar), from the Hebrew deceive family: deceive — deal falsely; אִישׁ (ish), from the Hebrew man family: one another — ‘a man with his fellow’; עָמִית, another.",
+      "words": [
+        {
+          "strongs": "H1589",
+          "hebrew": "גָּנַב",
+          "translit": "gânab",
+          "english": "steal"
+        },
+        {
+          "strongs": "H3584",
+          "hebrew": "כָּחַשׁ",
+          "translit": "kâchash",
+          "english": "lie"
+        },
+        {
+          "strongs": "H8266",
+          "hebrew": "שָׁקַר",
+          "translit": "shâqar",
+          "english": "deceive"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "one"
+        },
+        {
+          "strongs": "H5997",
+          "hebrew": "עָמִית",
+          "translit": "ʻâmîyth",
+          "english": "another"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "“‘You shall not swear by my name falsely, and profane the name of your God. I am Yahweh.",
+      "understanding": "וְלֹא־תִשָּׁבְעוּ בִשְׁמִי לַשָּׁקֶר, ““‘You shall not swear by my name falsely, and profane the name of your God. I am Yahweh.” — שָׁבַע (shava), from the Hebrew oath family: swear; שֵׁם, name — twice; שֶׁקֶר (sheqer), from the Hebrew deceive family: falsely; חָלַל (chalal), from the Hebrew holy family: profane — the third commandment applied; אֱלֹהִים (elohim), from the god-names family: God; יְהֹוָה, from the god-names family: Yahweh.",
+      "words": [
+        {
+          "strongs": "H7650",
+          "hebrew": "שָׁבַע",
+          "translit": "shâbaʻ",
+          "english": "swear"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H8267",
+          "hebrew": "שֶׁקֶר",
+          "translit": "sheqer",
+          "english": "falsely"
+        },
+        {
+          "strongs": "H2490",
+          "hebrew": "חָלַל",
+          "translit": "châlal",
+          "english": "profane"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "“‘You shall not oppress your neighbor, nor rob him. “‘The wages of a hired servant shall not remain with you all night until the morning.",
+      "understanding": "לֹא־תָלִין פְּעֻלַּת שָׂכִיר אִתְּךָ, ““‘You shall not oppress your neighbor, nor rob him.\n“‘The wages of a hired servant shall not remain with you all night until the morning.” — עָשַׁק (ashaq), from the Hebrew afflict family: oppress — extort; רֵעַ, neighbor — a fellow member of the community; גָּזַל (gazal), from the Hebrew steal family: rob — open seizure; פְּעֻלָּה, wages — ‘the work’; שָׂכִיר (sakhir), from the Hebrew wages family: hired servant — a day labourer who needs his pay that evening, as distinct from שָׂכָר (sakhar), the wage itself; לוּן (lun), from the Hebrew grumble family: remain — ‘lodge overnight’, the same spelling as the verb ‘grumble’; בֹּקֶר, morning.",
+      "words": [
+        {
+          "strongs": "H6231",
+          "hebrew": "עָשַׁק",
+          "translit": "ʻâshaq",
+          "english": "oppress"
+        },
+        {
+          "strongs": "H7453",
+          "hebrew": "רֵעַ",
+          "translit": "rêaʻ",
+          "english": "neighbor"
+        },
+        {
+          "strongs": "H1497",
+          "hebrew": "גָּזַל",
+          "translit": "gâzal",
+          "english": "rob"
+        },
+        {
+          "strongs": "H6468",
+          "hebrew": "פְּעֻלָּה",
+          "translit": "pᵉʻullâh",
+          "english": "wages"
+        },
+        {
+          "strongs": "H7916",
+          "hebrew": "שָׂכִיר",
+          "translit": "sâkîyr",
+          "english": "hired servant"
+        },
+        {
+          "strongs": "H3885",
+          "hebrew": "לוּן",
+          "translit": "lûwn",
+          "english": "remain"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "“‘You shall not curse the deaf, nor put a stumbling block before the blind; but you shall fear your God. I am Yahweh.",
+      "understanding": "לֹא־תְקַלֵּל חֵרֵשׁ, ““‘You shall not curse the deaf, nor put a stumbling block before the blind; but you shall fear your God. I am Yahweh.” — קָלַל (qalal), from the Hebrew bless family: curse — ‘make light of’, as distinct from אָרַר (arar), to curse with a ban; חֵרֵשׁ, deaf — who cannot hear the curse; מִכְשׁוֹל, stumbling block; פָּנִים, before; עִוֵּר, blind — who cannot see it; יָרֵא (yare), from the Hebrew fear family: fear — reverent awe, as distinct from פַּחַד (pachad), terror; אֱלֹהִים (elohim), from the god-names family: God — God sees and hears when the victim cannot; יְהֹוָה, from the god-names family: Yahweh.",
+      "words": [
+        {
+          "strongs": "H7043",
+          "hebrew": "קָלַל",
+          "translit": "qâlal",
+          "english": "curse"
+        },
+        {
+          "strongs": "H2795",
+          "hebrew": "חֵרֵשׁ",
+          "translit": "chêrêsh",
+          "english": "deaf"
+        },
+        {
+          "strongs": "H4383",
+          "hebrew": "מִכְשׁוֹל",
+          "translit": "mikshôwl",
+          "english": "stumbling block"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H5787",
+          "hebrew": "עִוֵּר",
+          "translit": "ʻivvêr",
+          "english": "blind"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "fear"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "“‘You shall do no injustice in judgment. You shall not be partial to the poor, nor show favoritism to the great; but you shall judge your neighbor in righteousness.",
+      "understanding": "בְּצֶדֶק תִּשְׁפֹּט עֲמִיתֶךָ, ““‘You shall do no injustice in judgment. You shall not be partial to the poor, nor show favoritism to the great; but you shall judge your neighbor in righteousness.” — עָשָׂה (asah), from the Hebrew create family: do; עֶוֶל, injustice; מִשְׁפָּט (mishpat), from the Hebrew judge family: judgment — as distinct from שָׁפַט (shaphat), from the Hebrew judge family: judge — the verb; נָשָׂא, partial — ‘lift the face’; פָּנִים, partial; דַּל (dal), from the Hebrew afflict family: poor — even sympathy must not bend justice; הָדַר (hadar), from the Hebrew glory family: show favoritism — ‘honour’; גָּדוֹל, great; עָמִית, neighbor; צֶדֶק (tsedeq), from the Hebrew righteous family: righteousness — what is right, as distinct from צְדָקָה (tsedaqah), righteous acts.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H5766",
+          "hebrew": "עֶוֶל",
+          "translit": "ʻevel",
+          "english": "injustice"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "judgment"
+        },
+        {
+          "strongs": "H1800",
+          "hebrew": "דַּל",
+          "translit": "dal",
+          "english": "poor"
+        },
+        {
+          "strongs": "H1921",
+          "hebrew": "הָדַר",
+          "translit": "hâdar",
+          "english": "show favoritism"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judge"
+        },
+        {
+          "strongs": "H5997",
+          "hebrew": "עָמִית",
+          "translit": "ʻâmîyth",
+          "english": "neighbor"
+        },
+        {
+          "strongs": "H6664",
+          "hebrew": "צֶדֶק",
+          "translit": "tsedeq",
+          "english": "righteousness"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "“‘You shall not go up and down as a slanderer among your people. “‘You shall not endanger the life of your neighbor. I am Yahweh.",
+      "understanding": "לֹא־תֵלֵךְ רָכִיל בְּעַמֶּיךָ, ““‘You shall not go up and down as a slanderer among your people.\n“‘You shall not endanger the life of your neighbor. I am Yahweh.” — הָלַךְ, go up and down; רָכִיל, slanderer — a gossip who ‘goes about’ trading stories; עַם (am), from the Hebrew nation family: people; עָמַד, endanger — ‘stand against’; דָּם, life — ‘blood’: do not stand by when a neighbor's life is at stake; רֵעַ, neighbor — a fellow member of the community; יְהֹוָה, from the god-names family: Yahweh.",
+      "words": [
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "go up and down"
+        },
+        {
+          "strongs": "H7400",
+          "hebrew": "רָכִיל",
+          "translit": "râkîyl",
+          "english": "slanderer"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "endanger"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "life"
+        },
+        {
+          "strongs": "H7453",
+          "hebrew": "רֵעַ",
+          "translit": "rêaʻ",
+          "english": "neighbor"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "“‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him.",
+      "understanding": "לֹא־תִשְׂנָא אֶת־אָחִיךָ בִּלְבָבֶךָ, ““‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him.” — שָׂנֵא (sane), from the Hebrew hate family: hate — as distinct from שָׂטַם (satam), to bear a grudge actively; אָח, brother; לֵבָב, heart — the law reaches inside; יָכַח, rebuke — doubled, ‘surely’: honest correction is a form of love; עָמִית, neighbor; נָשָׂא, bear; חֵטְא (chet), from the Hebrew sin family: sin — silence makes you share his guilt.",
+      "words": [
+        {
+          "strongs": "H8130",
+          "hebrew": "שָׂנֵא",
+          "translit": "sânêʼ",
+          "english": "hate"
+        },
+        {
+          "strongs": "H251",
+          "hebrew": "אָח",
+          "translit": "ʼâch",
+          "english": "brother"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H3198",
+          "hebrew": "יָכַח",
+          "translit": "yâkach",
+          "english": "rebuke"
+        },
+        {
+          "strongs": "H5997",
+          "hebrew": "עָמִית",
+          "translit": "ʻâmîyth",
+          "english": "neighbor"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "bear"
+        },
+        {
+          "strongs": "H2399",
+          "hebrew": "חֵטְא",
+          "translit": "chêṭᵉʼ",
+          "english": "sin"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "“‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am Yahweh.",
+      "understanding": "וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ, ““‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am Yahweh.” — נָקַם, take vengeance; נָטַר, bear any grudge — ‘keep’ anger; בֵּן, children; עַם (am), from the Hebrew nation family: people; אָהַב (ahav), from the Hebrew love family: love — active, chosen love, as distinct from חָשַׁק (chashaq), desire; רֵעַ, neighbor — a fellow member of the community — ‘as yourself’; יְהֹוָה, from the god-names family: Yahweh. Jesus called this the second great commandment (Matthew 22:39).",
+      "words": [
+        {
+          "strongs": "H5358",
+          "hebrew": "נָקַם",
+          "translit": "nâqam",
+          "english": "take vengeance"
+        },
+        {
+          "strongs": "H5201",
+          "hebrew": "נָטַר",
+          "translit": "nâṭar",
+          "english": "bear any grudge"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H157",
+          "hebrew": "אָהַב",
+          "translit": "ʼâhab",
+          "english": "love"
+        },
+        {
+          "strongs": "H7453",
+          "hebrew": "רֵעַ",
+          "translit": "rêaʻ",
+          "english": "neighbor"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "“‘You shall keep my statutes. “‘You shall not cross-breed different kinds of animals. “‘You shall not sow your field with two kinds of seed; “‘Don’t wear a garment made of two kinds of material.",
+      "understanding": "בְּהֶמְתְּךָ לֹא־תַרְבִּיעַ כִּלְאַיִם, ““‘You shall keep my statutes.\n“‘You shall not cross-breed different kinds of animals.\n“‘You shall not sow your field with two kinds of seed;\n“‘Don’t wear a garment made of two kinds of material.” — חֻקָּה (chuqqah), from the Hebrew law family: statutes; שָׁמַר (shamar), from the Hebrew keep family: keep; בְּהֵמָה, animals; רָבַע, cross-breed; כִּלְאַיִם, different kinds — twice; זָרַע, sow; שָׂדֶה, field; בֶּגֶד (beged), from the Hebrew garment family: garment; שַׁעַטְנֵז, two kinds of material — wool and linen mixed. These ‘no-mixing’ laws taught that God keeps His creation in distinct kinds (Genesis 1).",
+      "words": [
+        {
+          "strongs": "H2708",
+          "hebrew": "חֻקָּה",
+          "translit": "chuqqâh",
+          "english": "statutes"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "keep"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "animals"
+        },
+        {
+          "strongs": "H7250",
+          "hebrew": "רָבַע",
+          "translit": "râbaʻ",
+          "english": "cross-breed"
+        },
+        {
+          "strongs": "H3610",
+          "hebrew": "כִּלְאַיִם",
+          "translit": "kilʼayim",
+          "english": "different kinds"
+        },
+        {
+          "strongs": "H2232",
+          "hebrew": "זָרַע",
+          "translit": "zâraʻ",
+          "english": "sow"
+        },
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "field"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "garment"
+        },
+        {
+          "strongs": "H8162",
+          "hebrew": "שַׁעַטְנֵז",
+          "translit": "shaʻaṭnêz",
+          "english": "two kinds of material"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "“‘If a man lies carnally with a woman who is a slave girl, pledged to be married to another man, and not ransomed, or given her freedom; they shall be punished. They shall not be put to death, because she was not free.",
+      "understanding": "וְהִוא שִׁפְחָה נֶחֱרֶפֶת לְאִישׁ, ““‘If a man lies carnally with a woman who is a slave girl, pledged to be married to another man, and not ransomed, or given her freedom; they shall be punished. They shall not be put to death, because she was not free.” — אִישׁ (ish), from the Hebrew man family: man — twice; שָׁכַב, lies; שְׁכֹבֶת, carnally; זֶרַע, carnally; אִשָּׁה (ishah), from the Hebrew man family: woman; שִׁפְחָה (shiphchah), from the Hebrew servant family: slave girl; חָרַף, pledged — betrothed; פָּדָה (padah), from the Hebrew redeem family: ransomed — bought free, as distinct from גָּאַל (gaal), redeemed by a kinsman; חֻפְשָׁה, freedom; בִּקֹּרֶת, punished — an inquiry, a penalty; מוּת, put to death; חָפַשׁ, free. Honest note: the law regulates slavery as it existed; it does not endorse it, and the betrothed slave is protected from being treated as mere property.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "lies"
+        },
+        {
+          "strongs": "H7903",
+          "hebrew": "שְׁכֹבֶת",
+          "translit": "shᵉkôbeth",
+          "english": "carnally"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "woman"
+        },
+        {
+          "strongs": "H8198",
+          "hebrew": "שִׁפְחָה",
+          "translit": "shiphchâh",
+          "english": "slave girl"
+        },
+        {
+          "strongs": "H2778",
+          "hebrew": "חָרַף",
+          "translit": "châraph",
+          "english": "pledged"
+        },
+        {
+          "strongs": "H6299",
+          "hebrew": "פָּדָה",
+          "translit": "pâdâh",
+          "english": "ransomed"
+        },
+        {
+          "strongs": "H2668",
+          "hebrew": "חֻפְשָׁה",
+          "translit": "chuphshâh",
+          "english": "freedom"
+        },
+        {
+          "strongs": "H1244",
+          "hebrew": "בִּקֹּרֶת",
+          "translit": "biqqôreth",
+          "english": "punished"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "put to death"
+        },
+        {
+          "strongs": "H2666",
+          "hebrew": "חָפַשׁ",
+          "translit": "châphash",
+          "english": "free"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "He shall bring his trespass offering to Yahweh, to the door of the Tent of Meeting, even a ram for a trespass offering.",
+      "understanding": "אֵיל אָשָׁם, “He shall bring his trespass offering to Yahweh, to the door of the Tent of Meeting, even a ram for a trespass offering.” — בּוֹא, bring; אָשָׁם (asham), from the Hebrew sin family: trespass offering — twice: a wrong against another man's claim; יְהֹוָה, from the god-names family: Yahweh; פֶּתַח, door; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting; אַיִל, ram.",
+      "words": [
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "bring"
+        },
+        {
+          "strongs": "H817",
+          "hebrew": "אָשָׁם",
+          "translit": "ʼâshâm",
+          "english": "trespass offering"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6607",
+          "hebrew": "פֶּתַח",
+          "translit": "pethach",
+          "english": "door"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "Tent"
+        },
+        {
+          "strongs": "H4150",
+          "hebrew": "מוֹעֵד",
+          "translit": "môwʻêd",
+          "english": "Meeting"
+        },
+        {
+          "strongs": "H352",
+          "hebrew": "אַיִל",
+          "translit": "ʼayil",
+          "english": "ram"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "The priest shall make atonement for him with the ram of the trespass offering before Yahweh for his sin which he has committed: and the sin which he has committed shall be forgiven him.",
+      "understanding": "וְנִסְלַח לוֹ מֵחַטָּאתוֹ, “The priest shall make atonement for him with the ram of the trespass offering before Yahweh for his sin which he has committed: and the sin which he has committed shall be forgiven him.” — כֹּהֵן (kohen), from the Hebrew priest family: priest; כָּפַר (kaphar), from the Hebrew atone family: make atonement; אַיִל, ram; אָשָׁם (asham), from the Hebrew sin family: trespass offering; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; חַטָּאת (chattat), from the Hebrew sin family: sin — twice; חָטָא (chata), from the Hebrew sin family: committed — twice; סָלַח (salach), from the Hebrew atone family: forgiven.",
+      "words": [
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H3722",
+          "hebrew": "כָּפַר",
+          "translit": "kâphar",
+          "english": "make atonement"
+        },
+        {
+          "strongs": "H352",
+          "hebrew": "אַיִל",
+          "translit": "ʼayil",
+          "english": "ram"
+        },
+        {
+          "strongs": "H817",
+          "hebrew": "אָשָׁם",
+          "translit": "ʼâshâm",
+          "english": "trespass offering"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sin"
+        },
+        {
+          "strongs": "H2398",
+          "hebrew": "חָטָא",
+          "translit": "châṭâʼ",
+          "english": "committed"
+        },
+        {
+          "strongs": "H5545",
+          "hebrew": "סָלַח",
+          "translit": "çâlach",
+          "english": "forgiven"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "“‘When you come into the land, and have planted all kinds of trees for food, then you shall count their fruit as forbidden. Three years they shall be forbidden to you. It shall not be eaten.",
+      "understanding": "וַעֲרַלְתֶּם עָרְלָתוֹ, ““‘When you come into the land, and have planted all kinds of trees for food, then you shall count their fruit as forbidden. Three years they shall be forbidden to you. It shall not be eaten.” — בּוֹא, come; אֶרֶץ (erets), from the Hebrew earth family: land; נָטַע, planted; עֵץ, trees; מַאֲכָל, food; עָרֵל, count … as forbidden — ‘treat as uncircumcised’; פְּרִי, fruit; שָׁלוֹשׁ, Three; שָׁנֶה (shanah), from the Hebrew time family: years; אָכַל, eaten. Patience: young trees are not stripped.",
+      "words": [
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H5193",
+          "hebrew": "נָטַע",
+          "translit": "nâṭaʻ",
+          "english": "planted"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "trees"
+        },
+        {
+          "strongs": "H3978",
+          "hebrew": "מַאֲכָל",
+          "translit": "maʼăkâl",
+          "english": "food"
+        },
+        {
+          "strongs": "H6188",
+          "hebrew": "עָרֵל",
+          "translit": "ʻârêl",
+          "english": "forbidden"
+        },
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "Three"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eaten"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "But in the fourth year all its fruit shall be holy, for giving praise to Yahweh.",
+      "understanding": "קֹדֶשׁ הִלּוּלִים לַיהוָה, “But in the fourth year all its fruit shall be holy, for giving praise to Yahweh.” — רְבִיעִי, fourth; שָׁנֶה (shanah), from the Hebrew time family: year; פְּרִי, fruit; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy; הִלּוּל (hillul), from the Hebrew praise family: praise — a harvest celebration, from הָלַל (halal), to boast in God; יְהֹוָה, from the god-names family: Yahweh. The first real crop belongs to God.",
+      "words": [
+        {
+          "strongs": "H7243",
+          "hebrew": "רְבִיעִי",
+          "translit": "rᵉbîyʻîy",
+          "english": "fourth"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "year"
+        },
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qôdesh",
+          "english": "holy"
+        },
+        {
+          "strongs": "H1974",
+          "hebrew": "הִלּוּל",
+          "translit": "hillûwl",
+          "english": "praise"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "In the fifth year you shall eat its fruit, that it may yield its increase to you. I am Yahweh your God.",
+      "understanding": "לְהוֹסִיף לָכֶם תְּבוּאָתוֹ, “In the fifth year you shall eat its fruit, that it may yield its increase to you. I am Yahweh your God.” — חֲמִישִׁי, fifth; שָׁנֶה (shanah), from the Hebrew time family: year; אָכַל, eat; פְּרִי, fruit; יָסַף, yield — ‘add’; תְּבוּאָה, increase; יְהֹוָה, from the god-names family: Yahweh; אֱלֹהִים (elohim), from the god-names family: God. Giving God the first leads to blessing afterwards.",
+      "words": [
+        {
+          "strongs": "H2549",
+          "hebrew": "חֲמִישִׁי",
+          "translit": "chămîyshîy",
+          "english": "fifth"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "year"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H3254",
+          "hebrew": "יָסַף",
+          "translit": "yâçaph",
+          "english": "yield"
+        },
+        {
+          "strongs": "H8393",
+          "hebrew": "תְּבוּאָה",
+          "translit": "tᵉbûwʼâh",
+          "english": "increase"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "“‘You shall not eat any meat with the blood still in it. You shall not use enchantments, nor practice sorcery.",
+      "understanding": "לֹא תְנַחֲשׁוּ וְלֹא תְעוֹנֵנוּ, ““‘You shall not eat any meat with the blood still in it. You shall not use enchantments, nor practice sorcery.” — אָכַל, eat; דָּם, blood — as 17:10; two words from the Hebrew magic family: נָחַשׁ (nachash), from the Hebrew magic family: use enchantments — reading omens, as distinct from עָנַן (anan), from the Hebrew magic family: practice sorcery — soothsaying, perhaps from clouds.",
+      "words": [
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "blood"
+        },
+        {
+          "strongs": "H5172",
+          "hebrew": "נָחַשׁ",
+          "translit": "nâchash",
+          "english": "use enchantments"
+        },
+        {
+          "strongs": "H6049",
+          "hebrew": "עָנַן",
+          "translit": "ʻânan",
+          "english": "practice sorcery"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "“‘You shall not cut the hair on the sides of your head or clip off the edge of your beard.",
+      "understanding": "לֹא תַקִּפוּ פְּאַת רֹאשְׁכֶם, ““‘You shall not cut the hair on the sides of your head or clip off the edge of your beard.” — נָקַף, cut — ‘round off’; פֵּאָה, sides, edge — the corners of the head; רֹאשׁ, head; שָׁחַת (shachat), from the Hebrew destroy family: clip off — ‘ruin’, as distinct from מָחָה (machah), to wipe out; זָקָן, beard. Probably pagan mourning or cultic styles (Jeremiah 9:26).",
+      "words": [
+        {
+          "strongs": "H5362",
+          "hebrew": "נָקַף",
+          "translit": "nâqaph",
+          "english": "cut"
+        },
+        {
+          "strongs": "H6285",
+          "hebrew": "פֵּאָה",
+          "translit": "pêʼâh",
+          "english": "sides"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H7843",
+          "hebrew": "שָׁחַת",
+          "translit": "shâchath",
+          "english": "clip off"
+        },
+        {
+          "strongs": "H2206",
+          "hebrew": "זָקָן",
+          "translit": "zâqân",
+          "english": "beard"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "“‘You shall not make any cuttings in your flesh for the dead, nor tattoo any marks on you. I am Yahweh.",
+      "understanding": "וְשֶׂרֶט לָנֶפֶשׁ, ““‘You shall not make any cuttings in your flesh for the dead, nor tattoo any marks on you. I am Yahweh.” — שֶׂרֶט, cuttings; בָּשָׂר, flesh; נֶפֶשׁ (nephesh), from the Hebrew life family: dead — ‘for a soul’, mourning rites of the nations (cf. 1 Kings 18:28); נָתַן, make — ‘give’; כְּתֹבֶת, marks — writing on the body; קַעֲקַע, tattoo — ‘incisions’; יְהֹוָה, from the god-names family: Yahweh. Honest note: the context is pagan mourning and cult; Christians differ on how the principle applies to tattoos today.",
+      "words": [
+        {
+          "strongs": "H8296",
+          "hebrew": "שֶׂרֶט",
+          "translit": "sereṭ",
+          "english": "cuttings"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "flesh"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "dead"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "make"
+        },
+        {
+          "strongs": "H3793",
+          "hebrew": "כְּתֹבֶת",
+          "translit": "kᵉthôbeth",
+          "english": "marks"
+        },
+        {
+          "strongs": "H7085",
+          "hebrew": "קַעֲקַע",
+          "translit": "qaʻăqaʻ",
+          "english": "tattoo"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "“‘Don’t profane your daughter, to make her a prostitute; lest the land fall to prostitution, and the land become full of wickedness.",
+      "understanding": "אַל־תְּחַלֵּל אֶת־בִּתְּךָ לְהַזְנוֹתָהּ, ““‘Don’t profane your daughter, to make her a prostitute; lest the land fall to prostitution, and the land become full of wickedness.” — חָלַל (chalal), from the Hebrew holy family: profane; בַּת, daughter; זָנָה (zanah), from the Hebrew harlot family: prostitute, prostitution — twice; אֶרֶץ (erets), from the Hebrew earth family: land — twice; מָלֵא, full; זִמָּה (zimmah), from the Hebrew evil family: wickedness. A father must protect, not exploit, his daughter.",
+      "words": [
+        {
+          "strongs": "H2490",
+          "hebrew": "חָלַל",
+          "translit": "châlal",
+          "english": "profane"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughter"
+        },
+        {
+          "strongs": "H2181",
+          "hebrew": "זָנָה",
+          "translit": "zânâh",
+          "english": "prostitute"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4390",
+          "hebrew": "מָלֵא",
+          "translit": "mâlêʼ",
+          "english": "full"
+        },
+        {
+          "strongs": "H2154",
+          "hebrew": "זִמָּה",
+          "translit": "zimmâh",
+          "english": "wickedness"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "“‘You shall keep my Sabbaths, and reverence my sanctuary; I am Yahweh.",
+      "understanding": "וּמִקְדָּשִׁי תִּירָאוּ, ““‘You shall keep my Sabbaths, and reverence my sanctuary; I am Yahweh.” — שַׁבָּת (shabbat), from the Hebrew rest family: Sabbaths; שָׁמַר (shamar), from the Hebrew keep family: keep; יָרֵא (yare), from the Hebrew fear family: reverence; מִקְדָּשׁ (miqdash), from the Hebrew holy family: sanctuary; יְהֹוָה, from the god-names family: Yahweh. Holy time and holy place.",
+      "words": [
+        {
+          "strongs": "H7676",
+          "hebrew": "שַׁבָּת",
+          "translit": "shabbâth",
+          "english": "Sabbaths"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "keep"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "reverence"
+        },
+        {
+          "strongs": "H4720",
+          "hebrew": "מִקְדָּשׁ",
+          "translit": "miqdâsh",
+          "english": "sanctuary"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "“‘Don’t turn to those who are mediums, nor to the wizards. Don’t seek them out, to be defiled by them. I am Yahweh your God.",
+      "understanding": "אַל־תִּפְנוּ אֶל־הָאֹבֹת וְאֶל־הַיִּדְּעֹנִים, ““‘Don’t turn to those who are mediums, nor to the wizards. Don’t seek them out, to be defiled by them. I am Yahweh your God.” — פָּנָה, turn; two words from the Hebrew magic family: אוֹב (ov), from the Hebrew magic family: mediums — those who call up the dead, as distinct from יִדְּעֹנִי (yiddeoni), from the Hebrew magic family: wizards — ‘knowing ones’; בָּקַשׁ (baqash), from the Hebrew pray family: seek — the word for seeking God, here misdirected; טָמֵא (tame), from the Hebrew clean family: defiled; יְהֹוָה, from the god-names family: Yahweh; אֱלֹהִים (elohim), from the god-names family: God. Saul's downfall (1 Samuel 28).",
+      "words": [
+        {
+          "strongs": "H6437",
+          "hebrew": "פָּנָה",
+          "translit": "pânâh",
+          "english": "turn"
+        },
+        {
+          "strongs": "H178",
+          "hebrew": "אוֹב",
+          "translit": "ʼôwb",
+          "english": "mediums"
+        },
+        {
+          "strongs": "H3049",
+          "hebrew": "יִדְּעֹנִי",
+          "translit": "yiddᵉʻônîy",
+          "english": "wizards"
+        },
+        {
+          "strongs": "H1245",
+          "hebrew": "בָּקַשׁ",
+          "translit": "bâqash",
+          "english": "seek"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "defiled"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "“‘You shall rise up before the gray head, and honor the face of an old man, and you shall fear your God. I am Yahweh.",
+      "understanding": "מִפְּנֵי שֵׂיבָה תָּקוּם, ““‘You shall rise up before the gray head, and honor the face of an old man, and you shall fear your God. I am Yahweh.” — שֵׂיבָה, gray head; קוּם, rise up; הָדַר (hadar), from the Hebrew glory family: honor — give weight and splendour, as distinct from כָּבֵד (kaved), to honour as heavy; פָּנִים, face; זָקֵן, old man; יָרֵא (yare), from the Hebrew fear family: fear — reverent awe, as distinct from פַּחַד (pachad), terror; אֱלֹהִים (elohim), from the god-names family: God; יְהֹוָה, from the god-names family: Yahweh. Respect for the old is placed beside fear of God.",
+      "words": [
+        {
+          "strongs": "H7872",
+          "hebrew": "שֵׂיבָה",
+          "translit": "sêybâh",
+          "english": "gray head"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "rise up"
+        },
+        {
+          "strongs": "H1921",
+          "hebrew": "הָדַר",
+          "translit": "hâdar",
+          "english": "honor"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "face"
+        },
+        {
+          "strongs": "H2205",
+          "hebrew": "זָקֵן",
+          "translit": "zâqên",
+          "english": "old man"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "fear"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "“‘If a stranger lives as a foreigner with you in your land, you shall not do him wrong.",
+      "understanding": "לֹא תוֹנוּ אֹתוֹ, ““‘If a stranger lives as a foreigner with you in your land, you shall not do him wrong.” — גֵּר (ger), from the Hebrew sojourn family: stranger; גּוּר (gur), from the Hebrew sojourn family: lives as a foreigner; אֶרֶץ (erets), from the Hebrew earth family: land; יָנָה (yanah), from the Hebrew afflict family: do … wrong — oppress, mistreat, as distinct from עָשַׁק (ashaq), to extort.",
+      "words": [
+        {
+          "strongs": "H1616",
+          "hebrew": "גֵּר",
+          "translit": "gêr",
+          "english": "stranger"
+        },
+        {
+          "strongs": "H1481",
+          "hebrew": "גּוּר",
+          "translit": "gûwr",
+          "english": "lives as a foreigner"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H3238",
+          "hebrew": "יָנָה",
+          "translit": "yânâh",
+          "english": "wrong"
+        }
+      ]
+    },
+    {
+      "v": 34,
+      "text": "The stranger who lives as a foreigner with you shall be to you as the native-born among you, and you shall love him as yourself; for you lived as foreigners in the land of Egypt. I am Yahweh your God.",
+      "understanding": "וְאָהַבְתָּ לוֹ כָּמוֹךָ, “The stranger who lives as a foreigner with you shall be to you as the native-born among you, and you shall love him as yourself; for you lived as foreigners in the land of Egypt. I am Yahweh your God.” — גֵּר (ger), from the Hebrew sojourn family: stranger — as distinct from אֶזְרָח (ezrach), from the Hebrew sojourn family: native-born; גּוּר (gur), from the Hebrew sojourn family: lives as a foreigner, lived as foreigners; אָהַב (ahav), from the Hebrew love family: love — the same words as v. 18, now for the outsider; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt — remember what it was like; יְהֹוָה, from the god-names family: Yahweh; אֱלֹהִים (elohim), from the god-names family: God.",
+      "words": [
+        {
+          "strongs": "H1616",
+          "hebrew": "גֵּר",
+          "translit": "gêr",
+          "english": "stranger"
+        },
+        {
+          "strongs": "H1481",
+          "hebrew": "גּוּר",
+          "translit": "gûwr",
+          "english": "lives as a foreigner"
+        },
+        {
+          "strongs": "H249",
+          "hebrew": "אֶזְרָח",
+          "translit": "ʼezrâch",
+          "english": "native-born"
+        },
+        {
+          "strongs": "H157",
+          "hebrew": "אָהַב",
+          "translit": "ʼâhab",
+          "english": "love"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 35,
+      "text": "“‘You shall do no unrighteousness in judgment, in measures of length, of weight, or of quantity.",
+      "understanding": "לֹא־תַעֲשׂוּ עָוֶל בַּמִּשְׁפָּט, ““‘You shall do no unrighteousness in judgment, in measures of length, of weight, or of quantity.” — עָשָׂה (asah), from the Hebrew create family: do; עֶוֶל, unrighteousness; מִשְׁפָּט (mishpat), from the Hebrew judge family: judgment; מִדָּה, measures of length; מִשְׁקָל, weight; מְשׂוּרָה, quantity — liquid measure. Holiness reaches the market stall.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H5766",
+          "hebrew": "עֶוֶל",
+          "translit": "ʻevel",
+          "english": "unrighteousness"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "judgment"
+        },
+        {
+          "strongs": "H4060",
+          "hebrew": "מִדָּה",
+          "translit": "middâh",
+          "english": "measures of length"
+        },
+        {
+          "strongs": "H4948",
+          "hebrew": "מִשְׁקָל",
+          "translit": "mishqâl",
+          "english": "weight"
+        },
+        {
+          "strongs": "H4884",
+          "hebrew": "מְשׂוּרָה",
+          "translit": "mᵉsûwrâh",
+          "english": "quantity"
+        }
+      ]
+    },
+    {
+      "v": 36,
+      "text": "You shall have just balances, just weights, a just ephah, and a just hin. I am Yahweh your God, who brought you out of the land of Egypt.",
+      "understanding": "מֹאזְנֵי צֶדֶק אַבְנֵי־צֶדֶק, “You shall have just balances, just weights, a just ephah, and a just hin. I am Yahweh your God, who brought you out of the land of Egypt.” — מֹאזֵן, balances; צֶדֶק (tsedeq), from the Hebrew righteous family: just — four times: ‘balances of righteousness’; אֶבֶן, weights — ‘stones’; אֵיפָה, ephah — dry measure; הִין, hin — liquid measure; יְהֹוָה, from the god-names family: Yahweh; אֱלֹהִים (elohim), from the god-names family: God; יָצָא, brought out; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt. The God of the exodus is the God of honest scales.",
+      "words": [
+        {
+          "strongs": "H3976",
+          "hebrew": "מֹאזֵן",
+          "translit": "môʼzên",
+          "english": "balances"
+        },
+        {
+          "strongs": "H6664",
+          "hebrew": "צֶדֶק",
+          "translit": "tsedeq",
+          "english": "just"
+        },
+        {
+          "strongs": "H68",
+          "hebrew": "אֶבֶן",
+          "translit": "ʼeben",
+          "english": "weights"
+        },
+        {
+          "strongs": "H374",
+          "hebrew": "אֵיפָה",
+          "translit": "ʼêyphâh",
+          "english": "ephah"
+        },
+        {
+          "strongs": "H1969",
+          "hebrew": "הִין",
+          "translit": "hîyn",
+          "english": "hin"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "brought"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        }
+      ]
+    },
+    {
+      "v": 37,
+      "text": "“‘You shall observe all my statutes, and all my ordinances, and do them. I am Yahweh.’”",
+      "understanding": "וּשְׁמַרְתֶּם אֶת־כָּל־חֻקֹּתַי, ““‘You shall observe all my statutes, and all my ordinances, and do them. I am Yahweh.’”” — שָׁמַר (shamar), from the Hebrew keep family: observe; חֻקָּה (chuqqah), from the Hebrew law family: statutes — as distinct from מִשְׁפָּט (mishpat), from the Hebrew judge family: ordinances; עָשָׂה (asah), from the Hebrew create family: do; יְהֹוָה, from the god-names family: Yahweh.",
+      "words": [
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "observe"
+        },
+        {
+          "strongs": "H2708",
+          "hebrew": "חֻקָּה",
+          "translit": "chuqqâh",
+          "english": "statutes"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "ordinances"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Unharvested Corner",
+      "verseRef": "v. 9-10",
+      "image": "Picture a golden field at harvest, every row cut except the corners, and a poor widow and a foreigner gathering the grain left there for them.",
+      "meaning": "“You shall leave them for the poor and for the foreigner. I am Yahweh your God.” (v. 10)."
+    },
+    {
+      "title": "Pay Before Sunset",
+      "verseRef": "v. 13",
+      "image": "See a farmer at dusk counting coins into the hands of a tired day labourer, so that his family can eat that night.",
+      "meaning": "“The wages of a hired servant shall not remain with you all night until the morning.” (v. 13)."
+    },
+    {
+      "title": "The Honest Scale",
+      "verseRef": "v. 35-36",
+      "image": "Imagine a market stall where the merchant's weights are true, and the God who brought Israel out of Egypt is honoured in every sale.",
+      "meaning": "“You shall have just balances, just weights, a just ephah, and a just hin.” (v. 36)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Be Holy (v. 1-8)",
+        "body": "Holiness begins with respect for parents, keeping Sabbath, rejecting idols and offering rightly."
+      },
+      {
+        "label": "Holiness Toward the Poor and the Neighbor (v. 9-18)",
+        "body": "Leave gleanings, do not steal or lie, pay wages promptly, protect the disabled, judge fairly, do not hate or take revenge — love your neighbor."
+      },
+      {
+        "label": "Holiness in Creation and Worship (v. 19-31)",
+        "body": "No mixing of kinds, laws about a betrothed slave, fruit trees, pagan practices, mediums and the Sabbath."
+      },
+      {
+        "label": "Holiness Toward the Old, the Stranger and the Market (v. 32-37)",
+        "body": "Honour the elderly, love the foreigner as yourself, use honest weights."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Holiness Is Practical",
+        "paragraphs": [
+          "Chapter 19 opens with the heart of Leviticus: “You shall be holy; for I, Yahweh your God, am holy.” (v. 2). Then it shows what holiness looks like: honouring parents (v. 3), leaving the edges of the field for the poor (vv. 9–10), not lying or stealing (v. 11), paying workers the same day (v. 13), not cursing the deaf or tripping the blind (v. 14), fair courts (v. 15), honest scales (vv. 35–36).",
+          "Ritual and ethics sit side by side: Sabbaths and sacrifices next to wages and weights. For God there is no division between worship and daily life. Sixteen times the chapter says “I am Yahweh”: every command is grounded in His character."
+        ]
+      },
+      {
+        "heading": "Love Your Neighbor",
+        "paragraphs": [
+          "Verses 17–18 go beneath actions to the heart: “You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him.” (v. 17). Then the most famous line: “You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am Yahweh.” (v. 18).",
+          "Love here is not a feeling but a choice to seek the other's good — including honest correction rather than silent resentment. And the circle widens: “The stranger who lives as a foreigner with you shall be to you as the native-born among you, and you shall love him as yourself; for you lived as foreigners in the land of Egypt.” (v. 34). Israel's own memory of oppression becomes the reason for compassion."
+        ]
+      },
+      {
+        "heading": "Hard Verses",
+        "paragraphs": [
+          "Some laws here seem strange: no mixing of seeds or fabrics (v. 19), no rounding the hair (v. 27), no cuttings or tattoos for the dead (v. 28). The strongest reading is that they taught Israel to respect God's order in creation and to reject pagan mourning and magic practices. Honest note: Christians differ on how some of these apply today; the moral heart — love, honesty, justice, purity — is repeated in the New Testament, while the symbolic boundaries pointed to a holiness now written on the heart.",
+          "Verse 20 regulates a case involving a slave woman. The law worked within the slavery of its time while limiting its abuses; the whole direction of Scripture moves toward freedom (25:10; Galatians 3:28)."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The Royal Law",
+      "paragraphs": [
+        "Jesus joined Leviticus 19:18 to Deuteronomy 6:5 as the summary of all Scripture: “A second likewise is this, ‘You shall love your neighbor as yourself.’ The whole law and the prophets depend on these two commandments.” (Matthew 22:39-40). Paul says, “Love doesn’t harm a neighbor. Love therefore is the fulfillment of the law.” (Romans 13:10). James calls it “the royal law” (James 2:8) and applies verse 15: “But if you show partiality, you commit sin” (James 2:9).",
+        "When asked, “Who is my neighbor?” (Luke 10:29), Jesus told of a Samaritan — a foreigner — who showed mercy. And He stretched verse 18 further than anyone expected: “love your enemies, bless those who curse you, do good to those who hate you” (Matthew 5:44). James also echoes verse 13: “the wages of the laborers who mowed your fields, which you have kept back by fraud, cry out” (James 5:4)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "love",
+      "hebrew": "אָהַב",
+      "translit": "ʼâhab",
+      "strongs": "H157 (neighbor רֵעַ, rêaʻ, H7453)",
+      "verses": "v. 18, 34",
+      "insight": "Strong's: “to have affection for (sexually or otherwise)” אָהַב (ahav), from the Hebrew love family, is the love commanded for the neighbor (רֵעַ) and the stranger. It is shown in action: paying wages, judging fairly, telling the truth, refusing revenge."
+    },
+    {
+      "english": "neighbor",
+      "hebrew": "רֵעַ",
+      "translit": "rêaʻ",
+      "strongs": "H7453 (neighbor עָמִית, ʻâmîyth, H5997)",
+      "verses": "v. 13, 16, 18",
+      "insight": "Strong's: “an associate (more or less close)” רֵעַ (rea) is anyone you live alongside. With עָמִית (amit), ‘fellow’, it widens the circle of responsibility — and Jesus widened it further in the parable of the Good Samaritan."
+    },
+    {
+      "english": "take vengeance",
+      "hebrew": "נָקַם",
+      "translit": "nâqam",
+      "strongs": "H5358 (bear any grudge נָטַר, nâṭar, H5201)",
+      "verses": "v. 18",
+      "insight": "Strong's: “to grudge, i.e. avenge or punish” נָקַם (naqam) is to take revenge. With נָטַר (natar), to keep anger, it is forbidden: vengeance belongs to God (Deuteronomy 32:35; Romans 12:19)."
+    },
+    {
+      "english": "righteousness",
+      "hebrew": "צֶדֶק",
+      "translit": "tsedeq",
+      "strongs": "H6664 (balances מֹאזֵן, môʼzên, H3976)",
+      "verses": "v. 15, 36",
+      "insight": "Strong's: “the right (natural, moral or legal); also (abstractly) equity or (figuratively) prosperity” צֶדֶק (tsedeq), from the Hebrew righteous family, is rightness — in the courtroom and on the balances (מֹאזֵן). God's righteousness is measured in honest weights."
+    },
+    {
+      "english": "praise",
+      "hebrew": "הִלּוּל",
+      "translit": "hillûwl",
+      "strongs": "H1974 (fruit פְּרִי, pᵉrîy, H6529)",
+      "verses": "v. 24",
+      "insight": "Strong's: “a celebration of thanksgiving for harvest” הִלּוּל (hillul), from the Hebrew praise family, is the first ripe fruit (פְּרִי) given back to God in a celebration. Thanks comes before enjoyment."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In the laws of everyday holiness the Holy Spirit reveals that loving God and loving people cannot be separated.",
+    "items": [
+      {
+        "title": "Holy Like God",
+        "body": "“You shall be holy; for I, Yahweh your God, am holy.” (v. 2). The Spirit forms God's character in you."
+      },
+      {
+        "title": "Love from the Heart",
+        "body": "“You shall not hate your brother in your heart.” (v. 17). The Spirit cleanses hidden resentment."
+      },
+      {
+        "title": "Love the Stranger",
+        "body": "“You shall love him as yourself; for you lived as foreigners in the land of Egypt.” (v. 34). The Spirit reminds you of your own rescue so that you show mercy."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Margin Check",
+        "body": "Do you leave ‘corners’ in your income and time for the poor (v. 9)?"
+      },
+      {
+        "title": "The Grudge Check",
+        "body": "Whom do you need to forgive or lovingly rebuke instead of holding a grudge (vv. 17-18)?"
+      },
+      {
+        "title": "The Honesty Check",
+        "body": "Are your ‘weights and measures’ — in business, school, tax or speech — honest (v. 36)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Pay It Today",
+        "body": "Pay any money you owe a worker or supplier promptly, and look for one way to be generous to a low-wage worker this week."
+      },
+      {
+        "title": "Welcome a Stranger",
+        "body": "Reach out to a foreigner, refugee or newcomer in your community (v. 34)."
+      }
+    ]
+  },
+  "prayerReflection": "“Holy God, You are holy, and You call me to be holy in every part of my life. Teach me to love my neighbor as myself, to leave room for the poor, to tell the truth, to pay what I owe, and to welcome the stranger as You welcomed me. Take every grudge from my heart. Let my scales be honest and my words kind. I am Yours, Yahweh. In Jesus’ name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Ruth Gleans in Boaz's Field",
+      "ref": "Ruth 2:1-23",
+      "relatedVerses": "v. 9-10",
+      "summary": "A Moabite widow gathers the gleanings Leviticus left for the poor and the foreigner, and finds kindness and a redeemer."
+    },
+    {
+      "title": "The Good Samaritan",
+      "ref": "Luke 10:25-37",
+      "relatedVerses": "v. 18, 34",
+      "summary": "Jesus answers ‘Who is my neighbor?’ with the story of a Samaritan who shows mercy to a wounded stranger."
+    },
+    {
+      "title": "The Great Commandment",
+      "ref": "Matthew 22:34-40",
+      "relatedVerses": "v. 18",
+      "summary": "Jesus names love for God and love for neighbor as the two commandments on which all the law depends."
+    }
+  ]
+}

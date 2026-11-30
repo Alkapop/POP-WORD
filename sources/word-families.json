@@ -4048,6 +4048,12 @@
           "sense": "Majestic, mighty, glorious.",
           "anchor": "Exodus 15:10",
           "en": "mighty"
+        },
+        {
+          "strongs": "H1921",
+          "sense": "To honour — to give splendour or weight to someone; also to show favour.",
+          "anchor": "Leviticus 19:32",
+          "en": "honor"
         }
       ]
     },
@@ -4867,6 +4873,12 @@
           "sense": "Straight, upright, right.",
           "anchor": "Exodus 15:26",
           "en": "right"
+        },
+        {
+          "strongs": "H6664",
+          "sense": "Righteousness, rightness — what is right and just; just measures and fair judgment.",
+          "anchor": "Leviticus 19:15",
+          "en": "righteousness"
         }
       ]
     },
@@ -6105,7 +6117,8 @@
         "conspired",
         "lying",
         "treacherously",
-        "deal falsely"
+        "deal falsely",
+        "deceive"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -6162,6 +6175,12 @@
           "sense": "To deal falsely, deny, lie — to be untrue in word.",
           "anchor": "Leviticus 6:2",
           "en": "deals falsely"
+        },
+        {
+          "strongs": "H8266",
+          "sense": "To deal falsely, to deceive — to be untrue, especially in word.",
+          "anchor": "Leviticus 19:11",
+          "en": "deceive"
         }
       ]
     },
@@ -6420,6 +6439,12 @@
           "sense": "Thanksgiving — a sacrifice or song of thanks, from יָדָה (yadah), to praise or confess.",
           "anchor": "Leviticus 7:12",
           "en": "thanksgiving"
+        },
+        {
+          "strongs": "H1974",
+          "sense": "Praise, rejoicing — a celebration of thanksgiving, especially for harvest.",
+          "anchor": "Leviticus 19:24",
+          "en": "praise"
         }
       ]
     },
@@ -7391,7 +7416,11 @@
         "magicians",
         "sorcerers",
         "enchantments",
-        "sorceress"
+        "sorceress",
+        "divination",
+        "sorcery",
+        "medium",
+        "wizard"
       ],
       "intro": "Egypt’s court had its experts in the occult, and Hebrew names them precisely. חַרְטֹם (chartom) is a magician-priest, a scribe skilled in sacred writings and omens — Pharaoh’s ‘magicians’ who could not interpret his dreams (Genesis 41:8) and who imitate Moses’ signs (Exodus 7:11). כָּשַׁף (kashaph) is to practise sorcery, to whisper spells — ‘sorcerers’ (Exodus 7:11), and Israel must ‘not allow a sorceress to live’ (Exodus 22:18). לַהַט (lahat) and לָט (lat) are ‘secret arts’, hidden enchantments (Exodus 7:11, 22; 8:7). The magicians copy God’s signs for a while — but they cannot reverse them, and soon they confess ‘This is God’s finger’ (8:19).",
       "members": [
@@ -7418,6 +7447,30 @@
           "sense": "Secrecy; secret arts, enchantments.",
           "anchor": "Exodus 7:22",
           "en": "enchantments"
+        },
+        {
+          "strongs": "H5172",
+          "sense": "To practise divination, to use enchantments — to seek omens.",
+          "anchor": "Leviticus 19:26",
+          "en": "enchantments"
+        },
+        {
+          "strongs": "H6049",
+          "sense": "To practise sorcery — soothsaying, reading signs in the clouds.",
+          "anchor": "Leviticus 19:26",
+          "en": "sorcery"
+        },
+        {
+          "strongs": "H178",
+          "sense": "A medium — one who claims to call up the spirits of the dead.",
+          "anchor": "Leviticus 19:31",
+          "en": "mediums"
+        },
+        {
+          "strongs": "H3049",
+          "sense": "A wizard, spiritist — a ‘knowing one’ who claims hidden knowledge from spirits.",
+          "anchor": "Leviticus 19:31",
+          "en": "wizards"
         }
       ]
     },
