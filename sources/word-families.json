@@ -3478,6 +3478,37 @@
       ]
     },
     {
+      "id": "multiply-hebrew",
+      "name": "Be Fruitful & Multiply",
+      "lang": "Hebrew",
+      "english": [
+        "fruitful",
+        "multiply",
+        "increased abundantly"
+      ],
+      "intro": "Three Hebrew verbs carry the blessing of increase. פָּרָה (parah) is to bear fruit, to be fruitful. רָבָה (ravah) is to become many, to multiply — and as an adverb (הַרְבֵּה) ‘very much, exceedingly’. שָׁרַץ (sharats) is to swarm, to teem like fish in the sea. God’s first blessing joins them: ‘Be fruitful, and multiply’ (Genesis 1:22, 28). In Egypt all three return in one verse: Israel was ‘fruitful, and increased abundantly, and multiplied’ (Exodus 1:7) — the creation blessing coming true in a slave nation.",
+      "members": [
+        {
+          "strongs": "H6509",
+          "sense": "To bear fruit, to be fruitful.",
+          "anchor": "Genesis 1:22",
+          "en": "fruitful"
+        },
+        {
+          "strongs": "H7235",
+          "sense": "To become many, to multiply, to increase; adverbially, very much.",
+          "anchor": "Genesis 1:22",
+          "en": "multiply"
+        },
+        {
+          "strongs": "H8317",
+          "sense": "To swarm, to teem, to abound in numbers.",
+          "anchor": "Exodus 1:7",
+          "en": "increased abundantly"
+        }
+      ]
+    },
+    {
       "id": "bless-hebrew",
       "name": "Bless & Curse",
       "lang": "Hebrew",
@@ -3789,7 +3820,8 @@
       "english": [
         "wise",
         "wisdom",
-        "discreet"
+        "discreet",
+        "deal wisely"
       ],
       "intro": "שָׂכַל (sakal) is to be prudent, to have insight, to act wisely — the fruit seemed ‘to be desired to make one wise’ (3:6). חָכָם (chakam) is wise, skilful; חׇכְמָה (chokmah) is wisdom, the skill of living well — and of craftsmanship, filled by God’s Spirit (Exodus 31:3). True wisdom begins with the fear of the LORD; the wisdom grasped in the garden was wisdom without Him.",
       "members": [
@@ -3816,6 +3848,12 @@
           "sense": "To discern, to understand — to separate mentally, to see clearly.",
           "anchor": "Genesis 41:33",
           "en": "discreet"
+        },
+        {
+          "strongs": "H2449",
+          "sense": "To be wise, to act wisely — or shrewdly.",
+          "anchor": "Exodus 1:10",
+          "en": "deal wisely"
         }
       ]
     },
