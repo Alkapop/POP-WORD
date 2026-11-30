@@ -3364,7 +3364,9 @@
       "english": [
         "earth",
         "ground",
-        "land"
+        "land",
+        "dry ground",
+        "dry land"
       ],
       "intro": "English ‘earth’ hides two Hebrew words. אֶרֶץ (erets) is the earth as a whole, or a land or country. אֲדָמָה (adamah) is the ground, the soil that is farmed — and it gives its name to אָדָם (adam), man, who was formed from it (Genesis 2:7).",
       "members": [
@@ -3385,6 +3387,18 @@
           "sense": "Dust, dry earth — loose soil, the stuff of the grave.",
           "anchor": "Genesis 26:15",
           "en": "earth"
+        },
+        {
+          "strongs": "H3004",
+          "sense": "Dry ground, dry land.",
+          "anchor": "Exodus 14:16",
+          "en": "dry ground"
+        },
+        {
+          "strongs": "H2724",
+          "sense": "Dry land, dry ground.",
+          "anchor": "Exodus 14:21",
+          "en": "dry land"
         }
       ]
     },
@@ -3652,6 +3666,44 @@
           "sense": "Holiness; a holy place or thing.",
           "anchor": "Exodus 3:5",
           "en": "holy"
+        }
+      ]
+    },
+    {
+      "id": "glory-hebrew",
+      "name": "Glory & Majesty",
+      "lang": "Hebrew",
+      "english": [
+        "glory",
+        "honor",
+        "glorious",
+        "beauty"
+      ],
+      "intro": "The Hebrew word for glory, כָּבוֹד (kavod), comes from כָּבַד (kaved), to be heavy. Glory is weight — the substance, worth and splendour of a person; God’s glory is the visible weight of His presence: ‘you shall see Yahweh’s glory’ (Exodus 16:7). The verb kaved can mean to be honoured, glorified — ‘I will get honor over Pharaoh’ (14:4) — or to be heavy and dull, the ‘heavy’ heart of Pharaoh (8:15): Exodus plays on both. אָדַר (adar) is to be majestic, wide and magnificent — ‘glorious in holiness’ (15:11). תִּפְאָרָה (tipharah) is beauty, splendour, adornment — the priest’s garments ‘for glory and for beauty’ (28:2).",
+      "members": [
+        {
+          "strongs": "H3519",
+          "sense": "Glory, honour, splendour — the weight of worth; God’s visible presence.",
+          "anchor": "Exodus 16:7",
+          "en": "glory"
+        },
+        {
+          "strongs": "H3513",
+          "sense": "To be heavy; to be honoured, glorified (or heavy, dull).",
+          "anchor": "Exodus 14:4",
+          "en": "get honor"
+        },
+        {
+          "strongs": "H142",
+          "sense": "To be majestic, glorious, magnificent.",
+          "anchor": "Exodus 15:11",
+          "en": "glorious"
+        },
+        {
+          "strongs": "H8597",
+          "sense": "Beauty, splendour, glory, adornment.",
+          "anchor": "Exodus 28:2",
+          "en": "beauty"
         }
       ]
     },
@@ -4062,6 +4114,12 @@
           "sense": "A night of watching, a vigil kept.",
           "anchor": "Exodus 12:42",
           "en": "observed"
+        },
+        {
+          "strongs": "H821",
+          "sense": "A watch of the night.",
+          "anchor": "Exodus 14:24",
+          "en": "watch"
         }
       ]
     },
@@ -4224,6 +4282,37 @@
       ]
     },
     {
+      "id": "silence-hebrew",
+      "name": "Be Still & Silent",
+      "lang": "Hebrew",
+      "english": [
+        "be still",
+        "Be silent",
+        "still"
+      ],
+      "intro": "Three Hebrew verbs call for silence before God. חָרַשׁ (charash) is to be silent, to keep quiet, to stop striving — ‘Yahweh will fight for you, and you shall be still’ (Exodus 14:14); in Zephaniah 3:17 God Himself ‘will calm you’ (be silent) in His love. הָסָה (hasah) is ‘Hush!’ — ‘Be silent at the presence of the Lord Yahweh’ (Zephaniah 1:7). דָּמַם (damam) is to be dumb, motionless, struck still — the nations ‘as still as a stone’ (Exodus 15:16). Charash is trusting quiet, hasah the hush of awe, damam the stillness of fear.",
+      "members": [
+        {
+          "strongs": "H2790",
+          "sense": "To be silent, to keep still; also to plough, engrave.",
+          "anchor": "Exodus 14:14",
+          "en": "be still"
+        },
+        {
+          "strongs": "H2013",
+          "sense": "To hush, to keep silent.",
+          "anchor": "Zephaniah 1:7",
+          "en": "Be silent"
+        },
+        {
+          "strongs": "H1826",
+          "sense": "To be still, silent, motionless; to be struck dumb.",
+          "anchor": "Exodus 15:16",
+          "en": "still"
+        }
+      ]
+    },
+    {
       "id": "believe-hebrew",
       "name": "Believe, Faithful & True",
       "lang": "Hebrew",
@@ -4352,6 +4441,12 @@
           "sense": "To set apart, to make a distinction.",
           "anchor": "Exodus 8:22",
           "en": "set apart"
+        },
+        {
+          "strongs": "H1234",
+          "sense": "To split, to cleave, to tear open.",
+          "anchor": "Exodus 14:16",
+          "en": "divide"
         }
       ]
     },
