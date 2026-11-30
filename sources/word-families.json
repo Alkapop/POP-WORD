@@ -4066,6 +4066,12 @@
           "sense": "To destroy, to wipe out completely.",
           "anchor": "Genesis 34:30",
           "en": "destroyed"
+        },
+        {
+          "strongs": "H6",
+          "sense": "To perish, to be lost; to destroy.",
+          "anchor": "Exodus 10:7",
+          "en": "destroyed"
         }
       ]
     },
@@ -5330,7 +5336,8 @@
       "english": [
         "remained",
         "left",
-        "remnant"
+        "remnant",
+        "escaped"
       ],
       "intro": "שָׁאַר (shaar) is to remain, to be left over: after the flood ‘only Noah was left’ (7:23). שְׁאֵרִית (sheerit) is the remnant — the part that survives disaster and carries the future: ‘God sent me before you to preserve for you a remnant in the earth’ (45:7). The prophets build on it: God always keeps a remnant through judgement.",
       "members": [
@@ -5345,6 +5352,12 @@
           "sense": "A remnant, a surviving portion.",
           "anchor": "Genesis 45:7",
           "en": "remnant"
+        },
+        {
+          "strongs": "H6413",
+          "sense": "An escaped remnant; deliverance.",
+          "anchor": "Exodus 10:5",
+          "en": "escaped"
         }
       ]
     },
@@ -5502,6 +5515,56 @@
           "sense": "To be extraordinary, wonderful, too hard; as a noun, wonders.",
           "anchor": "Exodus 3:20",
           "en": "wonders"
+        }
+      ]
+    },
+    {
+      "id": "darkness-hebrew",
+      "name": "Darkness & Light",
+      "lang": "Hebrew",
+      "english": [
+        "darkness",
+        "darkened",
+        "thick darkness",
+        "light"
+      ],
+      "intro": "Hebrew has a cluster of words for darkness, set against light. חֹשֶׁךְ (choshekh) is darkness — the darkness over the deep (Genesis 1:2) and the plague that ‘may be felt’ (Exodus 10:21); its verb חָשַׁךְ (chashakh) is to grow dark, to darken (10:15). חֲשֵׁכָה (chashekhah) is a great darkness, a horror of darkness (Genesis 15:12). אֲפֵלָה (aphelah) is deep gloom, ‘thick darkness’ (Exodus 10:22). עֲרָפֶל (araphel) is the dense cloud-darkness where God is (Exodus 20:21). Their opposite is אוֹר (or), light — God’s first creation (Genesis 1:3), and what Israel had ‘in their dwellings’ while Egypt sat in the dark (Exodus 10:23).",
+      "members": [
+        {
+          "strongs": "H2822",
+          "sense": "Darkness; figuratively misery, death, ignorance.",
+          "anchor": "Genesis 1:2",
+          "en": "darkness"
+        },
+        {
+          "strongs": "H2821",
+          "sense": "To be dark, to grow dark; to darken.",
+          "anchor": "Exodus 10:15",
+          "en": "darkened"
+        },
+        {
+          "strongs": "H2825",
+          "sense": "Darkness, a great darkness; dread.",
+          "anchor": "Genesis 15:12",
+          "en": "darkness"
+        },
+        {
+          "strongs": "H653",
+          "sense": "Deep gloom, thick darkness.",
+          "anchor": "Exodus 10:22",
+          "en": "thick"
+        },
+        {
+          "strongs": "H6205",
+          "sense": "Thick cloud-darkness, gloom.",
+          "anchor": "Exodus 20:21",
+          "en": "thick darkness"
+        },
+        {
+          "strongs": "H216",
+          "sense": "Light, daylight, a source of light.",
+          "anchor": "Genesis 1:3",
+          "en": "light"
         }
       ]
     },
