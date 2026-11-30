@@ -4075,9 +4075,10 @@
       "lang": "Hebrew",
       "english": [
         "righteous",
-        "righteousness"
+        "righteousness",
+        "wicked"
       ],
-      "intro": "צַדִּיק (tsaddiq) is righteous, just — someone who is in the right before God and lives rightly with others. צְדָקָה (tsedaqah) is righteousness, right standing and right living. Noah is the first person called tsaddiq (6:9); Abraham’s faith is ‘credited to him for righteousness’ (tsedaqah, 15:6) — the verse Paul builds on in Romans 4.",
+      "intro": "צַדִּיק (tsaddiq) is righteous, just — someone who is in the right before God and lives rightly with others. צְדָקָה (tsedaqah) is righteousness, right standing and right living. Noah is the first person called tsaddiq (6:9); Abraham’s faith is ‘credited to him for righteousness’ (tsedaqah, 15:6) — the verse Paul builds on in Romans 4. Its opposite is רָשָׁע (rasha), the wicked, the one in the wrong before God or in a dispute: ‘Yahweh is righteous, and I and my people are wicked’ (Exodus 9:27).",
       "members": [
         {
           "strongs": "H6662",
@@ -4096,6 +4097,12 @@
           "sense": "To be righteous, to be in the right; to justify.",
           "anchor": "Genesis 38:26",
           "en": "more righteous"
+        },
+        {
+          "strongs": "H7563",
+          "sense": "Wicked, guilty, in the wrong; a wicked person.",
+          "anchor": "Exodus 9:27",
+          "en": "wicked"
         }
       ]
     },
@@ -5495,6 +5502,43 @@
           "sense": "To be extraordinary, wonderful, too hard; as a noun, wonders.",
           "anchor": "Exodus 3:20",
           "en": "wonders"
+        }
+      ]
+    },
+    {
+      "id": "plague-hebrew",
+      "name": "Plague & Pestilence",
+      "lang": "Hebrew",
+      "english": [
+        "plague",
+        "plagues",
+        "pestilence"
+      ],
+      "intro": "Four Hebrew words describe God’s blows of judgment. נָגַף (nagaph) is to strike, to smite with a blow — ‘I will plague all your borders with frogs’ (Exodus 8:2). Its noun מַגֵּפָה (maggephah) is a plague, a striking — ‘I will send all my plagues against your heart’ (9:14). נֶגַע (nega) is a stroke, a touch of affliction — ‘Yet one plague more’ (11:1), and later a skin disease. דֶּבֶר (dever) is pestilence, deadly disease — on Egypt’s livestock (9:3). Nagaph is the blow, nega its mark, dever the disease that spreads.",
+      "members": [
+        {
+          "strongs": "H5062",
+          "sense": "To strike, smite, plague.",
+          "anchor": "Exodus 8:2",
+          "en": "plague"
+        },
+        {
+          "strongs": "H4046",
+          "sense": "A plague, a blow, a slaughter.",
+          "anchor": "Exodus 9:14",
+          "en": "plagues"
+        },
+        {
+          "strongs": "H5061",
+          "sense": "A stroke, plague, affliction; a mark of disease.",
+          "anchor": "Exodus 11:1",
+          "en": "plague"
+        },
+        {
+          "strongs": "H1698",
+          "sense": "Pestilence, a deadly disease.",
+          "anchor": "Exodus 9:3",
+          "en": "pestilence"
         }
       ]
     },
