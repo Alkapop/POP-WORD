@@ -4981,7 +4981,8 @@
         "judge",
         "Judge",
         "justice",
-        "judgments"
+        "judgments",
+        "judges"
       ],
       "intro": "דִּין (din) is to judge, to plead a cause, to vindicate — God will ‘judge’ the nation that enslaves Abram’s offspring (15:14). שָׁפַט (shaphat) is to judge, to rule, to put right — Abraham calls God ‘the Judge of all the earth’ (18:25). מִשְׁפָּט (mishpat) is justice, a just decision, what is right — Abraham’s household is to keep the way of the LORD ‘to do righteousness and justice’ (18:19).",
       "members": [
@@ -5008,6 +5009,12 @@
           "sense": "A judgment, a sentence carried out.",
           "anchor": "Exodus 6:6",
           "en": "judgments"
+        },
+        {
+          "strongs": "H6414",
+          "sense": "A judge, a magistrate.",
+          "anchor": "Exodus 21:22",
+          "en": "judges"
         }
       ]
     },
@@ -5366,7 +5373,8 @@
         "deceiver",
         "deceit",
         "conspired",
-        "lying"
+        "lying",
+        "treacherously"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -5411,6 +5419,12 @@
           "sense": "A lie, falsehood, deception.",
           "anchor": "Exodus 5:9",
           "en": "lying"
+        },
+        {
+          "strongs": "H898",
+          "sense": "To deal treacherously, to betray a trust.",
+          "anchor": "Malachi 2:10",
+          "en": "deal treacherously"
         }
       ]
     },
@@ -6060,7 +6074,8 @@
       "english": [
         "redeemed",
         "redeem",
-        "division"
+        "division",
+        "redemption"
       ],
       "intro": "גָּאַל (gaal) is to redeem as the next of kin — the family redeemer (goel) who buys back a relative’s land, frees him from slavery, or avenges his blood: Jacob calls God ‘the angel who has redeemed me from all evil’ (48:16). פָּדָה (padah) is to ransom, to release by paying a price: ‘you shall redeem all the firstborn of man among your sons’ (Exodus 13:13). gaal stresses the relationship; padah the price paid.",
       "members": [
@@ -6081,6 +6096,51 @@
           "sense": "A ransom, redemption — a distinction made by deliverance.",
           "anchor": "Exodus 8:23",
           "en": "division"
+        },
+        {
+          "strongs": "H6306",
+          "sense": "The redemption price, a ransom for a life.",
+          "anchor": "Exodus 21:30",
+          "en": "redemption"
+        }
+      ]
+    },
+    {
+      "id": "atone-hebrew",
+      "name": "Atone, Cover & Ransom",
+      "lang": "Hebrew",
+      "english": [
+        "atonement",
+        "ransom",
+        "mercy seat",
+        "appease",
+        "pitch"
+      ],
+      "intro": "כָּפַר (kaphar) is to cover. Noah covered the ark with pitch (Genesis 6:14), and Jacob hoped to ‘cover the face’ of Esau, to appease him with gifts (32:20). In the law it becomes the great word for atonement: covering sin so that God's judgment passes over — ‘Aaron shall make atonement on its horns once in the year’ (Exodus 30:10). כֹּפֶר (kopher) is the covering price, a ransom paid for a life (21:30), and also the pitch on the ark. כִּפֻּרִים (kippurim) is atonement itself, as in Yom Kippur, the Day of Atonement. כַּפֹּרֶת (kapporet) is the mercy seat (25:17), the lid of the ark where the blood was sprinkled. Romans 3:25 calls Christ the place of atonement.",
+      "members": [
+        {
+          "strongs": "H3722",
+          "sense": "To cover; to make atonement, to appease.",
+          "anchor": "Exodus 30:10",
+          "en": "make atonement"
+        },
+        {
+          "strongs": "H3724",
+          "sense": "A covering: pitch; a ransom, the price of a life.",
+          "anchor": "Exodus 21:30",
+          "en": "ransom"
+        },
+        {
+          "strongs": "H3725",
+          "sense": "Atonement, expiation.",
+          "anchor": "Exodus 30:10",
+          "en": "atonement"
+        },
+        {
+          "strongs": "H3727",
+          "sense": "The mercy seat, the atonement lid of the ark.",
+          "anchor": "Exodus 25:17",
+          "en": "mercy seat"
         }
       ]
     },
