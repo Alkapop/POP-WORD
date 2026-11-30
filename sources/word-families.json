@@ -5695,7 +5695,8 @@
         "distress",
         "oppress",
         "oppression",
-        "taskmasters"
+        "taskmasters",
+        "harshness"
       ],
       "intro": "עָנָה (anah) is to press down, to afflict, to humble — Egypt will ‘afflict’ Israel (15:13); Sarai ‘dealt harshly’ with Hagar (16:6); and in its reflexive form it means to humble oneself, to ‘submit’ (16:9). עֳנִי (oni) is affliction, misery — the LORD ‘heard your affliction’ (16:11) and ‘saw the affliction of my people’ in Egypt (Exodus 3:7). עָנִי (ani) is the poor, the afflicted one, whom God’s law protects (Exodus 22:25). The God of the Bible hears the afflicted.",
       "members": [
@@ -5770,6 +5771,18 @@
           "sense": "Oppression, extortion — what is gained by pressing others.",
           "anchor": "Leviticus 6:4",
           "en": "oppression"
+        },
+        {
+          "strongs": "H6531",
+          "sense": "Harshness, ruthlessness — crushing severity, as Egypt treated Israel.",
+          "anchor": "Leviticus 25:43",
+          "en": "harshness"
+        },
+        {
+          "strongs": "H4134",
+          "sense": "To become poor — to sink low, to be made weak.",
+          "anchor": "Leviticus 25:25",
+          "en": "becomes poor"
         }
       ]
     },
@@ -7145,6 +7158,49 @@
           "sense": "The redemption price, a ransom for a life.",
           "anchor": "Exodus 21:30",
           "en": "redemption"
+        },
+        {
+          "strongs": "H1353",
+          "sense": "Redemption — the right and act of buying back what was lost by a near kinsman.",
+          "anchor": "Leviticus 25:24",
+          "en": "redemption"
+        }
+      ]
+    },
+    {
+      "id": "free-hebrew",
+      "name": "Free, Liberty & Release",
+      "lang": "Hebrew",
+      "english": [
+        "free",
+        "freedom",
+        "liberty"
+      ],
+      "intro": "Hebrew has several words for freedom. חָפְשִׁי (chophshi) is ‘free’ — a slave released (Exodus 21:2); חֻפְשָׁה (chuphshah) is the freedom itself and חָפַשׁ (chaphash) the verb, to be set free. דְּרוֹר (deror) is ‘liberty’ proclaimed at the Jubilee (Leviticus 25:10) — literally a free flowing, like myrrh that flows on its own (Exodus 30:23). Isaiah announces it for the Servant's mission, and Jesus reads it in Nazareth: ‘to proclaim release to the captives’ (Luke 4:18).",
+      "members": [
+        {
+          "strongs": "H1865",
+          "sense": "Liberty, release — a free flowing; the Jubilee proclamation of freedom.",
+          "anchor": "Leviticus 25:10",
+          "en": "liberty"
+        },
+        {
+          "strongs": "H2670",
+          "sense": "Free — released from slavery or obligation.",
+          "anchor": "Exodus 21:2",
+          "en": "free"
+        },
+        {
+          "strongs": "H2668",
+          "sense": "Freedom — liberty from slavery.",
+          "anchor": "Leviticus 19:20",
+          "en": "freedom"
+        },
+        {
+          "strongs": "H2666",
+          "sense": "To be set free — to be released, given freedom.",
+          "anchor": "Leviticus 19:20",
+          "en": "free"
         }
       ]
     },
