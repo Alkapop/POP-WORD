@@ -1,0 +1,1314 @@
+{
+  "type": "chapterStudy",
+  "book": "Leviticus",
+  "chapter": 1,
+  "chapterTitle": "The Burnt Offering",
+  "themeTitle": "“A Pleasant Aroma to Yahweh”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Yahweh called to Moses, and spoke to him from the Tent of Meeting, saying,",
+      "understanding": "וַיִּקְרָא אֶל־מֹשֶׁה, “Yahweh called to Moses, and spoke to him from the Tent of Meeting, saying,” — קָרָא, called — וַיִּקְרָא (vayyiqra), ‘and He called’, the Hebrew name of the book; מֹשֶׁה, Moses; יְהֹוָה, from the god-names family: Yahweh; דָבַר, spoke; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting — the tent Moses could not enter (Exodus 40:35): now God speaks from inside it; אָמַר, saying. Leviticus begins with God calling sinners near.",
+      "words": [
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "called"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "Tent"
+        },
+        {
+          "strongs": "H4150",
+          "hebrew": "מוֹעֵד",
+          "translit": "môwʻêd",
+          "english": "Meeting"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "“Speak to the children of Israel, and tell them, ‘When anyone of you offers an offering to Yahweh, you shall offer your offering of the livestock, from the herd and from the flock.",
+      "understanding": "אָדָם כִּי־יַקְרִיב מִכֶּם קָרְבָּן לַיהוָה, ““Speak to the children of Israel, and tell them, ‘When anyone of you offers an offering to Yahweh, you shall offer your offering of the livestock, from the herd and from the flock.” — דָבַר, Speak; בֵּן, children; יִשְׂרָאֵל, Israel; אָמַר, tell; אָדָם (adam), from the Hebrew man family: anyone — any human being, as distinct from אִישׁ (ish), a man: the offerings are open to all; two words from the Hebrew near family: קָרַב (qarav), from the Hebrew near family: offers, offer — ‘bring near’; קׇרְבָּן (qorban), from the Hebrew near family: offering — ‘a thing brought near’, as distinct from עֹלָה (olah), the burnt offering — twice; יְהֹוָה, from the god-names family: Yahweh; בְּהֵמָה, livestock; בָּקָר, herd; צֹאן, flock. The book's key idea in one verse: draw near by bringing something near.",
+      "words": [
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "Speak"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "tell"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "anyone"
+        },
+        {
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "offers"
+        },
+        {
+          "strongs": "H7133",
+          "hebrew": "קׇרְבָּן",
+          "translit": "qorbân",
+          "english": "offering"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "livestock"
+        },
+        {
+          "strongs": "H1241",
+          "hebrew": "בָּקָר",
+          "translit": "bâqâr",
+          "english": "herd"
+        },
+        {
+          "strongs": "H6629",
+          "hebrew": "צֹאן",
+          "translit": "tsôʼn",
+          "english": "flock"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "“‘If his offering is a burnt offering from the herd, he shall offer a male without defect. He shall offer it at the door of the Tent of Meeting, that he may be accepted before Yahweh.",
+      "understanding": "זָכָר תָּמִים יַקְרִיבֶנּוּ … לִרְצֹנוֹ לִפְנֵי יְהוָה, ““‘If his offering is a burnt offering from the herd, he shall offer a male without defect. He shall offer it at the door of the Tent of Meeting, that he may be accepted before Yahweh.” — קׇרְבָּן (qorban), from the Hebrew near family: offering — ‘a thing brought near’, as distinct from עֹלָה (olah), the burnt offering; עֹלָה (olah), from the Hebrew offering family: burnt offering — ‘that which goes up’, wholly burned for God, as distinct from קׇרְבָּן (qorban), any offering brought near; בָּקָר, herd; קָרַב (qarav), from the Hebrew near family: offer — twice; זָכָר, male; תָּמִים (tamim), from the Hebrew whole family: without defect — whole, unblemished, as distinct from שָׁלֵם (shalem), at peace — the best, not the leftovers; פֶּתַח, door; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting; רָצוֹן (ratson), from the Hebrew accept family: accepted — ‘for his acceptance’, favour, as distinct from רָצָה (ratsah), to accept (v. 4); פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh.",
+      "words": [
+        {
+          "strongs": "H7133",
+          "hebrew": "קׇרְבָּן",
+          "translit": "qorbân",
+          "english": "offering"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H1241",
+          "hebrew": "בָּקָר",
+          "translit": "bâqâr",
+          "english": "herd"
+        },
+        {
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "offer"
+        },
+        {
+          "strongs": "H2145",
+          "hebrew": "זָכָר",
+          "translit": "zâkâr",
+          "english": "male"
+        },
+        {
+          "strongs": "H8549",
+          "hebrew": "תָּמִים",
+          "translit": "tâmîym",
+          "english": "without defect"
+        },
+        {
+          "strongs": "H6607",
+          "hebrew": "פֶּתַח",
+          "translit": "pethach",
+          "english": "door"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "Tent"
+        },
+        {
+          "strongs": "H4150",
+          "hebrew": "מוֹעֵד",
+          "translit": "môwʻêd",
+          "english": "Meeting"
+        },
+        {
+          "strongs": "H7522",
+          "hebrew": "רָצוֹן",
+          "translit": "râtsôwn",
+          "english": "accepted"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "He shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement for him.",
+      "understanding": "וְנִרְצָה לוֹ לְכַפֵּר עָלָיו, “He shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement for him.” — סָמַךְ, lay — lean his weight on: the worshipper identifies with the animal; יָד, hand; רֹאשׁ, head; עֹלָה (olah), from the Hebrew offering family: burnt offering — ‘that which goes up’, wholly burned for God, as distinct from קׇרְבָּן (qorban), any offering brought near; רָצָה (ratsah), from the Hebrew accept family: accepted — God is pleased to receive it, as distinct from רָצוֹן (ratson), favour (v. 3); כָּפַר (kaphar), from the Hebrew atone family: make atonement — cover, as distinct from כֹּפֶר (kopher), a ransom: even the burnt offering atones, because every approach to God needs covering.",
+      "words": [
+        {
+          "strongs": "H5564",
+          "hebrew": "סָמַךְ",
+          "translit": "çâmak",
+          "english": "lay"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H7521",
+          "hebrew": "רָצָה",
+          "translit": "râtsâh",
+          "english": "accepted"
+        },
+        {
+          "strongs": "H3722",
+          "hebrew": "כָּפַר",
+          "translit": "kâphar",
+          "english": "make atonement"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "He shall kill the bull before Yahweh. Aaron’s sons, the priests, shall present the blood and sprinkle the blood around on the altar that is at the door of the Tent of Meeting.",
+      "understanding": "וְשָׁחַט אֶת־בֶּן הַבָּקָר, “He shall kill the bull before Yahweh. Aaron’s sons, the priests, shall present the blood and sprinkle the blood around on the altar that is at the door of the Tent of Meeting.” — שָׁחַט (shachat), from the Hebrew kill family: kill — slaughter in sacrifice; the worshipper himself kills it, as distinct from רָצַח (ratsach), murder; בָּקָר, bull — ‘son of the herd’; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; בֵּן, sons; אַהֲרוֹן, Aaron’s; כֹּהֵן (kohen), from the Hebrew priest family: priests — as distinct from כָּהַן (kahan), to serve as priest; קָרַב (qarav), from the Hebrew near family: present; דָּם, blood — twice; זָרַק, sprinkle — dash; סָבִיב, around; מִזְבֵּחַ (mizbeach), from the Hebrew offering family: altar; פֶּתַח, door; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting.",
+      "words": [
+        {
+          "strongs": "H7819",
+          "hebrew": "שָׁחַט",
+          "translit": "shâchaṭ",
+          "english": "kill"
+        },
+        {
+          "strongs": "H1241",
+          "hebrew": "בָּקָר",
+          "translit": "bâqâr",
+          "english": "bull"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron’s"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priests"
+        },
+        {
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "present"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "blood"
+        },
+        {
+          "strongs": "H2236",
+          "hebrew": "זָרַק",
+          "translit": "zâraq",
+          "english": "sprinkle"
+        },
+        {
+          "strongs": "H5439",
+          "hebrew": "סָבִיב",
+          "translit": "çâbîyb",
+          "english": "around"
+        },
+        {
+          "strongs": "H4196",
+          "hebrew": "מִזְבֵּחַ",
+          "translit": "mizbêach",
+          "english": "altar"
+        },
+        {
+          "strongs": "H6607",
+          "hebrew": "פֶּתַח",
+          "translit": "pethach",
+          "english": "door"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "Tent"
+        },
+        {
+          "strongs": "H4150",
+          "hebrew": "מוֹעֵד",
+          "translit": "môwʻêd",
+          "english": "Meeting"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "He shall flay the burnt offering, and cut it into pieces.",
+      "understanding": "וְהִפְשִׁיט אֶת־הָעֹלָה, “He shall flay the burnt offering, and cut it into pieces.” — פָּשַׁט, flay — strip the skin, which went to the priest (7:8); עֹלָה (olah), from the Hebrew offering family: burnt offering — ‘that which goes up’, wholly burned for God, as distinct from קׇרְבָּן (qorban), any offering brought near; נָתַח, cut; נֵתַח, pieces.",
+      "words": [
+        {
+          "strongs": "H6584",
+          "hebrew": "פָּשַׁט",
+          "translit": "pâshaṭ",
+          "english": "flay"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H5408",
+          "hebrew": "נָתַח",
+          "translit": "nâthach",
+          "english": "cut"
+        },
+        {
+          "strongs": "H5409",
+          "hebrew": "נֵתַח",
+          "translit": "nêthach",
+          "english": "pieces"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "The sons of Aaron the priest shall put fire on the altar, and lay wood in order on the fire;",
+      "understanding": "וְנָתְנוּ … אֵשׁ עַל־הַמִּזְבֵּחַ, “The sons of Aaron the priest shall put fire on the altar, and lay wood in order on the fire;” — בֵּן, sons; אַהֲרוֹן, Aaron; כֹּהֵן (kohen), from the Hebrew priest family: priest; נָתַן, put; אֵשׁ, fire — twice: later the fire comes from God Himself (9:24) and must never go out (6:13); מִזְבֵּחַ (mizbeach), from the Hebrew offering family: altar; עָרַךְ, lay … in order; עֵץ, wood.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "put"
+        },
+        {
+          "strongs": "H784",
+          "hebrew": "אֵשׁ",
+          "translit": "ʼêsh",
+          "english": "fire"
+        },
+        {
+          "strongs": "H4196",
+          "hebrew": "מִזְבֵּחַ",
+          "translit": "mizbêach",
+          "english": "altar"
+        },
+        {
+          "strongs": "H6186",
+          "hebrew": "עָרַךְ",
+          "translit": "ʻârak",
+          "english": "lay"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "wood"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "and Aaron’s sons, the priests, shall lay the pieces, the head, and the fat in order on the wood that is on the fire which is on the altar;",
+      "understanding": "וְעָרְכוּ … אֵת הַנְּתָחִים, “and Aaron’s sons, the priests, shall lay the pieces, the head, and the fat in order on the wood that is on the fire which is on the altar;” — אַהֲרוֹן, Aaron’s; בֵּן, sons; כֹּהֵן (kohen), from the Hebrew priest family: priests; עָרַךְ, lay … in order — twice; נֵתַח, pieces; רֹאשׁ, head; פֶּדֶר, fat — the suet; עֵץ, wood; אֵשׁ, fire; מִזְבֵּחַ (mizbeach), from the Hebrew offering family: altar. Order and care in worship.",
+      "words": [
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron’s"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priests"
+        },
+        {
+          "strongs": "H6186",
+          "hebrew": "עָרַךְ",
+          "translit": "ʻârak",
+          "english": "lay"
+        },
+        {
+          "strongs": "H5409",
+          "hebrew": "נֵתַח",
+          "translit": "nêthach",
+          "english": "pieces"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H6309",
+          "hebrew": "פֶּדֶר",
+          "translit": "peder",
+          "english": "fat"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "wood"
+        },
+        {
+          "strongs": "H784",
+          "hebrew": "אֵשׁ",
+          "translit": "ʼêsh",
+          "english": "fire"
+        },
+        {
+          "strongs": "H4196",
+          "hebrew": "מִזְבֵּחַ",
+          "translit": "mizbêach",
+          "english": "altar"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "but its innards and its legs he shall wash with water. The priest shall burn all of it on the altar, for a burnt offering, an offering made by fire, of a pleasant aroma to Yahweh.",
+      "understanding": "עֹלָה אִשֵּׁה רֵיחַ־נִיחוֹחַ לַיהוָה, “but its innards and its legs he shall wash with water. The priest shall burn all of it on the altar, for a burnt offering, an offering made by fire, of a pleasant aroma to Yahweh.” — קֶרֶב, innards; כָּרָע, legs; רָחַץ (rachats), from the Hebrew clean family: wash — as distinct from כָּבַס (kavas), to launder; מַיִם, water; כֹּהֵן (kohen), from the Hebrew priest family: priest; כֹּל, all — the whole animal: total surrender; מִזְבֵּחַ (mizbeach), from the Hebrew offering family: altar; עֹלָה (olah), from the Hebrew offering family: burnt offering — ‘that which goes up’, wholly burned for God, as distinct from קׇרְבָּן (qorban), any offering brought near; קָטַר (qatar), from the Hebrew burn family: burn — make it rise as smoke, as distinct from שָׂרַף (saraph), to burn up; אִשֶּׁה (isheh), from the Hebrew offering family: offering made by fire; רֵיחַ, aroma; נִיחוֹחַ (nichoach), from the Hebrew rest family: pleasant — ‘restful’, soothing, as distinct from מְנוּחָה (menuchah), rest; יְהֹוָה, from the god-names family: Yahweh. The phrase of Noah's offering (Genesis 8:21).",
+      "words": [
+        {
+          "strongs": "H7130",
+          "hebrew": "קֶרֶב",
+          "translit": "qereb",
+          "english": "innards"
+        },
+        {
+          "strongs": "H3767",
+          "hebrew": "כָּרָע",
+          "translit": "kârâʻ",
+          "english": "legs"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "wash"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H6999",
+          "hebrew": "קָטַר",
+          "translit": "qâṭar",
+          "english": "burn"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        },
+        {
+          "strongs": "H4196",
+          "hebrew": "מִזְבֵּחַ",
+          "translit": "mizbêach",
+          "english": "altar"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H801",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "offering made by fire"
+        },
+        {
+          "strongs": "H7381",
+          "hebrew": "רֵיחַ",
+          "translit": "rêyach",
+          "english": "aroma"
+        },
+        {
+          "strongs": "H5207",
+          "hebrew": "נִיחוֹחַ",
+          "translit": "nîychôwach",
+          "english": "pleasant"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "“‘If his offering is from the flock, from the sheep, or from the goats, for a burnt offering, he shall offer a male without defect.",
+      "understanding": "וְאִם־מִן־הַצֹּאן … מִן־הַכְּשָׂבִים אוֹ מִן־הָעִזִּים, ““‘If his offering is from the flock, from the sheep, or from the goats, for a burnt offering, he shall offer a male without defect.” — קׇרְבָּן (qorban), from the Hebrew near family: offering; צֹאן, flock; כֶּשֶׂב (kesev), from the Hebrew lamb family: sheep — a young sheep, as distinct from שֶׂה (seh), any animal of the flock; עֵז, goats; עֹלָה (olah), from the Hebrew offering family: burnt offering; קָרַב (qarav), from the Hebrew near family: offer; זָכָר, male; תָּמִים (tamim), from the Hebrew whole family: without defect — whole, unblemished, as distinct from שָׁלֵם (shalem), at peace. A cheaper option for those who cannot afford a bull.",
+      "words": [
+        {
+          "strongs": "H7133",
+          "hebrew": "קׇרְבָּן",
+          "translit": "qorbân",
+          "english": "offering"
+        },
+        {
+          "strongs": "H6629",
+          "hebrew": "צֹאן",
+          "translit": "tsôʼn",
+          "english": "flock"
+        },
+        {
+          "strongs": "H3775",
+          "hebrew": "כֶּשֶׂב",
+          "translit": "keseb",
+          "english": "sheep"
+        },
+        {
+          "strongs": "H5795",
+          "hebrew": "עֵז",
+          "translit": "ʻêz",
+          "english": "goats"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "offer"
+        },
+        {
+          "strongs": "H2145",
+          "hebrew": "זָכָר",
+          "translit": "zâkâr",
+          "english": "male"
+        },
+        {
+          "strongs": "H8549",
+          "hebrew": "תָּמִים",
+          "translit": "tâmîym",
+          "english": "without defect"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "He shall kill it on the north side of the altar before Yahweh. Aaron’s sons, the priests, shall sprinkle its blood around on the altar.",
+      "understanding": "עַל יֶרֶךְ הַמִּזְבֵּחַ צָפֹנָה, “He shall kill it on the north side of the altar before Yahweh. Aaron’s sons, the priests, shall sprinkle its blood around on the altar.” — שָׁחַט (shachat), from the Hebrew kill family: kill; יָרֵךְ, side; מִזְבֵּחַ (mizbeach), from the Hebrew offering family: altar — twice; צָפוֹן, north; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; בֵּן, sons; אַהֲרוֹן, Aaron’s; כֹּהֵן (kohen), from the Hebrew priest family: priests — as distinct from כָּהַן (kahan), to serve as priest; זָרַק, sprinkle; דָּם, blood; סָבִיב, around.",
+      "words": [
+        {
+          "strongs": "H7819",
+          "hebrew": "שָׁחַט",
+          "translit": "shâchaṭ",
+          "english": "kill"
+        },
+        {
+          "strongs": "H3409",
+          "hebrew": "יָרֵךְ",
+          "translit": "yârêk",
+          "english": "side"
+        },
+        {
+          "strongs": "H4196",
+          "hebrew": "מִזְבֵּחַ",
+          "translit": "mizbêach",
+          "english": "altar"
+        },
+        {
+          "strongs": "H6828",
+          "hebrew": "צָפוֹן",
+          "translit": "tsâphôwn",
+          "english": "north"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron’s"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priests"
+        },
+        {
+          "strongs": "H2236",
+          "hebrew": "זָרַק",
+          "translit": "zâraq",
+          "english": "sprinkle"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "blood"
+        },
+        {
+          "strongs": "H5439",
+          "hebrew": "סָבִיב",
+          "translit": "çâbîyb",
+          "english": "around"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "He shall cut it into its pieces, with its head and its fat. The priest shall lay them in order on the wood that is on the fire which is on the altar,",
+      "understanding": "וְנִתַּח אֹתוֹ לִנְתָחָיו, “He shall cut it into its pieces, with its head and its fat. The priest shall lay them in order on the wood that is on the fire which is on the altar,” — נָתַח, cut; נֵתַח, pieces; רֹאשׁ, head; פֶּדֶר, fat; כֹּהֵן (kohen), from the Hebrew priest family: priest; עָרַךְ, lay … in order; עֵץ, wood; אֵשׁ, fire; מִזְבֵּחַ (mizbeach), from the Hebrew offering family: altar.",
+      "words": [
+        {
+          "strongs": "H5408",
+          "hebrew": "נָתַח",
+          "translit": "nâthach",
+          "english": "cut"
+        },
+        {
+          "strongs": "H5409",
+          "hebrew": "נֵתַח",
+          "translit": "nêthach",
+          "english": "pieces"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H6309",
+          "hebrew": "פֶּדֶר",
+          "translit": "peder",
+          "english": "fat"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H6186",
+          "hebrew": "עָרַךְ",
+          "translit": "ʻârak",
+          "english": "lay"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "wood"
+        },
+        {
+          "strongs": "H784",
+          "hebrew": "אֵשׁ",
+          "translit": "ʼêsh",
+          "english": "fire"
+        },
+        {
+          "strongs": "H4196",
+          "hebrew": "מִזְבֵּחַ",
+          "translit": "mizbêach",
+          "english": "altar"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "but the innards and the legs he shall wash with water. The priest shall offer the whole, and burn it on the altar. It is a burnt offering, an offering made by fire, of a pleasant aroma to Yahweh.",
+      "understanding": "וְהִקְרִיב הַכֹּהֵן אֶת־הַכֹּל, “but the innards and the legs he shall wash with water. The priest shall offer the whole, and burn it on the altar. It is a burnt offering, an offering made by fire, of a pleasant aroma to Yahweh.” — קֶרֶב, innards; כָּרָע, legs; רָחַץ (rachats), from the Hebrew clean family: wash; מַיִם, water; כֹּהֵן (kohen), from the Hebrew priest family: priest; קָרַב (qarav), from the Hebrew near family: offer; כֹּל, whole; מִזְבֵּחַ (mizbeach), from the Hebrew offering family: altar; עֹלָה (olah), from the Hebrew offering family: burnt offering — ‘that which goes up’, wholly burned for God, as distinct from קׇרְבָּן (qorban), any offering brought near; קָטַר (qatar), from the Hebrew burn family: burn — make it rise as smoke, as distinct from שָׂרַף (saraph), to burn up; אִשֶּׁה (isheh), from the Hebrew offering family: offering made by fire; רֵיחַ, aroma; נִיחוֹחַ (nichoach), from the Hebrew rest family: pleasant — ‘restful’, soothing, as distinct from מְנוּחָה (menuchah), rest; יְהֹוָה, from the god-names family: Yahweh.",
+      "words": [
+        {
+          "strongs": "H7130",
+          "hebrew": "קֶרֶב",
+          "translit": "qereb",
+          "english": "innards"
+        },
+        {
+          "strongs": "H3767",
+          "hebrew": "כָּרָע",
+          "translit": "kârâʻ",
+          "english": "legs"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "wash"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "offer"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "whole"
+        },
+        {
+          "strongs": "H4196",
+          "hebrew": "מִזְבֵּחַ",
+          "translit": "mizbêach",
+          "english": "altar"
+        },
+        {
+          "strongs": "H6999",
+          "hebrew": "קָטַר",
+          "translit": "qâṭar",
+          "english": "burn"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H801",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "offering made by fire"
+        },
+        {
+          "strongs": "H7381",
+          "hebrew": "רֵיחַ",
+          "translit": "rêyach",
+          "english": "aroma"
+        },
+        {
+          "strongs": "H5207",
+          "hebrew": "נִיחוֹחַ",
+          "translit": "nîychôwach",
+          "english": "pleasant"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "“‘If his offering to Yahweh is a burnt offering of birds, then he shall offer his offering of turtledoves or of young pigeons.",
+      "understanding": "מִן־הַתֹּרִים אוֹ מִן־בְּנֵי הַיּוֹנָה, ““‘If his offering to Yahweh is a burnt offering of birds, then he shall offer his offering of turtledoves or of young pigeons.” — קׇרְבָּן (qorban), from the Hebrew near family: offering — twice; יְהֹוָה, from the god-names family: Yahweh; עֹלָה (olah), from the Hebrew offering family: burnt offering; עוֹף, birds; קָרַב (qarav), from the Hebrew near family: offer; תּוֹר, turtledoves; בֵּן, young — ‘sons of’; יוֹנָה, pigeons — doves. The offering of the poor: Mary and Joseph brought this one for Jesus (Luke 2:24).",
+      "words": [
+        {
+          "strongs": "H7133",
+          "hebrew": "קׇרְבָּן",
+          "translit": "qorbân",
+          "english": "offering"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H5775",
+          "hebrew": "עוֹף",
+          "translit": "ʻôwph",
+          "english": "birds"
+        },
+        {
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "offer"
+        },
+        {
+          "strongs": "H8449",
+          "hebrew": "תּוֹר",
+          "translit": "tôwr",
+          "english": "turtledoves"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "young"
+        },
+        {
+          "strongs": "H3123",
+          "hebrew": "יוֹנָה",
+          "translit": "yôwnâh",
+          "english": "pigeons"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "The priest shall bring it to the altar, and wring off its head, and burn it on the altar; and its blood shall be drained out on the side of the altar;",
+      "understanding": "וּמָלַק אֶת־רֹאשׁוֹ, “The priest shall bring it to the altar, and wring off its head, and burn it on the altar; and its blood shall be drained out on the side of the altar;” — כֹּהֵן (kohen), from the Hebrew priest family: priest; קָרַב (qarav), from the Hebrew near family: bring; מִזְבֵּחַ (mizbeach), from the Hebrew offering family: altar — three times; מָלַק, wring off; רֹאשׁ, head; קָטַר (qatar), from the Hebrew burn family: burn; דָּם, blood; מָצָה, drained out; קִיר, side — the altar wall. For a bird, the priest does what the worshipper does for a larger animal.",
+      "words": [
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "bring"
+        },
+        {
+          "strongs": "H4196",
+          "hebrew": "מִזְבֵּחַ",
+          "translit": "mizbêach",
+          "english": "altar"
+        },
+        {
+          "strongs": "H4454",
+          "hebrew": "מָלַק",
+          "translit": "mâlaq",
+          "english": "wring off"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H6999",
+          "hebrew": "קָטַר",
+          "translit": "qâṭar",
+          "english": "burn"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "blood"
+        },
+        {
+          "strongs": "H4680",
+          "hebrew": "מָצָה",
+          "translit": "mâtsâh",
+          "english": "drained out"
+        },
+        {
+          "strongs": "H7023",
+          "hebrew": "קִיר",
+          "translit": "qîyr",
+          "english": "side"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "and he shall take away its crop with its filth, and cast it beside the altar on the east part, in the place of the ashes.",
+      "understanding": "אֶל־מְקוֹם הַדָּשֶׁן, “and he shall take away its crop with its filth, and cast it beside the altar on the east part, in the place of the ashes.” — סוּר, take away; מֻרְאָה, crop; נוֹצָה, filth — feathers; שָׁלַךְ, cast; אֵצֶל, beside; מִזְבֵּחַ (mizbeach), from the Hebrew offering family: altar; קֶדֶם, east; מָקוֹם, place; דֶּשֶׁן, ashes — the fatty ashes, carried later outside the camp (6:11).",
+      "words": [
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "take away"
+        },
+        {
+          "strongs": "H4760",
+          "hebrew": "מֻרְאָה",
+          "translit": "murʼâh",
+          "english": "crop"
+        },
+        {
+          "strongs": "H5133",
+          "hebrew": "נוֹצָה",
+          "translit": "nôwtsâh",
+          "english": "filth"
+        },
+        {
+          "strongs": "H7993",
+          "hebrew": "שָׁלַךְ",
+          "translit": "shâlak",
+          "english": "cast"
+        },
+        {
+          "strongs": "H681",
+          "hebrew": "אֵצֶל",
+          "translit": "ʼêtsel",
+          "english": "beside"
+        },
+        {
+          "strongs": "H4196",
+          "hebrew": "מִזְבֵּחַ",
+          "translit": "mizbêach",
+          "english": "altar"
+        },
+        {
+          "strongs": "H6924",
+          "hebrew": "קֶדֶם",
+          "translit": "qedem",
+          "english": "east"
+        },
+        {
+          "strongs": "H4725",
+          "hebrew": "מָקוֹם",
+          "translit": "mâqôwm",
+          "english": "place"
+        },
+        {
+          "strongs": "H1880",
+          "hebrew": "דֶּשֶׁן",
+          "translit": "deshen",
+          "english": "ashes"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "He shall tear it by its wings, but shall not divide it apart. The priest shall burn it on the altar, on the wood that is on the fire. It is a burnt offering, an offering made by fire, of a pleasant aroma to Yahweh.",
+      "understanding": "לֹא יַבְדִּיל, “He shall tear it by its wings, but shall not divide it apart. The priest shall burn it on the altar, on the wood that is on the fire. It is a burnt offering, an offering made by fire, of a pleasant aroma to Yahweh.” — שָׁסַע, tear; כָּנָף, wings; בָּדַל (badal), from the Hebrew divide family: divide — separate completely, as distinct from חָלַק (chalaq), to share: as Abram did not divide the birds (Genesis 15:10); כֹּהֵן (kohen), from the Hebrew priest family: priest; קָטַר (qatar), from the Hebrew burn family: burn; מִזְבֵּחַ (mizbeach), from the Hebrew offering family: altar; עֵץ, wood; אֵשׁ, fire; עֹלָה (olah), from the Hebrew offering family: burnt offering; אִשֶּׁה (isheh), from the Hebrew offering family: offering made by fire; רֵיחַ, aroma; נִיחוֹחַ (nichoach), from the Hebrew rest family: pleasant; יְהֹוָה, from the god-names family: Yahweh. The poor man's birds please God exactly as much as the rich man's bull: three times, the same ‘pleasant aroma’ (vv. 9, 13, 17).",
+      "words": [
+        {
+          "strongs": "H8156",
+          "hebrew": "שָׁסַע",
+          "translit": "shâçaʻ",
+          "english": "tear"
+        },
+        {
+          "strongs": "H3671",
+          "hebrew": "כָּנָף",
+          "translit": "kânâph",
+          "english": "wings"
+        },
+        {
+          "strongs": "H914",
+          "hebrew": "בָּדַל",
+          "translit": "bâdal",
+          "english": "divide"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H6999",
+          "hebrew": "קָטַר",
+          "translit": "qâṭar",
+          "english": "burn"
+        },
+        {
+          "strongs": "H4196",
+          "hebrew": "מִזְבֵּחַ",
+          "translit": "mizbêach",
+          "english": "altar"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "wood"
+        },
+        {
+          "strongs": "H784",
+          "hebrew": "אֵשׁ",
+          "translit": "ʼêsh",
+          "english": "fire"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H801",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "offering made by fire"
+        },
+        {
+          "strongs": "H7381",
+          "hebrew": "רֵיחַ",
+          "translit": "rêyach",
+          "english": "aroma"
+        },
+        {
+          "strongs": "H5207",
+          "hebrew": "נִיחוֹחַ",
+          "translit": "nîychôwach",
+          "english": "pleasant"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "A Hand on the Head",
+      "verseRef": "v. 4",
+      "image": "Picture an Israelite farmer at the tent door, his best young bull beside him, pressing his hand hard on its head before it dies in his place.",
+      "meaning": "“He shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement for him.” (v. 4)."
+    },
+    {
+      "title": "Smoke Rising Whole",
+      "verseRef": "v. 9",
+      "image": "Imagine the whole animal laid in order on the wood, the fire catching, and a column of smoke rising over the camp toward heaven.",
+      "meaning": "“The priest shall burn all of it on the altar … a pleasant aroma to Yahweh.” (v. 9). Nothing held back."
+    },
+    {
+      "title": "Two Small Birds",
+      "verseRef": "v. 14-17",
+      "image": "See a poor family arriving with two turtledoves in a basket — and the priest offering them with exactly the same words spoken over the rich man's bull.",
+      "meaning": "“It is a burnt offering, an offering made by fire, of a pleasant aroma to Yahweh.” (v. 17)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "God Calls from the Tent (v. 1-2)",
+        "body": "Yahweh speaks to Moses from the Tent of Meeting and introduces the offerings brought near from the herd and the flock."
+      },
+      {
+        "label": "A Bull from the Herd (v. 3-9)",
+        "body": "A male without defect is brought to the door; the worshipper lays his hand on it and kills it; the priests sprinkle the blood and burn the whole animal as a pleasing aroma."
+      },
+      {
+        "label": "A Sheep or Goat from the Flock (v. 10-13)",
+        "body": "The same procedure for a smaller animal, killed on the north side of the altar."
+      },
+      {
+        "label": "Birds for the Poor (v. 14-17)",
+        "body": "Turtledoves or young pigeons are offered by the priest; they too are a pleasing aroma to Yahweh."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "God Calls Sinners Near",
+        "paragraphs": [
+          "Exodus ended with a closed door: Moses could not enter the glory-filled tent (Exodus 40:35). Leviticus opens with a voice from inside: “Yahweh called to Moses, and spoke to him from the Tent of Meeting” (v. 1). The Hebrew name of the book is its first word, ‘and He called’. The holy God takes the initiative and explains how people may come near.",
+          "The key verb of the chapter is קָרַב (qarav), ‘to bring near’, and its noun קׇרְבָּן (qorban), ‘a thing brought near’ — an offering. “When anyone of you offers an offering to Yahweh” (v. 2) is literally ‘when anyone brings near a thing brought near’. The way to come near God is to bring near what He has appointed."
+        ]
+      },
+      {
+        "heading": "The Whole Burnt Offering",
+        "paragraphs": [
+          "The first offering is the עֹלָה, ‘that which goes up’. It must be “a male without defect” (v. 3) — the best, not the leftovers. The worshipper lays his hand on its head, “and it shall be accepted for him to make atonement for him.” (v. 4). Laying on the hand means identification: this animal stands in my place. Then the worshipper himself kills it (v. 5); the priests sprinkle the blood and burn every part (v. 9).",
+          "Nothing is eaten by the worshipper or the priest; it all goes up in smoke as “a pleasant aroma to Yahweh” (v. 9). The burnt offering expresses total surrender and complete atonement. It was offered every morning and evening (Exodus 29:38–42), the background to every other sacrifice."
+        ]
+      },
+      {
+        "heading": "Room for the Poor",
+        "paragraphs": [
+          "God makes provision for every purse: a bull (vv. 3–9), a sheep or goat (vv. 10–13), or two small birds (vv. 14–17). And the verdict is identical each time: “a pleasant aroma to Yahweh.” (vv. 9, 13, 17). God looks at the heart of the giver, not the size of the gift.",
+          "When Mary and Joseph presented Jesus at the temple, they brought the poor family's offering: “A pair of turtledoves, or two young pigeons.” (Luke 2:24). The Son of God entered the world among those who could only afford birds."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The Offering That Was Accepted for Us",
+      "paragraphs": [
+        "Every burnt offering pointed to Jesus. He “gave himself up for us, an offering and a sacrifice to God for a sweet-smelling fragrance.” (Ephesians 5:2). He is the true male without defect, wholly given to the Father. Hebrews puts His words this way: “Behold, I have come to do your will.” (Hebrews 10:9), and “we have been sanctified through the offering of the body of Jesus Christ once for all.” (Hebrews 10:10).",
+        "Because He was accepted for us, we too can bring offerings: “present your bodies a living sacrifice, holy, acceptable to God, which is your spiritual service.” (Romans 12:1) — praise (Hebrews 13:15) and doing good, “for with such sacrifices God is well pleased.” (Hebrews 13:16)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "offering",
+      "hebrew": "קׇרְבָּן",
+      "translit": "qorbân",
+      "strongs": "H7133 (offers קָרַב, qârab, H7126)",
+      "verses": "v. 2, 3, 10, 14",
+      "insight": "Strong's: “something brought near the altar, i.e. a sacrificial present” קׇרְבָּן (qorban), from the Hebrew near family, is ‘a thing brought near’, from קָרַב (qarav), to bring near. It is the general word for an offering in Leviticus. Jesus mentions it: ‘Corban, that is to say, given to God’ (Mark 7:11)."
+    },
+    {
+      "english": "burnt offering",
+      "hebrew": "עֹלָה",
+      "translit": "ʻôlâh",
+      "strongs": "H5930 (offering made by fire אִשָּׁה, ʼishshâh, H801)",
+      "verses": "v. 3, 4, 6, 9, 10, 13, 14, 17",
+      "insight": "Strong's: “a step or (collectively, stairs, as ascending); usually a holocaust (as going up in smoke)” עֹלָה (olah), from the Hebrew offering family, is the offering that ‘goes up’, wholly burned as an offering made by fire (אִשֶּׁה). It speaks of total surrender."
+    },
+    {
+      "english": "accepted",
+      "hebrew": "רָצָה",
+      "translit": "râtsâh",
+      "strongs": "H7521 (accepted רָצוֹן, râtsôwn, H7522)",
+      "verses": "v. 4",
+      "insight": "Strong's: “to be pleased with; specifically, to satisfy adebt” רָצָה (ratsah), from the Hebrew accept family, is to accept with pleasure — even to settle a debt. The offering is accepted for the worshipper, for his favour (רָצוֹן). In Christ, God ‘made us accepted in the Beloved’."
+    },
+    {
+      "english": "pleasant",
+      "hebrew": "נִיחוֹחַ",
+      "translit": "nîychôwach",
+      "strongs": "H5207 (aroma רֵיחַ, rêyach, H7381)",
+      "verses": "v. 9, 13, 17",
+      "insight": "Strong's: “properly, restful, i.e. pleasant; abstractly, delight” נִיחוֹחַ (nichoach), from the Hebrew rest family, with רֵיחַ (reach), aroma: ‘an aroma of rest’ — an offering that soothes, that brings peace between God and the worshipper, as after the flood (Genesis 8:21)."
+    },
+    {
+      "english": "turtledoves",
+      "hebrew": "תּוֹר",
+      "translit": "tôwr",
+      "strongs": "H8449 (pigeons יוֹנָה, yôwnâh, H3123)",
+      "verses": "v. 14",
+      "insight": "Strong's: “a ring-dove, often (figuratively) as a term of endearment” תּוֹר (tor) is the turtledove, the poor family's offering with young pigeons (יוֹנָה). Mary and Joseph brought this offering for Jesus (Luke 2:24)."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In the burnt offering the Holy Spirit reveals God's welcome, Christ's substitution and our surrender.",
+    "items": [
+      {
+        "title": "God Calls You Near",
+        "body": "“Yahweh called to Moses” (v. 1). The Spirit calls you to draw near to God through the way He has provided."
+      },
+      {
+        "title": "Accepted Through Another",
+        "body": "“It shall be accepted for him to make atonement for him.” (v. 4). The Spirit assures you that you are accepted in Christ."
+      },
+      {
+        "title": "Hold Nothing Back",
+        "body": "“The priest shall burn all of it” (v. 9). The Spirit invites you to offer your whole self to God."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Best-or-Leftovers Check",
+        "body": "Does God receive your best — time, energy, money — or what is left over (v. 3)?"
+      },
+      {
+        "title": "The Identification Check",
+        "body": "Have you personally ‘laid your hand’ on Christ, trusting Him as your substitute (v. 4)?"
+      },
+      {
+        "title": "The Comparison Check",
+        "body": "Do you feel your offering to God is too small to matter? Remember the two birds (vv. 14–17)."
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "A Morning Surrender",
+        "body": "Each morning this week, before anything else, pray Romans 12:1 and offer God your whole day."
+      },
+      {
+        "title": "Give From Your Best",
+        "body": "Choose one ‘first and best’ gift — the first hour of a free day, a portion of income — and give it to God this week."
+      }
+    ]
+  },
+  "prayerReflection": "“Holy God, thank You for calling me near. I lay my hand on Jesus, the Lamb without defect who was offered in my place, and I trust that I am accepted for His sake. Take my whole life as a burnt offering — my time, my body, my plans — and let it rise to You as a pleasant aroma. Thank You that You receive the small gifts of the poor as gladly as the great gifts of the rich. In Jesus’ name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Noah's Offering",
+      "ref": "Genesis 8:20-22",
+      "relatedVerses": "v. 9",
+      "summary": "After the flood Noah offered burnt offerings, and Yahweh smelled the pleasant aroma and promised never again to curse the ground."
+    },
+    {
+      "title": "Abraham on Moriah",
+      "ref": "Genesis 22:1-14",
+      "relatedVerses": "v. 3-4",
+      "summary": "God provided a ram as a burnt offering in Isaac's place — the first great picture of substitution."
+    },
+    {
+      "title": "Jesus Presented in the Temple",
+      "ref": "Luke 2:22-24",
+      "relatedVerses": "v. 14-17",
+      "summary": "Mary and Joseph offered the poor family's pair of turtledoves or young pigeons when they presented Jesus to the Lord."
+    }
+  ]
+}

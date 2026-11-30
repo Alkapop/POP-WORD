@@ -4305,6 +4305,73 @@
       ]
     },
     {
+      "id": "near-hebrew",
+      "name": "Near, Draw Near & Offering",
+      "lang": "Hebrew",
+      "english": [
+        "near",
+        "bring near",
+        "offering",
+        "offer",
+        "present",
+        "came near"
+      ],
+      "intro": "קָרַב (qarav) is to come near, and in its causative form to bring near, to present, to offer — the verb of approaching God: ‘When anyone of you offers an offering to Yahweh’ (Leviticus 1:2). Its noun קׇרְבָּן (qorban) is literally ‘a thing brought near’, the general word for an offering in Leviticus; Jesus uses it in Mark 7:11. קָרוֹב (qarov) is near in place or kinship — the ‘near kinsman’ who can redeem (Leviticus 25:25). קָרֵב (qarev) is one who comes near. Leviticus is the book of nearness: sinners may come near the holy God, but only by the way He provides. Hebrews: ‘let us draw near with boldness’.",
+      "members": [
+        {
+          "strongs": "H7126",
+          "sense": "To come near; to bring near, present, offer.",
+          "anchor": "Leviticus 1:2",
+          "en": "offers"
+        },
+        {
+          "strongs": "H7133",
+          "sense": "An offering, a thing brought near.",
+          "anchor": "Leviticus 1:2",
+          "en": "offering"
+        },
+        {
+          "strongs": "H7138",
+          "sense": "Near, close; a near kinsman.",
+          "anchor": "Exodus 13:17",
+          "en": "near"
+        },
+        {
+          "strongs": "H7131",
+          "sense": "Near; one who comes near.",
+          "anchor": "Numbers 1:51",
+          "en": "near"
+        }
+      ]
+    },
+    {
+      "id": "accept-hebrew",
+      "name": "Accept, Favour & Delight",
+      "lang": "Hebrew",
+      "english": [
+        "accepted",
+        "acceptable",
+        "favor",
+        "delight",
+        "pleased"
+      ],
+      "intro": "רָצָה (ratsah) is to be pleased with, to accept — an offering is ‘accepted for him to make atonement for him’ (Leviticus 1:4). Its noun רָצוֹן (ratson) is favour, goodwill, delight: the worshipper offers ‘that he may be accepted before Yahweh’ (1:3), and the high priest bears the iniquity of the holy gifts ‘that they may be accepted before Yahweh’ (Exodus 28:38). The question behind every sacrifice is whether God will accept us. Isaiah promises ‘the acceptable year of Yahweh’, and Jesus proclaims it fulfilled (Luke 4:19).",
+      "members": [
+        {
+          "strongs": "H7521",
+          "sense": "To be pleased with, to accept favourably.",
+          "anchor": "Leviticus 1:4",
+          "en": "accepted"
+        },
+        {
+          "strongs": "H7522",
+          "sense": "Favour, acceptance, goodwill, delight.",
+          "anchor": "Leviticus 1:3",
+          "en": "accepted"
+        }
+      ]
+    },
+    {
       "id": "willing-hebrew",
       "name": "Willing, Freewill & Noble",
       "lang": "Hebrew",
