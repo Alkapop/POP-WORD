@@ -5423,7 +5423,8 @@
       "english": [
         "naked",
         "nakedness",
-        "uncover"
+        "uncover",
+        "childless"
       ],
       "intro": "Hebrew has several words around nakedness. עָרוֹם (arom) and עֵירֹם (erom) mean ‘naked’ — innocently in Eden (Genesis 2:25), then with shame after the fall (Genesis 3:7). עֶרְוָה (ervah) is ‘nakedness’ as something to be covered: exposure, shame, and in Leviticus 18 the language of forbidden sexual relations. גָּלָה (galah) is to uncover — and also to reveal, and to go into exile, when a land is ‘uncovered’ of its people.",
       "members": [
@@ -5450,6 +5451,18 @@
           "sense": "To uncover — to lay bare; also to reveal, and to go into exile.",
           "anchor": "Leviticus 18:6",
           "en": "uncover"
+        },
+        {
+          "strongs": "H6168",
+          "sense": "To make bare — to lay open, expose; also to empty out, pour out.",
+          "anchor": "Leviticus 20:18",
+          "en": "made naked"
+        },
+        {
+          "strongs": "H6185",
+          "sense": "Bare, childless — stripped of offspring.",
+          "anchor": "Leviticus 20:20",
+          "en": "childless"
         }
       ]
     },
