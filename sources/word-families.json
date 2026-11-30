@@ -3003,6 +3003,12 @@
           "sense": "Yah — the short form of Yahweh.",
           "anchor": "Exodus 15:2",
           "en": "Yah"
+        },
+        {
+          "strongs": "H3071",
+          "sense": "Yahweh Nissi — ‘Yahweh my Banner’.",
+          "anchor": "Exodus 17:15",
+          "en": "Yahweh our Banner"
         }
       ]
     },
@@ -4052,7 +4058,8 @@
         "burnt offering",
         "sacrifice",
         "offered",
-        "drink offering"
+        "drink offering",
+        "altar"
       ],
       "intro": "מִנְחָה (minchah) is a gift, a tribute — Cain and Abel’s ‘offering’, and later the grain offering. עֹלָה (olah) is the burnt offering, ‘that which goes up’, wholly given to God in smoke — Noah’s offering after the flood and the offering Abraham was told to make of Isaac. זֶבַח (zevach) is a sacrifice, an animal slaughtered and often shared in a meal before God.",
       "members": [
@@ -4085,6 +4092,12 @@
           "sense": "A drink offering, a libation poured out.",
           "anchor": "Genesis 35:14",
           "en": "drink offering"
+        },
+        {
+          "strongs": "H4196",
+          "sense": "An altar, a place of sacrifice.",
+          "anchor": "Exodus 17:15",
+          "en": "altar"
         }
       ]
     },
@@ -4816,6 +4829,38 @@
           "sense": "A saying, an utterance, speech.",
           "anchor": "Genesis 4:23",
           "en": "speech"
+        }
+      ]
+    },
+    {
+      "id": "book-hebrew",
+      "name": "Book, Scroll & Recount",
+      "lang": "Hebrew",
+      "english": [
+        "book",
+        "scroll",
+        "tell",
+        "declared"
+      ],
+      "intro": "סָפַר (saphar) is to count, to number, and so to recount, to tell in order — ‘count the stars’ (Genesis 15:5), ‘that you may tell in the hearing of your son’ (Exodus 10:2), ‘that my name may be declared’ (9:16). Its noun סֵפֶר (sepher) is a writing, a document, a book — ‘the book of the generations of Adam’ (Genesis 5:1); God commands ‘Write this for a memorial in a book’ (Exodus 17:14). מְגִלָּה (megillah) is a roll, a scroll — the flying scroll of Zechariah 5:1. Saphar counts and tells; sepher writes it down; megillah is the roll it is written on.",
+      "members": [
+        {
+          "strongs": "H5608",
+          "sense": "To count; to recount, tell, declare.",
+          "anchor": "Exodus 10:2",
+          "en": "tell"
+        },
+        {
+          "strongs": "H5612",
+          "sense": "A writing, document, book.",
+          "anchor": "Exodus 17:14",
+          "en": "book"
+        },
+        {
+          "strongs": "H4039",
+          "sense": "A roll, a scroll.",
+          "anchor": "Zechariah 5:1",
+          "en": "scroll"
         }
       ]
     },
