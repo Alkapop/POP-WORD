@@ -1,0 +1,2018 @@
+{
+  "type": "chapterStudy",
+  "book": "Leviticus",
+  "chapter": 15,
+  "chapterTitle": "Bodily Discharges",
+  "themeTitle": "“So They Will Not Die in Their Uncleanness”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Yahweh spoke to Moses and to Aaron, saying,",
+      "understanding": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן, “Yahweh spoke to Moses and to Aaron, saying,” — יְהֹוָה, from the god-names family: Yahweh; דָבַר, spoke; מֹשֶׁה, Moses; אַהֲרֹן, Aaron; אָמַר, saying — the last of the purity laws (11–15).",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "“Speak to the children of Israel, and tell them, ‘When any man has a discharge from his body, because of his discharge he is unclean.",
+      "understanding": "אִישׁ אִישׁ כִּי יִהְיֶה זָב מִבְּשָׂרוֹ, ““Speak to the children of Israel, and tell them, ‘When any man has a discharge from his body, because of his discharge he is unclean.” — דָבַר, Speak; בֵּן, children; יִשְׂרָאֵל, Israel; אָמַר, tell; אִישׁ (ish), from the Hebrew man family: man — ‘a man, a man’, anyone; זוּב, has … discharge — the verb, ‘to flow’; בָּשָׂר, body — ‘flesh’, a modest euphemism; זוֹב, discharge — a ‘flow’ — an abnormal, ongoing flow, probably from infection; טָמֵא (tame), from the Hebrew clean family: unclean — the adjective.",
+      "words": [
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "Speak"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "tell"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has a discharge"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "body"
+        },
+        {
+          "strongs": "H2101",
+          "hebrew": "זוֹב",
+          "translit": "zôwb",
+          "english": "discharge"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "This shall be his uncleanness in his discharge: whether his body runs with his discharge, or his body has stopped from his discharge, it is his uncleanness.",
+      "understanding": "רָר בְּשָׂרוֹ אֶת־זוֹבוֹ, “This shall be his uncleanness in his discharge: whether his body runs with his discharge, or his body has stopped from his discharge, it is his uncleanness.” — טֻמְאָה (tumah), from the Hebrew clean family: uncleanness — twice; זוֹב, discharge — a ‘flow’ — three times; בָּשָׂר, body — twice; רוּר, runs; חָתַם, stopped — ‘sealed’, blocked. Either way, the condition continues.",
+      "words": [
+        {
+          "strongs": "H2932",
+          "hebrew": "טֻמְאָה",
+          "translit": "ṭumʼâh",
+          "english": "uncleanness"
+        },
+        {
+          "strongs": "H2101",
+          "hebrew": "זוֹב",
+          "translit": "zôwb",
+          "english": "discharge"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "body"
+        },
+        {
+          "strongs": "H7325",
+          "hebrew": "רוּר",
+          "translit": "rûwr",
+          "english": "runs"
+        },
+        {
+          "strongs": "H2856",
+          "hebrew": "חָתַם",
+          "translit": "châtham",
+          "english": "stopped"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "“‘Every bed whereon he who has the discharge lies shall be unclean; and everything he sits on shall be unclean.",
+      "understanding": "כָּל־הַמִּשְׁכָּב, ““‘Every bed whereon he who has the discharge lies shall be unclean; and everything he sits on shall be unclean.” — מִשְׁכָּב, bed; שָׁכַב, lies; זוּב, has … discharge — the verb, ‘to flow’: has the discharge; טָמֵא (tame), from the Hebrew clean family: unclean — the verb — twice; יָשַׁב, sits. The impurity passes to what bears his weight.",
+      "words": [
+        {
+          "strongs": "H4904",
+          "hebrew": "מִשְׁכָּב",
+          "translit": "mishkâb",
+          "english": "bed"
+        },
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "lies"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has the discharge"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sits"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "Whoever touches his bed shall wash his clothes, and bathe himself in water, and be unclean until the evening.",
+      "understanding": "וְאִישׁ אֲשֶׁר יִגַּע בְּמִשְׁכָּבוֹ, “Whoever touches his bed shall wash his clothes, and bathe himself in water, and be unclean until the evening.” — נָגַע, touches; מִשְׁכָּב, bed; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), from the Hebrew clean family: bathe — the body; בֶּגֶד (beged), from the Hebrew garment family: clothes; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; מַיִם, water; עֶרֶב, evening — a one-day impurity.",
+      "words": [
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H4904",
+          "hebrew": "מִשְׁכָּב",
+          "translit": "mishkâb",
+          "english": "bed"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "He who sits on anything whereon the man who has the discharge sat shall wash his clothes, and bathe himself in water, and be unclean until the evening.",
+      "understanding": "וְהַיֹּשֵׁב עַל־הַכְּלִי, “He who sits on anything whereon the man who has the discharge sat shall wash his clothes, and bathe himself in water, and be unclean until the evening.” — יָשַׁב, sits, sat; אִישׁ (ish), from the Hebrew man family: man; זוּב, has … discharge — the verb, ‘to flow’: has the discharge; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), from the Hebrew clean family: bathe — the body; בֶּגֶד (beged), from the Hebrew garment family: clothes; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; מַיִם, water; עֶרֶב, evening — a one-day impurity.",
+      "words": [
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sits"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has the discharge"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "“‘He who touches the body of him who has the discharge shall wash his clothes, and bathe himself in water, and be unclean until the evening.",
+      "understanding": "וְהַנֹּגֵעַ בִּבְשַׂר הַזָּב, ““‘He who touches the body of him who has the discharge shall wash his clothes, and bathe himself in water, and be unclean until the evening.” — נָגַע, touches; בָּשָׂר, body; זוּב, has … discharge — the verb, ‘to flow’: has the discharge; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), from the Hebrew clean family: bathe — the body; בֶּגֶד (beged), from the Hebrew garment family: clothes; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; מַיִם, water; עֶרֶב, evening — a one-day impurity.",
+      "words": [
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "body"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has the discharge"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "“‘If he who has the discharge spits on him who is clean, then he shall wash his clothes, and bathe himself in water, and be unclean until the evening.",
+      "understanding": "וְכִי־יָרֹק הַזָּב בַּטָּהוֹר, ““‘If he who has the discharge spits on him who is clean, then he shall wash his clothes, and bathe himself in water, and be unclean until the evening.” — זוּב, has … discharge — the verb, ‘to flow’: has the discharge; רָקַק, spits; טָהוֹר (tahor), from the Hebrew clean family: clean — the adjective, as distinct from טָמֵא (tame), unclean; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), from the Hebrew clean family: bathe — the body; בֶּגֶד (beged), from the Hebrew garment family: clothes; מַיִם, water; עֶרֶב, evening — a one-day impurity.",
+      "words": [
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has the discharge"
+        },
+        {
+          "strongs": "H7556",
+          "hebrew": "רָקַק",
+          "translit": "râqaq",
+          "english": "spits"
+        },
+        {
+          "strongs": "H2889",
+          "hebrew": "טָהוֹר",
+          "translit": "ṭâhôwr",
+          "english": "clean"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "“‘Whatever saddle he who has the discharge rides on shall be unclean.",
+      "understanding": "וְכָל־הַמֶּרְכָּב, ““‘Whatever saddle he who has the discharge rides on shall be unclean.” — מֶרְכָּב, saddle; רָכַב, rides; זוּב, has … discharge — the verb, ‘to flow’: has the discharge; טָמֵא (tame), from the Hebrew clean family: unclean — the verb.",
+      "words": [
+        {
+          "strongs": "H4817",
+          "hebrew": "מֶרְכָּב",
+          "translit": "merkâb",
+          "english": "saddle"
+        },
+        {
+          "strongs": "H7392",
+          "hebrew": "רָכַב",
+          "translit": "râkab",
+          "english": "rides"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has the discharge"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Whoever touches anything that was under him shall be unclean until the evening. He who carries those things shall wash his clothes, and bathe himself in water, and be unclean until the evening.",
+      "understanding": "וְהַנּוֹשֵׂא אוֹתָם, “Whoever touches anything that was under him shall be unclean until the evening. He who carries those things shall wash his clothes, and bathe himself in water, and be unclean until the evening.” — נָגַע, touches; תַּחַת, under; טָמֵא (tame), from the Hebrew clean family: unclean — the verb — twice; עֶרֶב, evening; נָשָׂא, carries; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), from the Hebrew clean family: bathe — the body; בֶּגֶד (beged), from the Hebrew garment family: clothes; מַיִם, water.",
+      "words": [
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H8478",
+          "hebrew": "תַּחַת",
+          "translit": "tachath",
+          "english": "under"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "carries"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "“‘Whoever he who has the discharge touches, without having rinsed his hands in water, he shall wash his clothes, and bathe himself in water, and be unclean until the evening.",
+      "understanding": "וְיָדָיו לֹא־שָׁטַף בַּמָּיִם, ““‘Whoever he who has the discharge touches, without having rinsed his hands in water, he shall wash his clothes, and bathe himself in water, and be unclean until the evening.” — נָגַע, touches; זוּב, has … discharge — the verb, ‘to flow’: has the discharge; שָׁטַף, rinsed; יָד, hands; מַיִם, water — twice: a man with a discharge who has rinsed his hands does not pass on impurity by touch — an early rule of hygiene; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), from the Hebrew clean family: bathe — the body; בֶּגֶד (beged), from the Hebrew garment family: clothes; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; עֶרֶב, evening.",
+      "words": [
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has the discharge"
+        },
+        {
+          "strongs": "H7857",
+          "hebrew": "שָׁטַף",
+          "translit": "shâṭaph",
+          "english": "rinsed"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hands"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "“‘The earthen vessel, which he who has the discharge touches, shall be broken; and every vessel of wood shall be rinsed in water.",
+      "understanding": "וּכְלִי־חֶרֶשׂ, ““‘The earthen vessel, which he who has the discharge touches, shall be broken; and every vessel of wood shall be rinsed in water.” — חֶרֶשׂ, earthen; כְּלִי, vessel — twice; נָגַע, touches; זוּב, has … discharge — the verb, ‘to flow’: has the discharge; שָׁבַר, broken; עֵץ, wood; שָׁטַף, rinsed; מַיִם, water — as 6:28 and 11:33.",
+      "words": [
+        {
+          "strongs": "H2789",
+          "hebrew": "חֶרֶשׂ",
+          "translit": "cheres",
+          "english": "earthen"
+        },
+        {
+          "strongs": "H3627",
+          "hebrew": "כְּלִי",
+          "translit": "kᵉlîy",
+          "english": "vessel"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has the discharge"
+        },
+        {
+          "strongs": "H7665",
+          "hebrew": "שָׁבַר",
+          "translit": "shâbar",
+          "english": "broken"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "wood"
+        },
+        {
+          "strongs": "H7857",
+          "hebrew": "שָׁטַף",
+          "translit": "shâṭaph",
+          "english": "rinsed"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "“‘When he who has a discharge is cleansed of his discharge, then he shall count to himself seven days for his cleansing, and wash his clothes; and he shall bathe his flesh in running water, and shall be clean.",
+      "understanding": "וְסָפַר לוֹ שִׁבְעַת יָמִים לְטָהֳרָתוֹ, ““‘When he who has a discharge is cleansed of his discharge, then he shall count to himself seven days for his cleansing, and wash his clothes; and he shall bathe his flesh in running water, and shall be clean.” — זוּב, has a discharge; טָהֵר (taher), from the Hebrew clean family: cleansed, clean — the verb; זוֹב, discharge — a ‘flow’; סָפַר (saphar), from the Hebrew book family: count — the verb behind סֵפֶר (sepher), a book: to number, record; שֶׁבַע, seven; יוֹם (yom), from the Hebrew time family: days; טׇהֳרָה (tohorah), from the Hebrew clean family: cleansing; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), from the Hebrew clean family: bathe — the body; בֶּגֶד (beged), from the Hebrew garment family: clothes; בָּשָׂר, flesh; חַי (chay), from the Hebrew life family: running — ‘living’ water; מַיִם, water.",
+      "words": [
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has a discharge"
+        },
+        {
+          "strongs": "H2891",
+          "hebrew": "טָהֵר",
+          "translit": "ṭâhêr",
+          "english": "cleansed"
+        },
+        {
+          "strongs": "H2101",
+          "hebrew": "זוֹב",
+          "translit": "zôwb",
+          "english": "discharge"
+        },
+        {
+          "strongs": "H5608",
+          "hebrew": "סָפַר",
+          "translit": "çâphar",
+          "english": "count"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H2893",
+          "hebrew": "טׇהֳרָה",
+          "translit": "ṭohŏrâh",
+          "english": "cleansing"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "flesh"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "running"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "“‘On the eighth day he shall take two turtledoves, or two young pigeons, and come before Yahweh to the door of the Tent of Meeting, and give them to the priest:",
+      "understanding": "וּבַיּוֹם הַשְּׁמִינִי, ““‘On the eighth day he shall take two turtledoves, or two young pigeons, and come before Yahweh to the door of the Tent of Meeting, and give them to the priest:” — שְׁמִינִי, eighth; יוֹם (yom), from the Hebrew time family: day; לָקַח, take; שְׁנַיִם, two — twice; תּוֹר, turtledoves; יוֹנָה, pigeons — the smallest offering: an affordable return for everyone; בּוֹא, come; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; פֶּתַח, door; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting; נָתַן, give; כֹּהֵן (kohen), from the Hebrew priest family: priest.",
+      "words": [
+        {
+          "strongs": "H8066",
+          "hebrew": "שְׁמִינִי",
+          "translit": "shᵉmîynîy",
+          "english": "eighth"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H8449",
+          "hebrew": "תּוֹר",
+          "translit": "tôwr",
+          "english": "turtledoves"
+        },
+        {
+          "strongs": "H3123",
+          "hebrew": "יוֹנָה",
+          "translit": "yôwnâh",
+          "english": "pigeons"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6607",
+          "hebrew": "פֶּתַח",
+          "translit": "pethach",
+          "english": "door"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "Tent"
+        },
+        {
+          "strongs": "H4150",
+          "hebrew": "מוֹעֵד",
+          "translit": "môwʻêd",
+          "english": "Meeting"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "give"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "and the priest shall offer them, the one for a sin offering, and the other for a burnt offering. The priest shall make atonement for him before Yahweh for his discharge.",
+      "understanding": "וְכִפֶּר עָלָיו הַכֹּהֵן, “and the priest shall offer them, the one for a sin offering, and the other for a burnt offering. The priest shall make atonement for him before Yahweh for his discharge.” — כֹּהֵן (kohen), from the Hebrew priest family: priest — twice; עָשָׂה (asah), from the Hebrew create family: offer; אֶחָד, one; חַטָּאת (chattat), from the Hebrew sin family: sin offering — a purification offering, as in 12:6–8; עֹלָה (olah), from the Hebrew offering family: burnt offering; כָּפַר (kaphar), from the Hebrew atone family: make atonement; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; זוֹב, discharge — a ‘flow’.",
+      "words": [
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "offer"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sin offering"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H3722",
+          "hebrew": "כָּפַר",
+          "translit": "kâphar",
+          "english": "make atonement"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H2101",
+          "hebrew": "זוֹב",
+          "translit": "zôwb",
+          "english": "discharge"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "“‘If any man has an emission of semen, then he shall bathe all his flesh in water, and be unclean until the evening.",
+      "understanding": "שִׁכְבַת־זָרַע, ““‘If any man has an emission of semen, then he shall bathe all his flesh in water, and be unclean until the evening.” — אִישׁ (ish), from the Hebrew man family: man; שְׁכָבָה, emission — ‘a lying’; זֶרַע, semen — ‘seed’; רָחַץ (rachats), from the Hebrew clean family: bathe; בָּשָׂר, flesh; מַיִם, water; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; עֶרֶב, evening. A normal bodily event, a brief impurity: no offering needed.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7902",
+          "hebrew": "שְׁכָבָה",
+          "translit": "shᵉkâbâh",
+          "english": "emission"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "semen"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "flesh"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "Every garment, and every skin, whereon the semen is, shall be washed with water, and be unclean until the evening.",
+      "understanding": "וְכָל־בֶּגֶד וְכָל־עוֹר, “Every garment, and every skin, whereon the semen is, shall be washed with water, and be unclean until the evening.” — בֶּגֶד (beged), from the Hebrew garment family: garment; עוֹר, skin; זֶרַע, semen; כָּבַס (kavas), from the Hebrew clean family: washed; מַיִם, water; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; עֶרֶב, evening.",
+      "words": [
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "garment"
+        },
+        {
+          "strongs": "H5785",
+          "hebrew": "עוֹר",
+          "translit": "ʻôwr",
+          "english": "skin"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "semen"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "washed"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "If a man lies with a woman and there is an emission of semen, they shall both bathe themselves in water, and be unclean until the evening.",
+      "understanding": "וְאִשָּׁה אֲשֶׁר יִשְׁכַּב אִישׁ אֹתָהּ, “If a man lies with a woman and there is an emission of semen, they shall both bathe themselves in water, and be unclean until the evening.” — אִשָּׁה (ishah), from the Hebrew man family: woman — and אִישׁ (ish), from the Hebrew man family: man; שָׁכַב, lies; שְׁכָבָה, emission; זֶרַע, semen; רָחַץ (rachats), from the Hebrew clean family: bathe; מַיִם, water; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; עֶרֶב, evening. Marriage is good (Genesis 2:24); sexual relations simply kept a couple from the sanctuary for the day — sex and worship are kept separate, unlike in pagan fertility rites.",
+      "words": [
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "woman"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "lies"
+        },
+        {
+          "strongs": "H7902",
+          "hebrew": "שְׁכָבָה",
+          "translit": "shᵉkâbâh",
+          "english": "emission"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "semen"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "“‘If a woman has a discharge, and her discharge in her flesh is blood, she shall be in her impurity seven days: and whoever touches her shall be unclean until the evening.",
+      "understanding": "שִׁבְעַת יָמִים תִּהְיֶה בְנִדָּתָהּ, ““‘If a woman has a discharge, and her discharge in her flesh is blood, she shall be in her impurity seven days: and whoever touches her shall be unclean until the evening.” — אִשָּׁה (ishah), from the Hebrew man family: woman; זוּב, has … discharge — the verb, ‘to flow’: has a discharge; זוֹב, discharge — a ‘flow’; בָּשָׂר, flesh; דָּם, blood; שֶׁבַע, seven; יוֹם (yom), from the Hebrew time family: days; נִדָּה (niddah), from the Hebrew clean family: impurity — the normal monthly period; נָגַע, touches; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; עֶרֶב, evening.",
+      "words": [
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "woman"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has a discharge"
+        },
+        {
+          "strongs": "H2101",
+          "hebrew": "זוֹב",
+          "translit": "zôwb",
+          "english": "discharge"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "flesh"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "blood"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H5079",
+          "hebrew": "נִדָּה",
+          "translit": "niddâh",
+          "english": "impurity"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "“‘Everything that she lies on in her impurity shall be unclean. Everything also that she sits on shall be unclean.",
+      "understanding": "וְכֹל אֲשֶׁר תִּשְׁכַּב עָלָיו בְּנִדָּתָהּ, ““‘Everything that she lies on in her impurity shall be unclean. Everything also that she sits on shall be unclean.” — שָׁכַב, lies; נִדָּה (niddah), from the Hebrew clean family: impurity; טָמֵא (tame), from the Hebrew clean family: unclean — the verb — twice; יָשַׁב, sits.",
+      "words": [
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "lies"
+        },
+        {
+          "strongs": "H5079",
+          "hebrew": "נִדָּה",
+          "translit": "niddâh",
+          "english": "impurity"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sits"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "Whoever touches her bed shall wash his clothes, and bathe himself in water, and be unclean until the evening.",
+      "understanding": "וְכָל־הַנֹּגֵעַ בְּמִשְׁכָּבָהּ, “Whoever touches her bed shall wash his clothes, and bathe himself in water, and be unclean until the evening.” — נָגַע, touches; מִשְׁכָּב, bed; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), from the Hebrew clean family: bathe — the body; בֶּגֶד (beged), from the Hebrew garment family: clothes; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; מַיִם, water; עֶרֶב, evening — a one-day impurity.",
+      "words": [
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H4904",
+          "hebrew": "מִשְׁכָּב",
+          "translit": "mishkâb",
+          "english": "bed"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Whoever touches anything that she sits on shall wash his clothes, and bathe himself in water, and be unclean until the evening.",
+      "understanding": "וְכָל־הַנֹּגֵעַ בְּכָל־כְּלִי, “Whoever touches anything that she sits on shall wash his clothes, and bathe himself in water, and be unclean until the evening.” — נָגַע, touches; יָשַׁב, sits; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), from the Hebrew clean family: bathe — the body; בֶּגֶד (beged), from the Hebrew garment family: clothes; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; מַיִם, water; עֶרֶב, evening — a one-day impurity.",
+      "words": [
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sits"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "If it is on the bed, or on anything whereon she sits, when he touches it, he shall be unclean until the evening.",
+      "understanding": "וְאִם עַל־הַמִּשְׁכָּב הוּא, “If it is on the bed, or on anything whereon she sits, when he touches it, he shall be unclean until the evening.” — מִשְׁכָּב, bed; יָשַׁב, sits; נָגַע, touches; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; עֶרֶב, evening.",
+      "words": [
+        {
+          "strongs": "H4904",
+          "hebrew": "מִשְׁכָּב",
+          "translit": "mishkâb",
+          "english": "bed"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sits"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "“‘If any man lies with her, and her monthly flow is on him, he shall be unclean seven days; and every bed whereon he lies shall be unclean.",
+      "understanding": "וְאִם שָׁכֹב יִשְׁכַּב אִישׁ אֹתָהּ, ““‘If any man lies with her, and her monthly flow is on him, he shall be unclean seven days; and every bed whereon he lies shall be unclean.” — אִישׁ (ish), from the Hebrew man family: man; שָׁכַב, lies — twice; נִדָּה (niddah), from the Hebrew clean family: monthly flow; טָמֵא (tame), from the Hebrew clean family: unclean — the verb — twice; שֶׁבַע, seven; יוֹם (yom), from the Hebrew time family: days; מִשְׁכָּב, bed. Elsewhere such relations are forbidden outright (18:19; 20:18); here the rule covers the case where it happens, perhaps unawares.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "lies"
+        },
+        {
+          "strongs": "H5079",
+          "hebrew": "נִדָּה",
+          "translit": "niddâh",
+          "english": "monthly flow"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H4904",
+          "hebrew": "מִשְׁכָּב",
+          "translit": "mishkâb",
+          "english": "bed"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "“‘If a woman has a discharge of her blood many days not in the time of her period, or if she has a discharge beyond the time of her period; all the days of the discharge of her uncleanness shall be as in the days of her period: she is unclean.",
+      "understanding": "יָמִים רַבִּים בְּלֹא עֶת־נִדָּתָהּ, ““‘If a woman has a discharge of her blood many days not in the time of her period, or if she has a discharge beyond the time of her period; all the days of the discharge of her uncleanness shall be as in the days of her period: she is unclean.” — אִשָּׁה (ishah), from the Hebrew man family: woman; זוּב, has … discharge — the verb, ‘to flow’: has a discharge — twice; דָּם, blood; יוֹם (yom), from the Hebrew time family: days — three times; רַב, many; עֵת (et), from the Hebrew time family: time — the expected moment, as distinct from יוֹם (yom), a day; נִדָּה (niddah), from the Hebrew clean family: period — three times; זוֹב, discharge — a ‘flow’; טֻמְאָה (tumah), from the Hebrew clean family: uncleanness; טָמֵא (tame), from the Hebrew clean family: unclean — the adjective. A prolonged, abnormal bleeding — the condition of the woman who touched Jesus (Mark 5:25).",
+      "words": [
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "woman"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has a discharge"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "blood"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H7227",
+          "hebrew": "רַב",
+          "translit": "rab",
+          "english": "many"
+        },
+        {
+          "strongs": "H6256",
+          "hebrew": "עֵת",
+          "translit": "ʻêth",
+          "english": "time"
+        },
+        {
+          "strongs": "H5079",
+          "hebrew": "נִדָּה",
+          "translit": "niddâh",
+          "english": "period"
+        },
+        {
+          "strongs": "H2101",
+          "hebrew": "זוֹב",
+          "translit": "zôwb",
+          "english": "discharge"
+        },
+        {
+          "strongs": "H2932",
+          "hebrew": "טֻמְאָה",
+          "translit": "ṭumʼâh",
+          "english": "uncleanness"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "Every bed whereon she lies all the days of her discharge shall be to her as the bed of her period: and everything whereon she sits shall be unclean, as the uncleanness of her period.",
+      "understanding": "כְּמִשְׁכַּב נִדָּתָהּ, “Every bed whereon she lies all the days of her discharge shall be to her as the bed of her period: and everything whereon she sits shall be unclean, as the uncleanness of her period.” — מִשְׁכָּב, bed — twice; שָׁכַב, lies; יוֹם (yom), from the Hebrew time family: days; זוֹב, discharge — a ‘flow’; נִדָּה (niddah), from the Hebrew clean family: period — twice; יָשַׁב, sits; טָמֵא (tame), from the Hebrew clean family: unclean — the adjective; טֻמְאָה (tumah), from the Hebrew clean family: uncleanness.",
+      "words": [
+        {
+          "strongs": "H4904",
+          "hebrew": "מִשְׁכָּב",
+          "translit": "mishkâb",
+          "english": "bed"
+        },
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "lies"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H2101",
+          "hebrew": "זוֹב",
+          "translit": "zôwb",
+          "english": "discharge"
+        },
+        {
+          "strongs": "H5079",
+          "hebrew": "נִדָּה",
+          "translit": "niddâh",
+          "english": "period"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sits"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H2932",
+          "hebrew": "טֻמְאָה",
+          "translit": "ṭumʼâh",
+          "english": "uncleanness"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "Whoever touches these things shall be unclean, and shall wash his clothes, and bathe himself in water, and be unclean until the evening.",
+      "understanding": "וְכָל־הַנּוֹגֵעַ בָּם יִטְמָא, “Whoever touches these things shall be unclean, and shall wash his clothes, and bathe himself in water, and be unclean until the evening.” — נָגַע, touches; טָמֵא (tame), from the Hebrew clean family: unclean — the verb, twice; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), from the Hebrew clean family: bathe — the body; בֶּגֶד (beged), from the Hebrew garment family: clothes; מַיִם, water; עֶרֶב, evening.",
+      "words": [
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H7364",
+          "hebrew": "רָחַץ",
+          "translit": "râchats",
+          "english": "bathe"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "“‘But if she is cleansed of her discharge, then she shall count to herself seven days, and after that she shall be clean.",
+      "understanding": "וְאִם־טָהֲרָה מִזּוֹבָהּ, ““‘But if she is cleansed of her discharge, then she shall count to herself seven days, and after that she shall be clean.” — טָהֵר (taher), from the Hebrew clean family: cleansed, clean — the verb; זוֹב, discharge — a ‘flow’; סָפַר (saphar), from the Hebrew book family: count; שֶׁבַע, seven; יוֹם (yom), from the Hebrew time family: days — as for the man (v. 13): the law treats them alike.",
+      "words": [
+        {
+          "strongs": "H2891",
+          "hebrew": "טָהֵר",
+          "translit": "ṭâhêr",
+          "english": "cleansed"
+        },
+        {
+          "strongs": "H2101",
+          "hebrew": "זוֹב",
+          "translit": "zôwb",
+          "english": "discharge"
+        },
+        {
+          "strongs": "H5608",
+          "hebrew": "סָפַר",
+          "translit": "çâphar",
+          "english": "count"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "On the eighth day she shall take two turtledoves, or two young pigeons, and bring them to the priest, to the door of the Tent of Meeting.",
+      "understanding": "וּבַיּוֹם הַשְּׁמִינִי, “On the eighth day she shall take two turtledoves, or two young pigeons, and bring them to the priest, to the door of the Tent of Meeting.” — שְׁמִינִי, eighth; יוֹם (yom), from the Hebrew time family: day; לָקַח, take; שְׁנַיִם, two — twice; תּוֹר, turtledoves; יוֹנָה, pigeons; בּוֹא, bring; כֹּהֵן (kohen), from the Hebrew priest family: priest; פֶּתַח, door; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting.",
+      "words": [
+        {
+          "strongs": "H8066",
+          "hebrew": "שְׁמִינִי",
+          "translit": "shᵉmîynîy",
+          "english": "eighth"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H8449",
+          "hebrew": "תּוֹר",
+          "translit": "tôwr",
+          "english": "turtledoves"
+        },
+        {
+          "strongs": "H3123",
+          "hebrew": "יוֹנָה",
+          "translit": "yôwnâh",
+          "english": "pigeons"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "bring"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H6607",
+          "hebrew": "פֶּתַח",
+          "translit": "pethach",
+          "english": "door"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "Tent"
+        },
+        {
+          "strongs": "H4150",
+          "hebrew": "מוֹעֵד",
+          "translit": "môwʻêd",
+          "english": "Meeting"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "The priest shall offer the one for a sin offering, and the other for a burnt offering; and the priest shall make atonement for her before Yahweh for the uncleanness of her discharge.",
+      "understanding": "מִזּוֹב טֻמְאָתָהּ, “The priest shall offer the one for a sin offering, and the other for a burnt offering; and the priest shall make atonement for her before Yahweh for the uncleanness of her discharge.” — כֹּהֵן (kohen), from the Hebrew priest family: priest — twice; עָשָׂה (asah), from the Hebrew create family: offer; אֶחָד, one; חַטָּאת (chattat), from the Hebrew sin family: sin offering; עֹלָה (olah), from the Hebrew offering family: burnt offering; כָּפַר (kaphar), from the Hebrew atone family: make atonement; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; טֻמְאָה (tumah), from the Hebrew clean family: uncleanness; זוֹב, discharge — a ‘flow’.",
+      "words": [
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "offer"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sin offering"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H3722",
+          "hebrew": "כָּפַר",
+          "translit": "kâphar",
+          "english": "make atonement"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H2932",
+          "hebrew": "טֻמְאָה",
+          "translit": "ṭumʼâh",
+          "english": "uncleanness"
+        },
+        {
+          "strongs": "H2101",
+          "hebrew": "זוֹב",
+          "translit": "zôwb",
+          "english": "discharge"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "“‘Thus you shall separate the children of Israel from their uncleanness, so they will not die in their uncleanness, when they defile my tabernacle that is among them.’”",
+      "understanding": "בְּטַמְּאָם אֶת־מִשְׁכָּנִי אֲשֶׁר בְּתוֹכָם, ““‘Thus you shall separate the children of Israel from their uncleanness, so they will not die in their uncleanness, when they defile my tabernacle that is among them.’”” — נָזַר, separate — ‘keep apart’, the root of the Nazirite (Numbers 6); בֵּן, children; יִשְׂרָאֵל, Israel; טֻמְאָה (tumah), from the Hebrew clean family: uncleanness — twice; מוּת, die; טָמֵא (tame), from the Hebrew clean family: defile — the verb; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle — ‘my dwelling’; תָּוֶךְ, among — ‘in their midst’. The reason for all of chapters 11–15: God lives among His people.",
+      "words": [
+        {
+          "strongs": "H5144",
+          "hebrew": "נָזַר",
+          "translit": "nâzar",
+          "english": "separate"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H2932",
+          "hebrew": "טֻמְאָה",
+          "translit": "ṭumʼâh",
+          "english": "uncleanness"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "die"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "defile"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H8432",
+          "hebrew": "תָּוֶךְ",
+          "translit": "tâvek",
+          "english": "among"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "This is the law of him who has a discharge, and of him who has an emission of semen, so that he is unclean thereby;",
+      "understanding": "זֹאת תּוֹרַת הַזָּב, “This is the law of him who has a discharge, and of him who has an emission of semen, so that he is unclean thereby;” — תּוֹרָה (torah), from the Hebrew law family: law; זוּב, has … discharge — the verb, ‘to flow’: has a discharge; שְׁכָבָה, emission; זֶרַע, semen; טָמֵא (tame), from the Hebrew clean family: unclean — the verb.",
+      "words": [
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has a discharge"
+        },
+        {
+          "strongs": "H7902",
+          "hebrew": "שְׁכָבָה",
+          "translit": "shᵉkâbâh",
+          "english": "emission"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "semen"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "and of her who has her period, and of a man or woman who has a discharge, and of him who lies with her who is unclean.",
+      "understanding": "וְהַדָּוָה בְּנִדָּתָהּ, “and of her who has her period, and of a man or woman who has a discharge, and of him who lies with her who is unclean.” — דָּוֶה, has her period — ‘is unwell’; נִדָּה (niddah), from the Hebrew clean family: period; זוּב, has a discharge; זוֹב, discharge — a ‘flow’; זָכָר, man — ‘male’; נְקֵבָה, woman — ‘female’; אִישׁ (ish), from the Hebrew man family: him; שָׁכַב, lies; טָמֵא (tame), from the Hebrew clean family: unclean — the adjective.",
+      "words": [
+        {
+          "strongs": "H1739",
+          "hebrew": "דָּוֶה",
+          "translit": "dâveh",
+          "english": "has her period"
+        },
+        {
+          "strongs": "H5079",
+          "hebrew": "נִדָּה",
+          "translit": "niddâh",
+          "english": "period"
+        },
+        {
+          "strongs": "H2100",
+          "hebrew": "זוּב",
+          "translit": "zûwb",
+          "english": "has a discharge"
+        },
+        {
+          "strongs": "H2101",
+          "hebrew": "זוֹב",
+          "translit": "zôwb",
+          "english": "discharge"
+        },
+        {
+          "strongs": "H2145",
+          "hebrew": "זָכָר",
+          "translit": "zâkâr",
+          "english": "man"
+        },
+        {
+          "strongs": "H5347",
+          "hebrew": "נְקֵבָה",
+          "translit": "nᵉqêbâh",
+          "english": "woman"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "him"
+        },
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "lies"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Water and Evening",
+      "verseRef": "v. 5-11",
+      "image": "Picture an ordinary Israelite washing his clothes at a stream, bathing, and waiting for the sun to set — a small daily rhythm that reminded him God lived in the camp.",
+      "meaning": "“Whoever touches his bed shall wash his clothes, and bathe himself in water, and be unclean until the evening.” (v. 5)."
+    },
+    {
+      "title": "Counting Seven Days",
+      "verseRef": "v. 13",
+      "image": "See a man who has been ill for weeks, marking seven days of health one by one, then bathing in a flowing stream.",
+      "meaning": "“He shall count to himself seven days for his cleansing, and wash his clothes; and he shall bathe his flesh in running water, and shall be clean.” (v. 13)."
+    },
+    {
+      "title": "Twelve Years of Bleeding",
+      "verseRef": "v. 25",
+      "image": "Imagine a woman, unclean for twelve years, pushing through the crowd and reaching out to touch the edge of Jesus' cloak.",
+      "meaning": "“If I just touch his clothes, I will be made well.” (Mark 5:28)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "A Man's Abnormal Discharge (v. 1-15)",
+        "body": "Uncleanness spreads to bed, seat and touch; after healing he counts seven days, bathes and brings two birds."
+      },
+      {
+        "label": "Normal Male and Marital Emissions (v. 16-18)",
+        "body": "A brief impurity, removed by bathing and evening."
+      },
+      {
+        "label": "A Woman's Normal Period (v. 19-24)",
+        "body": "Seven days of impurity, with contact rules."
+      },
+      {
+        "label": "A Woman's Abnormal Bleeding (v. 25-30)",
+        "body": "Unclean as long as it lasts; after healing she counts seven days and brings two birds."
+      },
+      {
+        "label": "Purpose and Summary (v. 31-33)",
+        "body": "Israel must be kept from uncleanness so they do not defile God's dwelling among them."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why These Laws?",
+        "paragraphs": [
+          "Leviticus 15 speaks frankly about genital discharges, both normal (semen, menstruation) and abnormal (infections, prolonged bleeding). It may surprise modern readers that Scripture speaks of such things at all — but God is concerned with the whole of human life.",
+          "The key is verse 31: “Thus you shall separate the children of Israel from their uncleanness, so they will not die in their uncleanness, when they defile my tabernacle that is among them.” (v. 31). The issue is not sin or shame but nearness to the holy God. These fluids are connected to life and its loss; where life ebbs away, the reminder of death enters. Since God lives “among them”, His people must deal with impurity before coming near.",
+          "Honest note: interpreters also see in these laws practical hygiene (washing hands, v. 11; breaking pottery, v. 12) and a deliberate separation of sex from worship, unlike Canaanite fertility cults. These benefits are real, but the text's own reason is God's holy presence."
+        ]
+      },
+      {
+        "heading": "Men and Women Alike",
+        "paragraphs": [
+          "The chapter is carefully balanced. It begins with a man's abnormal discharge (vv. 2–15) and ends with a woman's (vv. 25–30), with normal male (vv. 16–18) and female (vv. 19–24) conditions in between. The rules for cleansing are the same for both: count seven days, wash, and on the eighth day bring two turtledoves or two young pigeons (vv. 13–15, 28–30).",
+          "Ordinary conditions need only washing and waiting until evening. Even marital intimacy, a good gift of God, brings a brief impurity (v. 18) — a reminder that God is not worshipped through sex, as the pagan nations believed."
+        ]
+      },
+      {
+        "heading": "Uncleanness That Spreads",
+        "paragraphs": [
+          "The striking feature of this chapter is contagion. The bed, the saddle, the seat, the person touched — all become unclean (vv. 4–12). Impurity spreads; holiness must be guarded. This sets the stage for the New Testament, where the direction is reversed."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Power Goes Out from Jesus",
+      "paragraphs": [
+        "Mark tells of “A certain woman, who had an issue of blood for twelve years” (Mark 5:25) — exactly the condition of Leviticus 15:25. Under the law she was unclean, and anyone she touched became unclean. She “came up behind him in the crowd, and touched his clothes.” (Mark 5:27). But instead of uncleanness flowing to Jesus, power flowed from Him: “Immediately the flow of her blood was dried up” (Mark 5:29).",
+        "Jesus did not hide her; He called her out and gave her a new name: “Daughter, your faith has made you well. Go in peace, and be cured of your disease.” (Mark 5:34). In Christ, holiness is contagious, and the unclean are made whole."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "discharge",
+      "hebrew": "זוֹב",
+      "translit": "zôwb",
+      "strongs": "H2101 (has a discharge זוּב, zûwb, H2100)",
+      "verses": "v. 2, 3, 13, 15, 19, 25, 26, 28, 30, 33",
+      "insight": "Strong's: “a seminal or menstrual flux” זוֹב (zov) is a bodily flow. The verb זוּב (zuv) also describes the land ‘flowing’ with milk and honey (Exodus 3:8): the same word for abundant life and for life draining away."
+    },
+    {
+      "english": "separate",
+      "hebrew": "נָזַר",
+      "translit": "nâzar",
+      "strongs": "H5144 (uncleanness טֻמְאָה, ṭumʼâh, H2932)",
+      "verses": "v. 31",
+      "insight": "Strong's: “to hold aloof, i.e. (intransitivey) abstain (from food and drink, from impurity, and even from divine worship (i.e. apostatize)); specifically, to set apart (to sacred purposes), i.e. devote” נָזַר (nazar) is to keep apart from uncleanness (טֻמְאָה). The same root names the Nazirite, who is set apart to God (Numbers 6)."
+    },
+    {
+      "english": "count",
+      "hebrew": "סָפַר",
+      "translit": "çâphar",
+      "strongs": "H5608 (cleansing טׇהֳרָה, ṭohŏrâh, H2893)",
+      "verses": "v. 13, 28",
+      "insight": "Strong's: “properly, to score with a mark as a tally or record, i.e. (by implication) to inscribe, and also to enumerate; intensively, to recount, i.e. celebrate” סָפַר (saphar), from the Hebrew book family, is to count. The healed person counts seven days for their cleansing (טׇהֳרָה): restoration takes time and attention."
+    },
+    {
+      "english": "tabernacle",
+      "hebrew": "מִשְׁכָּן",
+      "translit": "mishkân",
+      "strongs": "H4908 (among תָּוֶךְ, tâvek, H8432)",
+      "verses": "v. 31",
+      "insight": "Strong's: “a residence (including a shepherd's hut, the lair of animals, figuratively, the grave; also the Temple); specifically, the Tabernacle (properly, its wooden walls)” מִשְׁכָּן (mishkan), from the Hebrew dwell family, is God's dwelling ‘among’ (תָּוֶךְ) His people. Every purity law serves this: God lives in the middle of the camp."
+    },
+    {
+      "english": "spits",
+      "hebrew": "רָקַק",
+      "translit": "râqaq",
+      "strongs": "H7556 (clean טָהוֹר, ṭâhôwr, H2889)",
+      "verses": "v. 8",
+      "insight": "Strong's: “to spit” רָקַק (raqaq) — even spit can carry uncleanness to the clean (טָהוֹר). Jesus, by contrast, used His own spit to heal (Mark 7:33; John 9:6)."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In the laws of discharges the Holy Spirit reveals that God cares about every part of human life, and that Jesus reverses the flow of uncleanness.",
+    "items": [
+      {
+        "title": "Nothing Is Too Ordinary for God",
+        "body": "“When any man has a discharge from his body” (v. 2). The Spirit is present even in the most private parts of life."
+      },
+      {
+        "title": "God Lives Among You",
+        "body": "“When they defile my tabernacle that is among them” (v. 31). The Spirit reminds you that your body is now His temple."
+      },
+      {
+        "title": "Reach Out and Touch",
+        "body": "“If I just touch his clothes, I will be made well.” (Mark 5:28). The Spirit invites the unclean to come to Jesus."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Shame Check",
+        "body": "Do you carry shame about your body or its weaknesses that God never intended (v. 31)?"
+      },
+      {
+        "title": "The Temple Check",
+        "body": "Do you treat your body as the dwelling place of God (1 Corinthians 6:19)?"
+      },
+      {
+        "title": "The Outcast Check",
+        "body": "Who around you has been ‘unclean’ for years — isolated by illness or stigma — and needs to meet Jesus (Mark 5:25)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Honour Your Body",
+        "body": "Take one practical step this week to care for your body as God's temple — rest, food, exercise or medical care."
+      },
+      {
+        "title": "Read Mark 5:25-34",
+        "body": "Read the story of the bleeding woman slowly, and thank Jesus that His holiness heals rather than shrinks back."
+      }
+    ]
+  },
+  "prayerReflection": "“Holy God, thank You for caring about every part of my life, even the parts I hide. Thank You that You live among Your people. Lord Jesus, like the woman who touched Your clothes, I reach out to You: make me clean and whole. Let Your power flow into my life, and help me honour my body as Your temple. In Your name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "The Woman Who Touched Jesus",
+      "ref": "Mark 5:24-34",
+      "relatedVerses": "v. 25-27",
+      "summary": "A woman bleeding for twelve years touches Jesus' clothes and is healed; He calls her ‘Daughter’."
+    },
+    {
+      "title": "Your Body Is a Temple",
+      "ref": "1 Corinthians 6:12-20",
+      "relatedVerses": "v. 31",
+      "summary": "Paul teaches that the believer's body is a temple of the Holy Spirit, to be used to glorify God."
+    },
+    {
+      "title": "Rachel and the Household Gods",
+      "ref": "Genesis 31:33-35",
+      "relatedVerses": "v. 19-20",
+      "summary": "Rachel hides Laban's idols under her camel saddle and claims her period as the reason she cannot rise."
+    }
+  ]
+}
