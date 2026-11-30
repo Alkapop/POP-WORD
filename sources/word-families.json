@@ -3372,6 +3372,50 @@
           "sense": "Likeness — a resemblance, what something is like.",
           "anchor": "Genesis 1:26",
           "en": "likeness"
+        },
+        {
+          "strongs": "H8544",
+          "sense": "A form, a likeness, a shape that can be seen.",
+          "anchor": "Exodus 20:4",
+          "en": "image"
+        }
+      ]
+    },
+    {
+      "id": "idol-hebrew",
+      "name": "Idol & Image of Worship",
+      "lang": "Hebrew",
+      "english": [
+        "idol",
+        "idols",
+        "teraphim",
+        "molten"
+      ],
+      "intro": "פֶּסֶל (pesel) is a carved idol, cut from wood or stone — ‘You shall not make for yourselves an idol’ (Exodus 20:4). מַסֵּכָה (massekhah) is a molten image, poured metal — Aaron ‘made it a molten calf’ (32:4). תְּרָפִים (teraphim) are household idols, small family images — ‘Rachel stole the teraphim that were her father’s’ (Genesis 31:19). אֱלִיל (elil) means a nothing, a worthless thing — ‘Don’t turn to idols’ (Leviticus 19:4). Each name exposes the idol: carved by human hands, poured by human skill, kept in a saddlebag, and in the end nothing at all.",
+      "members": [
+        {
+          "strongs": "H6459",
+          "sense": "A carved idol, cut from wood or stone.",
+          "anchor": "Exodus 20:4",
+          "en": "idol"
+        },
+        {
+          "strongs": "H4541",
+          "sense": "A molten image, poured metal.",
+          "anchor": "Exodus 32:4",
+          "en": "molten"
+        },
+        {
+          "strongs": "H8655",
+          "sense": "Household idols, family images.",
+          "anchor": "Genesis 31:19",
+          "en": "teraphim"
+        },
+        {
+          "strongs": "H457",
+          "sense": "A worthless thing, a nothing; an idol.",
+          "anchor": "Leviticus 19:4",
+          "en": "idols"
         }
       ]
     },
@@ -4086,7 +4130,8 @@
         "sacrifice",
         "offered",
         "drink offering",
-        "altar"
+        "altar",
+        "peace offering"
       ],
       "intro": "מִנְחָה (minchah) is a gift, a tribute — Cain and Abel’s ‘offering’, and later the grain offering. עֹלָה (olah) is the burnt offering, ‘that which goes up’, wholly given to God in smoke — Noah’s offering after the flood and the offering Abraham was told to make of Isaac. זֶבַח (zevach) is a sacrifice, an animal slaughtered and often shared in a meal before God.",
       "members": [
@@ -4125,6 +4170,12 @@
           "sense": "An altar, a place of sacrifice.",
           "anchor": "Exodus 17:15",
           "en": "altar"
+        },
+        {
+          "strongs": "H8002",
+          "sense": "A peace offering, a fellowship sacrifice of thanks.",
+          "anchor": "Exodus 20:24",
+          "en": "peace offerings"
         }
       ]
     },
@@ -5838,12 +5889,13 @@
     },
     {
       "id": "harlot-hebrew",
-      "name": "Prostitute & Prostitution",
+      "name": "Prostitution & Adultery",
       "lang": "Hebrew",
       "english": [
         "prostitute",
         "prostitution",
-        "played the prostitute"
+        "played the prostitute",
+        "adultery"
       ],
       "intro": "זָנָה (zanah) is to commit sexual immorality, to prostitute oneself — Judah ‘thought that she was a prostitute’ (38:15); the prophets use it of Israel’s unfaithfulness to God. זְנוּנִים (zenunim) is prostitution, whoredom (38:24). קְדֵשָׁה (qedeshah) is literally ‘a consecrated woman’, from the root of holy — a shrine prostitute of the Canaanite cults: Hirah asks politely for ‘the qedeshah’ (38:21). The same root that means holy is twisted into its opposite.",
       "members": [
@@ -5864,6 +5916,12 @@
           "sense": "A shrine prostitute — a woman ‘consecrated’ to a Canaanite cult.",
           "anchor": "Genesis 38:21",
           "en": "prostitute"
+        },
+        {
+          "strongs": "H5003",
+          "sense": "To commit adultery; figuratively, to turn from God.",
+          "anchor": "Exodus 20:14",
+          "en": "commit adultery"
         }
       ]
     },
