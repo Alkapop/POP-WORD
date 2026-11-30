@@ -2917,7 +2917,12 @@
         "God",
         "Lord",
         "Armies",
-        "Almighty"
+        "Almighty",
+        "Most High",
+        "Yahweh Will Provide",
+        "El Elohe Israel",
+        "El Beth El",
+        "Mighty One"
       ],
       "intro": "The Old Testament uses several names and titles for God, and English Bibles often hide them behind ‘LORD’, ‘Lord’ and ‘God’. The WEB writes the personal name as ‘Yahweh’.",
       "members": [
@@ -2956,6 +2961,42 @@
           "sense": "Shaddai — the Almighty; God all-sufficient.",
           "anchor": "Genesis 17:1",
           "en": "Almighty"
+        },
+        {
+          "strongs": "H5945",
+          "sense": "Elyon, Most High — God above all gods and nations; El Elyon, ‘God Most High’.",
+          "anchor": "Genesis 14:18",
+          "en": "Most High"
+        },
+        {
+          "strongs": "H3069",
+          "sense": "Yahweh — the divine name as written after Adonai, ‘Lord Yahweh’ (Adonai Yahweh).",
+          "anchor": "Genesis 15:2",
+          "en": "Yahweh"
+        },
+        {
+          "strongs": "H3070",
+          "sense": "Yahweh-jireh, ‘Yahweh will see / provide’ — the name Abraham gave Moriah.",
+          "anchor": "Genesis 22:14",
+          "en": "Yahweh Will Provide"
+        },
+        {
+          "strongs": "H415",
+          "sense": "El-Elohe-Israel, ‘God, the God of Israel’ — the name of Jacob’s altar at Shechem.",
+          "anchor": "Genesis 33:20",
+          "en": "El Elohe Israel"
+        },
+        {
+          "strongs": "H416",
+          "sense": "El-Bethel, ‘the God of Bethel’ — Jacob’s name for the altar at Bethel.",
+          "anchor": "Genesis 35:7",
+          "en": "El Beth El"
+        },
+        {
+          "strongs": "H46",
+          "sense": "The Mighty One — Abir, a title of God: ‘the Mighty One of Jacob’.",
+          "anchor": "Genesis 49:24",
+          "en": "Mighty One"
         }
       ]
     },
@@ -2967,7 +3008,12 @@
         "sin",
         "iniquity",
         "transgression",
-        "transgressions"
+        "transgressions",
+        "sinners",
+        "sinning",
+        "guilt",
+        "faults",
+        "guilty"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -2988,6 +3034,68 @@
           "sense": "Transgression — rebellion, deliberate revolt against God's authority.",
           "anchor": "Psalm 32:5",
           "en": "transgressions"
+        },
+        {
+          "strongs": "H2400",
+          "sense": "Sinner — one who misses the mark, an offender.",
+          "anchor": "Genesis 13:13",
+          "en": "sinners"
+        },
+        {
+          "strongs": "H2398",
+          "sense": "To sin, to miss the mark — the verb behind חַטָּאת.",
+          "anchor": "Genesis 20:6",
+          "en": "sinning"
+        },
+        {
+          "strongs": "H2401",
+          "sense": "Sin, an offence; a sin offering.",
+          "anchor": "Genesis 20:9",
+          "en": "sin"
+        },
+        {
+          "strongs": "H817",
+          "sense": "Guilt, a fault; a guilt offering.",
+          "anchor": "Genesis 26:10",
+          "en": "guilt"
+        },
+        {
+          "strongs": "H2399",
+          "sense": "A sin, a fault — the offence and its guilt.",
+          "anchor": "Genesis 41:9",
+          "en": "faults"
+        },
+        {
+          "strongs": "H818",
+          "sense": "Guilty — bearing guilt that must be paid.",
+          "anchor": "Genesis 42:21",
+          "en": "guilty"
+        }
+      ]
+    },
+    {
+      "id": "evil-hebrew",
+      "name": "Evil & Harm",
+      "lang": "Hebrew",
+      "english": [
+        "evil",
+        "wicked",
+        "harm",
+        "bad"
+      ],
+      "intro": "Hebrew has one wide root for everything bad. רַע (ra) is bad in every sense: moral evil (‘the knowledge of good and evil’, 2:9), wickedness, harm and disaster, even what is ugly, sad or displeasing. Its verb רָעַע (ra‘a) is to be evil, to do harm, to treat badly — or to be ‘evil in one’s eyes’, displeasing. English has to choose between evil, wicked, harm, bad, ugly, sad; Hebrew hears one word. Genesis ends with the great reversal: ‘you meant evil (ra‘ah) against me, but God meant it for good (tovah)’ (50:20).",
+      "members": [
+        {
+          "strongs": "H7451",
+          "sense": "Bad, evil — moral evil, wickedness, harm, misfortune; also ugly, sad, displeasing.",
+          "anchor": "Genesis 2:9",
+          "en": "evil"
+        },
+        {
+          "strongs": "H7489",
+          "sense": "To be evil, to do harm, to treat badly; to be displeasing.",
+          "anchor": "Genesis 19:7",
+          "en": "act so wickedly"
         }
       ]
     },
@@ -3000,7 +3108,9 @@
         "loved",
         "kindness",
         "compassion",
-        "grace"
+        "grace",
+        "merciful",
+        "graciously"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3033,6 +3143,18 @@
           "sense": "Grace, favour — kindness shown to the undeserving.",
           "anchor": "Zechariah 12:10",
           "en": "grace"
+        },
+        {
+          "strongs": "H2551",
+          "sense": "Compassion, pity — sparing mercy shown to the helpless.",
+          "anchor": "Genesis 19:16",
+          "en": "merciful"
+        },
+        {
+          "strongs": "H2603",
+          "sense": "To be gracious, to show favour — to stoop in kindness to one who has no claim.",
+          "anchor": "Genesis 33:5",
+          "en": "graciously given"
         }
       ]
     },
@@ -3045,7 +3167,8 @@
         "power",
         "mighty",
         "strong",
-        "strength"
+        "strength",
+        "prevailed"
       ],
       "intro": "Zechariah 4:6 sets two Hebrew strength-words against the Spirit: ‘Not by might, nor by power’.",
       "members": [
@@ -3078,6 +3201,24 @@
           "sense": "Strength — might, security, stronghold.",
           "anchor": "Psalm 46:1",
           "en": "strength"
+        },
+        {
+          "strongs": "H1396",
+          "sense": "To be strong, to prevail, to rise in strength — the verb behind גִּבּוֹר, a mighty man.",
+          "anchor": "Genesis 7:18",
+          "en": "rose"
+        },
+        {
+          "strongs": "H202",
+          "sense": "Strength, vigour, ability — especially generative power.",
+          "anchor": "Genesis 49:3",
+          "en": "strength"
+        },
+        {
+          "strongs": "H5794",
+          "sense": "Strong, fierce, vehement — power that is hard and forceful.",
+          "anchor": "Genesis 49:3",
+          "en": "power"
         }
       ]
     },
@@ -3089,7 +3230,10 @@
         "time",
         "day",
         "feasts",
-        "forever"
+        "forever",
+        "years",
+        "generation",
+        "week"
       ],
       "intro": "Hebrew distinguishes the season for something, the day, the appointed time and the long age.",
       "members": [
@@ -3116,6 +3260,2133 @@
           "sense": "Olam — age, long duration, forever.",
           "anchor": "Malachi 1:4",
           "en": "forever"
+        },
+        {
+          "strongs": "H8141",
+          "sense": "Year — a full cycle of the seasons.",
+          "anchor": "Genesis 1:14",
+          "en": "years"
+        },
+        {
+          "strongs": "H1755",
+          "sense": "Generation — the people living at one time; an age.",
+          "anchor": "Genesis 6:9",
+          "en": "time"
+        },
+        {
+          "strongs": "H7620",
+          "sense": "A week, a period of seven (days or years).",
+          "anchor": "Genesis 29:27",
+          "en": "week"
+        }
+      ]
+    },
+    {
+      "id": "create-hebrew",
+      "name": "Create, Make & Form",
+      "lang": "Hebrew",
+      "english": [
+        "created",
+        "made",
+        "formed",
+        "make"
+      ],
+      "intro": "Genesis uses three Hebrew verbs for God’s work of creation. בָּרָא (bara) is used in the Old Testament only with God as its subject: to create, to bring into being what was not there. עָשָׂה (asah) is the ordinary word for making or doing, used of God and of people alike. יָצַר (yatsar) is the potter’s word: to form, to mould by hand. Genesis 1 alternates bara and asah; Genesis 2:7 shows God as the potter who forms man from the ground.",
+      "members": [
+        {
+          "strongs": "H1254",
+          "sense": "To create — used only of God: to bring into being what did not exist.",
+          "anchor": "Genesis 1:1",
+          "en": "created"
+        },
+        {
+          "strongs": "H6213",
+          "sense": "To make, to do — the everyday word for making, used of God and people.",
+          "anchor": "Genesis 1:7",
+          "en": "made"
+        },
+        {
+          "strongs": "H3335",
+          "sense": "To form, to mould — the potter shaping clay with his hands.",
+          "anchor": "Genesis 2:7",
+          "en": "formed"
+        }
+      ]
+    },
+    {
+      "id": "image-hebrew",
+      "name": "Image & Likeness",
+      "lang": "Hebrew",
+      "english": [
+        "image",
+        "likeness"
+      ],
+      "intro": "Genesis 1:26–27 uses two words for what makes humanity unique. צֶלֶם (tselem) is an image, a representation — the word used for statues that stand for a king or a god. דְּמוּת (demuth) is a likeness, a resemblance. Together they say that people are made to represent God on earth and to resemble Him.",
+      "members": [
+        {
+          "strongs": "H6754",
+          "sense": "Image — a representation, like a statue standing for a king.",
+          "anchor": "Genesis 1:27",
+          "en": "image"
+        },
+        {
+          "strongs": "H1823",
+          "sense": "Likeness — a resemblance, what something is like.",
+          "anchor": "Genesis 1:26",
+          "en": "likeness"
+        }
+      ]
+    },
+    {
+      "id": "earth-hebrew",
+      "name": "Earth, Land & Ground",
+      "lang": "Hebrew",
+      "english": [
+        "earth",
+        "ground",
+        "land"
+      ],
+      "intro": "English ‘earth’ hides two Hebrew words. אֶרֶץ (erets) is the earth as a whole, or a land or country. אֲדָמָה (adamah) is the ground, the soil that is farmed — and it gives its name to אָדָם (adam), man, who was formed from it (Genesis 2:7).",
+      "members": [
+        {
+          "strongs": "H776",
+          "sense": "Earth, land — the whole earth, or a particular land or country.",
+          "anchor": "Genesis 1:1",
+          "en": "earth"
+        },
+        {
+          "strongs": "H127",
+          "sense": "Ground, soil — the red earth that is tilled, from which אָדָם (man) was formed.",
+          "anchor": "Genesis 2:7",
+          "en": "ground"
+        },
+        {
+          "strongs": "H6083",
+          "sense": "Dust, dry earth — loose soil, the stuff of the grave.",
+          "anchor": "Genesis 26:15",
+          "en": "earth"
+        }
+      ]
+    },
+    {
+      "id": "rule-hebrew",
+      "name": "Rule, Dominion & Subdue",
+      "lang": "Hebrew",
+      "english": [
+        "dominion",
+        "subdue",
+        "rule",
+        "reigned",
+        "governor"
+      ],
+      "intro": "Genesis 1 uses three words for ruling. מָשַׁל (mashal) is the general word: to rule, to govern, used of the sun and moon ruling day and night. רָדָה (radah) is to have dominion, to tread down — the word for humanity’s rule over the creatures. כָּבַשׁ (kabash) is to subdue, to bring under control. The commission to rule is given to the image of God, so it is rule that reflects His care, not tyranny.",
+      "members": [
+        {
+          "strongs": "H4910",
+          "sense": "To rule, to govern — the general word for ruling.",
+          "anchor": "Genesis 1:16",
+          "en": "rule"
+        },
+        {
+          "strongs": "H7287",
+          "sense": "To have dominion — to tread down, to hold sway over.",
+          "anchor": "Genesis 1:26",
+          "en": "dominion"
+        },
+        {
+          "strongs": "H3533",
+          "sense": "To subdue — to bring under control.",
+          "anchor": "Genesis 1:28",
+          "en": "subdue"
+        },
+        {
+          "strongs": "H4427",
+          "sense": "To reign as king, to become king.",
+          "anchor": "Genesis 36:31",
+          "en": "reigned"
+        },
+        {
+          "strongs": "H7989",
+          "sense": "A ruler, a governor — one who holds power.",
+          "anchor": "Genesis 42:6",
+          "en": "governor"
+        }
+      ]
+    },
+    {
+      "id": "spirit-hebrew",
+      "name": "Spirit, Breath & Wind",
+      "lang": "Hebrew",
+      "english": [
+        "Spirit",
+        "breath",
+        "wind"
+      ],
+      "intro": "רוּחַ (ruach) means wind, breath and spirit — the same word for all three, so that God’s Spirit is His living breath and power. נְשָׁמָה (neshamah) is breath, the breath of life that God breathed into the first man.",
+      "members": [
+        {
+          "strongs": "H7307",
+          "sense": "Spirit, wind, breath — the moving air, and God’s own Spirit.",
+          "anchor": "Genesis 1:2",
+          "en": "Spirit"
+        },
+        {
+          "strongs": "H5397",
+          "sense": "Breath — the breath of life, given by God.",
+          "anchor": "Genesis 2:7",
+          "en": "breath"
+        }
+      ]
+    },
+    {
+      "id": "life-hebrew",
+      "name": "Life, Living & Soul",
+      "lang": "Hebrew",
+      "english": [
+        "living",
+        "life",
+        "soul",
+        "live",
+        "preserve life"
+      ],
+      "intro": "נֶפֶשׁ (nephesh) is a living, breathing being — often translated ‘soul’, but meaning the whole living person or creature, not a part inside it. חַי (chay) is alive, living, and as a noun ‘life’. Genesis calls both animals and the first man נֶפֶשׁ חַיָּה, ‘a living creature’ / ‘a living soul’ (1:20; 2:7).",
+      "members": [
+        {
+          "strongs": "H5315",
+          "sense": "Soul, living being — the whole breathing creature or person.",
+          "anchor": "Genesis 2:7",
+          "en": "soul"
+        },
+        {
+          "strongs": "H2416",
+          "sense": "Living, alive; life — what has life in it.",
+          "anchor": "Genesis 1:20",
+          "en": "living"
+        },
+        {
+          "strongs": "H2421",
+          "sense": "To live, to stay alive; to keep alive.",
+          "anchor": "Genesis 3:22",
+          "en": "live"
+        },
+        {
+          "strongs": "H4241",
+          "sense": "Preservation of life; sustenance.",
+          "anchor": "Genesis 45:5",
+          "en": "preserve life"
+        }
+      ]
+    },
+    {
+      "id": "bless-hebrew",
+      "name": "Bless & Curse",
+      "lang": "Hebrew",
+      "english": [
+        "blessed",
+        "bless",
+        "cursed",
+        "curse",
+        "contempt",
+        "blessing",
+        "happy"
+      ],
+      "intro": "בָרַךְ (barak) is to bless — to speak and give good, fruitfulness and life. Its opposite comes in two words. אָרַר (arar) is to curse, to bind under a curse; קָלַל (qalal) is to make light of, to treat with contempt. In Genesis 12:3 God uses both: He will curse (arar) the one who treats Abram lightly (qalal).",
+      "members": [
+        {
+          "strongs": "H1288",
+          "sense": "To bless — to speak and give good, fruitfulness and life.",
+          "anchor": "Genesis 1:22",
+          "en": "blessed"
+        },
+        {
+          "strongs": "H779",
+          "sense": "To curse — to bind under a curse, the opposite of blessing.",
+          "anchor": "Genesis 3:14",
+          "en": "cursed"
+        },
+        {
+          "strongs": "H7043",
+          "sense": "To treat lightly, to treat with contempt — to make light of someone.",
+          "anchor": "Genesis 12:3",
+          "en": "contempt"
+        },
+        {
+          "strongs": "H7045",
+          "sense": "A curse, a word of contempt — the opposite of blessing.",
+          "anchor": "Genesis 27:12",
+          "en": "curse"
+        },
+        {
+          "strongs": "H1293",
+          "sense": "A blessing — the spoken gift of good, and the prosperity it brings.",
+          "anchor": "Genesis 27:12",
+          "en": "blessing"
+        },
+        {
+          "strongs": "H833",
+          "sense": "To call happy, to pronounce blessed — the ‘blessed’ of ‘blessed is the man’.",
+          "anchor": "Genesis 30:13",
+          "en": "call me happy"
+        },
+        {
+          "strongs": "H837",
+          "sense": "Happiness, good fortune.",
+          "anchor": "Genesis 30:13",
+          "en": "Happy"
+        }
+      ]
+    },
+    {
+      "id": "rest-hebrew",
+      "name": "Rest & Sabbath",
+      "lang": "Hebrew",
+      "english": [
+        "rested",
+        "rest",
+        "pleasant",
+        "resting place"
+      ],
+      "intro": "Hebrew has two main words for rest. שָׁבַת (shabat) is to stop, to cease from work — the root of ‘Sabbath’: God ‘rested’ on the seventh day because His work was complete, not because He was tired. נוּחַ (nuach) is to settle down, to come to rest and stay — the ark ‘rested’ on Ararat, and the name Noah comes from the same root.",
+      "members": [
+        {
+          "strongs": "H7673",
+          "sense": "To cease, to stop working — the Sabbath rest of completed work.",
+          "anchor": "Genesis 2:2",
+          "en": "rested"
+        },
+        {
+          "strongs": "H5117",
+          "sense": "To settle, to come to rest and stay there.",
+          "anchor": "Genesis 8:4",
+          "en": "rested"
+        },
+        {
+          "strongs": "H4494",
+          "sense": "A resting place, a place to settle — what the dove could not find.",
+          "anchor": "Genesis 8:9",
+          "en": "rest"
+        },
+        {
+          "strongs": "H5207",
+          "sense": "Soothing, restful, pleasing — a ‘restful’ aroma that gives God rest.",
+          "anchor": "Genesis 8:21",
+          "en": "pleasant"
+        },
+        {
+          "strongs": "H4496",
+          "sense": "Rest, repose, a quiet resting place.",
+          "anchor": "Genesis 49:15",
+          "en": "resting place"
+        }
+      ]
+    },
+    {
+      "id": "holy-hebrew",
+      "name": "Holy & Set Apart",
+      "lang": "Hebrew",
+      "english": [
+        "holy",
+        "sanctify"
+      ],
+      "intro": "קָדַשׁ (qadash) is to make holy, to set apart for God; קֹדֶשׁ (qodesh) is holiness, a holy thing or place. The first thing in the Bible God makes holy is not a place or a person but a day: the seventh day (Genesis 2:3). At the burning bush the ground itself is holy because God is there (Exodus 3:5).",
+      "members": [
+        {
+          "strongs": "H6942",
+          "sense": "To make holy, to set apart for God.",
+          "anchor": "Genesis 2:3",
+          "en": "holy"
+        },
+        {
+          "strongs": "H6944",
+          "sense": "Holiness; a holy place or thing.",
+          "anchor": "Exodus 3:5",
+          "en": "holy"
+        }
+      ]
+    },
+    {
+      "id": "work-hebrew",
+      "name": "Work, Labour & Service",
+      "lang": "Hebrew",
+      "english": [
+        "work",
+        "cultivate",
+        "service",
+        "serve"
+      ],
+      "intro": "מְלָאכָה (melakah) is work, a task or craft — the word for God’s work of creation and for the work forbidden on the Sabbath. עָבַד (avad) is to work and to serve: to till the ground, and to serve God in worship — Adam was put in the garden to ‘cultivate’ (avad) and ‘keep’ it, the same pair of verbs later used for the priests’ service in the tabernacle. עֲבֹדָה (avodah) is work or service, from hard slavery in Egypt to the service of God.",
+      "members": [
+        {
+          "strongs": "H4399",
+          "sense": "Work, a task or craft — what is done and completed.",
+          "anchor": "Genesis 2:2",
+          "en": "work"
+        },
+        {
+          "strongs": "H5647",
+          "sense": "To work, to serve — to till the ground, and to serve God.",
+          "anchor": "Genesis 2:15",
+          "en": "cultivate"
+        },
+        {
+          "strongs": "H5656",
+          "sense": "Work, service — labour, slavery, or the service of God.",
+          "anchor": "Exodus 1:14",
+          "en": "service"
+        },
+        {
+          "strongs": "H4639",
+          "sense": "Work, deed — what someone does or makes; the product of labour.",
+          "anchor": "Genesis 5:29",
+          "en": "work"
+        }
+      ]
+    },
+    {
+      "id": "know-hebrew",
+      "name": "Know & Knowledge",
+      "lang": "Hebrew",
+      "english": [
+        "knowledge",
+        "knew",
+        "know"
+      ],
+      "intro": "יָדַע (yada) is to know — not only facts, but by experience and relationship; it is used of the closest knowing between husband and wife (‘The man knew Eve his wife’, 4:1) and of God knowing His people. דַּעַת (daat) is knowledge, from the same root: the tree of ‘the knowledge of good and evil’ offered a knowing that only God should define.",
+      "members": [
+        {
+          "strongs": "H3045",
+          "sense": "To know — by experience and relationship, not only by information.",
+          "anchor": "Genesis 4:1",
+          "en": "knew"
+        },
+        {
+          "strongs": "H1847",
+          "sense": "Knowledge — what is known, understanding.",
+          "anchor": "Genesis 2:9",
+          "en": "knowledge"
+        }
+      ]
+    },
+    {
+      "id": "man-hebrew",
+      "name": "Man, Woman & Humanity",
+      "lang": "Hebrew",
+      "english": [
+        "man",
+        "Man",
+        "woman",
+        "men"
+      ],
+      "intro": "English ‘man’ hides two Hebrew words. אָדָם (adam) is a human being, humanity — and the first man’s name — linked to אֲדָמָה, the ground he came from. אִישׁ (ish) is a man as an individual, a husband. אִשָּׁה (ishshah), woman, sounds like ish: ‘She will be called ‘woman,’ because she was taken out of Man’ (Genesis 2:23).",
+      "members": [
+        {
+          "strongs": "H120",
+          "sense": "Man, humanity, a human being — and Adam’s name; from the ground (adamah).",
+          "anchor": "Genesis 2:7",
+          "en": "man"
+        },
+        {
+          "strongs": "H376",
+          "sense": "Man as an individual, a male, a husband.",
+          "anchor": "Genesis 2:23",
+          "en": "Man"
+        },
+        {
+          "strongs": "H802",
+          "sense": "Woman, wife — from ish, ‘taken out of Man’.",
+          "anchor": "Genesis 2:23",
+          "en": "woman"
+        },
+        {
+          "strongs": "H582",
+          "sense": "Man, men — mortal humanity, often in the plural ‘men’ of a place.",
+          "anchor": "Genesis 24:13",
+          "en": "men"
+        }
+      ]
+    },
+    {
+      "id": "desire-hebrew",
+      "name": "Desire, Delight & Longing",
+      "lang": "Hebrew",
+      "english": [
+        "desired",
+        "delight",
+        "desire",
+        "pleasant"
+      ],
+      "intro": "Genesis 3 uses three words for wanting. חָמַד (chamad) is to delight in, to desire something as attractive — the trees were ‘pleasant’ (2:9) and the fruit was ‘to be desired’ (3:6); the tenth commandment uses it: ‘you shall not covet’. תַּאֲוָה (taavah) is a longing, a craving, a delight to the senses. תְּשׁוּקָה (teshuqah) is a longing that reaches towards someone — used of the woman’s desire for her husband (3:16) and of sin’s desire for Cain (4:7).",
+      "members": [
+        {
+          "strongs": "H2530",
+          "sense": "To desire, to delight in — wanting what is attractive; also ‘to covet’.",
+          "anchor": "Genesis 3:6",
+          "en": "desired"
+        },
+        {
+          "strongs": "H8378",
+          "sense": "A longing, a craving; a delight to the senses.",
+          "anchor": "Genesis 3:6",
+          "en": "delight"
+        },
+        {
+          "strongs": "H8669",
+          "sense": "A longing that reaches towards someone, to have or to master them.",
+          "anchor": "Genesis 3:16",
+          "en": "desire"
+        }
+      ]
+    },
+    {
+      "id": "pain-hebrew",
+      "name": "Pain, Toil & Sorrow",
+      "lang": "Hebrew",
+      "english": [
+        "pain",
+        "labor",
+        "toil",
+        "grieved",
+        "sorrow"
+      ],
+      "intro": "After the fall two related words describe life’s hardness. עִצָּבוֹן (itsavon) is painful toil, sorrow — the same word is used for the woman’s ‘pain’ in childbirth (3:16) and the man’s ‘labor’ on the cursed ground (3:17): both kinds of fruitfulness now come with suffering. עֶצֶב (etsev) is pain, a pang, hard toil. Lamech names Noah hoping for relief from this ‘toil’ (5:29).",
+      "members": [
+        {
+          "strongs": "H6093",
+          "sense": "Painful toil, sorrow — the hardship of bearing children and of working the ground.",
+          "anchor": "Genesis 3:17",
+          "en": "labor"
+        },
+        {
+          "strongs": "H6089",
+          "sense": "Pain, a pang; hard toil.",
+          "anchor": "Genesis 3:16",
+          "en": "pain"
+        },
+        {
+          "strongs": "H6087",
+          "sense": "To grieve, to hurt, to be pained — the verb behind עִצָּבוֹן.",
+          "anchor": "Genesis 6:6",
+          "en": "grieved"
+        },
+        {
+          "strongs": "H5999",
+          "sense": "Toil, wearisome labour; trouble.",
+          "anchor": "Genesis 41:51",
+          "en": "toil"
+        },
+        {
+          "strongs": "H3015",
+          "sense": "Sorrow, grief.",
+          "anchor": "Genesis 42:38",
+          "en": "sorrow"
+        }
+      ]
+    },
+    {
+      "id": "wisdom-hebrew",
+      "name": "Wisdom, Wise & Insight",
+      "lang": "Hebrew",
+      "english": [
+        "wise",
+        "wisdom",
+        "discreet"
+      ],
+      "intro": "שָׂכַל (sakal) is to be prudent, to have insight, to act wisely — the fruit seemed ‘to be desired to make one wise’ (3:6). חָכָם (chakam) is wise, skilful; חׇכְמָה (chokmah) is wisdom, the skill of living well — and of craftsmanship, filled by God’s Spirit (Exodus 31:3). True wisdom begins with the fear of the LORD; the wisdom grasped in the garden was wisdom without Him.",
+      "members": [
+        {
+          "strongs": "H7919",
+          "sense": "To be prudent, to have insight; to make wise.",
+          "anchor": "Genesis 3:6",
+          "en": "wise"
+        },
+        {
+          "strongs": "H2450",
+          "sense": "Wise, skilful — a wise person.",
+          "anchor": "Genesis 41:8",
+          "en": "wise"
+        },
+        {
+          "strongs": "H2451",
+          "sense": "Wisdom — the skill of living well, and skill in craft.",
+          "anchor": "Exodus 31:3",
+          "en": "wisdom"
+        },
+        {
+          "strongs": "H995",
+          "sense": "To discern, to understand — to separate mentally, to see clearly.",
+          "anchor": "Genesis 41:33",
+          "en": "discreet"
+        }
+      ]
+    },
+    {
+      "id": "offering-hebrew",
+      "name": "Offering & Sacrifice",
+      "lang": "Hebrew",
+      "english": [
+        "offering",
+        "burnt offering",
+        "sacrifice",
+        "offered",
+        "drink offering"
+      ],
+      "intro": "מִנְחָה (minchah) is a gift, a tribute — Cain and Abel’s ‘offering’, and later the grain offering. עֹלָה (olah) is the burnt offering, ‘that which goes up’, wholly given to God in smoke — Noah’s offering after the flood and the offering Abraham was told to make of Isaac. זֶבַח (zevach) is a sacrifice, an animal slaughtered and often shared in a meal before God.",
+      "members": [
+        {
+          "strongs": "H4503",
+          "sense": "A gift, a tribute — an offering brought to honour God.",
+          "anchor": "Genesis 4:3",
+          "en": "offering"
+        },
+        {
+          "strongs": "H5930",
+          "sense": "Burnt offering — ‘what goes up’, wholly given to God.",
+          "anchor": "Genesis 22:2",
+          "en": "burnt offering"
+        },
+        {
+          "strongs": "H2077",
+          "sense": "Sacrifice — an animal slaughtered and shared before God.",
+          "anchor": "Genesis 31:54",
+          "en": "sacrifice"
+        },
+        {
+          "strongs": "H2076",
+          "sense": "To sacrifice, to slaughter an offering.",
+          "anchor": "Genesis 31:54",
+          "en": "offered"
+        },
+        {
+          "strongs": "H5262",
+          "sense": "A drink offering, a libation poured out.",
+          "anchor": "Genesis 35:14",
+          "en": "drink offering"
+        }
+      ]
+    },
+    {
+      "id": "anger-hebrew",
+      "name": "Anger, Wrath & Fury",
+      "lang": "Hebrew",
+      "english": [
+        "angry",
+        "anger",
+        "fury",
+        "wrath"
+      ],
+      "intro": "Hebrew pictures anger as heat. חָרָה (charah) is to burn, to blaze up — Cain ‘was very angry’, literally ‘it burned to him’. אַף (aph) is the nose or nostrils, and so anger, from the flaring of the nostrils; the same word is used for God breathing life into the man’s nostrils (2:7). חֵמָה (chemah) is heat, fury, rage that boils over.",
+      "members": [
+        {
+          "strongs": "H2734",
+          "sense": "To burn, to blaze up in anger.",
+          "anchor": "Genesis 4:5",
+          "en": "angry"
+        },
+        {
+          "strongs": "H639",
+          "sense": "Nose, nostrils; and so anger, from the flaring of the nostrils; also face.",
+          "anchor": "Genesis 27:45",
+          "en": "anger"
+        },
+        {
+          "strongs": "H2534",
+          "sense": "Heat, fury, rage.",
+          "anchor": "Genesis 27:44",
+          "en": "fury"
+        },
+        {
+          "strongs": "H7107",
+          "sense": "To be angry, to burst out in rage.",
+          "anchor": "Genesis 40:2",
+          "en": "angry"
+        },
+        {
+          "strongs": "H5678",
+          "sense": "Wrath, an outburst of fury that overflows.",
+          "anchor": "Genesis 49:7",
+          "en": "wrath"
+        }
+      ]
+    },
+    {
+      "id": "kill-hebrew",
+      "name": "Kill, Strike & Murder",
+      "lang": "Hebrew",
+      "english": [
+        "killed",
+        "strike",
+        "murder",
+        "slain",
+        "slays",
+        "butcher"
+      ],
+      "intro": "הָרַג (harag) is to kill, to slay with intent — Cain killed Abel. נָכָה (nakah) is to strike, to hit, which may or may not kill. רָצַח (ratsach) is to murder, the word of the sixth commandment: the deliberate taking of a human life.",
+      "members": [
+        {
+          "strongs": "H2026",
+          "sense": "To kill, to slay — with intent to kill.",
+          "anchor": "Genesis 4:8",
+          "en": "killed"
+        },
+        {
+          "strongs": "H5221",
+          "sense": "To strike, to hit; sometimes to kill.",
+          "anchor": "Genesis 4:15",
+          "en": "strike"
+        },
+        {
+          "strongs": "H7523",
+          "sense": "To murder — the deliberate killing of a person.",
+          "anchor": "Exodus 20:13",
+          "en": "murder"
+        },
+        {
+          "strongs": "H7819",
+          "sense": "To slaughter, especially an animal in sacrifice.",
+          "anchor": "Genesis 22:10",
+          "en": "kill"
+        },
+        {
+          "strongs": "H2873",
+          "sense": "To slaughter, to butcher an animal for food.",
+          "anchor": "Genesis 43:16",
+          "en": "butcher"
+        }
+      ]
+    },
+    {
+      "id": "keep-hebrew",
+      "name": "Keep, Guard & Tend",
+      "lang": "Hebrew",
+      "english": [
+        "keeper",
+        "keep",
+        "guard",
+        "watch",
+        "custody"
+      ],
+      "intro": "English ‘keeper’ hides two Hebrew words in Genesis 4. רָעָה (raah) is to tend a flock, to shepherd — Abel was a ‘keeper’ of sheep. שָׁמַר (shamar) is to keep, to guard, to watch over — Adam was to ‘keep’ the garden (2:15), the cherubim ‘guard’ the way to the tree of life (3:24), and Cain asks, ‘Am I my brother’s keeper?’ (4:9).",
+      "members": [
+        {
+          "strongs": "H8104",
+          "sense": "To keep, to guard, to watch over.",
+          "anchor": "Genesis 4:9",
+          "en": "keeper"
+        },
+        {
+          "strongs": "H7462",
+          "sense": "To tend a flock, to shepherd, to feed.",
+          "anchor": "Genesis 4:2",
+          "en": "keeper"
+        },
+        {
+          "strongs": "H6822",
+          "sense": "To watch, to keep watch, to look out — as a watchman on a tower.",
+          "anchor": "Genesis 31:49",
+          "en": "watch"
+        },
+        {
+          "strongs": "H4929",
+          "sense": "Custody, a guard, a watch — from שָׁמַר, to keep.",
+          "anchor": "Genesis 40:3",
+          "en": "custody"
+        }
+      ]
+    },
+    {
+      "id": "destroy-hebrew",
+      "name": "Destroy, Corrupt & Blot Out",
+      "lang": "Hebrew",
+      "english": [
+        "destroy",
+        "corrupt",
+        "corrupted",
+        "destroyed"
+      ],
+      "intro": "English ‘destroy’ hides two different Hebrew pictures in the flood story. מָחָה (machah) is to wipe away, to blot out, like wiping writing off a tablet (6:7; 7:4, 23). שָׁחַת (shachat) is to ruin, to spoil, to corrupt — and it is used both for what people did and for what God does: the earth ‘was corrupt’ (shachat), all flesh ‘had corrupted’ (shachat) its way, so God will ‘destroy’ (shachat) it (6:11–13). Judgement gives sin its own result.",
+      "members": [
+        {
+          "strongs": "H4229",
+          "sense": "To wipe out, to blot out — to erase completely.",
+          "anchor": "Genesis 6:7",
+          "en": "destroy"
+        },
+        {
+          "strongs": "H7843",
+          "sense": "To ruin, to spoil, to corrupt; to destroy.",
+          "anchor": "Genesis 6:13",
+          "en": "destroy"
+        },
+        {
+          "strongs": "H8045",
+          "sense": "To destroy, to wipe out completely.",
+          "anchor": "Genesis 34:30",
+          "en": "destroyed"
+        }
+      ]
+    },
+    {
+      "id": "righteous-hebrew",
+      "name": "Righteous & Righteousness",
+      "lang": "Hebrew",
+      "english": [
+        "righteous",
+        "righteousness"
+      ],
+      "intro": "צַדִּיק (tsaddiq) is righteous, just — someone who is in the right before God and lives rightly with others. צְדָקָה (tsedaqah) is righteousness, right standing and right living. Noah is the first person called tsaddiq (6:9); Abraham’s faith is ‘credited to him for righteousness’ (tsedaqah, 15:6) — the verse Paul builds on in Romans 4.",
+      "members": [
+        {
+          "strongs": "H6662",
+          "sense": "Righteous, just — in the right, and living rightly.",
+          "anchor": "Genesis 6:9",
+          "en": "righteous"
+        },
+        {
+          "strongs": "H6666",
+          "sense": "Righteousness — right standing and right conduct.",
+          "anchor": "Genesis 15:6",
+          "en": "righteousness"
+        },
+        {
+          "strongs": "H6663",
+          "sense": "To be righteous, to be in the right; to justify.",
+          "anchor": "Genesis 38:26",
+          "en": "more righteous"
+        }
+      ]
+    },
+    {
+      "id": "fear-hebrew",
+      "name": "Fear, Dread & Terror",
+      "lang": "Hebrew",
+      "english": [
+        "afraid",
+        "fear",
+        "dread",
+        "terror",
+        "trembled",
+        "terrified"
+      ],
+      "intro": "Hebrew has many words for fear. יָרֵא (yare) is the common verb: to be afraid — and also to revere, as in ‘the fear of the LORD’. מוֹרָא (mora) is fear, awe, the fear something inspires. חַת (chath) is dread, terror that shatters. פַּחַד (pachad) is sudden alarm, trembling — Jacob even calls God ‘the Fear of Isaac’ (31:42). אֵימָה (eymah) is terror, horror, like the darkness that fell on Abram (15:12).",
+      "members": [
+        {
+          "strongs": "H3372",
+          "sense": "To fear, to be afraid; also to revere — the fear of the LORD.",
+          "anchor": "Genesis 3:10",
+          "en": "afraid"
+        },
+        {
+          "strongs": "H4172",
+          "sense": "Fear, awe — the fear something inspires.",
+          "anchor": "Genesis 9:2",
+          "en": "fear"
+        },
+        {
+          "strongs": "H2844",
+          "sense": "Dread, terror that shatters.",
+          "anchor": "Genesis 9:2",
+          "en": "dread"
+        },
+        {
+          "strongs": "H6343",
+          "sense": "Sudden alarm, trembling; the object of reverent fear.",
+          "anchor": "Genesis 31:42",
+          "en": "fear"
+        },
+        {
+          "strongs": "H367",
+          "sense": "Terror, horror.",
+          "anchor": "Genesis 15:12",
+          "en": "terror"
+        },
+        {
+          "strongs": "H3374",
+          "sense": "Fear, reverence — ‘the fear of God’, awe that shapes how one lives.",
+          "anchor": "Genesis 20:11",
+          "en": "fear"
+        },
+        {
+          "strongs": "H3373",
+          "sense": "Fearing, reverent — one who fears God.",
+          "anchor": "Genesis 22:12",
+          "en": "fear"
+        },
+        {
+          "strongs": "H2729",
+          "sense": "To tremble, to shudder with fear.",
+          "anchor": "Genesis 27:33",
+          "en": "trembled"
+        },
+        {
+          "strongs": "H2847",
+          "sense": "Terror, dread — a fear that paralyses.",
+          "anchor": "Genesis 35:5",
+          "en": "terror"
+        },
+        {
+          "strongs": "H926",
+          "sense": "To be terrified, dismayed, suddenly alarmed.",
+          "anchor": "Genesis 45:3",
+          "en": "terrified"
+        }
+      ]
+    },
+    {
+      "id": "servant-hebrew",
+      "name": "Servant, Maidservant & Slave",
+      "lang": "Hebrew",
+      "english": [
+        "servant",
+        "servants",
+        "household",
+        "ministered"
+      ],
+      "intro": "English ‘servant’ hides three words in Genesis. עֶבֶד (eved), from עָבַד, to work and serve, is a servant or slave — and also a title of honour: Abraham, Moses and David are called ‘the servant of the LORD’. שִׁפְחָה (shiphchah) is a female servant of the household, like Hagar (16:1). אָמָה (amah) is a maidservant or slave woman, often one who could become a wife (21:10).",
+      "members": [
+        {
+          "strongs": "H5650",
+          "sense": "Servant, slave — and the honour title ‘servant of the LORD’.",
+          "anchor": "Genesis 9:25",
+          "en": "servant"
+        },
+        {
+          "strongs": "H8198",
+          "sense": "A female servant of the household, a maid.",
+          "anchor": "Genesis 16:1",
+          "en": "servant"
+        },
+        {
+          "strongs": "H519",
+          "sense": "A maidservant, a slave woman.",
+          "anchor": "Genesis 21:10",
+          "en": "servant"
+        },
+        {
+          "strongs": "H5657",
+          "sense": "Service; a household of servants.",
+          "anchor": "Genesis 26:14",
+          "en": "household"
+        },
+        {
+          "strongs": "H8334",
+          "sense": "To minister, to serve as an attendant — personal service, later of priests before God.",
+          "anchor": "Genesis 39:4",
+          "en": "ministered"
+        }
+      ]
+    },
+    {
+      "id": "divide-hebrew",
+      "name": "Divide, Separate & Spread",
+      "lang": "Hebrew",
+      "english": [
+        "divided",
+        "divide",
+        "separated"
+      ],
+      "intro": "English ‘divide’ hides three Hebrew words in Genesis. בָּדַל (badal) is to separate, to set apart — God divides light from darkness and the waters from the waters, bringing order (1:4–7). פָּרַד (parad) is to spread apart, to branch off — the nations ‘divided’ and spread over the earth (10:5, 32), and two peoples ‘separated’ from Rebekah’s womb (25:23). פָּלַג (palag) is to split — in Peleg’s days ‘the earth was divided’ (10:25), perhaps by the scattering at Babel.",
+      "members": [
+        {
+          "strongs": "H914",
+          "sense": "To separate, to set apart — dividing to bring order.",
+          "anchor": "Genesis 1:4",
+          "en": "divided"
+        },
+        {
+          "strongs": "H6504",
+          "sense": "To spread apart, to branch off, to separate.",
+          "anchor": "Genesis 10:5",
+          "en": "divided"
+        },
+        {
+          "strongs": "H6385",
+          "sense": "To split, to divide.",
+          "anchor": "Genesis 10:25",
+          "en": "divided"
+        },
+        {
+          "strongs": "H2505",
+          "sense": "To divide, to share out, to apportion — also to divide forces for battle.",
+          "anchor": "Genesis 14:15",
+          "en": "divided"
+        },
+        {
+          "strongs": "H1334",
+          "sense": "To cut in two, to cut in pieces — as in cutting a covenant.",
+          "anchor": "Genesis 15:10",
+          "en": "divided"
+        },
+        {
+          "strongs": "H2673",
+          "sense": "To divide in two, to halve.",
+          "anchor": "Genesis 32:7",
+          "en": "divided"
+        }
+      ]
+    },
+    {
+      "id": "nation-hebrew",
+      "name": "Nation, People & Peoples",
+      "lang": "Hebrew",
+      "english": [
+        "nations",
+        "people",
+        "peoples"
+      ],
+      "intro": "גּוֹי (goy) is a nation — a people with its own land and government; in the plural, ‘the nations’, it comes to mean the Gentiles. עַם (am) is a people bound by kinship and belonging — later ‘my people’ Israel. לְאֹם (leom) is a people or population, often in poetry. Rebekah hears of two goyim and two leummim in her womb (25:23).",
+      "members": [
+        {
+          "strongs": "H1471",
+          "sense": "Nation — a people with its own land; ‘the nations’, the Gentiles.",
+          "anchor": "Genesis 10:5",
+          "en": "nations"
+        },
+        {
+          "strongs": "H5971",
+          "sense": "People — those bound by kinship and belonging; ‘my people’.",
+          "anchor": "Genesis 11:6",
+          "en": "people"
+        },
+        {
+          "strongs": "H3816",
+          "sense": "A people, a population (often poetic).",
+          "anchor": "Genesis 25:23",
+          "en": "peoples"
+        },
+        {
+          "strongs": "H523",
+          "sense": "A people, a tribe — a clan-community.",
+          "anchor": "Genesis 25:16",
+          "en": "nations"
+        }
+      ]
+    },
+    {
+      "id": "language-hebrew",
+      "name": "Language, Tongue & Lip",
+      "lang": "Hebrew",
+      "english": [
+        "language",
+        "languages",
+        "speech"
+      ],
+      "intro": "English ‘language’ hides two Hebrew pictures. לָשׁוֹן (lashon) is the tongue, and so a language — the word in the Table of Nations, where each people has its own tongue (10:5, 20, 31). שָׂפָה (saphah) is the lip, and so speech or language — the word at Babel, where ‘the whole earth was of one language’ until God confused their lip (11:1–9). Zephaniah promises that God will give the peoples ‘a pure language’ (saphah) to call on His name.",
+      "members": [
+        {
+          "strongs": "H3956",
+          "sense": "Tongue, language — the speech of a people.",
+          "anchor": "Genesis 10:5",
+          "en": "language"
+        },
+        {
+          "strongs": "H8193",
+          "sense": "Lip, and so speech, language; also an edge or shore.",
+          "anchor": "Genesis 11:1",
+          "en": "language"
+        }
+      ]
+    },
+    {
+      "id": "sojourn-hebrew",
+      "name": "Sojourner, Stranger & Pilgrim",
+      "lang": "Hebrew",
+      "english": [
+        "foreigner",
+        "stranger",
+        "pilgrimage",
+        "foreigners"
+      ],
+      "intro": "Abraham’s family live as guests in a land not yet theirs, and Hebrew has several words for it. גּוּר (gur) is to sojourn, to live as a foreigner (12:10). גֵּר (ger) is a stranger, a resident alien without land rights. תּוֹשָׁב (toshav) is a temporary resident, a settler — Abraham calls himself both ger and toshav (23:4). מָגוּר (magor) is the place or time of sojourning — Jacob calls his whole life ‘my pilgrimage’ (47:9). Hebrews 11:13 picks up the theme: they confessed they were ‘strangers and pilgrims on the earth’.",
+      "members": [
+        {
+          "strongs": "H1481",
+          "sense": "To sojourn, to live as a foreigner — a guest in another land.",
+          "anchor": "Genesis 12:10",
+          "en": "foreigner"
+        },
+        {
+          "strongs": "H1616",
+          "sense": "A stranger, a resident alien without land of his own.",
+          "anchor": "Genesis 23:4",
+          "en": "stranger"
+        },
+        {
+          "strongs": "H8453",
+          "sense": "A temporary resident, a settler.",
+          "anchor": "Genesis 23:4",
+          "en": "foreigner"
+        },
+        {
+          "strongs": "H4033",
+          "sense": "Sojourning, pilgrimage — a life lived as a guest.",
+          "anchor": "Genesis 47:9",
+          "en": "pilgrimage"
+        },
+        {
+          "strongs": "H5236",
+          "sense": "Foreignness, foreign — an outsider from another people (‘son of a foreigner’).",
+          "anchor": "Genesis 17:12",
+          "en": "foreigner"
+        },
+        {
+          "strongs": "H5237",
+          "sense": "Foreign, a foreigner — a stranger who does not belong.",
+          "anchor": "Genesis 31:15",
+          "en": "foreigners"
+        }
+      ]
+    },
+    {
+      "id": "strife-hebrew",
+      "name": "Strife, Quarrel & Contention",
+      "lang": "Hebrew",
+      "english": [
+        "strife",
+        "quarrel",
+        "argued",
+        "contended"
+      ],
+      "intro": "רִיב (riv) is a quarrel, a dispute — even a lawsuit; the herdsmen of Abram and Lot had riv over pasture (13:7). מְרִיבָה (merivah), from the same root, is strife, contention — the word that names Meribah, the place where Israel quarrelled with God over water (Exodus 17:7). Abram’s answer to strife is to yield: ‘let there be no strife between you and me’.",
+      "members": [
+        {
+          "strongs": "H7379",
+          "sense": "A quarrel, a dispute, a contention — also a legal case.",
+          "anchor": "Genesis 13:7",
+          "en": "strife"
+        },
+        {
+          "strongs": "H4808",
+          "sense": "Strife, contention, quarrelling.",
+          "anchor": "Genesis 13:8",
+          "en": "strife"
+        },
+        {
+          "strongs": "H7378",
+          "sense": "To strive, to quarrel, to contend — to bring a dispute.",
+          "anchor": "Genesis 26:20",
+          "en": "argued"
+        },
+        {
+          "strongs": "H6229",
+          "sense": "To quarrel, to press upon someone in dispute.",
+          "anchor": "Genesis 26:20",
+          "en": "contended"
+        }
+      ]
+    },
+    {
+      "id": "word-hebrew",
+      "name": "Word, Speech & Saying",
+      "lang": "Hebrew",
+      "english": [
+        "word",
+        "speech",
+        "because"
+      ],
+      "intro": "דָּבָר (davar) is a word — and also a thing, a matter, an event: in Hebrew thought a word spoken by God is an action that happens. ‘The word of Yahweh came to Abram’ (15:1) is the great prophetic formula. אִמְרָה (imrah) is a saying, an utterance, speech — Lamech’s ‘speech’ (4:23), and in the Psalms ‘the word of the LORD is tried’.",
+      "members": [
+        {
+          "strongs": "H1697",
+          "sense": "Word, matter, thing — a spoken word, or the event it speaks of.",
+          "anchor": "Genesis 15:1",
+          "en": "word"
+        },
+        {
+          "strongs": "H565",
+          "sense": "A saying, an utterance, speech.",
+          "anchor": "Genesis 4:23",
+          "en": "speech"
+        }
+      ]
+    },
+    {
+      "id": "judge-hebrew",
+      "name": "Judge, Judgement & Justice",
+      "lang": "Hebrew",
+      "english": [
+        "judge",
+        "Judge",
+        "justice"
+      ],
+      "intro": "דִּין (din) is to judge, to plead a cause, to vindicate — God will ‘judge’ the nation that enslaves Abram’s offspring (15:14). שָׁפַט (shaphat) is to judge, to rule, to put right — Abraham calls God ‘the Judge of all the earth’ (18:25). מִשְׁפָּט (mishpat) is justice, a just decision, what is right — Abraham’s household is to keep the way of the LORD ‘to do righteousness and justice’ (18:19).",
+      "members": [
+        {
+          "strongs": "H1777",
+          "sense": "To judge, to plead a cause, to vindicate.",
+          "anchor": "Genesis 15:14",
+          "en": "judge"
+        },
+        {
+          "strongs": "H8199",
+          "sense": "To judge, to govern, to put right; a judge.",
+          "anchor": "Genesis 18:25",
+          "en": "Judge"
+        },
+        {
+          "strongs": "H4941",
+          "sense": "Justice, judgement — a right decision, what is right.",
+          "anchor": "Genesis 18:19",
+          "en": "justice"
+        }
+      ]
+    },
+    {
+      "id": "afflict-hebrew",
+      "name": "Afflict, Affliction & the Poor",
+      "lang": "Hebrew",
+      "english": [
+        "afflict",
+        "affliction",
+        "poor",
+        "dealt harshly",
+        "submit",
+        "distress"
+      ],
+      "intro": "עָנָה (anah) is to press down, to afflict, to humble — Egypt will ‘afflict’ Israel (15:13); Sarai ‘dealt harshly’ with Hagar (16:6); and in its reflexive form it means to humble oneself, to ‘submit’ (16:9). עֳנִי (oni) is affliction, misery — the LORD ‘heard your affliction’ (16:11) and ‘saw the affliction of my people’ in Egypt (Exodus 3:7). עָנִי (ani) is the poor, the afflicted one, whom God’s law protects (Exodus 22:25). The God of the Bible hears the afflicted.",
+      "members": [
+        {
+          "strongs": "H6031",
+          "sense": "To press down, to afflict, to humble; (reflexive) to humble oneself, submit.",
+          "anchor": "Genesis 15:13",
+          "en": "afflict"
+        },
+        {
+          "strongs": "H6040",
+          "sense": "Affliction, misery, being pressed down.",
+          "anchor": "Genesis 16:11",
+          "en": "affliction"
+        },
+        {
+          "strongs": "H6041",
+          "sense": "Poor, afflicted, humble — the one who is pressed down.",
+          "anchor": "Exodus 22:25",
+          "en": "poor"
+        },
+        {
+          "strongs": "H6869",
+          "sense": "Distress, trouble — tightness, a narrow place.",
+          "anchor": "Genesis 35:3",
+          "en": "distress"
+        }
+      ]
+    },
+    {
+      "id": "whole-hebrew",
+      "name": "Whole, Blameless & Complete",
+      "lang": "Hebrew",
+      "english": [
+        "blameless",
+        "quiet",
+        "full",
+        "perfect",
+        "complete",
+        "integrity",
+        "peace",
+        "rewarded",
+        "spent"
+      ],
+      "intro": "תָּמִים (tamim) is whole, complete, without blemish — used of sacrificial animals ‘without defect’, and of people who are wholehearted and blameless before God: Noah (6:9), and Abram, told ‘walk before me, and be blameless’ (17:1). It does not mean sinless, but undivided. תָּם (tam) is plain, simple, whole-hearted — Jacob was ‘a quiet man’ (25:27); Job was ‘blameless’. שָׁלֵם (shalem) is whole, complete, full, at peace — the root of shalom: the Amorites’ iniquity was ‘not yet full’ (15:16).",
+      "members": [
+        {
+          "strongs": "H8549",
+          "sense": "Whole, complete, without blemish; blameless, wholehearted.",
+          "anchor": "Genesis 17:1",
+          "en": "blameless"
+        },
+        {
+          "strongs": "H8535",
+          "sense": "Plain, simple, whole-hearted; complete, blameless.",
+          "anchor": "Genesis 25:27",
+          "en": "quiet"
+        },
+        {
+          "strongs": "H8003",
+          "sense": "Whole, complete, full; at peace — the root of shalom.",
+          "anchor": "Genesis 15:16",
+          "en": "full"
+        },
+        {
+          "strongs": "H8537",
+          "sense": "Integrity, completeness, innocence — wholeness of heart.",
+          "anchor": "Genesis 20:5",
+          "en": "integrity"
+        },
+        {
+          "strongs": "H7965",
+          "sense": "Peace, wholeness, well-being — shalom: everything as it should be.",
+          "anchor": "Genesis 26:29",
+          "en": "peace"
+        },
+        {
+          "strongs": "H7999",
+          "sense": "To be whole, to make complete; to repay, to make restitution — to make things whole again.",
+          "anchor": "Genesis 44:4",
+          "en": "rewarded"
+        },
+        {
+          "strongs": "H8552",
+          "sense": "To be complete, to come to an end; to be finished — the verb of תָּמִים.",
+          "anchor": "Genesis 47:15",
+          "en": "spent"
+        }
+      ]
+    },
+    {
+      "id": "cry-hebrew",
+      "name": "Cry, Outcry & Call for Help",
+      "lang": "Hebrew",
+      "english": [
+        "cries",
+        "cry",
+        "cried",
+        "reports"
+      ],
+      "intro": "Hebrew has two closely related pairs for crying out in distress. צָעַק (tsaaq) is to cry out, to shriek for help — Abel’s blood ‘cries’ from the ground (4:10); צְעָקָה (tseaqah) is the outcry, the cry of the oppressed reaching God (18:21; Exodus 3:9). זָעַק (zaaq) is to cry out, call for help — Israel ‘cried’ in Egypt (Exodus 2:23); זְעָקָה (zeaqah) is the outcry — ‘the cry of Sodom and Gomorrah is great’ (18:20). In every case God hears the cry and acts.",
+      "members": [
+        {
+          "strongs": "H6817",
+          "sense": "To cry out, to shriek for help.",
+          "anchor": "Genesis 4:10",
+          "en": "cries"
+        },
+        {
+          "strongs": "H6818",
+          "sense": "An outcry, a cry of distress.",
+          "anchor": "Genesis 18:21",
+          "en": "reports"
+        },
+        {
+          "strongs": "H2201",
+          "sense": "An outcry, a cry for help.",
+          "anchor": "Genesis 18:20",
+          "en": "cry"
+        },
+        {
+          "strongs": "H2199",
+          "sense": "To cry out, to call for help.",
+          "anchor": "Exodus 2:23",
+          "en": "cried"
+        }
+      ]
+    },
+    {
+      "id": "pray-hebrew",
+      "name": "Pray, Plead & Entreat",
+      "lang": "Hebrew",
+      "english": [
+        "pray",
+        "prayed",
+        "entreated",
+        "entreat"
+      ],
+      "intro": "פָּלַל (palal) is to pray, to intercede — at root, to bring a case before a judge for someone: Abraham, as a prophet, ‘will pray for you’ (20:7, 17). עָתַר (atar) is to entreat, to plead earnestly — Isaac ‘entreated’ Yahweh for barren Rebekah, and God ‘was entreated’ (25:21). Both show prayer as pleading with a God who listens.",
+      "members": [
+        {
+          "strongs": "H6419",
+          "sense": "To pray, to intercede — to plead a case before God for someone.",
+          "anchor": "Genesis 20:7",
+          "en": "pray"
+        },
+        {
+          "strongs": "H6279",
+          "sense": "To entreat, to plead earnestly in prayer.",
+          "anchor": "Genesis 25:21",
+          "en": "entreated"
+        },
+        {
+          "strongs": "H6293",
+          "sense": "To meet; to intercede, to press a request on someone’s behalf.",
+          "anchor": "Genesis 23:8",
+          "en": "entreat"
+        }
+      ]
+    },
+    {
+      "id": "children-hebrew",
+      "name": "Child, Boy & Youth",
+      "lang": "Hebrew",
+      "english": [
+        "child",
+        "boy",
+        "young man",
+        "young men",
+        "little ones",
+        "youth"
+      ],
+      "intro": "יֶלֶד (yeled) is ‘one born’ — a child, seen from the side of birth and family: ‘The child grew, and was weaned’ (21:8). נַעַר (naar) is a boy or youth, seen from the side of age and activity — a lad, often a young servant: God ‘heard the voice of the boy’ (21:17). Genesis 21 uses both of Ishmael: yeled when Hagar cannot bear to watch her child die (21:16), naar when God hears and answers.",
+      "members": [
+        {
+          "strongs": "H3206",
+          "sense": "A child, one born — offspring, a lad, seen in relation to birth and family.",
+          "anchor": "Genesis 21:8",
+          "en": "child"
+        },
+        {
+          "strongs": "H5288",
+          "sense": "A boy, a youth — a lad from infancy to young manhood, often a servant.",
+          "anchor": "Genesis 21:12",
+          "en": "boy"
+        },
+        {
+          "strongs": "H2945",
+          "sense": "Little ones — the small children of a household.",
+          "anchor": "Genesis 34:29",
+          "en": "little ones"
+        },
+        {
+          "strongs": "H5271",
+          "sense": "Youth — the years of boyhood and early life.",
+          "anchor": "Genesis 46:34",
+          "en": "youth"
+        }
+      ]
+    },
+    {
+      "id": "maiden-hebrew",
+      "name": "Young Woman, Virgin & Maiden",
+      "lang": "Hebrew",
+      "english": [
+        "young lady",
+        "virgin",
+        "maiden",
+        "ladies"
+      ],
+      "intro": "נַעֲרָה (naarah) is a girl, a young woman — the feminine of נַעַר, boy: ‘the young lady to whom I will say’ (24:14). בְּתוּלָה (betulah) is a virgin, a young woman not yet married: ‘a virgin. No man had known her’ (24:16). עַלְמָה (almah) is a maiden of marriageable age (24:43) — the word of Isaiah’s sign, ‘the almah shall conceive’, which Matthew reads with the Greek παρθένος, virgin. Genesis 24 uses all three of Rebekah.",
+      "members": [
+        {
+          "strongs": "H5291",
+          "sense": "A girl, a young woman — the feminine of naar.",
+          "anchor": "Genesis 24:14",
+          "en": "young lady"
+        },
+        {
+          "strongs": "H1330",
+          "sense": "A virgin; a young woman not yet married.",
+          "anchor": "Genesis 24:16",
+          "en": "virgin"
+        },
+        {
+          "strongs": "H5959",
+          "sense": "A maiden, a young woman of marriageable age.",
+          "anchor": "Genesis 24:43",
+          "en": "maiden"
+        }
+      ]
+    },
+    {
+      "id": "law-hebrew",
+      "name": "Law, Commandment & Statute",
+      "lang": "Hebrew",
+      "english": [
+        "laws",
+        "commandments",
+        "statutes",
+        "requirements",
+        "statute",
+        "ruler’s staff"
+      ],
+      "intro": "Genesis 26:5 lists four words for God’s will that Abraham kept. תּוֹרָה (torah) is instruction, teaching — a father’s direction, later the Law of Moses: ‘my laws’. מִצְוָה (mitsvah) is a command, a specific order: ‘my commandments’. חֻקָּה (chuqqah) and חֹק (choq) are statutes, fixed decrees engraved and settled (Exodus 15:25). מִשְׁמֶרֶת (mishmeret) is a charge to be guarded, an obligation: ‘my requirements’. Together they describe a life shaped by God’s word — centuries before Sinai.",
+      "members": [
+        {
+          "strongs": "H8451",
+          "sense": "Instruction, teaching, law — torah; later the Law of Moses.",
+          "anchor": "Genesis 26:5",
+          "en": "laws"
+        },
+        {
+          "strongs": "H4687",
+          "sense": "A command, a commandment — a specific order to be obeyed.",
+          "anchor": "Genesis 26:5",
+          "en": "commandments"
+        },
+        {
+          "strongs": "H2708",
+          "sense": "A statute, a fixed decree or ordinance.",
+          "anchor": "Genesis 26:5",
+          "en": "statutes"
+        },
+        {
+          "strongs": "H2706",
+          "sense": "A statute, a decree; a fixed portion or limit.",
+          "anchor": "Exodus 15:25",
+          "en": "statute"
+        },
+        {
+          "strongs": "H4931",
+          "sense": "A charge, an obligation to be kept; a watch, a guard.",
+          "anchor": "Genesis 26:5",
+          "en": "requirements"
+        },
+        {
+          "strongs": "H2710",
+          "sense": "To engrave, to decree; as a noun, a lawgiver, a ruler’s staff.",
+          "anchor": "Genesis 49:10",
+          "en": "ruler’s staff"
+        }
+      ]
+    },
+    {
+      "id": "jealous-hebrew",
+      "name": "Jealousy, Envy & Zeal",
+      "lang": "Hebrew",
+      "english": [
+        "envied",
+        "jealous"
+      ],
+      "intro": "קָנָא (qana) is to be zealous, burning with intense feeling for what one considers one’s own — for good (zeal) or for ill (envy): ‘The Philistines envied him’ (26:14). קַנָּא (qanna) describes God Himself as ‘a jealous God’ (Exodus 20:5) — not petty envy but the exclusive, protective love of a husband for his covenant people. One root covers human envy, holy zeal and divine jealousy; the context tells which.",
+      "members": [
+        {
+          "strongs": "H7065",
+          "sense": "To be zealous or jealous; in a bad sense, to envy.",
+          "anchor": "Genesis 26:14",
+          "en": "envied"
+        },
+        {
+          "strongs": "H7067",
+          "sense": "Jealous — used only of God’s exclusive covenant love.",
+          "anchor": "Exodus 20:5",
+          "en": "jealous"
+        }
+      ]
+    },
+    {
+      "id": "deceive-hebrew",
+      "name": "Deceive, Trick & Mislead",
+      "lang": "Hebrew",
+      "english": [
+        "deceived",
+        "deceiver",
+        "deceit",
+        "conspired"
+      ],
+      "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
+      "members": [
+        {
+          "strongs": "H5377",
+          "sense": "To beguile, to deceive, to lead astray by false hope.",
+          "anchor": "Genesis 3:13",
+          "en": "deceived"
+        },
+        {
+          "strongs": "H8591",
+          "sense": "To mock, to deceive — to play the trickster.",
+          "anchor": "Genesis 27:12",
+          "en": "deceiver"
+        },
+        {
+          "strongs": "H4820",
+          "sense": "Deceit, fraud, treachery.",
+          "anchor": "Genesis 27:35",
+          "en": "deceit"
+        },
+        {
+          "strongs": "H7411",
+          "sense": "To deceive, to betray, to cheat.",
+          "anchor": "Genesis 29:25",
+          "en": "deceived"
+        },
+        {
+          "strongs": "H2048",
+          "sense": "To deceive by trifling, to cheat repeatedly.",
+          "anchor": "Genesis 31:7",
+          "en": "deceived"
+        },
+        {
+          "strongs": "H5230",
+          "sense": "To act treacherously, to plot, to defraud.",
+          "anchor": "Genesis 37:18",
+          "en": "conspired"
+        }
+      ]
+    },
+    {
+      "id": "hate-hebrew",
+      "name": "Hate & Hold a Grudge",
+      "lang": "Hebrew",
+      "english": [
+        "hate",
+        "hated",
+        "hate us"
+      ],
+      "intro": "שָׂנֵא (sane) is to hate — the common word for active dislike and rejection: Joseph’s brothers ‘hated him’ (37:4). It can also mean ‘to love less’, to set aside in favour of another. שָׂטַם (satam) is to hold a grudge, to nurse a lasting hostility — related to שָׂטַן (satan), to oppose: ‘Esau hated Jacob’ (27:41), and the brothers fear ‘Joseph will hate us’ (50:15). sane is the feeling; satam is the grudge kept.",
+      "members": [
+        {
+          "strongs": "H8130",
+          "sense": "To hate; to reject, to love less.",
+          "anchor": "Genesis 37:4",
+          "en": "hated"
+        },
+        {
+          "strongs": "H7852",
+          "sense": "To hold a grudge, to bear lasting hostility against someone.",
+          "anchor": "Genesis 27:41",
+          "en": "hated"
+        }
+      ]
+    },
+    {
+      "id": "wine-hebrew",
+      "name": "Wine & New Wine",
+      "lang": "Hebrew",
+      "english": [
+        "wine",
+        "new wine"
+      ],
+      "intro": "יַיִן (yayin) is wine, fermented — the drink of feasts and offerings, and of drunkenness: Noah ‘drank of the wine’ (9:21); Melchizedek brought bread and wine (14:18). תִּירוֹשׁ (tirosh) is new wine, fresh grape juice just pressed — a sign of the harvest blessing: ‘plenty of grain and new wine’ (27:28). yayin is in the cup; tirosh is in the vat.",
+      "members": [
+        {
+          "strongs": "H3196",
+          "sense": "Wine, fermented; by extension, drunkenness.",
+          "anchor": "Genesis 27:25",
+          "en": "wine"
+        },
+        {
+          "strongs": "H8492",
+          "sense": "New wine, fresh grape juice — the harvest’s blessing.",
+          "anchor": "Genesis 27:28",
+          "en": "new wine"
+        }
+      ]
+    },
+    {
+      "id": "assembly-hebrew",
+      "name": "Assembly, Company & Congregation",
+      "lang": "Hebrew",
+      "english": [
+        "company",
+        "congregation",
+        "assembly"
+      ],
+      "intro": "קָהָל (qahal) is an assembly called together — a gathered company: Isaac prays that Jacob will become ‘a company of peoples’ (28:3). In the Greek Old Testament it is usually ἐκκλησία, the word the New Testament uses for the church. עֵדָה (edah) is the congregation as a standing community, appointed and accountable: ‘all the congregation of Israel’ (Exodus 12:3). Exodus 12:6 puts both together: ‘the whole assembly of the congregation’.",
+      "members": [
+        {
+          "strongs": "H6951",
+          "sense": "An assembly, a company called together; the gathered people.",
+          "anchor": "Genesis 28:3",
+          "en": "company"
+        },
+        {
+          "strongs": "H5712",
+          "sense": "A congregation, the appointed community.",
+          "anchor": "Exodus 12:3",
+          "en": "congregation"
+        }
+      ]
+    },
+    {
+      "id": "gather-hebrew",
+      "name": "Gather & Assemble",
+      "lang": "Hebrew",
+      "english": [
+        "gather",
+        "gathered",
+        "assemble"
+      ],
+      "intro": "Two Hebrew verbs gather. אָסַף (asaph) is to gather in, to collect and take to oneself — food into the ark, flocks at the well, and, most tenderly, a man ‘gathered to his people’ at death (25:8). קָבַץ (qavats) is to grasp together, to assemble scattered things into one place — Joseph ‘gathered up’ grain (41:48), and the prophets use it for God regathering His scattered people. Jacob uses both in one breath: ‘Gather yourselves together… Assemble yourselves’ (49:1–2).",
+      "members": [
+        {
+          "strongs": "H622",
+          "sense": "To gather in, collect, take to oneself; to be gathered to one’s people in death.",
+          "anchor": "Genesis 25:8",
+          "en": "gathered"
+        },
+        {
+          "strongs": "H6908",
+          "sense": "To grasp together, assemble, collect into one place.",
+          "anchor": "Genesis 41:48",
+          "en": "gathered up"
+        }
+      ]
+    },
+    {
+      "id": "praise-hebrew",
+      "name": "Praise & Give Thanks",
+      "lang": "Hebrew",
+      "english": [
+        "praise",
+        "praised"
+      ],
+      "intro": "הָלַל (halal) is to praise, to boast, to make a shining show of someone — the root of ‘hallelujah’: Pharaoh’s princes ‘praised’ Sarai’s beauty (12:15). יָדָה (yadah) is to praise by confessing, to give thanks — at root ‘to throw out the hand’, acknowledging openly: ‘This time will I praise Yahweh’ (29:35), and so Judah’s name; ‘Judah, your brothers will praise you’ (49:8). halal celebrates; yadah confesses and thanks.",
+      "members": [
+        {
+          "strongs": "H1984",
+          "sense": "To praise, to boast of, to celebrate — the root of hallelujah.",
+          "anchor": "Genesis 12:15",
+          "en": "praised"
+        },
+        {
+          "strongs": "H3034",
+          "sense": "To praise, to give thanks, to confess openly.",
+          "anchor": "Genesis 29:35",
+          "en": "praise"
+        }
+      ]
+    },
+    {
+      "id": "wages-hebrew",
+      "name": "Wages, Hire & Reward",
+      "lang": "Hebrew",
+      "english": [
+        "wages",
+        "hire",
+        "reward"
+      ],
+      "intro": "שָׂכָר (sakar) is pay for work done, hire — and so ‘reward’: God tells Abram, ‘I am your shield, your exceedingly great reward’ (15:1); Leah calls her son Issachar because ‘God has given me my hire’ (30:18). מַשְׂכֹּרֶת (maskoret) is wages, the agreed payment, the word of Laban’s bargaining: ‘what will your wages be?’ (29:15), wages he ‘changed ten times’ (31:7). God Himself is the reward no employer can cheat.",
+      "members": [
+        {
+          "strongs": "H7939",
+          "sense": "Hire, wages, reward — payment for work.",
+          "anchor": "Genesis 30:18",
+          "en": "hire"
+        },
+        {
+          "strongs": "H4909",
+          "sense": "Wages, the agreed payment; a reward.",
+          "anchor": "Genesis 29:15",
+          "en": "wages"
+        }
+      ]
+    },
+    {
+      "id": "wrestle-hebrew",
+      "name": "Wrestle, Struggle & Strive",
+      "lang": "Hebrew",
+      "english": [
+        "wrestled",
+        "fought"
+      ],
+      "intro": "פָּתַל (patal) is to twist, to struggle — Rachel’s ‘wrestlings’ with her sister (30:8), a contest of rivalry. אָבַק (avaq) is to grapple in the dust, hand to hand — Jacob ‘wrestled with a man’ at the Jabbok (32:24), a play on Jacob (Yaaqov) and Jabbok (Yabboq). שָׂרָה (sarah) is to strive, to persist and prevail — ‘you have fought with God and with men, and have prevailed’ (32:28), the root of the name Israel.",
+      "members": [
+        {
+          "strongs": "H6617",
+          "sense": "To twist, to struggle — to wrestle in rivalry.",
+          "anchor": "Genesis 30:8",
+          "en": "wrestled"
+        },
+        {
+          "strongs": "H79",
+          "sense": "To grapple, to wrestle hand to hand in the dust.",
+          "anchor": "Genesis 32:24",
+          "en": "wrestled"
+        },
+        {
+          "strongs": "H8280",
+          "sense": "To strive, to persist, to prevail — the root of Israel.",
+          "anchor": "Genesis 32:28",
+          "en": "fought"
+        }
+      ]
+    },
+    {
+      "id": "clean-hebrew",
+      "name": "Clean, Unclean & Defile",
+      "lang": "Hebrew",
+      "english": [
+        "clean",
+        "unclean",
+        "defiled",
+        "purify"
+      ],
+      "intro": "טָהוֹר (tahor) is clean, pure — fit to come near God: Noah took seven pairs of ‘every clean animal’ (7:2). טָמֵא (tame) is the opposite: as an adjective, unclean, unfit for God’s presence (Haggai 2:13); as a verb, to defile, to make unclean — the word used three times of what Shechem did to Dinah (34:5, 13, 27). Clean and unclean are not about hygiene but about fitness to belong to the holy God.",
+      "members": [
+        {
+          "strongs": "H2889",
+          "sense": "Clean, pure — ceremonially and morally fit for God.",
+          "anchor": "Genesis 7:2",
+          "en": "clean"
+        },
+        {
+          "strongs": "H2930",
+          "sense": "To be or make unclean; to defile.",
+          "anchor": "Genesis 34:5",
+          "en": "defiled"
+        },
+        {
+          "strongs": "H2931",
+          "sense": "Unclean, defiled — unfit for God’s presence.",
+          "anchor": "Haggai 2:13",
+          "en": "unclean"
+        },
+        {
+          "strongs": "H2891",
+          "sense": "To be clean; to purify, to make oneself clean.",
+          "anchor": "Genesis 35:2",
+          "en": "purify"
+        }
+      ]
+    },
+    {
+      "id": "harlot-hebrew",
+      "name": "Prostitute & Prostitution",
+      "lang": "Hebrew",
+      "english": [
+        "prostitute",
+        "prostitution",
+        "played the prostitute"
+      ],
+      "intro": "זָנָה (zanah) is to commit sexual immorality, to prostitute oneself — Judah ‘thought that she was a prostitute’ (38:15); the prophets use it of Israel’s unfaithfulness to God. זְנוּנִים (zenunim) is prostitution, whoredom (38:24). קְדֵשָׁה (qedeshah) is literally ‘a consecrated woman’, from the root of holy — a shrine prostitute of the Canaanite cults: Hirah asks politely for ‘the qedeshah’ (38:21). The same root that means holy is twisted into its opposite.",
+      "members": [
+        {
+          "strongs": "H2181",
+          "sense": "To commit sexual immorality; to be a prostitute.",
+          "anchor": "Genesis 38:15",
+          "en": "prostitute"
+        },
+        {
+          "strongs": "H2183",
+          "sense": "Prostitution, whoredom; figuratively, idolatry.",
+          "anchor": "Genesis 38:24",
+          "en": "prostitution"
+        },
+        {
+          "strongs": "H6948",
+          "sense": "A shrine prostitute — a woman ‘consecrated’ to a Canaanite cult.",
+          "anchor": "Genesis 38:21",
+          "en": "prostitute"
+        }
+      ]
+    },
+    {
+      "id": "forget-hebrew",
+      "name": "Forget & Neglect",
+      "lang": "Hebrew",
+      "english": [
+        "forgot",
+        "forget",
+        "forgets",
+        "forgotten"
+      ],
+      "intro": "שָׁכַח (shakach) is to forget through inattention, to let something slip from mind: the cupbearer ‘forgot’ Joseph (40:23); the years of plenty ‘will be forgotten’ (41:30). נָשָׁה (nashah) is to make forget, to cause something to recede: Joseph names Manasseh because ‘God has made me forget all my toil’ (41:51). One forgetting is neglect; the other is healing.",
+      "members": [
+        {
+          "strongs": "H7911",
+          "sense": "To forget, to be oblivious through neglect or inattention.",
+          "anchor": "Genesis 40:23",
+          "en": "forgot"
+        },
+        {
+          "strongs": "H5382",
+          "sense": "To forget; causatively, to make forget, to cause to recede from memory.",
+          "anchor": "Genesis 41:51",
+          "en": "forget"
+        }
+      ]
+    },
+    {
+      "id": "remnant-hebrew",
+      "name": "Remain, Left & Remnant",
+      "lang": "Hebrew",
+      "english": [
+        "remained",
+        "left",
+        "remnant"
+      ],
+      "intro": "שָׁאַר (shaar) is to remain, to be left over: after the flood ‘only Noah was left’ (7:23). שְׁאֵרִית (sheerit) is the remnant — the part that survives disaster and carries the future: ‘God sent me before you to preserve for you a remnant in the earth’ (45:7). The prophets build on it: God always keeps a remnant through judgement.",
+      "members": [
+        {
+          "strongs": "H7604",
+          "sense": "To remain, to be left over; to leave behind.",
+          "anchor": "Genesis 7:23",
+          "en": "left"
+        },
+        {
+          "strongs": "H7611",
+          "sense": "A remnant, a surviving portion.",
+          "anchor": "Genesis 45:7",
+          "en": "remnant"
+        }
+      ]
+    },
+    {
+      "id": "sick-hebrew",
+      "name": "Sick, Disease & Heal",
+      "lang": "Hebrew",
+      "english": [
+        "sick",
+        "diseases",
+        "healed",
+        "heals"
+      ],
+      "intro": "חָלָה (chalah) is to be sick, weak, worn down: ‘your father is sick’ (48:1). מַחֲלֶה (machaleh) is sickness, disease: ‘I will put none of the diseases on you’ (Exodus 15:26). רָפָא (rapha) is to heal — properly to mend, to stitch together: ‘God healed Abimelech’ (20:17), and ‘I am Yahweh who heals you’ (Exodus 15:26). Weakness and disease are real; the God who heals is greater.",
+      "members": [
+        {
+          "strongs": "H2470",
+          "sense": "To be sick, weak, worn.",
+          "anchor": "Genesis 48:1",
+          "en": "sick"
+        },
+        {
+          "strongs": "H4245",
+          "sense": "Sickness, disease.",
+          "anchor": "Exodus 15:26",
+          "en": "diseases"
+        },
+        {
+          "strongs": "H7495",
+          "sense": "To heal, to mend, to make whole.",
+          "anchor": "Genesis 20:17",
+          "en": "healed"
+        }
+      ]
+    },
+    {
+      "id": "redeem-hebrew",
+      "name": "Redeem & Ransom",
+      "lang": "Hebrew",
+      "english": [
+        "redeemed",
+        "redeem"
+      ],
+      "intro": "גָּאַל (gaal) is to redeem as the next of kin — the family redeemer (goel) who buys back a relative’s land, frees him from slavery, or avenges his blood: Jacob calls God ‘the angel who has redeemed me from all evil’ (48:16). פָּדָה (padah) is to ransom, to release by paying a price: ‘you shall redeem all the firstborn of man among your sons’ (Exodus 13:13). gaal stresses the relationship; padah the price paid.",
+      "members": [
+        {
+          "strongs": "H1350",
+          "sense": "To redeem as next of kin; to buy back, avenge, deliver.",
+          "anchor": "Genesis 48:16",
+          "en": "redeemed"
+        },
+        {
+          "strongs": "H6299",
+          "sense": "To ransom, to redeem by paying a price; to release.",
+          "anchor": "Exodus 13:13",
+          "en": "redeem"
+        }
+      ]
+    },
+    {
+      "id": "salvation-hebrew",
+      "name": "Save & Salvation",
+      "lang": "Hebrew",
+      "english": [
+        "salvation",
+        "saved"
+      ],
+      "intro": "יָשַׁע (yasha) is to save, to deliver into a wide, safe place: ‘Yahweh saved Israel that day out of the hand of the Egyptians’ (Exodus 14:30). יְשׁוּעָה (yeshuah) is salvation, deliverance, victory — the noun: ‘I have waited for your salvation, Yahweh’ (49:18); ‘He has become my salvation’ (Exodus 15:2). The name Joshua — and Jesus — comes from this root: ‘Yahweh saves’.",
+      "members": [
+        {
+          "strongs": "H3444",
+          "sense": "Salvation, deliverance, victory.",
+          "anchor": "Genesis 49:18",
+          "en": "salvation"
+        },
+        {
+          "strongs": "H3467",
+          "sense": "To save, to deliver, to bring to safety.",
+          "anchor": "Exodus 14:30",
+          "en": "saved"
+        }
+      ]
+    },
+    {
+      "id": "tribe-hebrew",
+      "name": "Rod, Staff & Tribe",
+      "lang": "Hebrew",
+      "english": [
+        "tribes",
+        "scepter",
+        "staff"
+      ],
+      "intro": "Hebrew uses the word for a rod or staff to mean a tribe — the branch of a family, marked by its leader’s staff. שֵׁבֶט (shevet) is a rod, a sceptre, and a tribe: ‘The scepter will not depart from Judah’ (49:10); ‘one of the tribes of Israel’ (49:16). מַטֶּה (matteh) is a staff — Judah’s staff left with Tamar (38:18) — and later also a tribe. The sceptre of rule and the staff of identity belong together.",
+      "members": [
+        {
+          "strongs": "H7626",
+          "sense": "A rod, a sceptre; a tribe.",
+          "anchor": "Genesis 49:16",
+          "en": "tribes"
+        },
+        {
+          "strongs": "H4294",
+          "sense": "A staff, a rod; a branch; a tribe.",
+          "anchor": "Genesis 38:18",
+          "en": "staff"
+        }
+      ]
+    },
+    {
+      "id": "oath-hebrew",
+      "name": "Swear & Oath",
+      "lang": "Hebrew",
+      "english": [
+        "swear",
+        "swore",
+        "oath"
+      ],
+      "intro": "שָׁבַע (shava) is to swear — related to שֶׁבַע (sheva), seven, as if ‘to seven oneself’: at Beersheba, ‘the well of the oath’ or ‘of seven’, Abraham gives seven ewe lambs and says “I will swear” (21:24). שְׁבוּעָה (shevuah) is the oath sworn (24:8). אָלָה (alah) is an oath with a curse attached — the penalty invoked on the one who breaks it (24:41).",
+      "members": [
+        {
+          "strongs": "H7650",
+          "sense": "To swear, to bind oneself by an oath — as if by repeating it seven times.",
+          "anchor": "Genesis 21:24",
+          "en": "swear"
+        },
+        {
+          "strongs": "H7621",
+          "sense": "An oath, something sworn.",
+          "anchor": "Genesis 24:8",
+          "en": "oath"
+        },
+        {
+          "strongs": "H423",
+          "sense": "An oath with a curse attached; an imprecation.",
+          "anchor": "Genesis 24:41",
+          "en": "oath"
+        }
+      ]
+    },
+    {
+      "id": "witness-hebrew",
+      "name": "Witness & Testimony",
+      "lang": "Hebrew",
+      "english": [
+        "witness",
+        "solemnly warned"
+      ],
+      "intro": "עֵד (ed) is a witness — a person or thing that stands as evidence: the covenant heap of Jacob and Laban is ‘a witness between me and you’ (31:44). עֵדָה (edah) is testimony, a witness-token — the seven ewe lambs Abraham gives so ‘that it may be a witness to me, that I have dug this well’ (21:30).",
+      "members": [
+        {
+          "strongs": "H5707",
+          "sense": "A witness — a person or thing that gives evidence.",
+          "anchor": "Genesis 31:44",
+          "en": "witness"
+        },
+        {
+          "strongs": "H5713",
+          "sense": "Testimony, a witness-token.",
+          "anchor": "Genesis 21:30",
+          "en": "witness"
+        },
+        {
+          "strongs": "H5749",
+          "sense": "To testify, to warn solemnly — to bear witness, protest.",
+          "anchor": "Genesis 43:3",
+          "en": "solemnly warned"
+        }
+      ]
+    },
+    {
+      "id": "test-hebrew",
+      "name": "Test & Prove",
+      "lang": "Hebrew",
+      "english": [
+        "tested",
+        "test"
+      ],
+      "intro": "נָסָה (nasah) is to test, to put to the proof — to find out what is really there: ‘God tested Abraham’ (22:1). It is never temptation to sin from God’s side; it is proving faith. בָּחַן (bachan) is to test as metal is assayed, to examine closely: Joseph says to his brothers, ‘By this you shall be tested’ (42:15). nasah looks at the trial set; bachan at the close examination of what is inside.",
+      "members": [
+        {
+          "strongs": "H5254",
+          "sense": "To test, to prove, to put to the trial — to find out what is truly there.",
+          "anchor": "Genesis 22:1",
+          "en": "tested"
+        },
+        {
+          "strongs": "H974",
+          "sense": "To test, to examine as metal is assayed; to prove.",
+          "anchor": "Genesis 42:15",
+          "en": "tested"
+        }
+      ]
+    },
+    {
+      "id": "lamb-hebrew",
+      "name": "Lamb, Sheep & Ewe",
+      "lang": "Hebrew",
+      "english": [
+        "lamb",
+        "lambs",
+        "ewe lambs",
+        "sheep"
+      ],
+      "intro": "שֶׂה (seh) is a single animal of the flock, a lamb or kid: ‘where is the lamb for a burnt offering?’ (22:7). כֶּבֶשׂ (kebes) is a young male lamb, the lamb of the daily sacrifice: ‘two lambs a year old day by day’ (Exodus 29:38). כִּבְשָׂה (kibsah) is a ewe lamb — the seven ewe lambs of Beersheba (21:28). The question of 22:7 runs through the whole Bible until John says, ‘Behold, the Lamb of God.’",
+      "members": [
+        {
+          "strongs": "H7716",
+          "sense": "A lamb or kid — one animal of the flock, sheep or goat.",
+          "anchor": "Genesis 22:7",
+          "en": "lamb"
+        },
+        {
+          "strongs": "H3532",
+          "sense": "A young male lamb, especially for sacrifice.",
+          "anchor": "Exodus 29:38",
+          "en": "lambs"
+        },
+        {
+          "strongs": "H3535",
+          "sense": "A ewe lamb.",
+          "anchor": "Genesis 21:28",
+          "en": "ewe lambs"
+        },
+        {
+          "strongs": "H3775",
+          "sense": "A young sheep, a lamb.",
+          "anchor": "Genesis 30:32",
+          "en": "sheep"
+        }
+      ]
+    },
+    {
+      "id": "mourn-hebrew",
+      "name": "Mourn, Lament & Weep",
+      "lang": "Hebrew",
+      "english": [
+        "mourn",
+        "mourned",
+        "weep",
+        "wept",
+        "mourning",
+        "lamentation",
+        "weeping"
+      ],
+      "intro": "סָפַד (saphad) is to mourn aloud, to lament — the public rites of grief, beating the breast: Abraham came ‘to mourn for Sarah’ (23:2). בָּכָה (bakah) is to weep, the tears themselves: ‘and to weep for her’ (23:2). אָבַל (abal) is to mourn as a state, a period of grief lived through: Jacob ‘mourned for his son many days’ (37:34). Genesis gives grief all three — the cry, the tears and the long sorrow.",
+      "members": [
+        {
+          "strongs": "H5594",
+          "sense": "To mourn, to lament aloud — the public expression of grief.",
+          "anchor": "Genesis 23:2",
+          "en": "mourn"
+        },
+        {
+          "strongs": "H1058",
+          "sense": "To weep, to shed tears; to bewail.",
+          "anchor": "Genesis 23:2",
+          "en": "weep"
+        },
+        {
+          "strongs": "H56",
+          "sense": "To mourn, to be in mourning — grief lived over a period of time.",
+          "anchor": "Genesis 37:34",
+          "en": "mourned"
+        },
+        {
+          "strongs": "H60",
+          "sense": "Mourning, a time of grief.",
+          "anchor": "Genesis 27:41",
+          "en": "mourning"
+        },
+        {
+          "strongs": "H57",
+          "sense": "Mourning, lamenting — in grief.",
+          "anchor": "Genesis 37:35",
+          "en": "mourning"
+        },
+        {
+          "strongs": "H1065",
+          "sense": "Weeping, tears — the noun of בָּכָה.",
+          "anchor": "Genesis 45:2",
+          "en": "wept"
+        },
+        {
+          "strongs": "H4553",
+          "sense": "Lamentation, wailing — the loud public mourning of סָפַד.",
+          "anchor": "Genesis 50:10",
+          "en": "lamentation"
+        },
+        {
+          "strongs": "H1068",
+          "sense": "Weeping, a time of weeping.",
+          "anchor": "Genesis 50:4",
+          "en": "weeping"
         }
       ]
     }
