@@ -3200,7 +3200,8 @@
         "mighty",
         "strong",
         "strength",
-        "prevailed"
+        "prevailed",
+        "victory"
       ],
       "intro": "Zechariah 4:6 sets two Hebrew strength-words against the Spirit: ‘Not by might, nor by power’.",
       "members": [
@@ -3251,6 +3252,12 @@
           "sense": "Strong, fierce, vehement — power that is hard and forceful.",
           "anchor": "Genesis 49:3",
           "en": "power"
+        },
+        {
+          "strongs": "H1369",
+          "sense": "Might, strength, mighty deeds; victory.",
+          "anchor": "Exodus 32:18",
+          "en": "victory"
         }
       ]
     },
@@ -5911,6 +5918,12 @@
           "sense": "A convocation, a sacred assembly called together.",
           "anchor": "Exodus 12:16",
           "en": "convocation"
+        },
+        {
+          "strongs": "H6950",
+          "sense": "To assemble, to gather as a congregation.",
+          "anchor": "Exodus 32:1",
+          "en": "gathered"
         }
       ]
     },
@@ -6051,6 +6064,35 @@
           "sense": "To rejoice, to be glad.",
           "anchor": "Exodus 18:9",
           "en": "rejoiced"
+        }
+      ]
+    },
+    {
+      "id": "laugh-hebrew",
+      "name": "Laugh, Play & Mock",
+      "lang": "Hebrew",
+      "english": [
+        "laugh",
+        "laughed",
+        "laughter",
+        "play",
+        "mock",
+        "mocking",
+        "caressing"
+      ],
+      "intro": "צָחַק (tsachaq) is to laugh — Abraham ‘fell on his face, and laughed’ (Genesis 17:17), and Sarah laughed in the tent (18:12). The same verb names Isaac, יִצְחָק (Yitschaq), ‘he laughs’. But laughter can turn: Ishmael was ‘mocking’ (21:9), Isaac was ‘caressing’ Rebekah (26:8), Potiphar's wife said the Hebrew came ‘to mock us’ (39:14), and at the golden calf the people ‘rose up to play’ (Exodus 32:6). צְחֹק (tsechoq) is laughter itself: ‘God has made me laugh’ (Genesis 21:6). שָׂחַק (sachaq) is a later spelling of the same idea, to laugh, play or make sport. Laughter in Scripture can be joyful faith, unbelief, mockery or idolatrous revelry.",
+      "members": [
+        {
+          "strongs": "H6711",
+          "sense": "To laugh; to jest, play, mock or fondle.",
+          "anchor": "Genesis 17:17",
+          "en": "laughed"
+        },
+        {
+          "strongs": "H6712",
+          "sense": "Laughter.",
+          "anchor": "Genesis 21:6",
+          "en": "laugh"
         }
       ]
     },
