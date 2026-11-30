@@ -2997,6 +2997,12 @@
           "sense": "The Mighty One — Abir, a title of God: ‘the Mighty One of Jacob’.",
           "anchor": "Genesis 49:24",
           "en": "Mighty One"
+        },
+        {
+          "strongs": "H3050",
+          "sense": "Yah — the short form of Yahweh.",
+          "anchor": "Exodus 15:2",
+          "en": "Yah"
         }
       ]
     },
@@ -3298,6 +3304,12 @@
           "sense": "A new moon; a month.",
           "anchor": "Exodus 12:2",
           "en": "months"
+        },
+        {
+          "strongs": "H5703",
+          "sense": "Perpetuity, ever.",
+          "anchor": "Exodus 15:18",
+          "en": "ever"
         }
       ]
     },
@@ -3399,6 +3411,69 @@
           "sense": "Dry land, dry ground.",
           "anchor": "Exodus 14:21",
           "en": "dry land"
+        }
+      ]
+    },
+    {
+      "id": "inherit-hebrew",
+      "name": "Inherit & Possess",
+      "lang": "Hebrew",
+      "english": [
+        "inherit",
+        "inheritance",
+        "possession",
+        "heritage"
+      ],
+      "intro": "Four Hebrew words describe the land God gives. יָרַשׁ (yarash) is to take possession, to inherit — and so also to dispossess, to drive out the previous occupants: ‘to give you this land to inherit it’ (Genesis 15:7); in the enemy's mouth it is ‘my hand shall destroy them’ (Exodus 15:9). נַחֲלָה (nachalah) is an inheritance, a family's allotted portion passed down — ‘the mountain of your inheritance’ (15:17). מוֹרָשָׁה (morashah) is a heritage, a possession to inherit (6:8). אֲחֻזָּה (achuzzah) is a holding, land seized and held — ‘an everlasting possession’ (Genesis 17:8). Yarash is the taking, nachalah the share, achuzzah the holding, morashah the heritage.",
+      "members": [
+        {
+          "strongs": "H3423",
+          "sense": "To take possession, inherit; to dispossess, drive out.",
+          "anchor": "Genesis 15:7",
+          "en": "inherit"
+        },
+        {
+          "strongs": "H5159",
+          "sense": "An inheritance, an allotted portion.",
+          "anchor": "Exodus 15:17",
+          "en": "inheritance"
+        },
+        {
+          "strongs": "H4181",
+          "sense": "A heritage, a possession to inherit.",
+          "anchor": "Exodus 6:8",
+          "en": "heritage"
+        },
+        {
+          "strongs": "H272",
+          "sense": "A possession, a holding of land.",
+          "anchor": "Genesis 17:8",
+          "en": "possession"
+        }
+      ]
+    },
+    {
+      "id": "deep-hebrew",
+      "name": "The Deep",
+      "lang": "Hebrew",
+      "english": [
+        "deeps",
+        "depths",
+        "deep"
+      ],
+      "intro": "תְּהוֹם (tehom) is the deep, the great surging mass of waters — the deep over which darkness lay at creation (Genesis 1:2), whose fountains burst open in the flood (7:11), and which ‘congealed in the heart of the sea’ at the exodus (Exodus 15:8). מְצוּלָה (metsulah) is a deep place, the depths of the sea where Egypt's army sank ‘like a stone’ (15:5). In Scripture the deep is the realm of chaos that only God commands.",
+      "members": [
+        {
+          "strongs": "H8415",
+          "sense": "The deep, the abyss, the great waters.",
+          "anchor": "Exodus 15:5",
+          "en": "deeps"
+        },
+        {
+          "strongs": "H4688",
+          "sense": "The depths, a deep place of water.",
+          "anchor": "Exodus 15:5",
+          "en": "depths"
         }
       ]
     },
@@ -3651,7 +3726,8 @@
       "lang": "Hebrew",
       "english": [
         "holy",
-        "sanctify"
+        "sanctify",
+        "sanctuary"
       ],
       "intro": "קָדַשׁ (qadash) is to make holy, to set apart for God; קֹדֶשׁ (qodesh) is holiness, a holy thing or place. The first thing in the Bible God makes holy is not a place or a person but a day: the seventh day (Genesis 2:3). At the burning bush the ground itself is holy because God is there (Exodus 3:5).",
       "members": [
@@ -3666,6 +3742,12 @@
           "sense": "Holiness; a holy place or thing.",
           "anchor": "Exodus 3:5",
           "en": "holy"
+        },
+        {
+          "strongs": "H4720",
+          "sense": "A sanctuary, a holy place.",
+          "anchor": "Exodus 15:17",
+          "en": "sanctuary"
         }
       ]
     },
@@ -3704,6 +3786,24 @@
           "sense": "Beauty, splendour, glory, adornment.",
           "anchor": "Exodus 28:2",
           "en": "beauty"
+        },
+        {
+          "strongs": "H1342",
+          "sense": "To rise up; to be majestic, triumphant.",
+          "anchor": "Exodus 15:1",
+          "en": "triumphed"
+        },
+        {
+          "strongs": "H1347",
+          "sense": "Majesty, excellency — or arrogance.",
+          "anchor": "Exodus 15:7",
+          "en": "excellency"
+        },
+        {
+          "strongs": "H117",
+          "sense": "Majestic, mighty, glorious.",
+          "anchor": "Exodus 15:10",
+          "en": "mighty"
         }
       ]
     },
@@ -4022,6 +4122,12 @@
           "sense": "Burning, intense heat of anger.",
           "anchor": "Exodus 11:8",
           "en": "hot"
+        },
+        {
+          "strongs": "H2740",
+          "sense": "Burning wrath, fierce anger.",
+          "anchor": "Exodus 15:7",
+          "en": "wrath"
         }
       ]
     },
@@ -4175,7 +4281,8 @@
       "english": [
         "righteous",
         "righteousness",
-        "wicked"
+        "wicked",
+        "right"
       ],
       "intro": "צַדִּיק (tsaddiq) is righteous, just — someone who is in the right before God and lives rightly with others. צְדָקָה (tsedaqah) is righteousness, right standing and right living. Noah is the first person called tsaddiq (6:9); Abraham’s faith is ‘credited to him for righteousness’ (tsedaqah, 15:6) — the verse Paul builds on in Romans 4. Its opposite is רָשָׁע (rasha), the wicked, the one in the wrong before God or in a dispute: ‘Yahweh is righteous, and I and my people are wicked’ (Exodus 9:27).",
       "members": [
@@ -4202,6 +4309,12 @@
           "sense": "Wicked, guilty, in the wrong; a wicked person.",
           "anchor": "Exodus 9:27",
           "en": "wicked"
+        },
+        {
+          "strongs": "H3477",
+          "sense": "Straight, upright, right.",
+          "anchor": "Exodus 15:26",
+          "en": "right"
         }
       ]
     },
@@ -4215,7 +4328,11 @@
         "dread",
         "terror",
         "trembled",
-        "terrified"
+        "terrified",
+        "trembling",
+        "pangs",
+        "tremble",
+        "melted"
       ],
       "intro": "Hebrew has many words for fear. יָרֵא (yare) is the common verb: to be afraid — and also to revere, as in ‘the fear of the LORD’. מוֹרָא (mora) is fear, awe, the fear something inspires. חַת (chath) is dread, terror that shatters. פַּחַד (pachad) is sudden alarm, trembling — Jacob even calls God ‘the Fear of Isaac’ (31:42). אֵימָה (eymah) is terror, horror, like the darkness that fell on Abram (15:12).",
       "members": [
@@ -4278,6 +4395,30 @@
           "sense": "To be terrified, dismayed, suddenly alarmed.",
           "anchor": "Genesis 45:3",
           "en": "terrified"
+        },
+        {
+          "strongs": "H7461",
+          "sense": "Trembling, shuddering.",
+          "anchor": "Exodus 15:15",
+          "en": "Trembling"
+        },
+        {
+          "strongs": "H2427",
+          "sense": "Pangs, writhing anguish (like labour pains).",
+          "anchor": "Exodus 15:14",
+          "en": "Pangs"
+        },
+        {
+          "strongs": "H7264",
+          "sense": "To tremble, quake — with fear or anger.",
+          "anchor": "Exodus 15:14",
+          "en": "tremble"
+        },
+        {
+          "strongs": "H4127",
+          "sense": "To melt, to lose courage.",
+          "anchor": "Exodus 15:15",
+          "en": "melted away"
         }
       ]
     },
@@ -4611,6 +4752,31 @@
           "sense": "To quarrel, to press upon someone in dispute.",
           "anchor": "Genesis 26:20",
           "en": "contended"
+        }
+      ]
+    },
+    {
+      "id": "grumble-hebrew",
+      "name": "Grumble & Murmur",
+      "lang": "Hebrew",
+      "english": [
+        "murmured",
+        "murmurings",
+        "murmur"
+      ],
+      "intro": "לוּן (lun) is to grumble, to murmur against someone — literally to stay overnight, to lodge: a complaint that settles in and stays. Israel ‘murmured against Moses’ at Marah (Exodus 15:24) and in the wilderness again and again. Its noun תְּלוּנָּה (telunnah) is grumbling, murmurings — ‘he hears your murmurings against Yahweh’ (16:7). Grumbling against God's servants is grumbling against God.",
+      "members": [
+        {
+          "strongs": "H3885",
+          "sense": "To grumble, murmur; also to lodge, stay overnight.",
+          "anchor": "Exodus 15:24",
+          "en": "murmured"
+        },
+        {
+          "strongs": "H8519",
+          "sense": "A grumbling, murmuring complaint.",
+          "anchor": "Exodus 16:7",
+          "en": "murmurings"
         }
       ]
     },
@@ -5191,7 +5357,8 @@
       "lang": "Hebrew",
       "english": [
         "praise",
-        "praised"
+        "praised",
+        "praises"
       ],
       "intro": "הָלַל (halal) is to praise, to boast, to make a shining show of someone — the root of ‘hallelujah’: Pharaoh’s princes ‘praised’ Sarai’s beauty (12:15). יָדָה (yadah) is to praise by confessing, to give thanks — at root ‘to throw out the hand’, acknowledging openly: ‘This time will I praise Yahweh’ (29:35), and so Judah’s name; ‘Judah, your brothers will praise you’ (49:8). halal celebrates; yadah confesses and thanks.",
       "members": [
@@ -5206,6 +5373,18 @@
           "sense": "To praise, to give thanks, to confess openly.",
           "anchor": "Genesis 29:35",
           "en": "praise"
+        },
+        {
+          "strongs": "H5115",
+          "sense": "To praise, to beautify (in praise); to dwell.",
+          "anchor": "Exodus 15:2",
+          "en": "praise"
+        },
+        {
+          "strongs": "H8416",
+          "sense": "Praise, a song of praise; a praiseworthy deed.",
+          "anchor": "Exodus 15:11",
+          "en": "praises"
         }
       ]
     },
@@ -5219,7 +5398,8 @@
         "joy",
         "sing",
         "singing",
-        "mirth"
+        "mirth",
+        "dances"
       ],
       "intro": "Hebrew has a whole choir of joy words. שָׂמַח (samach) is to be glad, to brighten up — Aaron ‘will be glad in his heart’ (Exodus 4:14); its noun שִׂמְחָה (simchah) is gladness, festive joy, ‘mirth’ (Genesis 31:27). שׂוּשׂ (sus) is to be bright, cheerful, exultant. גִּיל (gil) is to spin round, to leap with joy. רָנַן (ranan) is to shout or sing aloud for joy, and רִנָּה (rinnah) is the ringing cry. Zephaniah gathers them as God Himself rejoices: ‘He will rejoice over you with joy… He will rejoice over you with singing’ (Zephaniah 3:17).",
       "members": [
@@ -5258,6 +5438,43 @@
           "sense": "A ringing cry, a shout of joy, singing.",
           "anchor": "Zephaniah 3:17",
           "en": "singing"
+        },
+        {
+          "strongs": "H4246",
+          "sense": "A dance.",
+          "anchor": "Exodus 15:20",
+          "en": "dances"
+        }
+      ]
+    },
+    {
+      "id": "song-hebrew",
+      "name": "Song & Singing",
+      "lang": "Hebrew",
+      "english": [
+        "sing",
+        "song",
+        "songs"
+      ],
+      "intro": "שִׁיר (shir) is to sing — ‘I will sing to Yahweh’ (Exodus 15:1); its noun שִׁיר / שִׁירָה (shir, shirah) is a song — the first song in the Bible is the Song of the Sea, and Laban spoke of sending Jacob off ‘with songs’ (Genesis 31:27). זִמְרָת (zimrat) is music, a song of praise, especially with instruments — ‘Yah is my strength and song’ (Exodus 15:2). Shir is the song sung; zimrah is music offered as praise. Its cousins in the joy family, רָנַן (ranan) and רִנָּה (rinnah), are the ringing shout.",
+      "members": [
+        {
+          "strongs": "H7891",
+          "sense": "To sing.",
+          "anchor": "Exodus 15:1",
+          "en": "sing"
+        },
+        {
+          "strongs": "H7892",
+          "sense": "A song; singing.",
+          "anchor": "Exodus 15:1",
+          "en": "song"
+        },
+        {
+          "strongs": "H2176",
+          "sense": "Music, a song of praise.",
+          "anchor": "Exodus 15:2",
+          "en": "song"
         }
       ]
     },
@@ -5726,6 +5943,12 @@
           "strongs": "H6381",
           "sense": "To be extraordinary, wonderful, too hard; as a noun, wonders.",
           "anchor": "Exodus 3:20",
+          "en": "wonders"
+        },
+        {
+          "strongs": "H6382",
+          "sense": "A wonder, a miracle.",
+          "anchor": "Exodus 15:11",
           "en": "wonders"
         }
       ]
