@@ -3155,6 +3155,12 @@
           "sense": "To be gracious, to show favour — to stoop in kindness to one who has no claim.",
           "anchor": "Genesis 33:5",
           "en": "graciously given"
+        },
+        {
+          "strongs": "H2550",
+          "sense": "To have compassion, to spare.",
+          "anchor": "Exodus 2:6",
+          "en": "compassion"
         }
       ]
     },
@@ -4577,9 +4583,11 @@
         "cries",
         "cry",
         "cried",
-        "reports"
+        "reports",
+        "sighed",
+        "groaning"
       ],
-      "intro": "Hebrew has two closely related pairs for crying out in distress. צָעַק (tsaaq) is to cry out, to shriek for help — Abel’s blood ‘cries’ from the ground (4:10); צְעָקָה (tseaqah) is the outcry, the cry of the oppressed reaching God (18:21; Exodus 3:9). זָעַק (zaaq) is to cry out, call for help — Israel ‘cried’ in Egypt (Exodus 2:23); זְעָקָה (zeaqah) is the outcry — ‘the cry of Sodom and Gomorrah is great’ (18:20). In every case God hears the cry and acts.",
+      "intro": "Hebrew has two closely related pairs for crying out in distress. צָעַק (tsaaq) is to cry out, to shriek for help — Abel’s blood ‘cries’ from the ground (4:10); צְעָקָה (tseaqah) is the outcry, the cry of the oppressed reaching God (18:21; Exodus 3:9). זָעַק (zaaq) is to cry out, call for help — Israel ‘cried’ in Egypt (Exodus 2:23); זְעָקָה (zeaqah) is the outcry — ‘the cry of Sodom and Gomorrah is great’ (18:20). In every case God hears the cry and acts. In Exodus 2:23–24 four words for pain rise together: אָנַח (anach), to sigh, a groan held inside; זָעַק (zaaq), to cry out; שַׁוְעָה (shavah), a cry for help; and נְאָקָה (neaqah), groaning. God hears all of them.",
       "members": [
         {
           "strongs": "H6817",
@@ -4604,6 +4612,24 @@
           "sense": "To cry out, to call for help.",
           "anchor": "Exodus 2:23",
           "en": "cried"
+        },
+        {
+          "strongs": "H584",
+          "sense": "To sigh, to groan inwardly.",
+          "anchor": "Exodus 2:23",
+          "en": "sighed"
+        },
+        {
+          "strongs": "H7775",
+          "sense": "A cry for help.",
+          "anchor": "Exodus 2:23",
+          "en": "cry"
+        },
+        {
+          "strongs": "H5009",
+          "sense": "A groan, groaning.",
+          "anchor": "Exodus 2:24",
+          "en": "groaning"
         }
       ]
     },
@@ -5111,6 +5137,37 @@
       ]
     },
     {
+      "id": "remember-hebrew",
+      "name": "Remember & Memorial",
+      "lang": "Hebrew",
+      "english": [
+        "remembered",
+        "remember",
+        "memorial"
+      ],
+      "intro": "זָכַר (zakhar) is to remember — not a passing thought but calling to mind in order to act: ‘God remembered Noah’ and the waters went down (Genesis 8:1); ‘God remembered his covenant’ and the exodus began (Exodus 2:24). Its nouns are זֵכֶר (zekher), a remembrance, a name to be remembered by — ‘this is my memorial to all generations’ (Exodus 3:15) — and זִכָּרוֹן (zikkaron), a memorial, a reminder set up to keep remembering, like the Passover (Exodus 12:14). Its opposite, שָׁכַח (shakhach), to forget, is in the forget family.",
+      "members": [
+        {
+          "strongs": "H2142",
+          "sense": "To remember, to call to mind and act on it; to mention.",
+          "anchor": "Genesis 8:1",
+          "en": "remembered"
+        },
+        {
+          "strongs": "H2143",
+          "sense": "A remembrance, a memorial name.",
+          "anchor": "Exodus 3:15",
+          "en": "memorial"
+        },
+        {
+          "strongs": "H2146",
+          "sense": "A memorial, a reminder.",
+          "anchor": "Exodus 12:14",
+          "en": "memorial"
+        }
+      ]
+    },
+    {
       "id": "remnant-hebrew",
       "name": "Remain, Left & Remnant",
       "lang": "Hebrew",
@@ -5197,9 +5254,10 @@
       "lang": "Hebrew",
       "english": [
         "salvation",
-        "saved"
+        "saved",
+        "delivered"
       ],
-      "intro": "יָשַׁע (yasha) is to save, to deliver into a wide, safe place: ‘Yahweh saved Israel that day out of the hand of the Egyptians’ (Exodus 14:30). יְשׁוּעָה (yeshuah) is salvation, deliverance, victory — the noun: ‘I have waited for your salvation, Yahweh’ (49:18); ‘He has become my salvation’ (Exodus 15:2). The name Joshua — and Jesus — comes from this root: ‘Yahweh saves’.",
+      "intro": "יָשַׁע (yasha) is to save, to deliver into a wide, safe place: ‘Yahweh saved Israel that day out of the hand of the Egyptians’ (Exodus 14:30). יְשׁוּעָה (yeshuah) is salvation, deliverance, victory — the noun: ‘I have waited for your salvation, Yahweh’ (49:18); ‘He has become my salvation’ (Exodus 15:2). The name Joshua — and Jesus — comes from this root: ‘Yahweh saves’. נָצַל (natsal) is to snatch away, to rescue out of someone’s grasp: Moses ‘delivered’ Reuel’s daughters from the shepherds (Exodus 2:19), and God says ‘I have come down to deliver them out of the hand of the Egyptians’ (Exodus 3:8). Yasha opens a wide safe space; natsal pulls out of danger.",
       "members": [
         {
           "strongs": "H3444",
@@ -5212,6 +5270,12 @@
           "sense": "To save, to deliver, to bring to safety.",
           "anchor": "Exodus 14:30",
           "en": "saved"
+        },
+        {
+          "strongs": "H5337",
+          "sense": "To snatch away, rescue, deliver out of a hand.",
+          "anchor": "Exodus 2:19",
+          "en": "delivered"
         }
       ]
     },
@@ -5242,14 +5306,15 @@
     },
     {
       "id": "oath-hebrew",
-      "name": "Swear & Oath",
+      "name": "Oath & Covenant",
       "lang": "Hebrew",
       "english": [
         "swear",
         "swore",
-        "oath"
+        "oath",
+        "covenant"
       ],
-      "intro": "שָׁבַע (shava) is to swear — related to שֶׁבַע (sheva), seven, as if ‘to seven oneself’: at Beersheba, ‘the well of the oath’ or ‘of seven’, Abraham gives seven ewe lambs and says “I will swear” (21:24). שְׁבוּעָה (shevuah) is the oath sworn (24:8). אָלָה (alah) is an oath with a curse attached — the penalty invoked on the one who breaks it (24:41).",
+      "intro": "שָׁבַע (shava) is to swear — related to שֶׁבַע (sheva), seven, as if ‘to seven oneself’: at Beersheba, ‘the well of the oath’ or ‘of seven’, Abraham gives seven ewe lambs and says “I will swear” (21:24). שְׁבוּעָה (shevuah) is the oath sworn (24:8). אָלָה (alah) is an oath with a curse attached — the penalty invoked on the one who breaks it (24:41). בְּרִית (berit) is a covenant, a binding bond sealed by oath and often by sacrifice — God’s covenant with Noah (Genesis 9:9), with Abraham (15:18; 17:7), and at Sinai (Exodus 19:5; 24:8). An oath binds a word; a covenant binds two parties together.",
       "members": [
         {
           "strongs": "H7650",
@@ -5268,6 +5333,12 @@
           "sense": "An oath with a curse attached; an imprecation.",
           "anchor": "Genesis 24:41",
           "en": "oath"
+        },
+        {
+          "strongs": "H1285",
+          "sense": "A covenant, a binding agreement sealed by oath.",
+          "anchor": "Genesis 9:9",
+          "en": "covenant"
         }
       ]
     },
