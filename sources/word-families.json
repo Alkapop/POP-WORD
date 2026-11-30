@@ -3364,7 +3364,8 @@
       "lang": "Hebrew",
       "english": [
         "image",
-        "likeness"
+        "likeness",
+        "pattern"
       ],
       "intro": "Genesis 1:26–27 uses two words for what makes humanity unique. צֶלֶם (tselem) is an image, a representation — the word used for statues that stand for a king or a god. דְּמוּת (demuth) is a likeness, a resemblance. Together they say that people are made to represent God on earth and to resemble Him.",
       "members": [
@@ -3385,6 +3386,12 @@
           "sense": "A form, a likeness, a shape that can be seen.",
           "anchor": "Exodus 20:4",
           "en": "image"
+        },
+        {
+          "strongs": "H8403",
+          "sense": "A pattern, a model, a design; a form.",
+          "anchor": "Exodus 25:9",
+          "en": "pattern"
         }
       ]
     },
@@ -4202,6 +4209,12 @@
           "sense": "A peace offering, a fellowship sacrifice of thanks.",
           "anchor": "Exodus 20:24",
           "en": "peace offerings"
+        },
+        {
+          "strongs": "H8641",
+          "sense": "A contribution, a heave offering — something lifted up for God.",
+          "anchor": "Exodus 25:2",
+          "en": "offering"
         }
       ]
     },
@@ -4888,6 +4901,64 @@
           "sense": "A native, one born in the land.",
           "anchor": "Exodus 12:19",
           "en": "born in the land"
+        }
+      ]
+    },
+    {
+      "id": "dwell-hebrew",
+      "name": "Dwell, Tabernacle & Tent",
+      "lang": "Hebrew",
+      "english": [
+        "dwell",
+        "tabernacle",
+        "tent",
+        "settled"
+      ],
+      "intro": "שָׁכַן (shakhan) is to settle, to dwell, to stay near — ‘Let them make me a sanctuary, that I may dwell among them’ (Exodus 25:8); Yahweh's glory ‘settled on Mount Sinai’ (24:16). From it comes מִשְׁכָּן (mishkan), the dwelling-place, the tabernacle (25:9), and the later word Shekinah for God's dwelling presence. אֹהֶל (ohel) is a tent — the tents of the patriarchs (Genesis 12:8) and the ‘Tent of Meeting’ (אֹהֶל מוֹעֵד). The God of heaven chooses to live in a tent among a travelling people; John writes that the Word ‘lived among us’ — literally ‘tabernacled’ (John 1:14).",
+      "members": [
+        {
+          "strongs": "H7931",
+          "sense": "To settle, to dwell, to abide.",
+          "anchor": "Exodus 25:8",
+          "en": "dwell"
+        },
+        {
+          "strongs": "H4908",
+          "sense": "A dwelling-place; the tabernacle.",
+          "anchor": "Exodus 25:9",
+          "en": "tabernacle"
+        },
+        {
+          "strongs": "H168",
+          "sense": "A tent; the Tent of Meeting.",
+          "anchor": "Genesis 12:8",
+          "en": "tent"
+        }
+      ]
+    },
+    {
+      "id": "ark-hebrew",
+      "name": "Ark & Chest",
+      "lang": "Hebrew",
+      "english": [
+        "ark",
+        "ship",
+        "basket",
+        "coffin"
+      ],
+      "intro": "English ‘ark’ hides two Hebrew words. תֵּבָה (tevah) is a box that floats: Noah's ‘ship’, as the WEB translates it (Genesis 6:14), and the papyrus basket that carried the baby Moses (Exodus 2:3) — the only two places it appears. In both, God saves through the waters a life inside a sealed box. אָרוֹן (aron) is a chest: the coffin of Joseph in Egypt (Genesis 50:26), and the ark of the covenant (Exodus 25:10), the gold-covered chest that held the testimony and carried the mercy seat. Genesis ends with Joseph's bones in an aron; Exodus builds an aron for God's presence.",
+      "members": [
+        {
+          "strongs": "H8392",
+          "sense": "A floating box: Noah's ark (the WEB ‘ship’); Moses' basket.",
+          "anchor": "Genesis 6:14",
+          "en": "ship"
+        },
+        {
+          "strongs": "H727",
+          "sense": "A chest: a coffin; the ark of the covenant.",
+          "anchor": "Exodus 25:10",
+          "en": "ark"
         }
       ]
     },
