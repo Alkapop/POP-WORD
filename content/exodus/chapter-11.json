@@ -1,0 +1,811 @@
+{
+  "type": "chapterStudy",
+  "book": "Exodus",
+  "chapter": 11,
+  "chapterTitle": "The Last Plague Announced",
+  "themeTitle": "“Yahweh Makes a Distinction Between the Egyptians and Israel”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Yahweh said to Moses, “Yet one plague more will I bring on Pharaoh, and on Egypt; afterwards he will let you go. When he lets you go, he will surely thrust you out altogether.",
+      "understanding": "עוֹד נֶגַע אֶחָד אָבִיא עַל־פַּרְעֹה, “Yahweh said to Moses, “Yet one plague more will I bring on Pharaoh, and on Egypt; afterwards he will let you go. When he lets you go, he will surely thrust you out altogether.” — יְהֹוָה, from the god-names family: Yahweh; מֹשֶׁה, Moses; נֶגַע (nega), from the Hebrew plague family: plague — a stroke, a blow that leaves its mark; ‘one more’: the tenth, decisive blow, as distinct from מַגֵּפָה (maggephah), the plague as a slaughter; בּוֹא, bring; פַּרְעֹה, Pharaoh; שָׁלַח, let … go — twice; כָּלָה, altogether — completely; גָּרַשׁ, thrust … out — Pharaoh will not merely release them but drive them out (12:33).",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H5061",
+          "hebrew": "נֶגַע",
+          "translit": "negaʻ",
+          "english": "plague"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "bring"
+        },
+        {
+          "strongs": "H6547",
+          "hebrew": "פַּרְעֹה",
+          "translit": "Parʻôh",
+          "english": "Pharaoh"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "let"
+        },
+        {
+          "strongs": "H3617",
+          "hebrew": "כָּלָה",
+          "translit": "kâlâh",
+          "english": "altogether"
+        },
+        {
+          "strongs": "H1644",
+          "hebrew": "גָּרַשׁ",
+          "translit": "gârash",
+          "english": "thrust you out"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "Speak now in the ears of the people, and let every man ask of his neighbor, and every woman of her neighbor, jewels of silver, and jewels of gold.”",
+      "understanding": "וְיִשְׁאֲלוּ אִישׁ מֵאֵת רֵעֵהוּ, “Speak now in the ears of the people, and let every man ask of his neighbor, and every woman of her neighbor, jewels of silver, and jewels of gold.”” — דָבַר, Speak; אֹזֶן, ears; עַם (am), from the Hebrew nation family: people; שָׁאַל, ask — request, as God foretold (3:22); אִישׁ (ish), from the Hebrew man family: man; רֵעַ, neighbor; אִשָּׁה (ishshah), from the Hebrew man family: woman; רְעוּת, neighbor — a female companion; כְּלִי, jewels; כֶּסֶף, silver; זָהָב, gold.",
+      "words": [
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "Speak"
+        },
+        {
+          "strongs": "H241",
+          "hebrew": "אֹזֶן",
+          "translit": "ʼôzen",
+          "english": "ears"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H7592",
+          "hebrew": "שָׁאַל",
+          "translit": "shâʼal",
+          "english": "ask"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7453",
+          "hebrew": "רֵעַ",
+          "translit": "rêaʻ",
+          "english": "neighbor"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "woman"
+        },
+        {
+          "strongs": "H7468",
+          "hebrew": "רְעוּת",
+          "translit": "rᵉʻûwth",
+          "english": "neighbor"
+        },
+        {
+          "strongs": "H3627",
+          "hebrew": "כְּלִי",
+          "translit": "kᵉlîy",
+          "english": "jewels"
+        },
+        {
+          "strongs": "H3701",
+          "hebrew": "כֶּסֶף",
+          "translit": "keçeph",
+          "english": "silver"
+        },
+        {
+          "strongs": "H2091",
+          "hebrew": "זָהָב",
+          "translit": "zâhâb",
+          "english": "gold"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Yahweh gave the people favor in the sight of the Egyptians. Moreover the man Moses was very great in the land of Egypt, in the sight of Pharaoh’s servants, and in the sight of the people.",
+      "understanding": "וַיִּתֵּן יְהוָה אֶת־חֵן הָעָם, “Yahweh gave the people favor in the sight of the Egyptians. Moreover the man Moses was very great in the land of Egypt, in the sight of Pharaoh’s servants, and in the sight of the people.” — יְהֹוָה, from the god-names family: Yahweh; נָתַן, gave; עַם (am), from the Hebrew nation family: people — twice; חֵן (chen), from the Hebrew love family: favor — grace in their eyes; עַיִן, sight — three times; מִצְרַיִם, Egyptians, Egypt; אִישׁ (ish), from the Hebrew man family: man — ‘the man Moses’; מֹשֶׁה, Moses; גָּדוֹל, great; מְאֹד, very; אֶרֶץ (erets), from the Hebrew earth family: land; פַּרְעֹה, Pharaoh’s; עֶבֶד (eved), from the Hebrew servant family: servants. The once-despised shepherd is now respected even by his enemies.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "gave"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H2580",
+          "hebrew": "חֵן",
+          "translit": "chên",
+          "english": "favor"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "sight"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egyptians"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great"
+        },
+        {
+          "strongs": "H3966",
+          "hebrew": "מְאֹד",
+          "translit": "mᵉʼôd",
+          "english": "very"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H6547",
+          "hebrew": "פַּרְעֹה",
+          "translit": "Parʻôh",
+          "english": "Pharaoh’s"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "Moses said, “This is what Yahweh says: ‘About midnight I will go out into the middle of Egypt,",
+      "understanding": "כַּחֲצֹת הַלַּיְלָה אֲנִי יוֹצֵא, “Moses said, “This is what Yahweh says: ‘About midnight I will go out into the middle of Egypt,” — מֹשֶׁה, Moses; יְהֹוָה, from the god-names family: Yahweh; חָצוֹת, midnight — the middle of the night; לַיִל, midnight — night; יָצָא, go out — God Himself will go out through Egypt; תָּוֶךְ, middle; מִצְרַיִם, Egypt.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H8432",
+          "hebrew": "תָּוֶךְ",
+          "translit": "tâvek",
+          "english": "middle"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "and all the firstborn in the land of Egypt shall die, from the firstborn of Pharaoh who sits on his throne, even to the firstborn of the female servant who is behind the mill; and all the firstborn of livestock.",
+      "understanding": "וּמֵת כָּל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם, “and all the firstborn in the land of Egypt shall die, from the firstborn of Pharaoh who sits on his throne, even to the firstborn of the female servant who is behind the mill; and all the firstborn of livestock.” — בְּכוֹר (bekhor), from the Hebrew firstborn family: firstborn — four times: from the throne to the millstone, every household; the answer to ‘Israel is my son, my firstborn’ (4:22); אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt; מוּת, die; פַּרְעֹה, Pharaoh; יָשַׁב, sits; כִּסֵּא, throne; שִׁפְחָה (shiphchah), from the Hebrew servant family: female servant — a household slave girl, as distinct from עֶבֶד (eved), a male servant; רֵחֶה, mill — the lowest work, grinding grain; בְּהֵמָה, livestock — even the animals Egypt worshipped.",
+      "words": [
+        {
+          "strongs": "H1060",
+          "hebrew": "בְּכוֹר",
+          "translit": "bᵉkôwr",
+          "english": "firstborn"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "die"
+        },
+        {
+          "strongs": "H6547",
+          "hebrew": "פַּרְעֹה",
+          "translit": "Parʻôh",
+          "english": "Pharaoh"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sits"
+        },
+        {
+          "strongs": "H3678",
+          "hebrew": "כִּסֵּא",
+          "translit": "kiççêʼ",
+          "english": "throne"
+        },
+        {
+          "strongs": "H8198",
+          "hebrew": "שִׁפְחָה",
+          "translit": "shiphchâh",
+          "english": "female servant"
+        },
+        {
+          "strongs": "H7347",
+          "hebrew": "רֵחֶה",
+          "translit": "rêcheh",
+          "english": "mill"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "livestock"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "There shall be a great cry throughout all the land of Egypt, such as there has not been, nor shall be any more.",
+      "understanding": "וְהָיְתָה צְעָקָה גְדֹלָה, “There shall be a great cry throughout all the land of Egypt, such as there has not been, nor shall be any more.” — צְעָקָה (tseaqah), from the Hebrew cry family: cry — the outcry of grief; the very word for Israel's cry under slavery (3:7, 9): the cry Egypt caused now rises from Egypt; as distinct from זְעָקָה (zeaqah); גָּדוֹל, great; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt; יָסַף, any more.",
+      "words": [
+        {
+          "strongs": "H6818",
+          "hebrew": "צַעֲקָה",
+          "translit": "tsaʻăqâh",
+          "english": "cry"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H3254",
+          "hebrew": "יָסַף",
+          "translit": "yâçaph",
+          "english": "any more"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "But against any of the children of Israel a dog won’t even bark or move its tongue, against man or animal; that you may know that Yahweh makes a distinction between the Egyptians and Israel.",
+      "understanding": "לֹא יֶחֱרַץ־כֶּלֶב לְשֹׁנוֹ, “But against any of the children of Israel a dog won’t even bark or move its tongue, against man or animal; that you may know that Yahweh makes a distinction between the Egyptians and Israel.” — בֵּן, children; יִשְׂרָאֵל, Israel — twice; כֶּלֶב, dog; חָרַץ, bark — ‘sharpen’ its tongue, growl; לָשׁוֹן (lashon), from the Hebrew language family: tongue; אִישׁ (ish), from the Hebrew man family: man; בְּהֵמָה, animal; יָדַע (yada), from the Hebrew know family: know; יְהֹוָה, from the god-names family: Yahweh; פָּלָה (palah), from the Hebrew divide family: makes a distinction; מִצְרַיִם, Egyptians. Midnight wailing on one side, silence so deep not even a dog growls on the other.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3611",
+          "hebrew": "כֶּלֶב",
+          "translit": "keleb",
+          "english": "dog"
+        },
+        {
+          "strongs": "H2782",
+          "hebrew": "חָרַץ",
+          "translit": "chârats",
+          "english": "bark"
+        },
+        {
+          "strongs": "H3956",
+          "hebrew": "לָשׁוֹן",
+          "translit": "lâshôwn",
+          "english": "tongue"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "animal"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6395",
+          "hebrew": "פָּלָה",
+          "translit": "pâlâh",
+          "english": "makes a distinction"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egyptians"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "All these servants of yours will come down to me, and bow down themselves to me, saying, “Get out, with all the people who follow you”; and after that I will go out.’” He went out from Pharaoh in hot anger.",
+      "understanding": "וַיֵּצֵא מֵעִם־פַּרְעֹה בָּחֳרִי־אָף, “All these servants of yours will come down to me, and bow down themselves to me, saying, “Get out, with all the people who follow you”; and after that I will go out.’” He went out from Pharaoh in hot anger.” — עֶבֶד (eved), from the Hebrew servant family: servants; יָרַד, come down; שָׁחָה, bow down — Pharaoh's officials will bow to Moses, as Joseph's brothers bowed to him; יָצָא, Get out, go out, went out — three times; עַם (am), from the Hebrew nation family: people; רֶגֶל, follow — ‘at your feet’; two words from the Hebrew anger family: חֳרִי (chori), from the Hebrew anger family: hot — burning; אַף (aph), from the Hebrew anger family: anger — the nostrils flaring. ‘Hot anger’: chori is the heat, aph the seat of it. Moses, once slow to speak, now leaves in righteous anger at Pharaoh's hardness; פַּרְעֹה, Pharaoh.",
+      "words": [
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "come down"
+        },
+        {
+          "strongs": "H7812",
+          "hebrew": "שָׁחָה",
+          "translit": "shâchâh",
+          "english": "bow down"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "Get out"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "follow"
+        },
+        {
+          "strongs": "H6547",
+          "hebrew": "פַּרְעֹה",
+          "translit": "Parʻôh",
+          "english": "Pharaoh"
+        },
+        {
+          "strongs": "H2750",
+          "hebrew": "חֳרִי",
+          "translit": "chŏrîy",
+          "english": "hot"
+        },
+        {
+          "strongs": "H639",
+          "hebrew": "אַף",
+          "translit": "ʼaph",
+          "english": "anger"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Yahweh said to Moses, “Pharaoh won’t listen to you, that my wonders may be multiplied in the land of Egypt.”",
+      "understanding": "לְמַעַן רְבוֹת מוֹפְתַי, “Yahweh said to Moses, “Pharaoh won’t listen to you, that my wonders may be multiplied in the land of Egypt.”” — יְהֹוָה, from the god-names family: Yahweh; מֹשֶׁה, Moses; פַּרְעֹה, Pharaoh; שָׁמַע, listen; מוֹפֵת (mopheth), from the Hebrew sign family: wonders — startling acts of power, as distinct from אוֹת (ot), a sign that teaches; רָבָה (ravah), from the Hebrew multiply family: multiplied; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H6547",
+          "hebrew": "פַּרְעֹה",
+          "translit": "Parʻôh",
+          "english": "Pharaoh"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H4159",
+          "hebrew": "מוֹפֵת",
+          "translit": "môwphêth",
+          "english": "wonders"
+        },
+        {
+          "strongs": "H7235",
+          "hebrew": "רָבָה",
+          "translit": "râbâh",
+          "english": "multiplied"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Moses and Aaron did all these wonders before Pharaoh, and Yahweh hardened Pharaoh’s heart, and he didn’t let the children of Israel go out of his land.",
+      "understanding": "וַיְחַזֵּק יְהוָה אֶת־לֵב פַּרְעֹה, “Moses and Aaron did all these wonders before Pharaoh, and Yahweh hardened Pharaoh’s heart, and he didn’t let the children of Israel go out of his land.” — מֹשֶׁה, Moses; אַהֲרוֹן, Aaron; עָשָׂה (asah), from the Hebrew create family: did; מוֹפֵת (mopheth), from the Hebrew sign family: wonders; פָּנִים, before; פַּרְעֹה, Pharaoh, Pharaoh’s; יְהֹוָה, from the god-names family: Yahweh; חָזַק (chazaq), from the Hebrew harden family and the Hebrew power family: hardened; לֵב, heart; שָׁלַח, let … go; בֵּן, children; יִשְׂרָאֵל, Israel; אֶרֶץ (erets), from the Hebrew earth family: land. A summary of chapters 7–11 before the climax.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H4159",
+          "hebrew": "מוֹפֵת",
+          "translit": "môwphêth",
+          "english": "wonders"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H6547",
+          "hebrew": "פַּרְעֹה",
+          "translit": "Parʻôh",
+          "english": "Pharaoh"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H2388",
+          "hebrew": "חָזַק",
+          "translit": "châzaq",
+          "english": "hardened"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "let"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Midnight Is Coming",
+      "verseRef": "v. 4-5",
+      "image": "Picture Moses standing before Pharaoh for the last time, speaking quietly: at midnight God Himself will pass through Egypt. Pharaoh's face is stone; his firstborn stands beside the throne.",
+      "meaning": "“About midnight I will go out into the middle of Egypt” (v. 4). God's patience has a limit; judgment has an hour."
+    },
+    {
+      "title": "Not Even a Dog",
+      "verseRef": "v. 6-7",
+      "image": "Imagine the night: wails rising from every Egyptian house — and in Goshen, a silence so deep that not even a dog growls.",
+      "meaning": "“Against any of the children of Israel a dog won’t even bark” (v. 7). God's protection over His people is complete and quiet."
+    },
+    {
+      "title": "Moses Leaves in Hot Anger",
+      "verseRef": "v. 8",
+      "image": "See Moses — once stammering, afraid — turning on his heel and striding out of the palace, his face burning with God's own grief and anger at a heart that would not bend.",
+      "meaning": "“He went out from Pharaoh in hot anger.” (v. 8). Righteous anger is the right response to evil that destroys people."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "One Plague More (v. 1-3)",
+        "body": "God tells Moses that one last plague will make Pharaoh drive Israel out. The people ask their neighbours for silver and gold, and God gives them favour; Moses is honoured in Egypt."
+      },
+      {
+        "label": "The Warning of Midnight (v. 4-8)",
+        "body": "Moses announces that at midnight every firstborn in Egypt will die, from Pharaoh's to the slave girl's and the livestock, with a great cry — but Israel will be untouched. Moses leaves Pharaoh in hot anger."
+      },
+      {
+        "label": "Summary of the Struggle (v. 9-10)",
+        "body": "God explains that Pharaoh's refusal multiplies His wonders; Moses and Aaron did all these wonders, and Yahweh hardened Pharaoh's heart."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "One More Blow",
+        "paragraphs": [
+          "“Yet one plague more will I bring on Pharaoh, and on Egypt; afterwards he will let you go.” (v. 1). After nine plagues, God announces the last. It will not end in negotiation; Pharaoh “will surely thrust you out altogether.” (v. 1). Meanwhile Israel is to ask the Egyptians for silver and gold (v. 2), and “Yahweh gave the people favor in the sight of the Egyptians” (v. 3). The slaves will leave with wages for centuries of labour, as God told Abram (Genesis 15:14).",
+          "Moses, too, is changed. The man who said “I am not eloquent” (4:10) is now “very great in the land of Egypt” (v. 3). God makes His servants great not by their own ability but by His presence with them."
+        ]
+      },
+      {
+        "heading": "The Death of the Firstborn",
+        "paragraphs": [
+          "This is the hardest plague in Exodus, and it must be read honestly. “About midnight I will go out into the middle of Egypt, and all the firstborn in the land of Egypt shall die” (vv. 4–5). It reaches from the throne to the millstone, from Pharaoh's heir to the slave girl's son, and to the livestock. Why such severity? First, it is the judgment God announced from the start: “Israel is my son, my firstborn… I will kill your son, your firstborn” (4:22–23). Second, it answers Egypt's own crime: for decades Egypt had drowned Israel's baby boys (1:22). Third, it strikes at the heart of Egypt's religion, for Pharaoh's firstborn was regarded as a god-in-waiting.",
+          "And yet the plague did not come without warning. Nine times Pharaoh was given the chance to let God's people go. Some Egyptians believed and sheltered their servants (9:20). The story will show that even in Egypt there was a way of escape — the blood of a lamb — for anyone who took God at His word (12:38, 48). Honest readers will still feel the weight of this night; Scripture does not ask us to feel nothing, but to trust that “the Judge of all the earth” (Genesis 18:25) does right."
+        ]
+      },
+      {
+        "heading": "The Distinction",
+        "paragraphs": [
+          "The key word of the chapter is ‘distinction’: “that you may know that Yahweh makes a distinction between the Egyptians and Israel” (v. 7). The difference will not be that Israel is better — Israel too has deserved judgment. It will be the blood on the door (12:13). In Egypt there will be “a great cry” (v. 6), the same word as Israel's cry under slavery (3:7). In Goshen there will be such peace that “a dog won’t even bark” (v. 7).",
+          "Moses delivers the message and “went out from Pharaoh in hot anger” (v. 8). He has no pleasure in it. The chapter closes by summing up the whole struggle: “Moses and Aaron did all these wonders before Pharaoh, and Yahweh hardened Pharaoh’s heart” (v. 10). Everything now hangs on one night."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The Firstborn Who Was Not Spared",
+      "paragraphs": [
+        "The tenth plague prepares the deepest truth of the gospel. In Egypt, the firstborn of Israel would be spared because a lamb died in their place. At the cross, God did not spare His own Firstborn: “He who didn’t spare his own Son, but delivered him up for us all, how would he not also with him freely give us all things?” (Romans 8:32). “For God so loved the world, that he gave his one and only Son” (John 3:16).",
+        "Jesus is “the firstborn of all creation” (Colossians 1:15) and “the firstborn from the dead” (Colossians 1:18). Because He died, those who trust Him belong to “the festal gathering and assembly of the firstborn who are enrolled in heaven” (Hebrews 12:23). And the cry of Egypt's mothers echoes in Bethlehem: “Rachel weeping for her children; she wouldn’t be comforted” (Matthew 2:18) — a cry that only the risen Firstborn can answer."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "firstborn",
+      "hebrew": "בְּכוֹר",
+      "translit": "bᵉkôwr",
+      "strongs": "H1060 (die מוּת, mûwth, H4191)",
+      "verses": "v. 5",
+      "insight": "Strong's: “firstborn; hence, chief” בְּכוֹר (bekhor) is the heir, the pride and future of a family. The tenth plague strikes every firstborn in Egypt, and they die (מוּת). Because God spared Israel's firstborn, every firstborn in Israel will belong to Him and be redeemed (13:2, 13) — a picture of God's own Firstborn given for us."
+    },
+    {
+      "english": "plague",
+      "hebrew": "נֶגַע",
+      "translit": "negaʻ",
+      "strongs": "H5061 (bring בּוֹא, bôwʼ, H935)",
+      "verses": "v. 1",
+      "insight": "Strong's: “a blow (figuratively, infliction); also (by implication) a spot (concretely, a leprous person or dress)” נֶגַע (nega), from the Hebrew plague family, is a ‘touch’, a stroke that leaves a mark. ‘One plague more will I bring (בּוֹא)’: the last stroke. In Leviticus nega becomes the word for a skin disease, a visible mark of uncleanness."
+    },
+    {
+      "english": "makes a distinction",
+      "hebrew": "פָּלָה",
+      "translit": "pâlâh",
+      "strongs": "H6395 (know יָדַע, yâdaʻ, H3045)",
+      "verses": "v. 7",
+      "insight": "Strong's: “to distinguish (literally or figuratively)” פָּלָה (palah), from the Hebrew divide family, is God setting a line between two peoples. The point is that Egypt may know (יָדַע) who Yahweh is. The distinction will be marked not by merit but by the blood of the Passover lamb."
+    },
+    {
+      "english": "hot",
+      "hebrew": "חֳרִי",
+      "translit": "chŏrîy",
+      "strongs": "H2750 (anger אַף, ʼaph, H639)",
+      "verses": "v. 8",
+      "insight": "Strong's: “a burning (i.e. intense) anger” חֳרִי (chori), from the Hebrew anger family, comes from חָרָה, to burn. With אַף (nostrils), ‘burning of nose’ is hot anger. Moses shares God's anger at a hardness that will destroy Egypt's own children."
+    },
+    {
+      "english": "dog",
+      "hebrew": "כֶּלֶב",
+      "translit": "keleb",
+      "strongs": "H3611 (tongue לָשׁוֹן, lâshôwn, H3956)",
+      "verses": "v. 7",
+      "insight": "Strong's: “a dog; hence (by euphemism) a male prostitute” כֶּלֶב (kelev) is a dog. ‘Not even a dog will sharpen its tongue (לָשׁוֹן)’ is a proverb of perfect calm: the night of terror in Egypt will be a night of peace in Goshen. Dogs howling was a sign of death; Israel will hear silence."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "On the eve of the final plague, the Holy Spirit shows the seriousness of judgment and the safety of God's people.",
+    "items": [
+      {
+        "title": "Judgment Is Real",
+        "body": "“All the firstborn in the land of Egypt shall die” (v. 5). The Spirit gives you a sober reverence for God's justice, without denying its weight."
+      },
+      {
+        "title": "God Makes a Distinction",
+        "body": "“Yahweh makes a distinction between the Egyptians and Israel” (v. 7). The Spirit assures you that in Christ you are marked and safe."
+      },
+      {
+        "title": "Grieve Over Hardness",
+        "body": "Moses “went out from Pharaoh in hot anger” (v. 8). The Spirit shares God's grief and anger at sin that destroys lives."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Warning Check",
+        "body": "Has God warned you about something repeatedly while you have kept postponing obedience (vv. 9–10)?"
+      },
+      {
+        "title": "The Distinction Check",
+        "body": "On what are you relying for your safety before God — your goodness, or the blood of the Lamb (v. 7)?"
+      },
+      {
+        "title": "The Anger Check",
+        "body": "Do you feel anything — grief or holy anger — at evil that harms people, or have you grown numb (v. 8)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Read the Cross Slowly",
+        "body": "Read Romans 8:32 and John 3:16 aloud this week. Thank God specifically that He did not spare His own Son for you."
+      },
+      {
+        "title": "Pray for the Hardened",
+        "body": "Name someone who seems hardened against God. Pray daily this week that God would soften their heart before their ‘midnight’ comes."
+      }
+    ]
+  },
+  "prayerReflection": "“Holy God, Judge of all the earth, I tremble at Your justice and I trust that You do what is right. Thank You that You make a distinction, not because I am better, but because of the blood of Jesus, Your Firstborn whom You did not spare. Keep my heart soft, and break the hardness of those I love before it is too late. Let Your peace cover my home like the silence of Goshen. In Jesus’ name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Israel, God's Firstborn",
+      "ref": "Exodus 4:21-23",
+      "relatedVerses": "v. 4-5",
+      "summary": "Before Moses ever reached Egypt, God told him to warn Pharaoh: Israel is My firstborn; if you refuse to let him go, I will kill your firstborn. Exodus 11 is that warning about to be fulfilled."
+    },
+    {
+      "title": "Abraham Pleads for Sodom",
+      "ref": "Genesis 18:22-33",
+      "relatedVerses": "v. 4-7",
+      "summary": "Abraham asked, ‘Shouldn’t the Judge of all the earth do right?’ and God agreed to spare the city for ten righteous people. The God who judges Egypt is the same just and merciful God."
+    },
+    {
+      "title": "The Death of the Firstborn Son",
+      "ref": "Mark 15:33-39",
+      "relatedVerses": "v. 5",
+      "summary": "At the cross, darkness fell and God's Son cried out and died. The centurion confessed, ‘Truly this man was the Son of God!’ The Father did for us what He did not require of Israel: He gave His own Firstborn."
+    }
+  ]
+}

@@ -1,0 +1,2186 @@
+{
+  "type": "chapterStudy",
+  "book": "Exodus",
+  "chapter": 26,
+  "chapterTitle": "The Tabernacle and the Veil",
+  "themeTitle": "“The Veil Shall Separate the Holy Place From the Most Holy”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "“Moreover you shall make the tabernacle with ten curtains; of fine twined linen, and blue, and purple, and scarlet, with cherubim. The work of the skillful workman you shall make them.",
+      "understanding": "וְאֶת־הַמִּשְׁכָּן תַּעֲשֶׂה עֶשֶׂר יְרִיעֹת, ““Moreover you shall make the tabernacle with ten curtains; of fine twined linen, and blue, and purple, and scarlet, with cherubim. The work of the skillful workman you shall make them.” — מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle — here the inner linen layer itself, the ‘dwelling’ proper, as distinct from אֹהֶל (ohel), the goats'-hair tent over it (v. 7); עֶשֶׂר, ten; יְרִיעָה, curtains — hangings; תְּכֵלֶת, blue; אַרְגָּמָן, purple; שָׁנִי, scarlet; שֵׁשׁ, fine linen; שָׁזַר, twined; כְּרוּב, cherubim — woven into the ceiling: inside, the priests looked up at heaven's guardians; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; חָשַׁב, skillful workman — a designer, from the verb ‘to think, devise’, the word used when God ‘reckoned’ faith as righteousness (Genesis 15:6); עָשָׂה (asah), from the Hebrew create family: make.",
+      "words": [
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H6235",
+          "hebrew": "עֶשֶׂר",
+          "translit": "ʻeser",
+          "english": "ten"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtains"
+        },
+        {
+          "strongs": "H8336",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "fine"
+        },
+        {
+          "strongs": "H7806",
+          "hebrew": "שָׁזַר",
+          "translit": "shâzar",
+          "english": "twined"
+        },
+        {
+          "strongs": "H8504",
+          "hebrew": "תְּכֵלֶת",
+          "translit": "tᵉkêleth",
+          "english": "blue"
+        },
+        {
+          "strongs": "H713",
+          "hebrew": "אַרְגָּמָן",
+          "translit": "ʼargâmân",
+          "english": "purple"
+        },
+        {
+          "strongs": "H8144",
+          "hebrew": "שָׁנִי",
+          "translit": "shânîy",
+          "english": "scarlet"
+        },
+        {
+          "strongs": "H3742",
+          "hebrew": "כְּרוּב",
+          "translit": "kᵉrûwb",
+          "english": "cherubim"
+        },
+        {
+          "strongs": "H4639",
+          "hebrew": "מַעֲשֶׂה",
+          "translit": "maʻăseh",
+          "english": "work"
+        },
+        {
+          "strongs": "H2803",
+          "hebrew": "חָשַׁב",
+          "translit": "châshab",
+          "english": "skillful workman"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "The length of each curtain shall be twenty-eight cubits, and the width of each curtain four cubits: all the curtains shall have one measure.",
+      "understanding": "מִדָּה אַחַת לְכָל־הַיְרִיעֹת, “The length of each curtain shall be twenty-eight cubits, and the width of each curtain four cubits: all the curtains shall have one measure.” — אֹרֶךְ, length; יְרִיעָה, curtain — three times; אַמָּה, cubits; עֶשְׂרִים, twenty; שְׁמֹנֶה, eight — each curtain about 12.6 × 1.8 m; רֹחַב, width; אַרְבַּע, four; מִדָּה, measure; אֶחָד, one — every piece the same.",
+      "words": [
+        {
+          "strongs": "H753",
+          "hebrew": "אֹרֶךְ",
+          "translit": "ʼôrek",
+          "english": "length"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtain"
+        },
+        {
+          "strongs": "H520",
+          "hebrew": "אַמָּה",
+          "translit": "ʼammâh",
+          "english": "cubits"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8083",
+          "hebrew": "שְׁמֹנֶה",
+          "translit": "shᵉmôneh",
+          "english": "eight"
+        },
+        {
+          "strongs": "H7341",
+          "hebrew": "רֹחַב",
+          "translit": "rôchab",
+          "english": "width"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "four"
+        },
+        {
+          "strongs": "H4060",
+          "hebrew": "מִדָּה",
+          "translit": "middâh",
+          "english": "measure"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Five curtains shall be coupled together to one another; and the other five curtains shall be coupled to one another.",
+      "understanding": "חֲמֵשׁ הַיְרִיעֹת תִּהְיֶיןָ חֹבְרֹת, “Five curtains shall be coupled together to one another; and the other five curtains shall be coupled to one another.” — חָמֵשׁ, Five — twice; יְרִיעָה, curtains — twice; חָבַר, coupled — joined, twice; literally ‘a woman to her sister’: the curtains are joined like sisters.",
+      "words": [
+        {
+          "strongs": "H2568",
+          "hebrew": "חָמֵשׁ",
+          "translit": "châmêsh",
+          "english": "Five"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtains"
+        },
+        {
+          "strongs": "H2266",
+          "hebrew": "חָבַר",
+          "translit": "châbar",
+          "english": "coupled"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "You shall make loops of blue on the edge of the one curtain from the edge in the coupling; and likewise you shall make in the edge of the curtain that is outermost in the second coupling.",
+      "understanding": "וְעָשִׂיתָ לֻלְאֹת תְּכֵלֶת, “You shall make loops of blue on the edge of the one curtain from the edge in the coupling; and likewise you shall make in the edge of the curtain that is outermost in the second coupling.” — עָשָׂה (asah), from the Hebrew create family: make — twice; לֻלָאָה, loops; תְּכֵלֶת, blue — heaven's colour even in the fastenings; שָׂפָה (saphah), from the Hebrew language family: edge — twice: literally ‘lip’, the word for language at Babel (Genesis 11:1), as distinct from לָשׁוֹן (lashon), tongue; יְרִיעָה, curtain — twice; מַחְבֶּרֶת, coupling — twice; קִיצוֹן, outermost; שֵׁנִי, second.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H3924",
+          "hebrew": "לֻלָאָה",
+          "translit": "lulâʼâh",
+          "english": "loops"
+        },
+        {
+          "strongs": "H8504",
+          "hebrew": "תְּכֵלֶת",
+          "translit": "tᵉkêleth",
+          "english": "blue"
+        },
+        {
+          "strongs": "H8193",
+          "hebrew": "שָׂפָה",
+          "translit": "sâphâh",
+          "english": "edge"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtain"
+        },
+        {
+          "strongs": "H4225",
+          "hebrew": "מַחְבֶּרֶת",
+          "translit": "machbereth",
+          "english": "coupling"
+        },
+        {
+          "strongs": "H7020",
+          "hebrew": "קִיצוֹן",
+          "translit": "qîytsôwn",
+          "english": "outermost"
+        },
+        {
+          "strongs": "H8145",
+          "hebrew": "שֵׁנִי",
+          "translit": "shênîy",
+          "english": "second"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "You shall make fifty loops in the one curtain, and you shall make fifty loops in the edge of the curtain that is in the second coupling. The loops shall be opposite one another.",
+      "understanding": "מַקְבִּילֹת הַלֻּלָאֹת אִשָּׁה אֶל־אֲחֹתָהּ, “You shall make fifty loops in the one curtain, and you shall make fifty loops in the edge of the curtain that is in the second coupling. The loops shall be opposite one another.” — חֲמִשִּׁים, fifty — twice; לֻלָאָה, loops — three times; עָשָׂה (asah), from the Hebrew create family: make — twice; יְרִיעָה, curtain; קָצֶה, edge; מַחְבֶּרֶת, coupling; שֵׁנִי, second; קָבַל, opposite — facing each other exactly.",
+      "words": [
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        },
+        {
+          "strongs": "H3924",
+          "hebrew": "לֻלָאָה",
+          "translit": "lulâʼâh",
+          "english": "loops"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtain"
+        },
+        {
+          "strongs": "H7097",
+          "hebrew": "קָצֶה",
+          "translit": "qâtseh",
+          "english": "edge"
+        },
+        {
+          "strongs": "H4225",
+          "hebrew": "מַחְבֶּרֶת",
+          "translit": "machbereth",
+          "english": "coupling"
+        },
+        {
+          "strongs": "H8145",
+          "hebrew": "שֵׁנִי",
+          "translit": "shênîy",
+          "english": "second"
+        },
+        {
+          "strongs": "H6901",
+          "hebrew": "קָבַל",
+          "translit": "qâbal",
+          "english": "opposite"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "You shall make fifty clasps of gold, and couple the curtains to one another with the clasps: and the tabernacle shall be a unit.",
+      "understanding": "וְהָיָה הַמִּשְׁכָּן אֶחָד, “You shall make fifty clasps of gold, and couple the curtains to one another with the clasps: and the tabernacle shall be a unit.” — עָשָׂה (asah), from the Hebrew create family: make; חֲמִשִּׁים, fifty; קֶרֶס, clasps — twice; זָהָב, gold; חָבַר, couple; יְרִיעָה, curtains; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; אֶחָד, unit — ‘one’: many pieces, one dwelling, as the church is ‘fitted together’ into one temple (Ephesians 2:21).",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        },
+        {
+          "strongs": "H7165",
+          "hebrew": "קֶרֶס",
+          "translit": "qereç",
+          "english": "clasps"
+        },
+        {
+          "strongs": "H2091",
+          "hebrew": "זָהָב",
+          "translit": "zâhâb",
+          "english": "gold"
+        },
+        {
+          "strongs": "H2266",
+          "hebrew": "חָבַר",
+          "translit": "châbar",
+          "english": "couple"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtains"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "unit"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "“You shall make curtains of goats’ hair for a covering over the tabernacle. You shall make them eleven curtains.",
+      "understanding": "יְרִיעֹת עִזִּים לְאֹהֶל עַל־הַמִּשְׁכָּן, ““You shall make curtains of goats’ hair for a covering over the tabernacle. You shall make them eleven curtains.” — עָשָׂה (asah), from the Hebrew create family: make — twice; יְרִיעָה, curtains — twice; עֵז, goats’ hair — the black tent cloth of the desert; אֹהֶל (ohel), from the Hebrew dwell family: covering — literally ‘tent’: the goats'-hair layer is the tent over the dwelling, as distinct from מִכְסֶה (mikseh), the outer covering (v. 14); מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; עַשְׁתֵּי, eleven.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtains"
+        },
+        {
+          "strongs": "H5795",
+          "hebrew": "עֵז",
+          "translit": "ʻêz",
+          "english": "goats’ hair"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "covering"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H6249",
+          "hebrew": "עַשְׁתֵּי",
+          "translit": "ʻashtêy",
+          "english": "eleven"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "The length of each curtain shall be thirty cubits, and the width of each curtain four cubits: the eleven curtains shall have one measure.",
+      "understanding": "אֹרֶךְ הַיְרִיעָה הָאַחַת שְׁלֹשִׁים בָּאַמָּה, “The length of each curtain shall be thirty cubits, and the width of each curtain four cubits: the eleven curtains shall have one measure.” — אֹרֶךְ, length; יְרִיעָה, curtain, curtains — three times; שְׁלוֹשִׁים, thirty — two cubits longer than the linen, so it covers it completely; אַמָּה, cubits; רֹחַב, width; אַרְבַּע, four; עַשְׁתֵּי, eleven; מִדָּה, measure; אֶחָד, one.",
+      "words": [
+        {
+          "strongs": "H753",
+          "hebrew": "אֹרֶךְ",
+          "translit": "ʼôrek",
+          "english": "length"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtain"
+        },
+        {
+          "strongs": "H7970",
+          "hebrew": "שְׁלוֹשִׁים",
+          "translit": "shᵉlôwshîym",
+          "english": "thirty"
+        },
+        {
+          "strongs": "H520",
+          "hebrew": "אַמָּה",
+          "translit": "ʼammâh",
+          "english": "cubits"
+        },
+        {
+          "strongs": "H7341",
+          "hebrew": "רֹחַב",
+          "translit": "rôchab",
+          "english": "width"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "four"
+        },
+        {
+          "strongs": "H6249",
+          "hebrew": "עַשְׁתֵּי",
+          "translit": "ʻashtêy",
+          "english": "eleven"
+        },
+        {
+          "strongs": "H4060",
+          "hebrew": "מִדָּה",
+          "translit": "middâh",
+          "english": "measure"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "You shall couple five curtains by themselves, and six curtains by themselves, and shall double over the sixth curtain in the forefront of the tent.",
+      "understanding": "וְכָפַלְתָּ אֶת־הַיְרִיעָה הַשִּׁשִּׁית, “You shall couple five curtains by themselves, and six curtains by themselves, and shall double over the sixth curtain in the forefront of the tent.” — חָבַר, couple; חָמֵשׁ, five; יְרִיעָה, curtains — three times; בַּד, by themselves — twice; שֵׁשׁ, six; כָּפַל, double over — fold; שִׁשִּׁי, sixth; מוּל, forefront — the front; אֹהֶל (ohel), from the Hebrew dwell family: tent.",
+      "words": [
+        {
+          "strongs": "H2266",
+          "hebrew": "חָבַר",
+          "translit": "châbar",
+          "english": "couple"
+        },
+        {
+          "strongs": "H2568",
+          "hebrew": "חָמֵשׁ",
+          "translit": "châmêsh",
+          "english": "five"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtains"
+        },
+        {
+          "strongs": "H905",
+          "hebrew": "בַּד",
+          "translit": "bad",
+          "english": "by themselves"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "six"
+        },
+        {
+          "strongs": "H3717",
+          "hebrew": "כָּפַל",
+          "translit": "kâphal",
+          "english": "double over"
+        },
+        {
+          "strongs": "H8345",
+          "hebrew": "שִׁשִּׁי",
+          "translit": "shishshîy",
+          "english": "sixth"
+        },
+        {
+          "strongs": "H4136",
+          "hebrew": "מוּל",
+          "translit": "mûwl",
+          "english": "forefront"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "tent"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "You shall make fifty loops on the edge of the one curtain that is outermost in the coupling, and fifty loops on the edge of the curtain which is outermost in the second coupling.",
+      "understanding": "חֲמִשִּׁים לֻלָאֹת עַל שְׂפַת הַיְרִיעָה, “You shall make fifty loops on the edge of the one curtain that is outermost in the coupling, and fifty loops on the edge of the curtain which is outermost in the second coupling.” — עָשָׂה (asah), from the Hebrew create family: make; חֲמִשִּׁים, fifty — twice; לֻלָאָה, loops — twice; שָׂפָה (saphah), from the Hebrew language family: edge — twice: ‘lip’; יְרִיעָה, curtain — twice; קִיצוֹן, outermost — twice; מַחְבֶּרֶת, coupling; שֵׁנִי, second.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        },
+        {
+          "strongs": "H3924",
+          "hebrew": "לֻלָאָה",
+          "translit": "lulâʼâh",
+          "english": "loops"
+        },
+        {
+          "strongs": "H8193",
+          "hebrew": "שָׂפָה",
+          "translit": "sâphâh",
+          "english": "edge"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtain"
+        },
+        {
+          "strongs": "H7020",
+          "hebrew": "קִיצוֹן",
+          "translit": "qîytsôwn",
+          "english": "outermost"
+        },
+        {
+          "strongs": "H4225",
+          "hebrew": "מַחְבֶּרֶת",
+          "translit": "machbereth",
+          "english": "coupling"
+        },
+        {
+          "strongs": "H8145",
+          "hebrew": "שֵׁנִי",
+          "translit": "shênîy",
+          "english": "second"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "You shall make fifty clasps of brass, and put the clasps into the loops, and couple the tent together, that it may be one.",
+      "understanding": "קַרְסֵי נְחֹשֶׁת, “You shall make fifty clasps of brass, and put the clasps into the loops, and couple the tent together, that it may be one.” — עָשָׂה (asah), from the Hebrew create family: make; חֲמִשִּׁים, fifty; קֶרֶס, clasps — twice; נְחֹשֶׁת, brass — bronze for the outer layer, gold for the inner (v. 6): the nearer God, the more precious; בּוֹא, put; לֻלָאָה, loops; חָבַר, couple; אֹהֶל (ohel), from the Hebrew dwell family: tent; אֶחָד, one.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        },
+        {
+          "strongs": "H7165",
+          "hebrew": "קֶרֶס",
+          "translit": "qereç",
+          "english": "clasps"
+        },
+        {
+          "strongs": "H5178",
+          "hebrew": "נְחֹשֶׁת",
+          "translit": "nᵉchôsheth",
+          "english": "brass"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "put"
+        },
+        {
+          "strongs": "H3924",
+          "hebrew": "לֻלָאָה",
+          "translit": "lulâʼâh",
+          "english": "loops"
+        },
+        {
+          "strongs": "H2266",
+          "hebrew": "חָבַר",
+          "translit": "châbar",
+          "english": "couple"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "tent"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "The overhanging part that remains of the curtains of the tent, the half curtain that remains, shall hang over the back of the tabernacle.",
+      "understanding": "וְסֶרַח הָעֹדֵף בִּירִיעֹת הָאֹהֶל, “The overhanging part that remains of the curtains of the tent, the half curtain that remains, shall hang over the back of the tabernacle.” — סֶרַח, overhanging part — the excess; עָדַף, remains — twice; יְרִיעָה, curtains, curtain; אֹהֶל (ohel), from the Hebrew dwell family: tent; חֵצִי, half; סָרַח, hang — spread over; אָחוֹר, back — the west end; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle.",
+      "words": [
+        {
+          "strongs": "H5629",
+          "hebrew": "סֶרַח",
+          "translit": "çerach",
+          "english": "overhanging part"
+        },
+        {
+          "strongs": "H5736",
+          "hebrew": "עֲדַף",
+          "translit": "ʻădaph",
+          "english": "remains"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtains"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "tent"
+        },
+        {
+          "strongs": "H2677",
+          "hebrew": "חֵצִי",
+          "translit": "chêtsîy",
+          "english": "half"
+        },
+        {
+          "strongs": "H5628",
+          "hebrew": "סָרַח",
+          "translit": "çârach",
+          "english": "hang"
+        },
+        {
+          "strongs": "H268",
+          "hebrew": "אָחוֹר",
+          "translit": "ʼâchôwr",
+          "english": "back"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "The cubit on the one side, and the cubit on the other side, of that which remains in the length of the curtains of the tent, shall hang over the sides of the tabernacle on this side and on that side, to cover it.",
+      "understanding": "יִהְיֶה סָרוּחַ עַל־צִדֵּי הַמִּשְׁכָּן, “The cubit on the one side, and the cubit on the other side, of that which remains in the length of the curtains of the tent, shall hang over the sides of the tabernacle on this side and on that side, to cover it.” — אַמָּה, cubit — twice; עָדַף, remains; אֹרֶךְ, length; יְרִיעָה, curtains; אֹהֶל (ohel), from the Hebrew dwell family: tent; סָרַח, hang; צַד, sides; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; כָּסָה, cover — the goats'-hair tent covers the linen on every side.",
+      "words": [
+        {
+          "strongs": "H520",
+          "hebrew": "אַמָּה",
+          "translit": "ʼammâh",
+          "english": "cubit"
+        },
+        {
+          "strongs": "H5736",
+          "hebrew": "עֲדַף",
+          "translit": "ʻădaph",
+          "english": "remains"
+        },
+        {
+          "strongs": "H753",
+          "hebrew": "אֹרֶךְ",
+          "translit": "ʼôrek",
+          "english": "length"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtains"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "tent"
+        },
+        {
+          "strongs": "H5628",
+          "hebrew": "סָרַח",
+          "translit": "çârach",
+          "english": "hang"
+        },
+        {
+          "strongs": "H6654",
+          "hebrew": "צַד",
+          "translit": "tsad",
+          "english": "sides"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H3680",
+          "hebrew": "כָּסָה",
+          "translit": "kâçâh",
+          "english": "cover"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "You shall make a covering for the tent of rams’ skins dyed red, and a covering of sea cow hides above.",
+      "understanding": "מִכְסֶה לָאֹהֶל עֹרֹת אֵילִם מְאָדָּמִים, “You shall make a covering for the tent of rams’ skins dyed red, and a covering of sea cow hides above.” — עָשָׂה (asah), from the Hebrew create family: make; מִכְסֶה (mikseh), from the Hebrew veil family: covering — twice: an outer roof of skins, the word for the ‘covering’ Noah removed from the ark (Genesis 8:13), as distinct from פָּרֹכֶת (parokhet), the inner veil (v. 31); אֹהֶל (ohel), from the Hebrew dwell family: tent; עוֹר, skins, hides; אַיִל, rams’; אָדַם, dyed red; תַּחַשׁ, sea cow; מַעַל, above. Four layers: beautiful linen within, plain leather without — glory hidden under ordinary appearance (Isaiah 53:2).",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H4372",
+          "hebrew": "מִכְסֶה",
+          "translit": "mikçeh",
+          "english": "covering"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "tent"
+        },
+        {
+          "strongs": "H5785",
+          "hebrew": "עוֹר",
+          "translit": "ʻôwr",
+          "english": "skins"
+        },
+        {
+          "strongs": "H352",
+          "hebrew": "אַיִל",
+          "translit": "ʼayil",
+          "english": "rams’"
+        },
+        {
+          "strongs": "H119",
+          "hebrew": "אָדַם",
+          "translit": "ʼâdam",
+          "english": "dyed red"
+        },
+        {
+          "strongs": "H8476",
+          "hebrew": "תַּחַשׁ",
+          "translit": "tachash",
+          "english": "sea cow"
+        },
+        {
+          "strongs": "H4605",
+          "hebrew": "מַעַל",
+          "translit": "maʻal",
+          "english": "above"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "“You shall make the boards for the tabernacle of acacia wood, standing up.",
+      "understanding": "וְעָשִׂיתָ אֶת־הַקְּרָשִׁים לַמִּשְׁכָּן, ““You shall make the boards for the tabernacle of acacia wood, standing up.” — עָשָׂה (asah), from the Hebrew create family: make; קֶרֶשׁ, boards — frames, perhaps open lattices rather than solid planks; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; עֵץ, wood; שִׁטָּה, acacia; עָמַד, standing up.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "wood"
+        },
+        {
+          "strongs": "H7848",
+          "hebrew": "שִׁטָּה",
+          "translit": "shiṭṭâh",
+          "english": "acacia"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "standing up"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "Ten cubits shall be the length of a board, and one and a half cubits the width of each board.",
+      "understanding": "עֶשֶׂר אַמּוֹת אֹרֶךְ הַקָּרֶשׁ, “Ten cubits shall be the length of a board, and one and a half cubits the width of each board.” — עֶשֶׂר, Ten — about 4.5 m high; אַמָּה, cubits; אֹרֶךְ, length; קֶרֶשׁ, board — twice; חֵצִי, half; רֹחַב, width.",
+      "words": [
+        {
+          "strongs": "H6235",
+          "hebrew": "עֶשֶׂר",
+          "translit": "ʻeser",
+          "english": "Ten"
+        },
+        {
+          "strongs": "H520",
+          "hebrew": "אַמָּה",
+          "translit": "ʼammâh",
+          "english": "cubits"
+        },
+        {
+          "strongs": "H753",
+          "hebrew": "אֹרֶךְ",
+          "translit": "ʼôrek",
+          "english": "length"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "board"
+        },
+        {
+          "strongs": "H2677",
+          "hebrew": "חֵצִי",
+          "translit": "chêtsîy",
+          "english": "half"
+        },
+        {
+          "strongs": "H7341",
+          "hebrew": "רֹחַב",
+          "translit": "rôchab",
+          "english": "width"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "There shall be two tenons in each board, joined to one another: thus you shall make for all the boards of the tabernacle.",
+      "understanding": "שְׁתֵּי יָדוֹת לַקֶּרֶשׁ הָאֶחָד, “There shall be two tenons in each board, joined to one another: thus you shall make for all the boards of the tabernacle.” — שְׁנַיִם, two; יָד, tenons — literally ‘hands’: each board stands on two hands; קֶרֶשׁ, board, boards; שָׁלַב, joined — set evenly; עָשָׂה (asah), from the Hebrew create family: make; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle.",
+      "words": [
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "tenons"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "board"
+        },
+        {
+          "strongs": "H7947",
+          "hebrew": "שָׁלַב",
+          "translit": "shâlab",
+          "english": "joined"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "You shall make the boards for the tabernacle, twenty boards for the south side southward.",
+      "understanding": "עֶשְׂרִים קֶרֶשׁ לִפְאַת נֶגְבָּה תֵימָנָה, “You shall make the boards for the tabernacle, twenty boards for the south side southward.” — עָשָׂה (asah), from the Hebrew create family: make; קֶרֶשׁ, boards — twice; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; עֶשְׂרִים, twenty — 30 cubits long; פֵּאָה, side; נֶגֶב, south — the Negev, ‘dry land’; תֵּימָן, southward — ‘the right hand’, when facing east.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H6285",
+          "hebrew": "פֵּאָה",
+          "translit": "pêʼâh",
+          "english": "side"
+        },
+        {
+          "strongs": "H5045",
+          "hebrew": "נֶגֶב",
+          "translit": "negeb",
+          "english": "south"
+        },
+        {
+          "strongs": "H8486",
+          "hebrew": "תֵּימָן",
+          "translit": "têymân",
+          "english": "southward"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "You shall make forty sockets of silver under the twenty boards; two sockets under one board for its two tenons, and two sockets under another board for its two tenons.",
+      "understanding": "וְאַרְבָּעִים אַדְנֵי־כֶסֶף, “You shall make forty sockets of silver under the twenty boards; two sockets under one board for its two tenons, and two sockets under another board for its two tenons.” — עָשָׂה (asah), from the Hebrew create family: make; אַרְבָּעִים, forty; אֶדֶן, sockets — bases, three times; כֶּסֶף, silver — from the ransom money paid for every Israelite (30:11–16; 38:25–27): the house stands on redemption; תַּחַת, under — three times; עֶשְׂרִים, twenty; קֶרֶשׁ, boards, board; שְׁנַיִם, two — four times; יָד, tenons — twice; אֶחָד, one.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H705",
+          "hebrew": "אַרְבָּעִים",
+          "translit": "ʼarbâʻîym",
+          "english": "forty"
+        },
+        {
+          "strongs": "H134",
+          "hebrew": "אֶדֶן",
+          "translit": "ʼeden",
+          "english": "sockets"
+        },
+        {
+          "strongs": "H3701",
+          "hebrew": "כֶּסֶף",
+          "translit": "keçeph",
+          "english": "silver"
+        },
+        {
+          "strongs": "H8478",
+          "hebrew": "תַּחַת",
+          "translit": "tachath",
+          "english": "under"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "tenons"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "For the second side of the tabernacle, on the north side, twenty boards,",
+      "understanding": "וּלְצֶלַע הַמִּשְׁכָּן הַשֵּׁנִית, “For the second side of the tabernacle, on the north side, twenty boards,” — שֵׁנִי, second; צֵלָע, side — twice; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; צָפוֹן, north — ‘hidden’, the dark side; עֶשְׂרִים, twenty; קֶרֶשׁ, boards.",
+      "words": [
+        {
+          "strongs": "H8145",
+          "hebrew": "שֵׁנִי",
+          "translit": "shênîy",
+          "english": "second"
+        },
+        {
+          "strongs": "H6763",
+          "hebrew": "צֵלָע",
+          "translit": "tsêlâʻ",
+          "english": "side"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H6828",
+          "hebrew": "צָפוֹן",
+          "translit": "tsâphôwn",
+          "english": "north"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "and their forty sockets of silver; two sockets under one board, and two sockets under another board.",
+      "understanding": "וְאַרְבָּעִים אַדְנֵיהֶם כָּסֶף, “and their forty sockets of silver; two sockets under one board, and two sockets under another board.” — אַרְבָּעִים, forty; אֶדֶן, sockets — twice; כֶּסֶף, silver; שְׁנַיִם, two — twice; תַּחַת, under — twice; קֶרֶשׁ, board — twice; אֶחָד, one.",
+      "words": [
+        {
+          "strongs": "H705",
+          "hebrew": "אַרְבָּעִים",
+          "translit": "ʼarbâʻîym",
+          "english": "forty"
+        },
+        {
+          "strongs": "H134",
+          "hebrew": "אֶדֶן",
+          "translit": "ʼeden",
+          "english": "sockets"
+        },
+        {
+          "strongs": "H3701",
+          "hebrew": "כֶּסֶף",
+          "translit": "keçeph",
+          "english": "silver"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H8478",
+          "hebrew": "תַּחַת",
+          "translit": "tachath",
+          "english": "under"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "board"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "For the far part of the tabernacle westward you shall make six boards.",
+      "understanding": "וּלְיַרְכְּתֵי הַמִּשְׁכָּן יָמָּה, “For the far part of the tabernacle westward you shall make six boards.” — יְרֵכָה, far part — the rear; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; יָם, westward — ‘seaward’, toward the Mediterranean: the entrance faces east, toward the sunrise; עָשָׂה (asah), from the Hebrew create family: make; שֵׁשׁ, six; קֶרֶשׁ, boards.",
+      "words": [
+        {
+          "strongs": "H3411",
+          "hebrew": "יְרֵכָה",
+          "translit": "yᵉrêkâh",
+          "english": "far part"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H3220",
+          "hebrew": "יָם",
+          "translit": "yâm",
+          "english": "westward"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "six"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "You shall make two boards for the corners of the tabernacle in the far part.",
+      "understanding": "וּשְׁנֵי קְרָשִׁים תַּעֲשֶׂה לִמְקֻצְעֹת, “You shall make two boards for the corners of the tabernacle in the far part.” — שְׁנַיִם, two; קֶרֶשׁ, boards; עָשָׂה (asah), from the Hebrew create family: make; מְקֻצְעָה, corners; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; יְרֵכָה, far part.",
+      "words": [
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H4742",
+          "hebrew": "מְקֻצְעָה",
+          "translit": "mᵉqutsʻâh",
+          "english": "corners"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H3411",
+          "hebrew": "יְרֵכָה",
+          "translit": "yᵉrêkâh",
+          "english": "far part"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "They shall be double beneath, and in the same way they shall be whole to its top to one ring: thus shall it be for them both; they shall be for the two corners.",
+      "understanding": "וְיַחְדָּו יִהְיוּ תַמִּים עַל־רֹאשׁוֹ, “They shall be double beneath, and in the same way they shall be whole to its top to one ring: thus shall it be for them both; they shall be for the two corners.” — תָּאַם, double — ‘twinned’, the word for twins (Genesis 25:24); מַטָּה, beneath; תָּמִים (tamim), from the Hebrew whole family: whole — complete, entire, the word for Noah's and Abraham's blamelessness (Genesis 6:9; 17:1), as distinct from שָׁלֵם (shalem), at peace; רֹאשׁ, top; טַבַּעַת, ring; אֶחָד, one; שְׁנַיִם, both, two; מְקֻצְעָה, corners.",
+      "words": [
+        {
+          "strongs": "H8382",
+          "hebrew": "תָּאַם",
+          "translit": "tâʼam",
+          "english": "double"
+        },
+        {
+          "strongs": "H4295",
+          "hebrew": "מַטָּה",
+          "translit": "maṭṭâh",
+          "english": "beneath"
+        },
+        {
+          "strongs": "H8549",
+          "hebrew": "תָּמִים",
+          "translit": "tâmîym",
+          "english": "whole"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "top"
+        },
+        {
+          "strongs": "H2885",
+          "hebrew": "טַבַּעַת",
+          "translit": "ṭabbaʻath",
+          "english": "ring"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "both"
+        },
+        {
+          "strongs": "H4742",
+          "hebrew": "מְקֻצְעָה",
+          "translit": "mᵉqutsʻâh",
+          "english": "corners"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "There shall be eight boards, and their sockets of silver, sixteen sockets; two sockets under one board, and two sockets under another board.",
+      "understanding": "וְהָיוּ שְׁמֹנָה קְרָשִׁים, “There shall be eight boards, and their sockets of silver, sixteen sockets; two sockets under one board, and two sockets under another board.” — שְׁמֹנֶה, eight; קֶרֶשׁ, boards, board; אֶדֶן, sockets — three times; כֶּסֶף, silver; שֵׁשׁ, sixteen — ‘six ten’; שְׁנַיִם, two — twice; תַּחַת, under — twice; אֶחָד, one. The west wall: 6 boards plus 2 corner boards, giving a width of 10 cubits.",
+      "words": [
+        {
+          "strongs": "H8083",
+          "hebrew": "שְׁמֹנֶה",
+          "translit": "shᵉmôneh",
+          "english": "eight"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        },
+        {
+          "strongs": "H134",
+          "hebrew": "אֶדֶן",
+          "translit": "ʼeden",
+          "english": "sockets"
+        },
+        {
+          "strongs": "H3701",
+          "hebrew": "כֶּסֶף",
+          "translit": "keçeph",
+          "english": "silver"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "sixteen"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H8478",
+          "hebrew": "תַּחַת",
+          "translit": "tachath",
+          "english": "under"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "“You shall make bars of acacia wood: five for the boards of the one side of the tabernacle,",
+      "understanding": "וְעָשִׂיתָ בְרִיחִם עֲצֵי שִׁטִּים, ““You shall make bars of acacia wood: five for the boards of the one side of the tabernacle,” — עָשָׂה (asah), from the Hebrew create family: make; בְּרִיחַ, bars — crossbars that hold the frames together; עֵץ, wood; שִׁטָּה, acacia; חָמֵשׁ, five; קֶרֶשׁ, boards; צֵלָע, side; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H1280",
+          "hebrew": "בְּרִיחַ",
+          "translit": "bᵉrîyach",
+          "english": "bars"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "wood"
+        },
+        {
+          "strongs": "H7848",
+          "hebrew": "שִׁטָּה",
+          "translit": "shiṭṭâh",
+          "english": "acacia"
+        },
+        {
+          "strongs": "H2568",
+          "hebrew": "חָמֵשׁ",
+          "translit": "châmêsh",
+          "english": "five"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        },
+        {
+          "strongs": "H6763",
+          "hebrew": "צֵלָע",
+          "translit": "tsêlâʻ",
+          "english": "side"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "and five bars for the boards of the other side of the tabernacle, and five bars for the boards of the side of the tabernacle, for the far part westward.",
+      "understanding": "וַחֲמִשָּׁה בְרִיחִם לְקַרְשֵׁי צֶלַע־הַמִּשְׁכָּן, “and five bars for the boards of the other side of the tabernacle, and five bars for the boards of the side of the tabernacle, for the far part westward.” — חָמֵשׁ, five — three times; בְּרִיחַ, bars — three times; קֶרֶשׁ, boards — three times; צֵלָע, side — three times; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; יְרֵכָה, far part; יָם, westward.",
+      "words": [
+        {
+          "strongs": "H2568",
+          "hebrew": "חָמֵשׁ",
+          "translit": "châmêsh",
+          "english": "five"
+        },
+        {
+          "strongs": "H1280",
+          "hebrew": "בְּרִיחַ",
+          "translit": "bᵉrîyach",
+          "english": "bars"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        },
+        {
+          "strongs": "H6763",
+          "hebrew": "צֵלָע",
+          "translit": "tsêlâʻ",
+          "english": "side"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H3411",
+          "hebrew": "יְרֵכָה",
+          "translit": "yᵉrêkâh",
+          "english": "far part"
+        },
+        {
+          "strongs": "H3220",
+          "hebrew": "יָם",
+          "translit": "yâm",
+          "english": "westward"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "The middle bar in the middle of the boards shall pass through from end to end.",
+      "understanding": "מַבְרִחַ מִן־הַקָּצֶה אֶל־הַקָּצֶה, “The middle bar in the middle of the boards shall pass through from end to end.” — בְּרִיחַ, bar; תִּיכוֹן, middle — the central bar; תָּוֶךְ, middle — ‘in the midst’; קֶרֶשׁ, boards; בָּרַח (barach), from the Hebrew flee family: pass through — literally ‘bolt’, shoot through, the verb for fleeing (Genesis 27:43), as distinct from נוּס (nus), to flee for refuge; קָצֶה, end — twice: one bar runs the full length, binding the whole together.",
+      "words": [
+        {
+          "strongs": "H1280",
+          "hebrew": "בְּרִיחַ",
+          "translit": "bᵉrîyach",
+          "english": "bar"
+        },
+        {
+          "strongs": "H8484",
+          "hebrew": "תִּיכוֹן",
+          "translit": "tîykôwn",
+          "english": "middle"
+        },
+        {
+          "strongs": "H8432",
+          "hebrew": "תָּוֶךְ",
+          "translit": "tâvek",
+          "english": "middle"
+        },
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        },
+        {
+          "strongs": "H1272",
+          "hebrew": "בָּרַח",
+          "translit": "bârach",
+          "english": "pass through"
+        },
+        {
+          "strongs": "H7097",
+          "hebrew": "קָצֶה",
+          "translit": "qâtseh",
+          "english": "end"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "You shall overlay the boards with gold, and make their rings of gold for places for the bars: and you shall overlay the bars with gold.",
+      "understanding": "וְאֶת־הַקְּרָשִׁים תְּצַפֶּה זָהָב, “You shall overlay the boards with gold, and make their rings of gold for places for the bars: and you shall overlay the bars with gold.” — קֶרֶשׁ, boards; צָפָה, overlay — twice; זָהָב, gold — three times; עָשָׂה (asah), from the Hebrew create family: make; טַבַּעַת, rings; בַּיִת, places — ‘houses’; בְּרִיחַ, bars — twice. Inside, the priests stood in a room of gold walls.",
+      "words": [
+        {
+          "strongs": "H7175",
+          "hebrew": "קֶרֶשׁ",
+          "translit": "qeresh",
+          "english": "boards"
+        },
+        {
+          "strongs": "H6823",
+          "hebrew": "צָפָה",
+          "translit": "tsâphâh",
+          "english": "overlay"
+        },
+        {
+          "strongs": "H2091",
+          "hebrew": "זָהָב",
+          "translit": "zâhâb",
+          "english": "gold"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H2885",
+          "hebrew": "טַבַּעַת",
+          "translit": "ṭabbaʻath",
+          "english": "rings"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "places"
+        },
+        {
+          "strongs": "H1280",
+          "hebrew": "בְּרִיחַ",
+          "translit": "bᵉrîyach",
+          "english": "bars"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "You shall set up the tabernacle according to the way that it was shown to you on the mountain.",
+      "understanding": "כְּמִשְׁפָּטוֹ אֲשֶׁר הָרְאֵיתָ בָּהָר, “You shall set up the tabernacle according to the way that it was shown to you on the mountain.” — קוּם, set up — raise; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; מִשְׁפָּט (mishpat), from the Hebrew judge family: way — the ‘ordinance’, the plan, as distinct from תַּבְנִית (tavnit), the pattern (25:40); רָאָה, shown; הַר, mountain. Total: a tent 30 × 10 × 10 cubits, about 13.5 × 4.5 × 4.5 m.",
+      "words": [
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "set up"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "way"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "shown"
+        },
+        {
+          "strongs": "H2022",
+          "hebrew": "הַר",
+          "translit": "har",
+          "english": "mountain"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "“You shall make a veil of blue, and purple, and scarlet, and fine twined linen, with cherubim. The work of the skillful workman shall it be made.",
+      "understanding": "וְעָשִׂיתָ פָרֹכֶת, ““You shall make a veil of blue, and purple, and scarlet, and fine twined linen, with cherubim. The work of the skillful workman shall it be made.” — עָשָׂה (asah), from the Hebrew create family: make, made; פָּרֹכֶת (parokhet), from the Hebrew veil family: veil — the separating curtain before the Most Holy Place, as distinct from מָסָךְ (masakh), the entrance screen (v. 36); תְּכֵלֶת, blue; אַרְגָּמָן, purple; שָׁנִי, scarlet; שֵׁשׁ, fine linen; שָׁזַר, twined; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; חָשַׁב, skillful workman; כְּרוּב, cherubim — woven guardians barring the way, as at Eden's gate (Genesis 3:24).",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H6532",
+          "hebrew": "פֹּרֶכֶת",
+          "translit": "pôreketh",
+          "english": "veil"
+        },
+        {
+          "strongs": "H8504",
+          "hebrew": "תְּכֵלֶת",
+          "translit": "tᵉkêleth",
+          "english": "blue"
+        },
+        {
+          "strongs": "H713",
+          "hebrew": "אַרְגָּמָן",
+          "translit": "ʼargâmân",
+          "english": "purple"
+        },
+        {
+          "strongs": "H8144",
+          "hebrew": "שָׁנִי",
+          "translit": "shânîy",
+          "english": "scarlet"
+        },
+        {
+          "strongs": "H8336",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "fine"
+        },
+        {
+          "strongs": "H7806",
+          "hebrew": "שָׁזַר",
+          "translit": "shâzar",
+          "english": "twined"
+        },
+        {
+          "strongs": "H4639",
+          "hebrew": "מַעֲשֶׂה",
+          "translit": "maʻăseh",
+          "english": "work"
+        },
+        {
+          "strongs": "H2803",
+          "hebrew": "חָשַׁב",
+          "translit": "châshab",
+          "english": "skillful workman"
+        },
+        {
+          "strongs": "H3742",
+          "hebrew": "כְּרוּב",
+          "translit": "kᵉrûwb",
+          "english": "cherubim"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "You shall hang it on four pillars of acacia overlaid with gold; their hooks shall be of gold, on four sockets of silver.",
+      "understanding": "עַל־אַרְבָּעָה עַמּוּדֵי שִׁטִּים, “You shall hang it on four pillars of acacia overlaid with gold; their hooks shall be of gold, on four sockets of silver.” — נָתַן, hang — ‘give’, set; אַרְבַּע, four — twice; עַמּוּד, pillars; שִׁטָּה, acacia; צָפָה, overlaid; זָהָב, gold — twice; וָו, hooks; אֶדֶן, sockets; כֶּסֶף, silver.",
+      "words": [
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "hang"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "four"
+        },
+        {
+          "strongs": "H5982",
+          "hebrew": "עַמּוּד",
+          "translit": "ʻammûwd",
+          "english": "pillars"
+        },
+        {
+          "strongs": "H7848",
+          "hebrew": "שִׁטָּה",
+          "translit": "shiṭṭâh",
+          "english": "acacia"
+        },
+        {
+          "strongs": "H6823",
+          "hebrew": "צָפָה",
+          "translit": "tsâphâh",
+          "english": "overlaid"
+        },
+        {
+          "strongs": "H2091",
+          "hebrew": "זָהָב",
+          "translit": "zâhâb",
+          "english": "gold"
+        },
+        {
+          "strongs": "H2053",
+          "hebrew": "וָו",
+          "translit": "vâv",
+          "english": "hooks"
+        },
+        {
+          "strongs": "H134",
+          "hebrew": "אֶדֶן",
+          "translit": "ʼeden",
+          "english": "sockets"
+        },
+        {
+          "strongs": "H3701",
+          "hebrew": "כֶּסֶף",
+          "translit": "keçeph",
+          "english": "silver"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "You shall hang up the veil under the clasps, and shall bring the ark of the testimony in there within the veil: and the veil shall separate the holy place from the most holy for you.",
+      "understanding": "וְהִבְדִּילָה הַפָּרֹכֶת לָכֶם בֵּין הַקֹּדֶשׁ וּבֵין קֹדֶשׁ הַקֳּדָשִׁים, “You shall hang up the veil under the clasps, and shall bring the ark of the testimony in there within the veil: and the veil shall separate the holy place from the most holy for you.” — נָתַן, hang; פָּרֹכֶת (parokhet), from the Hebrew veil family: veil — three times; תַּחַת, under; קֶרֶס, clasps; בּוֹא, bring; בַּיִת, within; אָרוֹן (aron), from the Hebrew ark family: ark; עֵדוּת (edut), from the Hebrew witness family: testimony; בָּדַל (badal), from the Hebrew divide family: separate — the verb of creation, when God ‘divided the light from the darkness’ (Genesis 1:4), as distinct from חָלַק (chalaq), to share out; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy — the holy place, and ‘the holy of holies’: holiness in its highest degree, as distinct from קָדוֹשׁ (qadosh), the adjective.",
+      "words": [
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "hang"
+        },
+        {
+          "strongs": "H6532",
+          "hebrew": "פֹּרֶכֶת",
+          "translit": "pôreketh",
+          "english": "veil"
+        },
+        {
+          "strongs": "H8478",
+          "hebrew": "תַּחַת",
+          "translit": "tachath",
+          "english": "under"
+        },
+        {
+          "strongs": "H7165",
+          "hebrew": "קֶרֶס",
+          "translit": "qereç",
+          "english": "clasps"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "bring"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "within"
+        },
+        {
+          "strongs": "H727",
+          "hebrew": "אָרוֹן",
+          "translit": "ʼârôwn",
+          "english": "ark"
+        },
+        {
+          "strongs": "H5715",
+          "hebrew": "עֵדוּת",
+          "translit": "ʻêdûwth",
+          "english": "testimony"
+        },
+        {
+          "strongs": "H914",
+          "hebrew": "בָּדַל",
+          "translit": "bâdal",
+          "english": "separate"
+        },
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qôdesh",
+          "english": "holy"
+        }
+      ]
+    },
+    {
+      "v": 34,
+      "text": "You shall put the mercy seat on the ark of the testimony in the most holy place.",
+      "understanding": "בְּקֹדֶשׁ הַקֳּדָשִׁים, “You shall put the mercy seat on the ark of the testimony in the most holy place.” — נָתַן, put; כַּפֹּרֶת (kapporet), from the Hebrew atone family: mercy seat; אָרוֹן (aron), from the Hebrew ark family: ark; עֵדוּת (edut), from the Hebrew witness family: testimony; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy — the Most Holy Place, a perfect cube of ten cubits, like the city of Revelation 21:16. Only the ark is inside.",
+      "words": [
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "put"
+        },
+        {
+          "strongs": "H3727",
+          "hebrew": "כַּפֹּרֶת",
+          "translit": "kappôreth",
+          "english": "mercy seat"
+        },
+        {
+          "strongs": "H727",
+          "hebrew": "אָרוֹן",
+          "translit": "ʼârôwn",
+          "english": "ark"
+        },
+        {
+          "strongs": "H5715",
+          "hebrew": "עֵדוּת",
+          "translit": "ʻêdûwth",
+          "english": "testimony"
+        },
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qôdesh",
+          "english": "holy"
+        }
+      ]
+    },
+    {
+      "v": 35,
+      "text": "You shall set the table outside the veil, and the lamp stand over against the table on the side of the tabernacle toward the south: and you shall put the table on the north side.",
+      "understanding": "וְשַׂמְתָּ אֶת־הַשֻּׁלְחָן מִחוּץ לַפָּרֹכֶת, “You shall set the table outside the veil, and the lamp stand over against the table on the side of the tabernacle toward the south: and you shall put the table on the north side.” — שׂוּם, set; שֻׁלְחָן, table — twice; חוּץ, outside; פָּרֹכֶת (parokhet), from the Hebrew veil family: veil; מְנוֹרָה, lamp stand; נֹכַח, over against — facing; צֵלָע, side — twice; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; תֵּימָן, south; צָפוֹן, north; נָתַן, put. The lamp lights the bread: light and food before God.",
+      "words": [
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "set"
+        },
+        {
+          "strongs": "H7979",
+          "hebrew": "שֻׁלְחָן",
+          "translit": "shulchân",
+          "english": "table"
+        },
+        {
+          "strongs": "H2351",
+          "hebrew": "חוּץ",
+          "translit": "chûwts",
+          "english": "outside"
+        },
+        {
+          "strongs": "H6532",
+          "hebrew": "פֹּרֶכֶת",
+          "translit": "pôreketh",
+          "english": "veil"
+        },
+        {
+          "strongs": "H4501",
+          "hebrew": "מְנוֹרָה",
+          "translit": "mᵉnôwrâh",
+          "english": "lamp stand"
+        },
+        {
+          "strongs": "H5227",
+          "hebrew": "נֹכַח",
+          "translit": "nôkach",
+          "english": "over against"
+        },
+        {
+          "strongs": "H6763",
+          "hebrew": "צֵלָע",
+          "translit": "tsêlâʻ",
+          "english": "side"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H8486",
+          "hebrew": "תֵּימָן",
+          "translit": "têymân",
+          "english": "south"
+        },
+        {
+          "strongs": "H6828",
+          "hebrew": "צָפוֹן",
+          "translit": "tsâphôwn",
+          "english": "north"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "put"
+        }
+      ]
+    },
+    {
+      "v": 36,
+      "text": "“You shall make a screen for the door of the Tent, of blue, and purple, and scarlet, and fine twined linen, the work of the embroiderer.",
+      "understanding": "וְעָשִׂיתָ מָסָךְ לְפֶתַח הָאֹהֶל, ““You shall make a screen for the door of the Tent, of blue, and purple, and scarlet, and fine twined linen, the work of the embroiderer.” — עָשָׂה (asah), from the Hebrew create family: make; מָסָךְ (masakh), from the Hebrew veil family: screen — an entrance curtain, as distinct from פָּרֹכֶת (parokhet), the inner veil: there are cherubim on the veil, but not on the screen; פֶּתַח, door; אֹהֶל (ohel), from the Hebrew dwell family: Tent; תְּכֵלֶת, blue; אַרְגָּמָן, purple; שָׁנִי, scarlet; שֵׁשׁ, fine linen; שָׁזַר, twined; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; רָקַם, embroiderer — needlework, as distinct from the woven designs of the חֹשֵׁב (choshev).",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H4539",
+          "hebrew": "מָסָךְ",
+          "translit": "mâçâk",
+          "english": "screen"
+        },
+        {
+          "strongs": "H6607",
+          "hebrew": "פֶּתַח",
+          "translit": "pethach",
+          "english": "door"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "Tent"
+        },
+        {
+          "strongs": "H8504",
+          "hebrew": "תְּכֵלֶת",
+          "translit": "tᵉkêleth",
+          "english": "blue"
+        },
+        {
+          "strongs": "H713",
+          "hebrew": "אַרְגָּמָן",
+          "translit": "ʼargâmân",
+          "english": "purple"
+        },
+        {
+          "strongs": "H8144",
+          "hebrew": "שָׁנִי",
+          "translit": "shânîy",
+          "english": "scarlet"
+        },
+        {
+          "strongs": "H8336",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "fine"
+        },
+        {
+          "strongs": "H7806",
+          "hebrew": "שָׁזַר",
+          "translit": "shâzar",
+          "english": "twined"
+        },
+        {
+          "strongs": "H4639",
+          "hebrew": "מַעֲשֶׂה",
+          "translit": "maʻăseh",
+          "english": "work"
+        },
+        {
+          "strongs": "H7551",
+          "hebrew": "רָקַם",
+          "translit": "râqam",
+          "english": "embroiderer"
+        }
+      ]
+    },
+    {
+      "v": 37,
+      "text": "You shall make for the screen five pillars of acacia, and overlay them with gold: their hooks shall be of gold: and you shall cast five sockets of brass for them.",
+      "understanding": "וְיָצַקְתָּ לָהֶם חֲמִשָּׁה אַדְנֵי נְחֹשֶׁת, “You shall make for the screen five pillars of acacia, and overlay them with gold: their hooks shall be of gold: and you shall cast five sockets of brass for them.” — עָשָׂה (asah), from the Hebrew create family: make; מָסָךְ (masakh), from the Hebrew veil family: screen; חָמֵשׁ, five — twice; עַמּוּד, pillars; שִׁטָּה, acacia; צָפָה, overlay; זָהָב, gold — twice; וָו, hooks; יָצַק, cast; אֶדֶן, sockets; נְחֹשֶׁת, brass — bronze at the door, silver inside: holiness increases toward the centre.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H4539",
+          "hebrew": "מָסָךְ",
+          "translit": "mâçâk",
+          "english": "screen"
+        },
+        {
+          "strongs": "H2568",
+          "hebrew": "חָמֵשׁ",
+          "translit": "châmêsh",
+          "english": "five"
+        },
+        {
+          "strongs": "H5982",
+          "hebrew": "עַמּוּד",
+          "translit": "ʻammûwd",
+          "english": "pillars"
+        },
+        {
+          "strongs": "H7848",
+          "hebrew": "שִׁטָּה",
+          "translit": "shiṭṭâh",
+          "english": "acacia"
+        },
+        {
+          "strongs": "H6823",
+          "hebrew": "צָפָה",
+          "translit": "tsâphâh",
+          "english": "overlay"
+        },
+        {
+          "strongs": "H2091",
+          "hebrew": "זָהָב",
+          "translit": "zâhâb",
+          "english": "gold"
+        },
+        {
+          "strongs": "H2053",
+          "hebrew": "וָו",
+          "translit": "vâv",
+          "english": "hooks"
+        },
+        {
+          "strongs": "H3332",
+          "hebrew": "יָצַק",
+          "translit": "yâtsaq",
+          "english": "cast"
+        },
+        {
+          "strongs": "H134",
+          "hebrew": "אֶדֶן",
+          "translit": "ʼeden",
+          "english": "sockets"
+        },
+        {
+          "strongs": "H5178",
+          "hebrew": "נְחֹשֶׁת",
+          "translit": "nᵉchôsheth",
+          "english": "brass"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "A Ceiling of Cherubim",
+      "verseRef": "v. 1",
+      "image": "Picture a priest standing inside the tabernacle, golden walls around him, lamplight flickering, and above his head a woven ceiling of blue, purple and scarlet filled with cherubim.",
+      "meaning": "“With cherubim. The work of the skillful workman” (v. 1). Inside God's tent you stand under heaven."
+    },
+    {
+      "title": "Plain Outside, Glorious Inside",
+      "verseRef": "v. 7-14",
+      "image": "Imagine walking past the tabernacle: from outside, only dull leather and goats' hair; but step inside and you are surrounded by gold, linen and colour.",
+      "meaning": "“A covering for the tent of rams’ skins dyed red, and a covering of sea cow hides above.” (v. 14). God's glory is often hidden under an ordinary appearance."
+    },
+    {
+      "title": "The Veil",
+      "verseRef": "v. 31-33",
+      "image": "See a thick, richly woven curtain hanging from golden pillars, cherubim on its face, and behind it a dark room where the ark rests alone.",
+      "meaning": "“The veil shall separate the holy place from the most holy for you.” (v. 33). The way to God's throne was closed — until Jesus."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Linen Curtains (v. 1-6)",
+        "body": "Ten curtains of fine linen with cherubim, joined in two sets by blue loops and gold clasps into one dwelling."
+      },
+      {
+        "label": "The Tent and Coverings (v. 7-14)",
+        "body": "Eleven goats'-hair curtains form a tent over the linen, with bronze clasps; over them rams' skins dyed red and an outer covering of hides."
+      },
+      {
+        "label": "The Frames (v. 15-30)",
+        "body": "Acacia boards overlaid with gold stand in silver sockets on three sides, held by five bars on each side and a middle bar running the whole length."
+      },
+      {
+        "label": "The Veil and the Screen (v. 31-37)",
+        "body": "A veil with cherubim on four gold-covered pillars separates the Holy Place from the Most Holy, where the ark and mercy seat stand; the table and lampstand stand outside it; an embroidered screen closes the entrance."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "One Dwelling Made of Many Parts",
+        "paragraphs": [
+          "Chapter 25 described the furniture; chapter 26 builds the house around it. Ten linen curtains, woven with cherubim in blue, purple and scarlet, are coupled by fifty gold clasps “and the tabernacle shall be a unit.” (v. 6). Over them goes a tent of goats' hair, then rams' skins dyed red, then an outer covering of hides (vv. 7–14).",
+          "From outside it looked like any desert tent. Inside, a priest stood in a room of gold walls under a ceiling of cherubim. Many have seen in this a picture of Christ, who had ‘no form nor majesty’ to the eye (Isaiah 53:2), yet in whom ‘we saw his glory’ (John 1:14)."
+        ]
+      },
+      {
+        "heading": "Standing on Silver",
+        "paragraphs": [
+          "The walls are gold-covered acacia frames, each standing on two silver sockets (vv. 15–25), held together by bars, with one middle bar that runs “from end to end” (v. 28). The silver came from the ransom money paid for every Israelite (30:11–16; 38:25–27). God's house literally stood on redemption.",
+          "The finished tent measured about 30 × 10 × 10 cubits. The Most Holy Place was a perfect cube, 10 × 10 × 10 — like the heavenly city whose “length, width, and height are equal.” (Revelation 21:16)."
+        ]
+      },
+      {
+        "heading": "The Veil That Separates",
+        "paragraphs": [
+          "The most important curtain is the veil: “You shall make a veil of blue, and purple, and scarlet, and fine twined linen, with cherubim.” (v. 31). It hangs on four golden pillars, and “the veil shall separate the holy place from the most holy for you.” (v. 33). Behind it stand the ark and the mercy seat (v. 34); in front of it, the table and the lampstand (v. 35).",
+          "Woven cherubim on the veil recall the cherubim who barred the way to the tree of life (Genesis 3:24). God has come to live among His people — but the way into His immediate presence is still closed. Only the high priest may pass, once a year, with blood (Leviticus 16). The veil is both mercy and warning: God is near, and God is holy."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Through the Veil, His Flesh",
+      "paragraphs": [
+        "When Jesus died, “Behold, the veil of the temple was torn in two from the top to the bottom.” (Matthew 27:51) — from the top, God's side. Hebrews explains: “The Holy Spirit is indicating this, that the way into the Holy Place wasn’t yet revealed while the first tabernacle was still standing” (Hebrews 9:8).",
+        "Now we have “boldness to enter into the holy place by the blood of Jesus, by the way which he dedicated for us, a new and living way, through the veil, that is to say, his flesh” (Hebrews 10:19–20). Our hope enters “into that which is within the veil” (Hebrews 6:19). And God's people are themselves being built, like boards fitted together, into “a habitation of God in the Spirit.” (Ephesians 2:22)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "veil",
+      "hebrew": "פֹּרֶכֶת",
+      "translit": "pôreketh",
+      "strongs": "H6532 (separate בָּדַל, bâdal, H914)",
+      "verses": "v. 31, 33, 35",
+      "insight": "Strong's: “a separatrix, i.e. (the sacred) screen” פָּרֹכֶת (parokhet), from the Hebrew veil family, is the curtain that separates (בָּדַל) the Holy Place from the Most Holy. Torn from top to bottom when Jesus died, it opened the way into God's presence."
+    },
+    {
+      "english": "curtains",
+      "hebrew": "יְרִיעָה",
+      "translit": "yᵉrîyʻâh",
+      "strongs": "H3407 (tabernacle מִשְׁכָּן, mishkân, H4908)",
+      "verses": "v. 1-13",
+      "insight": "Strong's: “a hanging (as tremulous)” יְרִיעָה (yeriah) is a curtain that moves in the wind — the fabric of a tent. The tabernacle (מִשְׁכָּן) itself is made of curtains: God's house is a tent that travels with His people."
+    },
+    {
+      "english": "sockets",
+      "hebrew": "אֶדֶן",
+      "translit": "ʼeden",
+      "strongs": "H134 (silver כֶּסֶף, keçeph, H3701)",
+      "verses": "v. 19, 21, 25, 32, 37",
+      "insight": "Strong's: “a basis (of a building, a column, etc.)” אֶדֶן (eden) is a base or socket. The silver (כֶּסֶף) sockets were cast from the half-shekel ransom paid for each Israelite (38:27): the dwelling of God stands on the price of redemption."
+    },
+    {
+      "english": "separate",
+      "hebrew": "בָּדַל",
+      "translit": "bâdal",
+      "strongs": "H914 (holy קֹדֶשׁ, qôdesh, H6944)",
+      "verses": "v. 33",
+      "insight": "Strong's: “to divide (in variation senses literally or figuratively, separate, distinguish, differ, select, etc.)” בָּדַל (badal), from the Hebrew divide family, is the verb of creation (Genesis 1:4, 6). The veil divides the holy (קֹדֶשׁ) from the most holy; God's people are to distinguish the holy from the common (Leviticus 10:10)."
+    },
+    {
+      "english": "screen",
+      "hebrew": "מָסָךְ",
+      "translit": "mâçâk",
+      "strongs": "H4539 (door פֶּתַח, pethach, H6607)",
+      "verses": "v. 36, 37",
+      "insight": "Strong's: “a cover, i.e. veil” מָסָךְ (masakh), from the Hebrew veil family, is the embroidered screen at the door (פֶּתַח) of the tent. Unlike the inner veil it has no cherubim: it is a way in, not a barrier."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In the structure of the tabernacle the Holy Spirit shows both the nearness and the holiness of God.",
+    "items": [
+      {
+        "title": "Glory Under a Plain Covering",
+        "body": "“A covering of sea cow hides above.” (v. 14). The Spirit opens your eyes to see Christ's glory where the world sees nothing special."
+      },
+      {
+        "title": "Built on Redemption",
+        "body": "“Forty sockets of silver under the twenty boards” (v. 19). The Spirit reminds you that your life with God stands on the price Christ paid."
+      },
+      {
+        "title": "The Way Is Open",
+        "body": "“The veil shall separate the holy place from the most holy” (v. 33). The Spirit invites you to enter boldly through Jesus."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Unity Check",
+        "body": "Are you joined to other believers like curtains clasped into one dwelling, or living as a loose piece (v. 6)?"
+      },
+      {
+        "title": "The Foundation Check",
+        "body": "Is your confidence before God standing on Christ's redemption, or on your own efforts (v. 19)?"
+      },
+      {
+        "title": "The Access Check",
+        "body": "Do you live as if the veil were still closed, keeping God at a distance, when Christ has opened the way (v. 33)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Enter Boldly",
+        "body": "Read Hebrews 10:19–22 each day this week, then come to God in prayer with confidence, thanking Him that the veil is torn."
+      },
+      {
+        "title": "Join the Building",
+        "body": "Do one thing this week to strengthen your bond with your church family — serve, visit, encourage — as one board fitted into God's dwelling."
+      }
+    ]
+  },
+  "prayerReflection": "“Holy God, You chose to live in a tent among Your people, beautiful within and plain without. Thank You that Jesus came the same way, His glory hidden in ordinary flesh. Thank You that my life with You stands on the silver of redemption, and that the veil was torn from top to bottom when He died. Make me bold to enter Your presence through His blood, and build me together with Your people into a dwelling for You by the Spirit. In Jesus’ name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "The Veil Torn",
+      "ref": "Matthew 27:45-54",
+      "relatedVerses": "v. 31-33",
+      "summary": "At the moment Jesus died, the temple veil was torn in two from top to bottom, opening the way into the Most Holy Place."
+    },
+    {
+      "title": "A New and Living Way",
+      "ref": "Hebrews 10:19-25",
+      "relatedVerses": "v. 31-35",
+      "summary": "Believers may now enter the holy place with boldness through the veil — Christ's flesh — and draw near with a true heart."
+    },
+    {
+      "title": "A Holy Temple in the Lord",
+      "ref": "Ephesians 2:19-22",
+      "relatedVerses": "v. 6, 15-30",
+      "summary": "Jews and Gentiles together are being fitted together into a holy temple, a dwelling place of God by the Spirit."
+    }
+  ]
+}

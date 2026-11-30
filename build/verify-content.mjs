@@ -36,6 +36,16 @@ const bare = s => String(s ?? '').normalize('NFD')
 
 /* ── WEB text index ───────────────────────────────────────────── */
 const BOOK_IDS = {
+  // Old Testament: a reference is checked only when that chapter's WEB text is on disk.
+  'genesis': 'genesis', 'exodus': 'exodus', 'leviticus': 'leviticus', 'numbers': 'numbers',
+  'deuteronomy': 'deuteronomy', 'joshua': 'joshua', 'judges': 'judges', 'ruth': 'ruth', '1 samuel': '1samuel',
+  '2 samuel': '2samuel', '1 kings': '1kings', '2 kings': '2kings', '1 chronicles': '1chronicles',
+  '2 chronicles': '2chronicles', 'ezra': 'ezra', 'nehemiah': 'nehemiah', 'esther': 'esther', 'job': 'job',
+  'psalms': 'psalms', 'proverbs': 'proverbs', 'ecclesiastes': 'ecclesiastes',
+  'song of solomon': 'songofsolomon', 'isaiah': 'isaiah', 'jeremiah': 'jeremiah',
+  'lamentations': 'lamentations', 'ezekiel': 'ezekiel', 'daniel': 'daniel', 'hosea': 'hosea', 'joel': 'joel',
+  'amos': 'amos', 'obadiah': 'obadiah', 'jonah': 'jonah', 'micah': 'micah', 'nahum': 'nahum',
+  'habakkuk': 'habakkuk',
   'zephaniah': 'zephaniah', 'haggai': 'haggai', 'zechariah': 'zechariah', 'malachi': 'malachi',
   'matthew': 'matthew', 'mark': 'mark', 'luke': 'luke', 'john': 'john', 'acts': 'acts',
   'romans': 'romans', '1 corinthians': '1corinthians', '2 corinthians': '2corinthians',
@@ -117,7 +127,7 @@ function checkQuotes(text, defaultBook, where, out) {
     }
     const bookName = (r[1] || '').toLowerCase();
     const bookId = bookName ? BOOK_IDS[bookName] : defaultBook;
-    if (bookName && !bookId) continue;                    // e.g. Genesis — no WEB text on disk
+    if (bookName && !bookId) continue;                    // a book name the list does not know
     const verses = webChapter(bookId, +r[2]);
     if (!verses && bookName) continue;
     // Split on ellipses (and handle brackets, see quoteFrags); each fragment must exist.

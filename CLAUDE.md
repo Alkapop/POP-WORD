@@ -29,8 +29,9 @@ test / temptation, endurance / patience, gift, wisdom, humble / meek, resist, si
 born / birth, redeem / ransom, suffer, darkness, children,
 witness / testimony, crown, book / scroll, lamb, wrath / anger, sword, judge / judgement, holy,
 and the Hebrew families (names of God, create, image, earth, bless, sin, evil, love, power, time, life, spirit, rest,
-holy, work, servant, fear, anger, kill, keep, judge, law, oath, witness, praise, mourn, gather, salvation, redeem, tribe
-and more). The list is `sources/word-families.json`.
+holy, work, servant, fear, anger, kill, keep, judge, law, oath & covenant, witness, praise, mourn, gather, salvation, redeem,
+tribe, harden, sign, glory, priest, atone, dwell & tabernacle, ark, veil, garment, offering, burn, idol, firstborn, enemy,
+afflict & oppress, good, laugh, willing and more). The list is `sources/word-families.json`.
 - Tag the word with its Strong's id and the exact English it renders (`english`).
   `english` must appear word for word in the WEB verse (no glosses like ‘set / place’).
 - The verse's understanding note names which word it is and how it differs from its siblings.
