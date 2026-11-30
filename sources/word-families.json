@@ -4853,7 +4853,8 @@
         "deceived",
         "deceiver",
         "deceit",
-        "conspired"
+        "conspired",
+        "lying"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -4892,6 +4893,12 @@
           "sense": "To act treacherously, to plot, to defraud.",
           "anchor": "Genesis 37:18",
           "en": "conspired"
+        },
+        {
+          "strongs": "H8267",
+          "sense": "A lie, falsehood, deception.",
+          "anchor": "Exodus 5:9",
+          "en": "lying"
         }
       ]
     },
@@ -4991,6 +4998,12 @@
           "sense": "To grasp together, assemble, collect into one place.",
           "anchor": "Genesis 41:48",
           "en": "gathered up"
+        },
+        {
+          "strongs": "H7197",
+          "sense": "To gather stubble or sticks; to gather oneself together.",
+          "anchor": "Exodus 5:7",
+          "en": "gather"
         }
       ]
     },
@@ -5067,6 +5080,30 @@
           "sense": "A ringing cry, a shout of joy, singing.",
           "anchor": "Zephaniah 3:17",
           "en": "singing"
+        }
+      ]
+    },
+    {
+      "id": "feast-hebrew",
+      "name": "Feast & Festival",
+      "lang": "Hebrew",
+      "english": [
+        "feast",
+        "hold a feast"
+      ],
+      "intro": "חָגַג (chagag) is to keep a pilgrim feast — properly to move in a circle, to dance or process in sacred celebration: ‘that they may hold a feast to me in the wilderness’ (Exodus 5:1). Its noun חַג (chag) is the festival itself — Passover, Weeks and Booths, the three times a year Israel went up to God (Exodus 23:14–17). Its cousin מוֹעֵד (moed, in the time family) is the appointed time; chag is the joyful gathering kept at that time. Pharaoh calls it idleness; God calls it worship.",
+      "members": [
+        {
+          "strongs": "H2287",
+          "sense": "To keep a pilgrim feast, to celebrate in procession.",
+          "anchor": "Exodus 5:1",
+          "en": "hold a feast"
+        },
+        {
+          "strongs": "H2282",
+          "sense": "A festival, a pilgrim feast.",
+          "anchor": "Exodus 10:9",
+          "en": "feast"
         }
       ]
     },
