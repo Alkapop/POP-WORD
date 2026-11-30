@@ -3513,6 +3513,12 @@
           "sense": "A treasured possession, a special personal treasure.",
           "anchor": "Exodus 19:5",
           "en": "own possession"
+        },
+        {
+          "strongs": "H5157",
+          "sense": "To inherit, to receive as a possession.",
+          "anchor": "Exodus 23:30",
+          "en": "inherit"
         }
       ]
     },
@@ -3692,6 +3698,12 @@
           "sense": "To swarm, to teem, to abound in numbers.",
           "anchor": "Exodus 1:7",
           "en": "increased abundantly"
+        },
+        {
+          "strongs": "H7231",
+          "sense": "To become many, to multiply.",
+          "anchor": "Exodus 23:29",
+          "en": "multiply"
         }
       ]
     },
@@ -5108,6 +5120,18 @@
           "sense": "To drive hard, to exact; a taskmaster, an oppressor.",
           "anchor": "Exodus 3:7",
           "en": "taskmasters"
+        },
+        {
+          "strongs": "H34",
+          "sense": "Needy, destitute; the poor who long for help.",
+          "anchor": "Exodus 23:6",
+          "en": "poor"
+        },
+        {
+          "strongs": "H1800",
+          "sense": "Weak, thin, low; the poor and powerless.",
+          "anchor": "Exodus 23:3",
+          "en": "poor man"
         }
       ]
     },
@@ -5310,6 +5334,45 @@
       ]
     },
     {
+      "id": "firstborn-hebrew",
+      "name": "Firstborn, Birthright & Firstfruits",
+      "lang": "Hebrew",
+      "english": [
+        "firstborn",
+        "birthright",
+        "first fruits",
+        "firstling",
+        "beginning"
+      ],
+      "intro": "בְּכוֹר (bekhor) is the firstborn — ‘Israel is my son, my firstborn’ (Exodus 4:22). בְּכֹרָה (bekhorah) is the firstborn's right, the birthright Esau sold (Genesis 25:31). בִּכּוּרִים (bikkurim) are the first-ripe fruits of the harvest, given to God (Exodus 23:16). רֵאשִׁית (reshit) is the first, the beginning, the best part — ‘In the beginning’ (Genesis 1:1), ‘The first of the first fruits’ (Exodus 23:19). The first belongs to God: the firstborn of Egypt fell, the firstborn of Israel were redeemed, and Christ is ‘the firstborn among many brothers’ and ‘the first fruits of those who are asleep’.",
+      "members": [
+        {
+          "strongs": "H1060",
+          "sense": "The firstborn, of people or animals; the chief.",
+          "anchor": "Exodus 4:22",
+          "en": "firstborn"
+        },
+        {
+          "strongs": "H1062",
+          "sense": "The birthright, the firstborn's right; a firstling.",
+          "anchor": "Genesis 25:31",
+          "en": "birthright"
+        },
+        {
+          "strongs": "H1061",
+          "sense": "The first-ripe fruits of the harvest.",
+          "anchor": "Exodus 23:16",
+          "en": "first fruits"
+        },
+        {
+          "strongs": "H7225",
+          "sense": "The first, the beginning, the best part.",
+          "anchor": "Exodus 23:19",
+          "en": "first"
+        }
+      ]
+    },
+    {
       "id": "maiden-hebrew",
       "name": "Young Woman, Virgin & Maiden",
       "lang": "Hebrew",
@@ -5503,6 +5566,45 @@
           "sense": "To hold a grudge, to bear lasting hostility against someone.",
           "anchor": "Genesis 27:41",
           "en": "hated"
+        }
+      ]
+    },
+    {
+      "id": "enemy-hebrew",
+      "name": "Enemy & Adversary",
+      "lang": "Hebrew",
+      "english": [
+        "enemy",
+        "enemies",
+        "adversary",
+        "adversaries",
+        "foe"
+      ],
+      "intro": "אֹיֵב (oyev) is an enemy, one who is hostile — ‘your offspring will possess the gate of his enemies’ (Genesis 22:17). Its verb אָיַב (ayav) is to be an enemy: ‘I will be an enemy to your enemies’ (Exodus 23:22). צָרַר (tsarar) is to bind tight, to hem in, and so to be an adversary — ‘an adversary to your adversaries’ (23:22). צַר (tsar) is the foe who presses you into a narrow place — ‘God Most High, who has delivered your enemies into your hand’ (Genesis 14:20). Hostility is pictured as pressure; God promises to take His people's enemies as His own.",
+      "members": [
+        {
+          "strongs": "H341",
+          "sense": "An enemy, a hostile person.",
+          "anchor": "Exodus 23:22",
+          "en": "enemies"
+        },
+        {
+          "strongs": "H340",
+          "sense": "To be an enemy, to be hostile.",
+          "anchor": "Exodus 23:22",
+          "en": "enemy"
+        },
+        {
+          "strongs": "H6887",
+          "sense": "To bind tight, to hem in; to be an adversary.",
+          "anchor": "Exodus 23:22",
+          "en": "adversary"
+        },
+        {
+          "strongs": "H6862",
+          "sense": "A foe, an adversary; a narrow, pressing place.",
+          "anchor": "Genesis 14:20",
+          "en": "enemies"
         }
       ]
     },
