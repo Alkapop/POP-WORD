@@ -4270,7 +4270,8 @@
         "offered",
         "drink offering",
         "altar",
-        "peace offering"
+        "peace offering",
+        "wave"
       ],
       "intro": "מִנְחָה (minchah) is a gift, a tribute — Cain and Abel’s ‘offering’, and later the grain offering. עֹלָה (olah) is the burnt offering, ‘that which goes up’, wholly given to God in smoke — Noah’s offering after the flood and the offering Abraham was told to make of Isaac. זֶבַח (zevach) is a sacrifice, an animal slaughtered and often shared in a meal before God.",
       "members": [
@@ -4333,6 +4334,12 @@
           "sense": "An offering made by fire.",
           "anchor": "Exodus 29:18",
           "en": "offering made by fire"
+        },
+        {
+          "strongs": "H5130",
+          "sense": "To wave — to move an offering to and fro before Yahweh.",
+          "anchor": "Leviticus 7:30",
+          "en": "waved"
         }
       ]
     },
@@ -4436,6 +4443,30 @@
       ]
     },
     {
+      "id": "vow-hebrew",
+      "name": "Vow",
+      "lang": "Hebrew",
+      "english": [
+        "vow",
+        "vowed"
+      ],
+      "intro": "A vow in Hebrew is a promise made to God, usually ‘if You will…, then I will…’. נָדַר (nadar) is to vow, and נֶדֶר (neder) is the vow or the thing vowed. A vow binds: once made, it must be paid. It stands beside the freewill offering (נְדָבָה, nedavah, in the willing family), which is given with no promise behind it at all.",
+      "members": [
+        {
+          "strongs": "H5087",
+          "sense": "To vow — to promise something to God.",
+          "anchor": "Genesis 28:20",
+          "en": "vowed"
+        },
+        {
+          "strongs": "H5088",
+          "sense": "A vow — a promise to God, or the thing promised.",
+          "anchor": "Leviticus 7:16",
+          "en": "vow"
+        }
+      ]
+    },
+    {
       "id": "burn-hebrew",
       "name": "Burn, Smoke & Kindle",
       "lang": "Hebrew",
@@ -4487,7 +4518,8 @@
       "english": [
         "priest",
         "priests",
-        "priesthood"
+        "priesthood",
+        "consecration"
       ],
       "intro": "כֹּהֵן (kohen) is a priest, one who officiates before God on behalf of others — Melchizedek ‘was priest of God Most High’ (Genesis 14:18), and Jethro was ‘the priest of Midian’ (Exodus 2:16). God calls all Israel ‘a kingdom of priests’ (19:6), and sets apart Aaron's family. Its verb כָּהַן (kahan) is to serve as priest — ‘that he may minister to me in the priest’s office’ (28:1); its noun כְּהֻנָּה (kehunnah) is the priesthood, given ‘by a perpetual statute’ (29:9). A priest stands between God and people, bringing their offerings to God and God's blessing to them.",
       "members": [
@@ -4508,6 +4540,12 @@
           "sense": "The priesthood, the priest’s office.",
           "anchor": "Exodus 29:9",
           "en": "priesthood"
+        },
+        {
+          "strongs": "H4394",
+          "sense": "Consecration, ordination — the ‘filling’ of the priests' hands.",
+          "anchor": "Leviticus 7:37",
+          "en": "consecration"
         }
       ]
     },
@@ -6269,7 +6307,8 @@
       "english": [
         "praise",
         "praised",
-        "praises"
+        "praises",
+        "thanksgiving"
       ],
       "intro": "הָלַל (halal) is to praise, to boast, to make a shining show of someone — the root of ‘hallelujah’: Pharaoh’s princes ‘praised’ Sarai’s beauty (12:15). יָדָה (yadah) is to praise by confessing, to give thanks — at root ‘to throw out the hand’, acknowledging openly: ‘This time will I praise Yahweh’ (29:35), and so Judah’s name; ‘Judah, your brothers will praise you’ (49:8). halal celebrates; yadah confesses and thanks.",
       "members": [
@@ -6296,6 +6335,12 @@
           "sense": "Praise, a song of praise; a praiseworthy deed.",
           "anchor": "Exodus 15:11",
           "en": "praises"
+        },
+        {
+          "strongs": "H8426",
+          "sense": "Thanksgiving — a sacrifice or song of thanks, from יָדָה (yadah), to praise or confess.",
+          "anchor": "Leviticus 7:12",
+          "en": "thanksgiving"
         }
       ]
     },
@@ -6675,6 +6720,18 @@
           "sense": "Uncleanness, ritual impurity.",
           "anchor": "Leviticus 5:3",
           "en": "uncleanness"
+        },
+        {
+          "strongs": "H6292",
+          "sense": "A foul thing — sacrificial meat left too long, rendered unacceptable.",
+          "anchor": "Leviticus 7:18",
+          "en": "abomination"
+        },
+        {
+          "strongs": "H8263",
+          "sense": "A detestable thing — something loathsome, especially unclean creatures.",
+          "anchor": "Leviticus 7:21",
+          "en": "abomination"
         }
       ]
     },
