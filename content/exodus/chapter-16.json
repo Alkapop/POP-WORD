@@ -1,0 +1,2459 @@
+{
+  "type": "chapterStudy",
+  "book": "Exodus",
+  "chapter": 16,
+  "chapterTitle": "Manna and Quail; the First Sabbath",
+  "themeTitle": "“I Will Rain Bread From the Sky for You”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "They took their journey from Elim, and all the congregation of the children of Israel came to the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departing out of the land of Egypt.",
+      "understanding": "וַיָּבֹאוּ כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל אֶל־מִדְבַּר־סִין, “They took their journey from Elim, and all the congregation of the children of Israel came to the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departing out of the land of Egypt.” — נָסַע, took their journey; אֵילִם, Elim — twice; עֵדָה (edah), from the Hebrew assembly family: congregation — the whole community; בֵּן, children; יִשְׂרָאֵל, Israel; בּוֹא, came; מִדְבָּר, wilderness; סִין, Sin — a region, not the English word; סִינַי, Sinai; חָמֵשׁ, fifteenth; יוֹם (yom), from the Hebrew time family: day; שֵׁנִי, second; חֹדֶשׁ (chodesh), from the Hebrew time family: month — one month after the exodus; יָצָא, departing; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt.",
+      "words": [
+        {
+          "strongs": "H5265",
+          "hebrew": "נָסַע",
+          "translit": "nâçaʻ",
+          "english": "took their journey"
+        },
+        {
+          "strongs": "H362",
+          "hebrew": "אֵילִם",
+          "translit": "ʼÊylim",
+          "english": "Elim"
+        },
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H5512",
+          "hebrew": "סִין",
+          "translit": "Çîyn",
+          "english": "Sin"
+        },
+        {
+          "strongs": "H5514",
+          "hebrew": "סִינַי",
+          "translit": "Çîynay",
+          "english": "Sinai"
+        },
+        {
+          "strongs": "H2568",
+          "hebrew": "חָמֵשׁ",
+          "translit": "châmêsh",
+          "english": "fifteenth"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H8145",
+          "hebrew": "שֵׁנִי",
+          "translit": "shênîy",
+          "english": "second"
+        },
+        {
+          "strongs": "H2320",
+          "hebrew": "חֹדֶשׁ",
+          "translit": "chôdesh",
+          "english": "month"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "departing"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "The whole congregation of the children of Israel murmured against Moses and against Aaron in the wilderness;",
+      "understanding": "וַיִּלּוֹנוּ כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל, “The whole congregation of the children of Israel murmured against Moses and against Aaron in the wilderness;” — עֵדָה (edah), from the Hebrew assembly family: congregation — now the whole community grumbles; בֵּן, children; יִשְׂרָאֵל, Israel; לוּן (lun), from the Hebrew grumble family: murmured; מֹשֶׁה, Moses; אַהֲרוֹן, Aaron; מִדְבָּר, wilderness.",
+      "words": [
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3885",
+          "hebrew": "לוּן",
+          "translit": "lûwn",
+          "english": "murmured"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "and the children of Israel said to them, “We wish that we had died by Yahweh’s hand in the land of Egypt, when we sat by the meat pots, when we ate our fill of bread, for you have brought us out into this wilderness, to kill this whole assembly with hunger.”",
+      "understanding": "בְּשִׁבְתֵּנוּ עַל־סִיר הַבָּשָׂר, “and the children of Israel said to them, “We wish that we had died by Yahweh’s hand in the land of Egypt, when we sat by the meat pots, when we ate our fill of bread, for you have brought us out into this wilderness, to kill this whole assembly with hunger.”” — בֵּן, children; יִשְׂרָאֵל, Israel; מוּת, died; יָד, hand; יְהֹוָה, from the god-names family: Yahweh’s; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt; יָשַׁב, sat; סִיר, pots; בָּשָׂר, meat; אָכַל, ate; לֶחֶם, bread; שָׂבַע, our fill; יָצָא, brought … out; מִדְבָּר, wilderness; הָרַג (harag), from the Hebrew kill family: kill; קָהָל (qahal), from the Hebrew assembly family: assembly; רָעָב, hunger. Memory edits slavery into a buffet.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "died"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh’s"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sat"
+        },
+        {
+          "strongs": "H5518",
+          "hebrew": "סִיר",
+          "translit": "çîyr",
+          "english": "pots"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "meat"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "ate"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H7646",
+          "hebrew": "שָׂבַע",
+          "translit": "sâbaʻ",
+          "english": "our fill"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "brought"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H2026",
+          "hebrew": "הָרַג",
+          "translit": "hârag",
+          "english": "kill"
+        },
+        {
+          "strongs": "H6951",
+          "hebrew": "קָהָל",
+          "translit": "qâhâl",
+          "english": "assembly"
+        },
+        {
+          "strongs": "H7458",
+          "hebrew": "רָעָב",
+          "translit": "râʻâb",
+          "english": "hunger"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "Then Yahweh said to Moses, “Behold, I will rain bread from the sky for you, and the people shall go out and gather a day’s portion every day, that I may test them, whether they will walk in my law, or not.",
+      "understanding": "הִנְנִי מַמְטִיר לָכֶם לֶחֶם מִן־הַשָּׁמָיִם, “Then Yahweh said to Moses, “Behold, I will rain bread from the sky for you, and the people shall go out and gather a day’s portion every day, that I may test them, whether they will walk in my law, or not.” — יְהֹוָה, from the god-names family: Yahweh; מֹשֶׁה, Moses; מָטַר, rain — the verb of the hail (9:18), now of blessing; לֶחֶם, bread; שָׁמַיִם, sky — heaven; עַם (am), from the Hebrew nation family: people; יָצָא, go out; לָקַט (laqat), from the Hebrew gather family: gather — to pick up, glean, as distinct from אָסַף (asaph), to gather in; דָּבָר (davar), from the Hebrew word family: portion — ‘the matter of a day in its day’; יוֹם (yom), from the Hebrew time family: day; נָסָה (nasah), from the Hebrew test family: test — the gift is also a test; הָלַךְ, walk; תּוֹרָה (torah), from the Hebrew law family: law — before Sinai, God's instruction already shapes daily life.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H4305",
+          "hebrew": "מָטַר",
+          "translit": "mâṭar",
+          "english": "rain"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "gather"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "portion"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H5254",
+          "hebrew": "נָסָה",
+          "translit": "nâçâh",
+          "english": "test"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walk"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "It shall come to pass on the sixth day, that they shall prepare that which they bring in, and it shall be twice as much as they gather daily.”",
+      "understanding": "וְהָיָה מִשְׁנֶה עַל אֲשֶׁר־יִלְקְטוּ, “It shall come to pass on the sixth day, that they shall prepare that which they bring in, and it shall be twice as much as they gather daily.”” — שִׁשִּׁי, sixth; יוֹם (yom), from the Hebrew time family: day, daily; כּוּן, prepare; בּוֹא, bring in; מִשְׁנֶה, twice as much — double; לָקַט (laqat), from the Hebrew gather family: gather.",
+      "words": [
+        {
+          "strongs": "H8345",
+          "hebrew": "שִׁשִּׁי",
+          "translit": "shishshîy",
+          "english": "sixth"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "prepare"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "bring"
+        },
+        {
+          "strongs": "H4932",
+          "hebrew": "מִשְׁנֶה",
+          "translit": "mishneh",
+          "english": "twice as much"
+        },
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "gather"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Moses and Aaron said to all the children of Israel, “At evening, then you shall know that Yahweh has brought you out from the land of Egypt;",
+      "understanding": "עֶרֶב וִידַעְתֶּם, “Moses and Aaron said to all the children of Israel, “At evening, then you shall know that Yahweh has brought you out from the land of Egypt;” — מֹשֶׁה, Moses; אַהֲרוֹן, Aaron; בֵּן, children; יִשְׂרָאֵל, Israel; עֶרֶב, evening; יָדַע (yada), from the Hebrew know family: know; יְהֹוָה, from the god-names family: Yahweh; יָצָא, brought … out; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt. It was Yahweh, not Moses, who brought them out.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "brought"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "and in the morning, then you shall see Yahweh’s glory; because he hears your murmurings against Yahweh. Who are we, that you murmur against us?”",
+      "understanding": "וּבֹקֶר וּרְאִיתֶם אֶת־כְּבוֹד יְהוָה, “and in the morning, then you shall see Yahweh’s glory; because he hears your murmurings against Yahweh. Who are we, that you murmur against us?”” — בֹּקֶר, morning; רָאָה, see; כָּבוֹד (kavod), from the Hebrew glory family: glory — the ‘weight’ of God's presence, made visible; its verb כָּבַד (kaved) was Pharaoh's heavy heart; יְהֹוָה, from the god-names family: Yahweh’s, Yahweh; שָׁמַע, hears; two words from the Hebrew grumble family: תְּלוּנָּה (telunnah), from the Hebrew grumble family: murmurings — the noun; לוּן (lun), from the Hebrew grumble family: murmur — the verb. Telunnah is the complaint, lun the act. God answers grumbling with glory.",
+      "words": [
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kâbôwd",
+          "english": "glory"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh’s"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "hears"
+        },
+        {
+          "strongs": "H8519",
+          "hebrew": "תְּלוּנָה",
+          "translit": "tᵉlûwnâh",
+          "english": "murmurings"
+        },
+        {
+          "strongs": "H3885",
+          "hebrew": "לוּן",
+          "translit": "lûwn",
+          "english": "murmur"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Moses said, “Now Yahweh shall give you meat to eat in the evening, and in the morning bread to satisfy you; because Yahweh hears your murmurings which you murmur against him. And who are we? Your murmurings are not against us, but against Yahweh.”",
+      "understanding": "לֹא־עָלֵינוּ תְלֻנֹּתֵיכֶם כִּי עַל־יְהוָה, “Moses said, “Now Yahweh shall give you meat to eat in the evening, and in the morning bread to satisfy you; because Yahweh hears your murmurings which you murmur against him. And who are we? Your murmurings are not against us, but against Yahweh.”” — מֹשֶׁה, Moses; יְהֹוָה, from the god-names family: Yahweh — three times; נָתַן, give; עֶרֶב, evening; בָּשָׂר, meat; אָכַל, eat; בֹּקֶר, morning; לֶחֶם, bread; שָׂבַע, satisfy; שָׁמַע, hears; two words from the Hebrew grumble family: תְּלוּנָּה (telunnah), from the Hebrew grumble family: murmurings — twice; לוּן (lun), from the Hebrew grumble family: murmur. ‘Your murmurings are not against us, but against Yahweh’: grumbling at God's leaders is grumbling at God.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "give"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "meat"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H7646",
+          "hebrew": "שָׂבַע",
+          "translit": "sâbaʻ",
+          "english": "satisfy"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "hears"
+        },
+        {
+          "strongs": "H8519",
+          "hebrew": "תְּלוּנָה",
+          "translit": "tᵉlûwnâh",
+          "english": "murmurings"
+        },
+        {
+          "strongs": "H3885",
+          "hebrew": "לוּן",
+          "translit": "lûwn",
+          "english": "murmur"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Moses said to Aaron, “Tell all the congregation of the children of Israel, ‘Come near before Yahweh, for he has heard your murmurings.’”",
+      "understanding": "קִרְבוּ לִפְנֵי יְהוָה, “Moses said to Aaron, “Tell all the congregation of the children of Israel, ‘Come near before Yahweh, for he has heard your murmurings.’”” — מֹשֶׁה, Moses; אַהֲרוֹן, Aaron; עֵדָה (edah), from the Hebrew assembly family: congregation; בֵּן, children; יִשְׂרָאֵל, Israel; קָרַב, Come near — even grumblers are invited into God's presence; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; שָׁמַע, heard; תְּלוּנָּה (telunnah), from the Hebrew grumble family: murmurings.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "Come near"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "heard"
+        },
+        {
+          "strongs": "H8519",
+          "hebrew": "תְּלוּנָה",
+          "translit": "tᵉlûwnâh",
+          "english": "murmurings"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "As Aaron spoke to the whole congregation of the children of Israel, they looked toward the wilderness, and behold, Yahweh’s glory appeared in the cloud.",
+      "understanding": "וּכְבוֹד יְהוָה נִרְאָה בֶּעָנָן, “As Aaron spoke to the whole congregation of the children of Israel, they looked toward the wilderness, and behold, Yahweh’s glory appeared in the cloud.” — אַהֲרוֹן, Aaron; דָבַר, spoke; עֵדָה (edah), from the Hebrew assembly family: congregation; בֵּן, children; יִשְׂרָאֵל, Israel; פָּנָה, looked — turned; מִדְבָּר, wilderness; כָּבוֹד (kavod), from the Hebrew glory family: glory — the first appearance of ‘Yahweh's glory’ in Exodus; יְהֹוָה, from the god-names family: Yahweh’s; רָאָה, appeared; עָנָן, cloud.",
+      "words": [
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H6437",
+          "hebrew": "פָּנָה",
+          "translit": "pânâh",
+          "english": "looked"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kâbôwd",
+          "english": "glory"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh’s"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "appeared"
+        },
+        {
+          "strongs": "H6051",
+          "hebrew": "עָנָן",
+          "translit": "ʻânân",
+          "english": "cloud"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "Yahweh spoke to Moses, saying,",
+      "understanding": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה, “Yahweh spoke to Moses, saying,” — יְהֹוָה, from the god-names family: Yahweh; דָבַר, spoke; מֹשֶׁה, Moses.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "“I have heard the murmurings of the children of Israel. Speak to them, saying, ‘At evening you shall eat meat, and in the morning you shall be filled with bread: and you shall know that I am Yahweh your God.’”",
+      "understanding": "וִידַעְתֶּם כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם, ““I have heard the murmurings of the children of Israel. Speak to them, saying, ‘At evening you shall eat meat, and in the morning you shall be filled with bread: and you shall know that I am Yahweh your God.’”” — שָׁמַע, heard; תְּלוּנָּה (telunnah), from the Hebrew grumble family: murmurings; בֵּן, children; יִשְׂרָאֵל, Israel; דָבַר, Speak; עֶרֶב, evening; אָכַל, eat; בָּשָׂר, meat; בֹּקֶר, morning; שָׂבַע, filled; לֶחֶם, bread; יָדַע (yada), from the Hebrew know family: know; יְהֹוָה, from the god-names family: Yahweh; אֱלֹהִים, God. Provision is revelation: through daily bread they will know Him.",
+      "words": [
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "heard"
+        },
+        {
+          "strongs": "H8519",
+          "hebrew": "תְּלוּנָה",
+          "translit": "tᵉlûwnâh",
+          "english": "murmurings"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "Speak"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "meat"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H7646",
+          "hebrew": "שָׂבַע",
+          "translit": "sâbaʻ",
+          "english": "filled"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "In the evening, quail came up and covered the camp; and in the morning the dew lay around the camp.",
+      "understanding": "וַתַּעַל הַשְּׂלָו וַתְּכַס אֶת־הַמַּחֲנֶה, “In the evening, quail came up and covered the camp; and in the morning the dew lay around the camp.” — עֶרֶב, evening; שְׂלָו, quail — migratory birds; עָלָה, came up; כָּסָה, covered; מַחֲנֶה, camp — twice; בֹּקֶר, morning; טַל, dew; שְׁכָבָה, lay — a layer; סָבִיב, around.",
+      "words": [
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        },
+        {
+          "strongs": "H7958",
+          "hebrew": "שְׂלָו",
+          "translit": "sᵉlâv",
+          "english": "quail"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "came up"
+        },
+        {
+          "strongs": "H3680",
+          "hebrew": "כָּסָה",
+          "translit": "kâçâh",
+          "english": "covered"
+        },
+        {
+          "strongs": "H4264",
+          "hebrew": "מַחֲנֶה",
+          "translit": "machăneh",
+          "english": "camp"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H2919",
+          "hebrew": "טַל",
+          "translit": "ṭal",
+          "english": "dew"
+        },
+        {
+          "strongs": "H7902",
+          "hebrew": "שְׁכָבָה",
+          "translit": "shᵉkâbâh",
+          "english": "lay"
+        },
+        {
+          "strongs": "H5439",
+          "hebrew": "סָבִיב",
+          "translit": "çâbîyb",
+          "english": "around"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "When the dew that lay had gone, behold, on the surface of the wilderness was a small round thing, small as the frost on the ground.",
+      "understanding": "דַּק מְחֻסְפָּס דַּק כַּכְּפֹר, “When the dew that lay had gone, behold, on the surface of the wilderness was a small round thing, small as the frost on the ground.” — שְׁכָבָה, lay; טַל, dew; עָלָה, had gone — lifted; פָּנִים, surface; מִדְבָּר, wilderness; דַּק, small — twice; חַסְפַּס, round thing — flaky; כְּפוֹר, frost; אֶרֶץ (erets), from the Hebrew earth family: ground.",
+      "words": [
+        {
+          "strongs": "H7902",
+          "hebrew": "שְׁכָבָה",
+          "translit": "shᵉkâbâh",
+          "english": "lay"
+        },
+        {
+          "strongs": "H2919",
+          "hebrew": "טַל",
+          "translit": "ṭal",
+          "english": "dew"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "had gone"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "surface"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H1851",
+          "hebrew": "דַּק",
+          "translit": "daq",
+          "english": "small"
+        },
+        {
+          "strongs": "H2636",
+          "hebrew": "חַסְפַּס",
+          "translit": "chaçpaç",
+          "english": "round thing"
+        },
+        {
+          "strongs": "H3713",
+          "hebrew": "כְּפוֹר",
+          "translit": "kᵉphôwr",
+          "english": "frost"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "ground"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "When the children of Israel saw it, they said to one another, “What is it?” For they didn’t know what it was. Moses said to them, “It is the bread which Yahweh has given you to eat.”",
+      "understanding": "מָן הוּא כִּי לֹא יָדְעוּ מַה־הוּא, “When the children of Israel saw it, they said to one another, “What is it?” For they didn’t know what it was. Moses said to them, “It is the bread which Yahweh has given you to eat.”” — בֵּן, children; יִשְׂרָאֵל, Israel; רָאָה, saw; אִישׁ (ish), from the Hebrew man family: one another; אָח, another; מָן, What — ‘man hu?’, ‘What is it?’: the question becomes the name ‘manna’ (v. 31); יָדַע (yada), from the Hebrew know family: know; מֹשֶׁה, Moses; לֶחֶם, bread; יְהֹוָה, from the god-names family: Yahweh; נָתַן, given; אָכַל, eat. God's gifts often come in forms we do not recognise.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "saw"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "one"
+        },
+        {
+          "strongs": "H251",
+          "hebrew": "אָח",
+          "translit": "ʼâch",
+          "english": "another"
+        },
+        {
+          "strongs": "H4478",
+          "hebrew": "מָן",
+          "translit": "mân",
+          "english": "What"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "given"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "This is the thing which Yahweh has commanded: “Gather of it everyone according to his eating; an omer a head, according to the number of your persons, you shall take it, every man for those who are in his tent.”",
+      "understanding": "לִקְטוּ מִמֶּנּוּ אִישׁ לְפִי אָכְלוֹ, “This is the thing which Yahweh has commanded: “Gather of it everyone according to his eating; an omer a head, according to the number of your persons, you shall take it, every man for those who are in his tent.”” — דָּבָר (davar), from the Hebrew word family: thing; יְהֹוָה, from the god-names family: Yahweh; צָוָה, commanded; לָקַט (laqat), from the Hebrew gather family: Gather; אִישׁ (ish), from the Hebrew man family: everyone, every man; אֹכֶל, eating; עֹמֶר, omer — about two litres; גֻּלְגֹּלֶת, head; מִסְפָּר, number; נֶפֶשׁ (nephesh), from the Hebrew life family: persons; לָקַח, take; אֹהֶל, tent.",
+      "words": [
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "thing"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "Gather"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "everyone"
+        },
+        {
+          "strongs": "H400",
+          "hebrew": "אֹכֶל",
+          "translit": "ʼôkel",
+          "english": "eating"
+        },
+        {
+          "strongs": "H6016",
+          "hebrew": "עֹמֶר",
+          "translit": "ʻômer",
+          "english": "omer"
+        },
+        {
+          "strongs": "H1538",
+          "hebrew": "גֻּלְגֹּלֶת",
+          "translit": "gulgôleth",
+          "english": "head"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "persons"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "tent"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "The children of Israel did so, and gathered some more, some less.",
+      "understanding": "הַמַּרְבֶּה וְהַמַּמְעִיט, “The children of Israel did so, and gathered some more, some less.” — בֵּן, children; יִשְׂרָאֵל, Israel; עָשָׂה (asah), from the Hebrew create family: did; לָקַט (laqat), from the Hebrew gather family: gathered; רָבָה (ravah), from the Hebrew multiply family: more — ‘the one who made much’; מָעַט, less.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "gathered"
+        },
+        {
+          "strongs": "H7235",
+          "hebrew": "רָבָה",
+          "translit": "râbâh",
+          "english": "more"
+        },
+        {
+          "strongs": "H4591",
+          "hebrew": "מָעַט",
+          "translit": "mâʻaṭ",
+          "english": "less"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "When they measured it with an omer, he who gathered much had nothing over, and he who gathered little had no lack. They gathered every man according to his eating.",
+      "understanding": "וְלֹא הֶעְדִּיף הַמַּרְבֶּה, “When they measured it with an omer, he who gathered much had nothing over, and he who gathered little had no lack. They gathered every man according to his eating.” — מָדַד, measured; עֹמֶר, omer; עֲדַף, had nothing over; רָבָה (ravah), from the Hebrew multiply family: much; מָעַט, little; חָסֵר, lack; לָקַט (laqat), from the Hebrew gather family: gathered — twice; אִישׁ (ish), from the Hebrew man family: every man; אֹכֶל, eating. God's economy: enough for everyone. Paul quotes this verse to urge generosity (2 Corinthians 8:15).",
+      "words": [
+        {
+          "strongs": "H4058",
+          "hebrew": "מָדַד",
+          "translit": "mâdad",
+          "english": "measured"
+        },
+        {
+          "strongs": "H6016",
+          "hebrew": "עֹמֶר",
+          "translit": "ʻômer",
+          "english": "omer"
+        },
+        {
+          "strongs": "H5736",
+          "hebrew": "עֲדַף",
+          "translit": "ʻădaph",
+          "english": "had nothing over"
+        },
+        {
+          "strongs": "H7235",
+          "hebrew": "רָבָה",
+          "translit": "râbâh",
+          "english": "much"
+        },
+        {
+          "strongs": "H4591",
+          "hebrew": "מָעַט",
+          "translit": "mâʻaṭ",
+          "english": "little"
+        },
+        {
+          "strongs": "H2637",
+          "hebrew": "חָסֵר",
+          "translit": "châçêr",
+          "english": "lack"
+        },
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "gathered"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "every man"
+        },
+        {
+          "strongs": "H400",
+          "hebrew": "אֹכֶל",
+          "translit": "ʼôkel",
+          "english": "eating"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "Moses said to them, “Let no one leave of it until the morning.”",
+      "understanding": "אִישׁ אַל־יוֹתֵר מִמֶּנּוּ עַד־בֹּקֶר, “Moses said to them, “Let no one leave of it until the morning.”” — מֹשֶׁה, Moses; אִישׁ (ish), from the Hebrew man family: no one; יָתַר, leave — save up; בֹּקֶר, morning. Daily dependence: no hoarding.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "no one"
+        },
+        {
+          "strongs": "H3498",
+          "hebrew": "יָתַר",
+          "translit": "yâthar",
+          "english": "leave"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Notwithstanding they didn’t listen to Moses, but some of them left of it until the morning, and it bred worms, and became foul: and Moses was angry with them.",
+      "understanding": "וַיָּרֻם תּוֹלָעִים וַיִּבְאַשׁ, “Notwithstanding they didn’t listen to Moses, but some of them left of it until the morning, and it bred worms, and became foul: and Moses was angry with them.” — שָׁמַע, listen; מֹשֶׁה, Moses — twice; יָתַר, left; אִישׁ (ish), from the Hebrew man family: some; בֹּקֶר, morning; רוּם, bred — rose up; תּוֹלָע, worms; בָּאַשׁ, became foul; קָצַף (qatsaph), from the Hebrew anger family: angry — anger that bursts out, as distinct from חָרָה (charah), burning anger. Hoarded manna rots.",
+      "words": [
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H3498",
+          "hebrew": "יָתַר",
+          "translit": "yâthar",
+          "english": "left"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "some"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H7311",
+          "hebrew": "רוּם",
+          "translit": "rûwm",
+          "english": "bred"
+        },
+        {
+          "strongs": "H8438",
+          "hebrew": "תּוֹלָע",
+          "translit": "tôwlâʻ",
+          "english": "worms"
+        },
+        {
+          "strongs": "H887",
+          "hebrew": "בָּאַשׁ",
+          "translit": "bâʼash",
+          "english": "became foul"
+        },
+        {
+          "strongs": "H7107",
+          "hebrew": "קָצַף",
+          "translit": "qâtsaph",
+          "english": "angry"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "They gathered it morning by morning, everyone according to his eating. When the sun grew hot, it melted.",
+      "understanding": "וְחַם הַשֶּׁמֶשׁ וְנָמָס, “They gathered it morning by morning, everyone according to his eating. When the sun grew hot, it melted.” — לָקַט (laqat), from the Hebrew gather family: gathered; בֹּקֶר, morning — twice; אִישׁ (ish), from the Hebrew man family: everyone; אֹכֶל, eating; שֶׁמֶשׁ, sun; חָמַם, grew hot; מָסַס, melted. Gather early: grace has its hour.",
+      "words": [
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "gathered"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "everyone"
+        },
+        {
+          "strongs": "H400",
+          "hebrew": "אֹכֶל",
+          "translit": "ʼôkel",
+          "english": "eating"
+        },
+        {
+          "strongs": "H8121",
+          "hebrew": "שֶׁמֶשׁ",
+          "translit": "shemesh",
+          "english": "sun"
+        },
+        {
+          "strongs": "H2552",
+          "hebrew": "חָמַם",
+          "translit": "châmam",
+          "english": "grew hot"
+        },
+        {
+          "strongs": "H4549",
+          "hebrew": "מָסַס",
+          "translit": "mâçaç",
+          "english": "melted"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "On the sixth day, they gathered twice as much bread, two omers for each one, and all the rulers of the congregation came and told Moses.",
+      "understanding": "לָקְטוּ לֶחֶם מִשְׁנֶה, “On the sixth day, they gathered twice as much bread, two omers for each one, and all the rulers of the congregation came and told Moses.” — יוֹם (yom), from the Hebrew time family: day; שִׁשִּׁי, sixth; לָקַט (laqat), from the Hebrew gather family: gathered; מִשְׁנֶה, twice as much; לֶחֶם, bread; שְׁנַיִם, two; עֹמֶר, omers; נָשִׂיא, rulers — leaders, princes; עֵדָה (edah), from the Hebrew assembly family: congregation; בּוֹא, came; נָגַד, told; מֹשֶׁה, Moses.",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H8345",
+          "hebrew": "שִׁשִּׁי",
+          "translit": "shishshîy",
+          "english": "sixth"
+        },
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "gathered"
+        },
+        {
+          "strongs": "H4932",
+          "hebrew": "מִשְׁנֶה",
+          "translit": "mishneh",
+          "english": "twice as much"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H6016",
+          "hebrew": "עֹמֶר",
+          "translit": "ʻômer",
+          "english": "omers"
+        },
+        {
+          "strongs": "H5387",
+          "hebrew": "נָשִׂיא",
+          "translit": "nâsîyʼ",
+          "english": "rulers"
+        },
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "He said to them, “This is that which Yahweh has spoken, ‘Tomorrow is a solemn rest, a holy Sabbath to Yahweh. Bake that which you want to bake, and boil that which you want to boil; and all that remains over lay up for yourselves to be kept until the morning.’”",
+      "understanding": "שַׁבָּתוֹן שַׁבַּת־קֹדֶשׁ לַיהוָה מָחָר, “He said to them, “This is that which Yahweh has spoken, ‘Tomorrow is a solemn rest, a holy Sabbath to Yahweh. Bake that which you want to bake, and boil that which you want to boil; and all that remains over lay up for yourselves to be kept until the morning.’”” — דָבַר, spoken; יְהֹוָה, from the god-names family: Yahweh — twice; מָחָר, Tomorrow; two words from the Hebrew rest family: שַׁבָּתוֹן (shabbaton), from the Hebrew rest family: solemn rest — a complete rest; שַׁבָּת (shabbat), from the Hebrew rest family: Sabbath — the first time the word appears in the Bible, from שָׁבַת (shabat), to cease (Genesis 2:2). Shabbat is the day, shabbaton its quality; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy; אָפָה, Bake — twice; בָּשַׁל, boil — twice; עֲדַף, remains over; יָנַח, lay up; מִשְׁמֶרֶת (mishmeret), from the Hebrew law family: kept — kept safe; בֹּקֶר, morning.",
+      "words": [
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoken"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H4279",
+          "hebrew": "מָחָר",
+          "translit": "mâchâr",
+          "english": "Tomorrow"
+        },
+        {
+          "strongs": "H7677",
+          "hebrew": "שַׁבָּתוֹן",
+          "translit": "shabbâthôwn",
+          "english": "solemn rest"
+        },
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qôdesh",
+          "english": "holy"
+        },
+        {
+          "strongs": "H7676",
+          "hebrew": "שַׁבָּת",
+          "translit": "shabbâth",
+          "english": "Sabbath"
+        },
+        {
+          "strongs": "H644",
+          "hebrew": "אָפָה",
+          "translit": "ʼâphâh",
+          "english": "Bake"
+        },
+        {
+          "strongs": "H1310",
+          "hebrew": "בָּשַׁל",
+          "translit": "bâshal",
+          "english": "boil"
+        },
+        {
+          "strongs": "H5736",
+          "hebrew": "עֲדַף",
+          "translit": "ʻădaph",
+          "english": "remains over"
+        },
+        {
+          "strongs": "H3240",
+          "hebrew": "יָנַח",
+          "translit": "yânach",
+          "english": "lay up"
+        },
+        {
+          "strongs": "H4931",
+          "hebrew": "מִשְׁמֶרֶת",
+          "translit": "mishmereth",
+          "english": "kept"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "They laid it up until the morning, as Moses asked, and it didn’t become foul, and there were no worms in it.",
+      "understanding": "וְלֹא הִבְאִישׁ, “They laid it up until the morning, as Moses asked, and it didn’t become foul, and there were no worms in it.” — יָנַח, laid … up; בֹּקֶר, morning; מֹשֶׁה, Moses; צָוָה, asked — commanded; בָּאַשׁ, become foul; רִמָּה, worms. The same manna that rotted on weekdays keeps on the Sabbath: obedience changes everything.",
+      "words": [
+        {
+          "strongs": "H3240",
+          "hebrew": "יָנַח",
+          "translit": "yânach",
+          "english": "laid it up"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "asked"
+        },
+        {
+          "strongs": "H887",
+          "hebrew": "בָּאַשׁ",
+          "translit": "bâʼash",
+          "english": "become foul"
+        },
+        {
+          "strongs": "H7415",
+          "hebrew": "רִמָּה",
+          "translit": "rimmâh",
+          "english": "worms"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "Moses said, “Eat that today, for today is a Sabbath to Yahweh. Today you shall not find it in the field.",
+      "understanding": "כִּי־שַׁבָּת הַיּוֹם לַיהוָה, “Moses said, “Eat that today, for today is a Sabbath to Yahweh. Today you shall not find it in the field.” — מֹשֶׁה, Moses; אָכַל, Eat; יוֹם (yom), from the Hebrew time family: today — three times; שַׁבָּת (shabbat), from the Hebrew rest family: Sabbath; יְהֹוָה, from the god-names family: Yahweh; מָצָא, find; שָׂדֶה, field.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "Eat"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        },
+        {
+          "strongs": "H7676",
+          "hebrew": "שַׁבָּת",
+          "translit": "shabbâth",
+          "english": "Sabbath"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "find"
+        },
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "field"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "Six days you shall gather it, but on the seventh day is the Sabbath. In it there shall be none.”",
+      "understanding": "שֵׁשֶׁת יָמִים תִּלְקְטֻהוּ, “Six days you shall gather it, but on the seventh day is the Sabbath. In it there shall be none.”” — שֵׁשׁ, Six; יוֹם (yom), from the Hebrew time family: days, day; לָקַט (laqat), from the Hebrew gather family: gather; שְׁבִיעִי, seventh; שַׁבָּת (shabbat), from the Hebrew rest family: Sabbath. The rhythm of creation — six days of work, one of rest — is built into the people's daily bread.",
+      "words": [
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "Six"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "gather"
+        },
+        {
+          "strongs": "H7637",
+          "hebrew": "שְׁבִיעִי",
+          "translit": "shᵉbîyʻîy",
+          "english": "seventh"
+        },
+        {
+          "strongs": "H7676",
+          "hebrew": "שַׁבָּת",
+          "translit": "shabbâth",
+          "english": "Sabbath"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "On the seventh day, some of the people went out to gather, and they found none.",
+      "understanding": "וְלֹא מָצָאוּ, “On the seventh day, some of the people went out to gather, and they found none.” — יוֹם (yom), from the Hebrew time family: day; שְׁבִיעִי, seventh; עַם (am), from the Hebrew nation family: people; יָצָא, went out; לָקַט (laqat), from the Hebrew gather family: gather; מָצָא, found.",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H7637",
+          "hebrew": "שְׁבִיעִי",
+          "translit": "shᵉbîyʻîy",
+          "english": "seventh"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "went out"
+        },
+        {
+          "strongs": "H3950",
+          "hebrew": "לָקַט",
+          "translit": "lâqaṭ",
+          "english": "gather"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "found"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "Yahweh said to Moses, “How long do you refuse to keep my commandments and my laws?",
+      "understanding": "עַד־אָנָה מֵאַנְתֶּם לִשְׁמֹר מִצְוֹתַי וְתוֹרֹתָי, “Yahweh said to Moses, “How long do you refuse to keep my commandments and my laws?” — יְהֹוָה, from the god-names family: Yahweh; מֹשֶׁה, Moses; מָאֵן, refuse — Pharaoh's word (10:3) now said of Israel; שָׁמַר (shamar), from the Hebrew keep family: keep; two words from the Hebrew law family: מִצְוָה (mitsvah), from the Hebrew law family: commandments — specific orders; תּוֹרָה (torah), from the Hebrew law family: laws — instructions. Mitsvah commands, torah teaches.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H3985",
+          "hebrew": "מָאֵן",
+          "translit": "mâʼên",
+          "english": "refuse"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "keep"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "laws"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "Behold, because Yahweh has given you the Sabbath, therefore he gives you on the sixth day the bread of two days. Everyone stay in his place. Let no one go out of his place on the seventh day.”",
+      "understanding": "כִּי־יְהוָה נָתַן לָכֶם הַשַּׁבָּת, “Behold, because Yahweh has given you the Sabbath, therefore he gives you on the sixth day the bread of two days. Everyone stay in his place. Let no one go out of his place on the seventh day.”” — רָאָה, Behold — see; יְהֹוָה, from the god-names family: Yahweh; נָתַן, given, gives — the Sabbath is a gift before it is a law; שַׁבָּת (shabbat), from the Hebrew rest family: Sabbath; יוֹם (yom), from the Hebrew time family: day, days; שִׁשִּׁי, sixth; לֶחֶם, bread; שְׁנַיִם, two; יָשַׁב, stay; אִישׁ (ish), from the Hebrew man family: Everyone, no one; תַּחַת, place — twice; יָצָא, go out; מָקוֹם, place; שְׁבִיעִי, seventh.",
+      "words": [
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "Behold"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "given"
+        },
+        {
+          "strongs": "H7676",
+          "hebrew": "שַׁבָּת",
+          "translit": "shabbâth",
+          "english": "Sabbath"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H8345",
+          "hebrew": "שִׁשִּׁי",
+          "translit": "shishshîy",
+          "english": "sixth"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "stay"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "Everyone"
+        },
+        {
+          "strongs": "H8478",
+          "hebrew": "תַּחַת",
+          "translit": "tachath",
+          "english": "place"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go"
+        },
+        {
+          "strongs": "H7637",
+          "hebrew": "שְׁבִיעִי",
+          "translit": "shᵉbîyʻîy",
+          "english": "seventh"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "So the people rested on the seventh day.",
+      "understanding": "וַיִּשְׁבְּתוּ הָעָם בַּיּוֹם הַשְּׁבִעִי, “So the people rested on the seventh day.” — עַם (am), from the Hebrew nation family: people; שָׁבַת (shabat), from the Hebrew rest family: rested — ‘ceased’, the verb of God's seventh-day rest (Genesis 2:2), as distinct from נוּחַ (nuach), to settle; שְׁבִיעִי, seventh; יוֹם (yom), from the Hebrew time family: day.",
+      "words": [
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H7673",
+          "hebrew": "שָׁבַת",
+          "translit": "shâbath",
+          "english": "rested"
+        },
+        {
+          "strongs": "H7637",
+          "hebrew": "שְׁבִיעִי",
+          "translit": "shᵉbîyʻîy",
+          "english": "seventh"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "The house of Israel called its name Manna, and it was like coriander seed, white; and its taste was like wafers with honey.",
+      "understanding": "וַיִּקְרְאוּ בֵית־יִשְׂרָאֵל אֶת־שְׁמוֹ מָן, “The house of Israel called its name Manna, and it was like coriander seed, white; and its taste was like wafers with honey.” — בַּיִת, house; יִשְׂרָאֵל, Israel; קָרָא, called; שֵׁם, name; מָן, Manna — ‘What-is-it?’; גַּד, coriander; זֶרַע, seed; לָבָן, white; טַעַם, taste; צַפִּיחִת, wafers; דְּבַשׁ, honey — a foretaste of the land flowing with honey.",
+      "words": [
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "called"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H4478",
+          "hebrew": "מָן",
+          "translit": "mân",
+          "english": "Manna"
+        },
+        {
+          "strongs": "H1407",
+          "hebrew": "גַּד",
+          "translit": "gad",
+          "english": "coriander"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "seed"
+        },
+        {
+          "strongs": "H3836",
+          "hebrew": "לָבָן",
+          "translit": "lâbân",
+          "english": "white"
+        },
+        {
+          "strongs": "H2940",
+          "hebrew": "טַעַם",
+          "translit": "ṭaʻam",
+          "english": "taste"
+        },
+        {
+          "strongs": "H6838",
+          "hebrew": "צַפִּיחִת",
+          "translit": "tsappîychith",
+          "english": "wafers"
+        },
+        {
+          "strongs": "H1706",
+          "hebrew": "דְּבַשׁ",
+          "translit": "dᵉbash",
+          "english": "honey"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "Moses said, “This is the thing which Yahweh has commanded, ‘Let an omer-full of it be kept throughout your generations, that they may see the bread with which I fed you in the wilderness, when I brought you out of the land of Egypt.’”",
+      "understanding": "לְמַעַן יִרְאוּ אֶת־הַלֶּחֶם, “Moses said, “This is the thing which Yahweh has commanded, ‘Let an omer-full of it be kept throughout your generations, that they may see the bread with which I fed you in the wilderness, when I brought you out of the land of Egypt.’”” — מֹשֶׁה, Moses; דָּבָר (davar), from the Hebrew word family: thing; יְהֹוָה, from the god-names family: Yahweh; צָוָה, commanded; מְלֹא, omer-full — a full omer; עֹמֶר, omer; מִשְׁמֶרֶת (mishmeret), from the Hebrew law family: kept; דּוֹר (dor), from the Hebrew time family: generations; רָאָה, see; לֶחֶם, bread; אָכַל, fed; מִדְבָּר, wilderness; יָצָא, brought … out; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "thing"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H4393",
+          "hebrew": "מְלֹא",
+          "translit": "mᵉlôʼ",
+          "english": "omer-full"
+        },
+        {
+          "strongs": "H4931",
+          "hebrew": "מִשְׁמֶרֶת",
+          "translit": "mishmereth",
+          "english": "kept"
+        },
+        {
+          "strongs": "H1755",
+          "hebrew": "דּוֹר",
+          "translit": "dôwr",
+          "english": "generations"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "fed"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "brought"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "Moses said to Aaron, “Take a pot, and put an omer-full of manna in it, and lay it up before Yahweh, to be kept throughout your generations.”",
+      "understanding": "קַח צִנְצֶנֶת אַחַת, “Moses said to Aaron, “Take a pot, and put an omer-full of manna in it, and lay it up before Yahweh, to be kept throughout your generations.”” — מֹשֶׁה, Moses; אַהֲרוֹן, Aaron; לָקַח, Take; צִנְצֶנֶת, pot — a jar; Hebrews 9:4 calls it ‘a golden pot’; נָתַן, put; מְלֹא, omer-full; עֹמֶר, omer; מָן, manna; יָנַח, lay … up; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; מִשְׁמֶרֶת (mishmeret), from the Hebrew law family: kept; דּוֹר (dor), from the Hebrew time family: generations.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "Take"
+        },
+        {
+          "strongs": "H6803",
+          "hebrew": "צִנְצֶנֶת",
+          "translit": "tsintseneth",
+          "english": "pot"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "put"
+        },
+        {
+          "strongs": "H4393",
+          "hebrew": "מְלֹא",
+          "translit": "mᵉlôʼ",
+          "english": "omer-full"
+        },
+        {
+          "strongs": "H6016",
+          "hebrew": "עֹמֶר",
+          "translit": "ʻômer",
+          "english": "omer"
+        },
+        {
+          "strongs": "H4478",
+          "hebrew": "מָן",
+          "translit": "mân",
+          "english": "manna"
+        },
+        {
+          "strongs": "H3240",
+          "hebrew": "יָנַח",
+          "translit": "yânach",
+          "english": "lay it up"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H4931",
+          "hebrew": "מִשְׁמֶרֶת",
+          "translit": "mishmereth",
+          "english": "kept"
+        },
+        {
+          "strongs": "H1755",
+          "hebrew": "דּוֹר",
+          "translit": "dôwr",
+          "english": "generations"
+        }
+      ]
+    },
+    {
+      "v": 34,
+      "text": "As Yahweh commanded Moses, so Aaron laid it up before the Testimony, to be kept.",
+      "understanding": "וַיַּנִּיחֵהוּ אַהֲרֹן לִפְנֵי הָעֵדֻת, “As Yahweh commanded Moses, so Aaron laid it up before the Testimony, to be kept.” — יְהֹוָה, from the god-names family: Yahweh; צָוָה, commanded; מֹשֶׁה, Moses; אַהֲרוֹן, Aaron; יָנַח, laid … up; פָּנִים, before; עֵדוּת (edut), from the Hebrew witness family: Testimony — the tablets of the covenant in the ark (25:16), not yet given; the narrator looks ahead; as distinct from עֵד (ed), a witness; מִשְׁמֶרֶת (mishmeret), from the Hebrew law family: kept.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H3240",
+          "hebrew": "יָנַח",
+          "translit": "yânach",
+          "english": "laid it up"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H5715",
+          "hebrew": "עֵדוּת",
+          "translit": "ʻêdûwth",
+          "english": "Testimony"
+        },
+        {
+          "strongs": "H4931",
+          "hebrew": "מִשְׁמֶרֶת",
+          "translit": "mishmereth",
+          "english": "kept"
+        }
+      ]
+    },
+    {
+      "v": 35,
+      "text": "The children of Israel ate the manna forty years, until they came to an inhabited land. They ate the manna until they came to the borders of the land of Canaan.",
+      "understanding": "אָכְלוּ אֶת־הַמָּן אַרְבָּעִים שָׁנָה, “The children of Israel ate the manna forty years, until they came to an inhabited land. They ate the manna until they came to the borders of the land of Canaan.” — בֵּן, children; יִשְׂרָאֵל, Israel; אָכַל, ate — twice; מָן, manna — twice; אַרְבָּעִים, forty; שָׁנָה (shanah), from the Hebrew time family: years; בּוֹא, came — twice; אֶרֶץ (erets), from the Hebrew earth family: land — twice; יָשַׁב, inhabited; קָצֶה, borders; כְּנַעַן, Canaan. Forty years of daily faithfulness (Joshua 5:12).",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "ate"
+        },
+        {
+          "strongs": "H4478",
+          "hebrew": "מָן",
+          "translit": "mân",
+          "english": "manna"
+        },
+        {
+          "strongs": "H705",
+          "hebrew": "אַרְבָּעִים",
+          "translit": "ʼarbâʻîym",
+          "english": "forty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "inhabited"
+        },
+        {
+          "strongs": "H7097",
+          "hebrew": "קָצֶה",
+          "translit": "qâtseh",
+          "english": "borders"
+        },
+        {
+          "strongs": "H3667",
+          "hebrew": "כְּנַעַן",
+          "translit": "Kᵉnaʻan",
+          "english": "Canaan"
+        }
+      ]
+    },
+    {
+      "v": 36,
+      "text": "Now an omer is one tenth of an ephah.",
+      "understanding": "וְהָעֹמֶר עֲשִׂרִית הָאֵיפָה, “Now an omer is one tenth of an ephah.” — עֹמֶר, omer; עֲשִׂירִי, tenth; אֵיפָה, ephah — a measure of about 22 litres.",
+      "words": [
+        {
+          "strongs": "H6016",
+          "hebrew": "עֹמֶר",
+          "translit": "ʻômer",
+          "english": "omer"
+        },
+        {
+          "strongs": "H6224",
+          "hebrew": "עֲשִׂירִי",
+          "translit": "ʻăsîyrîy",
+          "english": "tenth"
+        },
+        {
+          "strongs": "H374",
+          "hebrew": "אֵיפָה",
+          "translit": "ʼêyphâh",
+          "english": "ephah"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Glory in the Cloud",
+      "verseRef": "v. 9-10",
+      "image": "Picture a hungry, grumbling crowd turning toward the desert — and seeing the cloud blaze with the glory of God.",
+      "meaning": "“Behold, Yahweh’s glory appeared in the cloud.” (v. 10). God answers complaint with His presence."
+    },
+    {
+      "title": "What Is It?",
+      "verseRef": "v. 14-15",
+      "image": "See families stepping out at dawn, kneeling on the sand, picking up white flakes like frost, tasting them, and asking each other, ‘What is it?’",
+      "meaning": "“It is the bread which Yahweh has given you to eat.” (v. 15). God's provision often comes in a form we do not expect."
+    },
+    {
+      "title": "Enough, and No More",
+      "verseRef": "v. 17-21",
+      "image": "Imagine every family measuring its gathering: the big gatherer with exactly an omer each, the small gatherer with exactly the same; and in one tent a hidden jar of yesterday's manna crawling with worms.",
+      "meaning": "“He who gathered much had nothing over, and he who gathered little had no lack.” (v. 18). Daily trust, not hoarding."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Grumbling in the Wilderness of Sin (v. 1-3)",
+        "body": "A month after the exodus the whole congregation grumbles, wishing they had died in Egypt by the meat pots."
+      },
+      {
+        "label": "God Promises Bread and Meat (v. 4-12)",
+        "body": "God promises to rain bread from heaven daily, with a double portion on the sixth day, as a test. Moses and Aaron say their grumbling is against Yahweh; His glory appears in the cloud."
+      },
+      {
+        "label": "Quail and Manna (v. 13-21)",
+        "body": "Quail cover the camp in the evening; in the morning a fine flaky substance lies on the ground. Each gathers an omer per person; those who gather more or less have exactly enough; leftovers rot."
+      },
+      {
+        "label": "The Sabbath (v. 22-30)",
+        "body": "On the sixth day they gather double; the extra keeps over the Sabbath. Some go out on the seventh day and find nothing; God rebukes them, and the people rest."
+      },
+      {
+        "label": "A Jar of Manna (v. 31-36)",
+        "body": "Israel names it manna. An omer is kept before Yahweh for future generations. Israel eats manna forty years until reaching Canaan."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Hungry and Grumbling",
+        "paragraphs": [
+          "One month out of Egypt, the whole congregation grumbles: “We wish that we had died by Yahweh’s hand in the land of Egypt, when we sat by the meat pots, when we ate our fill of bread” (v. 3). Hunger rewrites history; slavery becomes a buffet. Moses names what is really happening: “Your murmurings are not against us, but against Yahweh.” (v. 8).",
+          "And yet God does not destroy them. He answers grumbling with glory: “in the morning, then you shall see Yahweh’s glory” (v. 7), and as Aaron speaks, “Yahweh’s glory appeared in the cloud.” (v. 10). Then bread and meat. God's patience with His complaining people is one of the great wonders of Exodus."
+        ]
+      },
+      {
+        "heading": "Daily Bread",
+        "paragraphs": [
+          "“Behold, I will rain bread from the sky for you, and the people shall go out and gather a day’s portion every day, that I may test them, whether they will walk in my law, or not.” (v. 4). The gift is also a test. Manna cannot be stored (v. 20); it melts in the sun (v. 21); it must be gathered daily. Israel must learn dependence: God gives enough for today.",
+          "God's economy is exact: “he who gathered much had nothing over, and he who gathered little had no lack” (v. 18). Paul quotes this to call the church to generosity (2 Corinthians 8:15). And when they first see it, they ask, ‘What is it?’ — מָן הוּא — and the question becomes its name (v. 31). Jesus taught us to pray, “Give us today our daily bread.” (Matthew 6:11)."
+        ]
+      },
+      {
+        "heading": "The Gift of the Sabbath",
+        "paragraphs": [
+          "Here, before Sinai, the Sabbath appears for the first time by name: “Tomorrow is a solemn rest, a holy Sabbath to Yahweh.” (v. 23). On the sixth day there is a double portion, and the Sabbath manna does not rot (v. 24). Built into their daily bread is the rhythm of creation — six days of work, one of rest.",
+          "Some go out anyway and find nothing (v. 27), and God asks, “How long do you refuse to keep my commandments and my laws?” (v. 28) — the very word He used to Pharaoh. But He also says, “Yahweh has given you the Sabbath” (v. 29). The Sabbath is first a gift: slaves who had never had a day off now receive a day of rest from God."
+        ]
+      },
+      {
+        "heading": "A Jar for the Future",
+        "paragraphs": [
+          "An omer of manna is to be kept “that they may see the bread with which I fed you in the wilderness” (v. 32). It is laid up before the Testimony (v. 34), later inside the ark. Faith keeps memorials of God's provision. And the chapter ends with a quiet, staggering statement: “The children of Israel ate the manna forty years” (v. 35). Every single morning for forty years, God provided."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The True Bread From Heaven",
+      "paragraphs": [
+        "Jesus takes up this chapter in John 6. The crowd recalls: “Our fathers ate the manna in the wilderness.” (John 6:31). Jesus answers: “it wasn’t Moses who gave you the bread out of heaven, but my Father gives you the true bread out of heaven.” (John 6:32). And then: “I am the bread of life. He who comes to me will not be hungry, and he who believes in me will never be thirsty.” (John 6:35).",
+        "Manna sustained life for a day; “Your fathers ate the manna in the wilderness, and they died.” (John 6:49). But “I am the living bread which came down out of heaven. If anyone eats of this bread, he will live forever.” (John 6:51). And the Sabbath given in the wilderness points forward: “There remains therefore a Sabbath rest for the people of God.” (Hebrews 4:9)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "Manna",
+      "hebrew": "מָן",
+      "translit": "mân",
+      "strongs": "H4478 (bread לֶחֶם, lechem, H3899)",
+      "verses": "v. 15, 31, 33, 35",
+      "insight": "Strong's: “literally a whatness (so to speak), i.e. manna (so called from the question about it)” מָן (man) comes from the people's question, ‘man hu?’ — ‘What is it?’ (v. 15). God's bread (לֶחֶם) is a daily mystery and a daily gift. Revelation 2:17 promises ‘the hidden manna’ to those who overcome."
+    },
+    {
+      "english": "Sabbath",
+      "hebrew": "שַׁבָּת",
+      "translit": "shabbâth",
+      "strongs": "H7676 (solemn rest שַׁבָּתוֹן, shabbâthôwn, H7677)",
+      "verses": "v. 23, 25, 26, 29",
+      "insight": "Strong's: “intermission, i.e (specifically) the Sabbath” שַׁבָּת (shabbat), from the Hebrew rest family, appears here for the first time, before the Ten Commandments. It comes from שָׁבַת, to cease. With שַׁבָּתוֹן (a complete rest) it is presented as God's gift: ‘Yahweh has given you the Sabbath’ (v. 29)."
+    },
+    {
+      "english": "gather",
+      "hebrew": "לָקַט",
+      "translit": "lâqaṭ",
+      "strongs": "H3950 (omer עֹמֶר, ʻômer, H6016)",
+      "verses": "v. 4–27",
+      "insight": "Strong's: “properly, to pick up, i.e. (generally) to gather; specifically, to glean” לָקַט (laqat), from the Hebrew gather family, is the humble, daily act of picking up what God provides — later used of Ruth gleaning in Boaz's field. Each gathers an omer (עֹמֶר) per person, no more, no less."
+    },
+    {
+      "english": "murmurings",
+      "hebrew": "תְּלוּנָה",
+      "translit": "tᵉlûwnâh",
+      "strongs": "H8519 (glory כָּבוֹד, kâbôwd, H3519)",
+      "verses": "v. 7, 8, 9, 12",
+      "insight": "Strong's: “a grumbling” תְּלוּנָּה (telunnah), from the Hebrew grumble family, is the noun of לוּן. Four times God ‘hears your murmurings’ — and four times He answers with provision and glory (כָּבוֹד). God hears complaints; the question is whether we bring them to Him or against Him."
+    },
+    {
+      "english": "Testimony",
+      "hebrew": "עֵדוּת",
+      "translit": "ʻêdûwth",
+      "strongs": "H5715 (kept מִשְׁמֶרֶת, mishmereth, H4931)",
+      "verses": "v. 34",
+      "insight": "Strong's: “testimony” עֵדוּת (edut), from the Hebrew witness family, later names the tablets of the covenant and the ark that holds them (‘the ark of the Testimony’). The jar of manna is kept (מִשְׁמֶרֶת) before the Testimony as a witness that God fed His people."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In the wilderness of Sin the Holy Spirit teaches daily dependence, contentment and rest.",
+    "items": [
+      {
+        "title": "Grumbling Is Against God",
+        "body": "“Your murmurings are not against us, but against Yahweh.” (v. 8). The Spirit convicts you of complaint and turns it into prayer."
+      },
+      {
+        "title": "Gather Today's Bread",
+        "body": "“Gather a day’s portion every day” (v. 4). The Spirit draws you to Christ, the bread of life, every morning."
+      },
+      {
+        "title": "Receive the Gift of Rest",
+        "body": "“Yahweh has given you the Sabbath” (v. 29). The Spirit frees you from the slavery of endless work."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Nostalgia Check",
+        "body": "Are you romanticising your ‘Egypt’ — the old life — because the wilderness is hard (v. 3)?"
+      },
+      {
+        "title": "The Hoarding Check",
+        "body": "Where are you storing up ‘manna’ out of fear instead of trusting God for tomorrow (v. 20)?"
+      },
+      {
+        "title": "The Rest Check",
+        "body": "Do you treat rest as a gift from God or as wasted time (v. 29)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Morning Manna",
+        "body": "For one week, before anything else each morning, read a short passage of Scripture and pray the Lord's Prayer, asking for ‘daily bread’."
+      },
+      {
+        "title": "Keep a Sabbath",
+        "body": "Choose one day this week to stop work and worry, and spend it in worship, rest and enjoying God's gifts."
+      }
+    ]
+  },
+  "prayerReflection": "“Father, You rained bread from heaven for grumbling people and showed them Your glory. Forgive my complaining and my nostalgia for Egypt. Give me today my daily bread, and teach me to trust You for tomorrow. Thank You for Jesus, the true bread from heaven; let me feed on Him every morning. Thank You for the gift of rest; free me from the slavery of endless work. In Jesus’ name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "God Rested on the Seventh Day",
+      "ref": "Genesis 2:1-3",
+      "relatedVerses": "v. 23-30",
+      "summary": "God finished His work in six days and rested on the seventh, blessing it and making it holy. The manna rhythm teaches Israel to live by God's own pattern."
+    },
+    {
+      "title": "The Feeding of the Five Thousand",
+      "ref": "John 6:1-14",
+      "relatedVerses": "v. 4-18",
+      "summary": "In a deserted place Jesus fed thousands with five loaves and two fish, and the people said, ‘This is truly the prophet who comes into the world.’ The bread in the wilderness returned."
+    },
+    {
+      "title": "Jesus, the Bread of Life",
+      "ref": "John 6:30-58",
+      "relatedVerses": "v. 4, 15, 31-35",
+      "summary": "Jesus told the crowd that Moses did not give the true bread from heaven; He Himself is the living bread, and whoever eats it will live forever."
+    }
+  ]
+}

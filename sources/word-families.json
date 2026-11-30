@@ -3684,7 +3684,9 @@
         "rested",
         "rest",
         "pleasant",
-        "resting place"
+        "resting place",
+        "Sabbath",
+        "solemn rest"
       ],
       "intro": "Hebrew has two main words for rest. שָׁבַת (shabat) is to stop, to cease from work — the root of ‘Sabbath’: God ‘rested’ on the seventh day because His work was complete, not because He was tired. נוּחַ (nuach) is to settle down, to come to rest and stay — the ark ‘rested’ on Ararat, and the name Noah comes from the same root.",
       "members": [
@@ -3717,6 +3719,18 @@
           "sense": "Rest, repose, a quiet resting place.",
           "anchor": "Genesis 49:15",
           "en": "resting place"
+        },
+        {
+          "strongs": "H7676",
+          "sense": "The Sabbath — the seventh-day rest.",
+          "anchor": "Exodus 16:23",
+          "en": "Sabbath"
+        },
+        {
+          "strongs": "H7677",
+          "sense": "A solemn rest, a special Sabbath.",
+          "anchor": "Exodus 16:23",
+          "en": "solemn rest"
         }
       ]
     },
@@ -5348,6 +5362,12 @@
           "sense": "To gather stubble or sticks; to gather oneself together.",
           "anchor": "Exodus 5:7",
           "en": "gather"
+        },
+        {
+          "strongs": "H3950",
+          "sense": "To pick up, to glean, to gather.",
+          "anchor": "Exodus 16:4",
+          "en": "gather"
         }
       ]
     },
@@ -6244,7 +6264,8 @@
       "lang": "Hebrew",
       "english": [
         "witness",
-        "solemnly warned"
+        "solemnly warned",
+        "Testimony"
       ],
       "intro": "עֵד (ed) is a witness — a person or thing that stands as evidence: the covenant heap of Jacob and Laban is ‘a witness between me and you’ (31:44). עֵדָה (edah) is testimony, a witness-token — the seven ewe lambs Abraham gives so ‘that it may be a witness to me, that I have dug this well’ (21:30).",
       "members": [
@@ -6265,6 +6286,12 @@
           "sense": "To testify, to warn solemnly — to bear witness, protest.",
           "anchor": "Genesis 43:3",
           "en": "solemnly warned"
+        },
+        {
+          "strongs": "H5715",
+          "sense": "The testimony — God’s solemn witness, the covenant law.",
+          "anchor": "Exodus 16:34",
+          "en": "Testimony"
         }
       ]
     },
