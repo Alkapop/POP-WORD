@@ -6686,7 +6686,8 @@
         "abomination",
         "wash",
         "uncleanness",
-        "detest"
+        "detest",
+        "impurity"
       ],
       "intro": "טָהוֹר (tahor) is clean, pure — fit to come near God: Noah took seven pairs of ‘every clean animal’ (7:2). טָמֵא (tame) is the opposite: as an adjective, unclean, unfit for God’s presence (Haggai 2:13); as a verb, to defile, to make unclean — the word used three times of what Shechem did to Dinah (34:5, 13, 27). Clean and unclean are not about hygiene but about fitness to belong to the holy God. תּוֹעֵבָה (toevah) is an abomination — something detestable, morally or ritually abhorrent: shepherds were ‘an abomination to the Egyptians’ (Genesis 46:34), and Israel’s sacrifices would be one too (Exodus 8:26).",
       "members": [
@@ -6773,6 +6774,12 @@
           "sense": "To be defiled — to become impure.",
           "anchor": "Leviticus 11:43",
           "en": "defiled"
+        },
+        {
+          "strongs": "H5079",
+          "sense": "Impurity, especially menstrual impurity; also, something to be removed as unclean.",
+          "anchor": "Leviticus 12:2",
+          "en": "monthly period"
         }
       ]
     },
