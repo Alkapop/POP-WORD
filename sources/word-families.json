@@ -4060,6 +4060,12 @@
           "sense": "To honour — to give splendour or weight to someone; also to show favour.",
           "anchor": "Leviticus 19:32",
           "en": "honor"
+        },
+        {
+          "strongs": "H1926",
+          "sense": "Splendour, majesty — beauty and honour; ‘goodly’ fruit.",
+          "anchor": "Leviticus 23:40",
+          "en": "goodly"
         }
       ]
     },
@@ -5302,7 +5308,8 @@
         "dwell",
         "tabernacle",
         "tent",
-        "settled"
+        "settled",
+        "booth"
       ],
       "intro": "שָׁכַן (shakhan) is to settle, to dwell, to stay near — ‘Let them make me a sanctuary, that I may dwell among them’ (Exodus 25:8); Yahweh's glory ‘settled on Mount Sinai’ (24:16). From it comes מִשְׁכָּן (mishkan), the dwelling-place, the tabernacle (25:9), and the later word Shekinah for God's dwelling presence. אֹהֶל (ohel) is a tent — the tents of the patriarchs (Genesis 12:8) and the ‘Tent of Meeting’ (אֹהֶל מוֹעֵד). The God of heaven chooses to live in a tent among a travelling people; John writes that the Word ‘lived among us’ — literally ‘tabernacled’ (John 1:14).",
       "members": [
@@ -5323,6 +5330,12 @@
           "sense": "A tent; the Tent of Meeting.",
           "anchor": "Genesis 12:8",
           "en": "tent"
+        },
+        {
+          "strongs": "H5521",
+          "sense": "A booth, shelter — a temporary hut of branches.",
+          "anchor": "Leviticus 23:42",
+          "en": "temporary shelters"
         }
       ]
     },
@@ -6357,7 +6370,8 @@
         "company",
         "congregation",
         "assembly",
-        "convocation"
+        "convocation",
+        "solemn assembly"
       ],
       "intro": "קָהָל (qahal) is an assembly called together — a gathered company: Isaac prays that Jacob will become ‘a company of peoples’ (28:3). In the Greek Old Testament it is usually ἐκκλησία, the word the New Testament uses for the church. עֵדָה (edah) is the congregation as a standing community, appointed and accountable: ‘all the congregation of Israel’ (Exodus 12:3). Exodus 12:6 puts both together: ‘the whole assembly of the congregation’.",
       "members": [
@@ -6384,6 +6398,12 @@
           "sense": "To assemble, to gather as a congregation.",
           "anchor": "Exodus 32:1",
           "en": "gathered"
+        },
+        {
+          "strongs": "H6116",
+          "sense": "A solemn assembly — a closing gathering at the end of a festival.",
+          "anchor": "Leviticus 23:36",
+          "en": "solemn assembly"
         }
       ]
     },
@@ -6626,6 +6646,12 @@
           "sense": "A silver trumpet.",
           "anchor": "Numbers 10:2",
           "en": "trumpets"
+        },
+        {
+          "strongs": "H8643",
+          "sense": "A shout, a trumpet blast — a loud acclamation of joy or alarm.",
+          "anchor": "Leviticus 23:24",
+          "en": "blowing of trumpets"
         }
       ]
     },
