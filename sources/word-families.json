@@ -3026,7 +3026,8 @@
         "guilt",
         "faults",
         "guilty",
-        "unintentionally"
+        "unintentionally",
+        "trespass"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -3101,6 +3102,18 @@
           "sense": "Guiltiness, guilt incurred.",
           "anchor": "Leviticus 4:3",
           "en": "guilt"
+        },
+        {
+          "strongs": "H4603",
+          "sense": "To act unfaithfully, to commit a trespass against God's holy things.",
+          "anchor": "Leviticus 5:15",
+          "en": "commits a trespass"
+        },
+        {
+          "strongs": "H4604",
+          "sense": "Unfaithfulness, treachery, a trespass.",
+          "anchor": "Leviticus 5:15",
+          "en": "trespass"
         }
       ]
     },
@@ -6535,7 +6548,8 @@
         "defiled",
         "purify",
         "abomination",
-        "wash"
+        "wash",
+        "uncleanness"
       ],
       "intro": "טָהוֹר (tahor) is clean, pure — fit to come near God: Noah took seven pairs of ‘every clean animal’ (7:2). טָמֵא (tame) is the opposite: as an adjective, unclean, unfit for God’s presence (Haggai 2:13); as a verb, to defile, to make unclean — the word used three times of what Shechem did to Dinah (34:5, 13, 27). Clean and unclean are not about hygiene but about fitness to belong to the holy God. תּוֹעֵבָה (toevah) is an abomination — something detestable, morally or ritually abhorrent: shepherds were ‘an abomination to the Egyptians’ (Genesis 46:34), and Israel’s sacrifices would be one too (Exodus 8:26).",
       "members": [
@@ -6592,6 +6606,12 @@
           "sense": "To wash clothes, to launder (by treading).",
           "anchor": "Exodus 19:10",
           "en": "wash"
+        },
+        {
+          "strongs": "H2932",
+          "sense": "Uncleanness, ritual impurity.",
+          "anchor": "Leviticus 5:3",
+          "en": "uncleanness"
         }
       ]
     },
