@@ -4244,7 +4244,8 @@
         "burn",
         "burned",
         "burning",
-        "kindled"
+        "kindled",
+        "incense"
       ],
       "intro": "English ‘burn’ hides several Hebrew verbs. קָטַר (qatar) is to make smoke rise, to burn as an offering or as incense, turning a gift into fragrance that goes up to God — the fat of the ordination bull is ‘burned on the altar’ (Exodus 29:13); its noun is קְטֹרֶת (qetoret), incense. שָׂרַף (saraph) is to burn up, consume, destroy — the flesh of the sin offering is ‘burned with fire outside of the camp’ (29:14), and Judah said of Tamar ‘let her be burned’ (Genesis 38:24). בָּעַר (baar) is to kindle, to blaze, and also to consume by grazing — ‘the bush burned with fire, and the bush was not consumed’ (Exodus 3:2). Side by side in Exodus 29:13–14 the contrast is the point: what is offered goes up as a sweet smell; what bears sin is taken outside and destroyed — where Jesus ‘suffered outside of the gate’ (Hebrews 13:12).",
       "members": [
@@ -4265,6 +4266,18 @@
           "sense": "To kindle, to burn, to blaze; to consume.",
           "anchor": "Exodus 3:2",
           "en": "burned"
+        },
+        {
+          "strongs": "H7004",
+          "sense": "Incense; the fragrant smoke of an offering.",
+          "anchor": "Exodus 30:1",
+          "en": "incense"
+        },
+        {
+          "strongs": "H4729",
+          "sense": "A place for burning incense.",
+          "anchor": "Exodus 30:1",
+          "en": "burn"
         }
       ]
     },
