@@ -4013,7 +4013,8 @@
         "wise",
         "wisdom",
         "discreet",
-        "deal wisely"
+        "deal wisely",
+        "counsel"
       ],
       "intro": "שָׂכַל (sakal) is to be prudent, to have insight, to act wisely — the fruit seemed ‘to be desired to make one wise’ (3:6). חָכָם (chakam) is wise, skilful; חׇכְמָה (chokmah) is wisdom, the skill of living well — and of craftsmanship, filled by God’s Spirit (Exodus 31:3). True wisdom begins with the fear of the LORD; the wisdom grasped in the garden was wisdom without Him.",
       "members": [
@@ -4046,6 +4047,12 @@
           "sense": "To be wise, to act wisely — or shrewdly.",
           "anchor": "Exodus 1:10",
           "en": "deal wisely"
+        },
+        {
+          "strongs": "H3289",
+          "sense": "To counsel, to advise; to deliberate.",
+          "anchor": "Exodus 18:19",
+          "en": "counsel"
         }
       ]
     },
@@ -5069,7 +5076,8 @@
         "pray",
         "prayed",
         "entreated",
-        "entreat"
+        "entreat",
+        "inquire"
       ],
       "intro": "פָּלַל (palal) is to pray, to intercede — at root, to bring a case before a judge for someone: Abraham, as a prophet, ‘will pray for you’ (20:7, 17). עָתַר (atar) is to entreat, to plead earnestly — Isaac ‘entreated’ Yahweh for barren Rebekah, and God ‘was entreated’ (25:21). Both show prayer as pleading with a God who listens.",
       "members": [
@@ -5090,6 +5098,12 @@
           "sense": "To meet; to intercede, to press a request on someone’s behalf.",
           "anchor": "Genesis 23:8",
           "en": "entreat"
+        },
+        {
+          "strongs": "H1875",
+          "sense": "To seek, to inquire (of God), to consult.",
+          "anchor": "Exodus 18:15",
+          "en": "inquire"
         }
       ]
     },
@@ -5464,7 +5478,8 @@
         "sing",
         "singing",
         "mirth",
-        "dances"
+        "dances",
+        "rejoiced"
       ],
       "intro": "Hebrew has a whole choir of joy words. שָׂמַח (samach) is to be glad, to brighten up — Aaron ‘will be glad in his heart’ (Exodus 4:14); its noun שִׂמְחָה (simchah) is gladness, festive joy, ‘mirth’ (Genesis 31:27). שׂוּשׂ (sus) is to be bright, cheerful, exultant. גִּיל (gil) is to spin round, to leap with joy. רָנַן (ranan) is to shout or sing aloud for joy, and רִנָּה (rinnah) is the ringing cry. Zephaniah gathers them as God Himself rejoices: ‘He will rejoice over you with joy… He will rejoice over you with singing’ (Zephaniah 3:17).",
       "members": [
@@ -5509,6 +5524,12 @@
           "sense": "A dance.",
           "anchor": "Exodus 15:20",
           "en": "dances"
+        },
+        {
+          "strongs": "H2302",
+          "sense": "To rejoice, to be glad.",
+          "anchor": "Exodus 18:9",
+          "en": "rejoiced"
         }
       ]
     },
@@ -5953,6 +5974,30 @@
           "sense": "To snatch away, rescue, deliver out of a hand.",
           "anchor": "Exodus 2:19",
           "en": "delivered"
+        }
+      ]
+    },
+    {
+      "id": "help-hebrew",
+      "name": "Help & Helper",
+      "lang": "Hebrew",
+      "english": [
+        "help",
+        "helper"
+      ],
+      "intro": "עָזַר (azar) is to help, to surround with protection and aid — ‘the God of your father, who will help you’ (Genesis 49:25). Its noun עֵזֶר (ezer) is help, a helper — the woman made as ‘a helper comparable to him’ (Genesis 2:18), and, far more often, God Himself: Moses names his son Eliezer, ‘My God is help’, for ‘my father’s God was my help’ (Exodus 18:4). An ezer is not an inferior; the word is used most of God. Samuel later raises the stone Ebenezer, ‘stone of help’.",
+      "members": [
+        {
+          "strongs": "H5826",
+          "sense": "To help, to surround with aid and protection.",
+          "anchor": "Genesis 49:25",
+          "en": "help"
+        },
+        {
+          "strongs": "H5828",
+          "sense": "Help, a helper.",
+          "anchor": "Exodus 18:4",
+          "en": "help"
         }
       ]
     },
