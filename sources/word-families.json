@@ -4937,6 +4937,43 @@
       ]
     },
     {
+      "id": "veil-hebrew",
+      "name": "Veil, Screen & Covering",
+      "lang": "Hebrew",
+      "english": [
+        "veil",
+        "screen",
+        "covering"
+      ],
+      "intro": "פָּרֹכֶת (parokhet) is the inner veil that separates — ‘the veil shall separate the holy place from the most holy for you’ (Exodus 26:33); it hid the ark and was torn in two when Jesus died. מָסָךְ (masakh) is a screen at an entrance — ‘a screen for the door of the Tent’ (26:36) — a curtain you pass through. מַסְוֶה (masveh) is the veil Moses put over his shining face (34:33). מִכְסֶה (mikseh) is an outer covering, a roof of skins or boards — Noah ‘removed the covering of the ship’ (Genesis 8:13). The veil kept sinners from God's presence; in Christ ‘the veil is taken away’ and we enter ‘through the veil, that is to say, his flesh’.",
+      "members": [
+        {
+          "strongs": "H6532",
+          "sense": "The inner veil before the Most Holy Place.",
+          "anchor": "Exodus 26:31",
+          "en": "veil"
+        },
+        {
+          "strongs": "H4539",
+          "sense": "A screen, an entrance curtain.",
+          "anchor": "Exodus 26:36",
+          "en": "screen"
+        },
+        {
+          "strongs": "H4533",
+          "sense": "A veil for the face.",
+          "anchor": "Exodus 34:33",
+          "en": "veil"
+        },
+        {
+          "strongs": "H4372",
+          "sense": "A covering, a roof.",
+          "anchor": "Exodus 26:14",
+          "en": "covering"
+        }
+      ]
+    },
+    {
       "id": "ark-hebrew",
       "name": "Ark & Chest",
       "lang": "Hebrew",
