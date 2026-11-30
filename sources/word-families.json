@@ -6687,7 +6687,8 @@
         "wash",
         "uncleanness",
         "detest",
-        "impurity"
+        "impurity",
+        "cleansing"
       ],
       "intro": "טָהוֹר (tahor) is clean, pure — fit to come near God: Noah took seven pairs of ‘every clean animal’ (7:2). טָמֵא (tame) is the opposite: as an adjective, unclean, unfit for God’s presence (Haggai 2:13); as a verb, to defile, to make unclean — the word used three times of what Shechem did to Dinah (34:5, 13, 27). Clean and unclean are not about hygiene but about fitness to belong to the holy God. תּוֹעֵבָה (toevah) is an abomination — something detestable, morally or ritually abhorrent: shepherds were ‘an abomination to the Egyptians’ (Genesis 46:34), and Israel’s sacrifices would be one too (Exodus 8:26).",
       "members": [
@@ -6780,6 +6781,12 @@
           "sense": "Impurity, especially menstrual impurity; also, something to be removed as unclean.",
           "anchor": "Leviticus 12:2",
           "en": "monthly period"
+        },
+        {
+          "strongs": "H2893",
+          "sense": "Cleansing, purification — the act or rite of making clean.",
+          "anchor": "Leviticus 13:7",
+          "en": "cleansing"
         }
       ]
     },
@@ -6925,7 +6932,9 @@
         "diseases",
         "healed",
         "heals",
-        "leprous"
+        "leprous",
+        "leprosy",
+        "boil"
       ],
       "intro": "חָלָה (chalah) is to be sick, weak, worn down: ‘your father is sick’ (48:1). מַחֲלֶה (machaleh) is sickness, disease: ‘I will put none of the diseases on you’ (Exodus 15:26). רָפָא (rapha) is to heal — properly to mend, to stitch together: ‘God healed Abimelech’ (20:17), and ‘I am Yahweh who heals you’ (Exodus 15:26). Weakness and disease are real; the God who heals is greater.",
       "members": [
@@ -6952,6 +6961,18 @@
           "sense": "To be stricken with a skin disease, leprous.",
           "anchor": "Exodus 4:6",
           "en": "leprous"
+        },
+        {
+          "strongs": "H6883",
+          "sense": "Skin disease (traditionally ‘leprosy’) — a range of visible skin conditions, and mould on cloth or walls, that made a person or thing ritually unclean.",
+          "anchor": "Leviticus 13:2",
+          "en": "leprosy"
+        },
+        {
+          "strongs": "H7822",
+          "sense": "A boil — an inflamed sore or ulcer.",
+          "anchor": "Leviticus 13:18",
+          "en": "boil"
         }
       ]
     },
