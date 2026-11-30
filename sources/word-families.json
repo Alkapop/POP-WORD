@@ -4258,7 +4258,8 @@
       "english": [
         "divided",
         "divide",
-        "separated"
+        "separated",
+        "set apart"
       ],
       "intro": "English ‘divide’ hides three Hebrew words in Genesis. בָּדַל (badal) is to separate, to set apart — God divides light from darkness and the waters from the waters, bringing order (1:4–7). פָּרַד (parad) is to spread apart, to branch off — the nations ‘divided’ and spread over the earth (10:5, 32), and two peoples ‘separated’ from Rebekah’s womb (25:23). פָּלַג (palag) is to split — in Peleg’s days ‘the earth was divided’ (10:25), perhaps by the scattering at Babel.",
       "members": [
@@ -4297,6 +4298,12 @@
           "sense": "To divide in two, to halve.",
           "anchor": "Genesis 32:7",
           "en": "divided"
+        },
+        {
+          "strongs": "H6395",
+          "sense": "To set apart, to make a distinction.",
+          "anchor": "Exodus 8:22",
+          "en": "set apart"
         }
       ]
     },
@@ -5184,9 +5191,10 @@
         "clean",
         "unclean",
         "defiled",
-        "purify"
+        "purify",
+        "abomination"
       ],
-      "intro": "טָהוֹר (tahor) is clean, pure — fit to come near God: Noah took seven pairs of ‘every clean animal’ (7:2). טָמֵא (tame) is the opposite: as an adjective, unclean, unfit for God’s presence (Haggai 2:13); as a verb, to defile, to make unclean — the word used three times of what Shechem did to Dinah (34:5, 13, 27). Clean and unclean are not about hygiene but about fitness to belong to the holy God.",
+      "intro": "טָהוֹר (tahor) is clean, pure — fit to come near God: Noah took seven pairs of ‘every clean animal’ (7:2). טָמֵא (tame) is the opposite: as an adjective, unclean, unfit for God’s presence (Haggai 2:13); as a verb, to defile, to make unclean — the word used three times of what Shechem did to Dinah (34:5, 13, 27). Clean and unclean are not about hygiene but about fitness to belong to the holy God. תּוֹעֵבָה (toevah) is an abomination — something detestable, morally or ritually abhorrent: shepherds were ‘an abomination to the Egyptians’ (Genesis 46:34), and Israel’s sacrifices would be one too (Exodus 8:26).",
       "members": [
         {
           "strongs": "H2889",
@@ -5211,6 +5219,12 @@
           "sense": "To be clean; to purify, to make oneself clean.",
           "anchor": "Genesis 35:2",
           "en": "purify"
+        },
+        {
+          "strongs": "H8441",
+          "sense": "An abomination, something detestable.",
+          "anchor": "Exodus 8:26",
+          "en": "abomination"
         }
       ]
     },
@@ -5372,7 +5386,8 @@
       "lang": "Hebrew",
       "english": [
         "redeemed",
-        "redeem"
+        "redeem",
+        "division"
       ],
       "intro": "גָּאַל (gaal) is to redeem as the next of kin — the family redeemer (goel) who buys back a relative’s land, frees him from slavery, or avenges his blood: Jacob calls God ‘the angel who has redeemed me from all evil’ (48:16). פָּדָה (padah) is to ransom, to release by paying a price: ‘you shall redeem all the firstborn of man among your sons’ (Exodus 13:13). gaal stresses the relationship; padah the price paid.",
       "members": [
@@ -5387,6 +5402,12 @@
           "sense": "To ransom, to redeem by paying a price; to release.",
           "anchor": "Exodus 13:13",
           "en": "redeem"
+        },
+        {
+          "strongs": "H6304",
+          "sense": "A ransom, redemption — a distinction made by deliverance.",
+          "anchor": "Exodus 8:23",
+          "en": "division"
         }
       ]
     },
