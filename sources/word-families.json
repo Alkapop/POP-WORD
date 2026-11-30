@@ -4307,7 +4307,8 @@
       "english": [
         "nations",
         "people",
-        "peoples"
+        "peoples",
+        "families"
       ],
       "intro": "גּוֹי (goy) is a nation — a people with its own land and government; in the plural, ‘the nations’, it comes to mean the Gentiles. עַם (am) is a people bound by kinship and belonging — later ‘my people’ Israel. לְאֹם (leom) is a people or population, often in poetry. Rebekah hears of two goyim and two leummim in her womb (25:23).",
       "members": [
@@ -4334,6 +4335,12 @@
           "sense": "A people, a tribe — a clan-community.",
           "anchor": "Genesis 25:16",
           "en": "nations"
+        },
+        {
+          "strongs": "H4940",
+          "sense": "A family, a clan — a circle of related households.",
+          "anchor": "Exodus 6:14",
+          "en": "families"
         }
       ]
     },
@@ -4482,7 +4489,8 @@
       "english": [
         "judge",
         "Judge",
-        "justice"
+        "justice",
+        "judgments"
       ],
       "intro": "דִּין (din) is to judge, to plead a cause, to vindicate — God will ‘judge’ the nation that enslaves Abram’s offspring (15:14). שָׁפַט (shaphat) is to judge, to rule, to put right — Abraham calls God ‘the Judge of all the earth’ (18:25). מִשְׁפָּט (mishpat) is justice, a just decision, what is right — Abraham’s household is to keep the way of the LORD ‘to do righteousness and justice’ (18:19).",
       "members": [
@@ -4503,6 +4511,12 @@
           "sense": "Justice, judgement — a right decision, what is right.",
           "anchor": "Genesis 18:19",
           "en": "justice"
+        },
+        {
+          "strongs": "H8201",
+          "sense": "A judgment, a sentence carried out.",
+          "anchor": "Exodus 6:6",
+          "en": "judgments"
         }
       ]
     },
@@ -5471,7 +5485,8 @@
         "harden",
         "hardened",
         "mighty",
-        "hard"
+        "hard",
+        "cruel"
       ],
       "intro": "Exodus describes Pharaoh’s hardened heart with three different Hebrew words, each a picture. חָזַק (chazaq) is to be strong, firm, to grip — a heart made strong, stubborn, resolved in its own way: ‘I will harden his heart’ (Exodus 4:21); its adjective חָזָק (chazaq) is ‘strong’, as in God’s ‘mighty hand’ (3:19). כָּבַד (kaved) is to be heavy — weighty, honoured, or dull and insensitive: ‘he hardened (made heavy) his heart’ (8:15); its noun is כָּבוֹד, glory. קָשָׁה (qashah) is to be hard, severe, stubborn: ‘I will harden (make hard) Pharaoh’s heart’ (7:3) — the root of ‘stiff-necked’. Strong, heavy, hard: three ways a heart resists God. Sometimes Pharaoh hardens his own heart, sometimes God hardens it, sometimes it simply ‘was hardened’ — Exodus holds all three together.",
       "members": [
@@ -5498,6 +5513,12 @@
           "sense": "To be hard, severe, stubborn; to make hard.",
           "anchor": "Exodus 7:3",
           "en": "harden"
+        },
+        {
+          "strongs": "H7186",
+          "sense": "Hard, severe, stubborn, cruel.",
+          "anchor": "Exodus 6:9",
+          "en": "cruel"
         }
       ]
     },
