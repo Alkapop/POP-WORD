@@ -3164,7 +3164,8 @@
         "graciously",
         "womb",
         "gracious",
-        "mercy"
+        "mercy",
+        "for nothing"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3239,6 +3240,12 @@
           "sense": "Compassionate, merciful — said almost only of God.",
           "anchor": "Exodus 34:6",
           "en": "merciful"
+        },
+        {
+          "strongs": "H2600",
+          "sense": "For nothing, freely — ‘gratis’, from חֵן, grace.",
+          "anchor": "Numbers 11:5",
+          "en": "for nothing"
         }
       ]
     },
@@ -3273,6 +3280,12 @@
           "strongs": "H3190",
           "sense": "To be good, to do well, to deal well; to make good.",
           "anchor": "Genesis 12:16",
+          "en": "well"
+        },
+        {
+          "strongs": "H2895",
+          "sense": "To be good, go well (verb).",
+          "anchor": "Numbers 11:18",
           "en": "well"
         }
       ]
@@ -4184,7 +4197,8 @@
         "desired",
         "delight",
         "desire",
-        "pleasant"
+        "pleasant",
+        "lusted"
       ],
       "intro": "Genesis 3 uses three words for wanting. חָמַד (chamad) is to delight in, to desire something as attractive — the trees were ‘pleasant’ (2:9) and the fruit was ‘to be desired’ (3:6); the tenth commandment uses it: ‘you shall not covet’. תַּאֲוָה (taavah) is a longing, a craving, a delight to the senses. תְּשׁוּקָה (teshuqah) is a longing that reaches towards someone — used of the woman’s desire for her husband (3:16) and of sin’s desire for Cain (4:7).",
       "members": [
@@ -4205,6 +4219,12 @@
           "sense": "A longing that reaches towards someone, to have or to master them.",
           "anchor": "Genesis 3:16",
           "en": "desire"
+        },
+        {
+          "strongs": "H183",
+          "sense": "To crave, long for — the verb behind תַּאֲוָה.",
+          "anchor": "Numbers 11:4",
+          "en": "lusted"
         }
       ]
     },
@@ -5659,7 +5679,8 @@
       "english": [
         "murmured",
         "murmurings",
-        "murmur"
+        "murmur",
+        "complaining"
       ],
       "intro": "לוּן (lun) is to grumble, to murmur against someone — literally to stay overnight, to lodge: a complaint that settles in and stays. Israel ‘murmured against Moses’ at Marah (Exodus 15:24) and in the wilderness again and again. Its noun תְּלוּנָּה (telunnah) is grumbling, murmurings — ‘he hears your murmurings against Yahweh’ (16:7). Grumbling against God's servants is grumbling against God.",
       "members": [
@@ -5674,6 +5695,12 @@
           "sense": "A grumbling, murmuring complaint.",
           "anchor": "Exodus 16:7",
           "en": "murmurings"
+        },
+        {
+          "strongs": "H596",
+          "sense": "To complain, murmur — a sullen, mourning grumble.",
+          "anchor": "Numbers 11:1",
+          "en": "complaining"
         }
       ]
     },
@@ -6090,6 +6117,39 @@
           "sense": "To seek, to search for; to seek God's face.",
           "anchor": "Exodus 33:7",
           "en": "sought"
+        }
+      ]
+    },
+    {
+      "id": "prophet-hebrew",
+      "name": "Prophet & Prophesy",
+      "lang": "Hebrew",
+      "english": [
+        "prophet",
+        "prophets",
+        "prophesy",
+        "prophesied",
+        "prophetess"
+      ],
+      "intro": "נָבִיא (navi) is the prophet: one called to speak for God, God's ‘mouth’ to the people (Exodus 7:1). The verb נָבָא (nava) is to prophesy — to speak, sometimes to burst out in inspired praise, under the Spirit's power; נְבִיאָה (neviah) is a prophetess, like Miriam. Compare the seer words חֹזֶה and רֹאֶה, which stress seeing the vision; נָבִיא stresses being called and sent to speak.",
+      "members": [
+        {
+          "strongs": "H5030",
+          "sense": "Prophet — one called to speak God's word.",
+          "anchor": "Numbers 11:29",
+          "en": "prophets"
+        },
+        {
+          "strongs": "H5012",
+          "sense": "To prophesy — to speak or sing under the Spirit's inspiration.",
+          "anchor": "Numbers 11:25",
+          "en": "prophesied"
+        },
+        {
+          "strongs": "H5031",
+          "sense": "Prophetess — a woman who speaks for God.",
+          "anchor": "Exodus 15:20",
+          "en": "prophetess"
         }
       ]
     },
@@ -6596,7 +6656,8 @@
       "english": [
         "gather",
         "gathered",
-        "assemble"
+        "assemble",
+        "mixed multitude"
       ],
       "intro": "Two Hebrew verbs gather. אָסַף (asaph) is to gather in, to collect and take to oneself — food into the ark, flocks at the well, and, most tenderly, a man ‘gathered to his people’ at death (25:8). קָבַץ (qavats) is to grasp together, to assemble scattered things into one place — Joseph ‘gathered up’ grain (41:48), and the prophets use it for God regathering His scattered people. Jacob uses both in one breath: ‘Gather yourselves together… Assemble yourselves’ (49:1–2).",
       "members": [
@@ -6623,6 +6684,12 @@
           "sense": "To pick up, to glean, to gather.",
           "anchor": "Exodus 16:4",
           "en": "gather"
+        },
+        {
+          "strongs": "H628",
+          "sense": "A rabble ‘gathered up together’ — the mixed crowd that joined Israel.",
+          "anchor": "Numbers 11:4",
+          "en": "mixed multitude"
         }
       ]
     },
