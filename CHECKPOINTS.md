@@ -670,7 +670,40 @@ The second Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e55752
 |---|------|--------|
 | 1 | Genesis | ✅ built & verified |
 | 2 | Exodus | ✅ built & verified |
-| 3 | Leviticus | next — WEB text already on disk |
-| 4 | Numbers | WEB text already on disk |
+| 3 | Leviticus | ✅ built & verified |
+| 4 | Numbers | next — WEB text already on disk |
+| 5 | Deuteronomy | WEB text already on disk |
 | 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
 | — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
+
+## 2026-12-01 — Leviticus
+
+The third Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 9KB | bridges from Exodus' Road Ahead: the door Moses could not enter (Exodus 40:35), God calling from the tent (Leviticus 1:1) |
+| Chapters 1–27 | 2.2MB in all | every verse tagged; 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter. Repeated ritual passages (1–7, 11–15) point back to the first occurrence |
+| Final Masterclass Review | 12KB | Road Ahead → Numbers and Deuteronomy, both quoted exactly (Deuteronomy fetched this session) |
+
+- **Hard passages** get the strongest reading plus one honest sentence: Nadab and Abihu's strange fire (10), clean and
+  unclean food (11, with Mark 7:19 and Acts 10), childbirth impurity and the doubled period for a daughter (12), skin
+  disease (13–14), bodily discharges (15), Azazel (16), the blood prohibition (17), the sexual laws including 18:22 / 20:13
+  (with pastoral care and 1 Corinthians 6:11), the death penalties (20, 24), disability and the priesthood (21), the
+  blasphemer and ‘eye for eye’ (24), slavery and the Jubilee (25), the curses including 26:29 (26), and the valuations and
+  devoted persons of 27.
+- **Hebrew word families:** 110 Hebrew families (162 in all, 928 words). Leviticus added near, accept, anoint, steal & rob,
+  vow, naked & uncover, free & liberty, discipline and tithe, and extended many others (sin + guilt / trespass, clean +
+  abomination / niddah / defile, holy + common / profane, sick + leprosy / boil, magic + mediums, glory + hadar,
+  destroy + desolate, afflict + harshness, redeem + geullah, dwell + sukkah, assembly, trumpet, darkness + luminary …).
+  Earlier Genesis and Exodus notes were patched (re-expanded after every patch); `name-fams.py` named the new families
+  in Haggai, Zechariah and Malachi.
+- **Text fetched:** Deuteronomy 1–34 (WEB). With it on disk, three NT quotations of Deuteronomy (1 Timothy 5,
+  2 Corinthians 13, Hebrews 12) became checkable and were re-referenced to the NT verse they quote.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 35 books: exit 0 (559 referenced quotations in Leviticus).
+  - G3 ✅ all 29 Leviticus documents, verse tap + lexicon panel, no console errors.
+  - Scroll test (7 OT books open, 32 sealed) and word-study regression: 0 failures.
+  - English-in-verse: 29,139 tags across the seven OT books, 0 bad. Cyrillic scan 0.
+  - Family audit 0 / 0 and Strong's-definition check 0 in all seven OT books.
