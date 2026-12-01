@@ -3461,7 +3461,8 @@
         "created",
         "made",
         "formed",
-        "make"
+        "make",
+        "new thing"
       ],
       "intro": "Genesis uses three Hebrew verbs for God’s work of creation. בָּרָא (bara) is used in the Old Testament only with God as its subject: to create, to bring into being what was not there. עָשָׂה (asah) is the ordinary word for making or doing, used of God and of people alike. יָצַר (yatsar) is the potter’s word: to form, to mould by hand. Genesis 1 alternates bara and asah; Genesis 2:7 shows God as the potter who forms man from the ground.",
       "members": [
@@ -3482,6 +3483,12 @@
           "sense": "To form, to mould — the potter shaping clay with his hands.",
           "anchor": "Genesis 2:7",
           "en": "formed"
+        },
+        {
+          "strongs": "H1278",
+          "sense": "A creation — something new that God brings into being.",
+          "anchor": "Numbers 16:30",
+          "en": "new thing"
         }
       ]
     },
@@ -4651,6 +4658,12 @@
           "sense": "A place for burning incense.",
           "anchor": "Exodus 30:1",
           "en": "burn"
+        },
+        {
+          "strongs": "H8316",
+          "sense": "A burning — the fire of judgement or of a burnt remains.",
+          "anchor": "Numbers 16:37",
+          "en": "burning"
         }
       ]
     },
