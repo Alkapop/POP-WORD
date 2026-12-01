@@ -5705,6 +5705,39 @@
       ]
     },
     {
+      "id": "rebel-hebrew",
+      "name": "Rebel & Rebellion",
+      "lang": "Hebrew",
+      "english": [
+        "rebel",
+        "rebelled",
+        "rebels",
+        "rebellion",
+        "rebellious"
+      ],
+      "intro": "מָרַד (marad) is open revolt — throwing off a ruler's authority, as vassal kings rebel against their overlord (Genesis 14:4) or Israel against Yahweh (Numbers 14:9). מָרָה (marah) is to be contrary, defiant, bitterly stubborn — Moses' ‘you rebels’ (Numbers 20:10). מְרִי (meri) is rebellion as a character: ‘children of rebellion’ (Numbers 17:10). Compare the grumble family (לוּן, murmuring), which is the complaining that so often comes before rebellion, and פֶּשַׁע (sin family), the breach of trust.",
+      "members": [
+        {
+          "strongs": "H4775",
+          "sense": "To rebel — to revolt against authority.",
+          "anchor": "Numbers 14:9",
+          "en": "rebel"
+        },
+        {
+          "strongs": "H4784",
+          "sense": "To be rebellious, defiant, contrary.",
+          "anchor": "Numbers 20:10",
+          "en": "rebels"
+        },
+        {
+          "strongs": "H4805",
+          "sense": "Rebellion — a rebellious character.",
+          "anchor": "Numbers 17:10",
+          "en": "rebellion"
+        }
+      ]
+    },
+    {
       "id": "word-hebrew",
       "name": "Word, Speech & Saying",
       "lang": "Hebrew",
@@ -7280,6 +7313,12 @@
           "sense": "To commit adultery; figuratively, to turn from God.",
           "anchor": "Exodus 20:14",
           "en": "commit adultery"
+        },
+        {
+          "strongs": "H2184",
+          "sense": "Prostitution, unfaithfulness — figuratively, Israel's faithlessness to God.",
+          "anchor": "Numbers 14:33",
+          "en": "prostitution"
         }
       ]
     },
