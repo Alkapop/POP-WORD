@@ -7817,6 +7817,33 @@
       ]
     },
     {
+      "id": "spy-hebrew",
+      "name": "Spy & Explore",
+      "lang": "Hebrew",
+      "english": [
+        "spy",
+        "spies",
+        "spy out",
+        "spied out",
+        "seek out"
+      ],
+      "intro": "תּוּר (tur) is to go about exploring, to scout out a land and bring back a report — the word for the twelve sent from Kadesh (Numbers 13), for the ark that went ahead to ‘seek out’ a resting place (Numbers 10:33), and for the eyes and heart that ‘go about’ after their own desires (Numbers 15:39). רָגַל (ragal), from רֶגֶל, ‘foot’, is to go on foot as a spy, usually with hostile intent — the word Joseph throws at his brothers: ‘You are spies!’ (Genesis 42:9) and the word for Joshua's two spies at Jericho.",
+      "members": [
+        {
+          "strongs": "H8446",
+          "sense": "To explore, scout out, spy out; to go about seeking.",
+          "anchor": "Numbers 13:2",
+          "en": "spy out"
+        },
+        {
+          "strongs": "H7270",
+          "sense": "To go on foot as a spy; a spy.",
+          "anchor": "Genesis 42:9",
+          "en": "spies"
+        }
+      ]
+    },
+    {
       "id": "plague-hebrew",
       "name": "Plague & Pestilence",
       "lang": "Hebrew",
