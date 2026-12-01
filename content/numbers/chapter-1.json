@@ -1,0 +1,3223 @@
+{
+  "type": "chapterStudy",
+  "book": "Numbers",
+  "chapter": 1,
+  "chapterTitle": "Counted by Name: The First Census",
+  "themeTitle": "“According to the Number of the Names”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Yahweh spoke to Moses in the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt, saying,",
+      "understanding": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה בְּמִדְבַּר סִינַי, “Yahweh spoke to Moses in the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt, saying,” — יְהֹוָה, from the god-names family: Yahweh; דָבַר, spoke; מֹשֶׁה, Moses; מִדְבָּר, wilderness — the Hebrew title of the book, בְּמִדְבַּר, ‘in the wilderness’; סִינַי, Sinai; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting — God speaks from the tent, as in Leviticus 1:1; אֶחָד, first; חֹדֶשׁ (chodesh), from the Hebrew time family: month — twice; שֵׁנִי, second — twice; שָׁנֶה (shanah), from the Hebrew time family: year; יָצָא, come out; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt; אָמַר, saying. Thirteen months after the exodus.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H5514",
+          "hebrew": "סִינַי",
+          "translit": "Çîynay",
+          "english": "Sinai"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "Tent"
+        },
+        {
+          "strongs": "H4150",
+          "hebrew": "מוֹעֵד",
+          "translit": "môwʻêd",
+          "english": "Meeting"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "first"
+        },
+        {
+          "strongs": "H2320",
+          "hebrew": "חֹדֶשׁ",
+          "translit": "chôdesh",
+          "english": "month"
+        },
+        {
+          "strongs": "H8145",
+          "hebrew": "שֵׁנִי",
+          "translit": "shênîy",
+          "english": "second"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "year"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "come out"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "“Take a census of all the congregation of the children of Israel, by their families, by their fathers’ houses, according to the number of the names, every male, one by one;",
+      "understanding": "שְׂאוּ אֶת־רֹאשׁ כָּל־עֲדַת, ““Take a census of all the congregation of the children of Israel, by their families, by their fathers’ houses, according to the number of the names, every male, one by one;” — נָשָׂא, Take — and רֹאשׁ, census — ‘lift the head’: count; עֵדָה (edah), from the Hebrew assembly family: congregation; בֵּן, children; יִשְׂרָאֵל, Israel; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number — the count, as distinct from פָּקַד (paqad), to muster; שֵׁם, names — every person named, not just numbered; זָכָר, male; גֻּלְגֹּלֶת (gulgolet), from the Hebrew count family: one by one — ‘by their skulls’, head by head.",
+      "words": [
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "Take"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "census"
+        },
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H2145",
+          "hebrew": "זָכָר",
+          "translit": "zâkâr",
+          "english": "male"
+        },
+        {
+          "strongs": "H1538",
+          "hebrew": "גֻּלְגֹּלֶת",
+          "translit": "gulgôleth",
+          "english": "one by one"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "from twenty years old and upward, all who are able to go out to war in Israel. You and Aaron shall count them by their divisions.",
+      "understanding": "כׇּל־יֹצֵא צָבָא בְּיִשְׂרָאֵל, “from twenty years old and upward, all who are able to go out to war in Israel. You and Aaron shall count them by their divisions.” — עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; מַעְלָה, upward; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’ — Israel is God's army; יִשְׂרָאֵל, Israel; פָּקַד (paqad), from the Hebrew count family: count — muster, as distinct from מִסְפָּר (mispar), a number; אַהֲרֹן, Aaron; צָבָא (tsava), from the god-names family: divisions — ‘armies’.",
+      "words": [
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H4605",
+          "hebrew": "מַעַל",
+          "translit": "maʻal",
+          "english": "upward"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "count"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "With you there shall be a man of every tribe; everyone head of his fathers’ house.",
+      "understanding": "אִישׁ אִישׁ לַמַּטֶּה, “With you there shall be a man of every tribe; everyone head of his fathers’ house.” — אִישׁ (ish), from the Hebrew man family: man; מַטֶּה (matteh), from the Hebrew tribe family: tribe; אִישׁ, everyone; רֹאשׁ, head; בַּיִת, house; אָב, fathers’. Leadership is shared across the tribes.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "These are the names of the men who shall stand with you: Of Reuben: Elizur the son of Shedeur.",
+      "understanding": "אֱלִיצוּר בֶּן־שְׁדֵיאוּר, “These are the names of the men who shall stand with you:\nOf Reuben: Elizur the son of Shedeur.” — שֵׁם, names; אֱנוֹשׁ (enosh), from the Hebrew man family: men; עָמַד, stand; רְאוּבֵן, Reuben — the firstborn tribe first; אֱלִיצוּר, Elizur — ‘my God is a rock’; בֵּן, son; שְׁדֵיאוּר, Shedeur — perhaps ‘Shaddai is light’. Many of these names confess God.",
+      "words": [
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "stand"
+        },
+        {
+          "strongs": "H7205",
+          "hebrew": "רְאוּבֵן",
+          "translit": "Rᵉʼûwbên",
+          "english": "Reuben"
+        },
+        {
+          "strongs": "H468",
+          "hebrew": "אֱלִיצוּר",
+          "translit": "ʼĔlîytsûwr",
+          "english": "Elizur"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H7707",
+          "hebrew": "שְׁדֵיאוּר",
+          "translit": "Shᵉdêyʼûwr",
+          "english": "Shedeur"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Of Simeon: Shelumiel the son of Zurishaddai.",
+      "understanding": "שְׁלֻמִיאֵל בֶּן־צוּרִישַׁדָּי, “Of Simeon: Shelumiel the son of Zurishaddai.” — שִׁמְעוֹן, Simeon; שְׁלֻמִיאֵל, Shelumiel — ‘God is peace’; בֵּן, son; צוּרִישַׁדַּי, Zurishaddai — ‘my rock is Shaddai’.",
+      "words": [
+        {
+          "strongs": "H8095",
+          "hebrew": "שִׁמְעוֹן",
+          "translit": "Shimʻôwn",
+          "english": "Simeon"
+        },
+        {
+          "strongs": "H8017",
+          "hebrew": "שְׁלֻמִיאֵל",
+          "translit": "Shᵉlumîyʼêl",
+          "english": "Shelumiel"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H6701",
+          "hebrew": "צוּרִישַׁדַּי",
+          "translit": "Tsûwrîyshadday",
+          "english": "Zurishaddai"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Of Judah: Nahshon the son of Amminadab.",
+      "understanding": "נַחְשׁוֹן בֶּן־עַמִּינָדָב, “Of Judah: Nahshon the son of Amminadab.” — יְהוּדָה, Judah; נַחְשׁוֹן, Nahshon — the brother-in-law of Aaron (Exodus 6:23) and an ancestor of David and Jesus (Matthew 1:4); בֵּן, son; עַמִּינָדָב, Amminadab — ‘my kinsman is noble’.",
+      "words": [
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H5177",
+          "hebrew": "נַחְשׁוֹן",
+          "translit": "Nachshôwn",
+          "english": "Nahshon"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H5992",
+          "hebrew": "עַמִּינָדָב",
+          "translit": "ʻAmmîynâdâb",
+          "english": "Amminadab"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Of Issachar: Nethanel the son of Zuar.",
+      "understanding": "נְתַנְאֵל בֶּן־צוּעָר, “Of Issachar: Nethanel the son of Zuar.” — יִשָּׂשכָר, Issachar; נְתַנְאֵל, Nethanel — ‘God has given’, the Hebrew of ‘Nathanael’ (John 1:45); בֵּן, son; צוּעָר, Zuar — ‘small’.",
+      "words": [
+        {
+          "strongs": "H3485",
+          "hebrew": "יִשָּׂשכָר",
+          "translit": "Yissâˢkâr",
+          "english": "Issachar"
+        },
+        {
+          "strongs": "H5417",
+          "hebrew": "נְתַנְאֵל",
+          "translit": "Nᵉthanʼêl",
+          "english": "Nethanel"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H6686",
+          "hebrew": "צוּעָר",
+          "translit": "Tsûwʻâr",
+          "english": "Zuar"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Of Zebulun: Eliab the son of Helon.",
+      "understanding": "אֱלִיאָב בֶּן־חֵלֹן, “Of Zebulun: Eliab the son of Helon.” — זְבוּלֻן, Zebulun; אֱלִיאָב, Eliab — ‘my God is father’; בֵּן, son; חֵלֹן, Helon.",
+      "words": [
+        {
+          "strongs": "H2074",
+          "hebrew": "זְבוּלוּן",
+          "translit": "Zᵉbûwlûwn",
+          "english": "Zebulun"
+        },
+        {
+          "strongs": "H446",
+          "hebrew": "אֱלִיאָב",
+          "translit": "ʼĔlîyʼâb",
+          "english": "Eliab"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H2497",
+          "hebrew": "חֵלֹן",
+          "translit": "Chêlôn",
+          "english": "Helon"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Of the children of Joseph: Of Ephraim: Elishama the son of Ammihud. Of Manasseh: Gamaliel the son of Pedahzur.",
+      "understanding": "לִבְנֵי יוֹסֵף, “Of the children of Joseph:\nOf Ephraim: Elishama the son of Ammihud.\nOf Manasseh: Gamaliel the son of Pedahzur.” — בֵּן, children, son — twice; יוֹסֵף, Joseph — his two sons count as two tribes (Genesis 48:5); אֶפְרַיִם, Ephraim; אֱלִישָׁמָע, Elishama — ‘God has heard’, grandfather of Joshua (1 Chronicles 7:26–27); עַמִּיהוּד, Ammihud; מְנַשֶּׁה, Manasseh; גַּמְלִיאֵל, Gamaliel — ‘God is my reward’, the name of Paul's teacher (Acts 22:3); פְּדָהצוּר, Pedahzur — ‘the Rock has ransomed’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3130",
+          "hebrew": "יוֹסֵף",
+          "translit": "Yôwçêph",
+          "english": "Joseph"
+        },
+        {
+          "strongs": "H669",
+          "hebrew": "אֶפְרַיִם",
+          "translit": "ʼEphrayim",
+          "english": "Ephraim"
+        },
+        {
+          "strongs": "H476",
+          "hebrew": "אֱלִישָׁמָע",
+          "translit": "ʼĔlîyshâmâʻ",
+          "english": "Elishama"
+        },
+        {
+          "strongs": "H5989",
+          "hebrew": "עַמִּיהוּד",
+          "translit": "ʻAmmîyhûwd",
+          "english": "Ammihud"
+        },
+        {
+          "strongs": "H4519",
+          "hebrew": "מְנַשֶּׁה",
+          "translit": "Mᵉnashsheh",
+          "english": "Manasseh"
+        },
+        {
+          "strongs": "H1583",
+          "hebrew": "גַּמְלִיאֵל",
+          "translit": "Gamlîyʼêl",
+          "english": "Gamaliel"
+        },
+        {
+          "strongs": "H6301",
+          "hebrew": "פְּדָהצוּר",
+          "translit": "Pᵉdâhtsûwr",
+          "english": "Pedahzur"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "Of Benjamin: Abidan the son of Gideoni.",
+      "understanding": "אֲבִידָן בֶּן־גִּדְעֹנִי, “Of Benjamin: Abidan the son of Gideoni.” — בִּנְיָמִן, Benjamin; אֲבִידָן, Abidan — ‘my father is judge’; בֵּן, son; גִּדְעֹנִי, Gideoni.",
+      "words": [
+        {
+          "strongs": "H1144",
+          "hebrew": "בִּנְיָמִין",
+          "translit": "Binyâmîyn",
+          "english": "Benjamin"
+        },
+        {
+          "strongs": "H27",
+          "hebrew": "אֲבִידָן",
+          "translit": "ʼĂbîydân",
+          "english": "Abidan"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H1441",
+          "hebrew": "גִּדְעֹנִי",
+          "translit": "Gidʻônîy",
+          "english": "Gideoni"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Of Dan: Ahiezer the son of Ammishaddai.",
+      "understanding": "אֲחִיעֶזֶר בֶּן־עַמִּישַׁדָּי, “Of Dan: Ahiezer the son of Ammishaddai.” — דָּן, Dan; אֲחִיעֶזֶר, Ahiezer — ‘my brother is help’; בֵּן, son; עַמִּישַׁדַּי, Ammishaddai — ‘my kinsman is Shaddai’.",
+      "words": [
+        {
+          "strongs": "H1835",
+          "hebrew": "דָּן",
+          "translit": "Dân",
+          "english": "Dan"
+        },
+        {
+          "strongs": "H295",
+          "hebrew": "אֲחִיעֶזֶר",
+          "translit": "ʼĂchîyʻezer",
+          "english": "Ahiezer"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H5996",
+          "hebrew": "עַמִּישַׁדַּי",
+          "translit": "ʻAmmîyshadday",
+          "english": "Ammishaddai"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "Of Asher: Pagiel the son of Ochran.",
+      "understanding": "פַּגְעִיאֵל בֶּן־עׇכְרָן, “Of Asher: Pagiel the son of Ochran.” — אָשֵׁר, Asher — ‘happy’; פַּגְעִיאֵל, Pagiel — ‘met by God’; בֵּן, son; עׇכְרָן, Ochran.",
+      "words": [
+        {
+          "strongs": "H836",
+          "hebrew": "אָשֵׁר",
+          "translit": "ʼÂshêr",
+          "english": "Asher"
+        },
+        {
+          "strongs": "H6295",
+          "hebrew": "פַּגְעִיאֵל",
+          "translit": "Pagʻîyʼêl",
+          "english": "Pagiel"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H5918",
+          "hebrew": "עׇכְרָן",
+          "translit": "ʻOkrân",
+          "english": "Ochran"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "Of Gad: Eliasaph the son of Deuel.",
+      "understanding": "אֶלְיָסָף בֶּן־דְּעוּאֵל, “Of Gad: Eliasaph the son of Deuel.” — גָּד, Gad; אֶלְיָסָף, Eliasaph — ‘God has added’; בֵּן, son; דְּעוּאֵל, Deuel — ‘know God’.",
+      "words": [
+        {
+          "strongs": "H1410",
+          "hebrew": "גָּד",
+          "translit": "Gâd",
+          "english": "Gad"
+        },
+        {
+          "strongs": "H460",
+          "hebrew": "אֶלְיָסָף",
+          "translit": "ʼElyâçâph",
+          "english": "Eliasaph"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H1845",
+          "hebrew": "דְּעוּאֵל",
+          "translit": "Dᵉʻûwʼêl",
+          "english": "Deuel"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "Of Naphtali: Ahira the son of Enan.”",
+      "understanding": "אֲחִירַע בֶּן־עֵינָן, “Of Naphtali: Ahira the son of Enan.”” — נַפְתָּלִי, Naphtali; אֲחִירַע, Ahira; בֵּן, son; עֵינָן, Enan. Twelve leaders for twelve tribes; the same men lead the offerings of chapter 7.",
+      "words": [
+        {
+          "strongs": "H5321",
+          "hebrew": "נַפְתָּלִי",
+          "translit": "Naphtâlîy",
+          "english": "Naphtali"
+        },
+        {
+          "strongs": "H299",
+          "hebrew": "אֲחִירַע",
+          "translit": "ʼĂchîyraʻ",
+          "english": "Ahira"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H5881",
+          "hebrew": "עֵינָן",
+          "translit": "ʻÊynân",
+          "english": "Enan"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "These are those who were called of the congregation, the princes of the tribes of their fathers; they were the heads of the thousands of Israel.",
+      "understanding": "רָאשֵׁי אַלְפֵי יִשְׂרָאֵל, “These are those who were called of the congregation, the princes of the tribes of their fathers; they were the heads of the thousands of Israel.” — קָרִיא, called — chosen; עֵדָה (edah), from the Hebrew assembly family: congregation; נָשִׂיא (nasi), from the Hebrew rule family: princes — ‘lifted-up ones’, tribal chiefs, as distinct from מֶלֶךְ (melekh), king; מַטֶּה (matteh), from the Hebrew tribe family: tribes; אָב, fathers; רֹאשׁ, heads; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); יִשְׂרָאֵל, Israel.",
+      "words": [
+        {
+          "strongs": "H7148",
+          "hebrew": "קָרִיא",
+          "translit": "qârîyʼ",
+          "english": "called"
+        },
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H5387",
+          "hebrew": "נָשִׂיא",
+          "translit": "nâsîyʼ",
+          "english": "princes"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribes"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "heads"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousands"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "Moses and Aaron took these men who are mentioned by name.",
+      "understanding": "אֲשֶׁר נִקְּבוּ בְּשֵׁמוֹת, “Moses and Aaron took these men who are mentioned by name.” — מֹשֶׁה, Moses; אַהֲרֹן, Aaron; לָקַח, took; אֱנוֹשׁ (enosh), from the Hebrew man family: men; נָקַב, mentioned — ‘designated’, the verb used of the blasphemer in Leviticus 24:11; שֵׁם, name.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H5344",
+          "hebrew": "נָקַב",
+          "translit": "nâqab",
+          "english": "mentioned"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "They assembled all the congregation together on the first day of the second month; and they declared their ancestry by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, one by one.",
+      "understanding": "וַיִּתְיַלְדוּ עַל־מִשְׁפְּחֹתָם, “They assembled all the congregation together on the first day of the second month; and they declared their ancestry by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, one by one.” — עֵדָה (edah), from the Hebrew assembly family: congregation; קָהַל (qahal), from the Hebrew assembly family: assembled — called together, as distinct from עֵדָה, the community; אֶחָד, first; חֹדֶשׁ (chodesh), from the Hebrew time family: month — twice; שֵׁנִי, second; יָלַד, declared their ancestry — ‘registered their births’; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; גֻּלְגֹּלֶת (gulgolet), from the Hebrew count family: one by one — ‘by their skulls’, head by head.",
+      "words": [
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H6950",
+          "hebrew": "קָהַל",
+          "translit": "qâhal",
+          "english": "assembled"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "first"
+        },
+        {
+          "strongs": "H2320",
+          "hebrew": "חֹדֶשׁ",
+          "translit": "chôdesh",
+          "english": "month"
+        },
+        {
+          "strongs": "H8145",
+          "hebrew": "שֵׁנִי",
+          "translit": "shênîy",
+          "english": "second"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "declared their ancestry"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H1538",
+          "hebrew": "גֻּלְגֹּלֶת",
+          "translit": "gulgôleth",
+          "english": "one by one"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "As Yahweh commanded Moses, so he counted them in the wilderness of Sinai.",
+      "understanding": "כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה, “As Yahweh commanded Moses, so he counted them in the wilderness of Sinai.” — יְהֹוָה, from the god-names family: Yahweh; צָוָה, commanded; מֹשֶׁה, Moses; פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מִדְבָּר, wilderness; סִינַי, Sinai.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H5514",
+          "hebrew": "סִינַי",
+          "translit": "Çîynay",
+          "english": "Sinai"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "The children of Reuben, Israel’s firstborn, their generations, by their families, by their fathers’ houses, according to the number of the names, one by one, every male from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "בְּנֵי־רְאוּבֵן בְּכֹר יִשְׂרָאֵל, “The children of Reuben, Israel’s firstborn, their generations, by their families, by their fathers’ houses, according to the number of the names, one by one, every male from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; רְאוּבֵן, Reuben — the firstborn of Jacob, listed first though he lost the birthright (Genesis 49:4); יִשְׂרָאֵל, Israel’s; בְּכוֹר (bekhor), from the Hebrew firstborn family: firstborn; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; גֻּלְגֹּלֶת (gulgolet), from the Hebrew count family: one by one — ‘by their skulls’, head by head; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H7205",
+          "hebrew": "רְאוּבֵן",
+          "translit": "Rᵉʼûwbên",
+          "english": "Reuben"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel’s"
+        },
+        {
+          "strongs": "H1060",
+          "hebrew": "בְּכוֹר",
+          "translit": "bᵉkôwr",
+          "english": "firstborn"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        },
+        {
+          "strongs": "H1538",
+          "hebrew": "גֻּלְגֹּלֶת",
+          "translit": "gulgôleth",
+          "english": "one by one"
+        },
+        {
+          "strongs": "H2145",
+          "hebrew": "זָכָר",
+          "translit": "zâkâr",
+          "english": "male"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "those who were counted of them, of the tribe of Reuben, were forty-six thousand five hundred.",
+      "understanding": "שִׁשָּׁה וְאַרְבָּעִים אֶלֶף, “those who were counted of them, of the tribe of Reuben, were forty-six thousand five hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; רְאוּבֵן, Reuben; אַרְבָּעִים, forty; שֵׁשׁ, six; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); חָמֵשׁ, five; מֵאָה, hundred. 46,500.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H7205",
+          "hebrew": "רְאוּבֵן",
+          "translit": "Rᵉʼûwbên",
+          "english": "Reuben"
+        },
+        {
+          "strongs": "H705",
+          "hebrew": "אַרְבָּעִים",
+          "translit": "ʼarbâʻîym",
+          "english": "forty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Of the children of Simeon, their generations, by their families, by their fathers’ houses, those who were counted of it, according to the number of the names, one by one, every male from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "לִבְנֵי שִׁמְעוֹן, “Of the children of Simeon, their generations, by their families, by their fathers’ houses, those who were counted of it, according to the number of the names, one by one, every male from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; שִׁמְעוֹן, Simeon; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; גֻּלְגֹּלֶת (gulgolet), from the Hebrew count family: one by one — ‘by their skulls’, head by head; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H8095",
+          "hebrew": "שִׁמְעוֹן",
+          "translit": "Shimʻôwn",
+          "english": "Simeon"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        },
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H1538",
+          "hebrew": "גֻּלְגֹּלֶת",
+          "translit": "gulgôleth",
+          "english": "one by one"
+        },
+        {
+          "strongs": "H2145",
+          "hebrew": "זָכָר",
+          "translit": "zâkâr",
+          "english": "male"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "those who were counted of them, of the tribe of Simeon, were fifty-nine thousand three hundred.",
+      "understanding": "תִּשְׁעָה וַחֲמִשִּׁים אֶלֶף, “those who were counted of them, of the tribe of Simeon, were fifty-nine thousand three hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; שִׁמְעוֹן, Simeon; חֲמִשִּׁים, fifty; תֵּשַׁע, nine; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); שָׁלוֹשׁ, three; מֵאָה, hundred. 59,300 — by the second census it falls to 22,200 (26:14), after Baal Peor.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H8095",
+          "hebrew": "שִׁמְעוֹן",
+          "translit": "Shimʻôwn",
+          "english": "Simeon"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "three"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "Of the children of Gad, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "לִבְנֵי גָד, “Of the children of Gad, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; גָּד, Gad; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H1410",
+          "hebrew": "גָּד",
+          "translit": "Gâd",
+          "english": "Gad"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "those who were counted of them, of the tribe of Gad, were forty-five thousand six hundred fifty.",
+      "understanding": "חֲמִשָּׁה וְאַרְבָּעִים אֶלֶף, “those who were counted of them, of the tribe of Gad, were forty-five thousand six hundred fifty.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; גָּד, Gad; אַרְבָּעִים, forty; חָמֵשׁ, five; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); שֵׁשׁ, six; מֵאָה, hundred; חֲמִשִּׁים, fifty. 45,650.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H1410",
+          "hebrew": "גָּד",
+          "translit": "Gâd",
+          "english": "Gad"
+        },
+        {
+          "strongs": "H705",
+          "hebrew": "אַרְבָּעִים",
+          "translit": "ʼarbâʻîym",
+          "english": "forty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "six"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "Of the children of Judah, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "לִבְנֵי יְהוּדָה, “Of the children of Judah, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; יְהוּדָה, Judah — the royal tribe (Genesis 49:10), the largest; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "those who were counted of them, of the tribe of Judah, were seventy-four thousand six hundred.",
+      "understanding": "אַרְבָּעָה וְשִׁבְעִים אֶלֶף, “those who were counted of them, of the tribe of Judah, were seventy-four thousand six hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; יְהוּדָה, Judah; שִׁבְעִים, seventy; אַרְבַּע, four; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); שֵׁשׁ, six; מֵאָה, hundred. 74,600.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H7657",
+          "hebrew": "שִׁבְעִים",
+          "translit": "shibʻîym",
+          "english": "seventy"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "six"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "Of the children of Issachar, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "לִבְנֵי יִשָּׂשכָר, “Of the children of Issachar, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; יִשָּׂשכָר, Issachar; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3485",
+          "hebrew": "יִשָּׂשכָר",
+          "translit": "Yissâˢkâr",
+          "english": "Issachar"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "those who were counted of them, of the tribe of Issachar, were fifty-four thousand four hundred.",
+      "understanding": "אַרְבָּעָה וַחֲמִשִּׁים אֶלֶף, “those who were counted of them, of the tribe of Issachar, were fifty-four thousand four hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; יִשָּׂשכָר, Issachar; חֲמִשִּׁים, fifty; אַרְבַּע, four — twice; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); מֵאָה, hundred. 54,400.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H3485",
+          "hebrew": "יִשָּׂשכָר",
+          "translit": "Yissâˢkâr",
+          "english": "Issachar"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "four"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "Of the children of Zebulun, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "לִבְנֵי זְבוּלֻן, “Of the children of Zebulun, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; זְבוּלֻן, Zebulun; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H2074",
+          "hebrew": "זְבוּלוּן",
+          "translit": "Zᵉbûwlûwn",
+          "english": "Zebulun"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "those who were counted of them, of the tribe of Zebulun, were fifty-seven thousand four hundred.",
+      "understanding": "שִׁבְעָה וַחֲמִשִּׁים אֶלֶף, “those who were counted of them, of the tribe of Zebulun, were fifty-seven thousand four hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; זְבוּלֻן, Zebulun; חֲמִשִּׁים, fifty; שֶׁבַע, seven; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); אַרְבַּע, four; מֵאָה, hundred. 57,400.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H2074",
+          "hebrew": "זְבוּלוּן",
+          "translit": "Zᵉbûwlûwn",
+          "english": "Zebulun"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "four"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "Of the children of Joseph, of the children of Ephraim, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "לִבְנֵי יוֹסֵף לִבְנֵי אֶפְרַיִם, “Of the children of Joseph, of the children of Ephraim, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; אֶפְרַיִם, Ephraim — and יוֹסֵף, Joseph; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H669",
+          "hebrew": "אֶפְרַיִם",
+          "translit": "ʼEphrayim",
+          "english": "Ephraim"
+        },
+        {
+          "strongs": "H3130",
+          "hebrew": "יוֹסֵף",
+          "translit": "Yôwçêph",
+          "english": "Joseph"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "those who were counted of them, of the tribe of Ephraim, were forty thousand five hundred.",
+      "understanding": "אַרְבָּעִים אֶלֶף וַחֲמֵשׁ מֵאוֹת, “those who were counted of them, of the tribe of Ephraim, were forty thousand five hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; אֶפְרַיִם, Ephraim; אַרְבָּעִים, forty; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); חָמֵשׁ, five; מֵאָה, hundred. 40,500 — the younger brother outnumbers the elder, as Jacob foretold (Genesis 48:19).",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H669",
+          "hebrew": "אֶפְרַיִם",
+          "translit": "ʼEphrayim",
+          "english": "Ephraim"
+        },
+        {
+          "strongs": "H705",
+          "hebrew": "אַרְבָּעִים",
+          "translit": "ʼarbâʻîym",
+          "english": "forty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 34,
+      "text": "Of the children of Manasseh, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "לִבְנֵי מְנַשֶּׁה, “Of the children of Manasseh, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; מְנַשֶּׁה, Manasseh; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H4519",
+          "hebrew": "מְנַשֶּׁה",
+          "translit": "Mᵉnashsheh",
+          "english": "Manasseh"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 35,
+      "text": "those who were counted of them, of the tribe of Manasseh, were thirty-two thousand two hundred.",
+      "understanding": "שְׁנַיִם וּשְׁלֹשִׁים אֶלֶף, “those who were counted of them, of the tribe of Manasseh, were thirty-two thousand two hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; מְנַשֶּׁה, Manasseh; שְׁלֹשִׁים, thirty; שְׁנַיִם, two — twice; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); מֵאָה, hundred. 32,200 — the smallest tribe now; 52,700 in chapter 26.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H4519",
+          "hebrew": "מְנַשֶּׁה",
+          "translit": "Mᵉnashsheh",
+          "english": "Manasseh"
+        },
+        {
+          "strongs": "H7970",
+          "hebrew": "שְׁלוֹשִׁים",
+          "translit": "shᵉlôwshîym",
+          "english": "thirty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 36,
+      "text": "Of the children of Benjamin, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "לִבְנֵי בִנְיָמִן, “Of the children of Benjamin, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; בִּנְיָמִן, Benjamin; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H1144",
+          "hebrew": "בִּנְיָמִין",
+          "translit": "Binyâmîyn",
+          "english": "Benjamin"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 37,
+      "text": "those who were counted of them, of the tribe of Benjamin, were thirty-five thousand four hundred.",
+      "understanding": "חֲמִשָּׁה וּשְׁלֹשִׁים אֶלֶף, “those who were counted of them, of the tribe of Benjamin, were thirty-five thousand four hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; בִּנְיָמִן, Benjamin; שְׁלֹשִׁים, thirty; חָמֵשׁ, five; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); אַרְבַּע, four; מֵאָה, hundred. 35,400.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H1144",
+          "hebrew": "בִּנְיָמִין",
+          "translit": "Binyâmîyn",
+          "english": "Benjamin"
+        },
+        {
+          "strongs": "H7970",
+          "hebrew": "שְׁלוֹשִׁים",
+          "translit": "shᵉlôwshîym",
+          "english": "thirty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "four"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 38,
+      "text": "Of the children of Dan, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "לִבְנֵי דָן, “Of the children of Dan, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; דָּן, Dan; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H1835",
+          "hebrew": "דָּן",
+          "translit": "Dân",
+          "english": "Dan"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 39,
+      "text": "those who were counted of them, of the tribe of Dan, were sixty-two thousand seven hundred.",
+      "understanding": "שְׁנַיִם וְשִׁשִּׁים אֶלֶף, “those who were counted of them, of the tribe of Dan, were sixty-two thousand seven hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; דָּן, Dan; שִׁשִּׁים, sixty; שְׁנַיִם, two; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); שֶׁבַע, seven; מֵאָה, hundred. 62,700 — Dan had only one son (Genesis 46:23), yet becomes the second-largest tribe.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H1835",
+          "hebrew": "דָּן",
+          "translit": "Dân",
+          "english": "Dan"
+        },
+        {
+          "strongs": "H8346",
+          "hebrew": "שִׁשִּׁים",
+          "translit": "shishshîym",
+          "english": "sixty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 40,
+      "text": "Of the children of Asher, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "לִבְנֵי אָשֵׁר, “Of the children of Asher, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; אָשֵׁר, Asher; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H836",
+          "hebrew": "אָשֵׁר",
+          "translit": "ʼÂshêr",
+          "english": "Asher"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 41,
+      "text": "those who were counted of them, of the tribe of Asher, were forty-one thousand five hundred.",
+      "understanding": "אֶחָד וְאַרְבָּעִים אֶלֶף, “those who were counted of them, of the tribe of Asher, were forty-one thousand five hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; אָשֵׁר, Asher; אַרְבָּעִים, forty; אֶחָד, one; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); חָמֵשׁ, five; מֵאָה, hundred. 41,500.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H836",
+          "hebrew": "אָשֵׁר",
+          "translit": "ʼÂshêr",
+          "english": "Asher"
+        },
+        {
+          "strongs": "H705",
+          "hebrew": "אַרְבָּעִים",
+          "translit": "ʼarbâʻîym",
+          "english": "forty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 42,
+      "text": "Of the children of Naphtali, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;",
+      "understanding": "בְּנֵי נַפְתָּלִי, “Of the children of Naphtali, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;” — בֵּן, children; נַפְתָּלִי, Naphtali; תּוֹלְדָה (toledah), from the Hebrew time family: generations — family lines, the toledot of Genesis; מִשְׁפָּחָה (mishpachah), from the Hebrew nation family: families — clans, as distinct from בַּיִת (bayit), a household; בַּיִת, houses — and אָב, fathers’; מִסְפָּר (mispar), from the Hebrew count family: number; שֵׁם, names; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H5321",
+          "hebrew": "נַפְתָּלִי",
+          "translit": "Naphtâlîy",
+          "english": "Naphtali"
+        },
+        {
+          "strongs": "H8435",
+          "hebrew": "תּוֹלְדָה",
+          "translit": "tôwlᵉdâh",
+          "english": "generations"
+        },
+        {
+          "strongs": "H4940",
+          "hebrew": "מִשְׁפָּחָה",
+          "translit": "mishpâchâh",
+          "english": "families"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "names"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 43,
+      "text": "those who were counted of them, of the tribe of Naphtali, were fifty-three thousand four hundred.",
+      "understanding": "שְׁלֹשָׁה וַחֲמִשִּׁים אֶלֶף, “those who were counted of them, of the tribe of Naphtali, were fifty-three thousand four hundred.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; נַפְתָּלִי, Naphtali; חֲמִשִּׁים, fifty; שָׁלוֹשׁ, three; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary); אַרְבַּע, four; מֵאָה, hundred. 53,400.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H5321",
+          "hebrew": "נַפְתָּלִי",
+          "translit": "Naphtâlîy",
+          "english": "Naphtali"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "four"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        }
+      ]
+    },
+    {
+      "v": 44,
+      "text": "These are those who were counted, whom Moses and Aaron counted, and the princes of Israel, being twelve men: they were each one for his fathers’ house.",
+      "understanding": "שְׁנֵים עָשָׂר אִישׁ, “These are those who were counted, whom Moses and Aaron counted, and the princes of Israel, being twelve men: they were each one for his fathers’ house.” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name — twice; מֹשֶׁה, Moses; אַהֲרֹן, Aaron; נָשִׂיא (nasi), from the Hebrew rule family: princes; יִשְׂרָאֵל, Israel; שְׁנַיִם, twelve — with עָשָׂר; אִישׁ (ish), from the Hebrew man family: men; אֶחָד, one; בַּיִת, house; אָב, fathers’.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H5387",
+          "hebrew": "נָשִׂיא",
+          "translit": "nâsîyʼ",
+          "english": "princes"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "twelve"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        }
+      ]
+    },
+    {
+      "v": 45,
+      "text": "So all those who were counted of the children of Israel by their fathers’ houses, from twenty years old and upward, all who were able to go out to war in Israel;",
+      "understanding": "כׇּל־פְּקוּדֵי בְנֵי־יִשְׂרָאֵל, “So all those who were counted of the children of Israel by their fathers’ houses, from twenty years old and upward, all who were able to go out to war in Israel;” — פָּקַד (paqad), from the Hebrew count family: counted — mustered, attended to by name; בֵּן, children; יִשְׂרָאֵל, Israel; בַּיִת, houses; אָב, fathers’; עֶשְׂרִים, twenty; שָׁנֶה (shanah), from the Hebrew time family: years; יָצָא, go out; צָבָא (tsava), from the god-names family: war — ‘host, army’, the word in ‘Yahweh of Armies’; יִשְׂרָאֵל, Israel.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers’"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "war"
+        }
+      ]
+    },
+    {
+      "v": 46,
+      "text": "even all those who were counted were six hundred three thousand five hundred fifty.",
+      "understanding": "שֵׁשׁ־מֵאוֹת אֶלֶף וּשְׁלֹשֶׁת אֲלָפִים, “even all those who were counted were six hundred three thousand five hundred fifty.” — פָּקַד (paqad), from the Hebrew count family: counted; שֵׁשׁ, six; מֵאָה, hundred — twice; אֶלֶף, thousand — or perhaps ‘unit, clan’ (see commentary) — twice; שָׁלוֹשׁ, three; חָמֵשׁ, five; חֲמִשִּׁים, fifty. 603,550 men of fighting age — the same total as the tabernacle tax (Exodus 38:26). Honest note: such numbers imply two million people; some read אֶלֶף here as ‘clan’ or ‘unit’, giving a much smaller army.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "six"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "three"
+        },
+        {
+          "strongs": "H2568",
+          "hebrew": "חָמֵשׁ",
+          "translit": "châmêsh",
+          "english": "five"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        }
+      ]
+    },
+    {
+      "v": 47,
+      "text": "But the Levites after the tribe of their fathers were not counted among them.",
+      "understanding": "וְהַלְוִיִּם לְמַטֵּה אֲבֹתָם, “But the Levites after the tribe of their fathers were not counted among them.” — לֵוִי, Levites; מַטֶּה (matteh), from the Hebrew tribe family: tribe — ‘staff’, a tribe as a branch, as distinct from שֵׁבֶט (shevet), the tribe as a rod; אָב, fathers; פָּקַד (paqad), from the Hebrew count family: counted — not with the soldiers; תָּוֶךְ, among.",
+      "words": [
+        {
+          "strongs": "H3881",
+          "hebrew": "לֵוִיִּי",
+          "translit": "Lêvîyîy",
+          "english": "Levites"
+        },
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "counted"
+        },
+        {
+          "strongs": "H8432",
+          "hebrew": "תָּוֶךְ",
+          "translit": "tâvek",
+          "english": "among"
+        }
+      ]
+    },
+    {
+      "v": 48,
+      "text": "For Yahweh spoke to Moses, saying,",
+      "understanding": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה, “For Yahweh spoke to Moses, saying,” — יְהֹוָה, from the god-names family: Yahweh; דָבַר, spoke; מֹשֶׁה, Moses; אָמַר, saying.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        }
+      ]
+    },
+    {
+      "v": 49,
+      "text": "“Only the tribe of Levi you shall not count, neither shall you take a census of them among the children of Israel;",
+      "understanding": "אַךְ אֶת־מַטֵּה לֵוִי לֹא תִפְקֹד, ““Only the tribe of Levi you shall not count, neither shall you take a census of them among the children of Israel;” — מַטֶּה (matteh), from the Hebrew tribe family: tribe; לֵוִי, Levi; פָּקַד (paqad), from the Hebrew count family: count — not in the army; נָשָׂא, take — and רֹאשׁ, census; תָּוֶךְ, among; בֵּן, children; יִשְׂרָאֵל, Israel. Levi belongs to God's service, not to war.",
+      "words": [
+        {
+          "strongs": "H4294",
+          "hebrew": "מַטֶּה",
+          "translit": "maṭṭeh",
+          "english": "tribe"
+        },
+        {
+          "strongs": "H3878",
+          "hebrew": "לֵוִי",
+          "translit": "Lêvîy",
+          "english": "Levi"
+        },
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "count"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "take"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "census"
+        },
+        {
+          "strongs": "H8432",
+          "hebrew": "תָּוֶךְ",
+          "translit": "tâvek",
+          "english": "among"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 50,
+      "text": "but appoint the Levites over the Tabernacle of the Testimony, and over all its furnishings, and over all that belongs to it. They shall carry the tabernacle, and all its furnishings; and they shall take care of it, and shall encamp around it.",
+      "understanding": "וְסָבִיב לַמִּשְׁכָּן יַחֲנוּ, “but appoint the Levites over the Tabernacle of the Testimony, and over all its furnishings, and over all that belongs to it. They shall carry the tabernacle, and all its furnishings; and they shall take care of it, and shall encamp around it.” — פָּקַד (paqad), from the Hebrew count family: appoint — the same verb as ‘count’: to put in charge; לֵוִי, Levites — three times; מִשְׁכָּן (mishkan), from the Hebrew dwell family: Tabernacle, tabernacle — twice; עֵדוּת (edut), from the Hebrew witness family: Testimony — the tablets within; כְּלִי, furnishings — twice; נָשָׂא, carry; שָׁרַת (sharat), from the Hebrew servant family: take care — ‘minister to’, honoured service, as distinct from עָבַד (avad), labour; סָבִיב, around; חָנָה, encamp.",
+      "words": [
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "appoint"
+        },
+        {
+          "strongs": "H3881",
+          "hebrew": "לֵוִיִּי",
+          "translit": "Lêvîyîy",
+          "english": "Levites"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "Tabernacle"
+        },
+        {
+          "strongs": "H5715",
+          "hebrew": "עֵדוּת",
+          "translit": "ʻêdûwth",
+          "english": "Testimony"
+        },
+        {
+          "strongs": "H3627",
+          "hebrew": "כְּלִי",
+          "translit": "kᵉlîy",
+          "english": "furnishings"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "carry"
+        },
+        {
+          "strongs": "H8334",
+          "hebrew": "שָׁרַת",
+          "translit": "shârath",
+          "english": "take care"
+        },
+        {
+          "strongs": "H5439",
+          "hebrew": "סָבִיב",
+          "translit": "çâbîyb",
+          "english": "around"
+        },
+        {
+          "strongs": "H2583",
+          "hebrew": "חָנָה",
+          "translit": "chânâh",
+          "english": "encamp"
+        }
+      ]
+    },
+    {
+      "v": 51,
+      "text": "When the tabernacle is to move, the Levites shall take it down; and when the tabernacle is to be set up, the Levites shall set it up. The stranger who comes near shall be put to death.",
+      "understanding": "וְהַזָּר הַקָּרֵב יוּמָת, “When the tabernacle is to move, the Levites shall take it down; and when the tabernacle is to be set up, the Levites shall set it up. The stranger who comes near shall be put to death.” — נָסַע, move — ‘pull up stakes’; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle — twice; לֵוִי, Levites — twice; יָרַד, take … down; חָנָה, set up — ‘encamp’; קוּם, set it up; זוּר (zur), from the Hebrew sojourn family: stranger — anyone not a Levite, an outsider, as distinct from גֵּר (ger), a resident foreigner; קָרֵב (qarev), from the Hebrew near family: comes near; מוּת, put to death. Holiness still guards the presence.",
+      "words": [
+        {
+          "strongs": "H5265",
+          "hebrew": "נָסַע",
+          "translit": "nâçaʻ",
+          "english": "move"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        },
+        {
+          "strongs": "H3881",
+          "hebrew": "לֵוִיִּי",
+          "translit": "Lêvîyîy",
+          "english": "Levites"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "take it down"
+        },
+        {
+          "strongs": "H2583",
+          "hebrew": "חָנָה",
+          "translit": "chânâh",
+          "english": "set up"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "set it up"
+        },
+        {
+          "strongs": "H2114",
+          "hebrew": "זוּר",
+          "translit": "zûwr",
+          "english": "stranger"
+        },
+        {
+          "strongs": "H7131",
+          "hebrew": "קָרֵב",
+          "translit": "qârêb",
+          "english": "comes near"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "put to death"
+        }
+      ]
+    },
+    {
+      "v": 52,
+      "text": "The children of Israel shall pitch their tents, every man by his own camp, and every man by his own standard, according to their divisions.",
+      "understanding": "אִישׁ עַל־מַחֲנֵהוּ וְאִישׁ עַל־דִּגְלוֹ, “The children of Israel shall pitch their tents, every man by his own camp, and every man by his own standard, according to their divisions.” — חָנָה, pitch — encamp; בֵּן, children; יִשְׂרָאֵל, Israel; אִישׁ (ish), from the Hebrew man family: man — twice; מַחֲנֶה, camp; דֶּגֶל, standard — a tribal banner; צָבָא (tsava), from the god-names family: divisions — ‘armies’. Order, not chaos, around God's dwelling.",
+      "words": [
+        {
+          "strongs": "H2583",
+          "hebrew": "חָנָה",
+          "translit": "chânâh",
+          "english": "pitch"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H4264",
+          "hebrew": "מַחֲנֶה",
+          "translit": "machăneh",
+          "english": "camp"
+        },
+        {
+          "strongs": "H1714",
+          "hebrew": "דֶּגֶל",
+          "translit": "degel",
+          "english": "standard"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "divisions"
+        }
+      ]
+    },
+    {
+      "v": 53,
+      "text": "But the Levites shall encamp around the Tabernacle of the Testimony, that there may be no wrath on the congregation of the children of Israel: and the Levites shall be responsible for the Tabernacle of the Testimony.”",
+      "understanding": "וְלֹא־יִהְיֶה קֶצֶף עַל־עֲדַת, “But the Levites shall encamp around the Tabernacle of the Testimony, that there may be no wrath on the congregation of the children of Israel: and the Levites shall be responsible for the Tabernacle of the Testimony.”” — לֵוִי, Levites — twice; חָנָה, encamp; סָבִיב, around; מִשְׁכָּן (mishkan), from the Hebrew dwell family: Tabernacle — twice; עֵדוּת (edut), from the Hebrew witness family: Testimony — twice; קֶצֶף (qetseph), from the Hebrew anger family: wrath — a breaking-out of God's anger, as distinct from אַף (aph), anger as ‘nostril’; עֵדָה (edah), from the Hebrew assembly family: congregation; בֵּן, children; יִשְׂרָאֵל, Israel; שָׁמַר (shamar), from the Hebrew keep family: responsible — ‘keep’, and מִשְׁמֶרֶת (mishmeret), from the Hebrew law family: responsible — ‘the charge’. The Levites are a protective ring: they guard the people from the danger of holiness.",
+      "words": [
+        {
+          "strongs": "H3881",
+          "hebrew": "לֵוִיִּי",
+          "translit": "Lêvîyîy",
+          "english": "Levites"
+        },
+        {
+          "strongs": "H2583",
+          "hebrew": "חָנָה",
+          "translit": "chânâh",
+          "english": "encamp"
+        },
+        {
+          "strongs": "H5439",
+          "hebrew": "סָבִיב",
+          "translit": "çâbîyb",
+          "english": "around"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "Tabernacle"
+        },
+        {
+          "strongs": "H5715",
+          "hebrew": "עֵדוּת",
+          "translit": "ʻêdûwth",
+          "english": "Testimony"
+        },
+        {
+          "strongs": "H7110",
+          "hebrew": "קֶצֶף",
+          "translit": "qetseph",
+          "english": "wrath"
+        },
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "responsible"
+        },
+        {
+          "strongs": "H4931",
+          "hebrew": "מִשְׁמֶרֶת",
+          "translit": "mishmereth",
+          "english": "responsible for"
+        }
+      ]
+    },
+    {
+      "v": 54,
+      "text": "Thus the children of Israel did. According to all that Yahweh commanded Moses, so they did.",
+      "understanding": "וַיַּעֲשׂוּ בְּנֵי יִשְׂרָאֵל, “Thus the children of Israel did. According to all that Yahweh commanded Moses, so they did.” — עָשָׂה (asah), from the Hebrew create family: did — twice; בֵּן, children; יִשְׂרָאֵל, Israel; יְהֹוָה, from the god-names family: Yahweh; צָוָה, commanded; מֹשֶׁה, Moses. A good beginning: full obedience.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Name by Name",
+      "verseRef": "v. 2",
+      "image": "Picture Moses and Aaron at a long table at the foot of Sinai, with the twelve tribal leaders beside them, as man after man steps forward and gives his name, his father's house and his tribe.",
+      "meaning": "“According to the number of the names, every male, one by one” (v. 2)."
+    },
+    {
+      "title": "Twelve Banners",
+      "verseRef": "v. 52",
+      "image": "See the camp spread across the desert, each tribe under its own coloured banner, all facing the tent in the middle.",
+      "meaning": "“The children of Israel shall pitch their tents, every man by his own camp, and every man by his own standard, according to their divisions.” (v. 52)."
+    },
+    {
+      "title": "The Ring Around the Tent",
+      "verseRef": "v. 50-53",
+      "image": "Imagine the Levites camped in a close circle around the tabernacle, a living wall between the holy presence and the crowded camp.",
+      "meaning": "“The Levites shall encamp around the Tabernacle of the Testimony, that there may be no wrath on the congregation” (v. 53)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Command to Count (v. 1-4)",
+        "body": "In the second year, God orders a census of fighting men by tribe, with one leader from each tribe."
+      },
+      {
+        "label": "The Twelve Leaders (v. 5-19)",
+        "body": "The princes of the tribes are named, and the people register their family lines."
+      },
+      {
+        "label": "The Tribal Totals (v. 20-46)",
+        "body": "Each tribe is counted; the total is 603,550 men aged twenty and over."
+      },
+      {
+        "label": "The Levites Set Apart (v. 47-54)",
+        "body": "Levi is not counted for war but appointed to carry, guard and camp around the tabernacle."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why Count?",
+        "paragraphs": [
+          "Numbers begins with a census: “Take a census of all the congregation of the children of Israel, by their families, by their fathers’ houses, according to the number of the names, every male, one by one” (v. 2). The purpose is military: “all who are able to go out to war in Israel” (v. 3). The slaves of Egypt are now an army, preparing to march into the land God promised.",
+          "The key verb is פָּקַד (paqad). It means more than counting: it means to attend to closely — to muster, to appoint, to ‘visit’ in care or judgment. The same God who ‘visited’ His people in Egypt (Exodus 4:31) now ‘counts’ them by name. No one is lost in the crowd: every man is registered “according to the number of the names” (v. 2)."
+        ]
+      },
+      {
+        "heading": "The Large Numbers",
+        "paragraphs": [
+          "The total is 603,550 (v. 46), the same as the tabernacle census of Exodus 38:26. With women, children and Levites, this suggests two million people or more. The strongest reading takes the numbers as written: they show the promise to Abraham fulfilled — descendants “as the stars” (Genesis 15:5) — and the scale of God's provision in the wilderness.",
+          "Honest note: some scholars suggest that the Hebrew אֶלֶף, ‘thousand’, can also mean a clan or military unit, which would give a much smaller army; others see the numbers as symbolic. The text's main point does not depend on the solution: God knows His people, and they are many."
+        ]
+      },
+      {
+        "heading": "Levi in the Middle",
+        "paragraphs": [
+          "One tribe is left out: “Only the tribe of Levi you shall not count” (v. 49). The Levites are appointed to the tabernacle: to carry it, take it down, set it up and camp around it. “The stranger who comes near shall be put to death.” (v. 51). The Levites form a protective ring “that there may be no wrath on the congregation of the children of Israel” (v. 53). Holiness is still dangerous; but God provides a buffer of service around His presence.",
+          "The chapter ends with complete obedience: “According to all that Yahweh commanded Moses, so they did.” (v. 54). Numbers begins well — the question is whether it will continue."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Known by Name",
+      "paragraphs": [
+        "The God who counted Israel name by name still knows His own: “The Lord knows those who are his” (2 Timothy 2:19). Jesus says of His sheep, “he calls his own sheep by name, and leads them out.” (John 10:3).",
+        "And the census points to a greater one. John sees the twelve tribes sealed (Revelation 7:4–8) and then “a great multitude, which no man could count, out of every nation and of all tribes, peoples, and languages” (Revelation 7:9). Paul reminds believers that we too are enlisted: “Endure hardship as a good soldier of Christ Jesus.” (2 Timothy 2:3)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "count",
+      "hebrew": "פָּקַד",
+      "translit": "pâqad",
+      "strongs": "H6485 (number מִסְפָּר, miçpâr, H4557)",
+      "verses": "v. 3, 19, 21-47, 49, 50",
+      "insight": "Strong's: “to visit (with friendly or hostile intent); by analogy, to oversee, muster, charge, care for, miss, deposit, etc.” פָּקַד (paqad), from the Hebrew count family, is far richer than ‘count’. It is the same verb as God ‘visiting’ His people (Genesis 50:24). Each man is not merely a number (מִסְפָּר) but someone God attends to."
+    },
+    {
+      "english": "war",
+      "hebrew": "צָבָא",
+      "translit": "tsâbâʼ",
+      "strongs": "H6635 (go out יָצָא, yâtsâʼ, H3318)",
+      "verses": "v. 3, 20-45, 52",
+      "insight": "Strong's: “a mass of persons (or figuratively, things), especially reg. organized forwar (an army); by implication, a campaign, literally or figuratively (specifically, hardship, worship)” צָבָא (tsava), from the god-names family, is the ‘host’ in ‘Yahweh of Armies’. Israel goes out (יָצָא) as the earthly army of the heavenly Commander."
+    },
+    {
+      "english": "one by one",
+      "hebrew": "גֻּלְגֹּלֶת",
+      "translit": "gulgôleth",
+      "strongs": "H1538 (names שֵׁם, shêm, H8034)",
+      "verses": "v. 2, 18, 20, 22",
+      "insight": "Strong's: “a skull (as round); by implication, a head (in enumeration of persons)” גֻּלְגֹּלֶת (gulgolet), from the Hebrew count family, means ‘skull’; counting ‘by skulls’ means head by head, each with a name (שֵׁם). The Aramaic form gives ‘Golgotha’, the place of the skull (Matthew 27:33)."
+    },
+    {
+      "english": "princes",
+      "hebrew": "נָשִׂיא",
+      "translit": "nâsîyʼ",
+      "strongs": "H5387 (tribes מַטֶּה, maṭṭeh, H4294)",
+      "verses": "v. 16, 44",
+      "insight": "Strong's: “properly, an exalted one, i.e. a king or sheik; also a rising mist” נָשִׂיא (nasi), from the Hebrew rule family, is a tribal leader — one ‘lifted up’ to lead his tribe (מַטֶּה). The same twelve men bring the dedication offerings in chapter 7."
+    },
+    {
+      "english": "standard",
+      "hebrew": "דֶּגֶל",
+      "translit": "degel",
+      "strongs": "H1714 (camp מַחֲנֶה, machăneh, H4264)",
+      "verses": "v. 52",
+      "insight": "Strong's: “a flag” דֶּגֶל (degel) is a tribal banner. Each tribe camped (מַחֲנֶה) under its own standard around the tabernacle — the order of chapter 2."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In the first census the Holy Spirit reveals that God knows His people one by one and organises them around His presence.",
+    "items": [
+      {
+        "title": "You Are Known by Name",
+        "body": "“According to the number of the names, every male, one by one” (v. 2). The Spirit assures you that God knows you personally."
+      },
+      {
+        "title": "You Are Enlisted",
+        "body": "“All who are able to go out to war in Israel” (v. 3). The Spirit equips you for the battles of faith."
+      },
+      {
+        "title": "God at the Centre",
+        "body": "“The Levites shall encamp around the Tabernacle of the Testimony” (v. 53). The Spirit puts God's presence at the centre of your life."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Belonging Check",
+        "body": "Do you live as one of God's counted people, or do you feel lost in the crowd (v. 2)?"
+      },
+      {
+        "title": "The Readiness Check",
+        "body": "Are you ready for the battles God calls you to, or still living like a slave in Egypt (v. 3)?"
+      },
+      {
+        "title": "The Centre Check",
+        "body": "What is at the centre of your ‘camp’ — your schedule, your home, your plans (v. 53)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Read Your Name",
+        "body": "Read John 10:1–16 and thank the Good Shepherd that He calls you by name."
+      },
+      {
+        "title": "Pray by Name",
+        "body": "Write the names of people in your family or church, and pray for each one by name this week."
+      }
+    ]
+  },
+  "prayerReflection": "“Lord God, You know me by name. Thank You that I am not lost in the crowd but counted among Your people. Make me ready to go out in Your strength, and keep Your presence at the centre of my life. Like Israel at the start of the journey, let me do everything You command. In Jesus’ name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "The Tabernacle Tax",
+      "ref": "Exodus 30:11-16; 38:25-26",
+      "relatedVerses": "v. 46",
+      "summary": "Each man counted pays half a shekel as a ransom for his life; the total counted is 603,550."
+    },
+    {
+      "title": "The Good Shepherd",
+      "ref": "John 10:1-16",
+      "relatedVerses": "v. 2",
+      "summary": "Jesus calls His sheep by name and lays down His life for them."
+    },
+    {
+      "title": "The Great Multitude",
+      "ref": "Revelation 7:1-17",
+      "relatedVerses": "v. 2-46",
+      "summary": "After the tribes of Israel are sealed, John sees a multitude no one can count from every nation."
+    }
+  ]
+}

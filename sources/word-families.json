@@ -4710,6 +4710,12 @@
           "sense": "Burning wrath, fierce anger.",
           "anchor": "Exodus 15:7",
           "en": "wrath"
+        },
+        {
+          "strongs": "H7110",
+          "sense": "Wrath — an outburst of anger, as a splinter breaks off.",
+          "anchor": "Numbers 1:53",
+          "en": "wrath"
         }
       ]
     },
@@ -5685,6 +5691,38 @@
           "sense": "A roll, a scroll.",
           "anchor": "Zechariah 5:1",
           "en": "scroll"
+        }
+      ]
+    },
+    {
+      "id": "count-hebrew",
+      "name": "Count, Visit & Appoint",
+      "lang": "Hebrew",
+      "english": [
+        "count",
+        "number",
+        "visit",
+        "appoint"
+      ],
+      "intro": "Hebrew פָּקַד (paqad) is one of the richest verbs in the Bible. Its core idea is to pay close attention to someone: so it can mean to count or muster (Numbers 1:3), to appoint someone over a task (Genesis 39:4), to ‘visit’ in grace (Genesis 21:1; 50:24) or to ‘visit’ in judgment, to punish (Exodus 20:5). The census of Numbers is God attending to every person by name. מִסְפָּר (mispar) is a number or count, and גֻּלְגֹּלֶת (gulgolet), ‘skull’, means ‘head by head’, one by one.",
+      "members": [
+        {
+          "strongs": "H6485",
+          "sense": "To count, visit, appoint — to attend to closely: muster, oversee, or come in grace or judgment.",
+          "anchor": "Numbers 1:3",
+          "en": "count"
+        },
+        {
+          "strongs": "H4557",
+          "sense": "A number, count — a definite tally.",
+          "anchor": "Numbers 1:2",
+          "en": "number"
+        },
+        {
+          "strongs": "H1538",
+          "sense": "A skull, head — used for counting ‘head by head’, one by one.",
+          "anchor": "Numbers 1:2",
+          "en": "one by one"
         }
       ]
     },
