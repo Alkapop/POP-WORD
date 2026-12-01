@@ -1,0 +1,730 @@
+{
+  "type": "chapterStudy",
+  "book": "Leviticus",
+  "chapter": 12,
+  "chapterTitle": "Purification After Childbirth",
+  "themeTitle": "“She Shall Be Cleansed from the Fountain of Her Blood”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Yahweh spoke to Moses, saying,",
+      "understanding": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה, “Yahweh spoke to Moses, saying,” — יְהֹוָה, from the god-names family: Yahweh; דָבַר, spoke; מֹשֶׁה, Moses; אָמַר, saying — the purity laws turn from animals (11) to the human body (12–15).",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "“Speak to the children of Israel, saying, ‘If a woman conceives, and bears a male child, then she shall be unclean seven days; as in the days of her monthly period she shall be unclean.",
+      "understanding": "אִשָּׁה כִּי תַזְרִיעַ וְיָלְדָה זָכָר, ““Speak to the children of Israel, saying, ‘If a woman conceives, and bears a male child, then she shall be unclean seven days; as in the days of her monthly period she shall be unclean.” — דָבַר, Speak; בֵּן, children; יִשְׂרָאֵל, Israel; אָמַר, saying; אִשָּׁה (ishah), from the Hebrew man family: woman; זָרַע, conceives — ‘produces seed’; יָלַד, bears; זָכָר, male child; טָמֵא (tame), from the Hebrew clean family: unclean — the verb — twice; שֶׁבַע, seven; יוֹם (yom), from the Hebrew time family: days — twice; נִדָּה (niddah), from the Hebrew clean family: monthly period — menstrual impurity, as distinct from טֻמְאָה (tumah), impurity in general. The loss of blood, the fluid of life, is what makes her unclean, not sin.",
+      "words": [
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "Speak"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "woman"
+        },
+        {
+          "strongs": "H2232",
+          "hebrew": "זָרַע",
+          "translit": "zâraʻ",
+          "english": "conceives"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "bears"
+        },
+        {
+          "strongs": "H2145",
+          "hebrew": "זָכָר",
+          "translit": "zâkâr",
+          "english": "male child"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H5079",
+          "hebrew": "נִדָּה",
+          "translit": "niddâh",
+          "english": "monthly period"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "In the eighth day the flesh of his foreskin shall be circumcised.",
+      "understanding": "וּבַיּוֹם הַשְּׁמִינִי יִמּוֹל, “In the eighth day the flesh of his foreskin shall be circumcised.” — שְׁמִינִי, eighth; יוֹם (yom), from the Hebrew time family: day; בָּשָׂר, flesh; עׇרְלָה, foreskin; מוּל, circumcised — the covenant sign given to Abraham (Genesis 17:12): the boy is marked as God's on the day his mother's first stage of impurity ends.",
+      "words": [
+        {
+          "strongs": "H8066",
+          "hebrew": "שְׁמִינִי",
+          "translit": "shᵉmîynîy",
+          "english": "eighth"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "flesh"
+        },
+        {
+          "strongs": "H6190",
+          "hebrew": "עׇרְלָה",
+          "translit": "ʻorlâh",
+          "english": "foreskin"
+        },
+        {
+          "strongs": "H4135",
+          "hebrew": "מוּל",
+          "translit": "mûwl",
+          "english": "circumcised"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "She shall continue in the blood of purification thirty-three days. She shall not touch any holy thing, nor come into the sanctuary, until the days of her purifying are completed.",
+      "understanding": "בִּדְמֵי טָהֳרָה, “She shall continue in the blood of purification thirty-three days. She shall not touch any holy thing, nor come into the sanctuary, until the days of her purifying are completed.” — יָשַׁב, continue — ‘sit’, stay at home; דָּם, blood; טֹהַר (tohar), from the Hebrew clean family: purification — the process of becoming clean, as distinct from טָהוֹר (tahor), clean — twice; שְׁלֹשִׁים, thirty; שָׁלוֹשׁ, three; יוֹם (yom), from the Hebrew time family: days — three times; נָגַע, touch; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy thing; בּוֹא, come; מִקְדָּשׁ (miqdash), from the Hebrew holy family: sanctuary — the holy place, as distinct from קֹדֶשׁ (qodesh), holiness; מָלֵא, completed. A long time of rest and recovery before returning to worship.",
+      "words": [
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "continue"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "blood"
+        },
+        {
+          "strongs": "H2892",
+          "hebrew": "טֹהַר",
+          "translit": "ṭôhar",
+          "english": "purification"
+        },
+        {
+          "strongs": "H7970",
+          "hebrew": "שְׁלוֹשִׁים",
+          "translit": "shᵉlôwshîym",
+          "english": "thirty"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "three"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touch"
+        },
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qôdesh",
+          "english": "holy thing"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H4720",
+          "hebrew": "מִקְדָּשׁ",
+          "translit": "miqdâsh",
+          "english": "sanctuary"
+        },
+        {
+          "strongs": "H4390",
+          "hebrew": "מָלֵא",
+          "translit": "mâlêʼ",
+          "english": "completed"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "But if she bears a female child, then she shall be unclean two weeks, as in her period; and she shall continue in the blood of purification sixty-six days.",
+      "understanding": "וְאִם־נְקֵבָה תֵלֵד, “But if she bears a female child, then she shall be unclean two weeks, as in her period; and she shall continue in the blood of purification sixty-six days.” — נְקֵבָה, female child; יָלַד, bears; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; שָׁבוּעַ (shavua), from the Hebrew time family: weeks — ‘sevens’; שְׁנַיִם, two — implied; נִדָּה (niddah), from the Hebrew clean family: period; יָשַׁב, continue; דָּם, blood; טֹהַר (tohar), from the Hebrew clean family: purification — the process of becoming clean, as distinct from טָהוֹר (tahor), clean; שִׁשִּׁים, sixty; שֵׁשׁ, six; יוֹם (yom), from the Hebrew time family: days. Every period is doubled for a daughter; the text gives no reason.",
+      "words": [
+        {
+          "strongs": "H5347",
+          "hebrew": "נְקֵבָה",
+          "translit": "nᵉqêbâh",
+          "english": "female child"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "bears"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H7620",
+          "hebrew": "שָׁבוּעַ",
+          "translit": "shâbûwaʻ",
+          "english": "weeks"
+        },
+        {
+          "strongs": "H5079",
+          "hebrew": "נִדָּה",
+          "translit": "niddâh",
+          "english": "period"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "continue"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "blood"
+        },
+        {
+          "strongs": "H2892",
+          "hebrew": "טֹהַר",
+          "translit": "ṭôhar",
+          "english": "purification"
+        },
+        {
+          "strongs": "H8346",
+          "hebrew": "שִׁשִּׁים",
+          "translit": "shishshîym",
+          "english": "sixty"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "six"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "“‘When the days of her purification are completed, for a son, or for a daughter, she shall bring to the priest at the door of the Tent of Meeting, a year old lamb for a burnt offering, and a young pigeon, or a turtledove, for a sin offering:",
+      "understanding": "כֶּבֶשׂ בֶּן־שְׁנָתוֹ לְעֹלָה, ““‘When the days of her purification are completed, for a son, or for a daughter, she shall bring to the priest at the door of the Tent of Meeting, a year old lamb for a burnt offering, and a young pigeon, or a turtledove, for a sin offering:” — מָלֵא, completed; יוֹם (yom), from the Hebrew time family: days; טֹהַר (tohar), from the Hebrew clean family: purification — the process of becoming clean, as distinct from טָהוֹר (tahor), clean; בֵּן, son; בַּת, daughter — the same offering for both: no difference in value; בּוֹא, bring; כֹּהֵן (kohen), from the Hebrew priest family: priest; פֶּתַח, door; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting; כֶּבֶשׂ (keves), from the Hebrew lamb family: lamb; שָׁנֶה (shanah), from the Hebrew time family: year; עֹלָה (olah), from the Hebrew offering family: burnt offering — dedication and thanks; יוֹנָה, pigeon; תּוֹר, turtledove; חַטָּאת (chattat), from the Hebrew sin family: sin offering — better ‘purification offering’: it cleanses, it does not imply that giving birth is sinful.",
+      "words": [
+        {
+          "strongs": "H4390",
+          "hebrew": "מָלֵא",
+          "translit": "mâlêʼ",
+          "english": "completed"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H2892",
+          "hebrew": "טֹהַר",
+          "translit": "ṭôhar",
+          "english": "purification"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughter"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "bring"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H6607",
+          "hebrew": "פֶּתַח",
+          "translit": "pethach",
+          "english": "door"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "Tent"
+        },
+        {
+          "strongs": "H4150",
+          "hebrew": "מוֹעֵד",
+          "translit": "môwʻêd",
+          "english": "Meeting"
+        },
+        {
+          "strongs": "H3532",
+          "hebrew": "כֶּבֶשׂ",
+          "translit": "kebes",
+          "english": "lamb"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "year"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H3123",
+          "hebrew": "יוֹנָה",
+          "translit": "yôwnâh",
+          "english": "pigeon"
+        },
+        {
+          "strongs": "H8449",
+          "hebrew": "תּוֹר",
+          "translit": "tôwr",
+          "english": "turtledove"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sin offering"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "and he shall offer it before Yahweh, and make atonement for her; and she shall be cleansed from the fountain of her blood. “‘This is the law for her who bears, whether a male or a female.",
+      "understanding": "וְטָהֲרָה מִמְּקֹר דָּמֶיהָ, “and he shall offer it before Yahweh, and make atonement for her; and she shall be cleansed from the fountain of her blood.\n“‘This is the law for her who bears, whether a male or a female.” — קָרַב (qarav), from the Hebrew near family: offer; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; כָּפַר (kaphar), from the Hebrew atone family: make atonement; טָהֵר (taher), from the Hebrew clean family: cleansed — the verb; מָקוֹר, fountain — ‘source’; דָּם, blood; תּוֹרָה (torah), from the Hebrew law family: law; יָלַד, bears; זָכָר, male; נְקֵבָה, female.",
+      "words": [
+        {
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "offer"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3722",
+          "hebrew": "כָּפַר",
+          "translit": "kâphar",
+          "english": "make atonement"
+        },
+        {
+          "strongs": "H2891",
+          "hebrew": "טָהֵר",
+          "translit": "ṭâhêr",
+          "english": "cleansed"
+        },
+        {
+          "strongs": "H4726",
+          "hebrew": "מָקוֹר",
+          "translit": "mâqôwr",
+          "english": "fountain"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "blood"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "bears"
+        },
+        {
+          "strongs": "H2145",
+          "hebrew": "זָכָר",
+          "translit": "zâkâr",
+          "english": "male"
+        },
+        {
+          "strongs": "H5347",
+          "hebrew": "נְקֵבָה",
+          "translit": "nᵉqêbâh",
+          "english": "female"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "If she cannot afford a lamb, then she shall take two turtledoves, or two young pigeons; the one for a burnt offering, and the other for a sin offering: and the priest shall make atonement for her, and she shall be clean.’”",
+      "understanding": "וְאִם־לֹא תִמְצָא יָדָהּ דֵּי שֶׂה, “If she cannot afford a lamb, then she shall take two turtledoves, or two young pigeons; the one for a burnt offering, and the other for a sin offering: and the priest shall make atonement for her, and she shall be clean.’”” — מָצָא, afford — ‘her hand does not find enough’; שֶׂה (seh), from the Hebrew lamb family: lamb; לָקַח, take; שְׁנַיִם, two — twice; תּוֹר, turtledoves; יוֹנָה, pigeons; אֶחָד, one; עֹלָה (olah), from the Hebrew offering family: burnt offering; חַטָּאת (chattat), from the Hebrew sin family: sin offering — better ‘purification offering’: it cleanses, it does not imply that giving birth is sinful; כֹּהֵן (kohen), from the Hebrew priest family: priest; כָּפַר (kaphar), from the Hebrew atone family: make atonement; טָהֵר (taher), from the Hebrew clean family: clean. Mary offered this poor woman's offering (Luke 2:24).",
+      "words": [
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "afford"
+        },
+        {
+          "strongs": "H7716",
+          "hebrew": "שֶׂה",
+          "translit": "seh",
+          "english": "lamb"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H8449",
+          "hebrew": "תּוֹר",
+          "translit": "tôwr",
+          "english": "turtledoves"
+        },
+        {
+          "strongs": "H3123",
+          "hebrew": "יוֹנָה",
+          "translit": "yôwnâh",
+          "english": "pigeons"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sin offering"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H3722",
+          "hebrew": "כָּפַר",
+          "translit": "kâphar",
+          "english": "make atonement"
+        },
+        {
+          "strongs": "H2891",
+          "hebrew": "טָהֵר",
+          "translit": "ṭâhêr",
+          "english": "clean"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Forty Days of Rest",
+      "verseRef": "v. 2-4",
+      "image": "Picture a new mother in her tent, her baby at her breast, excused from every public duty, resting and recovering while the family cares for her.",
+      "meaning": "“She shall continue in the blood of purification thirty-three days.” (v. 4)."
+    },
+    {
+      "title": "The Eighth Day",
+      "verseRef": "v. 3",
+      "image": "See the family gathered on the eighth morning as the baby boy receives the covenant sign given to Abraham.",
+      "meaning": "“In the eighth day the flesh of his foreskin shall be circumcised.” (v. 3)."
+    },
+    {
+      "title": "Two Young Pigeons",
+      "verseRef": "v. 8",
+      "image": "Imagine a young couple from Nazareth climbing the temple steps with a small cage of pigeons and a baby wrapped in cloth.",
+      "meaning": "“If she cannot afford a lamb, then she shall take two turtledoves, or two young pigeons” (v. 8)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "After a Son (v. 1-4)",
+        "body": "Seven days of impurity, circumcision on the eighth day, then thirty-three days of purification."
+      },
+      {
+        "label": "After a Daughter (v. 5)",
+        "body": "Fourteen days of impurity, then sixty-six days of purification."
+      },
+      {
+        "label": "The Offerings (v. 6-8)",
+        "body": "A lamb for a burnt offering and a bird for a sin offering, or two birds if she is poor; then she is clean."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Is Childbirth Sinful?",
+        "paragraphs": [
+          "Leviticus 12 can sound strange: a mother who has given birth “shall be unclean” (v. 2) and must bring “a sin offering” (v. 6). But uncleanness in Leviticus is not the same as sin. It is a state that keeps a person from the sanctuary for a time; it comes from contact with death, disease, and the loss of bodily fluids that carry life. Here the cause is the flow of blood: “she shall be cleansed from the fountain of her blood” (v. 7).",
+          "The ‘sin offering’ (חַטָּאת) is better understood as a purification offering. It cleanses the sanctuary and the worshipper from impurity; it does not accuse the mother of wrongdoing. Children are a blessing from God (Genesis 1:28), and the first offering she brings is a burnt offering, an act of dedication and thanks."
+        ]
+      },
+      {
+        "heading": "Why Twice as Long for a Daughter?",
+        "paragraphs": [
+          "For a son the periods are 7 + 33 days; for a daughter 14 + 66 (vv. 2–5). The text does not explain why. The strongest reading is that the difference concerns the ritual, not the worth of the child: the same offerings are required “for a son, or for a daughter” (v. 6), and the same atonement and cleansing follow “whether a male or a female” (v. 7).",
+          "Honest note: interpreters have suggested several reasons — that the baby girl, a future mother, shares in the blood-related impurity; that the boy's circumcision on the eighth day shortens the first period; or that it reflects cultural customs of the time. None is certain, and Scripture elsewhere affirms that male and female alike bear God's image (Genesis 1:27)."
+        ]
+      },
+      {
+        "heading": "Grace for the Poor and Rest for the Mother",
+        "paragraphs": [
+          "The long period of purification also protected the new mother: forty or eighty days without public duties, time to heal and bond with her child. And once again the law makes room for the poor: “If she cannot afford a lamb, then she shall take two turtledoves, or two young pigeons” (v. 8). The result is the same: “and the priest shall make atonement for her, and she shall be clean.” (v. 8)."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Mary's Offering",
+      "paragraphs": [
+        "Luke shows Jesus' family keeping this very law: “When the days of their purification according to the law of Moses were fulfilled, they brought him up to Jerusalem, to present him to the Lord” (Luke 2:22). They offered “A pair of turtledoves, or two young pigeons.” (Luke 2:24) — the offering of the poor in verse 8. The Son of God was born into a family that could not afford a lamb, and He Himself would become the Lamb.",
+        "Jesus was also circumcised on the eighth day (Luke 2:21), as verse 3 commands. He was “born under the law, that he might redeem those who were under the law” (Galatians 4:4-5)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "monthly period",
+      "hebrew": "נִדָּה",
+      "translit": "niddâh",
+      "strongs": "H5079 (unclean טָמֵא, ṭâmêʼ, H2930)",
+      "verses": "v. 2, 5",
+      "insight": "Strong's: “properly, rejection; by implication, impurity, especially personal (menstruation) or moral (idolatry, incest)” נִדָּה (niddah), from the Hebrew clean family, is the impurity of menstruation. It makes a woman unclean (טָמֵא) for a set time; it is a condition, not a sin. Zechariah 13:1 promises a fountain opened ‘for uncleanness’ — the same word."
+    },
+    {
+      "english": "purification",
+      "hebrew": "טֹהַר",
+      "translit": "ṭôhar",
+      "strongs": "H2892 (blood דָּם, dâm, H1818)",
+      "verses": "v. 4, 5, 6",
+      "insight": "Strong's: “literally brightness; ceremonially purification” טֹהַר (tohar), from the Hebrew clean family, is the process of becoming clean. The ‘blood (דָּם) of purification’ is the gradual end of bleeding after birth."
+    },
+    {
+      "english": "circumcised",
+      "hebrew": "מוּל",
+      "translit": "mûwl",
+      "strongs": "H4135 (foreskin עׇרְלָה, ʻorlâh, H6190)",
+      "verses": "v. 3",
+      "insight": "Strong's: “to cut short, i.e. curtail (specifically the prepuce, i.e. to circumcise); by implication, to blunt; figuratively, to destroy” מוּל (mul) is to circumcise, removing the foreskin (עׇרְלָה) as the covenant sign of Genesis 17."
+    },
+    {
+      "english": "fountain",
+      "hebrew": "מָקוֹר",
+      "translit": "mâqôwr",
+      "strongs": "H4726 (cleansed טָהֵר, ṭâhêr, H2891)",
+      "verses": "v. 7",
+      "insight": "Strong's: “properly, something dug, i.e. a (general) source (of water, even when naturally flowing; also of tears, blood (by euphemism, of the female pudenda); figuratively, of happiness, wisdom, progeny)” מָקוֹר (maqor) is a source or fountain. The mother is cleansed (טָהֵר) from the ‘fountain of her blood’; elsewhere God is called ‘the fountain of living waters’ (Jeremiah 2:13)."
+    },
+    {
+      "english": "bears",
+      "hebrew": "יָלַד",
+      "translit": "yâlad",
+      "strongs": "H3205 (male child זָכָר, zâkâr, H2145)",
+      "verses": "v. 2, 5, 7",
+      "insight": "Strong's: “to bear young; causatively, to beget; medically, to act as midwife; specifically, to show lineage” יָלַד (yalad) is to give birth — to a male child (זָכָר) or a female. The same verb runs through Genesis' genealogies: every birth carries the promise forward."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In the purification of a mother the Holy Spirit reveals God's care for the body, for new life, and for the poor.",
+    "items": [
+      {
+        "title": "Unclean Is Not Sinful",
+        "body": "“She shall be cleansed from the fountain of her blood.” (v. 7). The Spirit frees you from false guilt about ordinary bodily life."
+      },
+      {
+        "title": "Rest Is Holy",
+        "body": "“She shall continue in the blood of purification thirty-three days.” (v. 4). The Spirit gives seasons of rest and recovery."
+      },
+      {
+        "title": "Grace Within Reach",
+        "body": "“If she cannot afford a lamb, then she shall take two turtledoves” (v. 8). The Spirit makes God's cleansing available to every person."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The False Guilt Check",
+        "body": "Do you carry guilt for things that are not sin — weakness, illness, bodily limits (v. 7)?"
+      },
+      {
+        "title": "The Rest Check",
+        "body": "After a major life event, did you give yourself time to recover before rushing back (v. 4)?"
+      },
+      {
+        "title": "The Thanks Check",
+        "body": "Have you thanked God with a ‘burnt offering’ of dedication for the children or new beginnings He has given (v. 6)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Care for a New Mother",
+        "body": "Serve a family with a new baby this month — a meal, help, or simply time."
+      },
+      {
+        "title": "Dedicate a New Beginning",
+        "body": "Mark a new season in your life with a prayer of dedication, as the mother did with her burnt offering."
+      }
+    ]
+  },
+  "prayerReflection": "“Creator God, thank You for the gift of new life and for every mother who carries it. Thank You that You care for our bodies and give us seasons of rest. Thank You that Jesus was born to a poor family who offered two pigeons, and that He became the Lamb who makes us clean. Cleanse me, and receive my life as an offering of thanks. In Jesus’ name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Jesus Presented in the Temple",
+      "ref": "Luke 2:21-38",
+      "relatedVerses": "v. 3, 6, 8",
+      "summary": "Mary and Joseph circumcise Jesus and bring the poor family's offering; Simeon and Anna recognise Him as the Messiah."
+    },
+    {
+      "title": "The Covenant of Circumcision",
+      "ref": "Genesis 17:9-14",
+      "relatedVerses": "v. 3",
+      "summary": "God commands Abraham to circumcise every male on the eighth day as the sign of the covenant."
+    },
+    {
+      "title": "Hannah Dedicates Samuel",
+      "ref": "1 Samuel 1:21-28",
+      "relatedVerses": "v. 6",
+      "summary": "After Samuel is weaned, Hannah brings him to the tabernacle with an offering and gives him to Yahweh."
+    }
+  ]
+}

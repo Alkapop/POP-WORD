@@ -3025,7 +3025,9 @@
         "sinning",
         "guilt",
         "faults",
-        "guilty"
+        "guilty",
+        "unintentionally",
+        "trespass"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -3082,6 +3084,36 @@
           "sense": "Guilty — bearing guilt that must be paid.",
           "anchor": "Genesis 42:21",
           "en": "guilty"
+        },
+        {
+          "strongs": "H7684",
+          "sense": "An unintentional sin, an error, a mistake.",
+          "anchor": "Leviticus 4:2",
+          "en": "unintentionally"
+        },
+        {
+          "strongs": "H816",
+          "sense": "To be guilty, to incur guilt; to be held responsible.",
+          "anchor": "Leviticus 4:13",
+          "en": "guilty"
+        },
+        {
+          "strongs": "H819",
+          "sense": "Guiltiness, guilt incurred.",
+          "anchor": "Leviticus 4:3",
+          "en": "guilt"
+        },
+        {
+          "strongs": "H4603",
+          "sense": "To act unfaithfully, to commit a trespass against God's holy things.",
+          "anchor": "Leviticus 5:15",
+          "en": "commits a trespass"
+        },
+        {
+          "strongs": "H4604",
+          "sense": "Unfaithfulness, treachery, a trespass.",
+          "anchor": "Leviticus 5:15",
+          "en": "trespass"
         }
       ]
     },
@@ -3093,7 +3125,8 @@
         "evil",
         "wicked",
         "harm",
-        "bad"
+        "bad",
+        "wickedness"
       ],
       "intro": "Hebrew has one wide root for everything bad. רַע (ra) is bad in every sense: moral evil (‘the knowledge of good and evil’, 2:9), wickedness, harm and disaster, even what is ugly, sad or displeasing. Its verb רָעַע (ra‘a) is to be evil, to do harm, to treat badly — or to be ‘evil in one’s eyes’, displeasing. English has to choose between evil, wicked, harm, bad, ugly, sad; Hebrew hears one word. Genesis ends with the great reversal: ‘you meant evil (ra‘ah) against me, but God meant it for good (tovah)’ (50:20).",
       "members": [
@@ -3108,6 +3141,12 @@
           "sense": "To be evil, to do harm, to treat badly; to be displeasing.",
           "anchor": "Genesis 19:7",
           "en": "act so wickedly"
+        },
+        {
+          "strongs": "H2154",
+          "sense": "Wickedness, lewdness — a wicked scheme, especially sexual depravity.",
+          "anchor": "Leviticus 18:17",
+          "en": "wickedness"
         }
       ]
     },
@@ -3491,6 +3530,12 @@
           "sense": "A worthless thing, a nothing; an idol.",
           "anchor": "Leviticus 19:4",
           "en": "idols"
+        },
+        {
+          "strongs": "H1544",
+          "sense": "Idols — ‘dung-things’, a contemptuous word for idols.",
+          "anchor": "Leviticus 26:30",
+          "en": "idols"
         }
       ]
     },
@@ -3548,7 +3593,8 @@
         "inheritance",
         "possession",
         "heritage",
-        "own possession"
+        "own possession",
+        "lot"
       ],
       "intro": "Four Hebrew words describe the land God gives. יָרַשׁ (yarash) is to take possession, to inherit — and so also to dispossess, to drive out the previous occupants: ‘to give you this land to inherit it’ (Genesis 15:7); in the enemy's mouth it is ‘my hand shall destroy them’ (Exodus 15:9). נַחֲלָה (nachalah) is an inheritance, a family's allotted portion passed down — ‘the mountain of your inheritance’ (15:17). מוֹרָשָׁה (morashah) is a heritage, a possession to inherit (6:8). אֲחֻזָּה (achuzzah) is a holding, land seized and held — ‘an everlasting possession’ (Genesis 17:8). Yarash is the taking, nachalah the share, achuzzah the holding, morashah the heritage.",
       "members": [
@@ -3587,6 +3633,12 @@
           "sense": "To inherit, to receive as a possession.",
           "anchor": "Exodus 23:30",
           "en": "inherit"
+        },
+        {
+          "strongs": "H1486",
+          "sense": "A lot — a pebble cast to decide; hence a portion or destiny allotted by God.",
+          "anchor": "Leviticus 16:8",
+          "en": "lot"
         }
       ]
     },
@@ -3905,7 +3957,9 @@
       "english": [
         "holy",
         "sanctify",
-        "sanctuary"
+        "sanctuary",
+        "common",
+        "profane"
       ],
       "intro": "קָדַשׁ (qadash) is to make holy, to set apart for God; קֹדֶשׁ (qodesh) is holiness, a holy thing or place. The first thing in the Bible God makes holy is not a place or a person but a day: the seventh day (Genesis 2:3). At the burning bush the ground itself is holy because God is there (Exodus 3:5).",
       "members": [
@@ -3932,6 +3986,24 @@
           "sense": "Holy, set apart; the Holy One.",
           "anchor": "Exodus 19:6",
           "en": "holy"
+        },
+        {
+          "strongs": "H2455",
+          "sense": "Common, profane — what is not set apart; ordinary, open to everyday use.",
+          "anchor": "Leviticus 10:10",
+          "en": "common"
+        },
+        {
+          "strongs": "H2490",
+          "sense": "To profane — to treat a holy thing as common; also, from the sense ‘to open up’, to begin.",
+          "anchor": "Exodus 31:14",
+          "en": "profanes"
+        },
+        {
+          "strongs": "H2491",
+          "sense": "Profaned, defiled — literally ‘pierced’, the slain; figuratively, a woman made common, unfit for a priest.",
+          "anchor": "Leviticus 21:7",
+          "en": "profane"
         }
       ]
     },
@@ -3988,6 +4060,18 @@
           "sense": "Majestic, mighty, glorious.",
           "anchor": "Exodus 15:10",
           "en": "mighty"
+        },
+        {
+          "strongs": "H1921",
+          "sense": "To honour — to give splendour or weight to someone; also to show favour.",
+          "anchor": "Leviticus 19:32",
+          "en": "honor"
+        },
+        {
+          "strongs": "H1926",
+          "sense": "Splendour, majesty — beauty and honour; ‘goodly’ fruit.",
+          "anchor": "Leviticus 23:40",
+          "en": "goodly"
         }
       ]
     },
@@ -4238,7 +4322,8 @@
         "offered",
         "drink offering",
         "altar",
-        "peace offering"
+        "peace offering",
+        "wave"
       ],
       "intro": "מִנְחָה (minchah) is a gift, a tribute — Cain and Abel’s ‘offering’, and later the grain offering. עֹלָה (olah) is the burnt offering, ‘that which goes up’, wholly given to God in smoke — Noah’s offering after the flood and the offering Abraham was told to make of Isaac. זֶבַח (zevach) is a sacrifice, an animal slaughtered and often shared in a meal before God.",
       "members": [
@@ -4301,6 +4386,103 @@
           "sense": "An offering made by fire.",
           "anchor": "Exodus 29:18",
           "en": "offering made by fire"
+        },
+        {
+          "strongs": "H5130",
+          "sense": "To wave — to move an offering to and fro before Yahweh.",
+          "anchor": "Leviticus 7:30",
+          "en": "waved"
+        }
+      ]
+    },
+    {
+      "id": "tithe-hebrew",
+      "name": "Tithe & Tenth",
+      "lang": "Hebrew",
+      "english": [
+        "tithe",
+        "tenth"
+      ],
+      "intro": "Hebrew מַעֲשֵׂר (maaser) is the tithe — a tenth given to God, and עָשַׂר (asar) the verb, to give or take a tenth. Abram gave Melchizedek a tenth of everything (Genesis 14:20); Jacob vowed a tenth at Bethel (Genesis 28:22); the law declares the tithe holy to Yahweh (Leviticus 27:30); Malachi calls withholding it robbing God (Malachi 3:8).",
+      "members": [
+        {
+          "strongs": "H4643",
+          "sense": "A tithe — a tenth part, given to God.",
+          "anchor": "Leviticus 27:30",
+          "en": "tithe"
+        },
+        {
+          "strongs": "H6237",
+          "sense": "To tithe — to give or take a tenth.",
+          "anchor": "Genesis 28:22",
+          "en": "give a tenth"
+        }
+      ]
+    },
+    {
+      "id": "near-hebrew",
+      "name": "Near, Draw Near & Offering",
+      "lang": "Hebrew",
+      "english": [
+        "near",
+        "bring near",
+        "offering",
+        "offer",
+        "present",
+        "came near"
+      ],
+      "intro": "קָרַב (qarav) is to come near, and in its causative form to bring near, to present, to offer — the verb of approaching God: ‘When anyone of you offers an offering to Yahweh’ (Leviticus 1:2). Its noun קׇרְבָּן (qorban) is literally ‘a thing brought near’, the general word for an offering in Leviticus; Jesus uses it in Mark 7:11. קָרוֹב (qarov) is near in place or kinship — the ‘near kinsman’ who can redeem (Leviticus 25:25). קָרֵב (qarev) is one who comes near. Leviticus is the book of nearness: sinners may come near the holy God, but only by the way He provides. Hebrews: ‘let us draw near with boldness’.",
+      "members": [
+        {
+          "strongs": "H7126",
+          "sense": "To come near; to bring near, present, offer.",
+          "anchor": "Leviticus 1:2",
+          "en": "offers"
+        },
+        {
+          "strongs": "H7133",
+          "sense": "An offering, a thing brought near.",
+          "anchor": "Leviticus 1:2",
+          "en": "offering"
+        },
+        {
+          "strongs": "H7138",
+          "sense": "Near, close; a near kinsman.",
+          "anchor": "Exodus 13:17",
+          "en": "near"
+        },
+        {
+          "strongs": "H7131",
+          "sense": "Near; one who comes near.",
+          "anchor": "Numbers 1:51",
+          "en": "near"
+        }
+      ]
+    },
+    {
+      "id": "accept-hebrew",
+      "name": "Accept, Favour & Delight",
+      "lang": "Hebrew",
+      "english": [
+        "accepted",
+        "acceptable",
+        "favor",
+        "delight",
+        "pleased"
+      ],
+      "intro": "רָצָה (ratsah) is to be pleased with, to accept — an offering is ‘accepted for him to make atonement for him’ (Leviticus 1:4). Its noun רָצוֹן (ratson) is favour, goodwill, delight: the worshipper offers ‘that he may be accepted before Yahweh’ (1:3), and the high priest bears the iniquity of the holy gifts ‘that they may be accepted before Yahweh’ (Exodus 28:38). The question behind every sacrifice is whether God will accept us. Isaiah promises ‘the acceptable year of Yahweh’, and Jesus proclaims it fulfilled (Luke 4:19).",
+      "members": [
+        {
+          "strongs": "H7521",
+          "sense": "To be pleased with, to accept favourably.",
+          "anchor": "Leviticus 1:4",
+          "en": "accepted"
+        },
+        {
+          "strongs": "H7522",
+          "sense": "Favour, acceptance, goodwill, delight.",
+          "anchor": "Leviticus 1:3",
+          "en": "accepted"
         }
       ]
     },
@@ -4333,6 +4515,30 @@
           "sense": "Willing, generous; noble, a noble.",
           "anchor": "Exodus 35:22",
           "en": "willing-hearted"
+        }
+      ]
+    },
+    {
+      "id": "vow-hebrew",
+      "name": "Vow",
+      "lang": "Hebrew",
+      "english": [
+        "vow",
+        "vowed"
+      ],
+      "intro": "A vow in Hebrew is a promise made to God, usually ‘if You will…, then I will…’. נָדַר (nadar) is to vow, and נֶדֶר (neder) is the vow or the thing vowed. A vow binds: once made, it must be paid. It stands beside the freewill offering (נְדָבָה, nedavah, in the willing family), which is given with no promise behind it at all.",
+      "members": [
+        {
+          "strongs": "H5087",
+          "sense": "To vow — to promise something to God.",
+          "anchor": "Genesis 28:20",
+          "en": "vowed"
+        },
+        {
+          "strongs": "H5088",
+          "sense": "A vow — a promise to God, or the thing promised.",
+          "anchor": "Leviticus 7:16",
+          "en": "vow"
         }
       ]
     },
@@ -4388,7 +4594,8 @@
       "english": [
         "priest",
         "priests",
-        "priesthood"
+        "priesthood",
+        "consecration"
       ],
       "intro": "כֹּהֵן (kohen) is a priest, one who officiates before God on behalf of others — Melchizedek ‘was priest of God Most High’ (Genesis 14:18), and Jethro was ‘the priest of Midian’ (Exodus 2:16). God calls all Israel ‘a kingdom of priests’ (19:6), and sets apart Aaron's family. Its verb כָּהַן (kahan) is to serve as priest — ‘that he may minister to me in the priest’s office’ (28:1); its noun כְּהֻנָּה (kehunnah) is the priesthood, given ‘by a perpetual statute’ (29:9). A priest stands between God and people, bringing their offerings to God and God's blessing to them.",
       "members": [
@@ -4409,6 +4616,43 @@
           "sense": "The priesthood, the priest’s office.",
           "anchor": "Exodus 29:9",
           "en": "priesthood"
+        },
+        {
+          "strongs": "H4394",
+          "sense": "Consecration, ordination — the ‘filling’ of the priests' hands.",
+          "anchor": "Leviticus 7:37",
+          "en": "consecration"
+        }
+      ]
+    },
+    {
+      "id": "anoint-hebrew",
+      "name": "Anoint, Anointing & Messiah",
+      "lang": "Hebrew",
+      "english": [
+        "anoint",
+        "anointed",
+        "anointing"
+      ],
+      "intro": "מָשַׁח (mashach) is to smear with oil, to anoint — setting a person or thing apart for God: Jacob ‘anointed a pillar’ at Bethel (Genesis 31:13), and Moses anoints the tabernacle and the priests (Exodus 40:9–15). מִשְׁחָה (mishchah) is the anointing, the holy anointing oil (Exodus 30:25). מָשִׁיחַ (mashiach) is the anointed one — ‘the anointed priest’ (Leviticus 4:3), later the anointed king (1 Samuel 24:6), and finally the Messiah. Its Greek translation is Χριστός, Christ: ‘God anointed him with the Holy Spirit and with power’ (Acts 10:38).",
+      "members": [
+        {
+          "strongs": "H4886",
+          "sense": "To anoint, to smear with oil; to consecrate.",
+          "anchor": "Exodus 40:9",
+          "en": "anoint"
+        },
+        {
+          "strongs": "H4888",
+          "sense": "Anointing; the holy anointing oil.",
+          "anchor": "Exodus 30:25",
+          "en": "anointing"
+        },
+        {
+          "strongs": "H4899",
+          "sense": "Anointed; the anointed one, Messiah.",
+          "anchor": "Leviticus 4:3",
+          "en": "anointed"
         }
       ]
     },
@@ -4582,7 +4826,10 @@
         "corrupt",
         "corrupted",
         "destroyed",
-        "destroyer"
+        "destroyer",
+        "desolate",
+        "desolation",
+        "waste"
       ],
       "intro": "English ‘destroy’ hides two different Hebrew pictures in the flood story. מָחָה (machah) is to wipe away, to blot out, like wiping writing off a tablet (6:7; 7:4, 23). שָׁחַת (shachat) is to ruin, to spoil, to corrupt — and it is used both for what people did and for what God does: the earth ‘was corrupt’ (shachat), all flesh ‘had corrupted’ (shachat) its way, so God will ‘destroy’ (shachat) it (6:11–13). Judgement gives sin its own result.",
       "members": [
@@ -4627,6 +4874,24 @@
           "sense": "A thing devoted to destruction; the ban; a curse.",
           "anchor": "Malachi 4:6",
           "en": "curse"
+        },
+        {
+          "strongs": "H8074",
+          "sense": "To be desolate — laid waste, stunned, appalled.",
+          "anchor": "Leviticus 26:22",
+          "en": "desolate"
+        },
+        {
+          "strongs": "H8077",
+          "sense": "Desolation — a devastated waste.",
+          "anchor": "Leviticus 26:33",
+          "en": "desolation"
+        },
+        {
+          "strongs": "H2723",
+          "sense": "A waste, ruin — a place laid waste.",
+          "anchor": "Leviticus 26:31",
+          "en": "waste"
         }
       ]
     },
@@ -4671,6 +4936,12 @@
           "sense": "Straight, upright, right.",
           "anchor": "Exodus 15:26",
           "en": "right"
+        },
+        {
+          "strongs": "H6664",
+          "sense": "Righteousness, rightness — what is right and just; just measures and fair judgment.",
+          "anchor": "Leviticus 19:15",
+          "en": "righteousness"
         }
       ]
     },
@@ -5025,7 +5296,8 @@
         "stranger",
         "pilgrimage",
         "foreigners",
-        "born in the land"
+        "born in the land",
+        "strange"
       ],
       "intro": "Abraham’s family live as guests in a land not yet theirs, and Hebrew has several words for it. גּוּר (gur) is to sojourn, to live as a foreigner (12:10). גֵּר (ger) is a stranger, a resident alien without land rights. תּוֹשָׁב (toshav) is a temporary resident, a settler — Abraham calls himself both ger and toshav (23:4). מָגוּר (magor) is the place or time of sojourning — Jacob calls his whole life ‘my pilgrimage’ (47:9). Hebrews 11:13 picks up the theme: they confessed they were ‘strangers and pilgrims on the earth’.",
       "members": [
@@ -5070,6 +5342,12 @@
           "sense": "A native, one born in the land.",
           "anchor": "Exodus 12:19",
           "en": "born in the land"
+        },
+        {
+          "strongs": "H2114",
+          "sense": "Strange, foreign — an outsider; what does not belong, unauthorized.",
+          "anchor": "Leviticus 10:1",
+          "en": "strange"
         }
       ]
     },
@@ -5081,7 +5359,8 @@
         "dwell",
         "tabernacle",
         "tent",
-        "settled"
+        "settled",
+        "booth"
       ],
       "intro": "שָׁכַן (shakhan) is to settle, to dwell, to stay near — ‘Let them make me a sanctuary, that I may dwell among them’ (Exodus 25:8); Yahweh's glory ‘settled on Mount Sinai’ (24:16). From it comes מִשְׁכָּן (mishkan), the dwelling-place, the tabernacle (25:9), and the later word Shekinah for God's dwelling presence. אֹהֶל (ohel) is a tent — the tents of the patriarchs (Genesis 12:8) and the ‘Tent of Meeting’ (אֹהֶל מוֹעֵד). The God of heaven chooses to live in a tent among a travelling people; John writes that the Word ‘lived among us’ — literally ‘tabernacled’ (John 1:14).",
       "members": [
@@ -5102,6 +5381,12 @@
           "sense": "A tent; the Tent of Meeting.",
           "anchor": "Genesis 12:8",
           "en": "tent"
+        },
+        {
+          "strongs": "H5521",
+          "sense": "A booth, shelter — a temporary hut of branches.",
+          "anchor": "Leviticus 23:42",
+          "en": "temporary shelters"
         }
       ]
     },
@@ -5202,6 +5487,56 @@
       ]
     },
     {
+      "id": "naked-hebrew",
+      "name": "Naked, Nakedness & Uncover",
+      "lang": "Hebrew",
+      "english": [
+        "naked",
+        "nakedness",
+        "uncover",
+        "childless"
+      ],
+      "intro": "Hebrew has several words around nakedness. עָרוֹם (arom) and עֵירֹם (erom) mean ‘naked’ — innocently in Eden (Genesis 2:25), then with shame after the fall (Genesis 3:7). עֶרְוָה (ervah) is ‘nakedness’ as something to be covered: exposure, shame, and in Leviticus 18 the language of forbidden sexual relations. גָּלָה (galah) is to uncover — and also to reveal, and to go into exile, when a land is ‘uncovered’ of its people.",
+      "members": [
+        {
+          "strongs": "H6172",
+          "sense": "Nakedness — what should be covered; exposure, shame, and (in the idiom ‘uncover nakedness’) sexual relations.",
+          "anchor": "Leviticus 18:6",
+          "en": "nakedness"
+        },
+        {
+          "strongs": "H6174",
+          "sense": "Naked — partly or wholly unclothed.",
+          "anchor": "Genesis 2:25",
+          "en": "naked"
+        },
+        {
+          "strongs": "H5903",
+          "sense": "Naked, nakedness — bare, exposed.",
+          "anchor": "Genesis 3:7",
+          "en": "naked"
+        },
+        {
+          "strongs": "H1540",
+          "sense": "To uncover — to lay bare; also to reveal, and to go into exile.",
+          "anchor": "Leviticus 18:6",
+          "en": "uncover"
+        },
+        {
+          "strongs": "H6168",
+          "sense": "To make bare — to lay open, expose; also to empty out, pour out.",
+          "anchor": "Leviticus 20:18",
+          "en": "made naked"
+        },
+        {
+          "strongs": "H6185",
+          "sense": "Bare, childless — stripped of offspring.",
+          "anchor": "Leviticus 20:20",
+          "en": "childless"
+        }
+      ]
+    },
+    {
       "id": "ark-hebrew",
       "name": "Ark & Chest",
       "lang": "Hebrew",
@@ -5262,6 +5597,12 @@
           "sense": "To quarrel, to press upon someone in dispute.",
           "anchor": "Genesis 26:20",
           "en": "contended"
+        },
+        {
+          "strongs": "H5327",
+          "sense": "To strive, struggle — to fight hand to hand.",
+          "anchor": "Leviticus 24:10",
+          "en": "strove"
         }
       ]
     },
@@ -5405,7 +5746,8 @@
         "distress",
         "oppress",
         "oppression",
-        "taskmasters"
+        "taskmasters",
+        "harshness"
       ],
       "intro": "עָנָה (anah) is to press down, to afflict, to humble — Egypt will ‘afflict’ Israel (15:13); Sarai ‘dealt harshly’ with Hagar (16:6); and in its reflexive form it means to humble oneself, to ‘submit’ (16:9). עֳנִי (oni) is affliction, misery — the LORD ‘heard your affliction’ (16:11) and ‘saw the affliction of my people’ in Egypt (Exodus 3:7). עָנִי (ani) is the poor, the afflicted one, whom God’s law protects (Exodus 22:25). The God of the Bible hears the afflicted.",
       "members": [
@@ -5468,6 +5810,30 @@
           "sense": "Weak, thin, low; the poor and powerless.",
           "anchor": "Exodus 23:3",
           "en": "poor man"
+        },
+        {
+          "strongs": "H6231",
+          "sense": "To oppress — to press upon, defraud, extort, especially the weak.",
+          "anchor": "Leviticus 19:13",
+          "en": "oppress"
+        },
+        {
+          "strongs": "H6233",
+          "sense": "Oppression, extortion — what is gained by pressing others.",
+          "anchor": "Leviticus 6:4",
+          "en": "oppression"
+        },
+        {
+          "strongs": "H6531",
+          "sense": "Harshness, ruthlessness — crushing severity, as Egypt treated Israel.",
+          "anchor": "Leviticus 25:43",
+          "en": "harshness"
+        },
+        {
+          "strongs": "H4134",
+          "sense": "To become poor — to sink low, to be made weak.",
+          "anchor": "Leviticus 25:25",
+          "en": "becomes poor"
         }
       ]
     },
@@ -5724,6 +6090,12 @@
           "sense": "That which first opens the womb; a firstling.",
           "anchor": "Exodus 34:19",
           "en": "opens"
+        },
+        {
+          "strongs": "H1069",
+          "sense": "To make firstborn — to give the birthright, or to bear the first fruit.",
+          "anchor": "Leviticus 27:26",
+          "en": "made"
         }
       ]
     },
@@ -5735,7 +6107,8 @@
         "young lady",
         "virgin",
         "maiden",
-        "ladies"
+        "ladies",
+        "virginity"
       ],
       "intro": "נַעֲרָה (naarah) is a girl, a young woman — the feminine of נַעַר, boy: ‘the young lady to whom I will say’ (24:14). בְּתוּלָה (betulah) is a virgin, a young woman not yet married: ‘a virgin. No man had known her’ (24:16). עַלְמָה (almah) is a maiden of marriageable age (24:43) — the word of Isaiah’s sign, ‘the almah shall conceive’, which Matthew reads with the Greek παρθένος, virgin. Genesis 24 uses all three of Rebekah.",
       "members": [
@@ -5756,6 +6129,12 @@
           "sense": "A maiden, a young woman of marriageable age.",
           "anchor": "Genesis 24:43",
           "en": "maiden"
+        },
+        {
+          "strongs": "H1331",
+          "sense": "Virginity — the state of a maiden not yet married.",
+          "anchor": "Leviticus 21:13",
+          "en": "virginity"
         }
       ]
     },
@@ -5852,7 +6231,9 @@
         "deceit",
         "conspired",
         "lying",
-        "treacherously"
+        "treacherously",
+        "deal falsely",
+        "deceive"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -5903,6 +6284,62 @@
           "sense": "To deal treacherously, to betray a trust.",
           "anchor": "Malachi 2:10",
           "en": "deal treacherously"
+        },
+        {
+          "strongs": "H3584",
+          "sense": "To deal falsely, deny, lie — to be untrue in word.",
+          "anchor": "Leviticus 6:2",
+          "en": "deals falsely"
+        },
+        {
+          "strongs": "H8266",
+          "sense": "To deal falsely, to deceive — to be untrue, especially in word.",
+          "anchor": "Leviticus 19:11",
+          "en": "deceive"
+        }
+      ]
+    },
+    {
+      "id": "steal-hebrew",
+      "name": "Steal & Rob",
+      "lang": "Hebrew",
+      "english": [
+        "steal",
+        "thief",
+        "rob",
+        "robbery"
+      ],
+      "intro": "Hebrew separates taking by stealth from taking by force. גָּנַב (ganav) is to steal secretly — and, figuratively, to ‘steal the heart’, to deceive; גַּנָּב (gannav) is the thief. גָּזַל (gazal) is to seize openly, to rob by force, with its nouns גָּזֵל and גְּזֵלָה, robbery. The law treats both as sins against God as well as the neighbor, to be repaired with restitution (Leviticus 6:1–7).",
+      "members": [
+        {
+          "strongs": "H1589",
+          "sense": "To steal — to take secretly; figuratively, to deceive (‘steal the heart’).",
+          "anchor": "Exodus 20:15",
+          "en": "steal"
+        },
+        {
+          "strongs": "H1590",
+          "sense": "A thief — one who steals by stealth.",
+          "anchor": "Exodus 22:2",
+          "en": "thief"
+        },
+        {
+          "strongs": "H1497",
+          "sense": "To rob — to seize by force, openly.",
+          "anchor": "Leviticus 19:13",
+          "en": "rob"
+        },
+        {
+          "strongs": "H1498",
+          "sense": "Robbery — what is seized by force.",
+          "anchor": "Leviticus 6:2",
+          "en": "robbery"
+        },
+        {
+          "strongs": "H1500",
+          "sense": "Robbery, plunder — the thing taken by force.",
+          "anchor": "Leviticus 6:4",
+          "en": "robbery"
         }
       ]
     },
@@ -5913,7 +6350,8 @@
       "english": [
         "hate",
         "hated",
-        "hate us"
+        "hate us",
+        "abhor"
       ],
       "intro": "שָׂנֵא (sane) is to hate — the common word for active dislike and rejection: Joseph’s brothers ‘hated him’ (37:4). It can also mean ‘to love less’, to set aside in favour of another. שָׂטַם (satam) is to hold a grudge, to nurse a lasting hostility — related to שָׂטַן (satan), to oppose: ‘Esau hated Jacob’ (27:41), and the brothers fear ‘Joseph will hate us’ (50:15). sane is the feeling; satam is the grudge kept.",
       "members": [
@@ -5928,6 +6366,12 @@
           "sense": "To hold a grudge, to bear lasting hostility against someone.",
           "anchor": "Genesis 27:41",
           "en": "hated"
+        },
+        {
+          "strongs": "H1602",
+          "sense": "To abhor — to loathe, reject with disgust.",
+          "anchor": "Leviticus 26:11",
+          "en": "abhor"
         }
       ]
     },
@@ -5976,7 +6420,8 @@
       "lang": "Hebrew",
       "english": [
         "wine",
-        "new wine"
+        "new wine",
+        "strong drink"
       ],
       "intro": "יַיִן (yayin) is wine, fermented — the drink of feasts and offerings, and of drunkenness: Noah ‘drank of the wine’ (9:21); Melchizedek brought bread and wine (14:18). תִּירוֹשׁ (tirosh) is new wine, fresh grape juice just pressed — a sign of the harvest blessing: ‘plenty of grain and new wine’ (27:28). yayin is in the cup; tirosh is in the vat.",
       "members": [
@@ -5991,6 +6436,12 @@
           "sense": "New wine, fresh grape juice — the harvest’s blessing.",
           "anchor": "Genesis 27:28",
           "en": "new wine"
+        },
+        {
+          "strongs": "H7941",
+          "sense": "Strong drink — any intoxicating drink other than grape wine, such as beer.",
+          "anchor": "Leviticus 10:9",
+          "en": "strong drink"
         }
       ]
     },
@@ -6002,7 +6453,8 @@
         "company",
         "congregation",
         "assembly",
-        "convocation"
+        "convocation",
+        "solemn assembly"
       ],
       "intro": "קָהָל (qahal) is an assembly called together — a gathered company: Isaac prays that Jacob will become ‘a company of peoples’ (28:3). In the Greek Old Testament it is usually ἐκκλησία, the word the New Testament uses for the church. עֵדָה (edah) is the congregation as a standing community, appointed and accountable: ‘all the congregation of Israel’ (Exodus 12:3). Exodus 12:6 puts both together: ‘the whole assembly of the congregation’.",
       "members": [
@@ -6029,6 +6481,12 @@
           "sense": "To assemble, to gather as a congregation.",
           "anchor": "Exodus 32:1",
           "en": "gathered"
+        },
+        {
+          "strongs": "H6116",
+          "sense": "A solemn assembly — a closing gathering at the end of a festival.",
+          "anchor": "Leviticus 23:36",
+          "en": "solemn assembly"
         }
       ]
     },
@@ -6076,7 +6534,8 @@
       "english": [
         "praise",
         "praised",
-        "praises"
+        "praises",
+        "thanksgiving"
       ],
       "intro": "הָלַל (halal) is to praise, to boast, to make a shining show of someone — the root of ‘hallelujah’: Pharaoh’s princes ‘praised’ Sarai’s beauty (12:15). יָדָה (yadah) is to praise by confessing, to give thanks — at root ‘to throw out the hand’, acknowledging openly: ‘This time will I praise Yahweh’ (29:35), and so Judah’s name; ‘Judah, your brothers will praise you’ (49:8). halal celebrates; yadah confesses and thanks.",
       "members": [
@@ -6103,6 +6562,18 @@
           "sense": "Praise, a song of praise; a praiseworthy deed.",
           "anchor": "Exodus 15:11",
           "en": "praises"
+        },
+        {
+          "strongs": "H8426",
+          "sense": "Thanksgiving — a sacrifice or song of thanks, from יָדָה (yadah), to praise or confess.",
+          "anchor": "Leviticus 7:12",
+          "en": "thanksgiving"
+        },
+        {
+          "strongs": "H1974",
+          "sense": "Praise, rejoicing — a celebration of thanksgiving, especially for harvest.",
+          "anchor": "Leviticus 19:24",
+          "en": "praise"
         }
       ]
     },
@@ -6258,6 +6729,12 @@
           "sense": "A silver trumpet.",
           "anchor": "Numbers 10:2",
           "en": "trumpets"
+        },
+        {
+          "strongs": "H8643",
+          "sense": "A shout, a trumpet blast — a loud acclamation of joy or alarm.",
+          "anchor": "Leviticus 23:24",
+          "en": "blowing of trumpets"
         }
       ]
     },
@@ -6418,7 +6895,11 @@
         "defiled",
         "purify",
         "abomination",
-        "wash"
+        "wash",
+        "uncleanness",
+        "detest",
+        "impurity",
+        "cleansing"
       ],
       "intro": "טָהוֹר (tahor) is clean, pure — fit to come near God: Noah took seven pairs of ‘every clean animal’ (7:2). טָמֵא (tame) is the opposite: as an adjective, unclean, unfit for God’s presence (Haggai 2:13); as a verb, to defile, to make unclean — the word used three times of what Shechem did to Dinah (34:5, 13, 27). Clean and unclean are not about hygiene but about fitness to belong to the holy God. תּוֹעֵבָה (toevah) is an abomination — something detestable, morally or ritually abhorrent: shepherds were ‘an abomination to the Egyptians’ (Genesis 46:34), and Israel’s sacrifices would be one too (Exodus 8:26).",
       "members": [
@@ -6475,6 +6956,48 @@
           "sense": "To wash clothes, to launder (by treading).",
           "anchor": "Exodus 19:10",
           "en": "wash"
+        },
+        {
+          "strongs": "H2932",
+          "sense": "Uncleanness, ritual impurity.",
+          "anchor": "Leviticus 5:3",
+          "en": "uncleanness"
+        },
+        {
+          "strongs": "H6292",
+          "sense": "A foul thing — sacrificial meat left too long, rendered unacceptable.",
+          "anchor": "Leviticus 7:18",
+          "en": "abomination"
+        },
+        {
+          "strongs": "H8263",
+          "sense": "A detestable thing — something loathsome, especially unclean creatures.",
+          "anchor": "Leviticus 7:21",
+          "en": "abomination"
+        },
+        {
+          "strongs": "H8262",
+          "sense": "To detest — to treat as loathsome; also, to make oneself abominable.",
+          "anchor": "Leviticus 11:11",
+          "en": "detest"
+        },
+        {
+          "strongs": "H2933",
+          "sense": "To be defiled — to become impure.",
+          "anchor": "Leviticus 11:43",
+          "en": "defiled"
+        },
+        {
+          "strongs": "H5079",
+          "sense": "Impurity, especially menstrual impurity; also, something to be removed as unclean.",
+          "anchor": "Leviticus 12:2",
+          "en": "monthly period"
+        },
+        {
+          "strongs": "H2893",
+          "sense": "Cleansing, purification — the act or rite of making clean.",
+          "anchor": "Leviticus 13:7",
+          "en": "cleansing"
         }
       ]
     },
@@ -6570,6 +7093,12 @@
           "sense": "A memorial, a reminder.",
           "anchor": "Exodus 12:14",
           "en": "memorial"
+        },
+        {
+          "strongs": "H234",
+          "sense": "A memorial portion; the part of an offering that ‘reminds’.",
+          "anchor": "Leviticus 2:2",
+          "en": "memorial"
         }
       ]
     },
@@ -6614,7 +7143,9 @@
         "diseases",
         "healed",
         "heals",
-        "leprous"
+        "leprous",
+        "leprosy",
+        "boil"
       ],
       "intro": "חָלָה (chalah) is to be sick, weak, worn down: ‘your father is sick’ (48:1). מַחֲלֶה (machaleh) is sickness, disease: ‘I will put none of the diseases on you’ (Exodus 15:26). רָפָא (rapha) is to heal — properly to mend, to stitch together: ‘God healed Abimelech’ (20:17), and ‘I am Yahweh who heals you’ (Exodus 15:26). Weakness and disease are real; the God who heals is greater.",
       "members": [
@@ -6641,6 +7172,18 @@
           "sense": "To be stricken with a skin disease, leprous.",
           "anchor": "Exodus 4:6",
           "en": "leprous"
+        },
+        {
+          "strongs": "H6883",
+          "sense": "Skin disease (traditionally ‘leprosy’) — a range of visible skin conditions, and mould on cloth or walls, that made a person or thing ritually unclean.",
+          "anchor": "Leviticus 13:2",
+          "en": "leprosy"
+        },
+        {
+          "strongs": "H7822",
+          "sense": "A boil — an inflamed sore or ulcer.",
+          "anchor": "Leviticus 13:18",
+          "en": "boil"
         }
       ]
     },
@@ -6679,6 +7222,49 @@
           "sense": "The redemption price, a ransom for a life.",
           "anchor": "Exodus 21:30",
           "en": "redemption"
+        },
+        {
+          "strongs": "H1353",
+          "sense": "Redemption — the right and act of buying back what was lost by a near kinsman.",
+          "anchor": "Leviticus 25:24",
+          "en": "redemption"
+        }
+      ]
+    },
+    {
+      "id": "free-hebrew",
+      "name": "Free, Liberty & Release",
+      "lang": "Hebrew",
+      "english": [
+        "free",
+        "freedom",
+        "liberty"
+      ],
+      "intro": "Hebrew has several words for freedom. חָפְשִׁי (chophshi) is ‘free’ — a slave released (Exodus 21:2); חֻפְשָׁה (chuphshah) is the freedom itself and חָפַשׁ (chaphash) the verb, to be set free. דְּרוֹר (deror) is ‘liberty’ proclaimed at the Jubilee (Leviticus 25:10) — literally a free flowing, like myrrh that flows on its own (Exodus 30:23). Isaiah announces it for the Servant's mission, and Jesus reads it in Nazareth: ‘to proclaim release to the captives’ (Luke 4:18).",
+      "members": [
+        {
+          "strongs": "H1865",
+          "sense": "Liberty, release — a free flowing; the Jubilee proclamation of freedom.",
+          "anchor": "Leviticus 25:10",
+          "en": "liberty"
+        },
+        {
+          "strongs": "H2670",
+          "sense": "Free — released from slavery or obligation.",
+          "anchor": "Exodus 21:2",
+          "en": "free"
+        },
+        {
+          "strongs": "H2668",
+          "sense": "Freedom — liberty from slavery.",
+          "anchor": "Leviticus 19:20",
+          "en": "freedom"
+        },
+        {
+          "strongs": "H2666",
+          "sense": "To be set free — to be released, given freedom.",
+          "anchor": "Leviticus 19:20",
+          "en": "free"
         }
       ]
     },
@@ -6905,6 +7491,12 @@
           "sense": "Urim, ‘lights’: the oracle kept in the breastplate.",
           "anchor": "Exodus 28:30",
           "en": "Urim"
+        },
+        {
+          "strongs": "H3974",
+          "sense": "A light, luminary — a light-giver: the sun and moon, or the lamp of the sanctuary.",
+          "anchor": "Leviticus 24:2",
+          "en": "light"
         }
       ]
     },
@@ -6972,6 +7564,12 @@
           "sense": "A blow, a plague; a stumbling.",
           "anchor": "Exodus 12:13",
           "en": "plague"
+        },
+        {
+          "strongs": "H4347",
+          "sense": "A blow, wound, plague — a stroke of judgment.",
+          "anchor": "Leviticus 26:21",
+          "en": "plagues"
         }
       ]
     },
@@ -7008,7 +7606,11 @@
         "magicians",
         "sorcerers",
         "enchantments",
-        "sorceress"
+        "sorceress",
+        "divination",
+        "sorcery",
+        "medium",
+        "wizard"
       ],
       "intro": "Egypt’s court had its experts in the occult, and Hebrew names them precisely. חַרְטֹם (chartom) is a magician-priest, a scribe skilled in sacred writings and omens — Pharaoh’s ‘magicians’ who could not interpret his dreams (Genesis 41:8) and who imitate Moses’ signs (Exodus 7:11). כָּשַׁף (kashaph) is to practise sorcery, to whisper spells — ‘sorcerers’ (Exodus 7:11), and Israel must ‘not allow a sorceress to live’ (Exodus 22:18). לַהַט (lahat) and לָט (lat) are ‘secret arts’, hidden enchantments (Exodus 7:11, 22; 8:7). The magicians copy God’s signs for a while — but they cannot reverse them, and soon they confess ‘This is God’s finger’ (8:19).",
       "members": [
@@ -7035,6 +7637,30 @@
           "sense": "Secrecy; secret arts, enchantments.",
           "anchor": "Exodus 7:22",
           "en": "enchantments"
+        },
+        {
+          "strongs": "H5172",
+          "sense": "To practise divination, to use enchantments — to seek omens.",
+          "anchor": "Leviticus 19:26",
+          "en": "enchantments"
+        },
+        {
+          "strongs": "H6049",
+          "sense": "To practise sorcery — soothsaying, reading signs in the clouds.",
+          "anchor": "Leviticus 19:26",
+          "en": "sorcery"
+        },
+        {
+          "strongs": "H178",
+          "sense": "A medium — one who claims to call up the spirits of the dead.",
+          "anchor": "Leviticus 19:31",
+          "en": "mediums"
+        },
+        {
+          "strongs": "H3049",
+          "sense": "A wizard, spiritist — a ‘knowing one’ who claims hidden knowledge from spirits.",
+          "anchor": "Leviticus 19:31",
+          "en": "wizards"
         }
       ]
     },
@@ -7218,6 +7844,31 @@
           "sense": "To test, to examine as metal is assayed; to prove.",
           "anchor": "Genesis 42:15",
           "en": "tested"
+        }
+      ]
+    },
+    {
+      "id": "discipline-hebrew",
+      "name": "Discipline & Chastise",
+      "lang": "Hebrew",
+      "english": [
+        "discipline",
+        "chastise",
+        "chastisement"
+      ],
+      "intro": "Hebrew יָסַר (yasar) is to discipline — to correct, instruct and, when needed, chastise, as a father trains a son (Deuteronomy 8:5). מוּסָר (musar) is the discipline itself: correction, instruction, warning. In Leviticus 26 God disciplines Israel step by step, each time aiming at repentance, not destruction.",
+      "members": [
+        {
+          "strongs": "H3256",
+          "sense": "To discipline, chastise — to correct and instruct, by words or by blows.",
+          "anchor": "Leviticus 26:18",
+          "en": "chastise"
+        },
+        {
+          "strongs": "H4148",
+          "sense": "Discipline, chastisement — correction and instruction.",
+          "anchor": "Deuteronomy 11:2",
+          "en": "chastisement"
         }
       ]
     },

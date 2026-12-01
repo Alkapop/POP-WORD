@@ -1,0 +1,2268 @@
+{
+  "type": "chapterStudy",
+  "book": "Leviticus",
+  "chapter": 11,
+  "chapterTitle": "Clean and Unclean Animals",
+  "themeTitle": "“Be Holy; for I Am Holy”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Yahweh spoke to Moses and to Aaron, saying to them,",
+      "understanding": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן, “Yahweh spoke to Moses and to Aaron, saying to them,” — יְהֹוָה, from the god-names family: Yahweh; דָבַר, spoke; מֹשֶׁה, Moses; אַהֲרֹן, Aaron — both, since priests must teach these distinctions (10:10–11); אָמַר, saying.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H175",
+          "hebrew": "אַהֲרוֹן",
+          "translit": "ʼAhărôwn",
+          "english": "Aaron"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "“Speak to the children of Israel, saying, ‘These are the living things which you may eat among all the animals that are on the earth.",
+      "understanding": "זֹאת הַחַיָּה אֲשֶׁר תֹּאכְלוּ, ““Speak to the children of Israel, saying, ‘These are the living things which you may eat among all the animals that are on the earth.” — דָבַר, Speak; בֵּן, children; יִשְׂרָאֵל, Israel; אָמַר, saying; חַי (chay), from the Hebrew life family: living things — as distinct from נֶפֶשׁ (nephesh), a living being; אָכַל, eat; בְּהֵמָה, animals — larger land animals; אֶרֶץ (erets), from the Hebrew earth family: earth.",
+      "words": [
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "Speak"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "living things"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "animals"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Whatever parts the hoof, and is cloven-footed, and chews the cud among the animals, that you may eat.",
+      "understanding": "מַפְרֶסֶת פַּרְסָה וְשֹׁסַעַת שֶׁסַע פְּרָסֹת מַעֲלַת גֵּרָה, “Whatever parts the hoof, and is cloven-footed, and chews the cud among the animals, that you may eat.” — פָּרַס, parts — splits; פַּרְסָה, hoof; שָׁסַע, cloven-footed — ‘splitting a split’, fully divided; עָלָה, chews — ‘brings up’; גֵּרָה, cud; בְּהֵמָה, animals; אָכַל, eat. Two signs together: the cattle, sheep and goats of Israel's own flocks.",
+      "words": [
+        {
+          "strongs": "H6536",
+          "hebrew": "פָּרַס",
+          "translit": "pâraç",
+          "english": "parts"
+        },
+        {
+          "strongs": "H6541",
+          "hebrew": "פַּרְסָה",
+          "translit": "parçâh",
+          "english": "hoof"
+        },
+        {
+          "strongs": "H8156",
+          "hebrew": "שָׁסַע",
+          "translit": "shâçaʻ",
+          "english": "cloven-footed"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "chews"
+        },
+        {
+          "strongs": "H1625",
+          "hebrew": "גֵּרָה",
+          "translit": "gêrâh",
+          "english": "cud"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "animals"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "“‘Nevertheless these you shall not eat of those that chew the cud, or of those who part the hoof: the camel, because he chews the cud but doesn’t have a parted hoof, he is unclean to you.",
+      "understanding": "אֶת־הַגָּמָל, ““‘Nevertheless these you shall not eat of those that chew the cud, or of those who part the hoof: the camel, because he chews the cud but doesn’t have a parted hoof, he is unclean to you.” — אָכַל, eat; עָלָה, chew — ‘bring up’; גֵּרָה, cud; פָּרַס, part; פַּרְסָה, hoof; גָּמָל, camel — its foot is padded, not truly divided; טָמֵא (tame), from the Hebrew clean family: unclean.",
+      "words": [
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "chew"
+        },
+        {
+          "strongs": "H1625",
+          "hebrew": "גֵּרָה",
+          "translit": "gêrâh",
+          "english": "cud"
+        },
+        {
+          "strongs": "H6536",
+          "hebrew": "פָּרַס",
+          "translit": "pâraç",
+          "english": "part"
+        },
+        {
+          "strongs": "H6541",
+          "hebrew": "פַּרְסָה",
+          "translit": "parçâh",
+          "english": "hoof"
+        },
+        {
+          "strongs": "H1581",
+          "hebrew": "גָּמָל",
+          "translit": "gâmâl",
+          "english": "camel"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "The cony, because he chews the cud but doesn’t have a parted hoof, he is unclean to you.",
+      "understanding": "וְאֶת־הַשָּׁפָן, “The cony, because he chews the cud but doesn’t have a parted hoof, he is unclean to you.” — שָׁפָן, cony — the rock hyrax; עָלָה, chews; גֵּרָה, cud — the hyrax's chewing motion looks like rumination: the law classifies by what is seen, not by modern zoology; פָּרַס, parted; פַּרְסָה, hoof; טָמֵא (tame), from the Hebrew clean family: unclean.",
+      "words": [
+        {
+          "strongs": "H8227",
+          "hebrew": "שָׁפָן",
+          "translit": "shâphân",
+          "english": "cony"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "chews"
+        },
+        {
+          "strongs": "H1625",
+          "hebrew": "גֵּרָה",
+          "translit": "gêrâh",
+          "english": "cud"
+        },
+        {
+          "strongs": "H6536",
+          "hebrew": "פָּרַס",
+          "translit": "pâraç",
+          "english": "parted"
+        },
+        {
+          "strongs": "H6541",
+          "hebrew": "פַּרְסָה",
+          "translit": "parçâh",
+          "english": "hoof"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "The hare, because she chews the cud but doesn’t part the hoof, she is unclean to you.",
+      "understanding": "וְאֶת־הָאַרְנֶבֶת, “The hare, because she chews the cud but doesn’t part the hoof, she is unclean to you.” — אַרְנֶבֶת, hare; עָלָה, chews; גֵּרָה, cud — again by appearance; פָּרַס, part; פַּרְסָה, hoof; טָמֵא (tame), from the Hebrew clean family: unclean.",
+      "words": [
+        {
+          "strongs": "H768",
+          "hebrew": "אַרְנֶבֶת",
+          "translit": "ʼarnebeth",
+          "english": "hare"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "chews"
+        },
+        {
+          "strongs": "H1625",
+          "hebrew": "גֵּרָה",
+          "translit": "gêrâh",
+          "english": "cud"
+        },
+        {
+          "strongs": "H6536",
+          "hebrew": "פָּרַס",
+          "translit": "pâraç",
+          "english": "part"
+        },
+        {
+          "strongs": "H6541",
+          "hebrew": "פַּרְסָה",
+          "translit": "parçâh",
+          "english": "hoof"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "The pig, because he has a split hoof, and is cloven-footed, but doesn’t chew the cud, he is unclean to you.",
+      "understanding": "וְאֶת־הַחֲזִיר, “The pig, because he has a split hoof, and is cloven-footed, but doesn’t chew the cud, he is unclean to you.” — חֲזִיר, pig — the opposite case: a true split hoof but no cud; פָּרַס, split; פַּרְסָה, hoof; שָׁסַע, cloven-footed; גֵּרָה, cud; טָמֵא (tame), from the Hebrew clean family: unclean. The pig was also prominent in pagan rites (cf. Isaiah 65:4).",
+      "words": [
+        {
+          "strongs": "H2386",
+          "hebrew": "חֲזִיר",
+          "translit": "chăzîyr",
+          "english": "pig"
+        },
+        {
+          "strongs": "H6536",
+          "hebrew": "פָּרַס",
+          "translit": "pâraç",
+          "english": "split"
+        },
+        {
+          "strongs": "H6541",
+          "hebrew": "פַּרְסָה",
+          "translit": "parçâh",
+          "english": "hoof"
+        },
+        {
+          "strongs": "H8156",
+          "hebrew": "שָׁסַע",
+          "translit": "shâçaʻ",
+          "english": "cloven-footed"
+        },
+        {
+          "strongs": "H1625",
+          "hebrew": "גֵּרָה",
+          "translit": "gêrâh",
+          "english": "cud"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Of their meat you shall not eat, and their carcasses you shall not touch; they are unclean to you.",
+      "understanding": "וּבְנִבְלָתָם לֹא תִגָּעוּ, “Of their meat you shall not eat, and their carcasses you shall not touch; they are unclean to you.” — בָּשָׂר, meat; אָכַל, eat; נְבֵלָה, carcasses; נָגַע, touch; טָמֵא (tame), from the Hebrew clean family: unclean.",
+      "words": [
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "meat"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcasses"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touch"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "“‘These you may eat of all that are in the waters: whatever has fins and scales in the waters, in the seas, and in the rivers, that you may eat.",
+      "understanding": "סְנַפִּיר וְקַשְׂקֶשֶׂת, ““‘These you may eat of all that are in the waters: whatever has fins and scales in the waters, in the seas, and in the rivers, that you may eat.” — אָכַל, eat — twice; מַיִם, waters — twice; סְנַפִּיר, fins; קַשְׂקֶשֶׂת, scales — the normal fish; יָם, seas; נַחַל, rivers.",
+      "words": [
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "waters"
+        },
+        {
+          "strongs": "H5579",
+          "hebrew": "סְנַפִּיר",
+          "translit": "çᵉnappîyr",
+          "english": "fins"
+        },
+        {
+          "strongs": "H7193",
+          "hebrew": "קַשְׂקֶשֶׂת",
+          "translit": "qasqeseth",
+          "english": "scales"
+        },
+        {
+          "strongs": "H3220",
+          "hebrew": "יָם",
+          "translit": "yâm",
+          "english": "seas"
+        },
+        {
+          "strongs": "H5158",
+          "hebrew": "נַחַל",
+          "translit": "nachal",
+          "english": "rivers"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "All that don’t have fins and scales in the seas, and in the rivers, of all that move in the waters, and of all the living creatures that are in the waters, they are an abomination to you,",
+      "understanding": "שֶׁקֶץ הֵם לָכֶם, “All that don’t have fins and scales in the seas, and in the rivers, of all that move in the waters, and of all the living creatures that are in the waters, they are an abomination to you,” — סְנַפִּיר, fins; קַשְׂקֶשֶׂת, scales; יָם, seas; נַחַל, rivers; שֶׁרֶץ, move — ‘swarmers’; מַיִם, waters — twice; נֶפֶשׁ (nephesh), from the Hebrew life family: creatures — and חַי (chay), from the Hebrew life family: living — ‘living souls’, the phrase of Genesis 1:20–21; שֶׁקֶץ (sheqets), from the Hebrew clean family: abomination — a detestable creature, as distinct from תּוֹעֵבָה (toevah), a moral abomination. Shellfish, eels and the like.",
+      "words": [
+        {
+          "strongs": "H5579",
+          "hebrew": "סְנַפִּיר",
+          "translit": "çᵉnappîyr",
+          "english": "fins"
+        },
+        {
+          "strongs": "H7193",
+          "hebrew": "קַשְׂקֶשֶׂת",
+          "translit": "qasqeseth",
+          "english": "scales"
+        },
+        {
+          "strongs": "H3220",
+          "hebrew": "יָם",
+          "translit": "yâm",
+          "english": "seas"
+        },
+        {
+          "strongs": "H5158",
+          "hebrew": "נַחַל",
+          "translit": "nachal",
+          "english": "rivers"
+        },
+        {
+          "strongs": "H8318",
+          "hebrew": "שֶׁרֶץ",
+          "translit": "sherets",
+          "english": "move"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "waters"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "creatures"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "living"
+        },
+        {
+          "strongs": "H8263",
+          "hebrew": "שֶׁקֶץ",
+          "translit": "sheqets",
+          "english": "abomination"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "and you shall detest them. You shall not eat of their meat, and you shall detest their carcasses.",
+      "understanding": "וְשֶׁקֶץ יִהְיוּ לָכֶם, “and you shall detest them. You shall not eat of their meat, and you shall detest their carcasses.” — שֶׁקֶץ (sheqets), from the Hebrew clean family: detest — ‘they shall be a detestable thing to you’; בָּשָׂר, meat; אָכַל, eat; שָׁקַץ (shaqats), from the Hebrew clean family: detest — the verb of שֶׁקֶץ — ‘you shall detest their carcasses’; נְבֵלָה, carcasses.",
+      "words": [
+        {
+          "strongs": "H8263",
+          "hebrew": "שֶׁקֶץ",
+          "translit": "sheqets",
+          "english": "detest"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "meat"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H8262",
+          "hebrew": "שָׁקַץ",
+          "translit": "shâqats",
+          "english": "detest their carcasses"
+        },
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcasses"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Whatever has no fins nor scales in the waters, that is an abomination to you.",
+      "understanding": "שֶׁקֶץ הוּא לָכֶם, “Whatever has no fins nor scales in the waters, that is an abomination to you.” — סְנַפִּיר, fins; קַשְׂקֶשֶׂת, scales; מַיִם, waters; שֶׁקֶץ (sheqets), from the Hebrew clean family: abomination — a detestable creature, as distinct from תּוֹעֵבָה (toevah), a moral abomination.",
+      "words": [
+        {
+          "strongs": "H5579",
+          "hebrew": "סְנַפִּיר",
+          "translit": "çᵉnappîyr",
+          "english": "fins"
+        },
+        {
+          "strongs": "H7193",
+          "hebrew": "קַשְׂקֶשֶׂת",
+          "translit": "qasqeseth",
+          "english": "scales"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "waters"
+        },
+        {
+          "strongs": "H8263",
+          "hebrew": "שֶׁקֶץ",
+          "translit": "sheqets",
+          "english": "abomination"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "“‘These you shall detest among the birds; they shall not be eaten, they are an abomination: the eagle, and the vulture, and the black vulture,",
+      "understanding": "אֶת־הַנֶּשֶׁר וְאֶת־הַפֶּרֶס, ““‘These you shall detest among the birds; they shall not be eaten, they are an abomination: the eagle, and the vulture, and the black vulture,” — שָׁקַץ (shaqats), from the Hebrew clean family: detest; עוֹף, birds; אָכַל, eaten; שֶׁקֶץ (sheqets), from the Hebrew clean family: abomination; נֶשֶׁר, eagle — or griffon vulture; פֶּרֶס, vulture — ‘breaker’, perhaps the bearded vulture; עׇזְנִיָּה, black vulture. Most forbidden birds are birds of prey and scavengers, which eat flesh with blood and carrion.",
+      "words": [
+        {
+          "strongs": "H8262",
+          "hebrew": "שָׁקַץ",
+          "translit": "shâqats",
+          "english": "detest"
+        },
+        {
+          "strongs": "H5775",
+          "hebrew": "עוֹף",
+          "translit": "ʻôwph",
+          "english": "birds"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eaten"
+        },
+        {
+          "strongs": "H8263",
+          "hebrew": "שֶׁקֶץ",
+          "translit": "sheqets",
+          "english": "abomination"
+        },
+        {
+          "strongs": "H5404",
+          "hebrew": "נֶשֶׁר",
+          "translit": "nesher",
+          "english": "eagle"
+        },
+        {
+          "strongs": "H6538",
+          "hebrew": "פֶּרֶס",
+          "translit": "pereç",
+          "english": "vulture"
+        },
+        {
+          "strongs": "H5822",
+          "hebrew": "עׇזְנִיָּה",
+          "translit": "ʻoznîyâh",
+          "english": "black vulture"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "and the red kite, any kind of black kite,",
+      "understanding": "וְאֶת־הַדָּאָה וְאֶת־הָאַיָּה לְמִינָהּ, “and the red kite, any kind of black kite,” — דָּאָה, red kite — ‘swooper’; אַיָּה, black kite — ‘screamer’; מִין, kind — ‘after its kind’, the creation phrase of Genesis 1.",
+      "words": [
+        {
+          "strongs": "H1676",
+          "hebrew": "דָּאָה",
+          "translit": "dâʼâh",
+          "english": "red kite"
+        },
+        {
+          "strongs": "H344",
+          "hebrew": "אַיָּה",
+          "translit": "ʼayâh",
+          "english": "black kite"
+        },
+        {
+          "strongs": "H4327",
+          "hebrew": "מִין",
+          "translit": "mîyn",
+          "english": "kind"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "any kind of raven,",
+      "understanding": "אֵת כָּל־עֹרֵב לְמִינוֹ, “any kind of raven,” — עֹרֵב, raven — the bird Noah released (Genesis 8:7), a carrion-eater; מִין, kind.",
+      "words": [
+        {
+          "strongs": "H6158",
+          "hebrew": "עֹרֵב",
+          "translit": "ʻôrêb",
+          "english": "raven"
+        },
+        {
+          "strongs": "H4327",
+          "hebrew": "מִין",
+          "translit": "mîyn",
+          "english": "kind"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "the horned owl, the screech owl, and the gull, any kind of hawk,",
+      "understanding": "וְאֵת בַּת הַיַּעֲנָה, “the horned owl, the screech owl, and the gull, any kind of hawk,” — יַעֲנָה, horned owl — ‘daughter of the desert’, often taken as the ostrich; תַּחְמָס, screech owl; שַׁחַף, gull; נֵץ, hawk; מִין, kind. The exact species of many of these birds are uncertain; translations differ widely.",
+      "words": [
+        {
+          "strongs": "H3284",
+          "hebrew": "יַעֲנָה",
+          "translit": "yaʻănâh",
+          "english": "horned owl"
+        },
+        {
+          "strongs": "H8464",
+          "hebrew": "תַּחְמָס",
+          "translit": "tachmâç",
+          "english": "screech owl"
+        },
+        {
+          "strongs": "H7828",
+          "hebrew": "שַׁחַף",
+          "translit": "shachaph",
+          "english": "gull"
+        },
+        {
+          "strongs": "H5322",
+          "hebrew": "נֵץ",
+          "translit": "nêts",
+          "english": "hawk"
+        },
+        {
+          "strongs": "H4327",
+          "hebrew": "מִין",
+          "translit": "mîyn",
+          "english": "kind"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "the little owl, the cormorant, the great owl,",
+      "understanding": "וְאֶת־הַכּוֹס וְאֶת־הַשָּׁלָךְ, “the little owl, the cormorant, the great owl,” — כּוֹס, little owl — the same word as ‘cup’; שָׁלָךְ, cormorant — ‘plunger’; יַנְשׁוּף, great owl.",
+      "words": [
+        {
+          "strongs": "H3563",
+          "hebrew": "כּוֹס",
+          "translit": "kôwç",
+          "english": "little owl"
+        },
+        {
+          "strongs": "H7994",
+          "hebrew": "שָׁלָךְ",
+          "translit": "shâlâk",
+          "english": "cormorant"
+        },
+        {
+          "strongs": "H3244",
+          "hebrew": "יַנְשׁוּף",
+          "translit": "yanshûwph",
+          "english": "great owl"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "the white owl, the desert owl, the osprey,",
+      "understanding": "וְאֶת־הַתִּנְשֶׁמֶת וְאֶת־הַקָּאָת, “the white owl, the desert owl, the osprey,” — תַּנְשֶׁמֶת, white owl — ‘hard breather’, the same word as the chameleon (v. 30); קָאַת, desert owl — or pelican; רָחָם, osprey — or carrion vulture.",
+      "words": [
+        {
+          "strongs": "H8580",
+          "hebrew": "תַּנְשֶׁמֶת",
+          "translit": "tanshemeth",
+          "english": "white owl"
+        },
+        {
+          "strongs": "H6893",
+          "hebrew": "קָאַת",
+          "translit": "qâʼath",
+          "english": "desert owl"
+        },
+        {
+          "strongs": "H7360",
+          "hebrew": "רָחָם",
+          "translit": "râchâm",
+          "english": "osprey"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "the stork, any kind of heron, the hoopoe, and the bat.",
+      "understanding": "וְאֵת הַחֲסִידָה, “the stork, any kind of heron, the hoopoe, and the bat.” — חֲסִידָה, stork — ‘the kind one’, from חֶסֶד (chesed), loyal love, perhaps for its care of its young; אֲנָפָה, heron; מִין, kind; דּוּכִיפַת, hoopoe; עֲטַלֵּף, bat — counted among flying creatures by appearance.",
+      "words": [
+        {
+          "strongs": "H2624",
+          "hebrew": "חֲסִידָה",
+          "translit": "chăçîydâh",
+          "english": "stork"
+        },
+        {
+          "strongs": "H601",
+          "hebrew": "אֲנָפָה",
+          "translit": "ʼănâphâh",
+          "english": "heron"
+        },
+        {
+          "strongs": "H4327",
+          "hebrew": "מִין",
+          "translit": "mîyn",
+          "english": "kind"
+        },
+        {
+          "strongs": "H1744",
+          "hebrew": "דּוּכִיפַת",
+          "translit": "dûwkîyphath",
+          "english": "hoopoe"
+        },
+        {
+          "strongs": "H5847",
+          "hebrew": "עֲטַלֵּף",
+          "translit": "ʻăṭallêph",
+          "english": "bat"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "“‘All flying insects that walk on all fours are an abomination to you.",
+      "understanding": "כֹּל שֶׁרֶץ הָעוֹף, ““‘All flying insects that walk on all fours are an abomination to you.” — שֶׁרֶץ, flying insects — ‘swarmers of the flyers’; עוֹף, flying; הָלַךְ, walk; אַרְבַּע, all fours — walking creatures (insects have six legs, but the idiom means ‘on legs, crawling’); שֶׁקֶץ (sheqets), from the Hebrew clean family: abomination — a detestable creature, as distinct from תּוֹעֵבָה (toevah), a moral abomination.",
+      "words": [
+        {
+          "strongs": "H8318",
+          "hebrew": "שֶׁרֶץ",
+          "translit": "sherets",
+          "english": "flying insects"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walk"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "all fours"
+        },
+        {
+          "strongs": "H8263",
+          "hebrew": "שֶׁקֶץ",
+          "translit": "sheqets",
+          "english": "abomination"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "Yet you may eat these: of all winged creeping things that go on all fours, which have legs above their feet, with which to hop on the earth.",
+      "understanding": "אֲשֶׁר־לוֹ כְרָעַיִם מִמַּעַל לְרַגְלָיו, “Yet you may eat these: of all winged creeping things that go on all fours, which have legs above their feet, with which to hop on the earth.” — אָכַל, eat; עוֹף, winged; שֶׁרֶץ, creeping things; הָלַךְ, go; אַרְבַּע, all fours; כֶּרַע, legs — jointed jumping legs; רֶגֶל, feet; נָתַר, hop; אֶרֶץ (erets), from the Hebrew earth family: earth.",
+      "words": [
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H5775",
+          "hebrew": "עוֹף",
+          "translit": "ʻôwph",
+          "english": "winged"
+        },
+        {
+          "strongs": "H8318",
+          "hebrew": "שֶׁרֶץ",
+          "translit": "sherets",
+          "english": "creeping things"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "go"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "all fours"
+        },
+        {
+          "strongs": "H3767",
+          "hebrew": "כָּרָע",
+          "translit": "kârâʻ",
+          "english": "legs"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "feet"
+        },
+        {
+          "strongs": "H5425",
+          "hebrew": "נָתַר",
+          "translit": "nâthar",
+          "english": "hop"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Even of these you may eat: any kind of locust, any kind of katydid, any kind of cricket, and any kind of grasshopper.",
+      "understanding": "אֶת־הָאַרְבֶּה לְמִינוֹ, “Even of these you may eat: any kind of locust, any kind of katydid, any kind of cricket, and any kind of grasshopper.” — אָכַל, eat; אַרְבֶּה, locust — the eighth plague (Exodus 10:4); סׇלְעָם, katydid; חָרְגֹּל, cricket; חָגָב, grasshopper; מִין, kind. John the Baptist ate locusts (Mark 1:6).",
+      "words": [
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H697",
+          "hebrew": "אַרְבֶּה",
+          "translit": "ʼarbeh",
+          "english": "locust"
+        },
+        {
+          "strongs": "H5556",
+          "hebrew": "סׇלְעָם",
+          "translit": "çolʻâm",
+          "english": "katydid"
+        },
+        {
+          "strongs": "H2728",
+          "hebrew": "חָרְגֹּל",
+          "translit": "chârᵉgôl",
+          "english": "cricket"
+        },
+        {
+          "strongs": "H2284",
+          "hebrew": "חָגָב",
+          "translit": "châgâb",
+          "english": "grasshopper"
+        },
+        {
+          "strongs": "H4327",
+          "hebrew": "מִין",
+          "translit": "mîyn",
+          "english": "kind"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "But all winged creeping things which have four feet, are an abomination to you.",
+      "understanding": "שֶׁקֶץ הוּא לָכֶם, “But all winged creeping things which have four feet, are an abomination to you.” — עוֹף, winged; שֶׁרֶץ, creeping things; אַרְבַּע, four; רֶגֶל, feet; שֶׁקֶץ (sheqets), from the Hebrew clean family: abomination — a detestable creature, as distinct from תּוֹעֵבָה (toevah), a moral abomination.",
+      "words": [
+        {
+          "strongs": "H5775",
+          "hebrew": "עוֹף",
+          "translit": "ʻôwph",
+          "english": "winged"
+        },
+        {
+          "strongs": "H8318",
+          "hebrew": "שֶׁרֶץ",
+          "translit": "sherets",
+          "english": "creeping things"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "four"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "feet"
+        },
+        {
+          "strongs": "H8263",
+          "hebrew": "שֶׁקֶץ",
+          "translit": "sheqets",
+          "english": "abomination"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "“‘By these you will become unclean: whoever touches their carcass shall be unclean until the evening.",
+      "understanding": "יִטְמָא עַד־הָעָרֶב, ““‘By these you will become unclean: whoever touches their carcass shall be unclean until the evening.” — טָמֵא (tame), from the Hebrew clean family: become unclean, unclean — the verb, twice; נָגַע, touches; נְבֵלָה, carcass; עֶרֶב, evening — impurity from contact is temporary: it ends at sunset. From here (vv. 24–40) the subject is contact with dead bodies.",
+      "words": [
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "become unclean"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcass"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "Whoever carries any part of their carcass shall wash his clothes, and be unclean until the evening.",
+      "understanding": "יְכַבֵּס בְּגָדָיו, “Whoever carries any part of their carcass shall wash his clothes, and be unclean until the evening.” — נָשָׂא, carries; נְבֵלָה, carcass; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), to bathe; בֶּגֶד (beged), from the Hebrew garment family: clothes; טָמֵא (tame), from the Hebrew clean family: unclean — the verb, ‘become unclean’; עֶרֶב, evening.",
+      "words": [
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "carries"
+        },
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcass"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "“‘Every animal which parts the hoof, and is not cloven-footed, nor chews the cud, is unclean to you. Everyone who touches them shall be unclean.",
+      "understanding": "לְכָל־הַבְּהֵמָה, ““‘Every animal which parts the hoof, and is not cloven-footed, nor chews the cud, is unclean to you. Everyone who touches them shall be unclean.” — בְּהֵמָה, animal; פָּרַס, parts; פַּרְסָה, hoof; שָׁסַע, cloven-footed; עָלָה, chews; גֵּרָה, cud; טָמֵא (tame), from the Hebrew clean family: unclean — the adjective, and the verb; נָגַע, touches.",
+      "words": [
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "animal"
+        },
+        {
+          "strongs": "H6536",
+          "hebrew": "פָּרַס",
+          "translit": "pâraç",
+          "english": "parts"
+        },
+        {
+          "strongs": "H6541",
+          "hebrew": "פַּרְסָה",
+          "translit": "parçâh",
+          "english": "hoof"
+        },
+        {
+          "strongs": "H8156",
+          "hebrew": "שָׁסַע",
+          "translit": "shâçaʻ",
+          "english": "cloven-footed"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "chews"
+        },
+        {
+          "strongs": "H1625",
+          "hebrew": "גֵּרָה",
+          "translit": "gêrâh",
+          "english": "cud"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "Whatever goes on its paws, among all animals that go on all fours, they are unclean to you. Whoever touches their carcass shall be unclean until the evening.",
+      "understanding": "הוֹלֵךְ עַל־כַּפָּיו, “Whatever goes on its paws, among all animals that go on all fours, they are unclean to you. Whoever touches their carcass shall be unclean until the evening.” — הָלַךְ, goes, go; כַּף, paws — ‘palms’: cats, dogs, bears; חַי (chay), from the Hebrew life family: animals; אַרְבַּע, all fours; טָמֵא (tame), from the Hebrew clean family: unclean — adjective and verb; נָגַע, touches; נְבֵלָה, carcass; עֶרֶב, evening.",
+      "words": [
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "goes"
+        },
+        {
+          "strongs": "H3709",
+          "hebrew": "כַּף",
+          "translit": "kaph",
+          "english": "paws"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "animals"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "all fours"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcass"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "He who carries their carcass shall wash his clothes, and be unclean until the evening. They are unclean to you.",
+      "understanding": "וְהַנֹּשֵׂא אֶת־נִבְלָתָם, “He who carries their carcass shall wash his clothes, and be unclean until the evening. They are unclean to you.” — נָשָׂא, carries; נְבֵלָה, carcass; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), to bathe; בֶּגֶד (beged), from the Hebrew garment family: clothes; טָמֵא (tame), from the Hebrew clean family: unclean — verb and adjective; עֶרֶב, evening.",
+      "words": [
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "carries"
+        },
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcass"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "“‘These are they which are unclean to you among the creeping things that creep on the earth: the weasel, the rat, any kind of great lizard,",
+      "understanding": "בַּשֶּׁרֶץ הַשֹּׁרֵץ עַל־הָאָרֶץ, ““‘These are they which are unclean to you among the creeping things that creep on the earth: the weasel, the rat, any kind of great lizard,” — טָמֵא (tame), from the Hebrew clean family: unclean; שֶׁרֶץ, creeping things — the noun, with שָׁרַץ (sharats), from the Hebrew multiply family: creep — ‘swarm’, the verb of Genesis 1:20, as distinct from רָמַשׂ (ramas), to glide (v. 44); אֶרֶץ (erets), from the Hebrew earth family: earth; חֹלֶד, weasel — or mole; עַכְבָּר, rat — or mouse; צָב, great lizard; מִין, kind.",
+      "words": [
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H8318",
+          "hebrew": "שֶׁרֶץ",
+          "translit": "sherets",
+          "english": "creeping things"
+        },
+        {
+          "strongs": "H8317",
+          "hebrew": "שָׁרַץ",
+          "translit": "shârats",
+          "english": "creep"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H2467",
+          "hebrew": "חֹלֶד",
+          "translit": "chôled",
+          "english": "weasel"
+        },
+        {
+          "strongs": "H5909",
+          "hebrew": "עַכְבָּר",
+          "translit": "ʻakbâr",
+          "english": "rat"
+        },
+        {
+          "strongs": "H6632",
+          "hebrew": "צָב",
+          "translit": "tsâb",
+          "english": "great lizard"
+        },
+        {
+          "strongs": "H4327",
+          "hebrew": "מִין",
+          "translit": "mîyn",
+          "english": "kind"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "the gecko, and the monitor lizard, the wall lizard, the skink, and the chameleon.",
+      "understanding": "וְהַכֹּחַ וְהַלְּטָאָה, “the gecko, and the monitor lizard, the wall lizard, the skink, and the chameleon.” — אֲנָקָה, gecko; כֹּחַ (koach), from the Hebrew power family: monitor lizard — the same word as ‘strength’, perhaps for the creature's toughness, as distinct from גְּבוּרָה (gevurah), might; לְטָאָה, wall lizard; חֹמֶט, skink; תַּנְשֶׁמֶת, chameleon — the same word as the white owl (v. 18). The identifications are uncertain.",
+      "words": [
+        {
+          "strongs": "H604",
+          "hebrew": "אֲנָקָה",
+          "translit": "ʼănâqâh",
+          "english": "gecko"
+        },
+        {
+          "strongs": "H3581",
+          "hebrew": "כֹּחַ",
+          "translit": "kôach",
+          "english": "monitor lizard"
+        },
+        {
+          "strongs": "H3911",
+          "hebrew": "לְטָאָה",
+          "translit": "lᵉṭâʼâh",
+          "english": "wall lizard"
+        },
+        {
+          "strongs": "H2546",
+          "hebrew": "חֹמֶט",
+          "translit": "chômeṭ",
+          "english": "skink"
+        },
+        {
+          "strongs": "H8580",
+          "hebrew": "תַּנְשֶׁמֶת",
+          "translit": "tanshemeth",
+          "english": "chameleon"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "These are they which are unclean to you among all that creep. Whoever touches them when they are dead, shall be unclean until the evening.",
+      "understanding": "בְּמֹתָם, “These are they which are unclean to you among all that creep. Whoever touches them when they are dead, shall be unclean until the evening.” — טָמֵא (tame), from the Hebrew clean family: unclean — adjective and verb; שֶׁרֶץ, creep — ‘swarmers’; נָגַע, touches; מָוֶת, dead — ‘in their death’: death is the source of impurity; עֶרֶב, evening.",
+      "words": [
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H8318",
+          "hebrew": "שֶׁרֶץ",
+          "translit": "sherets",
+          "english": "creep"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H4194",
+          "hebrew": "מָוֶת",
+          "translit": "mâveth",
+          "english": "dead"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean until"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "On whatever any of them falls when they are dead, it shall be unclean; whether it is any vessel of wood, or clothing, or skin, or sack, whatever vessel it is, with which any work is done, it must be put into water, and it shall be unclean until the evening; then it will be clean.",
+      "understanding": "וְטָהֵר, “On whatever any of them falls when they are dead, it shall be unclean; whether it is any vessel of wood, or clothing, or skin, or sack, whatever vessel it is, with which any work is done, it must be put into water, and it shall be unclean until the evening; then it will be clean.” — נָפַל, falls; מָוֶת, dead; טָמֵא (tame), from the Hebrew clean family: unclean — the verb, twice; כְּלִי, vessel — twice; עֵץ, wood; בֶּגֶד (beged), from the Hebrew garment family: clothing; עוֹר, skin; שַׂק, sack — sackcloth; מְלָאכָה (melakhah), from the Hebrew work family: work — ordinary labour, as distinct from עֲבֹדָה (avodah), service; בּוֹא, put — ‘brought into’; מַיִם, water; עֶרֶב, evening; טָהֵר (taher), from the Hebrew clean family: clean — the verb, ‘it will be clean’, as distinct from טָהוֹר (tahor), the adjective. Washing and waiting restore.",
+      "words": [
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "falls"
+        },
+        {
+          "strongs": "H4194",
+          "hebrew": "מָוֶת",
+          "translit": "mâveth",
+          "english": "dead"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H3627",
+          "hebrew": "כְּלִי",
+          "translit": "kᵉlîy",
+          "english": "vessel"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "wood"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothing"
+        },
+        {
+          "strongs": "H5785",
+          "hebrew": "עוֹר",
+          "translit": "ʻôwr",
+          "english": "skin"
+        },
+        {
+          "strongs": "H8242",
+          "hebrew": "שַׂק",
+          "translit": "saq",
+          "english": "sack"
+        },
+        {
+          "strongs": "H4399",
+          "hebrew": "מְלָאכָה",
+          "translit": "mᵉlâʼkâh",
+          "english": "work"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "put"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        },
+        {
+          "strongs": "H2891",
+          "hebrew": "טָהֵר",
+          "translit": "ṭâhêr",
+          "english": "clean"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "Every earthen vessel, into which any of them falls, all that is in it shall be unclean, and you shall break it.",
+      "understanding": "וְאֹתוֹ תִשְׁבֹּרוּ, “Every earthen vessel, into which any of them falls, all that is in it shall be unclean, and you shall break it.” — חֶרֶשׂ, earthen; כְּלִי, vessel; נָפַל, falls; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; שָׁבַר, break — porous pottery cannot be washed clean (cf. 6:28).",
+      "words": [
+        {
+          "strongs": "H2789",
+          "hebrew": "חֶרֶשׂ",
+          "translit": "cheres",
+          "english": "earthen"
+        },
+        {
+          "strongs": "H3627",
+          "hebrew": "כְּלִי",
+          "translit": "kᵉlîy",
+          "english": "vessel"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "falls"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H7665",
+          "hebrew": "שָׁבַר",
+          "translit": "shâbar",
+          "english": "break"
+        }
+      ]
+    },
+    {
+      "v": 34,
+      "text": "All food which may be eaten, that on which water comes, shall be unclean; and all drink that may be drunk in every such vessel shall be unclean.",
+      "understanding": "מִכָּל־הָאֹכֶל אֲשֶׁר יֵאָכֵל, “All food which may be eaten, that on which water comes, shall be unclean; and all drink that may be drunk in every such vessel shall be unclean.” — אֹכֶל, food; אָכַל, eaten; מַיִם, water — moisture carries impurity (v. 38); טָמֵא (tame), from the Hebrew clean family: unclean — the verb, twice; מַשְׁקֶה, drink; שָׁתָה, drunk; כְּלִי, vessel.",
+      "words": [
+        {
+          "strongs": "H400",
+          "hebrew": "אֹכֶל",
+          "translit": "ʼôkel",
+          "english": "food"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eaten"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H4945",
+          "hebrew": "מַשְׁקֶה",
+          "translit": "mashqeh",
+          "english": "drink"
+        },
+        {
+          "strongs": "H8354",
+          "hebrew": "שָׁתָה",
+          "translit": "shâthâh",
+          "english": "drunk"
+        },
+        {
+          "strongs": "H3627",
+          "hebrew": "כְּלִי",
+          "translit": "kᵉlîy",
+          "english": "vessel"
+        }
+      ]
+    },
+    {
+      "v": 35,
+      "text": "Everything whereupon part of their carcass falls shall be unclean; whether oven, or range for pots, it shall be broken in pieces: they are unclean, and shall be unclean to you.",
+      "understanding": "תַּנּוּר וְכִירַיִם יֻתָּץ, “Everything whereupon part of their carcass falls shall be unclean; whether oven, or range for pots, it shall be broken in pieces: they are unclean, and shall be unclean to you.” — נְבֵלָה, carcass; נָפַל, falls; טָמֵא (tame), from the Hebrew clean family: unclean — verb and adjective; תַּנּוּר, oven; כִּיר, range for pots — a clay stove; נָתַץ, broken in pieces.",
+      "words": [
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcass"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "falls"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H8574",
+          "hebrew": "תַּנּוּר",
+          "translit": "tannûwr",
+          "english": "oven"
+        },
+        {
+          "strongs": "H3600",
+          "hebrew": "כִּיר",
+          "translit": "kîyr",
+          "english": "range for pots"
+        },
+        {
+          "strongs": "H5422",
+          "hebrew": "נָתַץ",
+          "translit": "nâthats",
+          "english": "broken in pieces"
+        }
+      ]
+    },
+    {
+      "v": 36,
+      "text": "Nevertheless a spring or a cistern in which water is gathered shall be clean: but that which touches their carcass shall be unclean.",
+      "understanding": "מִקְוֵה־מַיִם יִהְיֶה טָהוֹר, “Nevertheless a spring or a cistern in which water is gathered shall be clean: but that which touches their carcass shall be unclean.” — מַעְיָן, spring; בּוֹר, cistern; מִקְוֶה, gathered — ‘a gathering of water’, the later Jewish word for a ritual bath (מִקְוֶה, mikveh); מַיִם, water; טָהוֹר (tahor), from the Hebrew clean family: clean — running or gathered water cleanses rather than defiles; נָגַע, touches; נְבֵלָה, carcass; טָמֵא (tame), from the Hebrew clean family: unclean — the verb.",
+      "words": [
+        {
+          "strongs": "H4599",
+          "hebrew": "מַעְיָן",
+          "translit": "maʻyân",
+          "english": "spring"
+        },
+        {
+          "strongs": "H953",
+          "hebrew": "בּוֹר",
+          "translit": "bôwr",
+          "english": "cistern"
+        },
+        {
+          "strongs": "H4723",
+          "hebrew": "מִקְוֶה",
+          "translit": "miqveh",
+          "english": "gathered"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2889",
+          "hebrew": "טָהוֹר",
+          "translit": "ṭâhôwr",
+          "english": "clean"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcass"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 37,
+      "text": "If part of their carcass falls on any sowing seed which is to be sown, it is clean.",
+      "understanding": "עַל־כָּל־זֶרַע זֵרוּעַ, “If part of their carcass falls on any sowing seed which is to be sown, it is clean.” — נְבֵלָה, carcass; נָפַל, falls; זֵרוּעַ, sowing — ‘a thing sown’; זֶרַע, seed; זָרַע, sown; טָהוֹר (tahor), from the Hebrew clean family: clean — dry seed is not affected.",
+      "words": [
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcass"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "falls"
+        },
+        {
+          "strongs": "H2221",
+          "hebrew": "זֵרוּעַ",
+          "translit": "zêrûwaʻ",
+          "english": "sowing"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "seed"
+        },
+        {
+          "strongs": "H2232",
+          "hebrew": "זָרַע",
+          "translit": "zâraʻ",
+          "english": "sown"
+        },
+        {
+          "strongs": "H2889",
+          "hebrew": "טָהוֹר",
+          "translit": "ṭâhôwr",
+          "english": "clean"
+        }
+      ]
+    },
+    {
+      "v": 38,
+      "text": "But if water is put on the seed, and part of their carcass falls on it, it is unclean to you.",
+      "understanding": "וְכִי יֻתַּן־מַיִם עַל־זֶרַע, “But if water is put on the seed, and part of their carcass falls on it, it is unclean to you.” — נָתַן, put; מַיִם, water; זֶרַע, seed; נְבֵלָה, carcass; נָפַל, falls; טָמֵא (tame), from the Hebrew clean family: unclean — wet seed absorbs the impurity.",
+      "words": [
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "put"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "seed"
+        },
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcass"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "falls"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        }
+      ]
+    },
+    {
+      "v": 39,
+      "text": "“‘If any animal, of which you may eat, dies; he who touches its carcass shall be unclean until the evening.",
+      "understanding": "וְכִי יָמוּת מִן־הַבְּהֵמָה, ““‘If any animal, of which you may eat, dies; he who touches its carcass shall be unclean until the evening.” — בְּהֵמָה, animal; אָכַל, eat; מוּת, dies — even a clean animal that dies naturally defiles; נָגַע, touches; נְבֵלָה, carcass; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; עֶרֶב, evening.",
+      "words": [
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "animal"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "dies"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touches"
+        },
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcass"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        }
+      ]
+    },
+    {
+      "v": 40,
+      "text": "He who eats of its carcass shall wash his clothes, and be unclean until the evening. He also who carries its carcass shall wash his clothes, and be unclean until the evening.",
+      "understanding": "וְהָאֹכֵל מִנִּבְלָתָהּ, “He who eats of its carcass shall wash his clothes, and be unclean until the evening. He also who carries its carcass shall wash his clothes, and be unclean until the evening.” — אָכַל, eats; נְבֵלָה, carcass — three times; כָּבַס (kavas), from the Hebrew clean family: wash — clothes, as distinct from רָחַץ (rachats), to bathe — twice; בֶּגֶד (beged), from the Hebrew garment family: clothes; טָמֵא (tame), from the Hebrew clean family: unclean — the verb, twice; עֶרֶב, evening; נָשָׂא, carries.",
+      "words": [
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eats"
+        },
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "carcass"
+        },
+        {
+          "strongs": "H3526",
+          "hebrew": "כָּבַס",
+          "translit": "kâbaç",
+          "english": "wash"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "carries"
+        }
+      ]
+    },
+    {
+      "v": 41,
+      "text": "“‘Every creeping thing that creeps on the earth is an abomination. It shall not be eaten.",
+      "understanding": "כָּל־הַשֶּׁרֶץ הַשֹּׁרֵץ, ““‘Every creeping thing that creeps on the earth is an abomination. It shall not be eaten.” — שֶׁרֶץ, creeping thing; שָׁרַץ (sharats), from the Hebrew multiply family: creeps — swarms; אֶרֶץ (erets), from the Hebrew earth family: earth; שֶׁקֶץ (sheqets), from the Hebrew clean family: abomination — a detestable creature, as distinct from תּוֹעֵבָה (toevah), a moral abomination; אָכַל, eaten.",
+      "words": [
+        {
+          "strongs": "H8318",
+          "hebrew": "שֶׁרֶץ",
+          "translit": "sherets",
+          "english": "creeping thing"
+        },
+        {
+          "strongs": "H8317",
+          "hebrew": "שָׁרַץ",
+          "translit": "shârats",
+          "english": "creeps"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H8263",
+          "hebrew": "שֶׁקֶץ",
+          "translit": "sheqets",
+          "english": "abomination"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eaten"
+        }
+      ]
+    },
+    {
+      "v": 42,
+      "text": "Whatever goes on its belly, and whatever goes on all fours, or whatever has many feet, even all creeping things that creep on the earth, them you shall not eat; for they are an abomination.",
+      "understanding": "הוֹלֵךְ עַל־גָּחוֹן, “Whatever goes on its belly, and whatever goes on all fours, or whatever has many feet, even all creeping things that creep on the earth, them you shall not eat; for they are an abomination.” — הָלַךְ, goes — twice; גָּחוֹן, belly — the snake (cf. Genesis 3:14); אַרְבַּע, all fours; רָבָה (ravah), from the Hebrew multiply family: many — ‘multiplies feet’, as distinct from פָּרָה (parah), to be fruitful; רֶגֶל, feet; שֶׁרֶץ, creeping things; שָׁרַץ (sharats), from the Hebrew multiply family: creep; אֶרֶץ (erets), from the Hebrew earth family: earth; אָכַל, eat; שֶׁקֶץ (sheqets), from the Hebrew clean family: abomination — a detestable creature, as distinct from תּוֹעֵבָה (toevah), a moral abomination.",
+      "words": [
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "goes"
+        },
+        {
+          "strongs": "H1512",
+          "hebrew": "גָּחוֹן",
+          "translit": "gâchôwn",
+          "english": "belly"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "all fours"
+        },
+        {
+          "strongs": "H7235",
+          "hebrew": "רָבָה",
+          "translit": "râbâh",
+          "english": "many"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "feet"
+        },
+        {
+          "strongs": "H8318",
+          "hebrew": "שֶׁרֶץ",
+          "translit": "sherets",
+          "english": "creeping things"
+        },
+        {
+          "strongs": "H8317",
+          "hebrew": "שָׁרַץ",
+          "translit": "shârats",
+          "english": "creep"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H8263",
+          "hebrew": "שֶׁקֶץ",
+          "translit": "sheqets",
+          "english": "abomination"
+        }
+      ]
+    },
+    {
+      "v": 43,
+      "text": "You shall not make yourselves abominable with any creeping thing that creeps. You shall not make yourselves unclean with them, that you should be defiled thereby.",
+      "understanding": "אַל־תְּשַׁקְּצוּ אֶת־נַפְשֹׁתֵיכֶם, “You shall not make yourselves abominable with any creeping thing that creeps. You shall not make yourselves unclean with them, that you should be defiled thereby.” — שָׁקַץ (shaqats), from the Hebrew clean family: make yourselves abominable — ‘make your souls detestable’; נֶפֶשׁ (nephesh), from the Hebrew life family: yourselves; שֶׁרֶץ, creeping thing; שָׁרַץ (sharats), from the Hebrew multiply family: creeps; טָמֵא (tame), from the Hebrew clean family: make … unclean; טָמָה (tamah), from the Hebrew clean family: defiled — a rarer form, as distinct from טָמֵא (tame). What you take in shapes who you are.",
+      "words": [
+        {
+          "strongs": "H8262",
+          "hebrew": "שָׁקַץ",
+          "translit": "shâqats",
+          "english": "make yourselves abominable"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "yourselves"
+        },
+        {
+          "strongs": "H8318",
+          "hebrew": "שֶׁרֶץ",
+          "translit": "sherets",
+          "english": "creeping thing"
+        },
+        {
+          "strongs": "H8317",
+          "hebrew": "שָׁרַץ",
+          "translit": "shârats",
+          "english": "creeps"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H2933",
+          "hebrew": "טָמָה",
+          "translit": "ṭâmâh",
+          "english": "defiled"
+        }
+      ]
+    },
+    {
+      "v": 44,
+      "text": "For I am Yahweh your God. Sanctify yourselves therefore, and be holy; for I am holy. You shall not defile yourselves with any kind of creeping thing that moves on the earth.",
+      "understanding": "וִהְיִיתֶם קְדֹשִׁים כִּי קָדוֹשׁ אָנִי, “For I am Yahweh your God. Sanctify yourselves therefore, and be holy; for I am holy. You shall not defile yourselves with any kind of creeping thing that moves on the earth.” — יְהֹוָה, from the god-names family: Yahweh; אֱלֹהִים (elohim), from the god-names family: God; קָדַשׁ (qadash), from the Hebrew holy family: Sanctify — the verb, as distinct from קָדוֹשׁ (qadosh), from the Hebrew holy family: holy — the adjective, twice: ‘be holy, for I am holy’ — the first time this key sentence appears; טָמֵא (tame), from the Hebrew clean family: defile; שֶׁרֶץ, creeping thing; רָמַשׂ, moves — glides; אֶרֶץ (erets), from the Hebrew earth family: earth. The food laws exist for this: to make a people like their God.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H6942",
+          "hebrew": "קָדַשׁ",
+          "translit": "qâdash",
+          "english": "Sanctify"
+        },
+        {
+          "strongs": "H6918",
+          "hebrew": "קָדוֹשׁ",
+          "translit": "qâdôwsh",
+          "english": "holy"
+        },
+        {
+          "strongs": "H2930",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "defile"
+        },
+        {
+          "strongs": "H8318",
+          "hebrew": "שֶׁרֶץ",
+          "translit": "sherets",
+          "english": "creeping thing"
+        },
+        {
+          "strongs": "H7430",
+          "hebrew": "רָמַשׂ",
+          "translit": "râmas",
+          "english": "moves"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 45,
+      "text": "For I am Yahweh who brought you up out of the land of Egypt, to be your God. You shall therefore be holy, for I am holy.",
+      "understanding": "הַמַּעֲלֶה אֶתְכֶם מֵאֶרֶץ מִצְרַיִם, “For I am Yahweh who brought you up out of the land of Egypt, to be your God. You shall therefore be holy, for I am holy.” — יְהֹוָה, from the god-names family: Yahweh; עָלָה, brought up — the same verb as ‘chews (brings up) the cud’: God lifted Israel out; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt; אֱלֹהִים (elohim), from the god-names family: God; קָדוֹשׁ (qadosh), from the Hebrew holy family: holy — twice. Holiness rests on redemption: ‘I brought you out’ comes before ‘be holy’.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "brought"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H6918",
+          "hebrew": "קָדוֹשׁ",
+          "translit": "qâdôwsh",
+          "english": "holy"
+        }
+      ]
+    },
+    {
+      "v": 46,
+      "text": "“‘This is the law of the animal, and of the bird, and of every living creature that moves in the waters, and of every creature that creeps on the earth,",
+      "understanding": "זֹאת תּוֹרַת הַבְּהֵמָה וְהָעוֹף, ““‘This is the law of the animal, and of the bird, and of every living creature that moves in the waters, and of every creature that creeps on the earth,” — תּוֹרָה (torah), from the Hebrew law family: law — instruction; בְּהֵמָה, animal; עוֹף, bird; חַי (chay), from the Hebrew life family: living — and נֶפֶשׁ (nephesh), from the Hebrew life family: creature — twice; רָמַשׂ, moves; מַיִם, waters; שָׁרַץ (sharats), from the Hebrew multiply family: creeps; אֶרֶץ (erets), from the Hebrew earth family: earth. Land, air, water, ground: the four realms of Genesis 1.",
+      "words": [
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "animal"
+        },
+        {
+          "strongs": "H5775",
+          "hebrew": "עוֹף",
+          "translit": "ʻôwph",
+          "english": "bird"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "living"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "creature"
+        },
+        {
+          "strongs": "H7430",
+          "hebrew": "רָמַשׂ",
+          "translit": "râmas",
+          "english": "moves"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "waters"
+        },
+        {
+          "strongs": "H8317",
+          "hebrew": "שָׁרַץ",
+          "translit": "shârats",
+          "english": "creeps"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 47,
+      "text": "to make a distinction between the unclean and the clean, and between the living thing that may be eaten and the living thing that may not be eaten.’”",
+      "understanding": "לְהַבְדִּיל בֵּין הַטָּמֵא וּבֵין הַטָּהֹר, “to make a distinction between the unclean and the clean, and between the living thing that may be eaten and the living thing that may not be eaten.’”” — בָּדַל (badal), from the Hebrew divide family: make a distinction — as 10:10 and Genesis 1:4; טָמֵא (tame), from the Hebrew clean family: unclean — as distinct from טָהוֹר (tahor), from the Hebrew clean family: clean; חַי (chay), from the Hebrew life family: living thing — twice; אָכַל, eaten — twice.",
+      "words": [
+        {
+          "strongs": "H914",
+          "hebrew": "בָּדַל",
+          "translit": "bâdal",
+          "english": "make a distinction"
+        },
+        {
+          "strongs": "H2931",
+          "hebrew": "טָמֵא",
+          "translit": "ṭâmêʼ",
+          "english": "unclean"
+        },
+        {
+          "strongs": "H2889",
+          "hebrew": "טָהוֹר",
+          "translit": "ṭâhôwr",
+          "english": "clean"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "living thing"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eaten"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "A Holy Table",
+      "verseRef": "v. 2-3",
+      "image": "Picture an Israelite family at their evening meal — bread, lentils, a little lamb — and remembering, as they eat, that even their food marks them as God's people.",
+      "meaning": "“These are the living things which you may eat among all the animals that are on the earth.” (v. 2)."
+    },
+    {
+      "title": "The Gathering of Water",
+      "verseRef": "v. 36",
+      "image": "See a spring bubbling clean even after a dead lizard falls into it, the fresh water carrying the impurity away.",
+      "meaning": "“Nevertheless a spring or a cistern in which water is gathered shall be clean” (v. 36)."
+    },
+    {
+      "title": "Peter's Sheet",
+      "verseRef": "v. 44-47",
+      "image": "Imagine Peter on a rooftop, hungry, seeing a sheet full of animals Leviticus forbade, and hearing a voice: ‘Rise, kill and eat.’",
+      "meaning": "“What God has cleansed, you must not call unclean.” (Acts 10:15)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Land Animals (v. 1-8)",
+        "body": "Animals that both part the hoof and chew the cud may be eaten; the camel, hyrax, hare and pig may not."
+      },
+      {
+        "label": "Water Creatures and Birds (v. 9-19)",
+        "body": "Fish with fins and scales are clean; other water creatures and the listed birds, mostly birds of prey, are an abomination."
+      },
+      {
+        "label": "Insects (v. 20-23)",
+        "body": "Flying insects are forbidden, except locusts, crickets and grasshoppers with jumping legs."
+      },
+      {
+        "label": "Contact with Carcasses (v. 24-40)",
+        "body": "Touching or carrying dead animals makes a person unclean until evening; vessels, food and water are affected in different ways."
+      },
+      {
+        "label": "Be Holy (v. 41-47)",
+        "body": "Swarming creatures are forbidden, and the reason is given: “be holy; for I am holy.” (v. 44)"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why These Animals?",
+        "paragraphs": [
+          "Leviticus 11 divides animals into clean and unclean by simple, visible signs: “Whatever parts the hoof, and is cloven-footed, and chews the cud among the animals, that you may eat.” (v. 3); in the water, “whatever has fins and scales” (v. 9). The text itself gives only one reason: “be holy; for I am holy.” (v. 44).",
+          "The strongest reading is that these laws mark Israel off as God's distinct people and train them, three times a day at the table, to live by God's distinctions. The clean land animals match the domestic flocks Israel offered on the altar; the forbidden birds are mostly birds of prey and carrion-eaters, which consume blood and death. Creatures that seem not to fit their realm — water animals without fins, flyers that crawl, swarmers on the ground — are treated as disorderly.",
+          "Honest note: interpreters offer several explanations — hygiene (pork and shellfish can carry disease), separation from pagan worship (pigs were used in pagan rites), symbolism of wholeness and order in creation, and association with death. None explains every case, and the text does not ask Israel to understand the reason before obeying. The point is not that some animals are evil — God made all of them ‘good’ (Genesis 1:25) — but that Israel is to be set apart."
+        ]
+      },
+      {
+        "heading": "Death and Impurity",
+        "paragraphs": [
+          "Verses 24–40 deal with dead bodies. Touching a carcass makes a person “unclean until the evening” (v. 24); carrying it means washing one's clothes too (v. 25). Even a clean animal that dies naturally defiles (v. 39). The pattern is clear: death is the great source of uncleanness, and impurity is not a sin but a condition that must be dealt with before approaching God.",
+          "Some things are surprisingly resilient: “a spring or a cistern in which water is gathered shall be clean” (v. 36), and dry seed stays clean (v. 37). Running water and life overcome death; this is why water becomes the great symbol of cleansing."
+        ]
+      },
+      {
+        "heading": "‘Be Holy, for I Am Holy’",
+        "paragraphs": [
+          "The chapter reaches its goal in verses 44–45: “For I am Yahweh your God. Sanctify yourselves therefore, and be holy; for I am holy.” (v. 44). Holiness is grounded in redemption: “For I am Yahweh who brought you up out of the land of Egypt, to be your God. You shall therefore be holy, for I am holy.” (v. 45). God first rescues, then shapes.",
+          "The food laws were never the way to be saved; they were the way a saved people learned to be different in every part of ordinary life, “to make a distinction between the unclean and the clean” (v. 47)."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "All Foods Clean, the Holy Calling Remains",
+      "paragraphs": [
+        "Jesus taught that “whatever goes into the man from outside can’t defile him, because it doesn’t go into his heart, but into his stomach, then into the latrine, thus purifying all foods” (Mark 7:18-19). Real defilement comes from within: “out of the hearts of men, proceed evil thoughts” (Mark 7:21).",
+        "Peter learned this through a vision of unclean animals: “What God has cleansed, you must not call unclean.” (Acts 10:15). The point was not mainly about food but about people: “God has shown me that I shouldn’t call any man unholy or unclean.” (Acts 10:28). The wall between Jew and Gentile that the food laws had symbolized came down in Christ. These laws were “a shadow of the things to come; but the body is Christ’s.” (Colossians 2:17).",
+        "Yet the call of Leviticus 11:44 remains: “You shall be holy; for I am holy.” (1 Peter 1:16). Our distinctness is now not in what we eat but “in all of your behavior” (1 Peter 1:15) — and “every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving.” (1 Timothy 4:4)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "abomination",
+      "hebrew": "שֶׁקֶץ",
+      "translit": "sheqets",
+      "strongs": "H8263 (detest their carcasses שָׁקַץ, shâqats, H8262)",
+      "verses": "v. 10, 11, 12, 13, 20, 23, 41, 42",
+      "insight": "Strong's: “filth, i.e. (figuratively and specifically) an idolatrous object” שֶׁקֶץ (sheqets), from the Hebrew clean family, is a detestable thing — here, creatures Israel must not eat. The verb שָׁקַץ means to treat as detestable. It is a word about what is forbidden, not about what is evil in itself."
+    },
+    {
+      "english": "detest",
+      "hebrew": "שָׁקַץ",
+      "translit": "shâqats",
+      "strongs": "H8262 (yourselves נֶפֶשׁ, nephesh, H5315)",
+      "verses": "v. 11, 13, 43",
+      "insight": "Strong's: “to be filthy, i.e. (intensively) to loathe, pollute” שָׁקַץ (shaqats), from the Hebrew clean family, is to detest. In v. 43 Israel must not ‘make your souls’ (נֶפֶשׁ) detestable by eating swarming creatures: what you take in affects who you are."
+    },
+    {
+      "english": "creeping things",
+      "hebrew": "שֶׁרֶץ",
+      "translit": "sherets",
+      "strongs": "H8318 (creeps שָׁרַץ, shârats, H8317)",
+      "verses": "v. 10, 20, 21, 23, 29, 31, 41, 42, 43, 44",
+      "insight": "Strong's: “a swarm, i.e. active mass of minute animals” שֶׁרֶץ (sherets) is the ‘swarmer’ — small creatures that teem in water, air or on the ground. The verb שָׁרַץ (multiply family) is the creation word of Genesis 1:20, ‘let the waters swarm’."
+    },
+    {
+      "english": "cud",
+      "hebrew": "גֵּרָה",
+      "translit": "gêrâh",
+      "strongs": "H1625 (chews עָלָה, ʻâlâh, H5927)",
+      "verses": "v. 3-7, 26",
+      "insight": "Strong's: “the cud (as scraping the throat)” גֵּרָה (gerah) is food brought back up (עָלָה) to be chewed again. With the split hoof, it is one of two visible signs of a clean land animal."
+    },
+    {
+      "english": "monitor lizard",
+      "hebrew": "כֹּחַ",
+      "translit": "kôach",
+      "strongs": "H3581 (chameleon תַּנְשֶׁמֶת, tanshemeth, H8580)",
+      "verses": "v. 30",
+      "insight": "Strong's: “vigor, literally (force, in a good or a bad sense) or figuratively (capacity, means, produce); also (from its hardiness) a large lizard” כֹּחַ (koach), from the Hebrew power family, usually means strength; here it names a large lizard, perhaps for its toughness."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In the laws of clean and unclean animals the Holy Spirit reveals a holiness that reaches every part of life.",
+    "items": [
+      {
+        "title": "Holiness at the Table",
+        "body": "“These are the living things which you may eat” (v. 2). The Spirit wants to be present in your ordinary routines, not only your worship."
+      },
+      {
+        "title": "Redeemed to Be Different",
+        "body": "“For I am Yahweh who brought you up out of the land of Egypt, to be your God. You shall therefore be holy, for I am holy.” (v. 45). The Spirit shapes the people God has already saved."
+      },
+      {
+        "title": "What Comes from Within",
+        "body": "“That which proceeds out of the man, that defiles the man.” (Mark 7:20). The Spirit cleans the heart."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Distinctness Check",
+        "body": "In what ordinary areas of your life — food, money, speech, entertainment — is there no visible difference between you and those who do not know God (v. 44)?"
+      },
+      {
+        "title": "The Heart Check",
+        "body": "Which ‘unclean’ things are coming out of your heart this week (Mark 7:21-23)?"
+      },
+      {
+        "title": "The Judgment Check",
+        "body": "Do you look down on people others call ‘unclean’ (Acts 10:28)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Thanks at Every Meal",
+        "body": "Receive every meal this week “with thanksgiving” (1 Timothy 4:4), remembering that holiness reaches the table."
+      },
+      {
+        "title": "Memorise the Call",
+        "body": "Learn Leviticus 11:44–45 and 1 Peter 1:15–16 by heart."
+      }
+    ]
+  },
+  "prayerReflection": "“Holy God, You brought me out of slavery to be Your own. Make me holy as You are holy — not by rules about food, but in my heart and in all my behavior. Thank You that in Jesus all foods are clean and no person is beyond Your cleansing. Teach me to tell the clean from the unclean, and to receive every good gift with thanks. In Jesus’ name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Peter's Vision",
+      "ref": "Acts 10:9-28",
+      "relatedVerses": "v. 2-47",
+      "summary": "Peter sees unclean animals in a vision and learns that God has cleansed them — and that no person is to be called unclean."
+    },
+    {
+      "title": "Jesus Declares All Foods Clean",
+      "ref": "Mark 7:14-23",
+      "relatedVerses": "v. 2-23",
+      "summary": "Jesus teaches that defilement comes from the heart, not from food."
+    },
+    {
+      "title": "Daniel Refuses the King's Food",
+      "ref": "Daniel 1:8-16",
+      "relatedVerses": "v. 44-45",
+      "summary": "Daniel resolves not to defile himself with the Babylonian king's food, and God honours his faithfulness."
+    }
+  ]
+}
