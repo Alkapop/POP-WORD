@@ -3027,7 +3027,9 @@
         "faults",
         "guilty",
         "unintentionally",
-        "trespass"
+        "trespass",
+        "err",
+        "errs"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -3114,6 +3116,18 @@
           "sense": "Unfaithfulness, treachery, a trespass.",
           "anchor": "Leviticus 5:15",
           "en": "trespass"
+        },
+        {
+          "strongs": "H7686",
+          "sense": "To stray, err — wander off course without meaning to.",
+          "anchor": "Numbers 15:22",
+          "en": "err"
+        },
+        {
+          "strongs": "H7683",
+          "sense": "To go astray, sin by mistake.",
+          "anchor": "Numbers 15:28",
+          "en": "errs"
         }
       ]
     },
