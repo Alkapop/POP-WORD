@@ -7617,6 +7617,54 @@
       ]
     },
     {
+      "id": "camp-hebrew",
+      "name": "Camp, Encamp & Journey",
+      "lang": "Hebrew",
+      "english": [
+        "camp",
+        "encamp",
+        "encamped",
+        "travel",
+        "traveled",
+        "journey",
+        "journeys",
+        "standard"
+      ],
+      "intro": "Numbers is the book of a camp on the move, and Hebrew has a word for each part of it. מַחֲנֶה (machaneh) is the camp itself, the people settled around a centre (also an army). חָנָה (chanah) is to encamp, to bend down and settle for the night. נָסַע (nasa) is to set out, literally to pull up the tent pegs, and מַסַּע (massa) is a stage of the journey. דֶּגֶל (degel) is the standard each tribal camp rallied under. Together they picture a people who live in tents, stopping and starting at God's command (Numbers 9:18).",
+      "members": [
+        {
+          "strongs": "H4264",
+          "sense": "Camp — an encampment, the people settled together; also an army.",
+          "anchor": "Numbers 2:3",
+          "en": "camp"
+        },
+        {
+          "strongs": "H2583",
+          "sense": "To encamp — to bend down, settle for the night.",
+          "anchor": "Numbers 9:18",
+          "en": "encamped"
+        },
+        {
+          "strongs": "H5265",
+          "sense": "To set out, travel — literally to pull up the tent pegs.",
+          "anchor": "Numbers 9:17",
+          "en": "traveled"
+        },
+        {
+          "strongs": "H4550",
+          "sense": "A stage of the journey — a departure, a leg of the march.",
+          "anchor": "Exodus 40:36",
+          "en": "journeys"
+        },
+        {
+          "strongs": "H1714",
+          "sense": "Standard — the flag or banner of a tribal camp.",
+          "anchor": "Numbers 2:2",
+          "en": "standard"
+        }
+      ]
+    },
+    {
       "id": "plague-hebrew",
       "name": "Plague & Pestilence",
       "lang": "Hebrew",
