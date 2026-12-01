@@ -5950,6 +5950,38 @@
       ]
     },
     {
+      "id": "humble-hebrew",
+      "name": "Humble & Meek",
+      "lang": "Hebrew",
+      "english": [
+        "humble",
+        "humbled",
+        "humility",
+        "meek"
+      ],
+      "intro": "עָנָו (anav) is the humble person — bowed low before God, not pushing for his own way. Its noun עֲנָוָה (anavah) is humility. כָּנַע (kana) is to be brought low, to bend the knee, especially of a proud heart that finally submits. These share ground with the afflict family: עָנָה (anah) is to bow someone down, to afflict, and עָנִי (ani) is the poor, afflicted one — humility is the low place, chosen or accepted before God. Moses was the most עָנָו man on earth (Numbers 12:3).",
+      "members": [
+        {
+          "strongs": "H6035",
+          "sense": "Humble, meek — bowed low before God, not self-assertive.",
+          "anchor": "Numbers 12:3",
+          "en": "humble"
+        },
+        {
+          "strongs": "H6038",
+          "sense": "Humility, meekness.",
+          "anchor": "Zephaniah 2:3",
+          "en": "humility"
+        },
+        {
+          "strongs": "H3665",
+          "sense": "To be brought low, humbled — to bend the knee.",
+          "anchor": "Leviticus 26:41",
+          "en": "humbled"
+        }
+      ]
+    },
+    {
       "id": "whole-hebrew",
       "name": "Whole, Blameless & Complete",
       "lang": "Hebrew",
@@ -6150,6 +6182,38 @@
           "sense": "Prophetess — a woman who speaks for God.",
           "anchor": "Exodus 15:20",
           "en": "prophetess"
+        }
+      ]
+    },
+    {
+      "id": "vision-hebrew",
+      "name": "Vision & Dream",
+      "lang": "Hebrew",
+      "english": [
+        "vision",
+        "visions",
+        "dream",
+        "dreamed"
+      ],
+      "intro": "God speaks to prophets in two ways named in Numbers 12:6: the מַרְאָה (marah), a ‘vision’ — something shown to be seen (the same word names a bronze mirror, Exodus 38:8) — and the חֲלוֹם (chalom), a dream in sleep, with its verb חָלַם (chalam), to dream. Moses was different: God spoke with him ‘mouth to mouth’ (Numbers 12:8).",
+      "members": [
+        {
+          "strongs": "H4759",
+          "sense": "A vision — something shown; also a mirror.",
+          "anchor": "Numbers 12:6",
+          "en": "vision"
+        },
+        {
+          "strongs": "H2472",
+          "sense": "A dream.",
+          "anchor": "Numbers 12:6",
+          "en": "dream"
+        },
+        {
+          "strongs": "H2492",
+          "sense": "To dream.",
+          "anchor": "Genesis 28:12",
+          "en": "dreamed"
         }
       ]
     },
