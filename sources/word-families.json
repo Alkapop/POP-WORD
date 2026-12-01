@@ -5702,7 +5702,8 @@
         "count",
         "number",
         "visit",
-        "appoint"
+        "appoint",
+        "oversight"
       ],
       "intro": "Hebrew פָּקַד (paqad) is one of the richest verbs in the Bible. Its core idea is to pay close attention to someone: so it can mean to count or muster (Numbers 1:3), to appoint someone over a task (Genesis 39:4), to ‘visit’ in grace (Genesis 21:1; 50:24) or to ‘visit’ in judgment, to punish (Exodus 20:5). The census of Numbers is God attending to every person by name. מִסְפָּר (mispar) is a number or count, and גֻּלְגֹּלֶת (gulgolet), ‘skull’, means ‘head by head’, one by one.",
       "members": [
@@ -5723,6 +5724,12 @@
           "sense": "A skull, head — used for counting ‘head by head’, one by one.",
           "anchor": "Numbers 1:2",
           "en": "one by one"
+        },
+        {
+          "strongs": "H6486",
+          "sense": "Oversight, charge, visitation — the care entrusted to someone, or God's coming in judgment.",
+          "anchor": "Numbers 3:32",
+          "en": "oversight"
         }
       ]
     },
