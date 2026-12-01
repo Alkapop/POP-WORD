@@ -4543,6 +4543,39 @@
       ]
     },
     {
+      "id": "separate-hebrew",
+      "name": "Separate, Nazirite & Crown",
+      "lang": "Hebrew",
+      "english": [
+        "separate",
+        "separation",
+        "Nazirite",
+        "crown",
+        "separated"
+      ],
+      "intro": "The Nazirite words come from one root, נָזַר (nazar), ‘to hold apart’. The verb is to separate yourself — to abstain from something in order to belong to God. נָזִיר (nazir) is the person so set apart, the Nazirite (and, by picture, the unpruned vine). נֵזֶר (nezer) is the thing that marks the separation: the Nazirite's uncut hair, the high priest's golden plate, the king's crown. Compare בָּדַל (badal, divide family), which divides one thing from another, and קָדַשׁ (qadash, holy family), which sets something apart as holy: נָזַר is the personal act of withdrawing from the ordinary to be devoted to God.",
+      "members": [
+        {
+          "strongs": "H5144",
+          "sense": "To hold apart, abstain; to separate yourself to God (verb).",
+          "anchor": "Numbers 6:2",
+          "en": "separate"
+        },
+        {
+          "strongs": "H5139",
+          "sense": "Nazirite — one separated and consecrated; also an unpruned vine.",
+          "anchor": "Numbers 6:2",
+          "en": "Nazirite"
+        },
+        {
+          "strongs": "H5145",
+          "sense": "Separation, consecration — the uncut hair that marks it; hence a crown.",
+          "anchor": "Numbers 6:4",
+          "en": "separation"
+        }
+      ]
+    },
+    {
       "id": "burn-hebrew",
       "name": "Burn, Smoke & Kindle",
       "lang": "Hebrew",
