@@ -5094,7 +5094,8 @@
         "believe",
         "believed",
         "truth",
-        "steady"
+        "steady",
+        "Amen"
       ],
       "intro": "One Hebrew root, אמן (the root of ‘Amen’), means to be firm, solid, reliable. אָמַן (aman) is to believe — to lean your weight on something firm and find it holds: Abram ‘believed in Yahweh’ (Genesis 15:6); the people ‘believed’ Moses and God (Exodus 4:31; 14:31). אֱמוּנָה (emunah) is firmness, steadiness, faithfulness — Moses’ hands were ‘steady’ (Exodus 17:12), and ‘the righteous will live by his faith’ (Habakkuk 2:4). אֱמֶת (emet) is truth, reliability — God is ‘abundant in loving kindness and truth’ (Exodus 34:6). Faith is leaning on the One who is faithful and true.",
       "members": [
@@ -5115,6 +5116,12 @@
           "sense": "Truth, faithfulness, reliability.",
           "anchor": "Exodus 34:6",
           "en": "truth"
+        },
+        {
+          "strongs": "H543",
+          "sense": "Amen — ‘surely, so be it’: a firm agreement, from אָמַן, to be firm.",
+          "anchor": "Numbers 5:22",
+          "en": "Amen"
         }
       ]
     },
@@ -6248,7 +6255,8 @@
       "lang": "Hebrew",
       "english": [
         "envied",
-        "jealous"
+        "jealous",
+        "jealousy"
       ],
       "intro": "קָנָא (qana) is to be zealous, burning with intense feeling for what one considers one’s own — for good (zeal) or for ill (envy): ‘The Philistines envied him’ (26:14). קַנָּא (qanna) describes God Himself as ‘a jealous God’ (Exodus 20:5) — not petty envy but the exclusive, protective love of a husband for his covenant people. One root covers human envy, holy zeal and divine jealousy; the context tells which.",
       "members": [
@@ -6263,6 +6271,12 @@
           "sense": "Jealous — used only of God’s exclusive covenant love.",
           "anchor": "Exodus 20:5",
           "en": "jealous"
+        },
+        {
+          "strongs": "H7068",
+          "sense": "Jealousy, zeal — burning concern for what belongs to you; also envy.",
+          "anchor": "Numbers 5:14",
+          "en": "jealousy"
         }
       ]
     },
