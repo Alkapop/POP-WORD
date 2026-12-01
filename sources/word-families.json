@@ -6546,7 +6546,8 @@
         "congregation",
         "assembly",
         "convocation",
-        "solemn assembly"
+        "solemn assembly",
+        "meet"
       ],
       "intro": "קָהָל (qahal) is an assembly called together — a gathered company: Isaac prays that Jacob will become ‘a company of peoples’ (28:3). In the Greek Old Testament it is usually ἐκκλησία, the word the New Testament uses for the church. עֵדָה (edah) is the congregation as a standing community, appointed and accountable: ‘all the congregation of Israel’ (Exodus 12:3). Exodus 12:6 puts both together: ‘the whole assembly of the congregation’.",
       "members": [
@@ -6579,6 +6580,12 @@
           "sense": "A solemn assembly — a closing gathering at the end of a festival.",
           "anchor": "Leviticus 23:36",
           "en": "solemn assembly"
+        },
+        {
+          "strongs": "H3259",
+          "sense": "To meet by appointment, gather at a set place — the root of מוֹעֵד and עֵדָה.",
+          "anchor": "Numbers 10:3",
+          "en": "gather themselves"
         }
       ]
     },
@@ -6800,7 +6807,9 @@
       "name": "Trumpet & Horn",
       "lang": "Hebrew",
       "english": [
-        "trumpet"
+        "trumpet",
+        "blow",
+        "sound an alarm"
       ],
       "intro": "שׁוֹפָר (shophar) is a ram's horn trumpet — its ‘exceedingly loud’ blast shook Sinai (Exodus 19:16). יוֹבֵל (yovel) is a ram's horn, the long blast — ‘When the trumpet sounds long, they shall come up’ (19:13); it gives its name to the Jubilee, the year of release announced by the horn. חֲצֹצְרָה (chatsotserah) is a silver trumpet made for calling the assembly and sounding the march (Numbers 10:2). The trumpet in Scripture announces God's presence, His call and His coming.",
       "members": [
@@ -6827,6 +6836,18 @@
           "sense": "A shout, a trumpet blast — a loud acclamation of joy or alarm.",
           "anchor": "Leviticus 23:24",
           "en": "blowing of trumpets"
+        },
+        {
+          "strongs": "H8628",
+          "sense": "To strike, thrust — to blow a trumpet (one sharp blast); also to pitch a tent.",
+          "anchor": "Numbers 10:3",
+          "en": "blow"
+        },
+        {
+          "strongs": "H7321",
+          "sense": "To shout, raise a loud blast — to sound the alarm; the verb behind תְּרוּעָה.",
+          "anchor": "Numbers 10:7",
+          "en": "sound an alarm"
         }
       ]
     },
