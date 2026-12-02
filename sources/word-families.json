@@ -5096,7 +5096,9 @@
         "righteous",
         "righteousness",
         "wicked",
-        "right"
+        "right",
+        "condemn",
+        "injustice"
       ],
       "intro": "צַדִּיק (tsaddiq) is righteous, just — someone who is in the right before God and lives rightly with others. צְדָקָה (tsedaqah) is righteousness, right standing and right living. Noah is the first person called tsaddiq (6:9); Abraham’s faith is ‘credited to him for righteousness’ (tsedaqah, 15:6) — the verse Paul builds on in Romans 4. Its opposite is רָשָׁע (rasha), the wicked, the one in the wrong before God or in a dispute: ‘Yahweh is righteous, and I and my people are wicked’ (Exodus 9:27).",
       "members": [
@@ -5153,6 +5155,18 @@
           "sense": "רֶשַׁע (resha) — wickedness, a wrong; the opposite of צֶדֶק.",
           "anchor": "Deuteronomy 9:27",
           "en": "wickedness"
+        },
+        {
+          "strongs": "H7561",
+          "sense": "רָשַׁע (rasha): the verb — to act wickedly, or in court to declare guilty, condemn; the opposite of צָדַק ‘declare righteous’",
+          "anchor": "Deuteronomy 25:1",
+          "en": "condemn"
+        },
+        {
+          "strongs": "H5766",
+          "sense": "עֶוֶל (evel): injustice, unrighteousness — a twisting of what is right, especially in trade and courts",
+          "anchor": "Leviticus 19:15",
+          "en": "injustice"
         }
       ]
     },
