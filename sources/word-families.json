@@ -4622,7 +4622,8 @@
       "lang": "Hebrew",
       "english": [
         "vow",
-        "vowed"
+        "vowed",
+        "bond"
       ],
       "intro": "A vow in Hebrew is a promise made to God, usually ‘if You will…, then I will…’. נָדַר (nadar) is to vow, and נֶדֶר (neder) is the vow or the thing vowed. A vow binds: once made, it must be paid. It stands beside the freewill offering (נְדָבָה, nedavah, in the willing family), which is given with no promise behind it at all.",
       "members": [
@@ -4637,6 +4638,12 @@
           "sense": "A vow — a promise to God, or the thing promised.",
           "anchor": "Leviticus 7:16",
           "en": "vow"
+        },
+        {
+          "strongs": "H632",
+          "sense": "A binding pledge — a bond you lay on yourself, often of abstaining.",
+          "anchor": "Numbers 30:3",
+          "en": "bond"
         }
       ]
     },
