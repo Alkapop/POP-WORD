@@ -1,0 +1,4320 @@
+{
+  "type": "chapterStudy",
+  "book": "Deuteronomy",
+  "chapter": 28,
+  "chapterTitle": "Blessings and Curses",
+  "themeTitle": "“All These Blessings Will Come Upon You”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "It shall happen, if you shall listen diligently to Yahweh your God’s voice, to observe to do all his commandments which I command you today, that Yahweh your God will set you high above all the nations of the earth.",
+      "understanding": "וּנְתָנְךָ … עֶלְיוֹן, “It shall happen, if you shall listen diligently to Yahweh your God’s voice, to observe to do all his commandments which I command you today, that Yahweh your God will set you high above all the nations of the earth.” — שָׁמַע (shama), from the Hebrew hear family: listen — ‘hearing, you hear’; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God's — twice; קוֹל, voice; שָׁמַר (shamar), from the Hebrew keep family: observe; עָשָׂה (asah), from the Hebrew create family: do; מִצְוָה (mitsvah), from the Hebrew law family: commandments; צָוָה, command; יוֹם (yom), from the Hebrew time family: today; נָתַן, set; עֶלְיוֹן (elyon), from the god-names family: high — as in 26:19; גּוֹי (goy), from the Hebrew nation family: nations; אֶרֶץ (erets), from the Hebrew earth family: earth. The blessings of the covenant are conditional on listening.",
+      "words": [
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "observe"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "command"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "set"
+        },
+        {
+          "strongs": "H5945",
+          "hebrew": "עֶלְיוֹן",
+          "translit": "ʻelyôwn",
+          "english": "high"
+        },
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nations"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "All these blessings will come upon you, and overtake you, if you listen to Yahweh your God’s voice.",
+      "understanding": "וּבָאוּ עָלֶיךָ כָּל־הַבְּרָכוֹת, “All these blessings will come upon you, and overtake you, if you listen to Yahweh your God’s voice.” — בְּרָכָה (berakah), from the Hebrew bless family: blessings; בּוֹא, come; נָשַׂג, overtake — blessings chase the obedient like pursuers; שָׁמַע (shama), from the Hebrew hear family: listen; קוֹל, voice; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God's.",
+      "words": [
+        {
+          "strongs": "H1293",
+          "hebrew": "בְּרָכָה",
+          "translit": "Bᵉrâkâh",
+          "english": "blessings"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H5381",
+          "hebrew": "נָשַׂג",
+          "translit": "nâsag",
+          "english": "overtake"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "You shall be blessed in the city, and you shall be blessed in the field.",
+      "understanding": "בָּרוּךְ אַתָּה בָּעִיר, “You shall be blessed in the city, and you shall be blessed in the field.” — בָּרַךְ (barach), from the Hebrew bless family: blessed — six ‘blessed’ lines (v. 3-6) cover every area of life; עִיר, city; שָׂדֶה, field — town and country.",
+      "words": [
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "blessed"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "field"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "You shall be blessed in the fruit of your body, the fruit of your ground, the fruit of your animals, the increase of your livestock, and the young of your flock.",
+      "understanding": "בָּרוּךְ פְּרִי־בִטְנְךָ, “You shall be blessed in the fruit of your body, the fruit of your ground, the fruit of your animals, the increase of your livestock, and the young of your flock.” — בָּרַךְ (barach), from the Hebrew bless family: blessed; פְּרִי, fruit; בֶּטֶן, body — ‘womb’; אֲדָמָה (adamah), from the Hebrew earth family: ground; שֶׁגֶר, increase; אֶלֶף, livestock; עַשְׁתְּרָה, young — a word that echoes the Canaanite fertility goddess Ashtoreth: fertility comes from Yahweh, not from her; צֹאן, flock; בְּהֵמָה, animals. Family, fields and flocks.",
+      "words": [
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "blessed"
+        },
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H990",
+          "hebrew": "בֶּטֶן",
+          "translit": "beṭen",
+          "english": "body"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "ground"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "animals"
+        },
+        {
+          "strongs": "H7698",
+          "hebrew": "שֶׁגֶר",
+          "translit": "sheger",
+          "english": "increase"
+        },
+        {
+          "strongs": "H504",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "livestock"
+        },
+        {
+          "strongs": "H6251",
+          "hebrew": "עַשְׁתְּרָה",
+          "translit": "ʻashtᵉrâh",
+          "english": "young"
+        },
+        {
+          "strongs": "H6629",
+          "hebrew": "צֹאן",
+          "translit": "tsôʼn",
+          "english": "flock"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "Your basket and your kneading trough shall be blessed.",
+      "understanding": "בָּרוּךְ טַנְאֲךָ וּמִשְׁאַרְתֶּךָ, “Your basket and your kneading trough shall be blessed.” — טֶנֶא, basket — the firstfruits basket of 26:2; מִשְׁאֶרֶת, kneading trough — daily bread; בָּרַךְ (barach), from the Hebrew bless family: blessed.",
+      "words": [
+        {
+          "strongs": "H2935",
+          "hebrew": "טֶנֶא",
+          "translit": "ṭeneʼ",
+          "english": "basket"
+        },
+        {
+          "strongs": "H4863",
+          "hebrew": "מִשְׁאֶרֶת",
+          "translit": "mishʼereth",
+          "english": "kneading trough"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "blessed"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "You shall be blessed when you come in, and you shall be blessed when you go out.",
+      "understanding": "בְּבֹאֶךָ … בְּצֵאתֶךָ, “You shall be blessed when you come in, and you shall be blessed when you go out.” — בָּרַךְ (barach), from the Hebrew bless family: blessed — twice; בּוֹא, come in; יָצָא, go out — a merism for all of life (Psalm 121:8).",
+      "words": [
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "blessed"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come in"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Yahweh will cause your enemies who rise up against you to be struck before you. They will come out against you one way, and will flee before you seven ways.",
+      "understanding": "וּבְשִׁבְעָה דְרָכִים יָנוּסוּ, “Yahweh will cause your enemies who rise up against you to be struck before you. They will come out against you one way, and will flee before you seven ways.” — יְהֹוָה, from the god-names family: Yahweh; נָתַן, cause; אֹיֵב (oyev), from the Hebrew enemy family: enemies; קוּם, rise up; נָגַף (nagaph), from the Hebrew plague family: struck — ‘defeated’; פָּנִים, before — twice; יָצָא, come out; אֶחָד, one; דֶּרֶךְ, way — and ways; נוּס (nus), from the Hebrew flee family: flee; שֶׁבַע, seven — total rout. Reversed in v. 25.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "cause"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "rise up"
+        },
+        {
+          "strongs": "H5062",
+          "hebrew": "נָגַף",
+          "translit": "nâgaph",
+          "english": "struck"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "come out"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "way"
+        },
+        {
+          "strongs": "H5127",
+          "hebrew": "נוּס",
+          "translit": "nûwç",
+          "english": "flee"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Yahweh will command the blessing on you in your barns, and in all that you put your hand to. He will bless you in the land which Yahweh your God gives you.",
+      "understanding": "יְצַו יְהוָה אִתְּךָ אֶת־הַבְּרָכָה, “Yahweh will command the blessing on you in your barns, and in all that you put your hand to. He will bless you in the land which Yahweh your God gives you.” — צָוָה, command — God commands blessing as He commands creation; בְּרָכָה (berakah), from the Hebrew bless family: blessing — and בָּרַךְ (barach), from the Hebrew bless family: bless; אָסָם, barns; מִשְׁלוֹחַ, put; יָד, hand; אֶרֶץ (erets), from the Hebrew earth family: land; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God — Yahweh twice; נָתַן, gives.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "command"
+        },
+        {
+          "strongs": "H1293",
+          "hebrew": "בְּרָכָה",
+          "translit": "Bᵉrâkâh",
+          "english": "blessing"
+        },
+        {
+          "strongs": "H618",
+          "hebrew": "אָסָם",
+          "translit": "ʼâçâm",
+          "english": "barns"
+        },
+        {
+          "strongs": "H4916",
+          "hebrew": "מִשְׁלוֹחַ",
+          "translit": "mishlôwach",
+          "english": "put"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "bless"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "gives"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Yahweh will establish you for a holy people to himself, as he has sworn to you, if you shall keep the commandments of Yahweh your God, and walk in his ways.",
+      "understanding": "יְקִימְךָ יְהוָה לוֹ לְעַם קָדוֹשׁ, “Yahweh will establish you for a holy people to himself, as he has sworn to you, if you shall keep the commandments of Yahweh your God, and walk in his ways.” — קוּם, establish; עַם (am), from the Hebrew nation family: people; קָדוֹשׁ (qadosh), from the Hebrew holy family: holy; שָׁבַע (shava), from the Hebrew oath family: sworn; שָׁמַר (shamar), from the Hebrew keep family: keep; מִצְוָה (mitsvah), from the Hebrew law family: commandments; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God — Yahweh twice; הָלַךְ, walk; דֶּרֶךְ, ways. Holiness is the heart of blessing.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "establish"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H6918",
+          "hebrew": "קָדוֹשׁ",
+          "translit": "qâdôwsh",
+          "english": "holy"
+        },
+        {
+          "strongs": "H7650",
+          "hebrew": "שָׁבַע",
+          "translit": "shâbaʻ",
+          "english": "sworn"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "keep"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walk"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "ways"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "All the peoples of the earth shall see that you are called by Yahweh’s name, and they will be afraid of you.",
+      "understanding": "כִּי שֵׁם יְהוָה נִקְרָא עָלֶיךָ, “All the peoples of the earth shall see that you are called by Yahweh’s name, and they will be afraid of you.” — עַם (am), from the Hebrew nation family: peoples; אֶרֶץ (erets), from the Hebrew earth family: earth; רָאָה, see; שֵׁם, name; יְהֹוָה, from the god-names family: Yahweh's; קָרָא, called — ‘the name is called over you’: ownership; יָרֵא (yare), from the Hebrew fear family: afraid.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "called"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "afraid"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "Yahweh will grant you abundant prosperity, in the fruit of your body, in the fruit of your livestock, and in the fruit of your ground, in the land which Yahweh swore to your fathers to give you.",
+      "understanding": "וְהוֹתִרְךָ יְהוָה לְטוֹבָה, “Yahweh will grant you abundant prosperity, in the fruit of your body, in the fruit of your livestock, and in the fruit of your ground, in the land which Yahweh swore to your fathers to give you.” — יָתַר, abundant — ‘make to overflow’; טוֹב (tov), from the Hebrew good family: prosperity; פְּרִי, fruit; בֶּטֶן, body — ‘womb’; אֲדָמָה (adamah), from the Hebrew earth family: ground; בְּהֵמָה, livestock; אֶרֶץ (erets), from the Hebrew earth family: land; יְהֹוָה, from the god-names family: Yahweh; שָׁבַע (shava), from the Hebrew oath family: swore; אָב, fathers; נָתַן, give.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3498",
+          "hebrew": "יָתַר",
+          "translit": "yâthar",
+          "english": "abundant"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "prosperity"
+        },
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H990",
+          "hebrew": "בֶּטֶן",
+          "translit": "beṭen",
+          "english": "body"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "livestock"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "ground"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H7650",
+          "hebrew": "שָׁבַע",
+          "translit": "shâbaʻ",
+          "english": "swore"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "give"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Yahweh will open to you his good treasure in the sky, to give the rain of your land in its season, and to bless all the work of your hand. You will lend to many nations, and you will not borrow.",
+      "understanding": "אֶת־אוֹצָרוֹ הַטּוֹב אֶת־הַשָּׁמַיִם, “Yahweh will open to you his good treasure in the sky, to give the rain of your land in its season, and to bless all the work of your hand. You will lend to many nations, and you will not borrow.” — יְהֹוָה, from the god-names family: Yahweh; פָּתַח, open; טוֹב (tov), from the Hebrew good family: good; אוֹצָר, treasure; שָׁמַיִם, sky; נָתַן, give; מָטָר (matar), from the Hebrew rain family: rain; אֶרֶץ (erets), from the Hebrew earth family: land; עֵת (et), from the Hebrew time family: season — the right moment; בָּרַךְ (barach), from the Hebrew bless family: bless; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; יָד, hand; לָוָה, lend — and borrow; גּוֹי (goy), from the Hebrew nation family: nations; רַב, many. Rain is God's treasure (11:14).",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6605",
+          "hebrew": "פָּתַח",
+          "translit": "pâthach",
+          "english": "open"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H214",
+          "hebrew": "אוֹצָר",
+          "translit": "ʼôwtsâr",
+          "english": "treasure"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "give"
+        },
+        {
+          "strongs": "H4306",
+          "hebrew": "מָטַר",
+          "translit": "mâṭar",
+          "english": "rain"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H6256",
+          "hebrew": "עֵת",
+          "translit": "ʻêth",
+          "english": "season"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "bless"
+        },
+        {
+          "strongs": "H4639",
+          "hebrew": "מַעֲשֶׂה",
+          "translit": "maʻăseh",
+          "english": "work"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H3867",
+          "hebrew": "לָוָה",
+          "translit": "lâvâh",
+          "english": "lend"
+        },
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nations"
+        },
+        {
+          "strongs": "H7227",
+          "hebrew": "רַב",
+          "translit": "rab",
+          "english": "many"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "Yahweh will make you the head, and not the tail. You will be above only, and you will not be beneath; if you listen to the commandments of Yahweh your God, which I command you today, to observe and to do,",
+      "understanding": "לְרֹאשׁ וְלֹא לְזָנָב, “Yahweh will make you the head, and not the tail. You will be above only, and you will not be beneath; if you listen to the commandments of Yahweh your God, which I command you today, to observe and to do,” — נָתַן, make; רֹאשׁ, head; זָנָב, tail; מַעַל, above; מַטָּה, beneath; שָׁמַע (shama), from the Hebrew hear family: listen; קוֹל, voice; שָׁמַר (shamar), from the Hebrew keep family: observe; עָשָׂה (asah), from the Hebrew create family: do; מִצְוָה (mitsvah), from the Hebrew law family: commandments; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God; צָוָה, command; יוֹם (yom), from the Hebrew time family: today. Leadership among the nations — reversed in v. 44.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "make"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H2180",
+          "hebrew": "זָנָב",
+          "translit": "zânâb",
+          "english": "tail"
+        },
+        {
+          "strongs": "H4605",
+          "hebrew": "מַעַל",
+          "translit": "maʻal",
+          "english": "above"
+        },
+        {
+          "strongs": "H4295",
+          "hebrew": "מַטָּה",
+          "translit": "maṭṭâh",
+          "english": "beneath"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "command"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "observe"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "and shall not turn away from any of the words which I command you today, to the right hand, or to the left, to go after other gods to serve them.",
+      "understanding": "יָמִין וּשְׂמֹאול, “and shall not turn away from any of the words which I command you today, to the right hand, or to the left, to go after other gods to serve them.” — סוּר, turn away; דָּבָר (davar), from the Hebrew word family: words; צָוָה, command; יוֹם (yom), from the Hebrew time family: today; יָמִין, right; שְׂמֹאול, left; הָלַךְ, go; אַחַר, after; אַחֵר, other; אֱלֹהִים, from the god-names family: gods — the same word as ‘God’; עָבַד (avad), from the Hebrew work family: serve. The root of every curse is turning to other gods.",
+      "words": [
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "turn away"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "command"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        },
+        {
+          "strongs": "H3225",
+          "hebrew": "יָמִין",
+          "translit": "yâmîyn",
+          "english": "right"
+        },
+        {
+          "strongs": "H8040",
+          "hebrew": "שְׂמֹאול",
+          "translit": "sᵉmôʼwl",
+          "english": "left"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "go"
+        },
+        {
+          "strongs": "H310",
+          "hebrew": "אַחַר",
+          "translit": "ʼachar",
+          "english": "after"
+        },
+        {
+          "strongs": "H312",
+          "hebrew": "אַחֵר",
+          "translit": "ʼachêr",
+          "english": "other"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "gods"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "serve"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "But it shall come to pass, if you will not listen to Yahweh your God’s voice, to observe to do all his commandments and his statutes which I command you today, that all these curses will come on you, and overtake you.",
+      "understanding": "וּבָאוּ עָלֶיךָ כָּל־הַקְּלָלוֹת, “But it shall come to pass, if you will not listen to Yahweh your God’s voice, to observe to do all his commandments and his statutes which I command you today, that all these curses will come on you, and overtake you.” — שָׁמַע (shama), from the Hebrew hear family: listen; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God's; קוֹל, voice; שָׁמַר (shamar), from the Hebrew keep family: observe; עָשָׂה (asah), from the Hebrew create family: do; מִצְוָה (mitsvah), from the Hebrew law family: commandments — and חֻקָּה (chuqqah), statutes; צָוָה, command; יוֹם (yom), from the Hebrew time family: today; קְלָלָה (qelalah), from the Hebrew bless family: curses; בּוֹא, come; נָשַׂג, overtake. The curses (v. 15-68) are four times longer than the blessings.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "observe"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "command"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        },
+        {
+          "strongs": "H7045",
+          "hebrew": "קְלָלָה",
+          "translit": "qᵉlâlâh",
+          "english": "curses"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H5381",
+          "hebrew": "נָשַׂג",
+          "translit": "nâsag",
+          "english": "overtake"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "You will be cursed in the city, and you will be cursed in the field.",
+      "understanding": "אָרוּר אַתָּה בָּעִיר, “You will be cursed in the city, and you will be cursed in the field.” — אָרַר (arar), from the Hebrew bless family: cursed — v. 16-19 mirror v. 3-6 exactly; עִיר, city; שָׂדֶה, field.",
+      "words": [
+        {
+          "strongs": "H779",
+          "hebrew": "אָרַר",
+          "translit": "ʼârar",
+          "english": "cursed"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "field"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "Your basket and your kneading trough will be cursed.",
+      "understanding": "אָרוּר טַנְאֲךָ, “Your basket and your kneading trough will be cursed.” — טֶנֶא, basket; מִשְׁאֶרֶת, kneading trough; אָרַר (arar), from the Hebrew bless family: cursed.",
+      "words": [
+        {
+          "strongs": "H2935",
+          "hebrew": "טֶנֶא",
+          "translit": "ṭeneʼ",
+          "english": "basket"
+        },
+        {
+          "strongs": "H4863",
+          "hebrew": "מִשְׁאֶרֶת",
+          "translit": "mishʼereth",
+          "english": "kneading trough"
+        },
+        {
+          "strongs": "H779",
+          "hebrew": "אָרַר",
+          "translit": "ʼârar",
+          "english": "cursed"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "The fruit of your body, the fruit of your ground, the increase of your livestock, and the young of your flock will be cursed.",
+      "understanding": "אָרוּר פְּרִי־בִטְנְךָ, “The fruit of your body, the fruit of your ground, the increase of your livestock, and the young of your flock will be cursed.” — פְּרִי, fruit; בֶּטֶן, body — ‘womb’; אֲדָמָה (adamah), from the Hebrew earth family: ground; שֶׁגֶר, increase; אֶלֶף, livestock; עַשְׁתְּרָה, young — a word that echoes the Canaanite fertility goddess Ashtoreth: fertility comes from Yahweh, not from her; צֹאן, flock; אָרַר (arar), from the Hebrew bless family: cursed.",
+      "words": [
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H990",
+          "hebrew": "בֶּטֶן",
+          "translit": "beṭen",
+          "english": "body"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "ground"
+        },
+        {
+          "strongs": "H7698",
+          "hebrew": "שֶׁגֶר",
+          "translit": "sheger",
+          "english": "increase"
+        },
+        {
+          "strongs": "H504",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "livestock"
+        },
+        {
+          "strongs": "H6251",
+          "hebrew": "עַשְׁתְּרָה",
+          "translit": "ʻashtᵉrâh",
+          "english": "young"
+        },
+        {
+          "strongs": "H6629",
+          "hebrew": "צֹאן",
+          "translit": "tsôʼn",
+          "english": "flock"
+        },
+        {
+          "strongs": "H779",
+          "hebrew": "אָרַר",
+          "translit": "ʼârar",
+          "english": "cursed"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "You will be cursed when you come in, and you will be cursed when you go out.",
+      "understanding": "אָרוּר אַתָּה בְּבֹאֶךָ, “You will be cursed when you come in, and you will be cursed when you go out.” — אָרַר (arar), from the Hebrew bless family: cursed — twice; בּוֹא, come in; יָצָא, go out.",
+      "words": [
+        {
+          "strongs": "H779",
+          "hebrew": "אָרַר",
+          "translit": "ʼârar",
+          "english": "cursed"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come in"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Yahweh will send on you cursing, confusion, and rebuke, in all that you put your hand to do, until you are destroyed, and until you perish quickly; because of the evil of your doings, by which you have forsaken me.",
+      "understanding": "אֶת־הַמְּאֵרָה אֶת־הַמְּהוּמָה וְאֶת־הַמִּגְעֶרֶת, “Yahweh will send on you cursing, confusion, and rebuke, in all that you put your hand to do, until you are destroyed, and until you perish quickly; because of the evil of your doings, by which you have forsaken me.” — יְהֹוָה, from the god-names family: Yahweh; שָׁלַח, send; מְאֵרָה (meerah), from the Hebrew bless family: cursing; מְהוּמָה, confusion — panic; מִגְעֶרֶת, rebuke; מִשְׁלוֹחַ, put; יָד, hand; עָשָׂה (asah), from the Hebrew create family: do; שָׁמַד (shamad), from the Hebrew destroy family: destroyed — and אָבַד (avad), from the Hebrew destroy family: perish: two words from the destroy family; מַהֵר, quickly; רֹעַ, evil; מַעֲלָל, doings; עָזַב, forsaken. God takes it personally: ‘forsaken me’.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "send"
+        },
+        {
+          "strongs": "H3994",
+          "hebrew": "מְאֵרָה",
+          "translit": "mᵉʼêrâh",
+          "english": "cursing"
+        },
+        {
+          "strongs": "H4103",
+          "hebrew": "מְהוּמָה",
+          "translit": "mᵉhûwmâh",
+          "english": "confusion"
+        },
+        {
+          "strongs": "H4045",
+          "hebrew": "מִגְעֶרֶת",
+          "translit": "migʻereth",
+          "english": "rebuke"
+        },
+        {
+          "strongs": "H4916",
+          "hebrew": "מִשְׁלוֹחַ",
+          "translit": "mishlôwach",
+          "english": "put"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroyed"
+        },
+        {
+          "strongs": "H6",
+          "hebrew": "אָבַד",
+          "translit": "ʼâbad",
+          "english": "perish"
+        },
+        {
+          "strongs": "H4118",
+          "hebrew": "מַהֵר",
+          "translit": "mahêr",
+          "english": "quickly"
+        },
+        {
+          "strongs": "H7455",
+          "hebrew": "רֹעַ",
+          "translit": "rôaʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H4611",
+          "hebrew": "מַעֲלָל",
+          "translit": "maʻălâl",
+          "english": "doings"
+        },
+        {
+          "strongs": "H5800",
+          "hebrew": "עָזַב",
+          "translit": "ʻâzab",
+          "english": "forsaken"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "Yahweh will make the pestilence cling to you, until he has consumed you from off the land, where you go in to possess it.",
+      "understanding": "יַדְבֵּק יְהוָה בְּךָ אֶת־הַדָּבֶר, “Yahweh will make the pestilence cling to you, until he has consumed you from off the land, where you go in to possess it.” — יְהֹוָה, from the god-names family: Yahweh; דָּבַק (davaq), from the Hebrew cling family: cling — the verb Israel was to use of clinging to God (10:20); if they do not cling to Him, disease will cling to them; דֶּבֶר (dever), from the Hebrew plague family: pestilence; כָּלָה, consumed; אֲדָמָה (adamah), from the Hebrew earth family: land; בּוֹא, go in; יָרַשׁ (yarash), from the Hebrew inherit family: possess.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1692",
+          "hebrew": "דָּבַק",
+          "translit": "dâbaq",
+          "english": "cling"
+        },
+        {
+          "strongs": "H1698",
+          "hebrew": "דֶּבֶר",
+          "translit": "deber",
+          "english": "pestilence"
+        },
+        {
+          "strongs": "H3615",
+          "hebrew": "כָּלָה",
+          "translit": "kâlâh",
+          "english": "consumed"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "land"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "go in"
+        },
+        {
+          "strongs": "H3423",
+          "hebrew": "יָרַשׁ",
+          "translit": "yârash",
+          "english": "possess"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Yahweh will strike you with consumption, with fever, with inflammation, with fiery heat, with the sword, with blight, and with mildew. They will pursue you until you perish.",
+      "understanding": "בַּשַּׁחֶפֶת וּבַקַּדַּחַת, “Yahweh will strike you with consumption, with fever, with inflammation, with fiery heat, with the sword, with blight, and with mildew. They will pursue you until you perish.” — יְהֹוָה, from the god-names family: Yahweh; נָכָה (nachah), from the Hebrew kill family: strike; שַׁחֶפֶת, consumption — wasting disease; קַדַּחַת, fever; דַּלֶּקֶת, inflammation; חַרְחֻר, fiery heat; חֶרֶב, sword — or ‘drought’ with different vowels; שִׁדָּפוֹן, blight — scorching east wind; יֵרָקוֹן, mildew — pale rot; רָדַף, pursue; אָבַד (avad), from the Hebrew destroy family: perish. Seven afflictions on body and crop.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "strike"
+        },
+        {
+          "strongs": "H7829",
+          "hebrew": "שַׁחֶפֶת",
+          "translit": "shachepheth",
+          "english": "consumption"
+        },
+        {
+          "strongs": "H6920",
+          "hebrew": "קַדַּחַת",
+          "translit": "qaddachath",
+          "english": "fever"
+        },
+        {
+          "strongs": "H1816",
+          "hebrew": "דַּלֶּקֶת",
+          "translit": "dalleqeth",
+          "english": "inflammation"
+        },
+        {
+          "strongs": "H2746",
+          "hebrew": "חַרְחֻר",
+          "translit": "charchur",
+          "english": "fiery heat"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        },
+        {
+          "strongs": "H7711",
+          "hebrew": "שְׁדֵפָה",
+          "translit": "shᵉdêphâh",
+          "english": "blight"
+        },
+        {
+          "strongs": "H3420",
+          "hebrew": "יֵרָקוֹן",
+          "translit": "yêrâqôwn",
+          "english": "mildew"
+        },
+        {
+          "strongs": "H7291",
+          "hebrew": "רָדַף",
+          "translit": "râdaph",
+          "english": "pursue"
+        },
+        {
+          "strongs": "H6",
+          "hebrew": "אָבַד",
+          "translit": "ʼâbad",
+          "english": "perish"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "Your sky that is over your head will be brass, and the earth that is under you will be iron.",
+      "understanding": "נְחֹשֶׁת … בַּרְזֶל, “Your sky that is over your head will be brass, and the earth that is under you will be iron.” — שָׁמַיִם, sky; רֹאשׁ, head; נְחֹשֶׁת, brass — no rain gets through; אֶרֶץ (erets), from the Hebrew earth family: earth; בַּרְזֶל, iron — the ground cannot be ploughed. Leviticus 26:19 reverses the metals.",
+      "words": [
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H5178",
+          "hebrew": "נְחֹשֶׁת",
+          "translit": "nᵉchôsheth",
+          "english": "brass"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H1270",
+          "hebrew": "בַּרְזֶל",
+          "translit": "barzel",
+          "english": "iron"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "Yahweh will make the rain of your land powder and dust. It will come down on you from the sky, until you are destroyed.",
+      "understanding": "אֶת־מְטַר אַרְצְךָ אָבָק וְעָפָר, “Yahweh will make the rain of your land powder and dust. It will come down on you from the sky, until you are destroyed.” — יְהֹוָה, from the god-names family: Yahweh; נָתַן, make; מָטָר (matar), from the Hebrew rain family: rain — the blessing of v. 12 inverted; אֶרֶץ (erets), from the Hebrew earth family: land — and עָפָר (aphar), from the Hebrew earth family: dust; אָבָק, powder; יָרַד, come down; שָׁמַיִם, sky; שָׁמַד (shamad), from the Hebrew destroy family: destroyed. Dust storms instead of rain.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "make"
+        },
+        {
+          "strongs": "H4306",
+          "hebrew": "מָטַר",
+          "translit": "mâṭar",
+          "english": "rain"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H80",
+          "hebrew": "אָבָק",
+          "translit": "ʼâbâq",
+          "english": "powder"
+        },
+        {
+          "strongs": "H6083",
+          "hebrew": "עָפָר",
+          "translit": "ʻâphâr",
+          "english": "dust"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "come down"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroyed"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "Yahweh will cause you to be struck before your enemies. You will go out one way against them, and will flee seven ways before them. You will be tossed back and forth among all the kingdoms of the earth.",
+      "understanding": "וְהָיִיתָ לְזַעֲוָה, “Yahweh will cause you to be struck before your enemies. You will go out one way against them, and will flee seven ways before them. You will be tossed back and forth among all the kingdoms of the earth.” — יְהֹוָה, from the god-names family: Yahweh; נָתַן, cause; נָגַף (nagaph), from the Hebrew plague family: struck; פָּנִים, before — twice; אֹיֵב (oyev), from the Hebrew enemy family: enemies; יָצָא, go out; אֶחָד, one; דֶּרֶךְ, way — and ways; נוּס (nus), from the Hebrew flee family: flee; שֶׁבַע, seven — v. 7 reversed word for word; זַעֲוָה, tossed back and forth — an object of horror; מַמְלָכָה (mamlachah), from the Hebrew rule family: kingdoms; אֶרֶץ (erets), from the Hebrew earth family: earth.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "cause"
+        },
+        {
+          "strongs": "H5062",
+          "hebrew": "נָגַף",
+          "translit": "nâgaph",
+          "english": "struck"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "way"
+        },
+        {
+          "strongs": "H5127",
+          "hebrew": "נוּס",
+          "translit": "nûwç",
+          "english": "flee"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H2189",
+          "hebrew": "זַעֲוָה",
+          "translit": "zaʻăvâh",
+          "english": "tossed back and forth"
+        },
+        {
+          "strongs": "H4467",
+          "hebrew": "מַמְלָכָה",
+          "translit": "mamlâkâh",
+          "english": "kingdoms"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "Your dead body will be food to all birds of the sky, and to the animals of the earth; and there will be no one to frighten them away.",
+      "understanding": "וְאֵין מַחֲרִיד, “Your dead body will be food to all birds of the sky, and to the animals of the earth; and there will be no one to frighten them away.” — נְבֵלָה, dead body — unburied, the deepest shame; מַאֲכָל, food; עוֹף, birds; שָׁמַיִם, sky; בְּהֵמָה, animals; אֶרֶץ (erets), from the Hebrew earth family: earth; חָרַד (charad), from the Hebrew fear family: frighten. Fulfilled in Jeremiah 7:33.",
+      "words": [
+        {
+          "strongs": "H5038",
+          "hebrew": "נְבֵלָה",
+          "translit": "nᵉbêlâh",
+          "english": "dead body"
+        },
+        {
+          "strongs": "H3978",
+          "hebrew": "מַאֲכָל",
+          "translit": "maʼăkâl",
+          "english": "food"
+        },
+        {
+          "strongs": "H5775",
+          "hebrew": "עוֹף",
+          "translit": "ʻôwph",
+          "english": "birds"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "animals"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H2729",
+          "hebrew": "חָרַד",
+          "translit": "chârad",
+          "english": "frighten"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "Yahweh will strike you with the boils of Egypt, with the tumors, with the scurvy, and with the itch, of which you can not be healed.",
+      "understanding": "בִּשְׁחִין מִצְרַיִם, “Yahweh will strike you with the boils of Egypt, with the tumors, with the scurvy, and with the itch, of which you can not be healed.” — יְהֹוָה, from the god-names family: Yahweh; נָכָה (nachah), from the Hebrew kill family: strike; שְׁחִין (shechin), from the Hebrew sick family: boils — and רָפָא (rapha), from the Hebrew sick family: healed; מִצְרַיִם, Egypt — Israel will receive Egypt's plagues (Exodus 9:9); עֹפֶל, tumors; גָּרָב, scurvy; חֶרֶס, itch; יָכֹל, can.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "strike"
+        },
+        {
+          "strongs": "H7822",
+          "hebrew": "שְׁחִין",
+          "translit": "shᵉchîyn",
+          "english": "boils"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H6076",
+          "hebrew": "עֹפֶל",
+          "translit": "ʻôphel",
+          "english": "tumors"
+        },
+        {
+          "strongs": "H1618",
+          "hebrew": "גָּרָב",
+          "translit": "gârâb",
+          "english": "scurvy"
+        },
+        {
+          "strongs": "H2775",
+          "hebrew": "חֶרֶס",
+          "translit": "chereç",
+          "english": "itch"
+        },
+        {
+          "strongs": "H3201",
+          "hebrew": "יָכֹל",
+          "translit": "yâkôl",
+          "english": "can"
+        },
+        {
+          "strongs": "H7495",
+          "hebrew": "רָפָא",
+          "translit": "râphâʼ",
+          "english": "healed"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "Yahweh will strike you with madness, with blindness, and with astonishment of heart.",
+      "understanding": "בְּשִׁגָּעוֹן וּבְעִוָּרוֹן, “Yahweh will strike you with madness, with blindness, and with astonishment of heart.” — יְהֹוָה, from the god-names family: Yahweh; נָכָה (nachah), from the Hebrew kill family: strike; שִׁגָּעוֹן, madness; עִוָּרוֹן, blindness; תִּמָּהוֹן, astonishment — bewildered panic; לֵבָב (levav), from the Hebrew heart family: heart. Judgment reaches the mind.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "strike"
+        },
+        {
+          "strongs": "H7697",
+          "hebrew": "שִׁגָּעוֹן",
+          "translit": "shiggâʻôwn",
+          "english": "madness"
+        },
+        {
+          "strongs": "H5788",
+          "hebrew": "עִוָּרוֹן",
+          "translit": "ʻivvârôwn",
+          "english": "blindness"
+        },
+        {
+          "strongs": "H8541",
+          "hebrew": "תִּמָּהוֹן",
+          "translit": "timmâhôwn",
+          "english": "astonishment"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "You will grope at noonday, as the blind gropes in darkness, and you shall not prosper in your ways. You will only be oppressed and robbed always, and there will be no one to save you.",
+      "understanding": "וְאֵין מוֹשִׁיעַ, “You will grope at noonday, as the blind gropes in darkness, and you shall not prosper in your ways. You will only be oppressed and robbed always, and there will be no one to save you.” — מָשַׁשׁ, grope — and gropes; צָהֳרַיִם, noonday — blind in full daylight; עִוֵּר, blind; אֲפֵלָה (aphelah), from the Hebrew darkness family: darkness; צָלַח, prosper; דֶּרֶךְ, ways; עָשַׁק (ashaq), from the Hebrew afflict family: oppressed; גָּזַל (gazal), from the Hebrew steal family: robbed; יוֹם (yom), from the Hebrew time family: always — ‘all the days’; יָשַׁע (yasha), from the Hebrew salvation family: save. The saddest words: ‘no one to save you’ — the opposite of the Exodus.",
+      "words": [
+        {
+          "strongs": "H4959",
+          "hebrew": "מָשַׁשׁ",
+          "translit": "mâshash",
+          "english": "grope"
+        },
+        {
+          "strongs": "H6672",
+          "hebrew": "צֹהַר",
+          "translit": "tsôhar",
+          "english": "noonday"
+        },
+        {
+          "strongs": "H5787",
+          "hebrew": "עִוֵּר",
+          "translit": "ʻivvêr",
+          "english": "blind"
+        },
+        {
+          "strongs": "H653",
+          "hebrew": "אֲפֵלָה",
+          "translit": "ʼăphêlâh",
+          "english": "darkness"
+        },
+        {
+          "strongs": "H6743",
+          "hebrew": "צָלַח",
+          "translit": "tsâlach",
+          "english": "prosper"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "ways"
+        },
+        {
+          "strongs": "H6231",
+          "hebrew": "עָשַׁק",
+          "translit": "ʻâshaq",
+          "english": "oppressed"
+        },
+        {
+          "strongs": "H1497",
+          "hebrew": "גָּזַל",
+          "translit": "gâzal",
+          "english": "robbed"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "always"
+        },
+        {
+          "strongs": "H3467",
+          "hebrew": "יָשַׁע",
+          "translit": "yâshaʻ",
+          "english": "save"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "You will betroth a wife, and another man shall lie with her. You will build a house, and you won’t dwell in it. You will plant a vineyard, and not use its fruit.",
+      "understanding": "כֶּרֶם תִּטַּע וְלֹא תְחַלְּלֶנּוּ, “You will betroth a wife, and another man shall lie with her. You will build a house, and you won’t dwell in it. You will plant a vineyard, and not use its fruit.” — אָרַשׂ, betroth; אִשָּׁה (ishah), from the Hebrew man family: wife — and אִישׁ (ish), from the Hebrew man family: man; אַחֵר, another; שָׁגַל, lie with; בָּנָה, build; בַּיִת, house; יָשַׁב, dwell; נָטַע, plant; כֶּרֶם, vineyard; חָלַל (chalal), from the Hebrew holy family: use — ‘make common’, the first fruit of a vineyard was holy (Leviticus 19:23-25). The three exemptions from war in 20:5-7 become three losses.",
+      "words": [
+        {
+          "strongs": "H781",
+          "hebrew": "אָרַשׂ",
+          "translit": "ʼâras",
+          "english": "betroth"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "wife"
+        },
+        {
+          "strongs": "H312",
+          "hebrew": "אַחֵר",
+          "translit": "ʼachêr",
+          "english": "another"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7693",
+          "hebrew": "שָׁגַל",
+          "translit": "shâgal",
+          "english": "lie with"
+        },
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "build"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "dwell"
+        },
+        {
+          "strongs": "H5193",
+          "hebrew": "נָטַע",
+          "translit": "nâṭaʻ",
+          "english": "plant"
+        },
+        {
+          "strongs": "H3754",
+          "hebrew": "כֶּרֶם",
+          "translit": "kerem",
+          "english": "vineyard"
+        },
+        {
+          "strongs": "H2490",
+          "hebrew": "חָלַל",
+          "translit": "châlal",
+          "english": "use"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "Your ox will be slain before your eyes, and you will not eat any of it. Your donkey will be violently taken away from before your face, and will not be restored to you. Your sheep will be given to your enemies, and you will have no one to save you.",
+      "understanding": "שׁוֹרְךָ טָבוּחַ לְעֵינֶיךָ, “Your ox will be slain before your eyes, and you will not eat any of it. Your donkey will be violently taken away from before your face, and will not be restored to you. Your sheep will be given to your enemies, and you will have no one to save you.” — שׁוֹר, ox; טָבַח (tavach), from the Hebrew kill family: slain; עַיִן, eyes; אָכַל, eat; חֲמוֹר, donkey; גָּזַל (gazal), from the Hebrew steal family: violently taken away; פָּנִים, face; שׁוּב, restored; שֶׂה (seh), from the Hebrew lamb family: sheep; נָתַן, given; אֹיֵב (oyev), from the Hebrew enemy family: enemies; יָשַׁע (yasha), from the Hebrew salvation family: save.",
+      "words": [
+        {
+          "strongs": "H7794",
+          "hebrew": "שׁוֹר",
+          "translit": "shôwr",
+          "english": "ox"
+        },
+        {
+          "strongs": "H2873",
+          "hebrew": "טָבַח",
+          "translit": "ṭâbach",
+          "english": "slain"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H2543",
+          "hebrew": "חֲמוֹר",
+          "translit": "chămôwr",
+          "english": "donkey"
+        },
+        {
+          "strongs": "H1497",
+          "hebrew": "גָּזַל",
+          "translit": "gâzal",
+          "english": "violently taken away"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "face"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "restored"
+        },
+        {
+          "strongs": "H7716",
+          "hebrew": "שֶׂה",
+          "translit": "seh",
+          "english": "sheep"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "given"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H3467",
+          "hebrew": "יָשַׁע",
+          "translit": "yâshaʻ",
+          "english": "save"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "Your sons and your daughters will be given to another people. Your eyes will look, and fail with longing for them all day long. There will be no power in your hand.",
+      "understanding": "וְאֵין לְאֵל יָדֶךָ, “Your sons and your daughters will be given to another people. Your eyes will look, and fail with longing for them all day long. There will be no power in your hand.” — בֵּן, sons; בַּת, daughters; נָתַן, given; אַחֵר, another; עַם (am), from the Hebrew nation family: people; עַיִן, eyes; רָאָה, look; כָּלֶה, fail — ‘pine away’; יוֹם (yom), from the Hebrew time family: day; אֵל (el), from the god-names family: power — the word for ‘God’: ‘there is no God-strength in your hand’; יָד, hand.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "given"
+        },
+        {
+          "strongs": "H312",
+          "hebrew": "אַחֵר",
+          "translit": "ʼachêr",
+          "english": "another"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "look"
+        },
+        {
+          "strongs": "H3616",
+          "hebrew": "כָּלֶה",
+          "translit": "kâleh",
+          "english": "fail"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H410",
+          "hebrew": "אֵל",
+          "translit": "ʼêl",
+          "english": "power"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "A nation which you don’t know will eat the fruit of your ground and all of your work. You will only be oppressed and crushed always;",
+      "understanding": "עָשׁוּק וְרָצוּץ, “A nation which you don’t know will eat the fruit of your ground and all of your work. You will only be oppressed and crushed always;” — עַם (am), from the Hebrew nation family: nation; יָדַע (yada), from the Hebrew know family: know; אָכַל, eat; פְּרִי, fruit; אֲדָמָה (adamah), from the Hebrew earth family: ground; יְגִיעַ, work — the produce of labour; עָשַׁק (ashaq), from the Hebrew afflict family: oppressed; רָצַץ, crushed; יוֹם (yom), from the Hebrew time family: always.",
+      "words": [
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "nation"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "ground"
+        },
+        {
+          "strongs": "H3018",
+          "hebrew": "יְגִיעַ",
+          "translit": "yᵉgîyaʻ",
+          "english": "work"
+        },
+        {
+          "strongs": "H6231",
+          "hebrew": "עָשַׁק",
+          "translit": "ʻâshaq",
+          "english": "oppressed"
+        },
+        {
+          "strongs": "H7533",
+          "hebrew": "רָצַץ",
+          "translit": "râtsats",
+          "english": "crushed"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "always"
+        }
+      ]
+    },
+    {
+      "v": 34,
+      "text": "so that the sights that you see with your eyes will drive you mad.",
+      "understanding": "מְשֻׁגָּע מִמַּרְאֵה עֵינֶיךָ, “so that the sights that you see with your eyes will drive you mad.” — שָׁגַע, mad — driven insane; מַרְאֶה, sights; עַיִן, eyes; רָאָה, see. What they witness breaks their minds.",
+      "words": [
+        {
+          "strongs": "H7696",
+          "hebrew": "שָׁגַע",
+          "translit": "shâgaʻ",
+          "english": "mad"
+        },
+        {
+          "strongs": "H4758",
+          "hebrew": "מַרְאֶה",
+          "translit": "marʼeh",
+          "english": "sights"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        }
+      ]
+    },
+    {
+      "v": 35,
+      "text": "Yahweh will strike you in the knees and in the legs with a sore boil, of which you can not be healed, from the sole of your foot to the crown of your head.",
+      "understanding": "מִכַּף רַגְלְךָ וְעַד קָדְקֳדֶךָ, “Yahweh will strike you in the knees and in the legs with a sore boil, of which you can not be healed, from the sole of your foot to the crown of your head.” — יְהֹוָה, from the god-names family: Yahweh; נָכָה (nachah), from the Hebrew kill family: strike; בֶּרֶךְ, knees; שׁוֹק, legs; רַע (ra), from the Hebrew evil family: sore — ‘evil’; שְׁחִין (shechin), from the Hebrew sick family: boil — and רָפָא (rapha), from the Hebrew sick family: healed; יָכֹל, can; כַּף, sole; רֶגֶל, foot; קָדְקֹד, crown; רֹאשׁ, head. Job suffered exactly this (Job 2:7) — though not as a curse.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "strike"
+        },
+        {
+          "strongs": "H1290",
+          "hebrew": "בֶּרֶךְ",
+          "translit": "berek",
+          "english": "knees"
+        },
+        {
+          "strongs": "H7785",
+          "hebrew": "שׁוֹק",
+          "translit": "shôwq",
+          "english": "legs"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "sore"
+        },
+        {
+          "strongs": "H7822",
+          "hebrew": "שְׁחִין",
+          "translit": "shᵉchîyn",
+          "english": "boil"
+        },
+        {
+          "strongs": "H3201",
+          "hebrew": "יָכֹל",
+          "translit": "yâkôl",
+          "english": "can"
+        },
+        {
+          "strongs": "H7495",
+          "hebrew": "רָפָא",
+          "translit": "râphâʼ",
+          "english": "healed"
+        },
+        {
+          "strongs": "H3709",
+          "hebrew": "כַּף",
+          "translit": "kaph",
+          "english": "sole"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "foot"
+        },
+        {
+          "strongs": "H6936",
+          "hebrew": "קׇדְקֹד",
+          "translit": "qodqôd",
+          "english": "crown"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        }
+      ]
+    },
+    {
+      "v": 36,
+      "text": "Yahweh will bring you, and your king whom you will set over yourselves, to a nation that you have not known, you nor your fathers. There you will serve other gods of wood and stone.",
+      "understanding": "וְאֶת־מַלְכְּךָ אֲשֶׁר תָּקִים עָלֶיךָ, “Yahweh will bring you, and your king whom you will set over yourselves, to a nation that you have not known, you nor your fathers. There you will serve other gods of wood and stone.” — יָלַךְ, bring; מֶלֶךְ, king — the first hint that Israel will have kings (17:14); קוּם, set; גּוֹי (goy), from the Hebrew nation family: nation; יָדַע (yada), from the Hebrew know family: known; אָב, fathers; עָבַד (avad), from the Hebrew work family: serve; אַחֵר, other; אֱלֹהִים, from the god-names family: gods; עֵץ, wood; אֶבֶן, stone. Exile with king Jehoiachin and Zedekiah (2 Kings 24-25).",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3212",
+          "hebrew": "יָלַךְ",
+          "translit": "yâlak",
+          "english": "bring"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "set"
+        },
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nation"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "known"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "serve"
+        },
+        {
+          "strongs": "H312",
+          "hebrew": "אַחֵר",
+          "translit": "ʼachêr",
+          "english": "other"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "gods"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "wood"
+        },
+        {
+          "strongs": "H68",
+          "hebrew": "אֶבֶן",
+          "translit": "ʼeben",
+          "english": "stone"
+        }
+      ]
+    },
+    {
+      "v": 37,
+      "text": "You will become an astonishment, a proverb, and a byword among all the peoples where Yahweh will lead you away.",
+      "understanding": "לְשַׁמָּה לְמָשָׁל וְלִשְׁנִינָה, “You will become an astonishment, a proverb, and a byword among all the peoples where Yahweh will lead you away.” — יְהֹוָה, from the god-names family: Yahweh; שַׁמָּה, astonishment — ‘horror’; מָשָׁל, proverb — a byword of disaster; שְׁנִינָה, byword — ‘a sharp taunt’; עַם (am), from the Hebrew nation family: peoples; נָהַג, lead … away.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H8047",
+          "hebrew": "שַׁמָּה",
+          "translit": "shammâh",
+          "english": "astonishment"
+        },
+        {
+          "strongs": "H4912",
+          "hebrew": "מָשָׁל",
+          "translit": "mâshâl",
+          "english": "proverb"
+        },
+        {
+          "strongs": "H8148",
+          "hebrew": "שְׁנִינָה",
+          "translit": "shᵉnîynâh",
+          "english": "byword"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H5090",
+          "hebrew": "נָהַג",
+          "translit": "nâhag",
+          "english": "lead"
+        }
+      ]
+    },
+    {
+      "v": 38,
+      "text": "You will carry much seed out into the field, and will gather little in; for the locust will consume it.",
+      "understanding": "כִּי יַחְסְלֶנּוּ הָאַרְבֶּה, “You will carry much seed out into the field, and will gather little in; for the locust will consume it.” — רַב, much; זֶרַע, seed; יָצָא, carry; שָׂדֶה, field; מְעַט, little; אָסַף (asaph), from the Hebrew gather family: gather; אַרְבֶּה, locust; חָסַל, consume. Work without harvest (Haggai 1:6).",
+      "words": [
+        {
+          "strongs": "H7227",
+          "hebrew": "רַב",
+          "translit": "rab",
+          "english": "much"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "seed"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "carry"
+        },
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "field"
+        },
+        {
+          "strongs": "H4592",
+          "hebrew": "מְעַט",
+          "translit": "mᵉʻaṭ",
+          "english": "little"
+        },
+        {
+          "strongs": "H622",
+          "hebrew": "אָסַף",
+          "translit": "ʼâçaph",
+          "english": "gather"
+        },
+        {
+          "strongs": "H697",
+          "hebrew": "אַרְבֶּה",
+          "translit": "ʼarbeh",
+          "english": "locust"
+        },
+        {
+          "strongs": "H2628",
+          "hebrew": "חָסַל",
+          "translit": "châçal",
+          "english": "consume"
+        }
+      ]
+    },
+    {
+      "v": 39,
+      "text": "You will plant vineyards and dress them, but you will neither drink of the wine, nor harvest, because worms will eat them.",
+      "understanding": "וְיַיִן לֹא־תִשְׁתֶּה, “You will plant vineyards and dress them, but you will neither drink of the wine, nor harvest, because worms will eat them.” — נָטַע, plant; כֶּרֶם, vineyards; עָבַד (avad), from the Hebrew work family: dress — ‘work, serve’; שָׁתָה, drink; יַיִן (yayin), from the Hebrew wine family: wine; אָגַר, harvest; תּוֹלַעַת, worms; אָכַל, eat.",
+      "words": [
+        {
+          "strongs": "H5193",
+          "hebrew": "נָטַע",
+          "translit": "nâṭaʻ",
+          "english": "plant"
+        },
+        {
+          "strongs": "H3754",
+          "hebrew": "כֶּרֶם",
+          "translit": "kerem",
+          "english": "vineyards"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "dress"
+        },
+        {
+          "strongs": "H8354",
+          "hebrew": "שָׁתָה",
+          "translit": "shâthâh",
+          "english": "drink"
+        },
+        {
+          "strongs": "H3196",
+          "hebrew": "יַיִן",
+          "translit": "yayin",
+          "english": "wine"
+        },
+        {
+          "strongs": "H103",
+          "hebrew": "אָגַר",
+          "translit": "ʼâgar",
+          "english": "harvest"
+        },
+        {
+          "strongs": "H8438",
+          "hebrew": "תּוֹלָע",
+          "translit": "tôwlâʻ",
+          "english": "worms"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        }
+      ]
+    },
+    {
+      "v": 40,
+      "text": "You will have olive trees throughout all your borders, but you won’t anoint yourself with the oil; for your olives will drop off.",
+      "understanding": "וְשֶׁמֶן לֹא תָסוּךְ, “You will have olive trees throughout all your borders, but you won’t anoint yourself with the oil; for your olives will drop off.” — זַיִת, olive trees — and olives; גְּבוּל, borders; סוּךְ, anoint — oil for skin and festivity; שֶׁמֶן, oil; נָשַׁל, drop off.",
+      "words": [
+        {
+          "strongs": "H2132",
+          "hebrew": "זַיִת",
+          "translit": "zayith",
+          "english": "olive trees"
+        },
+        {
+          "strongs": "H1366",
+          "hebrew": "גְּבוּל",
+          "translit": "gᵉbûwl",
+          "english": "borders"
+        },
+        {
+          "strongs": "H5480",
+          "hebrew": "סוּךְ",
+          "translit": "çûwk",
+          "english": "anoint"
+        },
+        {
+          "strongs": "H8081",
+          "hebrew": "שֶׁמֶן",
+          "translit": "shemen",
+          "english": "oil"
+        },
+        {
+          "strongs": "H5394",
+          "hebrew": "נָשַׁל",
+          "translit": "nâshal",
+          "english": "drop off"
+        }
+      ]
+    },
+    {
+      "v": 41,
+      "text": "You will father sons and daughters, but they will not be yours; for they will go into captivity.",
+      "understanding": "כִּי יֵלְכוּ בַּשֶּׁבִי, “You will father sons and daughters, but they will not be yours; for they will go into captivity.” — יָלַד, father; בֵּן, sons; בַּת, daughters; יָלַךְ, go; שְׁבִי, captivity. The heaviest loss: children.",
+      "words": [
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "father"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        },
+        {
+          "strongs": "H3212",
+          "hebrew": "יָלַךְ",
+          "translit": "yâlak",
+          "english": "go"
+        },
+        {
+          "strongs": "H7628",
+          "hebrew": "שְׁבִי",
+          "translit": "shᵉbîy",
+          "english": "captivity"
+        }
+      ]
+    },
+    {
+      "v": 42,
+      "text": "Locusts will consume all of your trees and the fruit of your ground.",
+      "understanding": "יְיָרֵשׁ הַצְּלָצַל, “Locusts will consume all of your trees and the fruit of your ground.” — עֵץ, trees; פְּרִי, fruit; אֲדָמָה (adamah), from the Hebrew earth family: ground; צְלָצַל, locusts — ‘the whirring one’; יָרַשׁ (yarash), from the Hebrew inherit family: consume — ‘take possession of’: insects will inherit what Israel was meant to inherit.",
+      "words": [
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "trees"
+        },
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "ground"
+        },
+        {
+          "strongs": "H6767",
+          "hebrew": "צְלָצַל",
+          "translit": "tsᵉlâtsal",
+          "english": "Locusts"
+        },
+        {
+          "strongs": "H3423",
+          "hebrew": "יָרַשׁ",
+          "translit": "yârash",
+          "english": "consume"
+        }
+      ]
+    },
+    {
+      "v": 43,
+      "text": "The foreigner who is among you will mount up above you higher and higher, and you will come down lower and lower.",
+      "understanding": "מַעְלָה מָּעְלָה, “The foreigner who is among you will mount up above you higher and higher, and you will come down lower and lower.” — גֵּר (ger), from the Hebrew sojourn family: foreigner — once protected by Israel, now above them; קֶרֶב, among; עָלָה, mount up; מַעַל, above; יָרַד, come down; מַטָּה, lower.",
+      "words": [
+        {
+          "strongs": "H1616",
+          "hebrew": "גֵּר",
+          "translit": "gêr",
+          "english": "foreigner"
+        },
+        {
+          "strongs": "H7130",
+          "hebrew": "קֶרֶב",
+          "translit": "qereb",
+          "english": "among"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "mount up"
+        },
+        {
+          "strongs": "H4605",
+          "hebrew": "מַעַל",
+          "translit": "maʻal",
+          "english": "above"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "come down"
+        },
+        {
+          "strongs": "H4295",
+          "hebrew": "מַטָּה",
+          "translit": "maṭṭâh",
+          "english": "lower"
+        }
+      ]
+    },
+    {
+      "v": 44,
+      "text": "He will lend to you, and you won’t lend to him. He will be the head, and you will be the tail.",
+      "understanding": "הוּא יִהְיֶה לְרֹאשׁ, “He will lend to you, and you won’t lend to him. He will be the head, and you will be the tail.” — לָוָה, lend; רֹאשׁ, head; זָנָב, tail — v. 12-13 reversed.",
+      "words": [
+        {
+          "strongs": "H3867",
+          "hebrew": "לָוָה",
+          "translit": "lâvâh",
+          "english": "lend"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H2180",
+          "hebrew": "זָנָב",
+          "translit": "zânâb",
+          "english": "tail"
+        }
+      ]
+    },
+    {
+      "v": 45,
+      "text": "All these curses will come on you, and will pursue you, and overtake you, until you are destroyed; because you didn’t listen to Yahweh your God’s voice, to keep his commandments and his statutes which he commanded you.",
+      "understanding": "וּרְדָפוּךָ וְהִשִּׂיגוּךָ, “All these curses will come on you, and will pursue you, and overtake you, until you are destroyed; because you didn’t listen to Yahweh your God’s voice, to keep his commandments and his statutes which he commanded you.” — קְלָלָה (qelalah), from the Hebrew bless family: curses; בּוֹא, come; רָדַף, pursue; נָשַׂג, overtake — the same verb as the blessings in v. 2; שָׁמַד (shamad), from the Hebrew destroy family: destroyed; שָׁמַע (shama), from the Hebrew hear family: listen; קוֹל, voice; שָׁמַר (shamar), from the Hebrew keep family: keep; מִצְוָה (mitsvah), from the Hebrew law family: commandments — and חֻקָּה, statutes; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God's; צָוָה, commanded.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H7045",
+          "hebrew": "קְלָלָה",
+          "translit": "qᵉlâlâh",
+          "english": "curses"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H7291",
+          "hebrew": "רָדַף",
+          "translit": "râdaph",
+          "english": "pursue"
+        },
+        {
+          "strongs": "H5381",
+          "hebrew": "נָשַׂג",
+          "translit": "nâsag",
+          "english": "overtake"
+        },
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroyed"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "keep"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        }
+      ]
+    },
+    {
+      "v": 46,
+      "text": "They will be for a sign and for a wonder to you and to your offspring forever.",
+      "understanding": "לְאוֹת וּלְמוֹפֵת, “They will be for a sign and for a wonder to you and to your offspring forever.” — אוֹת (ot), from the Hebrew sign family: sign — and מוֹפֵת (mophet), from the Hebrew sign family: wonder: the very words used of the plagues on Egypt now describe Israel; זֶרַע, offspring; עוֹלָם (olam), from the Hebrew time family: forever.",
+      "words": [
+        {
+          "strongs": "H226",
+          "hebrew": "אוֹת",
+          "translit": "ʼôwth",
+          "english": "sign"
+        },
+        {
+          "strongs": "H4159",
+          "hebrew": "מוֹפֵת",
+          "translit": "môwphêth",
+          "english": "wonder"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "offspring"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "forever"
+        }
+      ]
+    },
+    {
+      "v": 47,
+      "text": "Because you didn’t serve Yahweh your God with joyfulness, and with gladness of heart, by reason of the abundance of all things;",
+      "understanding": "בְּשִׂמְחָה וּבְטוּב לֵבָב, “Because you didn’t serve Yahweh your God with joyfulness, and with gladness of heart, by reason of the abundance of all things;” — עָבַד (avad), from the Hebrew work family: serve; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God; שִׂמְחָה (simchah), from the Hebrew joy family: joyfulness; טוּב (tuv), from the Hebrew good family: gladness — ‘goodness of heart’; לֵבָב (levav), from the Hebrew heart family: heart; רֹב, abundance. Joyless obedience in plenty is itself a fault.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "serve"
+        },
+        {
+          "strongs": "H8057",
+          "hebrew": "שִׂמְחָה",
+          "translit": "simchâh",
+          "english": "joyfulness"
+        },
+        {
+          "strongs": "H2898",
+          "hebrew": "טוּב",
+          "translit": "ṭûwb",
+          "english": "gladness"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H7230",
+          "hebrew": "רֹב",
+          "translit": "rôb",
+          "english": "abundance"
+        }
+      ]
+    },
+    {
+      "v": 48,
+      "text": "therefore you will serve your enemies whom Yahweh sends against you, in hunger, in thirst, in nakedness, and in lack of all things. He will put an iron yoke on your neck, until he has destroyed you.",
+      "understanding": "עֹל בַּרְזֶל עַל־צַוָּארֶךָ, “therefore you will serve your enemies whom Yahweh sends against you, in hunger, in thirst, in nakedness, and in lack of all things. He will put an iron yoke on your neck, until he has destroyed you.” — יְהֹוָה, from the god-names family: Yahweh; עָבַד (avad), from the Hebrew work family: serve — Israel will serve one master or another; אֹיֵב (oyev), from the Hebrew enemy family: enemies; שָׁלַח, sends; רָעָב, hunger; צָמָא, thirst; עֵירֹם (eyrom), from the Hebrew naked family: nakedness; חֹסֶר, lack; נָתַן, put; עֹל, yoke; בַּרְזֶל, iron; צַוָּאר, neck; שָׁמַד (shamad), from the Hebrew destroy family: destroyed. Jeremiah wore a yoke to act this out (Jeremiah 27-28).",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "serve"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sends"
+        },
+        {
+          "strongs": "H7458",
+          "hebrew": "רָעָב",
+          "translit": "râʻâb",
+          "english": "hunger"
+        },
+        {
+          "strongs": "H6772",
+          "hebrew": "צָמָא",
+          "translit": "tsâmâʼ",
+          "english": "thirst"
+        },
+        {
+          "strongs": "H5903",
+          "hebrew": "עֵירֹם",
+          "translit": "ʻêyrôm",
+          "english": "nakedness"
+        },
+        {
+          "strongs": "H2640",
+          "hebrew": "חֹסֶר",
+          "translit": "chôçer",
+          "english": "lack"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "put"
+        },
+        {
+          "strongs": "H5923",
+          "hebrew": "עֹל",
+          "translit": "ʻôl",
+          "english": "yoke"
+        },
+        {
+          "strongs": "H1270",
+          "hebrew": "בַּרְזֶל",
+          "translit": "barzel",
+          "english": "iron"
+        },
+        {
+          "strongs": "H6677",
+          "hebrew": "צַוָּאר",
+          "translit": "tsavvâʼr",
+          "english": "neck"
+        },
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroyed"
+        }
+      ]
+    },
+    {
+      "v": 49,
+      "text": "Yahweh will bring a nation against you from far, from the end of the earth, as the eagle flies; a nation whose language you will not understand;",
+      "understanding": "גּוֹי אֲשֶׁר לֹא־תִשְׁמַע לְשֹׁנוֹ, “Yahweh will bring a nation against you from far, from the end of the earth, as the eagle flies; a nation whose language you will not understand;” — יְהֹוָה, from the god-names family: Yahweh; נָשָׂא, bring; גּוֹי (goy), from the Hebrew nation family: nation — twice; רָחוֹק, far; קָצֶה, end; אֶרֶץ (erets), from the Hebrew earth family: earth; נֶשֶׁר, eagle — Assyria and Babylon (Habakkuk 1:8), later Rome with its eagle standards; דָּאָה, flies; לָשׁוֹן (lashon), from the Hebrew language family: language; שָׁמַע (shama), from the Hebrew hear family: understand. Paul cites the ‘strange tongues’ theme in 1 Corinthians 14:21.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "bring"
+        },
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nation"
+        },
+        {
+          "strongs": "H7350",
+          "hebrew": "רָחוֹק",
+          "translit": "râchôwq",
+          "english": "far"
+        },
+        {
+          "strongs": "H7097",
+          "hebrew": "קָצֶה",
+          "translit": "qâtseh",
+          "english": "end"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H5404",
+          "hebrew": "נֶשֶׁר",
+          "translit": "nesher",
+          "english": "eagle"
+        },
+        {
+          "strongs": "H1675",
+          "hebrew": "דָּאָה",
+          "translit": "dâʼâh",
+          "english": "flies"
+        },
+        {
+          "strongs": "H3956",
+          "hebrew": "לָשׁוֹן",
+          "translit": "lâshôwn",
+          "english": "language"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "understand"
+        }
+      ]
+    },
+    {
+      "v": 50,
+      "text": "a nation of fierce facial expressions, that doesn’t respect the elderly, nor show favor to the young,",
+      "understanding": "גּוֹי עַז פָּנִים, “a nation of fierce facial expressions, that doesn’t respect the elderly, nor show favor to the young,” — גּוֹי (goy), from the Hebrew nation family: nation; עַז (az), from the Hebrew power family: fierce; פָּנִים, facial expressions; נָשָׂא, respect — ‘lift the face’; זָקֵן, elderly; חָנַן (chanan), from the Hebrew love family: show favor; נַעַר (naar), from the Hebrew children family: young. Pitiless to old and young alike.",
+      "words": [
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nation"
+        },
+        {
+          "strongs": "H5794",
+          "hebrew": "עַז",
+          "translit": "ʻaz",
+          "english": "fierce"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "facial expressions"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "respect"
+        },
+        {
+          "strongs": "H2205",
+          "hebrew": "זָקֵן",
+          "translit": "zâqên",
+          "english": "elderly"
+        },
+        {
+          "strongs": "H2603",
+          "hebrew": "חָנַן",
+          "translit": "chânan",
+          "english": "show favor"
+        },
+        {
+          "strongs": "H5288",
+          "hebrew": "נַעַר",
+          "translit": "naʻar",
+          "english": "young"
+        }
+      ]
+    },
+    {
+      "v": 51,
+      "text": "and they will eat the fruit of your livestock, and the fruit of your ground, until you are destroyed. They also won’t leave you grain, new wine, or oil, the increase of your livestock, or the young of your flock, until they have caused you to perish.",
+      "understanding": "דָּגָן תִּירוֹשׁ וְיִצְהָר, “and they will eat the fruit of your livestock, and the fruit of your ground, until you are destroyed. They also won’t leave you grain, new wine, or oil, the increase of your livestock, or the young of your flock, until they have caused you to perish.” — אָכַל, eat; פְּרִי, fruit; בְּהֵמָה, livestock; אֲדָמָה (adamah), from the Hebrew earth family: ground; שָׁמַד (shamad), from the Hebrew destroy family: destroyed — and אָבַד (avad), from the Hebrew destroy family: perish; שָׁאַר (shaar), from the Hebrew remnant family: leave; דָּגָן, grain; תִּירוֹשׁ (tirosh), from the Hebrew wine family: new wine; יִצְהָר, oil — the triad of blessing in 7:13 and 11:14, now stolen; שֶׁגֶר, increase; אֶלֶף, livestock; עַשְׁתְּרָה, young; צֹאן, flock.",
+      "words": [
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "livestock"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "ground"
+        },
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroyed"
+        },
+        {
+          "strongs": "H7604",
+          "hebrew": "שָׁאַר",
+          "translit": "shâʼar",
+          "english": "leave"
+        },
+        {
+          "strongs": "H1715",
+          "hebrew": "דָּגָן",
+          "translit": "dâgân",
+          "english": "grain"
+        },
+        {
+          "strongs": "H8492",
+          "hebrew": "תִּירוֹשׁ",
+          "translit": "tîyrôwsh",
+          "english": "new wine"
+        },
+        {
+          "strongs": "H3323",
+          "hebrew": "יִצְהָר",
+          "translit": "yitshâr",
+          "english": "oil"
+        },
+        {
+          "strongs": "H7698",
+          "hebrew": "שֶׁגֶר",
+          "translit": "sheger",
+          "english": "increase"
+        },
+        {
+          "strongs": "H6251",
+          "hebrew": "עַשְׁתְּרָה",
+          "translit": "ʻashtᵉrâh",
+          "english": "young"
+        },
+        {
+          "strongs": "H6629",
+          "hebrew": "צֹאן",
+          "translit": "tsôʼn",
+          "english": "flock"
+        },
+        {
+          "strongs": "H6",
+          "hebrew": "אָבַד",
+          "translit": "ʼâbad",
+          "english": "perish"
+        }
+      ]
+    },
+    {
+      "v": 52,
+      "text": "They will besiege you in all your gates, until your high and fortified walls come down, in which you trusted, throughout all your land. They will besiege you in all your gates throughout all your land, which Yahweh your God has given you.",
+      "understanding": "חֹמֹתֶיךָ הַגְּבֹהוֹת וְהַבְּצֻרוֹת, “They will besiege you in all your gates, until your high and fortified walls come down, in which you trusted, throughout all your land. They will besiege you in all your gates throughout all your land, which Yahweh your God has given you.” — צָרַר (tsarar), from the Hebrew enemy family: besiege — twice; שַׁעַר, gates — twice; יָרַד, come down; גָּבֹהַּ, high; בָּצַר, fortified; חוֹמָה, walls; בָּטַח, trusted — trust in walls instead of God; אֶרֶץ (erets), from the Hebrew earth family: land — three times; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God; נָתַן, given.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H6887",
+          "hebrew": "צָרַר",
+          "translit": "tsârar",
+          "english": "besiege"
+        },
+        {
+          "strongs": "H8179",
+          "hebrew": "שַׁעַר",
+          "translit": "shaʻar",
+          "english": "gates"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "come down"
+        },
+        {
+          "strongs": "H1364",
+          "hebrew": "גָּבֹהַּ",
+          "translit": "gâbôahh",
+          "english": "high"
+        },
+        {
+          "strongs": "H1219",
+          "hebrew": "בָּצַר",
+          "translit": "bâtsar",
+          "english": "fortified"
+        },
+        {
+          "strongs": "H2346",
+          "hebrew": "חוֹמָה",
+          "translit": "chôwmâh",
+          "english": "walls"
+        },
+        {
+          "strongs": "H982",
+          "hebrew": "בָּטַח",
+          "translit": "bâṭach",
+          "english": "trusted"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "given"
+        }
+      ]
+    },
+    {
+      "v": 53,
+      "text": "You will eat the fruit of your own body, the flesh of your sons and of your daughters, whom Yahweh your God has given you, in the siege and in the distress with which your enemies will distress you.",
+      "understanding": "וְאָכַלְתָּ פְרִי־בִטְנְךָ, “You will eat the fruit of your own body, the flesh of your sons and of your daughters, whom Yahweh your God has given you, in the siege and in the distress with which your enemies will distress you.” — אָכַל, eat; פְּרִי, fruit; בֶּטֶן, body; בָּשָׂר, flesh; בֵּן, sons; בַּת, daughters; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God; נָתַן, given; מָצוֹר, siege; מָצוֹק, distress — and צוּק, distress: ‘the narrow place in which they press you’; אֹיֵב (oyev), from the Hebrew enemy family: enemy. The most horrifying curse, fulfilled in the sieges of Samaria (2 Kings 6:28-29) and Jerusalem (Lamentations 4:10).",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H990",
+          "hebrew": "בֶּטֶן",
+          "translit": "beṭen",
+          "english": "body"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "flesh"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "given"
+        },
+        {
+          "strongs": "H4692",
+          "hebrew": "מָצוֹר",
+          "translit": "mâtsôwr",
+          "english": "siege"
+        },
+        {
+          "strongs": "H4689",
+          "hebrew": "מָצוֹק",
+          "translit": "mâtsôwq",
+          "english": "distress"
+        },
+        {
+          "strongs": "H6693",
+          "hebrew": "צוּק",
+          "translit": "tsûwq",
+          "english": "distress"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        }
+      ]
+    },
+    {
+      "v": 54,
+      "text": "The man who is tender among you, and very delicate, his eye will be evil toward his brother, toward the wife whom he loves, and toward the remnant of his children whom he has remaining;",
+      "understanding": "תֵּרַע עֵינוֹ בְאָחִיו, “The man who is tender among you, and very delicate, his eye will be evil toward his brother, toward the wife whom he loves, and toward the remnant of his children whom he has remaining;” — אִישׁ (ish), from the Hebrew man family: man; רַךְ, tender; עָנֹג, delicate — the most refined; מְאֹד, very; עַיִן, eye; רָעַע (raa), from the Hebrew evil family: evil — ‘his eye will be evil’, i.e. grudging; אָח, brother; אִשָּׁה (ishah), from the Hebrew man family: wife; יֶתֶר, remnant; בֵּן, children; יָתַר, remaining. Starvation destroys love.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7390",
+          "hebrew": "רַךְ",
+          "translit": "rak",
+          "english": "tender"
+        },
+        {
+          "strongs": "H6028",
+          "hebrew": "עָנֹג",
+          "translit": "ʻânôg",
+          "english": "delicate"
+        },
+        {
+          "strongs": "H3966",
+          "hebrew": "מְאֹד",
+          "translit": "mᵉʼôd",
+          "english": "very"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eye"
+        },
+        {
+          "strongs": "H7489",
+          "hebrew": "רָעַע",
+          "translit": "râʻaʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H251",
+          "hebrew": "אָח",
+          "translit": "ʼâch",
+          "english": "brother"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "wife"
+        },
+        {
+          "strongs": "H3499",
+          "hebrew": "יֶתֶר",
+          "translit": "yether",
+          "english": "remnant"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3498",
+          "hebrew": "יָתַר",
+          "translit": "yâthar",
+          "english": "remaining"
+        }
+      ]
+    },
+    {
+      "v": 55,
+      "text": "so that he will not give to any of them of the flesh of his children whom he will eat, because he has nothing left to him, in the siege and in the distress with which your enemy will distress you in all your gates.",
+      "understanding": "מִבְּלִי הִשְׁאִיר־לוֹ כֹּל, “so that he will not give to any of them of the flesh of his children whom he will eat, because he has nothing left to him, in the siege and in the distress with which your enemy will distress you in all your gates.” — נָתַן, give; אֶחָד, any; בָּשָׂר, flesh; בֵּן, children; אָכַל, eat; שָׁאַר (shaar), from the Hebrew remnant family: left; מָצוֹר, siege; מָצוֹק, distress — and צוּק, distress: ‘the narrow place in which they press you’; אֹיֵב (oyev), from the Hebrew enemy family: enemy; שַׁעַר, gates.",
+      "words": [
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "give"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "any"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "flesh"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H7604",
+          "hebrew": "שָׁאַר",
+          "translit": "shâʼar",
+          "english": "left"
+        },
+        {
+          "strongs": "H4692",
+          "hebrew": "מָצוֹר",
+          "translit": "mâtsôwr",
+          "english": "siege"
+        },
+        {
+          "strongs": "H4689",
+          "hebrew": "מָצוֹק",
+          "translit": "mâtsôwq",
+          "english": "distress"
+        },
+        {
+          "strongs": "H6693",
+          "hebrew": "צוּק",
+          "translit": "tsûwq",
+          "english": "distress"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemy"
+        },
+        {
+          "strongs": "H8179",
+          "hebrew": "שַׁעַר",
+          "translit": "shaʻar",
+          "english": "gates"
+        }
+      ]
+    },
+    {
+      "v": 56,
+      "text": "The tender and delicate woman among you, who would not venture to set the sole of her foot on the ground for delicateness and tenderness, her eye will be evil toward the husband that she loves, toward her son, toward her daughter,",
+      "understanding": "הָרַכָּה בְךָ וְהָעֲנֻגָּה, “The tender and delicate woman among you, who would not venture to set the sole of her foot on the ground for delicateness and tenderness, her eye will be evil toward the husband that she loves, toward her son, toward her daughter,” — רַךְ, tender — and רֹךְ, tenderness; עָנֹג, delicate — and עָנַג, delicateness; אִשָּׁה (ishah), from the Hebrew man family: woman — and אִישׁ (ish), from the Hebrew man family: husband; נָסָה (nasah), from the Hebrew test family: venture — ‘would not try’; יָצַג, set; כַּף, sole; רֶגֶל, foot; אֶרֶץ (erets), from the Hebrew earth family: ground; עַיִן, eye; רָעַע (raa), from the Hebrew evil family: evil; בֵּן, son; בַּת, daughter.",
+      "words": [
+        {
+          "strongs": "H7390",
+          "hebrew": "רַךְ",
+          "translit": "rak",
+          "english": "tender"
+        },
+        {
+          "strongs": "H6028",
+          "hebrew": "עָנֹג",
+          "translit": "ʻânôg",
+          "english": "delicate"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "woman"
+        },
+        {
+          "strongs": "H5254",
+          "hebrew": "נָסָה",
+          "translit": "nâçâh",
+          "english": "venture"
+        },
+        {
+          "strongs": "H3322",
+          "hebrew": "יָצַג",
+          "translit": "yâtsag",
+          "english": "set"
+        },
+        {
+          "strongs": "H3709",
+          "hebrew": "כַּף",
+          "translit": "kaph",
+          "english": "sole"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "foot"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "ground"
+        },
+        {
+          "strongs": "H6026",
+          "hebrew": "עָנַג",
+          "translit": "ʻânag",
+          "english": "delicateness"
+        },
+        {
+          "strongs": "H7391",
+          "hebrew": "רֹךְ",
+          "translit": "rôk",
+          "english": "tenderness"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eye"
+        },
+        {
+          "strongs": "H7489",
+          "hebrew": "רָעַע",
+          "translit": "râʻaʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "husband"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughter"
+        }
+      ]
+    },
+    {
+      "v": 57,
+      "text": "toward her young one who comes out from between her feet, and toward her children whom she bears; for she will eat them secretly for lack of all things, in the siege and in the distress with which your enemy will distress you in your gates.",
+      "understanding": "כִּי־תֹאכְלֵם בְּחֹסֶר־כֹּל בַּסָּתֶר, “toward her young one who comes out from between her feet, and toward her children whom she bears; for she will eat them secretly for lack of all things, in the siege and in the distress with which your enemy will distress you in your gates.” — שִׁלְיָה, young one — afterbirth; יָצָא, comes out; רֶגֶל, feet; בֵּן, children; יָלַד, bears; אָכַל, eat; סֵתֶר, secretly; חֹסֶר, lack; מָצוֹר, siege; מָצוֹק, distress — and צוּק, distress: ‘the narrow place in which they press you’; אֹיֵב (oyev), from the Hebrew enemy family: enemy; שַׁעַר, gates. The language is deliberately horrifying: this is where covenant-breaking ends.",
+      "words": [
+        {
+          "strongs": "H7988",
+          "hebrew": "שִׁלְיָה",
+          "translit": "shilyâh",
+          "english": "young one"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "comes out"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "feet"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "bears"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H5643",
+          "hebrew": "סֵתֶר",
+          "translit": "çêther",
+          "english": "secretly"
+        },
+        {
+          "strongs": "H2640",
+          "hebrew": "חֹסֶר",
+          "translit": "chôçer",
+          "english": "lack"
+        },
+        {
+          "strongs": "H4692",
+          "hebrew": "מָצוֹר",
+          "translit": "mâtsôwr",
+          "english": "siege"
+        },
+        {
+          "strongs": "H4689",
+          "hebrew": "מָצוֹק",
+          "translit": "mâtsôwq",
+          "english": "distress"
+        },
+        {
+          "strongs": "H6693",
+          "hebrew": "צוּק",
+          "translit": "tsûwq",
+          "english": "distress"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemy"
+        },
+        {
+          "strongs": "H8179",
+          "hebrew": "שַׁעַר",
+          "translit": "shaʻar",
+          "english": "gates"
+        }
+      ]
+    },
+    {
+      "v": 58,
+      "text": "If you will not observe to do all the words of this law that are written in this book, that you may fear this glorious and fearful name, YAHWEH YOUR GOD;",
+      "understanding": "הַשֵּׁם הַנִּכְבָּד וְהַנּוֹרָא הַזֶּה, “If you will not observe to do all the words of this law that are written in this book, that you may fear this glorious and fearful name, YAHWEH YOUR GOD;” — שָׁמַר (shamar), from the Hebrew keep family: observe; עָשָׂה (asah), from the Hebrew create family: do; דָּבָר (davar), from the Hebrew word family: words; תּוֹרָה (torah), from the Hebrew law family: law; כָּתַב, written; סֵפֶר (sepher), from the Hebrew book family: book — the first time Deuteronomy calls itself a book; יָרֵא (yare), from the Hebrew fear family: fear — and fearful; כָּבֵד (kaved), from the Hebrew glory family and the Hebrew harden family: glorious — ‘weighty’; שֵׁם, name; יְהֹוָה אֱלֹהִים, from the god-names family: YAHWEH YOUR GOD — printed in capitals in the WEB.",
+      "words": [
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "observe"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H3789",
+          "hebrew": "כָּתַב",
+          "translit": "kâthab",
+          "english": "written"
+        },
+        {
+          "strongs": "H5612",
+          "hebrew": "סֵפֶר",
+          "translit": "çêpher",
+          "english": "book"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "fear"
+        },
+        {
+          "strongs": "H3513",
+          "hebrew": "כָּבַד",
+          "translit": "kâbad",
+          "english": "glorious"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "YAHWEH"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "GOD"
+        }
+      ]
+    },
+    {
+      "v": 59,
+      "text": "then Yahweh will make your plagues fearful, and the plagues of your offspring, even great plagues, and of long duration, and severe sicknesses, and of long duration.",
+      "understanding": "וְהִפְלָא יְהוָה אֶת־מַכֹּתְךָ, “then Yahweh will make your plagues fearful, and the plagues of your offspring, even great plagues, and of long duration, and severe sicknesses, and of long duration.” — יְהֹוָה, from the god-names family: Yahweh; פָּלָא (pala), from the Hebrew sign family: fearful — ‘make extraordinary’, the root of ‘wonders’; מַכָּה (makkah), from the Hebrew plague family: plagues — three times; זֶרַע, offspring; גָּדוֹל, great; אָמַן (aman), from the Hebrew believe family: long duration — ‘faithful, lasting’, the root of ‘Amen’: plagues that ‘keep faith’; רַע (ra), from the Hebrew evil family: severe; חֳלִי (choli), from the Hebrew sick family: sicknesses.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6381",
+          "hebrew": "פָּלָא",
+          "translit": "pâlâʼ",
+          "english": "fearful"
+        },
+        {
+          "strongs": "H4347",
+          "hebrew": "מַכָּה",
+          "translit": "makkâh",
+          "english": "plagues"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "offspring"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great"
+        },
+        {
+          "strongs": "H539",
+          "hebrew": "אָמַן",
+          "translit": "ʼâman",
+          "english": "long duration"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "severe"
+        },
+        {
+          "strongs": "H2483",
+          "hebrew": "חֳלִי",
+          "translit": "chŏlîy",
+          "english": "sicknesses"
+        }
+      ]
+    },
+    {
+      "v": 60,
+      "text": "He will bring on you again all the diseases of Egypt, which you were afraid of; and they will cling to you.",
+      "understanding": "כָּל־מַדְוֵה מִצְרַיִם, “He will bring on you again all the diseases of Egypt, which you were afraid of; and they will cling to you.” — שׁוּב, bring … again; מַדְוֶה (madveh), from the Hebrew sick family: diseases — the word of 7:15, where God promised to keep them from Israel; מִצְרַיִם, Egypt; יָגֹר (yagor), from the Hebrew fear family: afraid; דָּבַק (davaq), from the Hebrew cling family: cling.",
+      "words": [
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "bring"
+        },
+        {
+          "strongs": "H4064",
+          "hebrew": "מַדְוֶה",
+          "translit": "madveh",
+          "english": "diseases"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H3025",
+          "hebrew": "יָגֹר",
+          "translit": "yâgôr",
+          "english": "afraid"
+        },
+        {
+          "strongs": "H1692",
+          "hebrew": "דָּבַק",
+          "translit": "dâbaq",
+          "english": "cling"
+        }
+      ]
+    },
+    {
+      "v": 61,
+      "text": "Also every sickness and every plague, which is not written in the book of this law, Yahweh will bring them on you, until you are destroyed.",
+      "understanding": "אֲשֶׁר לֹא כָתוּב בְּסֵפֶר, “Also every sickness and every plague, which is not written in the book of this law, Yahweh will bring them on you, until you are destroyed.” — יְהֹוָה, from the god-names family: Yahweh; חֳלִי (choli), from the Hebrew sick family: sickness; מַכָּה (makkah), from the Hebrew plague family: plague; כָּתַב, written; סֵפֶר (sepher), from the Hebrew book family: book; תּוֹרָה (torah), from the Hebrew law family: law; עָלָה, bring — ‘bring up’; שָׁמַד (shamad), from the Hebrew destroy family: destroyed.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H2483",
+          "hebrew": "חֳלִי",
+          "translit": "chŏlîy",
+          "english": "sickness"
+        },
+        {
+          "strongs": "H4347",
+          "hebrew": "מַכָּה",
+          "translit": "makkâh",
+          "english": "plague"
+        },
+        {
+          "strongs": "H3789",
+          "hebrew": "כָּתַב",
+          "translit": "kâthab",
+          "english": "written"
+        },
+        {
+          "strongs": "H5612",
+          "hebrew": "סֵפֶר",
+          "translit": "çêpher",
+          "english": "book"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "bring"
+        },
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroyed"
+        }
+      ]
+    },
+    {
+      "v": 62,
+      "text": "You will be left few in number, even though you were as the stars of the sky for multitude; because you didn’t listen to Yahweh your God’s voice.",
+      "understanding": "כְּכוֹכְבֵי הַשָּׁמַיִם לָרֹב, “You will be left few in number, even though you were as the stars of the sky for multitude; because you didn’t listen to Yahweh your God’s voice.” — שָׁאַר (shaar), from the Hebrew remnant family: left; מְתֵי, number — ‘men of’; מְעַט, few; כּוֹכָב, stars — the promise to Abraham (Genesis 15:5; 1:10) reversed; שָׁמַיִם, sky; רֹב, multitude; שָׁמַע (shama), from the Hebrew hear family: listen; קוֹל, voice; יְהֹוָה אֱלֹהִים, from the god-names family: Yahweh your God's.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H7604",
+          "hebrew": "שָׁאַר",
+          "translit": "shâʼar",
+          "english": "left"
+        },
+        {
+          "strongs": "H4962",
+          "hebrew": "מַת",
+          "translit": "math",
+          "english": "number"
+        },
+        {
+          "strongs": "H4592",
+          "hebrew": "מְעַט",
+          "translit": "mᵉʻaṭ",
+          "english": "few"
+        },
+        {
+          "strongs": "H3556",
+          "hebrew": "כּוֹכָב",
+          "translit": "kôwkâb",
+          "english": "stars"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H7230",
+          "hebrew": "רֹב",
+          "translit": "rôb",
+          "english": "multitude"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        }
+      ]
+    },
+    {
+      "v": 63,
+      "text": "It will happen that as Yahweh rejoiced over you to do you good, and to multiply you, so Yahweh will rejoice over you to cause you to perish, and to destroy you. You will be plucked from the land that you are going in to possess.",
+      "understanding": "כֵּן יָשִׂישׂ יְהוָה עֲלֵיכֶם, “It will happen that as Yahweh rejoiced over you to do you good, and to multiply you, so Yahweh will rejoice over you to cause you to perish, and to destroy you. You will be plucked from the land that you are going in to possess.” — יְהֹוָה, from the god-names family: Yahweh; שׂוּשׂ (sus), from the Hebrew joy family: rejoiced — and rejoice; יָטַב (yatav), from the Hebrew good family: good; רָבָה (ravah), from the Hebrew multiply family: multiply; אָבַד (avad), from the Hebrew destroy family: perish — and שָׁמַד (shamad), from the Hebrew destroy family: destroy; נָסַח, plucked; אֲדָמָה (adamah), from the Hebrew earth family: land; בּוֹא, going in; יָרַשׁ (yarash), from the Hebrew inherit family: possess. A shocking phrase: God's justice is as wholehearted as His goodness; yet Ezekiel 18:23 shows He takes no pleasure in the death of the wicked.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7797",
+          "hebrew": "שׂוּשׂ",
+          "translit": "sûws",
+          "english": "rejoiced"
+        },
+        {
+          "strongs": "H3190",
+          "hebrew": "יָטַב",
+          "translit": "yâṭab",
+          "english": "good"
+        },
+        {
+          "strongs": "H7235",
+          "hebrew": "רָבָה",
+          "translit": "râbâh",
+          "english": "multiply"
+        },
+        {
+          "strongs": "H6",
+          "hebrew": "אָבַד",
+          "translit": "ʼâbad",
+          "english": "perish"
+        },
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroy"
+        },
+        {
+          "strongs": "H5255",
+          "hebrew": "נָסַח",
+          "translit": "nâçach",
+          "english": "plucked"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "land"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "going in"
+        },
+        {
+          "strongs": "H3423",
+          "hebrew": "יָרַשׁ",
+          "translit": "yârash",
+          "english": "possess"
+        }
+      ]
+    },
+    {
+      "v": 64,
+      "text": "Yahweh will scatter you among all peoples, from one end of the earth to the other end of the earth. There you will serve other gods, which you have not known, you nor your fathers, even wood and stone.",
+      "understanding": "וֶהֱפִיצְךָ יְהוָה בְּכָל־הָעַמִּים, “Yahweh will scatter you among all peoples, from one end of the earth to the other end of the earth. There you will serve other gods, which you have not known, you nor your fathers, even wood and stone.” — פּוּץ, scatter — the dispersion; עַם (am), from the Hebrew nation family: peoples; קָצֶה, end — twice; אֶרֶץ (erets), from the Hebrew earth family: earth — twice; עָבַד (avad), from the Hebrew work family: serve; אַחֵר, other; אֱלֹהִים, from the god-names family: gods; יָדַע (yada), from the Hebrew know family: known; אָב, fathers; עֵץ, wood; אֶבֶן, stone. What they chose in the land they will be forced into abroad.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6327",
+          "hebrew": "פּוּץ",
+          "translit": "pûwts",
+          "english": "scatter"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H7097",
+          "hebrew": "קָצֶה",
+          "translit": "qâtseh",
+          "english": "end"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "serve"
+        },
+        {
+          "strongs": "H312",
+          "hebrew": "אַחֵר",
+          "translit": "ʼachêr",
+          "english": "other"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "gods"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "known"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "wood"
+        },
+        {
+          "strongs": "H68",
+          "hebrew": "אֶבֶן",
+          "translit": "ʼeben",
+          "english": "stone"
+        }
+      ]
+    },
+    {
+      "v": 65,
+      "text": "Among these nations you will find no ease, and there will be no rest for the sole of your foot; but Yahweh will give you there a trembling heart, failing of eyes, and pining of soul.",
+      "understanding": "וְלֹא־יִהְיֶה מָנוֹחַ לְכַף־רַגְלֶךָ, “Among these nations you will find no ease, and there will be no rest for the sole of your foot; but Yahweh will give you there a trembling heart, failing of eyes, and pining of soul.” — יְהֹוָה, from the god-names family: Yahweh; גּוֹי (goy), from the Hebrew nation family: nations; רָגַע, ease; מָנוֹחַ (manoach), from the Hebrew rest family: rest — like Noah's dove, which ‘found no place to rest her foot’ (Genesis 8:9); כַּף, sole; רֶגֶל, foot; נָתַן, give; רַגָּז, trembling; לֵב (lev), from the Hebrew heart family: heart; כִּלָּיוֹן, failing; עַיִן, eyes; דְּאָבוֹן, pining; נֶפֶשׁ (nephesh), from the Hebrew life family: soul.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nations"
+        },
+        {
+          "strongs": "H7280",
+          "hebrew": "רָגַע",
+          "translit": "râgaʻ",
+          "english": "ease"
+        },
+        {
+          "strongs": "H4494",
+          "hebrew": "מָנוֹחַ",
+          "translit": "mânôwach",
+          "english": "rest"
+        },
+        {
+          "strongs": "H3709",
+          "hebrew": "כַּף",
+          "translit": "kaph",
+          "english": "sole"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "foot"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "give"
+        },
+        {
+          "strongs": "H7268",
+          "hebrew": "רַגָּז",
+          "translit": "raggâz",
+          "english": "trembling"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H3631",
+          "hebrew": "כִּלָּיוֹן",
+          "translit": "killâyôwn",
+          "english": "failing"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H1671",
+          "hebrew": "דְּאָבוֹן",
+          "translit": "dᵉʼâbôwn",
+          "english": "pining"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        }
+      ]
+    },
+    {
+      "v": 66,
+      "text": "Your life will hang in doubt before you. You will be afraid night and day, and will have no assurance of your life.",
+      "understanding": "וְלֹא תַאֲמִין בְּחַיֶּיךָ, “Your life will hang in doubt before you. You will be afraid night and day, and will have no assurance of your life.” — חַי (chay), from the Hebrew life family: life — twice; תָּלָא, hang; נֶגֶד, before; פָּחַד (pachad), from the Hebrew fear family: afraid; לַיְלָה, night; יוֹמָם, day; אָמַן (aman), from the Hebrew believe family: assurance — ‘you will not believe in your life’. Deuteronomy's ‘choose life’ (30:19) answers this.",
+      "words": [
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "life"
+        },
+        {
+          "strongs": "H8511",
+          "hebrew": "תָּלָא",
+          "translit": "tâlâʼ",
+          "english": "hang"
+        },
+        {
+          "strongs": "H5048",
+          "hebrew": "נֶגֶד",
+          "translit": "neged",
+          "english": "before"
+        },
+        {
+          "strongs": "H6342",
+          "hebrew": "פָּחַד",
+          "translit": "pâchad",
+          "english": "afraid"
+        },
+        {
+          "strongs": "H3915",
+          "hebrew": "לַיִל",
+          "translit": "layil",
+          "english": "night"
+        },
+        {
+          "strongs": "H3119",
+          "hebrew": "יוֹמָם",
+          "translit": "yôwmâm",
+          "english": "day"
+        },
+        {
+          "strongs": "H539",
+          "hebrew": "אָמַן",
+          "translit": "ʼâman",
+          "english": "assurance"
+        }
+      ]
+    },
+    {
+      "v": 67,
+      "text": "In the morning you will say, “I wish it were evening!” and at evening you will say, “I wish it were morning!” for the fear of your heart which you will fear, and for the sights which your eyes will see.",
+      "understanding": "בַּבֹּקֶר תֹּאמַר מִי־יִתֵּן עֶרֶב, “In the morning you will say, “I wish it were evening!” and at evening you will say, “I wish it were morning!” for the fear of your heart which you will fear, and for the sights which your eyes will see.” — בֹּקֶר, morning — twice; אָמַר, say — twice; עֶרֶב, evening — twice; פַּחַד (pachad), from the Hebrew fear family: fear — and פָּחַד (pachad), from the Hebrew fear family: fear, noun and verb together; לֵבָב (levav), from the Hebrew heart family: heart; מַרְאֶה, sights; עַיִן, eyes; רָאָה, see. Time itself becomes torment.",
+      "words": [
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "say"
+        },
+        {
+          "strongs": "H6153",
+          "hebrew": "עֶרֶב",
+          "translit": "ʻereb",
+          "english": "evening"
+        },
+        {
+          "strongs": "H6343",
+          "hebrew": "פַּחַד",
+          "translit": "pachad",
+          "english": "fear"
+        },
+        {
+          "strongs": "H6342",
+          "hebrew": "פָּחַד",
+          "translit": "pâchad",
+          "english": "fear"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H4758",
+          "hebrew": "מַרְאֶה",
+          "translit": "marʼeh",
+          "english": "sights"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        }
+      ]
+    },
+    {
+      "v": 68,
+      "text": "Yahweh will bring you into Egypt again with ships, by the way of which I told to you that you would never see it again. There you will sell yourselves to your enemies for male and female slaves, and nobody will buy you.",
+      "understanding": "וְהֱשִׁיבְךָ יְהוָה מִצְרַיִם, “Yahweh will bring you into Egypt again with ships, by the way of which I told to you that you would never see it again. There you will sell yourselves to your enemies for male and female slaves, and nobody will buy you.” — יְהֹוָה, from the god-names family: Yahweh; שׁוּב, bring … again; מִצְרַיִם, Egypt — the Exodus undone; אֳנִיָּה, ships; דֶּרֶךְ, way; אָמַר, told; יָסַף, again; רָאָה, see; מָכַר, sell; אֹיֵב (oyev), from the Hebrew enemy family: enemies; עֶבֶד (eved), from the Hebrew servant family: male — slaves; שִׁפְחָה (shiphchah), from the Hebrew servant family: female slaves; קָנָה, buy. Not even worth buying. After Jerusalem fell in AD 70, Josephus records captives sent to Egyptian mines and sold until the market collapsed.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "bring"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H591",
+          "hebrew": "אֳנִיָּה",
+          "translit": "ʼŏnîyâh",
+          "english": "ships"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "way"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "told"
+        },
+        {
+          "strongs": "H3254",
+          "hebrew": "יָסַף",
+          "translit": "yâçaph",
+          "english": "again"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H4376",
+          "hebrew": "מָכַר",
+          "translit": "mâkar",
+          "english": "sell"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "male"
+        },
+        {
+          "strongs": "H8198",
+          "hebrew": "שִׁפְחָה",
+          "translit": "shiphchâh",
+          "english": "female slaves"
+        },
+        {
+          "strongs": "H7069",
+          "hebrew": "קָנָה",
+          "translit": "qânâh",
+          "english": "buy"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Blessings That Chase You",
+      "verseRef": "v. 2",
+      "image": "Picture blessings like a crowd of runners chasing an obedient traveller down the road, catching up with him in the city, in the field, at home and on the way.",
+      "meaning": "“All these blessings will come upon you, and overtake you, if you listen to Yahweh your God’s voice.” (v. 2)."
+    },
+    {
+      "title": "Brass Sky, Iron Ground",
+      "verseRef": "v. 23-24",
+      "image": "See a farmer looking up at a sky like hot brass, his plough bouncing off ground hard as iron, and the wind blowing dust where rain should fall.",
+      "meaning": "“Your sky that is over your head will be brass, and the earth that is under you will be iron.” (v. 23)."
+    },
+    {
+      "title": "No Rest for the Foot",
+      "verseRef": "v. 65-67",
+      "image": "Imagine an exile who cannot sleep at night and dreads each morning, like Noah's dove with no place to land.",
+      "meaning": "“Among these nations you will find no ease, and there will be no rest for the sole of your foot” (v. 65)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Blessings for Obedience (v. 1-14)",
+        "body": "High above the nations; blessed in city, field, family, harvest, travel, war, rain, credit; the head and not the tail."
+      },
+      {
+        "label": "Curses Mirroring the Blessings (v. 15-26)",
+        "body": "Cursed in every area; confusion, disease, drought, defeat."
+      },
+      {
+        "label": "Disease, Loss and Oppression (v. 27-44)",
+        "body": "Boils, madness, robbery, losing spouse, home, harvest and children; exile with your king; the foreigner rising above you."
+      },
+      {
+        "label": "Invasion and Siege (v. 45-57)",
+        "body": "A distant fierce nation; an iron yoke; famine so severe that parents eat their children."
+      },
+      {
+        "label": "Undoing the Exodus (v. 58-68)",
+        "body": "Egypt's diseases, a dwindling people, scattering among the nations, trembling hearts, and a return to Egypt in ships."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The Shape of the Covenant",
+        "paragraphs": [
+          "Ancient treaties ended with blessings and curses, and so does the covenant of Deuteronomy. The blessings (v. 1-14) cover all of life — “You shall be blessed when you come in, and you shall be blessed when you go out.” (v. 6) — and depend on one thing: listening to God's voice (v. 1, 2, 13). The curses (v. 15-68) are four times longer and mirror the blessings line by line: rain becomes dust, victory becomes flight, head becomes tail.",
+          "These are covenant terms for the nation of Israel in the land, not a formula promising wealth to every obedient individual. Job, Jeremiah and Jesus Himself were faithful and suffered. But the national pattern proved true: Israel's history in Kings and Chronicles is the story of these curses falling."
+        ]
+      },
+      {
+        "heading": "The Curses Fulfilled",
+        "paragraphs": [
+          "Many details read like history written in advance: a nation “from the end of the earth, as the eagle flies” (v. 49) — Assyria, then Babylon; a king taken into exile (v. 36); sieges so terrible that parents ate their children, as happened in Samaria (2 Kings 6:28-29) and Jerusalem (Lamentations 4:10); scattering “from one end of the earth to the other” (v. 64). The Roman siege of AD 70 repeated the horrors. The worst line of all is “Yahweh will bring you into Egypt again with ships” (v. 68): the Exodus reversed.",
+          "Honest reflection: v. 63 says God will ‘rejoice’ to destroy, and v. 53-57 describe things almost unbearable to read. Scripture does not soften the seriousness of sin or the holiness of God. Yet the prophets insist God does not delight in the death of the wicked (Ezekiel 18:23), and Deuteronomy itself promises restoration after the curse (30:1-10)."
+        ]
+      },
+      {
+        "heading": "Joyless Obedience",
+        "paragraphs": [
+          "One verse explains much: “Because you didn’t serve Yahweh your God with joyfulness, and with gladness of heart, by reason of the abundance of all things” (v. 47). God wants not only obedience, but glad-hearted obedience. Ingratitude in plenty leads to slavery in want."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Every Spiritual Blessing in Christ",
+      "paragraphs": [
+        "Jesus wept over Jerusalem and foretold the fulfilment of these curses: “Jerusalem will be trampled down by the Gentiles, until the times of the Gentiles are fulfilled.” (Luke 21:24). Yet Paul says Israel's fall is not final: “by their fall salvation has come to the Gentiles” (Romans 11:11).",
+        "Christ took the curse so that the blessing could come: “that the blessing of Abraham might come on the Gentiles through Christ Jesus” (Galatians 3:14). In Him God “has blessed us with every spiritual blessing in the heavenly places in Christ” (Ephesians 1:3). And instead of an iron yoke He offers His own: “For my yoke is easy, and my burden is light.” (Matthew 11:30)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "overtake",
+      "hebrew": "נָשַׂג",
+      "translit": "nâsag",
+      "strongs": "H5381 (blessings בְּרָכָה, Bᵉrâkâh, H1293)",
+      "verses": "v. 2, 15, 45",
+      "insight": "Strong's: “to reach (literally or figuratively)” נָשַׂג (nasag) is used of a pursuer catching up. Both בְּרָכָה (blessings, v. 2) and curses (v. 15, 45) ‘overtake’: no one outruns the consequences of the covenant."
+    },
+    {
+      "english": "rebuke",
+      "hebrew": "מִגְעֶרֶת",
+      "translit": "migʻereth",
+      "strongs": "H4045 (cursing מְאֵרָה, mᵉʼêrâh, H3994)",
+      "verses": "v. 20",
+      "insight": "Strong's: “reproof (i.e. curse)” מִגְעֶרֶת (migeret) is God's threatening rebuke. With מְאֵרָה (cursing), from the Hebrew bless family, and ‘confusion’ it describes life spinning out of control when God is forsaken."
+    },
+    {
+      "english": "yoke",
+      "hebrew": "עֹל",
+      "translit": "ʻôl",
+      "strongs": "H5923 (iron בַּרְזֶל, barzel, H1270)",
+      "verses": "v. 48",
+      "insight": "Strong's: “a yoke (as imposed on the neck), literally or figuratively” עֹל (ol) of בַּרְזֶל (iron) cannot be broken. Israel refused God's light yoke and received an iron one; Jesus offers an easy yoke instead."
+    },
+    {
+      "english": "astonishment",
+      "hebrew": "שַׁמָּה",
+      "translit": "shammâh",
+      "strongs": "H8047 (proverb מָשָׁל, mâshâl, H4912)",
+      "verses": "v. 37",
+      "insight": "Strong's: “ruin; by implication, consternation” שַׁמָּה (shammah) describes a ruin so complete that onlookers are appalled. Israel, meant to be a light to the nations, becomes a מָשָׁל (proverb) of disaster."
+    },
+    {
+      "english": "afraid",
+      "hebrew": "פָּחַד",
+      "translit": "pâchad",
+      "strongs": "H6342 (assurance אָמַן, ʼâman, H539)",
+      "verses": "v. 66, 67",
+      "insight": "Strong's: “to be startled (by a sudden alarm); hence, to fear in general” פָּחַד (pachad), from the Hebrew fear family, is constant dread. The exile will ‘not believe in his life’ — no אָמַן (assurance). Faith and fear are opposites here."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "Through the blessings and curses the Holy Spirit shows the seriousness of God's covenant and the wonder of Christ who bore the curse.",
+    "items": [
+      {
+        "title": "Listening Is the Root",
+        "body": "“If you shall listen diligently to Yahweh your God’s voice” (v. 1). The Spirit tunes your ear to God's voice above all others."
+      },
+      {
+        "title": "Serve With Joy",
+        "body": "“You didn’t serve Yahweh your God with joyfulness, and with gladness of heart” (v. 47). The Spirit fills obedience with joy."
+      },
+      {
+        "title": "Rest for Restless Feet",
+        "body": "“There will be no rest for the sole of your foot” (v. 65). The Spirit leads exiles home to rest in Christ."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Joy Check",
+        "body": "Do you serve God gladly, or grudgingly, even when you have plenty (v. 47)?"
+      },
+      {
+        "title": "The Listening Check",
+        "body": "Whose voice shapes your daily decisions most (v. 1)?"
+      },
+      {
+        "title": "The Walls Check",
+        "body": "What ‘high and fortified walls’ do you trust in instead of God (v. 52)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Count Your Blessings",
+        "body": "List the blessings of v. 3-6 as they apply to your life — city, field, family, work, coming in and going out — and thank God for each."
+      },
+      {
+        "title": "Thank Christ for the Curse He Bore",
+        "body": "Read Galatians 3:13-14 and pray it back to God."
+      }
+    ]
+  },
+  "prayerReflection": "“Yahweh my God, Your covenant is serious and Your name is glorious and fearful. Give me a listening heart and a glad spirit in serving You. Thank You that Christ bore the curse for me, so that every spiritual blessing is mine in Him. Give rest to my restless feet and assurance to my trembling heart. In Jesus’ name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Famine in Besieged Samaria",
+      "ref": "2 Kings 6:24-30",
+      "relatedVerses": "v. 53-57",
+      "summary": "During the Syrian siege a mother tells the king she ate her son — the curse fulfilled."
+    },
+    {
+      "title": "The Fall of Jerusalem",
+      "ref": "2 Kings 25",
+      "relatedVerses": "v. 36, 49-52",
+      "summary": "Babylon besieges Jerusalem, breaks the walls and carries the king and people into exile."
+    },
+    {
+      "title": "Jesus Weeps Over Jerusalem",
+      "ref": "Luke 19:41-44",
+      "relatedVerses": "v. 52",
+      "summary": "Jesus foretells a siege that will leave not one stone on another, because the city did not know its time."
+    }
+  ]
+}

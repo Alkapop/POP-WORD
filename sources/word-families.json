@@ -3918,7 +3918,8 @@
         "contempt",
         "blessing",
         "happy",
-        "defy"
+        "defy",
+        "cursing"
       ],
       "intro": "בָרַךְ (barak) is to bless — to speak and give good, fruitfulness and life. Its opposite comes in two words. אָרַר (arar) is to curse, to bind under a curse; קָלַל (qalal) is to make light of, to treat with contempt. In Genesis 12:3 God uses both: He will curse (arar) the one who treats Abram lightly (qalal).",
       "members": [
@@ -3975,6 +3976,12 @@
           "sense": "To denounce, defy — to rage against, express indignation.",
           "anchor": "Numbers 23:7",
           "en": "defy"
+        },
+        {
+          "strongs": "H3994",
+          "sense": "מְאֵרָה (meerah): a curse, cursing — the noun from אָרַר, a state of being under God's ban",
+          "anchor": "Deuteronomy 28:20",
+          "en": "cursing"
         }
       ]
     },
@@ -5295,6 +5302,18 @@
           "sense": "חָפַז (chaphaz) — to start up in alarm, tremble and hurry away; panic that makes one flee.",
           "anchor": "Deuteronomy 20:3",
           "en": "tremble"
+        },
+        {
+          "strongs": "H6342",
+          "sense": "פָּחַד (pachad): to tremble, to be startled with dread — the verb of פַּחַד",
+          "anchor": "Deuteronomy 28:66",
+          "en": "afraid"
+        },
+        {
+          "strongs": "H3025",
+          "sense": "יָגֹר (yagor): to dread, to shrink back in fear",
+          "anchor": "Deuteronomy 28:60",
+          "en": "afraid"
         }
       ]
     },
