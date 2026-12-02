@@ -6580,7 +6580,8 @@
         "treacherously",
         "deal falsely",
         "deceive",
-        "lie"
+        "lie",
+        "wiles"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -6649,6 +6650,12 @@
           "sense": "To lie — to say what is false, to fail (as a stream that runs dry).",
           "anchor": "Numbers 23:19",
           "en": "lie"
+        },
+        {
+          "strongs": "H5231",
+          "sense": "Deceit, crafty schemes — cunning plots.",
+          "anchor": "Numbers 25:18",
+          "en": "wiles"
         }
       ]
     },
