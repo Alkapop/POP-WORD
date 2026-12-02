@@ -6096,6 +6096,44 @@
       ]
     },
     {
+      "id": "rain-hebrew",
+      "name": "Rain — Early, Late & Downpour",
+      "lang": "Hebrew",
+      "english": [
+        "rain",
+        "former rain",
+        "latter rain",
+        "showers"
+      ],
+      "intro": "Canaan, unlike Egypt, ‘drinks water from the rain of the sky’ (Deuteronomy 11:11): life in the land depended on God sending rain at the right time. Hebrew distinguishes מָטָר (matar), rain in general; גֶּשֶׁם (geshem), a heavy downpour; יוֹרֶה (yoreh), the ‘former’ autumn rain that softens the ground for sowing; and מַלְקוֹשׁ (malqosh), the ‘latter’ spring rain that swells the grain before harvest. The prophets use them as pictures of God's Spirit and blessing (Joel 2:23).",
+      "members": [
+        {
+          "strongs": "H4306",
+          "sense": "מָטָר (matar) — rain, the ordinary word; sent or withheld by God.",
+          "anchor": "Deuteronomy 11:11",
+          "en": "rain"
+        },
+        {
+          "strongs": "H1653",
+          "sense": "גֶּשֶׁם (geshem) — a heavy shower, downpour; the rain of the flood.",
+          "anchor": "Leviticus 26:4",
+          "en": "rains"
+        },
+        {
+          "strongs": "H3138",
+          "sense": "יוֹרֶה (yoreh) — the early (autumn) rain that begins the agricultural year.",
+          "anchor": "Deuteronomy 11:14",
+          "en": "former rain"
+        },
+        {
+          "strongs": "H4456",
+          "sense": "מַלְקוֹשׁ (malqosh) — the late (spring) rain that ripens the harvest.",
+          "anchor": "Deuteronomy 11:14",
+          "en": "latter rain"
+        }
+      ]
+    },
+    {
       "id": "book-hebrew",
       "name": "Book, Scroll & Recount",
       "lang": "Hebrew",
@@ -6905,6 +6943,12 @@
           "sense": "Deceit, crafty schemes — cunning plots.",
           "anchor": "Numbers 25:18",
           "en": "wiles"
+        },
+        {
+          "strongs": "H6601",
+          "sense": "פָּתָה (patah) — to open, make room; hence to entice, persuade, deceive: a heart left open to seduction.",
+          "anchor": "Deuteronomy 11:16",
+          "en": "deceived"
         }
       ]
     },
