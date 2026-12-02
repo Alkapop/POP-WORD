@@ -4395,6 +4395,12 @@
           "sense": "Understanding, discernment, skill.",
           "anchor": "Exodus 31:3",
           "en": "understanding"
+        },
+        {
+          "strongs": "H998",
+          "sense": "בִּינָה (binah) — understanding, discernment; the noun of בִּין, the ability to see what is really there.",
+          "anchor": "Deuteronomy 4:6",
+          "en": "understanding"
         }
       ]
     },
@@ -4879,6 +4885,12 @@
           "sense": "אָנַף (anaph) — to be angry, to breathe hard through the nose (the root of אַף, nostril/anger).",
           "anchor": "Deuteronomy 1:37",
           "en": "angry"
+        },
+        {
+          "strongs": "H3707",
+          "sense": "כַּעַס (kaas) — to provoke, vex, grieve; anger stirred up by an offence, especially idolatry.",
+          "anchor": "Deuteronomy 4:25",
+          "en": "provoke"
         }
       ]
     },
@@ -5945,6 +5957,85 @@
           "sense": "לֵבָב (levav) — the heart (fuller form): the same inner person; Deuteronomy’s favourite spelling, as in the Shema.",
           "anchor": "Deuteronomy 6:5",
           "en": "heart"
+        }
+      ]
+    },
+    {
+      "id": "teach-hebrew",
+      "name": "Teach & Learn",
+      "lang": "Hebrew",
+      "english": [
+        "teach",
+        "learn",
+        "taught",
+        "teach diligently"
+      ],
+      "intro": "In Hebrew one verb, לָמַד (lamad), means both ‘to learn’ and, in its causative form, ‘to teach’: teaching is making someone learn. Deuteronomy uses it again and again — Israel must learn to fear God and teach their children. Beside it, שָׁנַן (shanan) means ‘to sharpen’, and so to teach diligently, repeating the words until they are sharp in a child's mind (6:7). (יָרָה, ‘to instruct, point the way’, belongs to the law family.)",
+      "members": [
+        {
+          "strongs": "H3925",
+          "sense": "לָמַד (lamad) — to learn; in the causative, to teach: to train by repetition, like goading an ox.",
+          "anchor": "Deuteronomy 4:10",
+          "en": "learn"
+        },
+        {
+          "strongs": "H8150",
+          "sense": "שָׁנַן (shanan) — to sharpen, whet; to teach diligently, impressing words by repetition.",
+          "anchor": "Deuteronomy 6:7",
+          "en": "teach them diligently"
+        }
+      ]
+    },
+    {
+      "id": "choose-hebrew",
+      "name": "Choose & Chosen",
+      "lang": "Hebrew",
+      "english": [
+        "choose",
+        "chose",
+        "chosen",
+        "best"
+      ],
+      "intro": "בָּחַר (bachar) is to choose after testing — to pick out the best. Deuteronomy uses it for God choosing Israel out of love (7:6-7), choosing a place for His name (12:5), choosing priests and kings — and for Israel's own call: ‘choose life’ (30:19). מִבְחָר (mivchar), from the same root, is the choice, the very best.",
+      "members": [
+        {
+          "strongs": "H977",
+          "sense": "בָּחַר (bachar) — to choose, select, prefer; God's free choice of His people, and the choice He asks of them.",
+          "anchor": "Deuteronomy 7:6",
+          "en": "chosen"
+        },
+        {
+          "strongs": "H4005",
+          "sense": "מִבְחָר (mivchar) — the choice, the best: what has been picked out as finest.",
+          "anchor": "Genesis 23:6",
+          "en": "best"
+        }
+      ]
+    },
+    {
+      "id": "cling-hebrew",
+      "name": "Cling, Hold Fast & Cleave",
+      "lang": "Hebrew",
+      "english": [
+        "cling",
+        "cleave",
+        "join",
+        "faithful",
+        "hold fast"
+      ],
+      "intro": "דָּבַק (davaq) is to stick, glue, cling to — the word for a man joined to his wife (Genesis 2:24), for Ruth clinging to Naomi, and in Deuteronomy for Israel clinging to Yahweh (10:20; 30:20). The adjective דָּבֵק (daveq) describes those who held fast to God at Baal Peor (4:4).",
+      "members": [
+        {
+          "strongs": "H1692",
+          "sense": "דָּבַק (davaq) — to cling, cleave, stick to; loyal, close attachment to a person.",
+          "anchor": "Deuteronomy 10:20",
+          "en": "cling"
+        },
+        {
+          "strongs": "H1695",
+          "sense": "דָּבֵק (daveq) — clinging, joined; one who holds fast (adjective).",
+          "anchor": "Deuteronomy 4:4",
+          "en": "faithful"
         }
       ]
     },
@@ -8556,6 +8647,12 @@
           "sense": "To test, to examine as metal is assayed; to prove.",
           "anchor": "Genesis 42:15",
           "en": "tested"
+        },
+        {
+          "strongs": "H4531",
+          "sense": "מַסָּה (massah) — a testing, trial; the proving God brought on Egypt and on Israel (from נָסָה).",
+          "anchor": "Deuteronomy 4:34",
+          "en": "trials"
         }
       ]
     },
