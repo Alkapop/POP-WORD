@@ -3027,7 +3027,9 @@
         "faults",
         "guilty",
         "unintentionally",
-        "trespass"
+        "trespass",
+        "err",
+        "errs"
       ],
       "intro": "Hebrew has three main words for wrongdoing, and Psalm 32:5 uses all three in one verse: sin, iniquity and transgressions.",
       "members": [
@@ -3114,6 +3116,18 @@
           "sense": "Unfaithfulness, treachery, a trespass.",
           "anchor": "Leviticus 5:15",
           "en": "trespass"
+        },
+        {
+          "strongs": "H7686",
+          "sense": "To stray, err — wander off course without meaning to.",
+          "anchor": "Numbers 15:22",
+          "en": "err"
+        },
+        {
+          "strongs": "H7683",
+          "sense": "To go astray, sin by mistake.",
+          "anchor": "Numbers 15:28",
+          "en": "errs"
         }
       ]
     },
@@ -3126,7 +3140,8 @@
         "wicked",
         "harm",
         "bad",
-        "wickedness"
+        "wickedness",
+        "iniquity"
       ],
       "intro": "Hebrew has one wide root for everything bad. רַע (ra) is bad in every sense: moral evil (‘the knowledge of good and evil’, 2:9), wickedness, harm and disaster, even what is ugly, sad or displeasing. Its verb רָעַע (ra‘a) is to be evil, to do harm, to treat badly — or to be ‘evil in one’s eyes’, displeasing. English has to choose between evil, wicked, harm, bad, ugly, sad; Hebrew hears one word. Genesis ends with the great reversal: ‘you meant evil (ra‘ah) against me, but God meant it for good (tovah)’ (50:20).",
       "members": [
@@ -3147,6 +3162,12 @@
           "sense": "Wickedness, lewdness — a wicked scheme, especially sexual depravity.",
           "anchor": "Leviticus 18:17",
           "en": "wickedness"
+        },
+        {
+          "strongs": "H205",
+          "sense": "Iniquity, trouble — emptiness, wickedness that ends in nothing.",
+          "anchor": "Numbers 23:21",
+          "en": "iniquity"
         }
       ]
     },
@@ -3164,7 +3185,8 @@
         "graciously",
         "womb",
         "gracious",
-        "mercy"
+        "mercy",
+        "for nothing"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3239,6 +3261,12 @@
           "sense": "Compassionate, merciful — said almost only of God.",
           "anchor": "Exodus 34:6",
           "en": "merciful"
+        },
+        {
+          "strongs": "H2600",
+          "sense": "For nothing, freely — ‘gratis’, from חֵן, grace.",
+          "anchor": "Numbers 11:5",
+          "en": "for nothing"
         }
       ]
     },
@@ -3273,6 +3301,12 @@
           "strongs": "H3190",
           "sense": "To be good, to do well, to deal well; to make good.",
           "anchor": "Genesis 12:16",
+          "en": "well"
+        },
+        {
+          "strongs": "H2895",
+          "sense": "To be good, go well (verb).",
+          "anchor": "Numbers 11:18",
           "en": "well"
         }
       ]
@@ -3434,7 +3468,8 @@
         "created",
         "made",
         "formed",
-        "make"
+        "make",
+        "new thing"
       ],
       "intro": "Genesis uses three Hebrew verbs for God’s work of creation. בָּרָא (bara) is used in the Old Testament only with God as its subject: to create, to bring into being what was not there. עָשָׂה (asah) is the ordinary word for making or doing, used of God and of people alike. יָצַר (yatsar) is the potter’s word: to form, to mould by hand. Genesis 1 alternates bara and asah; Genesis 2:7 shows God as the potter who forms man from the ground.",
       "members": [
@@ -3455,6 +3490,12 @@
           "sense": "To form, to mould — the potter shaping clay with his hands.",
           "anchor": "Genesis 2:7",
           "en": "formed"
+        },
+        {
+          "strongs": "H1278",
+          "sense": "A creation — something new that God brings into being.",
+          "anchor": "Numbers 16:30",
+          "en": "new thing"
         }
       ]
     },
@@ -3594,7 +3635,8 @@
         "possession",
         "heritage",
         "own possession",
-        "lot"
+        "lot",
+        "portion"
       ],
       "intro": "Four Hebrew words describe the land God gives. יָרַשׁ (yarash) is to take possession, to inherit — and so also to dispossess, to drive out the previous occupants: ‘to give you this land to inherit it’ (Genesis 15:7); in the enemy's mouth it is ‘my hand shall destroy them’ (Exodus 15:9). נַחֲלָה (nachalah) is an inheritance, a family's allotted portion passed down — ‘the mountain of your inheritance’ (15:17). מוֹרָשָׁה (morashah) is a heritage, a possession to inherit (6:8). אֲחֻזָּה (achuzzah) is a holding, land seized and held — ‘an everlasting possession’ (Genesis 17:8). Yarash is the taking, nachalah the share, achuzzah the holding, morashah the heritage.",
       "members": [
@@ -3639,6 +3681,18 @@
           "sense": "A lot — a pebble cast to decide; hence a portion or destiny allotted by God.",
           "anchor": "Leviticus 16:8",
           "en": "lot"
+        },
+        {
+          "strongs": "H2506",
+          "sense": "A portion, share — what is allotted to someone.",
+          "anchor": "Numbers 18:20",
+          "en": "portion"
+        },
+        {
+          "strongs": "H3424",
+          "sense": "A possession — something taken over by driving out.",
+          "anchor": "Numbers 24:18",
+          "en": "possession"
         }
       ]
     },
@@ -3803,7 +3857,8 @@
       "english": [
         "fruitful",
         "multiply",
-        "increased abundantly"
+        "increased abundantly",
+        "increase"
       ],
       "intro": "Three Hebrew verbs carry the blessing of increase. פָּרָה (parah) is to bear fruit, to be fruitful. רָבָה (ravah) is to become many, to multiply — and as an adverb (הַרְבֵּה) ‘very much, exceedingly’. שָׁרַץ (sharats) is to swarm, to teem like fish in the sea. God’s first blessing joins them: ‘Be fruitful, and multiply’ (Genesis 1:22, 28). In Egypt all three return in one verse: Israel was ‘fruitful, and increased abundantly, and multiplied’ (Exodus 1:7) — the creation blessing coming true in a slave nation.",
       "members": [
@@ -3830,6 +3885,12 @@
           "sense": "To become many, to multiply.",
           "anchor": "Exodus 23:29",
           "en": "multiply"
+        },
+        {
+          "strongs": "H8635",
+          "sense": "Increase, brood — a growing number (from רָבָה).",
+          "anchor": "Numbers 32:14",
+          "en": "increase"
         }
       ]
     },
@@ -3844,7 +3905,8 @@
         "curse",
         "contempt",
         "blessing",
-        "happy"
+        "happy",
+        "defy"
       ],
       "intro": "בָרַךְ (barak) is to bless — to speak and give good, fruitfulness and life. Its opposite comes in two words. אָרַר (arar) is to curse, to bind under a curse; קָלַל (qalal) is to make light of, to treat with contempt. In Genesis 12:3 God uses both: He will curse (arar) the one who treats Abram lightly (qalal).",
       "members": [
@@ -3889,6 +3951,18 @@
           "sense": "Happiness, good fortune.",
           "anchor": "Genesis 30:13",
           "en": "Happy"
+        },
+        {
+          "strongs": "H6895",
+          "sense": "To curse — literally ‘to hollow out, pierce’ with words; Balaam's word for cursing.",
+          "anchor": "Numbers 22:11",
+          "en": "curse"
+        },
+        {
+          "strongs": "H2194",
+          "sense": "To denounce, defy — to rage against, express indignation.",
+          "anchor": "Numbers 23:7",
+          "en": "defy"
         }
       ]
     },
@@ -4184,7 +4258,8 @@
         "desired",
         "delight",
         "desire",
-        "pleasant"
+        "pleasant",
+        "lusted"
       ],
       "intro": "Genesis 3 uses three words for wanting. חָמַד (chamad) is to delight in, to desire something as attractive — the trees were ‘pleasant’ (2:9) and the fruit was ‘to be desired’ (3:6); the tenth commandment uses it: ‘you shall not covet’. תַּאֲוָה (taavah) is a longing, a craving, a delight to the senses. תְּשׁוּקָה (teshuqah) is a longing that reaches towards someone — used of the woman’s desire for her husband (3:16) and of sin’s desire for Cain (4:7).",
       "members": [
@@ -4205,6 +4280,12 @@
           "sense": "A longing that reaches towards someone, to have or to master them.",
           "anchor": "Genesis 3:16",
           "en": "desire"
+        },
+        {
+          "strongs": "H183",
+          "sense": "To crave, long for — the verb behind תַּאֲוָה.",
+          "anchor": "Numbers 11:4",
+          "en": "lusted"
         }
       ]
     },
@@ -4519,12 +4600,37 @@
       ]
     },
     {
+      "id": "gift-hebrew",
+      "name": "Gift",
+      "lang": "Hebrew",
+      "english": [
+        "gift",
+        "gifts"
+      ],
+      "intro": "מַתָּנָה (mattanah) and its short form מַתָּן (mattan) come from נָתַן (natan), ‘to give’: a present freely given. God gives the Levites to Aaron as a ‘gift’ and gives the priesthood itself as a ‘gift’ (Numbers 18:6-7). Compare מִנְחָה (offering family), a tribute brought to a superior, and קׇרְבָּן (near family), what is brought near to God: מַתָּנָה stresses the giver's generosity.",
+      "members": [
+        {
+          "strongs": "H4979",
+          "sense": "A gift, present — something freely given.",
+          "anchor": "Numbers 18:6",
+          "en": "gift"
+        },
+        {
+          "strongs": "H4976",
+          "sense": "A gift (short form).",
+          "anchor": "Numbers 18:11",
+          "en": "gift"
+        }
+      ]
+    },
+    {
       "id": "vow-hebrew",
       "name": "Vow",
       "lang": "Hebrew",
       "english": [
         "vow",
-        "vowed"
+        "vowed",
+        "bond"
       ],
       "intro": "A vow in Hebrew is a promise made to God, usually ‘if You will…, then I will…’. נָדַר (nadar) is to vow, and נֶדֶר (neder) is the vow or the thing vowed. A vow binds: once made, it must be paid. It stands beside the freewill offering (נְדָבָה, nedavah, in the willing family), which is given with no promise behind it at all.",
       "members": [
@@ -4539,6 +4645,45 @@
           "sense": "A vow — a promise to God, or the thing promised.",
           "anchor": "Leviticus 7:16",
           "en": "vow"
+        },
+        {
+          "strongs": "H632",
+          "sense": "A binding pledge — a bond you lay on yourself, often of abstaining.",
+          "anchor": "Numbers 30:3",
+          "en": "bond"
+        }
+      ]
+    },
+    {
+      "id": "separate-hebrew",
+      "name": "Separate, Nazirite & Crown",
+      "lang": "Hebrew",
+      "english": [
+        "separate",
+        "separation",
+        "Nazirite",
+        "crown",
+        "separated"
+      ],
+      "intro": "The Nazirite words come from one root, נָזַר (nazar), ‘to hold apart’. The verb is to separate yourself — to abstain from something in order to belong to God. נָזִיר (nazir) is the person so set apart, the Nazirite (and, by picture, the unpruned vine). נֵזֶר (nezer) is the thing that marks the separation: the Nazirite's uncut hair, the high priest's golden plate, the king's crown. Compare בָּדַל (badal, divide family), which divides one thing from another, and קָדַשׁ (qadash, holy family), which sets something apart as holy: נָזַר is the personal act of withdrawing from the ordinary to be devoted to God.",
+      "members": [
+        {
+          "strongs": "H5144",
+          "sense": "To hold apart, abstain; to separate yourself to God (verb).",
+          "anchor": "Numbers 6:2",
+          "en": "separate"
+        },
+        {
+          "strongs": "H5139",
+          "sense": "Nazirite — one separated and consecrated; also an unpruned vine.",
+          "anchor": "Numbers 6:2",
+          "en": "Nazirite"
+        },
+        {
+          "strongs": "H5145",
+          "sense": "Separation, consecration — the uncut hair that marks it; hence a crown.",
+          "anchor": "Numbers 6:4",
+          "en": "separation"
         }
       ]
     },
@@ -4584,6 +4729,12 @@
           "sense": "A place for burning incense.",
           "anchor": "Exodus 30:1",
           "en": "burn"
+        },
+        {
+          "strongs": "H8316",
+          "sense": "A burning — the fire of judgement or of a burnt remains.",
+          "anchor": "Numbers 16:37",
+          "en": "burning"
         }
       ]
     },
@@ -4709,6 +4860,12 @@
           "strongs": "H2740",
           "sense": "Burning wrath, fierce anger.",
           "anchor": "Exodus 15:7",
+          "en": "wrath"
+        },
+        {
+          "strongs": "H7110",
+          "sense": "Wrath — an outburst of anger, as a splinter breaks off.",
+          "anchor": "Numbers 1:53",
           "en": "wrath"
         }
       ]
@@ -5088,7 +5245,8 @@
         "believe",
         "believed",
         "truth",
-        "steady"
+        "steady",
+        "Amen"
       ],
       "intro": "One Hebrew root, אמן (the root of ‘Amen’), means to be firm, solid, reliable. אָמַן (aman) is to believe — to lean your weight on something firm and find it holds: Abram ‘believed in Yahweh’ (Genesis 15:6); the people ‘believed’ Moses and God (Exodus 4:31; 14:31). אֱמוּנָה (emunah) is firmness, steadiness, faithfulness — Moses’ hands were ‘steady’ (Exodus 17:12), and ‘the righteous will live by his faith’ (Habakkuk 2:4). אֱמֶת (emet) is truth, reliability — God is ‘abundant in loving kindness and truth’ (Exodus 34:6). Faith is leaning on the One who is faithful and true.",
       "members": [
@@ -5109,6 +5267,12 @@
           "sense": "Truth, faithfulness, reliability.",
           "anchor": "Exodus 34:6",
           "en": "truth"
+        },
+        {
+          "strongs": "H543",
+          "sense": "Amen — ‘surely, so be it’: a firm agreement, from אָמַן, to be firm.",
+          "anchor": "Numbers 5:22",
+          "en": "Amen"
         }
       ]
     },
@@ -5613,7 +5777,8 @@
       "english": [
         "murmured",
         "murmurings",
-        "murmur"
+        "murmur",
+        "complaining"
       ],
       "intro": "לוּן (lun) is to grumble, to murmur against someone — literally to stay overnight, to lodge: a complaint that settles in and stays. Israel ‘murmured against Moses’ at Marah (Exodus 15:24) and in the wilderness again and again. Its noun תְּלוּנָּה (telunnah) is grumbling, murmurings — ‘he hears your murmurings against Yahweh’ (16:7). Grumbling against God's servants is grumbling against God.",
       "members": [
@@ -5628,6 +5793,45 @@
           "sense": "A grumbling, murmuring complaint.",
           "anchor": "Exodus 16:7",
           "en": "murmurings"
+        },
+        {
+          "strongs": "H596",
+          "sense": "To complain, murmur — a sullen, mourning grumble.",
+          "anchor": "Numbers 11:1",
+          "en": "complaining"
+        }
+      ]
+    },
+    {
+      "id": "rebel-hebrew",
+      "name": "Rebel & Rebellion",
+      "lang": "Hebrew",
+      "english": [
+        "rebel",
+        "rebelled",
+        "rebels",
+        "rebellion",
+        "rebellious"
+      ],
+      "intro": "מָרַד (marad) is open revolt — throwing off a ruler's authority, as vassal kings rebel against their overlord (Genesis 14:4) or Israel against Yahweh (Numbers 14:9). מָרָה (marah) is to be contrary, defiant, bitterly stubborn — Moses' ‘you rebels’ (Numbers 20:10). מְרִי (meri) is rebellion as a character: ‘children of rebellion’ (Numbers 17:10). Compare the grumble family (לוּן, murmuring), which is the complaining that so often comes before rebellion, and פֶּשַׁע (sin family), the breach of trust.",
+      "members": [
+        {
+          "strongs": "H4775",
+          "sense": "To rebel — to revolt against authority.",
+          "anchor": "Numbers 14:9",
+          "en": "rebel"
+        },
+        {
+          "strongs": "H4784",
+          "sense": "To be rebellious, defiant, contrary.",
+          "anchor": "Numbers 20:10",
+          "en": "rebels"
+        },
+        {
+          "strongs": "H4805",
+          "sense": "Rebellion — a rebellious character.",
+          "anchor": "Numbers 17:10",
+          "en": "rebellion"
         }
       ]
     },
@@ -5685,6 +5889,45 @@
           "sense": "A roll, a scroll.",
           "anchor": "Zechariah 5:1",
           "en": "scroll"
+        }
+      ]
+    },
+    {
+      "id": "count-hebrew",
+      "name": "Count, Visit & Appoint",
+      "lang": "Hebrew",
+      "english": [
+        "count",
+        "number",
+        "visit",
+        "appoint",
+        "oversight"
+      ],
+      "intro": "Hebrew פָּקַד (paqad) is one of the richest verbs in the Bible. Its core idea is to pay close attention to someone: so it can mean to count or muster (Numbers 1:3), to appoint someone over a task (Genesis 39:4), to ‘visit’ in grace (Genesis 21:1; 50:24) or to ‘visit’ in judgment, to punish (Exodus 20:5). The census of Numbers is God attending to every person by name. מִסְפָּר (mispar) is a number or count, and גֻּלְגֹּלֶת (gulgolet), ‘skull’, means ‘head by head’, one by one.",
+      "members": [
+        {
+          "strongs": "H6485",
+          "sense": "To count, visit, appoint — to attend to closely: muster, oversee, or come in grace or judgment.",
+          "anchor": "Numbers 1:3",
+          "en": "count"
+        },
+        {
+          "strongs": "H4557",
+          "sense": "A number, count — a definite tally.",
+          "anchor": "Numbers 1:2",
+          "en": "number"
+        },
+        {
+          "strongs": "H1538",
+          "sense": "A skull, head — used for counting ‘head by head’, one by one.",
+          "anchor": "Numbers 1:2",
+          "en": "one by one"
+        },
+        {
+          "strongs": "H6486",
+          "sense": "Oversight, charge, visitation — the care entrusted to someone, or God's coming in judgment.",
+          "anchor": "Numbers 3:32",
+          "en": "oversight"
         }
       ]
     },
@@ -5834,6 +6077,38 @@
           "sense": "To become poor — to sink low, to be made weak.",
           "anchor": "Leviticus 25:25",
           "en": "becomes poor"
+        }
+      ]
+    },
+    {
+      "id": "humble-hebrew",
+      "name": "Humble & Meek",
+      "lang": "Hebrew",
+      "english": [
+        "humble",
+        "humbled",
+        "humility",
+        "meek"
+      ],
+      "intro": "עָנָו (anav) is the humble person — bowed low before God, not pushing for his own way. Its noun עֲנָוָה (anavah) is humility. כָּנַע (kana) is to be brought low, to bend the knee, especially of a proud heart that finally submits. These share ground with the afflict family: עָנָה (anah) is to bow someone down, to afflict, and עָנִי (ani) is the poor, afflicted one — humility is the low place, chosen or accepted before God. Moses was the most עָנָו man on earth (Numbers 12:3).",
+      "members": [
+        {
+          "strongs": "H6035",
+          "sense": "Humble, meek — bowed low before God, not self-assertive.",
+          "anchor": "Numbers 12:3",
+          "en": "humble"
+        },
+        {
+          "strongs": "H6038",
+          "sense": "Humility, meekness.",
+          "anchor": "Zephaniah 2:3",
+          "en": "humility"
+        },
+        {
+          "strongs": "H3665",
+          "sense": "To be brought low, humbled — to bend the knee.",
+          "anchor": "Leviticus 26:41",
+          "en": "humbled"
         }
       ]
     },
@@ -6005,6 +6280,84 @@
           "sense": "To seek, to search for; to seek God's face.",
           "anchor": "Exodus 33:7",
           "en": "sought"
+        }
+      ]
+    },
+    {
+      "id": "prophet-hebrew",
+      "name": "Prophet & Prophesy",
+      "lang": "Hebrew",
+      "english": [
+        "prophet",
+        "prophets",
+        "prophesy",
+        "prophesied",
+        "prophetess"
+      ],
+      "intro": "נָבִיא (navi) is the prophet: one called to speak for God, God's ‘mouth’ to the people (Exodus 7:1). The verb נָבָא (nava) is to prophesy — to speak, sometimes to burst out in inspired praise, under the Spirit's power; נְבִיאָה (neviah) is a prophetess, like Miriam. Compare the seer words חֹזֶה and רֹאֶה, which stress seeing the vision; נָבִיא stresses being called and sent to speak.",
+      "members": [
+        {
+          "strongs": "H5030",
+          "sense": "Prophet — one called to speak God's word.",
+          "anchor": "Numbers 11:29",
+          "en": "prophets"
+        },
+        {
+          "strongs": "H5012",
+          "sense": "To prophesy — to speak or sing under the Spirit's inspiration.",
+          "anchor": "Numbers 11:25",
+          "en": "prophesied"
+        },
+        {
+          "strongs": "H5031",
+          "sense": "Prophetess — a woman who speaks for God.",
+          "anchor": "Exodus 15:20",
+          "en": "prophetess"
+        }
+      ]
+    },
+    {
+      "id": "vision-hebrew",
+      "name": "Vision & Dream",
+      "lang": "Hebrew",
+      "english": [
+        "vision",
+        "visions",
+        "dream",
+        "dreamed",
+        "see"
+      ],
+      "intro": "God speaks to prophets in two ways named in Numbers 12:6: the מַרְאָה (marah), a ‘vision’ — something shown to be seen (the same word names a bronze mirror, Exodus 38:8) — and the חֲלוֹם (chalom), a dream in sleep, with its verb חָלַם (chalam), to dream. Moses was different: God spoke with him ‘mouth to mouth’ (Numbers 12:8).",
+      "members": [
+        {
+          "strongs": "H4759",
+          "sense": "A vision — something shown; also a mirror.",
+          "anchor": "Numbers 12:6",
+          "en": "vision"
+        },
+        {
+          "strongs": "H2472",
+          "sense": "A dream.",
+          "anchor": "Numbers 12:6",
+          "en": "dream"
+        },
+        {
+          "strongs": "H2492",
+          "sense": "To dream.",
+          "anchor": "Genesis 28:12",
+          "en": "dreamed"
+        },
+        {
+          "strongs": "H4236",
+          "sense": "A vision — a sight seen by revelation (from חָזָה).",
+          "anchor": "Numbers 24:4",
+          "en": "vision"
+        },
+        {
+          "strongs": "H2372",
+          "sense": "To see, behold — especially to see by revelation; the root of ‘seer’ (חֹזֶה).",
+          "anchor": "Numbers 24:4",
+          "en": "sees"
         }
       ]
     },
@@ -6203,7 +6556,8 @@
       "lang": "Hebrew",
       "english": [
         "envied",
-        "jealous"
+        "jealous",
+        "jealousy"
       ],
       "intro": "קָנָא (qana) is to be zealous, burning with intense feeling for what one considers one’s own — for good (zeal) or for ill (envy): ‘The Philistines envied him’ (26:14). קַנָּא (qanna) describes God Himself as ‘a jealous God’ (Exodus 20:5) — not petty envy but the exclusive, protective love of a husband for his covenant people. One root covers human envy, holy zeal and divine jealousy; the context tells which.",
       "members": [
@@ -6218,6 +6572,12 @@
           "sense": "Jealous — used only of God’s exclusive covenant love.",
           "anchor": "Exodus 20:5",
           "en": "jealous"
+        },
+        {
+          "strongs": "H7068",
+          "sense": "Jealousy, zeal — burning concern for what belongs to you; also envy.",
+          "anchor": "Numbers 5:14",
+          "en": "jealousy"
         }
       ]
     },
@@ -6233,7 +6593,9 @@
         "lying",
         "treacherously",
         "deal falsely",
-        "deceive"
+        "deceive",
+        "lie",
+        "wiles"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -6296,6 +6658,18 @@
           "sense": "To deal falsely, to deceive — to be untrue, especially in word.",
           "anchor": "Leviticus 19:11",
           "en": "deceive"
+        },
+        {
+          "strongs": "H3576",
+          "sense": "To lie — to say what is false, to fail (as a stream that runs dry).",
+          "anchor": "Numbers 23:19",
+          "en": "lie"
+        },
+        {
+          "strongs": "H5231",
+          "sense": "Deceit, crafty schemes — cunning plots.",
+          "anchor": "Numbers 25:18",
+          "en": "wiles"
         }
       ]
     },
@@ -6351,7 +6725,8 @@
         "hate",
         "hated",
         "hate us",
-        "abhor"
+        "abhor",
+        "hatred"
       ],
       "intro": "שָׂנֵא (sane) is to hate — the common word for active dislike and rejection: Joseph’s brothers ‘hated him’ (37:4). It can also mean ‘to love less’, to set aside in favour of another. שָׂטַם (satam) is to hold a grudge, to nurse a lasting hostility — related to שָׂטַן (satan), to oppose: ‘Esau hated Jacob’ (27:41), and the brothers fear ‘Joseph will hate us’ (50:15). sane is the feeling; satam is the grudge kept.",
       "members": [
@@ -6372,6 +6747,12 @@
           "sense": "To abhor — to loathe, reject with disgust.",
           "anchor": "Leviticus 26:11",
           "en": "abhor"
+        },
+        {
+          "strongs": "H8135",
+          "sense": "Hatred — settled hostility.",
+          "anchor": "Numbers 35:20",
+          "en": "hatred"
         }
       ]
     },
@@ -6384,7 +6765,8 @@
         "enemies",
         "adversary",
         "adversaries",
-        "foe"
+        "foe",
+        "hostility"
       ],
       "intro": "אֹיֵב (oyev) is an enemy, one who is hostile — ‘your offspring will possess the gate of his enemies’ (Genesis 22:17). Its verb אָיַב (ayav) is to be an enemy: ‘I will be an enemy to your enemies’ (Exodus 23:22). צָרַר (tsarar) is to bind tight, to hem in, and so to be an adversary — ‘an adversary to your adversaries’ (23:22). צַר (tsar) is the foe who presses you into a narrow place — ‘God Most High, who has delivered your enemies into your hand’ (Genesis 14:20). Hostility is pictured as pressure; God promises to take His people's enemies as His own.",
       "members": [
@@ -6411,6 +6793,74 @@
           "sense": "A foe, an adversary; a narrow, pressing place.",
           "anchor": "Genesis 14:20",
           "en": "enemies"
+        },
+        {
+          "strongs": "H7854",
+          "sense": "Adversary, accuser — one who stands in the way to oppose; as a name, Satan.",
+          "anchor": "Numbers 22:22",
+          "en": "adversary"
+        },
+        {
+          "strongs": "H342",
+          "sense": "Hostility, enmity — the state of being enemies.",
+          "anchor": "Numbers 35:21",
+          "en": "hostility"
+        }
+      ]
+    },
+    {
+      "id": "avenge-hebrew",
+      "name": "Avenge & Vengeance",
+      "lang": "Hebrew",
+      "english": [
+        "avenge",
+        "avenged",
+        "vengeance",
+        "avenger"
+      ],
+      "intro": "נָקַם (naqam) is to avenge — to right a wrong by punishing the wrongdoer. נָקָם (naqam) and נְקָמָה (neqamah) are vengeance, retribution. In Israel private vengeance was forbidden (‘You shall not take vengeance’, Leviticus 19:18); vengeance belongs to God, who executes it through His appointed means (Numbers 31:3). Compare גָּאַל (redeem family): the ‘avenger of blood’ in Numbers 35 is the גֹּאֵל, the kinsman-redeemer, whose duty was to restore, not merely to punish.",
+      "members": [
+        {
+          "strongs": "H5358",
+          "sense": "To avenge, take vengeance; to punish.",
+          "anchor": "Numbers 31:2",
+          "en": "Avenge"
+        },
+        {
+          "strongs": "H5359",
+          "sense": "Vengeance, retribution.",
+          "anchor": "Leviticus 26:25",
+          "en": "vengeance"
+        },
+        {
+          "strongs": "H5360",
+          "sense": "Vengeance — avenging, whether the act or the passion.",
+          "anchor": "Numbers 31:3",
+          "en": "vengeance"
+        }
+      ]
+    },
+    {
+      "id": "refuge-hebrew",
+      "name": "Refuge",
+      "lang": "Hebrew",
+      "english": [
+        "refuge",
+        "took refuge"
+      ],
+      "intro": "מִקְלָט (miqlat) is a place of asylum — the six cities where someone who had killed by accident could flee from the avenger of blood (Numbers 35). חָסָה (chasah) is to take refuge, to flee for shelter under someone's protection — under God's wings (Ruth 2:12) or, wrongly, under false gods (Deuteronomy 32:37). Compare the flee family (נוּס, to flee): the refuge is where the fleeing ends.",
+      "members": [
+        {
+          "strongs": "H4733",
+          "sense": "Refuge, asylum — a place of protected safety.",
+          "anchor": "Numbers 35:6",
+          "en": "refuge"
+        },
+        {
+          "strongs": "H2620",
+          "sense": "To take refuge, flee for protection; to trust in.",
+          "anchor": "Deuteronomy 32:37",
+          "en": "took refuge"
         }
       ]
     },
@@ -6454,7 +6904,8 @@
         "congregation",
         "assembly",
         "convocation",
-        "solemn assembly"
+        "solemn assembly",
+        "meet"
       ],
       "intro": "קָהָל (qahal) is an assembly called together — a gathered company: Isaac prays that Jacob will become ‘a company of peoples’ (28:3). In the Greek Old Testament it is usually ἐκκλησία, the word the New Testament uses for the church. עֵדָה (edah) is the congregation as a standing community, appointed and accountable: ‘all the congregation of Israel’ (Exodus 12:3). Exodus 12:6 puts both together: ‘the whole assembly of the congregation’.",
       "members": [
@@ -6487,6 +6938,12 @@
           "sense": "A solemn assembly — a closing gathering at the end of a festival.",
           "anchor": "Leviticus 23:36",
           "en": "solemn assembly"
+        },
+        {
+          "strongs": "H3259",
+          "sense": "To meet by appointment, gather at a set place — the root of מוֹעֵד and עֵדָה.",
+          "anchor": "Numbers 10:3",
+          "en": "gather themselves"
         }
       ]
     },
@@ -6497,7 +6954,8 @@
       "english": [
         "gather",
         "gathered",
-        "assemble"
+        "assemble",
+        "mixed multitude"
       ],
       "intro": "Two Hebrew verbs gather. אָסַף (asaph) is to gather in, to collect and take to oneself — food into the ark, flocks at the well, and, most tenderly, a man ‘gathered to his people’ at death (25:8). קָבַץ (qavats) is to grasp together, to assemble scattered things into one place — Joseph ‘gathered up’ grain (41:48), and the prophets use it for God regathering His scattered people. Jacob uses both in one breath: ‘Gather yourselves together… Assemble yourselves’ (49:1–2).",
       "members": [
@@ -6524,6 +6982,12 @@
           "sense": "To pick up, to glean, to gather.",
           "anchor": "Exodus 16:4",
           "en": "gather"
+        },
+        {
+          "strongs": "H628",
+          "sense": "A rabble ‘gathered up together’ — the mixed crowd that joined Israel.",
+          "anchor": "Numbers 11:4",
+          "en": "mixed multitude"
         }
       ]
     },
@@ -6708,7 +7172,9 @@
       "name": "Trumpet & Horn",
       "lang": "Hebrew",
       "english": [
-        "trumpet"
+        "trumpet",
+        "blow",
+        "sound an alarm"
       ],
       "intro": "שׁוֹפָר (shophar) is a ram's horn trumpet — its ‘exceedingly loud’ blast shook Sinai (Exodus 19:16). יוֹבֵל (yovel) is a ram's horn, the long blast — ‘When the trumpet sounds long, they shall come up’ (19:13); it gives its name to the Jubilee, the year of release announced by the horn. חֲצֹצְרָה (chatsotserah) is a silver trumpet made for calling the assembly and sounding the march (Numbers 10:2). The trumpet in Scripture announces God's presence, His call and His coming.",
       "members": [
@@ -6735,6 +7201,18 @@
           "sense": "A shout, a trumpet blast — a loud acclamation of joy or alarm.",
           "anchor": "Leviticus 23:24",
           "en": "blowing of trumpets"
+        },
+        {
+          "strongs": "H8628",
+          "sense": "To strike, thrust — to blow a trumpet (one sharp blast); also to pitch a tent.",
+          "anchor": "Numbers 10:3",
+          "en": "blow"
+        },
+        {
+          "strongs": "H7321",
+          "sense": "To shout, raise a loud blast — to sound the alarm; the verb behind תְּרוּעָה.",
+          "anchor": "Numbers 10:7",
+          "en": "sound an alarm"
         }
       ]
     },
@@ -7036,6 +7514,12 @@
           "sense": "To commit adultery; figuratively, to turn from God.",
           "anchor": "Exodus 20:14",
           "en": "commit adultery"
+        },
+        {
+          "strongs": "H2184",
+          "sense": "Prostitution, unfaithfulness — figuratively, Israel's faithlessness to God.",
+          "anchor": "Numbers 14:33",
+          "en": "prostitution"
         }
       ]
     },
@@ -7110,7 +7594,8 @@
         "remained",
         "left",
         "remnant",
-        "escaped"
+        "escaped",
+        "fugitives"
       ],
       "intro": "שָׁאַר (shaar) is to remain, to be left over: after the flood ‘only Noah was left’ (7:23). שְׁאֵרִית (sheerit) is the remnant — the part that survives disaster and carries the future: ‘God sent me before you to preserve for you a remnant in the earth’ (45:7). The prophets build on it: God always keeps a remnant through judgement.",
       "members": [
@@ -7131,6 +7616,12 @@
           "sense": "An escaped remnant; deliverance.",
           "anchor": "Exodus 10:5",
           "en": "escaped"
+        },
+        {
+          "strongs": "H6412",
+          "sense": "A fugitive, one who escapes — a survivor of disaster.",
+          "anchor": "Numbers 21:29",
+          "en": "fugitives"
         }
       ]
     },
@@ -7401,7 +7892,8 @@
       "english": [
         "sign",
         "token",
-        "wonders"
+        "wonders",
+        "pole"
       ],
       "intro": "Three Hebrew words describe God’s marvellous acts. אוֹת (ot) is a sign, a token, a signal that points beyond itself — the lights ‘for signs’ (Genesis 1:14), the rainbow as the ‘token’ of the covenant (9:12), and the sign God gives Moses (Exodus 3:12; 4:8). מוֹפֵת (mopheth) is a wonder, a portent, a startling event that shows God’s power — ‘all the wonders’ Moses must do before Pharaoh (Exodus 4:21). פָּלָא (pala) is to be extraordinary, beyond human ability — ‘Is anything too hard for Yahweh?’ (Genesis 18:14), and God’s ‘wonders’ in Egypt (Exodus 3:20). A sign teaches, a wonder startles, and pala marks what only God can do.",
       "members": [
@@ -7428,6 +7920,12 @@
           "sense": "A wonder, a miracle.",
           "anchor": "Exodus 15:11",
           "en": "wonders"
+        },
+        {
+          "strongs": "H5251",
+          "sense": "A banner, signal pole — something raised high to be seen.",
+          "anchor": "Numbers 21:8",
+          "en": "pole"
         }
       ]
     },
@@ -7525,6 +8023,106 @@
       ]
     },
     {
+      "id": "camp-hebrew",
+      "name": "Camp, Encamp & Journey",
+      "lang": "Hebrew",
+      "english": [
+        "camp",
+        "encamp",
+        "encamped",
+        "travel",
+        "traveled",
+        "journey",
+        "journeys",
+        "standard"
+      ],
+      "intro": "Numbers is the book of a camp on the move, and Hebrew has a word for each part of it. מַחֲנֶה (machaneh) is the camp itself, the people settled around a centre (also an army). חָנָה (chanah) is to encamp, to bend down and settle for the night. נָסַע (nasa) is to set out, literally to pull up the tent pegs, and מַסַּע (massa) is a stage of the journey. דֶּגֶל (degel) is the standard each tribal camp rallied under. Together they picture a people who live in tents, stopping and starting at God's command (Numbers 9:18).",
+      "members": [
+        {
+          "strongs": "H4264",
+          "sense": "Camp — an encampment, the people settled together; also an army.",
+          "anchor": "Numbers 2:3",
+          "en": "camp"
+        },
+        {
+          "strongs": "H2583",
+          "sense": "To encamp — to bend down, settle for the night.",
+          "anchor": "Numbers 9:18",
+          "en": "encamped"
+        },
+        {
+          "strongs": "H5265",
+          "sense": "To set out, travel — literally to pull up the tent pegs.",
+          "anchor": "Numbers 9:17",
+          "en": "traveled"
+        },
+        {
+          "strongs": "H4550",
+          "sense": "A stage of the journey — a departure, a leg of the march.",
+          "anchor": "Exodus 40:36",
+          "en": "journeys"
+        },
+        {
+          "strongs": "H1714",
+          "sense": "Standard — the flag or banner of a tribal camp.",
+          "anchor": "Numbers 2:2",
+          "en": "standard"
+        }
+      ]
+    },
+    {
+      "id": "spy-hebrew",
+      "name": "Spy & Explore",
+      "lang": "Hebrew",
+      "english": [
+        "spy",
+        "spies",
+        "spy out",
+        "spied out",
+        "seek out"
+      ],
+      "intro": "תּוּר (tur) is to go about exploring, to scout out a land and bring back a report — the word for the twelve sent from Kadesh (Numbers 13), for the ark that went ahead to ‘seek out’ a resting place (Numbers 10:33), and for the eyes and heart that ‘go about’ after their own desires (Numbers 15:39). רָגַל (ragal), from רֶגֶל, ‘foot’, is to go on foot as a spy, usually with hostile intent — the word Joseph throws at his brothers: ‘You are spies!’ (Genesis 42:9) and the word for Joshua's two spies at Jericho.",
+      "members": [
+        {
+          "strongs": "H8446",
+          "sense": "To explore, scout out, spy out; to go about seeking.",
+          "anchor": "Numbers 13:2",
+          "en": "spy out"
+        },
+        {
+          "strongs": "H7270",
+          "sense": "To go on foot as a spy; a spy.",
+          "anchor": "Genesis 42:9",
+          "en": "spies"
+        }
+      ]
+    },
+    {
+      "id": "rock-hebrew",
+      "name": "Rock & Cliff",
+      "lang": "Hebrew",
+      "english": [
+        "rock",
+        "rocks",
+        "Rock"
+      ],
+      "intro": "Two words lie behind ‘rock’. צוּר (tsur) is the solid mass of rock, a cliff or boulder — the rock at Horeb that Moses struck (Exodus 17:6), and later a great name for God, ‘the Rock’ (Deuteronomy 32:4). סֶלַע (sela) is a crag, a high rocky cliff, a place of refuge — the rock at Kadesh that Moses was told to speak to, but struck (Numbers 20:8-11). Paul saw Christ in both: ‘that Rock was Christ’ (1 Corinthians 10:4).",
+      "members": [
+        {
+          "strongs": "H6697",
+          "sense": "Rock — a solid mass of stone, a cliff; figuratively God as a firm refuge.",
+          "anchor": "Exodus 17:6",
+          "en": "rock"
+        },
+        {
+          "strongs": "H5553",
+          "sense": "Crag, rocky cliff — a high rock of refuge.",
+          "anchor": "Numbers 20:8",
+          "en": "rock"
+        }
+      ]
+    },
+    {
       "id": "plague-hebrew",
       "name": "Plague & Pestilence",
       "lang": "Hebrew",
@@ -7580,7 +8178,8 @@
       "english": [
         "serpent",
         "snake",
-        "serpents"
+        "serpents",
+        "venomous"
       ],
       "intro": "נָחָשׁ (nachash) is a snake, a serpent — the serpent of Eden (Genesis 3:1), the snake Moses’ rod became at the bush (Exodus 4:3), and the bronze serpent in the wilderness (Numbers 21:9). תַּנִּין (tannin) is a larger monster — a sea creature (Genesis 1:21), a dragon, a crocodile-like beast; it is the word for Aaron’s rod before Pharaoh (Exodus 7:9–12), a fitting sign for Egypt, whose king the prophets call the great ‘monster’ of the Nile. Nachash recalls the tempter; tannin recalls chaos and empire. God masters both.",
       "members": [
@@ -7595,6 +8194,12 @@
           "sense": "A great serpent, sea-monster, dragon.",
           "anchor": "Exodus 7:9",
           "en": "serpent"
+        },
+        {
+          "strongs": "H8314",
+          "sense": "Fiery one — a ‘burning’ serpent whose bite burns; the same word as the seraphim.",
+          "anchor": "Numbers 21:6",
+          "en": "venomous"
         }
       ]
     },
@@ -7610,7 +8215,8 @@
         "divination",
         "sorcery",
         "medium",
-        "wizard"
+        "wizard",
+        "enchantment"
       ],
       "intro": "Egypt’s court had its experts in the occult, and Hebrew names them precisely. חַרְטֹם (chartom) is a magician-priest, a scribe skilled in sacred writings and omens — Pharaoh’s ‘magicians’ who could not interpret his dreams (Genesis 41:8) and who imitate Moses’ signs (Exodus 7:11). כָּשַׁף (kashaph) is to practise sorcery, to whisper spells — ‘sorcerers’ (Exodus 7:11), and Israel must ‘not allow a sorceress to live’ (Exodus 22:18). לַהַט (lahat) and לָט (lat) are ‘secret arts’, hidden enchantments (Exodus 7:11, 22; 8:7). The magicians copy God’s signs for a while — but they cannot reverse them, and soon they confess ‘This is God’s finger’ (8:19).",
       "members": [
@@ -7661,6 +8267,18 @@
           "sense": "A wizard, spiritist — a ‘knowing one’ who claims hidden knowledge from spirits.",
           "anchor": "Leviticus 19:31",
           "en": "wizards"
+        },
+        {
+          "strongs": "H7081",
+          "sense": "Divination — seeking omens by casting lots or reading signs.",
+          "anchor": "Numbers 22:7",
+          "en": "divination"
+        },
+        {
+          "strongs": "H5173",
+          "sense": "An enchantment, omen — reading signs to control the future.",
+          "anchor": "Numbers 23:23",
+          "en": "enchantment"
         }
       ]
     },

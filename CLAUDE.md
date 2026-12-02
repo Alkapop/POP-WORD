@@ -32,7 +32,8 @@ and the Hebrew families (names of God, create, image, earth, bless, sin, evil, l
 holy, work, servant, fear, anger, kill, keep, judge, law, oath & covenant, witness, praise, mourn, gather, salvation, redeem,
 tribe, harden, sign, glory, priest, atone, dwell & tabernacle, ark, veil, garment, offering, burn, idol, firstborn, enemy,
 afflict & oppress, good, laugh, willing, near, accept, anoint, steal & rob, vow, naked & uncover, free & liberty,
-discipline, tithe and more). The list is `sources/word-families.json`.
+discipline, tithe, count & visit, separate & Nazirite, camp & journey, prophet, humble, vision & dream, spy,
+rebel, gift, rock, avenge, refuge and more). The list is `sources/word-families.json`.
 - Tag the word with its Strong's id and the exact English it renders (`english`).
   `english` must appear word for word in the WEB verse (no glosses like ‘set / place’).
 - The verse's understanding note names which word it is and how it differs from its siblings.
