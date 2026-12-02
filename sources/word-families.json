@@ -3009,6 +3009,12 @@
           "sense": "Yahweh Nissi — ‘Yahweh my Banner’.",
           "anchor": "Exodus 17:15",
           "en": "Yahweh our Banner"
+        },
+        {
+          "strongs": "H433",
+          "sense": "אֱלוֹהַּ (Eloah): the singular of Elohim, God — frequent in Job and poetry",
+          "anchor": "Deuteronomy 32:15",
+          "en": "God"
         }
       ]
     },
@@ -3186,7 +3192,8 @@
         "womb",
         "gracious",
         "mercy",
-        "for nothing"
+        "for nothing",
+        "godly"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3267,6 +3274,18 @@
           "sense": "For nothing, freely — ‘gratis’, from חֵן, grace.",
           "anchor": "Numbers 11:5",
           "en": "for nothing"
+        },
+        {
+          "strongs": "H2623",
+          "sense": "חָסִיד (chasid): godly, faithful, a ‘covenant-love one’ — from חֶסֶד",
+          "anchor": "Deuteronomy 33:8",
+          "en": "godly"
+        },
+        {
+          "strongs": "H2245",
+          "sense": "חָבַב (chavav): to cherish, hold in the bosom — used only here",
+          "anchor": "Deuteronomy 33:3",
+          "en": "loves"
         }
       ]
     },
@@ -3577,6 +3596,12 @@
           "sense": "Idols — ‘dung-things’, a contemptuous word for idols.",
           "anchor": "Leviticus 26:30",
           "en": "idols"
+        },
+        {
+          "strongs": "H6456",
+          "sense": "פְּסִיל (pasil) — a carved idol, an image cut from wood or stone (plural of the same root as פֶּסֶל).",
+          "anchor": "Deuteronomy 7:5",
+          "en": "engraved images"
         }
       ]
     },
@@ -3692,6 +3717,12 @@
           "strongs": "H3424",
           "sense": "A possession — something taken over by driving out.",
           "anchor": "Numbers 24:18",
+          "en": "possession"
+        },
+        {
+          "strongs": "H3425",
+          "sense": "יְרֻשָּׁה (yerushah) — a possession taken over; land occupied as one's own.",
+          "anchor": "Deuteronomy 2:5",
           "en": "possession"
         }
       ]
@@ -3906,7 +3937,8 @@
         "contempt",
         "blessing",
         "happy",
-        "defy"
+        "defy",
+        "cursing"
       ],
       "intro": "בָרַךְ (barak) is to bless — to speak and give good, fruitfulness and life. Its opposite comes in two words. אָרַר (arar) is to curse, to bind under a curse; קָלַל (qalal) is to make light of, to treat with contempt. In Genesis 12:3 God uses both: He will curse (arar) the one who treats Abram lightly (qalal).",
       "members": [
@@ -3963,6 +3995,18 @@
           "sense": "To denounce, defy — to rage against, express indignation.",
           "anchor": "Numbers 23:7",
           "en": "defy"
+        },
+        {
+          "strongs": "H3994",
+          "sense": "מְאֵרָה (meerah): a curse, cursing — the noun from אָרַר, a state of being under God's ban",
+          "anchor": "Deuteronomy 28:20",
+          "en": "cursing"
+        },
+        {
+          "strongs": "H835",
+          "sense": "אַשְׁרֵי (ashre): ‘how happy!’, ‘blessed is…’ — the opening word of Psalm 1",
+          "anchor": "Deuteronomy 33:29",
+          "en": "happy"
         }
       ]
     },
@@ -4286,6 +4330,12 @@
           "sense": "To crave, long for — the verb behind תַּאֲוָה.",
           "anchor": "Numbers 11:4",
           "en": "lusted"
+        },
+        {
+          "strongs": "H185",
+          "sense": "אַוָּה (avvah) — longing, appetite; the soul's desire (from אָוָה).",
+          "anchor": "Deuteronomy 12:15",
+          "en": "desire"
         }
       ]
     },
@@ -4389,6 +4439,18 @@
           "sense": "Understanding, discernment, skill.",
           "anchor": "Exodus 31:3",
           "en": "understanding"
+        },
+        {
+          "strongs": "H998",
+          "sense": "בִּינָה (binah) — understanding, discernment; the noun of בִּין, the ability to see what is really there.",
+          "anchor": "Deuteronomy 4:6",
+          "en": "understanding"
+        },
+        {
+          "strongs": "H6098",
+          "sense": "עֵצָה (etsah): counsel, advice, a plan",
+          "anchor": "Deuteronomy 32:28",
+          "en": "counsel"
         }
       ]
     },
@@ -4816,7 +4878,8 @@
         "anger",
         "fury",
         "wrath",
-        "hot anger"
+        "hot anger",
+        "provocation"
       ],
       "intro": "Hebrew pictures anger as heat. חָרָה (charah) is to burn, to blaze up — Cain ‘was very angry’, literally ‘it burned to him’. אַף (aph) is the nose or nostrils, and so anger, from the flaring of the nostrils; the same word is used for God breathing life into the man’s nostrils (2:7). חֵמָה (chemah) is heat, fury, rage that boils over.",
       "members": [
@@ -4867,6 +4930,24 @@
           "sense": "Wrath — an outburst of anger, as a splinter breaks off.",
           "anchor": "Numbers 1:53",
           "en": "wrath"
+        },
+        {
+          "strongs": "H599",
+          "sense": "אָנַף (anaph) — to be angry, to breathe hard through the nose (the root of אַף, nostril/anger).",
+          "anchor": "Deuteronomy 1:37",
+          "en": "angry"
+        },
+        {
+          "strongs": "H3707",
+          "sense": "כַּעַס (kaas) — to provoke, vex, grieve; anger stirred up by an offence, especially idolatry.",
+          "anchor": "Deuteronomy 4:25",
+          "en": "provoke"
+        },
+        {
+          "strongs": "H3708",
+          "sense": "כַּעַס (kaas): provocation, vexation — the noun of כָּעַס ‘provoke to anger’",
+          "anchor": "Deuteronomy 32:19",
+          "en": "provocation"
         }
       ]
     },
@@ -5060,7 +5141,9 @@
         "righteous",
         "righteousness",
         "wicked",
-        "right"
+        "right",
+        "condemn",
+        "injustice"
       ],
       "intro": "צַדִּיק (tsaddiq) is righteous, just — someone who is in the right before God and lives rightly with others. צְדָקָה (tsedaqah) is righteousness, right standing and right living. Noah is the first person called tsaddiq (6:9); Abraham’s faith is ‘credited to him for righteousness’ (tsedaqah, 15:6) — the verse Paul builds on in Romans 4. Its opposite is רָשָׁע (rasha), the wicked, the one in the wrong before God or in a dispute: ‘Yahweh is righteous, and I and my people are wicked’ (Exodus 9:27).",
       "members": [
@@ -5099,6 +5182,36 @@
           "sense": "Righteousness, rightness — what is right and just; just measures and fair judgment.",
           "anchor": "Leviticus 19:15",
           "en": "righteousness"
+        },
+        {
+          "strongs": "H3476",
+          "sense": "יֹשֶׁר (yosher) — uprightness, straightness of heart; the noun of יָשָׁר.",
+          "anchor": "Deuteronomy 9:5",
+          "en": "uprightness"
+        },
+        {
+          "strongs": "H7564",
+          "sense": "רִשְׁעָה (rishah) — wickedness, guilt; the moral wrong of the רָשָׁע (wicked).",
+          "anchor": "Deuteronomy 9:4",
+          "en": "wickedness"
+        },
+        {
+          "strongs": "H7562",
+          "sense": "רֶשַׁע (resha) — wickedness, a wrong; the opposite of צֶדֶק.",
+          "anchor": "Deuteronomy 9:27",
+          "en": "wickedness"
+        },
+        {
+          "strongs": "H7561",
+          "sense": "רָשַׁע (rasha): the verb — to act wickedly, or in court to declare guilty, condemn; the opposite of צָדַק ‘declare righteous’",
+          "anchor": "Deuteronomy 25:1",
+          "en": "condemn"
+        },
+        {
+          "strongs": "H5766",
+          "sense": "עֶוֶל (evel): injustice, unrighteousness — a twisting of what is right, especially in trade and courts",
+          "anchor": "Leviticus 19:15",
+          "en": "injustice"
         }
       ]
     },
@@ -5203,6 +5316,42 @@
           "sense": "To melt, to lose courage.",
           "anchor": "Exodus 15:15",
           "en": "melted away"
+        },
+        {
+          "strongs": "H2865",
+          "sense": "חָתַת (chatat) — to be shattered, dismayed; fear that breaks a person down inside.",
+          "anchor": "Deuteronomy 1:21",
+          "en": "dismayed"
+        },
+        {
+          "strongs": "H6206",
+          "sense": "עָרַץ (arats) — to dread, to tremble in awe; fear that makes one shrink back.",
+          "anchor": "Deuteronomy 1:29",
+          "en": "dread"
+        },
+        {
+          "strongs": "H2342",
+          "sense": "חוּל (chul) — to writhe, to be in anguish; trembling that twists the body like labour pains.",
+          "anchor": "Deuteronomy 2:25",
+          "en": "anguish"
+        },
+        {
+          "strongs": "H2648",
+          "sense": "חָפַז (chaphaz) — to start up in alarm, tremble and hurry away; panic that makes one flee.",
+          "anchor": "Deuteronomy 20:3",
+          "en": "tremble"
+        },
+        {
+          "strongs": "H6342",
+          "sense": "פָּחַד (pachad): to tremble, to be startled with dread — the verb of פַּחַד",
+          "anchor": "Deuteronomy 28:66",
+          "en": "afraid"
+        },
+        {
+          "strongs": "H3025",
+          "sense": "יָגֹר (yagor): to dread, to shrink back in fear",
+          "anchor": "Deuteronomy 28:60",
+          "en": "afraid"
         }
       ]
     },
@@ -5234,6 +5383,12 @@
           "sense": "To be still, silent, motionless; to be struck dumb.",
           "anchor": "Exodus 15:16",
           "en": "still"
+        },
+        {
+          "strongs": "H5535",
+          "sense": "סָכַת (sakat): to keep quiet and attend — silence that listens, used only once (Deuteronomy 27:9)",
+          "anchor": "Deuteronomy 27:9",
+          "en": "silent"
         }
       ]
     },
@@ -5551,6 +5706,12 @@
           "sense": "A booth, shelter — a temporary hut of branches.",
           "anchor": "Leviticus 23:42",
           "en": "temporary shelters"
+        },
+        {
+          "strongs": "H7933",
+          "sense": "שֶׁכֶן (shekhen) — a dwelling, habitation; the place where God causes His name to dwell (from שָׁכַן).",
+          "anchor": "Deuteronomy 12:5",
+          "en": "habitation"
         }
       ]
     },
@@ -5799,6 +5960,12 @@
           "sense": "To complain, murmur — a sullen, mourning grumble.",
           "anchor": "Numbers 11:1",
           "en": "complaining"
+        },
+        {
+          "strongs": "H7279",
+          "sense": "רָגַן (ragan) — to grumble, murmur in secret; muttered complaint that turns into rebellion.",
+          "anchor": "Deuteronomy 1:27",
+          "en": "murmured"
         }
       ]
     },
@@ -5832,6 +5999,18 @@
           "sense": "Rebellion — a rebellious character.",
           "anchor": "Numbers 17:10",
           "en": "rebellion"
+        },
+        {
+          "strongs": "H5627",
+          "sense": "סָרָה (sarah) — turning aside, apostasy; speech or action that pulls people away from God (from סוּר, to turn aside).",
+          "anchor": "Deuteronomy 13:5",
+          "en": "rebellion"
+        },
+        {
+          "strongs": "H5637",
+          "sense": "סָרַר (sarar) — to be stubborn, refractory; to turn away and refuse correction.",
+          "anchor": "Deuteronomy 21:18",
+          "en": "stubborn"
         }
       ]
     },
@@ -5857,6 +6036,220 @@
           "sense": "A saying, an utterance, speech.",
           "anchor": "Genesis 4:23",
           "en": "speech"
+        }
+      ]
+    },
+    {
+      "id": "hear-hebrew",
+      "name": "Hear, Listen & Obey",
+      "lang": "Hebrew",
+      "english": [
+        "hear",
+        "listen",
+        "obey",
+        "give ear",
+        "ear"
+      ],
+      "intro": "Hebrew has no separate word for ‘obey’: the same verb שָׁמַע (shama) means to hear, to listen and to obey — real hearing is doing. Deuteronomy builds on it: “Hear, Israel” (6:4). Beside it, אָזַן (azan) is ‘to give ear’, to lean in and listen closely, used of God listening to prayer and of heaven and earth called to attend.",
+      "members": [
+        {
+          "strongs": "H8085",
+          "sense": "שָׁמַע (shama) — to hear, listen, obey; hearing that responds. The verb of the Shema.",
+          "anchor": "Deuteronomy 6:4",
+          "en": "Hear"
+        },
+        {
+          "strongs": "H238",
+          "sense": "אָזַן (azan) — to give ear, to listen closely (from אֹזֶן, ear); often paired with shama in poetry.",
+          "anchor": "Deuteronomy 32:1",
+          "en": "Give ear"
+        }
+      ]
+    },
+    {
+      "id": "heart-hebrew",
+      "name": "Heart & Mind",
+      "lang": "Hebrew",
+      "english": [
+        "heart",
+        "mind",
+        "understanding"
+      ],
+      "intro": "In Hebrew the heart is not mainly the seat of feelings but of thinking, choosing and remembering — the inner person where decisions are made. Two spellings of one word carry it: לֵב (lev) and the longer לֵבָב (levav), which Deuteronomy prefers. The Shema asks for love ‘with all your heart’ (6:5); Moses warns of a heart that is lifted up and forgets (8:14), and promises that God will circumcise the heart (30:6).",
+      "members": [
+        {
+          "strongs": "H3820",
+          "sense": "לֵב (lev) — the heart: the inner person, mind, will and memory; the common form.",
+          "anchor": "Genesis 6:5",
+          "en": "heart"
+        },
+        {
+          "strongs": "H3824",
+          "sense": "לֵבָב (levav) — the heart (fuller form): the same inner person; Deuteronomy’s favourite spelling, as in the Shema.",
+          "anchor": "Deuteronomy 6:5",
+          "en": "heart"
+        }
+      ]
+    },
+    {
+      "id": "teach-hebrew",
+      "name": "Teach & Learn",
+      "lang": "Hebrew",
+      "english": [
+        "teach",
+        "learn",
+        "taught",
+        "teach diligently"
+      ],
+      "intro": "In Hebrew one verb, לָמַד (lamad), means both ‘to learn’ and, in its causative form, ‘to teach’: teaching is making someone learn. Deuteronomy uses it again and again — Israel must learn to fear God and teach their children. Beside it, שָׁנַן (shanan) means ‘to sharpen’, and so to teach diligently, repeating the words until they are sharp in a child's mind (6:7). (יָרָה, ‘to instruct, point the way’, belongs to the law family.)",
+      "members": [
+        {
+          "strongs": "H3925",
+          "sense": "לָמַד (lamad) — to learn; in the causative, to teach: to train by repetition, like goading an ox.",
+          "anchor": "Deuteronomy 4:10",
+          "en": "learn"
+        },
+        {
+          "strongs": "H8150",
+          "sense": "שָׁנַן (shanan) — to sharpen, whet; to teach diligently, impressing words by repetition.",
+          "anchor": "Deuteronomy 6:7",
+          "en": "teach them diligently"
+        }
+      ]
+    },
+    {
+      "id": "choose-hebrew",
+      "name": "Choose & Chosen",
+      "lang": "Hebrew",
+      "english": [
+        "choose",
+        "chose",
+        "chosen",
+        "best"
+      ],
+      "intro": "בָּחַר (bachar) is to choose after testing — to pick out the best. Deuteronomy uses it for God choosing Israel out of love (7:6-7), choosing a place for His name (12:5), choosing priests and kings — and for Israel's own call: ‘choose life’ (30:19). מִבְחָר (mivchar), from the same root, is the choice, the very best.",
+      "members": [
+        {
+          "strongs": "H977",
+          "sense": "בָּחַר (bachar) — to choose, select, prefer; God's free choice of His people, and the choice He asks of them.",
+          "anchor": "Deuteronomy 7:6",
+          "en": "chosen"
+        },
+        {
+          "strongs": "H4005",
+          "sense": "מִבְחָר (mivchar) — the choice, the best: what has been picked out as finest.",
+          "anchor": "Genesis 23:6",
+          "en": "best"
+        }
+      ]
+    },
+    {
+      "id": "cling-hebrew",
+      "name": "Cling, Hold Fast & Cleave",
+      "lang": "Hebrew",
+      "english": [
+        "cling",
+        "cleave",
+        "join",
+        "faithful",
+        "hold fast"
+      ],
+      "intro": "דָּבַק (davaq) is to stick, glue, cling to — the word for a man joined to his wife (Genesis 2:24), for Ruth clinging to Naomi, and in Deuteronomy for Israel clinging to Yahweh (10:20; 30:20). The adjective דָּבֵק (daveq) describes those who held fast to God at Baal Peor (4:4).",
+      "members": [
+        {
+          "strongs": "H1692",
+          "sense": "דָּבַק (davaq) — to cling, cleave, stick to; loyal, close attachment to a person.",
+          "anchor": "Deuteronomy 10:20",
+          "en": "cling"
+        },
+        {
+          "strongs": "H1695",
+          "sense": "דָּבֵק (daveq) — clinging, joined; one who holds fast (adjective).",
+          "anchor": "Deuteronomy 4:4",
+          "en": "faithful"
+        }
+      ]
+    },
+    {
+      "id": "circumcise-hebrew",
+      "name": "Circumcise & Uncircumcised",
+      "lang": "Hebrew",
+      "english": [
+        "circumcise",
+        "circumcised",
+        "foreskin",
+        "uncircumcised"
+      ],
+      "intro": "Circumcision was the covenant sign given to Abraham (Genesis 17). Three words of one idea: מוּל (mul), to cut around, circumcise; עׇרְלָה (orlah), the foreskin; and עָרֵל (arel), uncircumcised. Already in the Law the sign points inward: ‘uncircumcised lips’ (Exodus 6:12), an ‘uncircumcised heart’ (Leviticus 26:41), and Moses' call: ‘Circumcise therefore the foreskin of your heart’ (Deuteronomy 10:16) — a work God Himself promises to do (30:6).",
+      "members": [
+        {
+          "strongs": "H4135",
+          "sense": "מוּל (mul) — to cut short, circumcise; the covenant sign, and figuratively the cutting away of a hard heart.",
+          "anchor": "Genesis 17:10",
+          "en": "circumcised"
+        },
+        {
+          "strongs": "H6190",
+          "sense": "עׇרְלָה (orlah) — the foreskin; figuratively what covers and dulls the heart.",
+          "anchor": "Deuteronomy 10:16",
+          "en": "foreskin"
+        },
+        {
+          "strongs": "H6189",
+          "sense": "עָרֵל (arel) — uncircumcised; outside the covenant sign, or (of lips, ears, heart) closed and unresponsive.",
+          "anchor": "Exodus 6:12",
+          "en": "uncircumcised"
+        }
+      ]
+    },
+    {
+      "id": "rain-hebrew",
+      "name": "Rain — Early, Late & Downpour",
+      "lang": "Hebrew",
+      "english": [
+        "rain",
+        "former rain",
+        "latter rain",
+        "showers",
+        "misty rain"
+      ],
+      "intro": "Canaan, unlike Egypt, ‘drinks water from the rain of the sky’ (Deuteronomy 11:11): life in the land depended on God sending rain at the right time. Hebrew distinguishes מָטָר (matar), rain in general; גֶּשֶׁם (geshem), a heavy downpour; יוֹרֶה (yoreh), the ‘former’ autumn rain that softens the ground for sowing; and מַלְקוֹשׁ (malqosh), the ‘latter’ spring rain that swells the grain before harvest. The prophets use them as pictures of God's Spirit and blessing (Joel 2:23).",
+      "members": [
+        {
+          "strongs": "H4306",
+          "sense": "מָטָר (matar) — rain, the ordinary word; sent or withheld by God.",
+          "anchor": "Deuteronomy 11:11",
+          "en": "rain"
+        },
+        {
+          "strongs": "H1653",
+          "sense": "גֶּשֶׁם (geshem) — a heavy shower, downpour; the rain of the flood.",
+          "anchor": "Leviticus 26:4",
+          "en": "rains"
+        },
+        {
+          "strongs": "H3138",
+          "sense": "יוֹרֶה (yoreh) — the early (autumn) rain that begins the agricultural year.",
+          "anchor": "Deuteronomy 11:14",
+          "en": "former rain"
+        },
+        {
+          "strongs": "H4456",
+          "sense": "מַלְקוֹשׁ (malqosh) — the late (spring) rain that ripens the harvest.",
+          "anchor": "Deuteronomy 11:14",
+          "en": "latter rain"
+        },
+        {
+          "strongs": "H8164",
+          "sense": "שָׂעִיר (sair): a rain-shower, storm rain — ‘misty rain’ in the WEB",
+          "anchor": "Deuteronomy 32:2",
+          "en": "misty rain"
+        },
+        {
+          "strongs": "H7241",
+          "sense": "רְבִיבִים (revivim): showers, abundant drops of rain",
+          "anchor": "Deuteronomy 32:2",
+          "en": "showers"
         }
       ]
     },
@@ -6670,6 +7063,18 @@
           "sense": "Deceit, crafty schemes — cunning plots.",
           "anchor": "Numbers 25:18",
           "en": "wiles"
+        },
+        {
+          "strongs": "H6601",
+          "sense": "פָּתָה (patah) — to open, make room; hence to entice, persuade, deceive: a heart left open to seduction.",
+          "anchor": "Deuteronomy 11:16",
+          "en": "deceived"
+        },
+        {
+          "strongs": "H5496",
+          "sense": "סוּת (sut) — to entice, incite, lure; to prod someone quietly toward wrong.",
+          "anchor": "Deuteronomy 13:6",
+          "en": "entices"
         }
       ]
     },
@@ -6871,7 +7276,8 @@
       "english": [
         "wine",
         "new wine",
-        "strong drink"
+        "strong drink",
+        "drunk"
       ],
       "intro": "יַיִן (yayin) is wine, fermented — the drink of feasts and offerings, and of drunkenness: Noah ‘drank of the wine’ (9:21); Melchizedek brought bread and wine (14:18). תִּירוֹשׁ (tirosh) is new wine, fresh grape juice just pressed — a sign of the harvest blessing: ‘plenty of grain and new wine’ (27:28). yayin is in the cup; tirosh is in the vat.",
       "members": [
@@ -6892,6 +7298,18 @@
           "sense": "Strong drink — any intoxicating drink other than grape wine, such as beer.",
           "anchor": "Leviticus 10:9",
           "en": "strong drink"
+        },
+        {
+          "strongs": "H2561",
+          "sense": "חֶמֶר (chemer): wine, fermenting wine — poetic",
+          "anchor": "Deuteronomy 32:14",
+          "en": "wine"
+        },
+        {
+          "strongs": "H7937",
+          "sense": "שָׁכַר (shakar): to become drunk, to drink one's fill — the verb of שֵׁכָר ‘strong drink’",
+          "anchor": "Deuteronomy 32:42",
+          "en": "drunk"
         }
       ]
     },
@@ -6944,6 +7362,12 @@
           "sense": "To meet by appointment, gather at a set place — the root of מוֹעֵד and עֵדָה.",
           "anchor": "Numbers 10:3",
           "en": "gather themselves"
+        },
+        {
+          "strongs": "H6952",
+          "sense": "קְהִלָּה (qehillah): an assembly, congregation — the feminine of קָהָל",
+          "anchor": "Deuteronomy 33:4",
+          "en": "assembly"
         }
       ]
     },
@@ -7104,6 +7528,12 @@
           "sense": "To rejoice, to be glad.",
           "anchor": "Exodus 18:9",
           "en": "rejoiced"
+        },
+        {
+          "strongs": "H8056",
+          "sense": "שָׂמֵחַ (sameach) — joyful, glad; the adjective of שָׂמַח: a person full of joy.",
+          "anchor": "Deuteronomy 16:15",
+          "en": "joyful"
         }
       ]
     },
@@ -7476,6 +7906,12 @@
           "sense": "Cleansing, purification — the act or rite of making clean.",
           "anchor": "Leviticus 13:7",
           "en": "cleansing"
+        },
+        {
+          "strongs": "H8251",
+          "sense": "שִׁקּוּץ (shiqquts): a detestable thing — almost always an idol, the ‘abomination’ of pagan worship (the ‘abomination of desolation’, Daniel 11:31)",
+          "anchor": "Deuteronomy 29:17",
+          "en": "abominations"
         }
       ]
     },
@@ -7520,6 +7956,12 @@
           "sense": "Prostitution, unfaithfulness — figuratively, Israel's faithlessness to God.",
           "anchor": "Numbers 14:33",
           "en": "prostitution"
+        },
+        {
+          "strongs": "H6945",
+          "sense": "קָדֵשׁ (qadesh): a male cult prostitute, the masculine of קְדֵשָׁה; a ‘consecrated one’ of pagan fertility worship",
+          "anchor": "Deuteronomy 23:17",
+          "en": "sodomite"
         }
       ]
     },
@@ -7675,6 +8117,18 @@
           "sense": "A boil — an inflamed sore or ulcer.",
           "anchor": "Leviticus 13:18",
           "en": "boil"
+        },
+        {
+          "strongs": "H2483",
+          "sense": "חֳלִי (choli) — sickness, disease, affliction; the noun of חָלָה, to be sick.",
+          "anchor": "Deuteronomy 7:15",
+          "en": "sickness"
+        },
+        {
+          "strongs": "H4064",
+          "sense": "מַדְוֶה (madveh) — disease, a sickness that weakens and wastes.",
+          "anchor": "Deuteronomy 7:15",
+          "en": "diseases"
         }
       ]
     },
@@ -7756,6 +8210,18 @@
           "sense": "To be set free — to be released, given freedom.",
           "anchor": "Leviticus 19:20",
           "en": "free"
+        },
+        {
+          "strongs": "H8058",
+          "sense": "שָׁמַט (shamat) — to let drop, release; to let a field lie fallow or a debt fall away.",
+          "anchor": "Deuteronomy 15:2",
+          "en": "release"
+        },
+        {
+          "strongs": "H8059",
+          "sense": "שְׁמִטָּה (shemittah) — the release, remission of debts in the seventh year.",
+          "anchor": "Deuteronomy 15:1",
+          "en": "cancel debts"
         }
       ]
     },
@@ -8279,6 +8745,18 @@
           "sense": "An enchantment, omen — reading signs to control the future.",
           "anchor": "Numbers 23:23",
           "en": "enchantment"
+        },
+        {
+          "strongs": "H7080",
+          "sense": "קָסַם (qasam) — to divine, practise divination; to seek hidden knowledge by lots or omens.",
+          "anchor": "Deuteronomy 18:14",
+          "en": "diviners"
+        },
+        {
+          "strongs": "H2267",
+          "sense": "חֶבֶר (chever) — a spell, a binding charm; a ‘tying’ of words to control.",
+          "anchor": "Deuteronomy 18:11",
+          "en": "charmer"
         }
       ]
     },
@@ -8338,6 +8816,18 @@
           "sense": "Strength, firmness — a strong grip.",
           "anchor": "Exodus 13:3",
           "en": "strength"
+        },
+        {
+          "strongs": "H553",
+          "sense": "אָמַץ (amats) — to be firm, strong, alert; of a heart, to be set fast (obstinate) or, for good, to be courageous.",
+          "anchor": "Deuteronomy 2:30",
+          "en": "obstinate"
+        },
+        {
+          "strongs": "H7190",
+          "sense": "קְשִׁי (qeshi) — stubbornness, obstinacy; the hardness of a will that refuses to bend.",
+          "anchor": "Deuteronomy 9:27",
+          "en": "stubbornness"
         }
       ]
     },
@@ -8462,6 +8952,12 @@
           "sense": "To test, to examine as metal is assayed; to prove.",
           "anchor": "Genesis 42:15",
           "en": "tested"
+        },
+        {
+          "strongs": "H4531",
+          "sense": "מַסָּה (massah) — a testing, trial; the proving God brought on Egypt and on Israel (from נָסָה).",
+          "anchor": "Deuteronomy 4:34",
+          "en": "trials"
         }
       ]
     },

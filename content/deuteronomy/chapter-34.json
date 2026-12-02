@@ -1,0 +1,960 @@
+{
+  "type": "chapterStudy",
+  "book": "Deuteronomy",
+  "chapter": 34,
+  "chapterTitle": "The Death of Moses",
+  "themeTitle": "“Whom Yahweh Knew Face to Face”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, that is over against Jericho. Yahweh showed him all the land of Gilead, to Dan,",
+      "understanding": "וַיַּרְאֵהוּ יְהוָה אֶת־כָּל־הָאָרֶץ, “Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, that is over against Jericho. Yahweh showed him all the land of Gilead, to Dan,” — יְהֹוָה, from the god-names family: Yahweh; מֹשֶׁה, Moses; עָלָה, went up; עֲרָבָה, plains; מוֹאָב, Moab; הַר, Mount; נְבוֹ, Nebo; רֹאשׁ, top; פִּסְגָּה, Pisgah — the ridge from which Balaam had blessed Israel (Numbers 23:14); פָּנִים, over against; יְרִיחוֹ, Jericho; רָאָה, showed — ‘caused to see’; אֶרֶץ (erets), from the Hebrew earth family: land; גִּלְעָד, Gilead; דָּן, Dan. God personally gives Moses a tour of the promise — north first.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "went up"
+        },
+        {
+          "strongs": "H6160",
+          "hebrew": "עֲרָבָה",
+          "translit": "ʻărâbâh",
+          "english": "plains"
+        },
+        {
+          "strongs": "H4124",
+          "hebrew": "מוֹאָב",
+          "translit": "Môwʼâb",
+          "english": "Moab"
+        },
+        {
+          "strongs": "H2022",
+          "hebrew": "הַר",
+          "translit": "har",
+          "english": "Mount"
+        },
+        {
+          "strongs": "H5015",
+          "hebrew": "נְבוֹ",
+          "translit": "Nᵉbôw",
+          "english": "Nebo"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "top"
+        },
+        {
+          "strongs": "H6449",
+          "hebrew": "פִּסְגָּה",
+          "translit": "Piçgâh",
+          "english": "Pisgah"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "over against"
+        },
+        {
+          "strongs": "H3405",
+          "hebrew": "יְרִיחוֹ",
+          "translit": "Yᵉrîychôw",
+          "english": "Jericho"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "showed"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H1568",
+          "hebrew": "גִּלְעָד",
+          "translit": "Gilʻâd",
+          "english": "Gilead"
+        },
+        {
+          "strongs": "H1835",
+          "hebrew": "דָּן",
+          "translit": "Dân",
+          "english": "Dan"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "and all Naphtali, and the land of Ephraim and Manasseh, and all the land of Judah, to the western sea,",
+      "understanding": "עַד הַיָּם הָאַחֲרוֹן, “and all Naphtali, and the land of Ephraim and Manasseh, and all the land of Judah, to the western sea,” — נַפְתָּלִי, Naphtali; אֶרֶץ (erets), from the Hebrew earth family: land — twice; אֶפְרַיִם, Ephraim; מְנַשֶּׁה, Manasseh; יְהוּדָה, Judah; אַחֲרוֹן, western — ‘the hinder sea’, the Mediterranean; יָם, sea. Then west.",
+      "words": [
+        {
+          "strongs": "H5321",
+          "hebrew": "נַפְתָּלִי",
+          "translit": "Naphtâlîy",
+          "english": "Naphtali"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H669",
+          "hebrew": "אֶפְרַיִם",
+          "translit": "ʼEphrayim",
+          "english": "Ephraim"
+        },
+        {
+          "strongs": "H4519",
+          "hebrew": "מְנַשֶּׁה",
+          "translit": "Mᵉnashsheh",
+          "english": "Manasseh"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H314",
+          "hebrew": "אַחֲרוֹן",
+          "translit": "ʼachărôwn",
+          "english": "western"
+        },
+        {
+          "strongs": "H3220",
+          "hebrew": "יָם",
+          "translit": "yâm",
+          "english": "sea"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "and the south, and the Plain of the valley of Jericho the city of palm trees, to Zoar.",
+      "understanding": "עִיר הַתְּמָרִים עַד־צֹעַר, “and the south, and the Plain of the valley of Jericho the city of palm trees, to Zoar.” — נֶגֶב, south — the Negev; כִּכָּר, Plain — the Jordan circle; בִּקְעָה, valley; יְרִיחוֹ, Jericho; עִיר הַתְּמָרִים, city of palm trees; צֹעַר, Zoar — near the Dead Sea, Lot's refuge (Genesis 19:22). Then south. The whole land, seen in one gaze.",
+      "words": [
+        {
+          "strongs": "H5045",
+          "hebrew": "נֶגֶב",
+          "translit": "negeb",
+          "english": "south"
+        },
+        {
+          "strongs": "H3603",
+          "hebrew": "כִּכָּר",
+          "translit": "kikkâr",
+          "english": "Plain"
+        },
+        {
+          "strongs": "H1237",
+          "hebrew": "בִּקְעָה",
+          "translit": "biqʻâh",
+          "english": "valley"
+        },
+        {
+          "strongs": "H3405",
+          "hebrew": "יְרִיחוֹ",
+          "translit": "Yᵉrîychôw",
+          "english": "Jericho"
+        },
+        {
+          "strongs": "H5899",
+          "hebrew": "עִיר הַתְּמָרִים",
+          "translit": "ʻÎyr hat-Tᵉmârîym",
+          "english": "city of palm trees"
+        },
+        {
+          "strongs": "H6820",
+          "hebrew": "צֹעַר",
+          "translit": "Tsôʻar",
+          "english": "Zoar"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "Yahweh said to him, “This is the land which I swore to Abraham, to Isaac, and to Jacob, saying, ‘I will give it to your offspring.’ I have caused you to see it with your eyes, but you shall not go over there.”",
+      "understanding": "הֶרְאִיתִיךָ בְעֵינֶיךָ, “Yahweh said to him, “This is the land which I swore to Abraham, to Isaac, and to Jacob, saying, ‘I will give it to your offspring.’ I have caused you to see it with your eyes, but you shall not go over there.”” — יְהֹוָה, from the god-names family: Yahweh; אָמַר, said — and saying; אֶרֶץ (erets), from the Hebrew earth family: land; שָׁבַע (shava), from the Hebrew oath family: swore; אַבְרָהָם, Abraham; יִצְחָק, Isaac; יַעֲקֹב, Jacob; נָתַן, give; זֶרַע, offspring; רָאָה, see; עַיִן, eyes; עָבַר, go over. The oath to the fathers stands, even if Moses will not enter.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H7650",
+          "hebrew": "שָׁבַע",
+          "translit": "shâbaʻ",
+          "english": "swore"
+        },
+        {
+          "strongs": "H85",
+          "hebrew": "אַבְרָהָם",
+          "translit": "ʼAbrâhâm",
+          "english": "Abraham"
+        },
+        {
+          "strongs": "H3327",
+          "hebrew": "יִצְחָק",
+          "translit": "Yitschâq",
+          "english": "Isaac"
+        },
+        {
+          "strongs": "H3290",
+          "hebrew": "יַעֲקֹב",
+          "translit": "Yaʻăqôb",
+          "english": "Jacob"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "give"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "offspring"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "go over"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "So Moses the servant of Yahweh died there in the land of Moab, according to Yahweh’s word.",
+      "understanding": "עֶבֶד־יְהוָה … עַל־פִּי יְהוָה, “So Moses the servant of Yahweh died there in the land of Moab, according to Yahweh’s word.” — מֹשֶׁה, Moses; עֶבֶד (eved), from the Hebrew servant family: servant — the highest title in the Old Testament, later given to the Messiah (Isaiah 42:1); יְהֹוָה, from the god-names family: Yahweh — twice; מוּת, died; אֶרֶץ (erets), from the Hebrew earth family: land; מוֹאָב, Moab; פֶּה, word — ‘at the mouth of Yahweh’; Jewish tradition says ‘with a kiss of God’.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "died"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4124",
+          "hebrew": "מוֹאָב",
+          "translit": "Môwʼâb",
+          "english": "Moab"
+        },
+        {
+          "strongs": "H6310",
+          "hebrew": "פֶּה",
+          "translit": "peh",
+          "english": "word"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "He buried him in the valley in the land of Moab opposite Beth Peor, but no man knows where his tomb is to this day.",
+      "understanding": "וְלֹא־יָדַע אִישׁ אֶת־קְבֻרָתוֹ, “He buried him in the valley in the land of Moab opposite Beth Peor, but no man knows where his tomb is to this day.” — קָבַר, buried — ‘He buried him’: God Himself; גַּיְא, valley; אֶרֶץ (erets), from the Hebrew earth family: land; מוֹאָב, Moab; מוּל, opposite; בֵּית פְּעוֹר, Beth Peor — the place of Israel's sin with Baal (4:3; Numbers 25); יָדַע (yada), from the Hebrew know family: knows; אִישׁ (ish), from the Hebrew man family: man; קְבוּרָה, tomb; יוֹם (yom), from the Hebrew time family: day. An unknown grave could never become a shrine (compare Jude 1:9).",
+      "words": [
+        {
+          "strongs": "H6912",
+          "hebrew": "קָבַר",
+          "translit": "qâbar",
+          "english": "buried"
+        },
+        {
+          "strongs": "H1516",
+          "hebrew": "גַּיְא",
+          "translit": "gayʼ",
+          "english": "valley"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4124",
+          "hebrew": "מוֹאָב",
+          "translit": "Môwʼâb",
+          "english": "Moab"
+        },
+        {
+          "strongs": "H4136",
+          "hebrew": "מוּל",
+          "translit": "mûwl",
+          "english": "opposite"
+        },
+        {
+          "strongs": "H1047",
+          "hebrew": "בֵּית פְּעוֹר",
+          "translit": "Bêyth Pᵉʻôwr",
+          "english": "Beth Peor"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "knows"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H6900",
+          "hebrew": "קְבוּרָה",
+          "translit": "qᵉbûwrâh",
+          "english": "tomb"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Moses was one hundred twenty years old when he died. His eye was not dim, nor his strength gone.",
+      "understanding": "לֹא־כָהֲתָה עֵינוֹ וְלֹא־נָס לֵחֹה, “Moses was one hundred twenty years old when he died. His eye was not dim, nor his strength gone.” — מֹשֶׁה, Moses; בֵּן, old — ‘son of’; מֵאָה, hundred; עֶשְׂרִים, twenty; שָׁנָה (shanah), from the Hebrew time family: years — three forties: Egypt, Midian, wilderness; מָוֶת, died; עַיִן, eye; כָּהָה, dim; נוּס (nus), from the Hebrew flee family: gone — ‘fled’; לֵחַ, strength — ‘freshness, sap’. He died not from weakness but by God's word.",
+      "words": [
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "old"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H4194",
+          "hebrew": "מָוֶת",
+          "translit": "mâveth",
+          "english": "died"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eye"
+        },
+        {
+          "strongs": "H3543",
+          "hebrew": "כָּהָה",
+          "translit": "kâhâh",
+          "english": "dim"
+        },
+        {
+          "strongs": "H5127",
+          "hebrew": "נוּס",
+          "translit": "nûwç",
+          "english": "gone"
+        },
+        {
+          "strongs": "H3893",
+          "hebrew": "לֵחַ",
+          "translit": "lêach",
+          "english": "strength"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "The children of Israel wept for Moses in the plains of Moab thirty days, until the days of weeping in the mourning for Moses were ended.",
+      "understanding": "יְמֵי בְכִי אֵבֶל מֹשֶׁה, “The children of Israel wept for Moses in the plains of Moab thirty days, until the days of weeping in the mourning for Moses were ended.” — בֵּן, children; יִשְׂרָאֵל, Israel; three words from the Hebrew mourn family: בָּכָה (bakah), from the Hebrew mourn family: wept, בְּכִי (bechi), from the Hebrew mourn family: weeping, and אֵבֶל (evel), from the Hebrew mourn family: mourning; מֹשֶׁה, Moses — twice; עֲרָבָה, plains; מוֹאָב, Moab; שְׁלֹשִׁים, thirty; יוֹם (yom), from the Hebrew time family: days — twice; תָּמַם (tamam), from the Hebrew whole family: ended. The same thirty days as for Aaron (Numbers 20:29). Grief has a time, then life moves on.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1058",
+          "hebrew": "בָּכָה",
+          "translit": "bâkâh",
+          "english": "wept"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H6160",
+          "hebrew": "עֲרָבָה",
+          "translit": "ʻărâbâh",
+          "english": "plains"
+        },
+        {
+          "strongs": "H4124",
+          "hebrew": "מוֹאָב",
+          "translit": "Môwʼâb",
+          "english": "Moab"
+        },
+        {
+          "strongs": "H7970",
+          "hebrew": "שְׁלוֹשִׁים",
+          "translit": "shᵉlôwshîym",
+          "english": "thirty"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H1065",
+          "hebrew": "בְּכִי",
+          "translit": "Bᵉkîy",
+          "english": "weeping"
+        },
+        {
+          "strongs": "H60",
+          "hebrew": "אֵבֶל",
+          "translit": "ʼêbel",
+          "english": "mourning"
+        },
+        {
+          "strongs": "H8552",
+          "hebrew": "תָּמַם",
+          "translit": "tâmam",
+          "english": "ended"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands on him. The children of Israel listened to him, and did as Yahweh commanded Moses.",
+      "understanding": "מָלֵא רוּחַ חָכְמָה, “Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands on him. The children of Israel listened to him, and did as Yahweh commanded Moses.” — יְהֹוָה, from the god-names family: Yahweh; יְהוֹשֻׁעַ, Joshua; בֵּן, son — and children; נוּן, Nun; מָלֵא, full; רוּחַ (ruach), from the Hebrew spirit family: spirit; חָכְמָה (chochmah), from the Hebrew wisdom family: wisdom; סָמַךְ, laid — ‘leaned’ his hands (Numbers 27:18-23); יָד, hands; מֹשֶׁה, Moses — twice; יִשְׂרָאֵל, Israel; שָׁמַע (shama), from the Hebrew hear family: listened; עָשָׂה (asah), from the Hebrew create family: did; צָוָה, commanded. Continuity: the people obey Joshua as they were meant to obey Moses.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3091",
+          "hebrew": "יְהוֹשׁוּעַ",
+          "translit": "Yᵉhôwshûwaʻ",
+          "english": "Joshua"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H5126",
+          "hebrew": "נוּן",
+          "translit": "Nûwn",
+          "english": "Nun"
+        },
+        {
+          "strongs": "H4392",
+          "hebrew": "מָלֵא",
+          "translit": "mâlêʼ",
+          "english": "full"
+        },
+        {
+          "strongs": "H7307",
+          "hebrew": "רוּחַ",
+          "translit": "rûwach",
+          "english": "spirit"
+        },
+        {
+          "strongs": "H2451",
+          "hebrew": "חׇכְמָה",
+          "translit": "chokmâh",
+          "english": "wisdom"
+        },
+        {
+          "strongs": "H5564",
+          "hebrew": "סָמַךְ",
+          "translit": "çâmak",
+          "english": "laid"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hands"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listened"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Since then, there has not arisen a prophet in Israel like Moses, whom Yahweh knew face to face,",
+      "understanding": "פָּנִים אֶל־פָּנִים, “Since then, there has not arisen a prophet in Israel like Moses, whom Yahweh knew face to face,” — יְהֹוָה, from the god-names family: Yahweh; קוּם, arisen; נָבִיא (navi), from the Hebrew prophet family: prophet; יִשְׂרָאֵל, Israel; מֹשֶׁה, Moses; יָדַע (yada), from the Hebrew know family: knew; פָּנִים, face — ‘face to face’ (Exodus 33:11; Numbers 12:8). ‘Since then’ implies a later writer looking back; the promise of 18:15 remained open — until Jesus.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "arisen"
+        },
+        {
+          "strongs": "H5030",
+          "hebrew": "נָבִיא",
+          "translit": "nâbîyʼ",
+          "english": "prophet"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "knew"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "face"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "in all the signs and the wonders, which Yahweh sent him to do in the land of Egypt, to Pharaoh, and to all his servants, and to all his land,",
+      "understanding": "לְכָל־הָאֹתֹת וְהַמּוֹפְתִים, “in all the signs and the wonders, which Yahweh sent him to do in the land of Egypt, to Pharaoh, and to all his servants, and to all his land,” — יְהֹוָה, from the god-names family: Yahweh; אוֹת (ot), from the Hebrew sign family: signs — and מוֹפֵת (mophet), from the Hebrew sign family: wonders; שָׁלַח, sent; עָשָׂה (asah), from the Hebrew create family: do; אֶרֶץ (erets), from the Hebrew earth family: land — twice; מִצְרַיִם, Egypt; פַּרְעֹה, Pharaoh; עֶבֶד (eved), from the Hebrew servant family: servants.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H226",
+          "hebrew": "אוֹת",
+          "translit": "ʼôwth",
+          "english": "signs"
+        },
+        {
+          "strongs": "H4159",
+          "hebrew": "מוֹפֵת",
+          "translit": "môwphêth",
+          "english": "wonders"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H6547",
+          "hebrew": "פַּרְעֹה",
+          "translit": "Parʻôh",
+          "english": "Pharaoh"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "and in all the mighty hand, and in all the awesome deeds, which Moses did in the sight of all Israel.",
+      "understanding": "וּלְכֹל הַיָּד הַחֲזָקָה, “and in all the mighty hand, and in all the awesome deeds, which Moses did in the sight of all Israel.” — חָזָק (chazaq), from the Hebrew harden family: mighty — the strong hand that broke Pharaoh's hard heart; יָד, hand; מוֹרָא (mora), from the Hebrew fear family: awesome deeds; מֹשֶׁה, Moses; עָשָׂה (asah), from the Hebrew create family: did; עַיִן, sight; יִשְׂרָאֵל, Israel. The last word of the Torah is ‘Israel’ — and its first was ‘In the beginning’ (Genesis 1:1).",
+      "words": [
+        {
+          "strongs": "H2389",
+          "hebrew": "חָזָק",
+          "translit": "châzâq",
+          "english": "mighty"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H4172",
+          "hebrew": "מוֹרָא",
+          "translit": "môwrâʼ",
+          "english": "awesome deeds"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "sight"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The View From Pisgah",
+      "verseRef": "v. 1-4",
+      "image": "Picture an old man on a mountain ridge at sunset, God beside him, pointing out the whole land — the hills of Gilead, the far sea, the palms of Jericho.",
+      "meaning": "“I have caused you to see it with your eyes, but you shall not go over there.” (v. 4)."
+    },
+    {
+      "title": "A Grave No One Knows",
+      "verseRef": "v. 6",
+      "image": "See a quiet valley in Moab where God Himself lays His servant to rest — and leaves no marker.",
+      "meaning": "“He buried him in the valley in the land of Moab opposite Beth Peor, but no man knows where his tomb is to this day.” (v. 6)."
+    },
+    {
+      "title": "Hands on Joshua",
+      "verseRef": "v. 9",
+      "image": "Imagine the moment, months before, when Moses leaned his hands on Joshua's head — and now the people turn to the younger man and follow.",
+      "meaning": "“Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands on him.” (v. 9)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The View From Nebo (v. 1-4)",
+        "body": "God shows Moses the whole land promised to Abraham, Isaac and Jacob."
+      },
+      {
+        "label": "Death and Burial (v. 5-8)",
+        "body": "Moses dies at 120 by God's word, is buried by God in an unknown grave, and is mourned thirty days."
+      },
+      {
+        "label": "Joshua Leads (v. 9)",
+        "body": "Joshua, full of the spirit of wisdom, is followed by the people."
+      },
+      {
+        "label": "Epitaph (v. 10-12)",
+        "body": "No prophet like Moses, whom Yahweh knew face to face, with signs, wonders and a mighty hand."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Seeing but Not Entering",
+        "paragraphs": [
+          "Moses climbs Nebo alone. God, who had walked with him for forty years, now shows him the whole land: north to Dan, west to the sea, south to Zoar (v. 1-3). Then: “This is the land which I swore to Abraham, to Isaac, and to Jacob … I have caused you to see it with your eyes, but you shall not go over there.” (v. 4). God's ‘no’ at Meribah stands (32:51), yet even in judgment He is tender: He gives Moses the view.",
+          "Moses did eventually stand in the land — on the Mount of Transfiguration, talking with Jesus: “Behold, Moses and Elijah appeared to them talking with him.” (Matthew 17:3)."
+        ]
+      },
+      {
+        "heading": "Buried by God",
+        "paragraphs": [
+          "“So Moses the servant of Yahweh died there in the land of Moab, according to Yahweh’s word.” (v. 5). God Himself buried him, and “no man knows where his tomb is to this day” (v. 6). No shrine, no relic cult; the focus stays on God and His word, not on the man. Israel wept thirty days, then the mourning ended (v. 8) and life went on under Joshua.",
+          "Honest reflection: Moses could not have written the account of his own death and burial. Jewish tradition holds that Joshua wrote these final verses; many scholars see a later inspired editor (‘to this day’, ‘since then’). This does not weaken the book; it shows the faithful community preserving and completing Moses' testimony."
+        ]
+      },
+      {
+        "heading": "No Prophet Like Moses — Until",
+        "paragraphs": [
+          "The epitaph is magnificent: “Since then, there has not arisen a prophet in Israel like Moses, whom Yahweh knew face to face” (v. 10). Yet Moses himself had promised: “Yahweh your God will raise up to you a prophet from among you, of your brothers, like me. You shall listen to him.” (Deuteronomy 18:15). The Torah ends looking forward, waiting for that Prophet."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The Prophet Greater Than Moses",
+      "paragraphs": [
+        "Peter and Stephen announce that the promised Prophet has come: “This is that Moses, who said to the children of Israel, ‘The Lord our God will raise up a prophet for you from among your brothers, like me.’” (Acts 7:37). Stephen's point is that the Prophet is Jesus.",
+        "Moses knew God face to face, but Jesus is the face of God: “For the law was given through Moses. Grace and truth were realized through Jesus Christ.” (John 1:17). And Hebrews compares them: “Moses indeed was faithful in all his house as a servant … but Christ is faithful as a Son over his house” (Hebrews 3:5-6)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "strength",
+      "hebrew": "לֵחַ",
+      "translit": "lêach",
+      "strongs": "H3893 (dim כָּהָה, kâhâh, H3543)",
+      "verses": "v. 7",
+      "insight": "Strong's: “freshness, i.e. vigor” לֵחַ (leach) is ‘moisture, sap’ — the life-juice of a green tree. At 120 Moses was still like a sapling; his eye was not כָּהָה (dim). He died because God called him, not because he wore out."
+    },
+    {
+      "english": "tomb",
+      "hebrew": "קְבוּרָה",
+      "translit": "qᵉbûwrâh",
+      "strongs": "H6900 (buried קָבַר, qâbar, H6912)",
+      "verses": "v. 6",
+      "insight": "Strong's: “sepulture; (concretely) a sepulchre” קְבוּרָה (qevurah) — no one knows where Moses' grave is, because God קָבַר (buried) him. An empty, unknown grave turns attention from the servant to the Lord."
+    },
+    {
+      "english": "laid",
+      "hebrew": "סָמַךְ",
+      "translit": "çâmak",
+      "strongs": "H5564 (wisdom חׇכְמָה, chokmâh, H2451)",
+      "verses": "v. 9",
+      "insight": "Strong's: “to prop (literally or figuratively); reflexively, to lean upon or take hold of (in a favorable or unfavorable sense)” סָמַךְ (samach) is the same verb used when a worshipper leans his hands on a sacrifice. Moses leaned his authority on Joshua, who was filled with חָכְמָה (wisdom). The church's ‘laying on of hands’ continues the picture."
+    },
+    {
+      "english": "prophet",
+      "hebrew": "נָבִיא",
+      "translit": "nâbîyʼ",
+      "strongs": "H5030 (face פָּנִים, pânîym, H6440)",
+      "verses": "v. 10",
+      "insight": "Strong's: “a prophet or (generally) inspired man” נָבִיא (navi), from the Hebrew prophet family, is one who speaks for God. Moses was unique because God knew him פָּנִים (face) to face. The Torah closes waiting for the Prophet like Moses — fulfilled in Jesus (Acts 3:22)."
+    },
+    {
+      "english": "weeping",
+      "hebrew": "בְּכִי",
+      "translit": "Bᵉkîy",
+      "strongs": "H1065 (mourning אֵבֶל, ʼêbel, H60)",
+      "verses": "v. 8",
+      "insight": "Strong's: “a weeping; by analogy, a dripping” בְּכִי (bechi), from the Hebrew mourn family, joins בָּכָה (wept) and אֵבֶל (mourning). Grief is honoured — thirty days — and then ended. Faith mourns, then moves forward with God."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "At the death of Moses the Holy Spirit shows that God's servants are mortal, God's promises are not, and the greater Prophet was still to come.",
+    "items": [
+      {
+        "title": "God Shows the Promise",
+        "body": "“I have caused you to see it with your eyes” (v. 4). The Spirit lets you see by faith what you may not yet hold."
+      },
+      {
+        "title": "Leaders Pass; God Remains",
+        "body": "“The children of Israel listened to him” (v. 9). The Spirit equips new leaders for each generation."
+      },
+      {
+        "title": "Known Face to Face",
+        "body": "“Whom Yahweh knew face to face” (v. 10). The Spirit draws you into the intimacy Moses had — now open to all in Christ."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Legacy Check",
+        "body": "If you finished your work today, who would carry it on (v. 9)?"
+      },
+      {
+        "title": "The Monument Check",
+        "body": "Are you building a name for yourself, or pointing people to God (v. 6)?"
+      },
+      {
+        "title": "The Intimacy Check",
+        "body": "Do you know God ‘face to face’ — in honest, personal fellowship (v. 10)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Lay On Hands",
+        "body": "Pray over and encourage a younger believer this week, passing on what God has taught you (v. 9)."
+      },
+      {
+        "title": "Read the Torah's Last Page",
+        "body": "Read Deuteronomy 34 and then John 1:14-18, and thank God for the Prophet greater than Moses."
+      }
+    ]
+  },
+  "prayerReflection": "“Yahweh, the God of Moses, thank You for faithful servants who finish well. Show me Your promises even where I cannot yet walk. Keep me from building monuments to myself. Raise up the next generation, full of the spirit of wisdom. And thank You for Jesus, the Prophet like Moses and greater, through whom I may know You face to face. Amen.”",
+  "storyConnections": [
+    {
+      "title": "Joshua Takes Over",
+      "ref": "Joshua 1:1-9",
+      "relatedVerses": "v. 9",
+      "summary": "After Moses' death God commissions Joshua to lead Israel across the Jordan."
+    },
+    {
+      "title": "The Transfiguration",
+      "ref": "Matthew 17:1-8",
+      "relatedVerses": "v. 4, 10",
+      "summary": "Moses and Elijah talk with the transfigured Jesus on a mountain in the land."
+    },
+    {
+      "title": "The Prophet Like Moses",
+      "ref": "Acts 3:17-26",
+      "relatedVerses": "v. 10",
+      "summary": "Peter proclaims Jesus as the prophet Moses promised."
+    }
+  ]
+}

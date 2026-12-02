@@ -672,8 +672,9 @@ The second Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e55752
 | 2 | Exodus | ✅ built & verified |
 | 3 | Leviticus | ✅ built & verified |
 | 4 | Numbers | ✅ built & verified |
-| 5 | Deuteronomy | next — WEB text already on disk |
-| 6 | Joshua | WEB text already on disk |
+| 5 | Deuteronomy | ✅ built & verified — the Torah is complete |
+| 6 | Joshua | next — WEB text already on disk |
+| 7 | Judges | WEB text already on disk |
 | 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
 | — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
 
@@ -795,3 +796,35 @@ The owner reported slow loading and that finding a book was hard on phones. Deut
   - layout at 360, 390, 768 and 1280 px;
   - reduced motion and the animations.
 - Scroll test 23/23 and word-study regression 21/21 pass unchanged.
+
+## 2026-12-02 — Deuteronomy (the Torah complete)
+
+The fifth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`. With it the five books of Moses are finished.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 12KB | bridges from Numbers' Road Ahead: Deuteronomy 1:1 beyond the Jordan, remember the wilderness (8:2-3), the Shema (6:4-5), choose life (30:19) |
+| Chapters 1–34 | 2.5MB in all | every verse tagged (8,766 word tags); 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter. Retelling chapters (1–3, 5, 9–10) point back to Exodus and Numbers and say what Moses adds |
+| Final Masterclass Review | 12KB | Road Ahead → Joshua and Judges, both quoted exactly (Judges fetched this session); also sums up all five books of Moses |
+
+- **Hard passages** get the strongest reading plus one honest sentence: the herem / destruction of the Canaanites
+  (2, 7, 20), the stubborn son (21), the captive wife (21), the hanged man's curse (21; Galatians 3:13), the marriage and
+  sexual laws (22, 24; Matthew 19), the exclusions from the assembly (23), the severe penalty of 25:11-12, Amalek (25),
+  the curses including the siege famine (28), the 'sons of God' reading of 32:8, the Divine Warrior imagery (32), and
+  who wrote the account of Moses' death (34).
+- **Hebrew word families:** 130 Hebrew families (181 in all, 1,063 words). Deuteronomy added hear, heart, teach & learn,
+  choose, cling, circumcise and rain, and extended fear, grumble, anger, harden, inherit, wisdom, test, sick, idol,
+  righteous (+ condemn, injustice), deceive, dwell, desire, rebel, free, joy, magic, harlot, silence, bless (+ cursing,
+  'how happy'), clean (+ detestable thing), god-names (+ Eloah), wine (+ drunk), assembly and love. Earlier Genesis and
+  Exodus drafts and the Leviticus, Numbers and Deuteronomy generator scripts were patched and re-expanded with clean
+  diffs; `name-fams.py` named the new families in Haggai and Zechariah.
+- **Text fetched:** Judges 1–21 (WEB), for the Road Ahead.
+- **Tests updated:** `build/app-test.cjs` now expects Deuteronomy in the "Ready to read" filter; the scroll test expects
+  9 OT books open and 30 sealed.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 37 books: exit 0 (9,511 referenced quotations in all; 631 in Deuteronomy).
+  - G3 ✅ all 36 Deuteronomy documents, verse tap + lexicon panel, no console errors.
+  - G5 app test 104/104; scroll test 23/23; word-study regression 21/21.
+  - English-in-verse: 48,551 tags across the nine OT books, 0 bad. Cyrillic scan 0.
+  - Family audit 0 / 0 and Strong's-definition check 0 in all nine OT books.
