@@ -6064,6 +6064,38 @@
       ]
     },
     {
+      "id": "circumcise-hebrew",
+      "name": "Circumcise & Uncircumcised",
+      "lang": "Hebrew",
+      "english": [
+        "circumcise",
+        "circumcised",
+        "foreskin",
+        "uncircumcised"
+      ],
+      "intro": "Circumcision was the covenant sign given to Abraham (Genesis 17). Three words of one idea: מוּל (mul), to cut around, circumcise; עׇרְלָה (orlah), the foreskin; and עָרֵל (arel), uncircumcised. Already in the Law the sign points inward: ‘uncircumcised lips’ (Exodus 6:12), an ‘uncircumcised heart’ (Leviticus 26:41), and Moses' call: ‘Circumcise therefore the foreskin of your heart’ (Deuteronomy 10:16) — a work God Himself promises to do (30:6).",
+      "members": [
+        {
+          "strongs": "H4135",
+          "sense": "מוּל (mul) — to cut short, circumcise; the covenant sign, and figuratively the cutting away of a hard heart.",
+          "anchor": "Genesis 17:10",
+          "en": "circumcised"
+        },
+        {
+          "strongs": "H6190",
+          "sense": "עׇרְלָה (orlah) — the foreskin; figuratively what covers and dulls the heart.",
+          "anchor": "Deuteronomy 10:16",
+          "en": "foreskin"
+        },
+        {
+          "strongs": "H6189",
+          "sense": "עָרֵל (arel) — uncircumcised; outside the covenant sign, or (of lips, ears, heart) closed and unresponsive.",
+          "anchor": "Exodus 6:12",
+          "en": "uncircumcised"
+        }
+      ]
+    },
+    {
       "id": "book-hebrew",
       "name": "Book, Scroll & Recount",
       "lang": "Hebrew",
