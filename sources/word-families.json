@@ -3009,6 +3009,12 @@
           "sense": "Yahweh Nissi — ‘Yahweh my Banner’.",
           "anchor": "Exodus 17:15",
           "en": "Yahweh our Banner"
+        },
+        {
+          "strongs": "H433",
+          "sense": "אֱלוֹהַּ (Eloah): the singular of Elohim, God — frequent in Job and poetry",
+          "anchor": "Deuteronomy 32:15",
+          "en": "God"
         }
       ]
     },
@@ -4420,6 +4426,12 @@
           "sense": "בִּינָה (binah) — understanding, discernment; the noun of בִּין, the ability to see what is really there.",
           "anchor": "Deuteronomy 4:6",
           "en": "understanding"
+        },
+        {
+          "strongs": "H6098",
+          "sense": "עֵצָה (etsah): counsel, advice, a plan",
+          "anchor": "Deuteronomy 32:28",
+          "en": "counsel"
         }
       ]
     },
@@ -4847,7 +4859,8 @@
         "anger",
         "fury",
         "wrath",
-        "hot anger"
+        "hot anger",
+        "provocation"
       ],
       "intro": "Hebrew pictures anger as heat. חָרָה (charah) is to burn, to blaze up — Cain ‘was very angry’, literally ‘it burned to him’. אַף (aph) is the nose or nostrils, and so anger, from the flaring of the nostrils; the same word is used for God breathing life into the man’s nostrils (2:7). חֵמָה (chemah) is heat, fury, rage that boils over.",
       "members": [
@@ -4910,6 +4923,12 @@
           "sense": "כַּעַס (kaas) — to provoke, vex, grieve; anger stirred up by an offence, especially idolatry.",
           "anchor": "Deuteronomy 4:25",
           "en": "provoke"
+        },
+        {
+          "strongs": "H3708",
+          "sense": "כַּעַס (kaas): provocation, vexation — the noun of כָּעַס ‘provoke to anger’",
+          "anchor": "Deuteronomy 32:19",
+          "en": "provocation"
         }
       ]
     },
@@ -6172,7 +6191,8 @@
         "rain",
         "former rain",
         "latter rain",
-        "showers"
+        "showers",
+        "misty rain"
       ],
       "intro": "Canaan, unlike Egypt, ‘drinks water from the rain of the sky’ (Deuteronomy 11:11): life in the land depended on God sending rain at the right time. Hebrew distinguishes מָטָר (matar), rain in general; גֶּשֶׁם (geshem), a heavy downpour; יוֹרֶה (yoreh), the ‘former’ autumn rain that softens the ground for sowing; and מַלְקוֹשׁ (malqosh), the ‘latter’ spring rain that swells the grain before harvest. The prophets use them as pictures of God's Spirit and blessing (Joel 2:23).",
       "members": [
@@ -6199,6 +6219,18 @@
           "sense": "מַלְקוֹשׁ (malqosh) — the late (spring) rain that ripens the harvest.",
           "anchor": "Deuteronomy 11:14",
           "en": "latter rain"
+        },
+        {
+          "strongs": "H8164",
+          "sense": "שָׂעִיר (sair): a rain-shower, storm rain — ‘misty rain’ in the WEB",
+          "anchor": "Deuteronomy 32:2",
+          "en": "misty rain"
+        },
+        {
+          "strongs": "H7241",
+          "sense": "רְבִיבִים (revivim): showers, abundant drops of rain",
+          "anchor": "Deuteronomy 32:2",
+          "en": "showers"
         }
       ]
     },
@@ -7225,7 +7257,8 @@
       "english": [
         "wine",
         "new wine",
-        "strong drink"
+        "strong drink",
+        "drunk"
       ],
       "intro": "יַיִן (yayin) is wine, fermented — the drink of feasts and offerings, and of drunkenness: Noah ‘drank of the wine’ (9:21); Melchizedek brought bread and wine (14:18). תִּירוֹשׁ (tirosh) is new wine, fresh grape juice just pressed — a sign of the harvest blessing: ‘plenty of grain and new wine’ (27:28). yayin is in the cup; tirosh is in the vat.",
       "members": [
@@ -7246,6 +7279,18 @@
           "sense": "Strong drink — any intoxicating drink other than grape wine, such as beer.",
           "anchor": "Leviticus 10:9",
           "en": "strong drink"
+        },
+        {
+          "strongs": "H2561",
+          "sense": "חֶמֶר (chemer): wine, fermenting wine — poetic",
+          "anchor": "Deuteronomy 32:14",
+          "en": "wine"
+        },
+        {
+          "strongs": "H7937",
+          "sense": "שָׁכַר (shakar): to become drunk, to drink one's fill — the verb of שֵׁכָר ‘strong drink’",
+          "anchor": "Deuteronomy 32:42",
+          "en": "drunk"
         }
       ]
     },
