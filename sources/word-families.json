@@ -3192,7 +3192,8 @@
         "womb",
         "gracious",
         "mercy",
-        "for nothing"
+        "for nothing",
+        "godly"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3273,6 +3274,18 @@
           "sense": "For nothing, freely — ‘gratis’, from חֵן, grace.",
           "anchor": "Numbers 11:5",
           "en": "for nothing"
+        },
+        {
+          "strongs": "H2623",
+          "sense": "חָסִיד (chasid): godly, faithful, a ‘covenant-love one’ — from חֶסֶד",
+          "anchor": "Deuteronomy 33:8",
+          "en": "godly"
+        },
+        {
+          "strongs": "H2245",
+          "sense": "חָבַב (chavav): to cherish, hold in the bosom — used only here",
+          "anchor": "Deuteronomy 33:3",
+          "en": "loves"
         }
       ]
     },
@@ -3988,6 +4001,12 @@
           "sense": "מְאֵרָה (meerah): a curse, cursing — the noun from אָרַר, a state of being under God's ban",
           "anchor": "Deuteronomy 28:20",
           "en": "cursing"
+        },
+        {
+          "strongs": "H835",
+          "sense": "אַשְׁרֵי (ashre): ‘how happy!’, ‘blessed is…’ — the opening word of Psalm 1",
+          "anchor": "Deuteronomy 33:29",
+          "en": "happy"
         }
       ]
     },
@@ -7343,6 +7362,12 @@
           "sense": "To meet by appointment, gather at a set place — the root of מוֹעֵד and עֵדָה.",
           "anchor": "Numbers 10:3",
           "en": "gather themselves"
+        },
+        {
+          "strongs": "H6952",
+          "sense": "קְהִלָּה (qehillah): an assembly, congregation — the feminine of קָהָל",
+          "anchor": "Deuteronomy 33:4",
+          "en": "assembly"
         }
       ]
     },
