@@ -7451,7 +7451,8 @@
         "remained",
         "left",
         "remnant",
-        "escaped"
+        "escaped",
+        "fugitives"
       ],
       "intro": "שָׁאַר (shaar) is to remain, to be left over: after the flood ‘only Noah was left’ (7:23). שְׁאֵרִית (sheerit) is the remnant — the part that survives disaster and carries the future: ‘God sent me before you to preserve for you a remnant in the earth’ (45:7). The prophets build on it: God always keeps a remnant through judgement.",
       "members": [
@@ -7472,6 +7473,12 @@
           "sense": "An escaped remnant; deliverance.",
           "anchor": "Exodus 10:5",
           "en": "escaped"
+        },
+        {
+          "strongs": "H6412",
+          "sense": "A fugitive, one who escapes — a survivor of disaster.",
+          "anchor": "Numbers 21:29",
+          "en": "fugitives"
         }
       ]
     },
@@ -7742,7 +7749,8 @@
       "english": [
         "sign",
         "token",
-        "wonders"
+        "wonders",
+        "pole"
       ],
       "intro": "Three Hebrew words describe God’s marvellous acts. אוֹת (ot) is a sign, a token, a signal that points beyond itself — the lights ‘for signs’ (Genesis 1:14), the rainbow as the ‘token’ of the covenant (9:12), and the sign God gives Moses (Exodus 3:12; 4:8). מוֹפֵת (mopheth) is a wonder, a portent, a startling event that shows God’s power — ‘all the wonders’ Moses must do before Pharaoh (Exodus 4:21). פָּלָא (pala) is to be extraordinary, beyond human ability — ‘Is anything too hard for Yahweh?’ (Genesis 18:14), and God’s ‘wonders’ in Egypt (Exodus 3:20). A sign teaches, a wonder startles, and pala marks what only God can do.",
       "members": [
@@ -7769,6 +7777,12 @@
           "sense": "A wonder, a miracle.",
           "anchor": "Exodus 15:11",
           "en": "wonders"
+        },
+        {
+          "strongs": "H5251",
+          "sense": "A banner, signal pole — something raised high to be seen.",
+          "anchor": "Numbers 21:8",
+          "en": "pole"
         }
       ]
     },
@@ -8021,7 +8035,8 @@
       "english": [
         "serpent",
         "snake",
-        "serpents"
+        "serpents",
+        "venomous"
       ],
       "intro": "נָחָשׁ (nachash) is a snake, a serpent — the serpent of Eden (Genesis 3:1), the snake Moses’ rod became at the bush (Exodus 4:3), and the bronze serpent in the wilderness (Numbers 21:9). תַּנִּין (tannin) is a larger monster — a sea creature (Genesis 1:21), a dragon, a crocodile-like beast; it is the word for Aaron’s rod before Pharaoh (Exodus 7:9–12), a fitting sign for Egypt, whose king the prophets call the great ‘monster’ of the Nile. Nachash recalls the tempter; tannin recalls chaos and empire. God masters both.",
       "members": [
@@ -8036,6 +8051,12 @@
           "sense": "A great serpent, sea-monster, dragon.",
           "anchor": "Exodus 7:9",
           "en": "serpent"
+        },
+        {
+          "strongs": "H8314",
+          "sense": "Fiery one — a ‘burning’ serpent whose bite burns; the same word as the seraphim.",
+          "anchor": "Numbers 21:6",
+          "en": "venomous"
         }
       ]
     },
