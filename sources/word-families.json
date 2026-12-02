@@ -3885,7 +3885,8 @@
         "curse",
         "contempt",
         "blessing",
-        "happy"
+        "happy",
+        "defy"
       ],
       "intro": "בָרַךְ (barak) is to bless — to speak and give good, fruitfulness and life. Its opposite comes in two words. אָרַר (arar) is to curse, to bind under a curse; קָלַל (qalal) is to make light of, to treat with contempt. In Genesis 12:3 God uses both: He will curse (arar) the one who treats Abram lightly (qalal).",
       "members": [
@@ -3930,6 +3931,18 @@
           "sense": "Happiness, good fortune.",
           "anchor": "Genesis 30:13",
           "en": "Happy"
+        },
+        {
+          "strongs": "H6895",
+          "sense": "To curse — literally ‘to hollow out, pierce’ with words; Balaam's word for cursing.",
+          "anchor": "Numbers 22:11",
+          "en": "curse"
+        },
+        {
+          "strongs": "H2194",
+          "sense": "To denounce, defy — to rage against, express indignation.",
+          "anchor": "Numbers 23:7",
+          "en": "defy"
         }
       ]
     },
@@ -6718,6 +6731,12 @@
           "sense": "A foe, an adversary; a narrow, pressing place.",
           "anchor": "Genesis 14:20",
           "en": "enemies"
+        },
+        {
+          "strongs": "H7854",
+          "sense": "Adversary, accuser — one who stands in the way to oppose; as a name, Satan.",
+          "anchor": "Numbers 22:22",
+          "en": "adversary"
         }
       ]
     },
@@ -8123,6 +8142,12 @@
           "sense": "A wizard, spiritist — a ‘knowing one’ who claims hidden knowledge from spirits.",
           "anchor": "Leviticus 19:31",
           "en": "wizards"
+        },
+        {
+          "strongs": "H7081",
+          "sense": "Divination — seeking omens by casting lots or reading signs.",
+          "anchor": "Numbers 22:7",
+          "en": "divination"
         }
       ]
     },
