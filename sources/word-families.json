@@ -3140,7 +3140,8 @@
         "wicked",
         "harm",
         "bad",
-        "wickedness"
+        "wickedness",
+        "iniquity"
       ],
       "intro": "Hebrew has one wide root for everything bad. רַע (ra) is bad in every sense: moral evil (‘the knowledge of good and evil’, 2:9), wickedness, harm and disaster, even what is ugly, sad or displeasing. Its verb רָעַע (ra‘a) is to be evil, to do harm, to treat badly — or to be ‘evil in one’s eyes’, displeasing. English has to choose between evil, wicked, harm, bad, ugly, sad; Hebrew hears one word. Genesis ends with the great reversal: ‘you meant evil (ra‘ah) against me, but God meant it for good (tovah)’ (50:20).",
       "members": [
@@ -3161,6 +3162,12 @@
           "sense": "Wickedness, lewdness — a wicked scheme, especially sexual depravity.",
           "anchor": "Leviticus 18:17",
           "en": "wickedness"
+        },
+        {
+          "strongs": "H205",
+          "sense": "Iniquity, trouble — emptiness, wickedness that ends in nothing.",
+          "anchor": "Numbers 23:21",
+          "en": "iniquity"
         }
       ]
     },
@@ -6553,7 +6560,8 @@
         "lying",
         "treacherously",
         "deal falsely",
-        "deceive"
+        "deceive",
+        "lie"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -6616,6 +6624,12 @@
           "sense": "To deal falsely, to deceive — to be untrue, especially in word.",
           "anchor": "Leviticus 19:11",
           "en": "deceive"
+        },
+        {
+          "strongs": "H3576",
+          "sense": "To lie — to say what is false, to fail (as a stream that runs dry).",
+          "anchor": "Numbers 23:19",
+          "en": "lie"
         }
       ]
     },
@@ -8091,7 +8105,8 @@
         "divination",
         "sorcery",
         "medium",
-        "wizard"
+        "wizard",
+        "enchantment"
       ],
       "intro": "Egypt’s court had its experts in the occult, and Hebrew names them precisely. חַרְטֹם (chartom) is a magician-priest, a scribe skilled in sacred writings and omens — Pharaoh’s ‘magicians’ who could not interpret his dreams (Genesis 41:8) and who imitate Moses’ signs (Exodus 7:11). כָּשַׁף (kashaph) is to practise sorcery, to whisper spells — ‘sorcerers’ (Exodus 7:11), and Israel must ‘not allow a sorceress to live’ (Exodus 22:18). לַהַט (lahat) and לָט (lat) are ‘secret arts’, hidden enchantments (Exodus 7:11, 22; 8:7). The magicians copy God’s signs for a while — but they cannot reverse them, and soon they confess ‘This is God’s finger’ (8:19).",
       "members": [
@@ -8148,6 +8163,12 @@
           "sense": "Divination — seeking omens by casting lots or reading signs.",
           "anchor": "Numbers 22:7",
           "en": "divination"
+        },
+        {
+          "strongs": "H5173",
+          "sense": "An enchantment, omen — reading signs to control the future.",
+          "anchor": "Numbers 23:23",
+          "en": "enchantment"
         }
       ]
     },
