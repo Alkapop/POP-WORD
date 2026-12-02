@@ -741,3 +741,57 @@ The fourth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e55752
   - Scroll test (8 OT books open, 31 sealed) 23/23 and word-study regression 21/21.
   - English-in-verse: 39,785 tags across the eight OT books, 0 bad. Cyrillic scan 0.
   - Family audit 0 / 0 and Strong's-definition check 0 in all eight OT books.
+
+## 2026-12-02 — Speed, offline app, search & filters
+
+The owner reported slow loading and that finding a book was hard on phones. Deuteronomy waits until this is done.
+
+**Cause:** `index.html` loaded every finished book and both Strong's dictionaries up front. That was 26 MB raw, about 7 MB over the wire, before anything showed.
+
+**Loading on demand**
+- `build/emit-app.mjs` splits the data into one file per study document (506 files, median 41 KB).
+- It also writes lexicon and concordance shards (500 Strong's numbers each), a search word list, per-book verse and study-note search files, and a catalog. The catalog holds titles, themes and content-hash file versions.
+- `app/js/loader.js` fetches only what a page needs, as script files, so `file://` still works.
+- The next chapter is fetched in the background. A load that fails shows a "Try again" card.
+- Finished books appear automatically; there is no longer an `index.html` script tag to add.
+
+**Speed** (`build/perf-check.cjs`: a phone on slow 4G with a 4× slower processor, gzip as on GitHub Pages)
+
+| Page | Before | After |
+|---|---|---|
+| Home | 36.8 s to show, 7.12 MB | 1.3 s, 87 KB (29× faster, 84× less data) |
+| A link to Genesis 1 | 37.0 s, 7.12 MB | 1.5 s, 103 KB (24× faster) |
+
+**Search** (`app/js/search.js`)
+- Opens from the top-bar button, the field on home, `/` or Ctrl+K. It covers the page as its own layer (`#/search?q=…`), so the phone's Back button closes it.
+- It understands references and book abbreviations ("jn 3:16", "1 Cor 13:4-7", "song of songs 2"), book names, and chapter titles and themes.
+- It searches the Bible text, with exact phrases first and "quoted" phrases matched exactly.
+- It finds Hebrew and Greek words by Strong's number, the original word, a loose transliteration (chesed, shalom, torah, logos) or the English.
+- Filters: result type, testament and one book.
+- The **Include study notes** switch says how much each choice downloads (≈ 0.8 MB, or ≈ 4.8 MB with the notes the first time), and then shows "Study notes ready".
+- Also: recent searches, suggestions and arrow-key navigation.
+
+**Finding a book** (`app/js/nav.js`)
+- **Home:** a Continue reading card, a search field and a Go-to button. Filter chips cover testament, reading status (Ready, In progress, Mastered) and group (Law … Revelation); they act on both the scroll and the shelf, and are remembered.
+- **Go-to picker:** a bottom sheet on phones. Tap a book, then a chapter; sealed books are dimmed. Swipe down, Esc or Back closes it.
+- **Journey pages** get a "Jump to a chapter" grid; study pages get a Chapters button.
+
+**Offline app**
+- `manifest.webmanifest` and icons make the site installable.
+- `sw.js` is generated from `build/sw-template.js`. It precaches the app, keeps every page that has been read, opens without a connection, and shows a "Refresh" notice after a new deploy.
+- Journey pages offer "Save for offline", which saves every study, the lexicon, the concordance and the verses of that book.
+
+**Animations:** unchanged — the scroll unroll, ink-in verses, progress rod, parallax, reveals and the veil.
+
+**Checks**
+- G1 passes; G2 `--strict` passes on all 35 books.
+- G3 passes on all 506 documents (35 books, with the interaction check).
+- New G5 `build/app-test.cjs`: 104/104 checks pass, on both `file://` and http. It covers:
+  - the concordance shards matching a fresh scan;
+  - parsing and search, filters and Back;
+  - the picker and continue reading;
+  - the lexicon;
+  - the service worker, offline mode, saving a book, the update notice and the error card;
+  - layout at 360, 390, 768 and 1280 px;
+  - reduced motion and the animations.
+- Scroll test 23/23 and word-study regression 21/21 pass unchanged.

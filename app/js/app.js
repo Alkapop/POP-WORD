@@ -32,27 +32,108 @@
   document.body.setAttribute('data-theme', theme);
 
   /* ── Router ───────────────────────────────────────────────── */
-  function route() {
+  /* Every page first loads the one data file it needs (POPLoad), then renders exactly as
+     before. A render token stops a slow load from painting over a newer page. */
+  var renderToken = 0;
+  function parseHash() {
     var hash = location.hash.replace(/^#\/?/, '');
-    var parts = hash.split('/').filter(Boolean);
+    var q = '';
+    var qi = hash.indexOf('?');
+    if (qi >= 0) { q = hash.slice(qi + 1); hash = hash.slice(0, qi); }
+    return { parts: hash.split('/').filter(Boolean), query: q };
+  }
+
+  function needFor(parts) {
+    if (parts[0] === 'read' && parts[1] && parts[2] && getBook(parts[1]) && getBook(parts[1]).available) return POPLoad.doc(parts[1], parts[2]);
+    return Promise.resolve();
+  }
+
+  /* ── Layers over the page: search (#/search?…) and the Go-to picker (#/goto[/book]) ──
+     They open over whatever page is showing, without re-rendering it, and each has its own
+     history entry so the phone's Back button closes it. */
+  var pageHash = null;
+  function bare(h) { return String(h || '').replace(/^#\/?/, '').replace(/\/$/, ''); }
+  function isLayer(parts) { return parts[0] === 'search' || parts[0] === 'goto'; }
+  function layerOpen() { return !!((window.POPSearch && POPSearch.isOpen()) || (window.POPNav && POPNav.gotoOpen())); }
+  function hideLayers() {
+    if (window.POPSearch) POPSearch.hide();
+    if (window.POPNav) POPNav.hideGoto();
+  }
+  function showLayer(parts, query) {
+    if (parts[0] === 'search') { if (window.POPNav) POPNav.hideGoto(); if (window.POPSearch) POPSearch.open(query); }
+    else { if (window.POPSearch) POPSearch.hide(); if (window.POPNav) POPNav.showGoto(parts[1] || ''); }
+  }
+  window.POPOverlay = {
+    /* a layer opened by a tap: record it in history without re-rendering anything */
+    pushed: function (hash) {
+      if (bare(location.hash) === bare(hash)) return;
+      var onLayer = isLayer(parseHash().parts);
+      var depth = onLayer && history.state && history.state.popOverlay ? (history.state.popDepth || 1) + 1 : 1;
+      try { history.pushState({ popOverlay: 1, popDepth: depth }, '', hash); }
+      catch (e) { location.hash = hash; }
+    },
+    /* closing steps back past every layer entry, to the page underneath */
+    close: function () {
+      if (history.state && history.state.popOverlay) { history.go(-(history.state.popDepth || 1)); return; }
+      hideLayers();
+      var to = pageHash || '#/';
+      try { history.replaceState(null, '', to); } catch (e) { location.replace(to); }
+    }
+  };
+
+  function route() {
+    var h = parseHash(), parts = h.parts;
     closeLexicon(); // a page change (including Back) never leaves the panel over the new page
+    if (isLayer(parts) && pageHash !== null) { showLayer(parts, h.query); return; }
+    if (!isLayer(parts) && layerOpen()) {
+      hideLayers();
+      if (bare(location.hash) === bare(pageHash)) return;  // Back from a layer: the page is already there
+    }
+    var token = ++renderToken;
     veil.classList.add('on');
-    setTimeout(function () {
-      if (parts[0] === 'book' && parts[1]) renderJourney(parts[1]);
+    var slow = setTimeout(function () { if (token === renderToken) veil.classList.add('loading'); }, 250);
+    var settled = needFor(parts).then(function () { return null; }, function (e) { return e || new Error('load failed'); });
+    var turn = new Promise(function (r) { setTimeout(r, 180); });
+    Promise.all([settled, turn]).then(function (res) {
+      if (token !== renderToken) return;
+      clearTimeout(slow);
+      veil.classList.remove('loading');
+      ['data-book', 'data-doc', 'data-testament', 'data-ready', 'data-view'].forEach(function (a) { view.removeAttribute(a); });
+      if (res[0]) renderLoadError(res[0], parts);
+      else if (parts[0] === 'book' && parts[1]) renderJourney(parts[1]);
       else if (parts[0] === 'read' && parts[1] && parts[2]) renderDoc(parts[1], parts[2]);
       else renderHome();
       veil.classList.remove('on');
-      view.focus({ preventScroll: true });
+      if (!isLayer(parts)) view.focus({ preventScroll: true });
       window.scrollTo(0, 0);
       observeReveals();
       POPScroll.mount(view);
       if (parts[0] === 'read' && parts[3]) focusVerse(parts[3]);
-    }, 180);
+      view.setAttribute('data-ready', '1');
+      pageHash = isLayer(parts) ? '#/' : (location.hash || '#/');
+      if (isLayer(parts)) showLayer(parts, h.query);
+      document.dispatchEvent(new CustomEvent('pop:rendered', { detail: { parts: parts } }));
+    });
   }
 
   function go(hash) {
     if (window.POPSound) POPSound.pageTurn();
     if (location.hash === hash) route(); else location.hash = hash;
+  }
+  window.POPGo = go;
+
+  function renderLoadError(err, parts) {
+    var offline = err.offline || navigator.onLine === false;
+    var name = (getBook(parts[1]) || {}).name || '';
+    view.innerHTML = '<div class="load-error rise">' +
+      '<div class="le-ico">' + icon(offline ? 'download' : 'refresh') + '</div>' +
+      '<h2>' + (offline ? 'This page isn’t saved for offline yet' : 'This page didn’t arrive') + '</h2>' +
+      '<p>' + (offline
+        ? 'You’re offline. Reconnect once and open it again — or, on the ' + POPRender.esc(name || 'book') + ' page, tap “Save this book for offline”.'
+        : 'The connection dropped while loading ' + POPRender.esc(name ? name + ' ' : '') + '. Please try again.') + '</p>' +
+      '<div class="le-actions"><button class="btn-gold" data-retry="1">Try again</button>' +
+      '<button class="btn-ghost" data-nav="home">Home</button></div></div>';
+    view.setAttribute('data-view', 'error');
   }
 
   /* #/read/<book>/<chapter>/<verse> opens the chapter at that verse, unfolded. */
@@ -72,25 +153,39 @@
   /* ── Views ────────────────────────────────────────────────── */
   function renderHome() {
     view.innerHTML = POPRender.home(progress());
-    view.removeAttribute('data-testament');
+    view.setAttribute('data-view', 'home');
+    if (window.POPNav) POPNav.mountHome(view);
   }
 
   function getBook(id) {
     return window.POP.books.find(function (b) { return b.id === id; });
   }
 
-  function renderJourney(bookId) {
-    var b = getBook(bookId);
-    if (!b) return renderHome();
-    view.innerHTML = POPRender.journey(b, window.POP.content[bookId], progress());
-    view.setAttribute('data-book', bookId);
-    view.setAttribute('data-testament', b.testament || 'OT');
+  /* Chapter titles and themes come from the catalog, so the journey page needs no book data. */
+  function titlesOf(bookId) {
+    var c = window.POP.catalog && window.POP.catalog.books[bookId];
+    var chapters = [];
+    if (c) c.docs.forEach(function (d) {
+      if (/^\d+$/.test(d[0])) chapters[parseInt(d[0], 10) - 1] = { chapterTitle: d[2], themeTitle: d[3] };
+    });
+    return { chapters: chapters };
   }
 
-  function docSeq(b, content) {
+  function renderJourney(bookId) {
+    var b = getBook(bookId);
+    if (!b || !b.available) return renderHome();
+    view.innerHTML = POPRender.journey(b, titlesOf(bookId), progress());
+    view.setAttribute('data-book', bookId);
+    view.setAttribute('data-testament', b.testament || 'OT');
+    view.setAttribute('data-view', 'journey');
+    if (window.POPNav) POPNav.mountJourney(view, b);
+  }
+
+  function docSeq(b) {
+    var t = titlesOf(b.id);
     var seq = [{ key: 'intro', title: 'Master Introduction' }];
     for (var i = 1; i <= b.chapters; i++) {
-      var ch = content && content.chapters ? content.chapters[i - 1] : null;
+      var ch = t.chapters[i - 1];
       seq.push({ key: String(i), title: 'Chapter ' + i + (ch ? ' — ' + ch.chapterTitle : '') });
     }
     seq.push({ key: 'review', title: 'The Final Masterclass Review' });
@@ -101,7 +196,7 @@
     var b = getBook(bookId);
     var content = window.POP.content[bookId];
     if (!b || !content) return renderHome();
-    var seq = docSeq(b, content);
+    var seq = docSeq(b);
     var idx = seq.findIndex(function (s) { return s.key === docKey; });
     if (idx < 0) return renderJourney(bookId);
     var opts = {
@@ -122,6 +217,11 @@
     view.setAttribute('data-book', bookId);
     view.setAttribute('data-doc', docKey);
     view.setAttribute('data-testament', b.testament || 'OT');
+    view.setAttribute('data-view', 'doc');
+    lsSet('popword-last', JSON.stringify({ book: bookId, key: docKey, title: seq[idx].title, t: Date.now() }));
+    if (window.POPNav) POPNav.mountDoc(view, b, docKey);
+    /* the next study is fetched quietly so "Continue" opens at once */
+    if (opts.next) POPLoad.prefetch(bookId, opts.next.key);
   }
 
   /* ── Reveal on scroll ─────────────────────────────────────── */
@@ -137,14 +237,36 @@
   }
 
   /* ── Lexicon panel ────────────────────────────────────────── */
+  /* The panel opens at once; the word's lexicon shard, its family and its concordance
+     are loaded first (a few small files), then the entry is drawn. */
+  var lexToken = 0;
   function openLexicon(strongsId, ctx) {
-    lexBody.innerHTML = POPRender.lexEntry(strongsId, ctx);
+    var token = ++lexToken;
+    var ids = POPLoad.idsOf(strongsId);
+    var ready = ids.every(function (k) { return window.POP.lex[k]; }) && window.POP_FAMILIES &&
+      POPRender.familiesOf(ids).every(function (k) { return window.POP.lex[k]; });
+    if (!ready) lexBody.innerHTML = '<div class="lex-loading"><span class="quill"></span>Opening the lexicon…</div>';
     lexBody.scrollTop = 0;
     lexPanel.classList.add('open');
     lexScrim.classList.add('open');
     lexPanel.setAttribute('aria-hidden', 'false');
+    lexPanel.removeAttribute('data-ready');
     if (window.POPSound) POPSound.tick();
+    var need = ctx && ctx.book && ctx.ch ? POPLoad.doc(ctx.book, String(ctx.ch)).catch(function () {}) : Promise.resolve();
+    Promise.all([POPLoad.word(ids.length ? ids : [strongsId]), need]).then(function () {
+      if (token !== lexToken) return;
+      lexBody.innerHTML = POPRender.lexEntry(strongsId, ctx);
+      lexBody.scrollTop = 0;
+      lexPanel.setAttribute('data-ready', '1');
+    }, function (e) {
+      if (token !== lexToken) return;
+      lexBody.innerHTML = '<div class="lex-loading err">' + (e && e.offline || navigator.onLine === false
+        ? 'You’re offline, and this word isn’t saved yet. Reconnect and tap it again.'
+        : 'The lexicon didn’t load. Please tap the word again.') + '</div>';
+      lexPanel.setAttribute('data-ready', '1');
+    });
   }
+  window.POPLexicon = { open: openLexicon, close: function () { closeLexicon(); } };
   function closeLexicon() {
     lexPanel.classList.remove('open');
     lexScrim.classList.remove('open');
@@ -209,6 +331,7 @@
       go('#/read/' + view.getAttribute('data-book') + '/' + t.getAttribute('data-goto'));
       return;
     }
+    if ((t = e.target.closest('[data-retry]'))) { route(); return; }
     if ((t = e.target.closest('[data-nav]'))) {
       if (t.getAttribute('data-nav') === 'home') go('#/');
       else go('#/book/' + view.getAttribute('data-book'));
@@ -233,6 +356,7 @@
   setGlyph('btn-sound', 'bell');
   setGlyph('btn-theme', 'contrast');
   setGlyph('lex-close', 'x');
+  setGlyph('btn-search', 'search');
   var lexTitleEl = document.getElementById('lex-title');
   if (lexTitleEl) lexTitleEl.innerHTML = '<span class="lbl-ico">' + icon('glyph') + '</span> Lexicon';
 
@@ -268,6 +392,35 @@
   window.addEventListener('pointerdown', primeAudio);
   window.addEventListener('keydown', primeAudio);
 
+  /* Touching or hovering a chapter on the journey page starts loading it before the tap lands. */
+  function warm(e) {
+    var t = e.target.closest && e.target.closest('.station[data-doc], [data-goto]');
+    if (t && view.getAttribute('data-book')) POPLoad.prefetch(view.getAttribute('data-book'), t.getAttribute('data-doc') || t.getAttribute('data-goto'));
+  }
+  view.addEventListener('pointerover', warm, { passive: true });
+  view.addEventListener('pointerdown', warm, { passive: true });
+
   window.addEventListener('hashchange', route);
   route();
+
+  /* ── Installable, offline app ─────────────────────────────── */
+  /* The service worker (sw.js) keeps the app and every page you open, so the site opens at
+     once next time and works without a signal. It is never used from file://. */
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    var hadController = !!navigator.serviceWorker.controller;
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () { /* the site still works online */ });
+    });
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (!hadController) { hadController = true; return; }   // first install: nothing to refresh
+      toast('POP·WORD has been updated.', 'Refresh', function () { location.reload(); });
+    });
+  }
+  function toast(msg, action, fn) {
+    var t = document.getElementById('pop-toast');
+    if (!t) { t = document.createElement('div'); t.id = 'pop-toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
+    t.innerHTML = '<span>' + msg + '</span>' + (action ? '<button class="btn-gold">' + action + '</button>' : '');
+    if (action) t.querySelector('button').addEventListener('click', fn);
+    requestAnimationFrame(function () { t.classList.add('show'); });
+  }
 })();

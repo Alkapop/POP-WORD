@@ -43,16 +43,30 @@ rebel, gift, rock, avenge, refuge and more). The list is `sources/word-families.
 - In the app, tapping a word shows the verse with the word highlighted, its family (with
   anchor verses), and every place it is tagged across the site, with how it was translated.
 
+## How the app loads (keep it fast)
+- `node build/build-data.mjs` validates the content, then `build/emit-app.mjs` writes small on-demand files:
+  `app/data/catalog.js` (finished books, titles, file versions), `app/data/books/<id>/<key>.js` (one study
+  each), `app/data/lexicon/*` and `app/data/conc/*` (Strong's and concordance shards), `app/data/search/*`
+  (words, verses, study notes), stamps `?v=` hashes into `app/index.html` and writes `app/sw.js`.
+- A finished book appears automatically (no `index.html` script tag to add). Never load data in
+  `index.html` directly; the page fetches what it needs through `app/js/loader.js`.
+- Search (`app/js/search.js`), home filters / Go-to picker / offline save (`app/js/nav.js`) and the
+  service worker (`build/sw-template.js`) read the catalog, so new books are searchable at once.
+
 ## Verification gates — run all before publishing
-1. **G1** `node build/build-data.mjs` — structure, exact WEB text, Strong's ids, word families.
+1. **G1** `node build/build-data.mjs` — structure, exact WEB text, Strong's ids, word families; writes the app data.
 2. **G2** `node build/verify-content.mjs <bookId> --strict` — lemmas, every referenced quote
    against the WEB (NOT-IN-WEB, WRONG-REF, reference-before-quote, and quotes marked “(v. N)”).
    Check its exit code, not just its last line. It cannot catch a wrong Strong's id (the lemma
    is filled from the id), so look each id up before using it.
 3. **G3** `NODE_PATH=$(npm root -g) node build/render-check.cjs app <bookId> [shotDir]` —
    every document renders in Chromium, verse tap + lexicon panel work, no console errors.
-4. **G4** copy `app/css`, `app/data`, `app/js`, `app/index.html` into POP-WORD-PAGES, then
-   `diff -rq` each — must be identical.
+4. **G4** copy `app/` into POP-WORD-PAGES with stale files removed
+   (`find ../POP-WORD-PAGES -mindepth 1 -maxdepth 1 ! -name .git ! -name LICENSE ! -name README.md ! -name .nojekyll -exec rm -rf {} +`
+   then `cp -r app/. ../POP-WORD-PAGES/`), then `diff -rq app ../POP-WORD-PAGES` — only `.git`, LICENSE,
+   README.md and `.nojekyll` may differ.
+5. **G5** `NODE_PATH=$(npm root -g) node build/app-test.cjs [shotDir]` — loading, search, filters, Go-to,
+   lexicon, offline app, layout at 360–1280px, reduced motion. Speed: `node build/perf-check.cjs <old app> app`.
 Log each book in `CHECKPOINTS.md`. Known backlog in older books: `FIXES-TODO.md`.
 
 ## Git

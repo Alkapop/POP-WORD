@@ -1,21 +1,56 @@
-/* POP-WORD data registry — every book registers itself here.
-   All data is embedded locally; the app runs fully offline from file://. */
-window.POP = { books: [], content: {} };
+/* POP-WORD data registry — every book is listed here; content arrives in small files.
+   The app runs fully offline (file:// or the installed app). Nothing is loaded until a
+   page needs it: catalog.js says which books are finished and what each file is called;
+   app/js/loader.js fetches one study document, lexicon shard or search file at a time. */
+window.POP = { books: [], content: {}, lex: {}, conc: {}, search: {}, catalog: null };
 
 window.POP_REGISTER_BOOK = function (meta) {
   window.POP.books.push(meta);
 };
 
-/* content = { intro: {...}, chapters: [ {...}, ... ], review: {...} } */
+function popBook(id) {
+  for (var i = 0; i < window.POP.books.length; i++) if (window.POP.books[i].id === id) return window.POP.books[i];
+  return null;
+}
+
+/* catalog = { build, books: { id: { docs: [[key, ver, title?, theme?, verses?], ...], verses, notes } },
+               lex: { shard: ver }, conc: { shard: ver }, words: [ver, gz], families: ver } */
+window.POP_CATALOG = function (cat) {
+  window.POP.catalog = cat;
+  Object.keys(cat.books).forEach(function (id) {
+    var b = popBook(id);
+    if (b) b.available = true;
+  });
+};
+
+/* One study document: key is 'intro', 'review' or a chapter number ('1', '2', …). */
+window.POP_REGISTER_DOC = function (bookId, key, data) {
+  var c = window.POP.content[bookId] || (window.POP.content[bookId] = { intro: null, chapters: [], review: null });
+  if (key === 'intro') c.intro = data;
+  else if (key === 'review') c.review = data;
+  else c.chapters[parseInt(key, 10) - 1] = data;
+};
+
+/* Whole-book registration (kept for older data files and tools). */
 window.POP_REGISTER_CONTENT = function (bookId, content) {
   window.POP.content[bookId] = content;
-  var b = window.POP.books.find(function (x) { return x.id === bookId; });
+  var b = popBook(bookId);
   if (b) b.available = true;
 };
 
+window.POP_REGISTER_LEX = function (entries) {
+  for (var k in entries) window.POP.lex[k] = entries[k];
+};
+window.POP_REGISTER_CONC = function (entries) {
+  for (var k in entries) window.POP.conc[k] = entries[k];
+};
+window.POP_REGISTER_SEARCH = function (name, rows) {
+  window.POP.search[name] = rows;
+};
+
 /* ── The Old Testament — one scroll, five sections ────────────
-   Every book is listed from the start; a book stays sealed until its
-   data file registers content (POP_REGISTER_CONTENT sets available). */
+   Every book is listed from the start; a book stays sealed until the
+   catalog lists it as finished (POP_CATALOG sets available). */
 [
   ['genesis', 'Genesis', 1, 50, 'law', 'In the beginning — creation, the fall, and the promise to Abraham.'],
   ['exodus', 'Exodus', 2, 40, 'law', 'Out of Egypt — the God who redeems, gives His law, and comes to dwell.'],
@@ -104,6 +139,14 @@ window.POP.otSections = [
 ].forEach(function (b) {
   window.POP_REGISTER_BOOK({
     id: b[0], name: b[1], order: b[2], testament: 'NT', chapters: b[3],
+    section: b[2] <= 44 ? 'gospels' : b[2] === 66 ? 'prophecy' : 'letters',
     tagline: b[4], available: false
   });
 });
+
+/* The New Testament groups (used by the home filters and the Go-to picker). */
+window.POP.ntSections = [
+  { id: 'gospels', title: 'Gospels & Acts', sub: 'The life of Jesus and the birth of the church' },
+  { id: 'letters', title: 'The Letters', sub: 'Paul and the apostles write to the churches' },
+  { id: 'prophecy', title: 'Prophecy', sub: 'The unveiling of Jesus Christ' }
+];

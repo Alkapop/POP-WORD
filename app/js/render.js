@@ -40,6 +40,9 @@ window.POPRender = (function () {
     h += '<h1>POP·WORD</h1>';
     h += '<div class="hero-sub">The truth of the truth — studied book by book, chapter by chapter, walked out in real life.</div>';
     h += '<div class="hero-rule">' + ico('spark') + '</div>';
+    h += '</div>';
+    h += '<div id="home-tools"></div>';
+    h += '<div class="hero hero-verse rise">';
     h += '<div class="verse-of-fire"><p>“The LORD your God is in your midst, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.”</p><cite>Zephaniah 3:17 · WEB</cite></div>';
     h += '</div>';
 
@@ -53,13 +56,13 @@ window.POPRender = (function () {
       if (!list.length) return;
       if (g.t === 'OT') { h += otScroll(list, progress); return; }
       var live = list.filter(function (b) { return b.available; }).length;
-      h += '<div class="shelf-title rise">' + esc(g.title) +
+      h += '<section class="nt-shelf" aria-label="The New Testament"><div class="shelf-title rise">' + esc(g.title) +
         '<span class="shelf-count">' + live + ' / ' + list.length + ' ready</span></div>';
       h += '<div class="shelf">';
       list.forEach(function (b, i) {
         var docs = bookDocKeys(b);
         var done = docs.filter(function (k) { return progress[b.id + ':' + k]; }).length;
-        h += '<button class="book-card reveal ' + (b.available ? '' : 'locked') + '" style="transition-delay:' + Math.min(i * 45, 400) + 'ms" data-book="' + b.id + '" ' + (b.available ? '' : 'disabled') + '>';
+        h += '<button class="book-card reveal ' + (b.available ? '' : 'locked') + '" style="transition-delay:' + Math.min(i * 45, 400) + 'ms" data-book="' + b.id + '" ' + attrs(b, progress) + ' ' + (b.available ? '' : 'disabled') + '>';
         h += '<div class="book-num">Book ' + b.order + ' · ' + b.chapters + ' chapter' + (b.chapters === 1 ? '' : 's') + '</div>';
         h += '<h3>' + esc(b.name) + '</h3>';
         h += '<div class="book-tag">' + esc(b.tagline) + '</div>';
@@ -71,9 +74,20 @@ window.POPRender = (function () {
         }
         h += '</div></button>';
       });
-      h += '</div>';
+      h += '</div></section>';
     });
     return h;
+  }
+
+  /* filter hooks for the home toolbar (js/nav.js): testament, group and reading status */
+  function status(b, progress) {
+    if (!b.available) return 'sealed';
+    var docs = bookDocKeys(b);
+    var done = docs.filter(function (k) { return progress[b.id + ':' + k]; }).length;
+    return done === docs.length ? 'mastered' : done ? 'progress' : 'ready';
+  }
+  function attrs(b, progress) {
+    return 'data-testament="' + (b.testament || 'OT') + '" data-section="' + esc(b.section || '') + '" data-status="' + status(b, progress) + '"';
   }
 
   /* ── The Old Testament scroll ─────────────────────────────────
@@ -106,14 +120,14 @@ window.POPRender = (function () {
         if (b.available) {
           var docs = bookDocKeys(b);
           var done = docs.filter(function (k) { return progress[b.id + ':' + k]; }).length;
-          h += '<button class="scroll-book open" ' + d + ' data-book="' + b.id + '">';
+          h += '<button class="scroll-book open" ' + d + ' data-book="' + b.id + '" ' + attrs(b, progress) + '>';
           h += '<span class="seal broken">' + SEAL + SEAL + '</span>';
           h += '<span class="sb-body"><span class="sb-num">Book ' + b.order + ' · ' + ch + '</span>';
           h += '<span class="sb-name">' + esc(b.name) + '</span><span class="sb-tag">' + esc(b.tagline) + '</span>';
           h += '<span class="sb-meta">' + (done === docs.length ? 'Mastered' : done + ' / ' + docs.length + ' walked') + '</span></span>';
           h += '</button>';
         } else {
-          h += '<div class="scroll-book sealed" ' + d + ' role="note" aria-label="' + esc(b.name) + ' — sealed, coming soon">';
+          h += '<div class="scroll-book sealed" ' + d + ' data-sealed-book="' + b.id + '" ' + attrs(b, progress) + ' role="note" aria-label="' + esc(b.name) + ' — sealed, coming soon">';
           h += '<span class="seal">' + SEAL + '</span>';
           h += '<span class="sb-body"><span class="sb-num">Book ' + b.order + ' · ' + ch + '</span>';
           h += '<span class="sb-name">' + esc(b.name) + '</span><span class="sb-tag">' + esc(b.tagline) + '</span>';
@@ -333,13 +347,14 @@ window.POPRender = (function () {
      The panel shows which one is in this verse, its siblings (sources/word-families.json),
      and every place the same Strong's word is tagged across the published studies. */
   var famIndex = null, concIndex = null;
+  /* Strong's entries arrive in shards (POPLoad.lex) — app.js loads them before the panel opens. */
   function dictEntry(key) {
-    var dict = key.charAt(0) === 'H' ? window.strongsHebrewDictionary : window.strongsGreekDictionary;
-    return dict ? dict[key] : null;
+    return (window.POP.lex && window.POP.lex[key]) || null;
   }
   function idsOf(s) { return String(s || '').toUpperCase().match(/[HG]\d+/g) || []; }
   function families(key) {
     if (!famIndex) {
+      if (!window.POP_FAMILIES) return [];   // not loaded yet — never cache an empty index
       famIndex = {};
       (window.POP_FAMILIES || []).forEach(function (f) {
         (f.members || []).forEach(function (m) { (famIndex[m.strongs] = famIndex[m.strongs] || []).push(f); });
@@ -347,23 +362,25 @@ window.POPRender = (function () {
     }
     return famIndex[key] || [];
   }
-  function concordance() {
-    if (concIndex) return concIndex;
-    concIndex = {};
-    (window.POP.books || []).slice().sort(function (a, b) { return a.order - b.order; }).forEach(function (b) {
-      var c = window.POP.content[b.id];
-      if (!c || !c.chapters) return;
-      c.chapters.forEach(function (ch, ci) {
-        (ch.scripture || []).forEach(function (v) {
-          (v.words || []).forEach(function (w) {
-            idsOf(w.strongs).forEach(function (id) {
-              (concIndex[id] = concIndex[id] || []).push({ book: b.id, name: b.name, ch: ci + 1, v: v.v, en: w.english || '' });
-            });
-          });
-        });
+  /* Every member id of every family the given words belong to (so their entries can be loaded). */
+  function familiesOf(ids) {
+    var out = [];
+    ids.forEach(function (key) {
+      families(key).forEach(function (f) {
+        (f.members || []).forEach(function (m) { idsOf(m.strongs).forEach(function (x) { if (out.indexOf(x) < 0) out.push(x); }); });
       });
     });
-    return concIndex;
+    return out;
+  }
+  /* The site concordance is built ahead of time (build/emit-app.mjs) and loaded in shards:
+     POP.conc[id] = [[book, chapter, verse, english], ...] in canonical order. */
+  function concordance(key) {
+    if (!concIndex) concIndex = {};
+    if (concIndex[key]) return concIndex[key];
+    var rows = (window.POP.conc && window.POP.conc[key]) || [];
+    var list = rows.map(function (r) { return { book: r[0], name: bookName(r[0]), ch: r[1], v: r[2], en: r[3] || '' }; });
+    if (rows.length) concIndex[key] = list;
+    return list;
   }
   function findVerse(book, ch, v) {
     var c = window.POP.content[book];
@@ -431,7 +448,7 @@ window.POPRender = (function () {
   }
 
   function concordanceBlock(key, ctx) {
-    var all = concordance()[key] || [];
+    var all = concordance(key);
     var h = '<div class="ws-block ws-conc">';
     if (!all.length) {
       return h + '<span class="ws-label">Across POP·WORD</span><p class="ws-intro">Not tagged yet in a published study. As more books are written, every place this word is tagged will appear here.</p></div>';
@@ -491,5 +508,5 @@ window.POPRender = (function () {
     return h;
   }
 
-  return { home: home, journey: journey, intro: intro, chapter: chapter, review: review, lexEntry: lexEntry, bookDocKeys: bookDocKeys };
+  return { home: home, journey: journey, intro: intro, chapter: chapter, review: review, lexEntry: lexEntry, bookDocKeys: bookDocKeys, status: status, familiesOf: familiesOf, esc: esc, markText: markText, SEAL: SEAL };
 })();
