@@ -7941,6 +7941,31 @@
       ]
     },
     {
+      "id": "rock-hebrew",
+      "name": "Rock & Cliff",
+      "lang": "Hebrew",
+      "english": [
+        "rock",
+        "rocks",
+        "Rock"
+      ],
+      "intro": "Two words lie behind ‘rock’. צוּר (tsur) is the solid mass of rock, a cliff or boulder — the rock at Horeb that Moses struck (Exodus 17:6), and later a great name for God, ‘the Rock’ (Deuteronomy 32:4). סֶלַע (sela) is a crag, a high rocky cliff, a place of refuge — the rock at Kadesh that Moses was told to speak to, but struck (Numbers 20:8-11). Paul saw Christ in both: ‘that Rock was Christ’ (1 Corinthians 10:4).",
+      "members": [
+        {
+          "strongs": "H6697",
+          "sense": "Rock — a solid mass of stone, a cliff; figuratively God as a firm refuge.",
+          "anchor": "Exodus 17:6",
+          "en": "rock"
+        },
+        {
+          "strongs": "H5553",
+          "sense": "Crag, rocky cliff — a high rock of refuge.",
+          "anchor": "Numbers 20:8",
+          "en": "rock"
+        }
+      ]
+    },
+    {
       "id": "plague-hebrew",
       "name": "Plague & Pestilence",
       "lang": "Hebrew",
