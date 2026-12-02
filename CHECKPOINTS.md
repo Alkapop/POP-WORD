@@ -671,8 +671,9 @@ The second Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e55752
 | 1 | Genesis | ✅ built & verified |
 | 2 | Exodus | ✅ built & verified |
 | 3 | Leviticus | ✅ built & verified |
-| 4 | Numbers | next — WEB text already on disk |
-| 5 | Deuteronomy | WEB text already on disk |
+| 4 | Numbers | ✅ built & verified |
+| 5 | Deuteronomy | next — WEB text already on disk |
+| 6 | Joshua | WEB text already on disk |
 | 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
 | — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
 
@@ -707,3 +708,36 @@ The third Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e557524
   - Scroll test (7 OT books open, 32 sealed) and word-study regression: 0 failures.
   - English-in-verse: 29,139 tags across the seven OT books, 0 bad. Cyrillic scan 0.
   - Family audit 0 / 0 and Strong's-definition check 0 in all seven OT books.
+
+## 2026-12-02 — Numbers
+
+The fourth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 8KB | bridges from Leviticus' Road Ahead: Numbers 1:1 in the Tent of Meeting, the cloud (9:15), the priestly blessing (6:24–26) |
+| Chapters 1–36 | 3.1MB in all | every verse tagged; 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter. List chapters (1–4, 7, 26, 28–29, 33–34) are generated verse by verse with brief notes that still name every family |
+| Final Masterclass Review | 12KB | Road Ahead → Deuteronomy and Joshua, both quoted exactly (Joshua fetched this session) |
+
+- **Hard passages** get the strongest reading plus one honest sentence: the large census numbers (1, 26), the jealousy
+  ordeal (5), quail and plague (11), Miriam's skin disease (12), the spies and the forty years (13–14), the
+  Sabbath-breaker (15), Korah and the earth opening (16), the red heifer (19), Moses striking the rock (20), the bronze
+  serpent (21), Balaam and the donkey (22–24), Baal Peor and Phinehas (25), women's vows (30), the Midianite war (31),
+  Reuben and Gad east of the Jordan (32), driving out the inhabitants (33), the cities of refuge (35) and the daughters
+  of Zelophehad (27, 36).
+- **Hebrew word families:** 123 Hebrew families (174 in all, 998 words). Numbers added count / visit, separate &
+  Nazirite, camp & journey, prophet, humble & meek, vision & dream, spy, rebel, gift, rock, avenge and refuge, and
+  extended many others (anger, jealous, believe, trumpet + blow / alarm, assembly + meet, grumble, desire, gather, love +
+  ‘for nothing’, good, harlot, sin + err / stray, create + creation, burn + burning, inherit + portion / possession,
+  serpent + fiery serpent, remnant + fugitive, sign + banner, bless + Balaam's curse words, enemy + adversary (satan) /
+  hostility, magic + divination / enchantment, deceive + lie / wiles, evil + iniquity, vow + bond, multiply, hate).
+  Earlier Genesis, Exodus and Leviticus notes were patched (Leviticus via the `lvN.py` generators, each re-run with a
+  clean diff) and re-expanded; `name-fams.py` named the new families in Zephaniah and Zechariah.
+- **Text fetched:** Joshua 1–24 (WEB), for the Road Ahead.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 36 books: exit 0 (8,880 referenced quotations in all; 812 in Numbers).
+  - G3 ✅ all 38 Numbers documents, verse tap + lexicon panel, no console errors.
+  - Scroll test (8 OT books open, 31 sealed) 23/23 and word-study regression 21/21.
+  - English-in-verse: 39,785 tags across the eight OT books, 0 bad. Cyrillic scan 0.
+  - Family audit 0 / 0 and Strong's-definition check 0 in all eight OT books.
