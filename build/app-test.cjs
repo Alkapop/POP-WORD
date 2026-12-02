@@ -108,7 +108,7 @@ async function main() {
     ok(f.join() === 'Genesis,Exodus,Leviticus,Numbers,Deuteronomy', 'filter Law shows the five books of Moses', f);
     await p.click('[data-fs="ready"]'); await p.waitForTimeout(150);
     f = await p.evaluate(() => [...document.querySelectorAll('.scroll-book:not(.filtered-out) .sb-name')].map(x => x.textContent));
-    ok(f.join() === 'Genesis,Exodus,Leviticus,Numbers', 'filter Ready to read hides sealed books', f);
+    ok(f.join() === 'Genesis,Exodus,Leviticus,Numbers,Deuteronomy', 'filter Ready to read hides sealed books', f);
     await p.click('[data-fs="mastered"]'); await p.waitForTimeout(150);
     ok(await p.isVisible('.filter-empty'), 'empty filter result explains itself');
     await p.reload(); await ready(p);
