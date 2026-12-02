@@ -3687,6 +3687,12 @@
           "sense": "A portion, share — what is allotted to someone.",
           "anchor": "Numbers 18:20",
           "en": "portion"
+        },
+        {
+          "strongs": "H3424",
+          "sense": "A possession — something taken over by driving out.",
+          "anchor": "Numbers 24:18",
+          "en": "possession"
         }
       ]
     },
@@ -6304,7 +6310,8 @@
         "vision",
         "visions",
         "dream",
-        "dreamed"
+        "dreamed",
+        "see"
       ],
       "intro": "God speaks to prophets in two ways named in Numbers 12:6: the מַרְאָה (marah), a ‘vision’ — something shown to be seen (the same word names a bronze mirror, Exodus 38:8) — and the חֲלוֹם (chalom), a dream in sleep, with its verb חָלַם (chalam), to dream. Moses was different: God spoke with him ‘mouth to mouth’ (Numbers 12:8).",
       "members": [
@@ -6325,6 +6332,18 @@
           "sense": "To dream.",
           "anchor": "Genesis 28:12",
           "en": "dreamed"
+        },
+        {
+          "strongs": "H4236",
+          "sense": "A vision — a sight seen by revelation (from חָזָה).",
+          "anchor": "Numbers 24:4",
+          "en": "vision"
+        },
+        {
+          "strongs": "H2372",
+          "sense": "To see, behold — especially to see by revelation; the root of ‘seer’ (חֹזֶה).",
+          "anchor": "Numbers 24:4",
+          "en": "sees"
         }
       ]
     },
