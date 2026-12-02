@@ -6725,7 +6725,8 @@
         "hate",
         "hated",
         "hate us",
-        "abhor"
+        "abhor",
+        "hatred"
       ],
       "intro": "שָׂנֵא (sane) is to hate — the common word for active dislike and rejection: Joseph’s brothers ‘hated him’ (37:4). It can also mean ‘to love less’, to set aside in favour of another. שָׂטַם (satam) is to hold a grudge, to nurse a lasting hostility — related to שָׂטַן (satan), to oppose: ‘Esau hated Jacob’ (27:41), and the brothers fear ‘Joseph will hate us’ (50:15). sane is the feeling; satam is the grudge kept.",
       "members": [
@@ -6746,6 +6747,12 @@
           "sense": "To abhor — to loathe, reject with disgust.",
           "anchor": "Leviticus 26:11",
           "en": "abhor"
+        },
+        {
+          "strongs": "H8135",
+          "sense": "Hatred — settled hostility.",
+          "anchor": "Numbers 35:20",
+          "en": "hatred"
         }
       ]
     },
@@ -6758,7 +6765,8 @@
         "enemies",
         "adversary",
         "adversaries",
-        "foe"
+        "foe",
+        "hostility"
       ],
       "intro": "אֹיֵב (oyev) is an enemy, one who is hostile — ‘your offspring will possess the gate of his enemies’ (Genesis 22:17). Its verb אָיַב (ayav) is to be an enemy: ‘I will be an enemy to your enemies’ (Exodus 23:22). צָרַר (tsarar) is to bind tight, to hem in, and so to be an adversary — ‘an adversary to your adversaries’ (23:22). צַר (tsar) is the foe who presses you into a narrow place — ‘God Most High, who has delivered your enemies into your hand’ (Genesis 14:20). Hostility is pictured as pressure; God promises to take His people's enemies as His own.",
       "members": [
@@ -6791,6 +6799,12 @@
           "sense": "Adversary, accuser — one who stands in the way to oppose; as a name, Satan.",
           "anchor": "Numbers 22:22",
           "en": "adversary"
+        },
+        {
+          "strongs": "H342",
+          "sense": "Hostility, enmity — the state of being enemies.",
+          "anchor": "Numbers 35:21",
+          "en": "hostility"
         }
       ]
     },
@@ -6823,6 +6837,30 @@
           "sense": "Vengeance — avenging, whether the act or the passion.",
           "anchor": "Numbers 31:3",
           "en": "vengeance"
+        }
+      ]
+    },
+    {
+      "id": "refuge-hebrew",
+      "name": "Refuge",
+      "lang": "Hebrew",
+      "english": [
+        "refuge",
+        "took refuge"
+      ],
+      "intro": "מִקְלָט (miqlat) is a place of asylum — the six cities where someone who had killed by accident could flee from the avenger of blood (Numbers 35). חָסָה (chasah) is to take refuge, to flee for shelter under someone's protection — under God's wings (Ruth 2:12) or, wrongly, under false gods (Deuteronomy 32:37). Compare the flee family (נוּס, to flee): the refuge is where the fleeing ends.",
+      "members": [
+        {
+          "strongs": "H4733",
+          "sense": "Refuge, asylum — a place of protected safety.",
+          "anchor": "Numbers 35:6",
+          "en": "refuge"
+        },
+        {
+          "strongs": "H2620",
+          "sense": "To take refuge, flee for protection; to trust in.",
+          "anchor": "Deuteronomy 32:37",
+          "en": "took refuge"
         }
       ]
     },
