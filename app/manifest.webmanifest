@@ -1,0 +1,21 @@
+{
+  "name": "POP·WORD — The Truth of the Truth",
+  "short_name": "POP·WORD",
+  "description": "An experiential walk through the Bible, book by book, with the Hebrew and Greek behind every verse. Works offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#16130f",
+  "theme_color": "#16130f",
+  "categories": ["books", "education", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Search", "short_name": "Search", "url": "./index.html#/search", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Go to a book", "short_name": "Go to", "url": "./index.html#/goto", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
