@@ -3857,7 +3857,8 @@
       "english": [
         "fruitful",
         "multiply",
-        "increased abundantly"
+        "increased abundantly",
+        "increase"
       ],
       "intro": "Three Hebrew verbs carry the blessing of increase. פָּרָה (parah) is to bear fruit, to be fruitful. רָבָה (ravah) is to become many, to multiply — and as an adverb (הַרְבֵּה) ‘very much, exceedingly’. שָׁרַץ (sharats) is to swarm, to teem like fish in the sea. God’s first blessing joins them: ‘Be fruitful, and multiply’ (Genesis 1:22, 28). In Egypt all three return in one verse: Israel was ‘fruitful, and increased abundantly, and multiplied’ (Exodus 1:7) — the creation blessing coming true in a slave nation.",
       "members": [
@@ -3884,6 +3885,12 @@
           "sense": "To become many, to multiply.",
           "anchor": "Exodus 23:29",
           "en": "multiply"
+        },
+        {
+          "strongs": "H8635",
+          "sense": "Increase, brood — a growing number (from רָבָה).",
+          "anchor": "Numbers 32:14",
+          "en": "increase"
         }
       ]
     },
