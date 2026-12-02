@@ -6788,6 +6788,38 @@
       ]
     },
     {
+      "id": "avenge-hebrew",
+      "name": "Avenge & Vengeance",
+      "lang": "Hebrew",
+      "english": [
+        "avenge",
+        "avenged",
+        "vengeance",
+        "avenger"
+      ],
+      "intro": "נָקַם (naqam) is to avenge — to right a wrong by punishing the wrongdoer. נָקָם (naqam) and נְקָמָה (neqamah) are vengeance, retribution. In Israel private vengeance was forbidden (‘You shall not take vengeance’, Leviticus 19:18); vengeance belongs to God, who executes it through His appointed means (Numbers 31:3). Compare גָּאַל (redeem family): the ‘avenger of blood’ in Numbers 35 is the גֹּאֵל, the kinsman-redeemer, whose duty was to restore, not merely to punish.",
+      "members": [
+        {
+          "strongs": "H5358",
+          "sense": "To avenge, take vengeance; to punish.",
+          "anchor": "Numbers 31:2",
+          "en": "Avenge"
+        },
+        {
+          "strongs": "H5359",
+          "sense": "Vengeance, retribution.",
+          "anchor": "Leviticus 26:25",
+          "en": "vengeance"
+        },
+        {
+          "strongs": "H5360",
+          "sense": "Vengeance — avenging, whether the act or the passion.",
+          "anchor": "Numbers 31:3",
+          "en": "vengeance"
+        }
+      ]
+    },
+    {
       "id": "wine-hebrew",
       "name": "Wine & New Wine",
       "lang": "Hebrew",
