@@ -3628,7 +3628,8 @@
         "possession",
         "heritage",
         "own possession",
-        "lot"
+        "lot",
+        "portion"
       ],
       "intro": "Four Hebrew words describe the land God gives. יָרַשׁ (yarash) is to take possession, to inherit — and so also to dispossess, to drive out the previous occupants: ‘to give you this land to inherit it’ (Genesis 15:7); in the enemy's mouth it is ‘my hand shall destroy them’ (Exodus 15:9). נַחֲלָה (nachalah) is an inheritance, a family's allotted portion passed down — ‘the mountain of your inheritance’ (15:17). מוֹרָשָׁה (morashah) is a heritage, a possession to inherit (6:8). אֲחֻזָּה (achuzzah) is a holding, land seized and held — ‘an everlasting possession’ (Genesis 17:8). Yarash is the taking, nachalah the share, achuzzah the holding, morashah the heritage.",
       "members": [
@@ -3673,6 +3674,12 @@
           "sense": "A lot — a pebble cast to decide; hence a portion or destiny allotted by God.",
           "anchor": "Leviticus 16:8",
           "en": "lot"
+        },
+        {
+          "strongs": "H2506",
+          "sense": "A portion, share — what is allotted to someone.",
+          "anchor": "Numbers 18:20",
+          "en": "portion"
         }
       ]
     },
@@ -4556,6 +4563,30 @@
           "sense": "Willing, generous; noble, a noble.",
           "anchor": "Exodus 35:22",
           "en": "willing-hearted"
+        }
+      ]
+    },
+    {
+      "id": "gift-hebrew",
+      "name": "Gift",
+      "lang": "Hebrew",
+      "english": [
+        "gift",
+        "gifts"
+      ],
+      "intro": "מַתָּנָה (mattanah) and its short form מַתָּן (mattan) come from נָתַן (natan), ‘to give’: a present freely given. God gives the Levites to Aaron as a ‘gift’ and gives the priesthood itself as a ‘gift’ (Numbers 18:6-7). Compare מִנְחָה (offering family), a tribute brought to a superior, and קׇרְבָּן (near family), what is brought near to God: מַתָּנָה stresses the giver's generosity.",
+      "members": [
+        {
+          "strongs": "H4979",
+          "sense": "A gift, present — something freely given.",
+          "anchor": "Numbers 18:6",
+          "en": "gift"
+        },
+        {
+          "strongs": "H4976",
+          "sense": "A gift (short form).",
+          "anchor": "Numbers 18:11",
+          "en": "gift"
         }
       ]
     },
