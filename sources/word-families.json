@@ -4867,6 +4867,12 @@
           "sense": "Wrath — an outburst of anger, as a splinter breaks off.",
           "anchor": "Numbers 1:53",
           "en": "wrath"
+        },
+        {
+          "strongs": "H599",
+          "sense": "אָנַף (anaph) — to be angry, to breathe hard through the nose (the root of אַף, nostril/anger).",
+          "anchor": "Deuteronomy 1:37",
+          "en": "angry"
         }
       ]
     },
@@ -5203,6 +5209,18 @@
           "sense": "To melt, to lose courage.",
           "anchor": "Exodus 15:15",
           "en": "melted away"
+        },
+        {
+          "strongs": "H2865",
+          "sense": "חָתַת (chatat) — to be shattered, dismayed; fear that breaks a person down inside.",
+          "anchor": "Deuteronomy 1:21",
+          "en": "dismayed"
+        },
+        {
+          "strongs": "H6206",
+          "sense": "עָרַץ (arats) — to dread, to tremble in awe; fear that makes one shrink back.",
+          "anchor": "Deuteronomy 1:29",
+          "en": "dread"
         }
       ]
     },
@@ -5799,6 +5817,12 @@
           "sense": "To complain, murmur — a sullen, mourning grumble.",
           "anchor": "Numbers 11:1",
           "en": "complaining"
+        },
+        {
+          "strongs": "H7279",
+          "sense": "רָגַן (ragan) — to grumble, murmur in secret; muttered complaint that turns into rebellion.",
+          "anchor": "Deuteronomy 1:27",
+          "en": "murmured"
         }
       ]
     },
@@ -5857,6 +5881,58 @@
           "sense": "A saying, an utterance, speech.",
           "anchor": "Genesis 4:23",
           "en": "speech"
+        }
+      ]
+    },
+    {
+      "id": "hear-hebrew",
+      "name": "Hear, Listen & Obey",
+      "lang": "Hebrew",
+      "english": [
+        "hear",
+        "listen",
+        "obey",
+        "give ear",
+        "ear"
+      ],
+      "intro": "Hebrew has no separate word for ‘obey’: the same verb שָׁמַע (shama) means to hear, to listen and to obey — real hearing is doing. Deuteronomy builds on it: “Hear, Israel” (6:4). Beside it, אָזַן (azan) is ‘to give ear’, to lean in and listen closely, used of God listening to prayer and of heaven and earth called to attend.",
+      "members": [
+        {
+          "strongs": "H8085",
+          "sense": "שָׁמַע (shama) — to hear, listen, obey; hearing that responds. The verb of the Shema.",
+          "anchor": "Deuteronomy 6:4",
+          "en": "Hear"
+        },
+        {
+          "strongs": "H238",
+          "sense": "אָזַן (azan) — to give ear, to listen closely (from אֹזֶן, ear); often paired with shama in poetry.",
+          "anchor": "Deuteronomy 32:1",
+          "en": "Give ear"
+        }
+      ]
+    },
+    {
+      "id": "heart-hebrew",
+      "name": "Heart & Mind",
+      "lang": "Hebrew",
+      "english": [
+        "heart",
+        "mind",
+        "understanding"
+      ],
+      "intro": "In Hebrew the heart is not mainly the seat of feelings but of thinking, choosing and remembering — the inner person where decisions are made. Two spellings of one word carry it: לֵב (lev) and the longer לֵבָב (levav), which Deuteronomy prefers. The Shema asks for love ‘with all your heart’ (6:5); Moses warns of a heart that is lifted up and forgets (8:14), and promises that God will circumcise the heart (30:6).",
+      "members": [
+        {
+          "strongs": "H3820",
+          "sense": "לֵב (lev) — the heart: the inner person, mind, will and memory; the common form.",
+          "anchor": "Genesis 6:5",
+          "en": "heart"
+        },
+        {
+          "strongs": "H3824",
+          "sense": "לֵבָב (levav) — the heart (fuller form): the same inner person; Deuteronomy’s favourite spelling, as in the Shema.",
+          "anchor": "Deuteronomy 6:5",
+          "en": "heart"
         }
       ]
     },
