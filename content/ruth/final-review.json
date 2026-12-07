@@ -1,0 +1,100 @@
+{
+  "type": "finalReview",
+  "book": "Ruth",
+  "titleEmojis": "🌾👑",
+  "bigPicture": {
+    "subtitle": "From Empty to Full: Loyal Love and the Redeemer of Bethlehem",
+    "thesis": "Ruth is a small book with a large purpose. In the dark days of the judges, a bereaved Israelite widow and her Moabite daughter-in-law come home to Bethlehem with nothing. Through Ruth's loyal love, Boaz's generous redemption and God's hidden providence, the empty are filled, a dead man's name is raised up, and a foreign woman becomes the great-grandmother of King David. Ruth shows חֶסֶד lived out in ordinary life and points to the greater Redeemer born in Bethlehem.",
+    "paragraphs": [
+      "The book opens with a famine “In the days when the judges judged” (Ruth 1:1) and three funerals in Moab. Naomi returns home and says, “I went out full, and Yahweh has brought me home again empty.” (Ruth 1:21). Beside her stands Ruth, who has sworn, “Your people will be my people, and your God my God.” (Ruth 1:16).",
+      "In the harvest field, Ruth 'happens' to glean in the field of Boaz, a relative of Elimelech. He protects and feeds her and blesses her for taking refuge under the wings of the God of Israel (Ruth 2:12). Naomi's hope revives when she hears his name: he is “one of our near kinsmen.” (Ruth 2:20).",
+      "At the threshing floor Ruth asks Boaz to spread his wing over her, “for you are a near kinsman.” (Ruth 3:9). Boaz answers with an oath and with honour. At the city gate he redeems the land and takes Ruth as his wife, after the nearer kinsman refuses the cost.",
+      "Yahweh gives Ruth a son, and the women bless God, “who has not left you today without a near kinsman.” (Ruth 4:14). The child is Obed, “the father of Jesse, the father of David.” (Ruth 4:17). A story of quiet faithfulness turns out to be the doorway to Israel's royal line, and through it to the Messiah."
+    ]
+  },
+  "map": {
+    "intro": "Ruth moves through four scenes, each with its own place and each turning emptiness toward fullness.",
+    "sections": [
+      {
+        "title": "The Road Home (chapter 1)",
+        "body": "Famine and death in Moab; Naomi turns home; Orpah goes back; Ruth's vow of loyalty; Naomi renames herself Mara and arrives empty at the beginning of barley harvest. Key word: שׁוּב, return."
+      },
+      {
+        "title": "The Harvest Field (chapter 2)",
+        "body": "Ruth gleans in Boaz's field; Boaz protects and feeds her and blesses her refuge under God's wings; Naomi recognises Boaz as a redeemer. Key word: לָקַט, glean."
+      },
+      {
+        "title": "The Threshing Floor (chapter 3)",
+        "body": "Naomi seeks rest for Ruth; Ruth asks Boaz to spread his wing over her as redeemer; Boaz calls her a worthy woman and swears to act. Key word: גָּאַל, redeem."
+      },
+      {
+        "title": "The City Gate (chapter 4)",
+        "body": "The nearer kinsman refuses; Boaz redeems the land and marries Ruth before witnesses; Obed is born; the genealogy from Perez to David. Key word: שֵׁם, name."
+      }
+    ],
+    "roadAhead": {
+      "intro": "Ruth ends with the name of David; the books of Samuel tell how David became king and how God promised him an everlasting throne.",
+      "books": [
+        {
+          "book": "1 Samuel",
+          "connection": "1 Samuel begins, like Ruth, with a family and a barren woman: “He had two wives. The name of one was Hannah, and the name of other Peninnah. Peninnah had children, but Hannah had no children.” (1 Samuel 1:2). God answers Hannah's prayer with Samuel, and she sings, “There is no one as holy as Yahweh” (1 Samuel 2:2). When Saul fails, God sends Samuel to Ruth's great-grandson's house: “I will send you to Jesse the Bethlehemite; for I have provided a king for myself among his sons.” (1 Samuel 16:1). There God looks past outward appearance, for “man looks at the outward appearance, but Yahweh looks at the heart.” (1 Samuel 16:7)."
+        },
+        {
+          "book": "2 Samuel",
+          "connection": "2 Samuel shows David reigning in Hebron and Jerusalem. God promises him a house that will last: “I will set up your offspring after you, who will proceed out of your body, and I will establish his kingdom.” (2 Samuel 7:12). And again: “Your house and your kingdom will be made sure forever before you. Your throne will be established forever.” (2 Samuel 7:16). The house that Ruth helped build becomes the house of the Messiah."
+        }
+      ]
+    }
+  },
+  "themesMastered": [
+    {
+      "title": "Chesed: Love That Keeps Faith",
+      "anchorRef": "Ruth 1:8; 2:20; 3:10",
+      "body": "You now own this truth: חֶסֶד is love that stays, gives and protects when there is nothing to gain. Naomi prays it, Ruth lives it, Boaz praises it, and behind them all stands the God “who has not abandoned his kindness to the living and to the dead.” (Ruth 2:20)."
+    },
+    {
+      "title": "Conversion and Belonging",
+      "anchorRef": "Ruth 1:16; 2:12",
+      "body": "Ruth's faith is not private. She chooses a God and a people together: “Your people will be my people, and your God my God.” (Ruth 1:16). A Moabite who takes refuge under Yahweh's wings is welcomed into Israel and into the line of the Messiah. God's grace has always reached beyond Israel's borders."
+    },
+    {
+      "title": "The Kinsman-Redeemer",
+      "anchorRef": "Ruth 3:9; 4:6, 14",
+      "body": "The גֹּאֵל restored land, name and family at his own cost. The nearer kinsman said, “I can’t redeem it for myself, lest I endanger my own inheritance.” (Ruth 4:6). Boaz paid the cost. He points to Jesus, our near Kinsman, who paid everything to redeem us."
+    },
+    {
+      "title": "Providence in the Ordinary",
+      "anchorRef": "Ruth 2:3; 4:13",
+      "body": "God acts directly only twice in Ruth, giving bread (1:6) and giving conception (4:13). Everything between looks like chance: “she happened to come to the portion of the field belonging to Boaz” (Ruth 2:3). God's hand is hidden but never absent; He works through ordinary choices, timing and kindness."
+    },
+    {
+      "title": "From Empty to Full",
+      "anchorRef": "Ruth 1:21; 4:15-16",
+      "body": "Naomi's honest lament, “Call me Mara” (1:20), is not God's last word. The book ends with a child in her lap and the women's praise: “He shall be to you a restorer of life, and sustain you in your old age” (Ruth 4:15). God fills empty hands."
+    }
+  ],
+  "experientialLesson": {
+    "intro": "Ruth is meant to be lived, not only admired. Here is a three-step blueprint for walking in loyal love.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Choose Loyalty",
+        "lesson": "The Lesson: Ruth clung where Orpah turned back (1:14-17).",
+        "practice": "The Practice: Name one relationship or commitment where you are tempted to leave because it costs too much, and choose before God to stay faithful."
+      },
+      {
+        "step": 2,
+        "title": "Leave the Edges of Your Field",
+        "lesson": "The Lesson: Boaz kept the gleaning law and went beyond it for the poor and the foreigner (2:15-16).",
+        "practice": "The Practice: Set aside something from your income, time or skills this month for a widow, a migrant or someone in need, and give it quietly."
+      },
+      {
+        "step": 3,
+        "title": "Rest in Your Redeemer",
+        "lesson": "The Lesson: Ruth asked, then sat still while the redeemer acted (3:9, 18).",
+        "practice": "The Practice: Bring your greatest need to Jesus in prayer, using Ruth's words, ‘Spread your covering over me’, then trust Him to finish what He has begun."
+      }
+    ]
+  },
+  "finalDeclaration": "“Blessed be Yahweh, who has not left me without a Redeemer. Your people are my people, and You are my God. I take refuge under Your wings. I will show loyal love when it costs me, leave room for the poor and the stranger, and rest while my Redeemer works. Fill my empty places, restore my life, and write my small story into Your great story, through Jesus, the Son of David, born in Bethlehem. Amen.”"
+}
