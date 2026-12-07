@@ -5231,6 +5231,12 @@
           "sense": "עֶוֶל (evel): injustice, unrighteousness — a twisting of what is right, especially in trade and courts",
           "anchor": "Leviticus 19:15",
           "en": "injustice"
+        },
+        {
+          "strongs": "H3474",
+          "sense": "יָשַׁר (yashar) — to be straight, level, right; ‘right in one's eyes’ — the verb behind Judges' refrain, where the adjective is יָשָׁר.",
+          "anchor": "Judges 14:3",
+          "en": "pleases"
         }
       ]
     },
@@ -9116,7 +9122,8 @@
         "swear",
         "swore",
         "oath",
-        "covenant"
+        "covenant",
+        "uttered a curse"
       ],
       "intro": "שָׁבַע (shava) is to swear — related to שֶׁבַע (sheva), seven, as if ‘to seven oneself’: at Beersheba, ‘the well of the oath’ or ‘of seven’, Abraham gives seven ewe lambs and says “I will swear” (21:24). שְׁבוּעָה (shevuah) is the oath sworn (24:8). אָלָה (alah) is an oath with a curse attached — the penalty invoked on the one who breaks it (24:41). בְּרִית (berit) is a covenant, a binding bond sealed by oath and often by sacrifice — God’s covenant with Noah (Genesis 9:9), with Abraham (15:18; 17:7), and at Sinai (Exodus 19:5; 24:8). An oath binds a word; a covenant binds two parties together.",
       "members": [
@@ -9143,6 +9150,12 @@
           "sense": "A covenant, a binding agreement sealed by oath.",
           "anchor": "Genesis 9:9",
           "en": "covenant"
+        },
+        {
+          "strongs": "H422",
+          "sense": "אָלָה (alah) — to swear a curse, to put under an oath; the verb of אָלָה, the curse-oath.",
+          "anchor": "Judges 17:2",
+          "en": "uttered a curse"
         }
       ]
     },
