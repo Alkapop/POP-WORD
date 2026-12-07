@@ -4247,6 +4247,12 @@
           "sense": "Work, deed — what someone does or makes; the product of labour.",
           "anchor": "Genesis 5:29",
           "en": "work"
+        },
+        {
+          "strongs": "H6467",
+          "sense": "פֹּעַל (poal) — a deed, an act done; what a person has done, as something God sees and repays.",
+          "anchor": "Ruth 2:12",
+          "en": "work"
         }
       ]
     },
@@ -4272,6 +4278,24 @@
           "sense": "Knowledge — what is known, understanding.",
           "anchor": "Genesis 2:9",
           "en": "knowledge"
+        },
+        {
+          "strongs": "H5234",
+          "sense": "נָכַר (nakhar) — to look intently, recognize, take notice of; the root behind נׇכְרִי ‘foreigner’ (one not recognized as kin).",
+          "anchor": "Genesis 42:8",
+          "en": "recognized"
+        },
+        {
+          "strongs": "H4129",
+          "sense": "מוֹדַע (moda) — an acquaintance, a known relative (from יָדַע, to know).",
+          "anchor": "Ruth 2:1",
+          "en": "relative"
+        },
+        {
+          "strongs": "H4130",
+          "sense": "מוֹדַעַת (modaat) — kinship, a known kinsman (from יָדַע, to know).",
+          "anchor": "Ruth 3:2",
+          "en": "kinsman"
         }
       ]
     },
@@ -6061,6 +6085,45 @@
           "sense": "מֶרֶד (mered) — rebellion, the noun of מָרַד ‘rebel’: open revolt against a lord; used once, of the altar by the Jordan.",
           "anchor": "Joshua 22:22",
           "en": "rebellion"
+        }
+      ]
+    },
+    {
+      "id": "return-hebrew",
+      "name": "Turn, Return & Turn Aside",
+      "lang": "Hebrew",
+      "english": [
+        "return",
+        "turn",
+        "turn back",
+        "turn aside",
+        "turned"
+      ],
+      "intro": "English ‘turn’ hides four Hebrew verbs. שׁוּב (shuv) is to turn back or return, the Bible’s great word for coming home and for repentance — it sounds twelve times in Ruth 1. סוּר (sur) is to turn aside, off the way, often into sin (Exodus 32:8). פָּנָה (panah) is to turn the face toward something, to look or set off in a direction. הָפַךְ (haphakh) is to turn over, overturn, change into something else, as the Nile turned to blood.",
+      "members": [
+        {
+          "strongs": "H7725",
+          "sense": "שׁוּב (shuv) — to turn back, return, come home again; also to restore and, with God, to repent.",
+          "anchor": "Ruth 1:6",
+          "en": "return"
+        },
+        {
+          "strongs": "H5493",
+          "sense": "סוּר (sur) — to turn aside, turn off the way, depart from; often of turning away from God.",
+          "anchor": "Exodus 32:8",
+          "en": "turned away"
+        },
+        {
+          "strongs": "H6437",
+          "sense": "פָּנָה (panah) — to turn the face toward, look, set off in a direction.",
+          "anchor": "Numbers 21:33",
+          "en": "turned"
+        },
+        {
+          "strongs": "H2015",
+          "sense": "הָפַךְ (haphakh) — to turn over, overturn, change into something else.",
+          "anchor": "Exodus 7:17",
+          "en": "turned"
         }
       ]
     },
@@ -9378,6 +9441,51 @@
           "sense": "Weeping, a time of weeping.",
           "anchor": "Genesis 50:4",
           "en": "weeping"
+        }
+      ]
+    },
+    {
+      "id": "bitter-hebrew",
+      "name": "Bitter & Bitterness",
+      "lang": "Hebrew",
+      "english": [
+        "bitter",
+        "bitterly",
+        "bitter herbs",
+        "Marah",
+        "Mara"
+      ],
+      "intro": "English ‘bitter’ gathers one Hebrew root, מרר, in several forms: the verb מָרַר (marar), to be or make bitter; the adjective מַר (mar), bitter; מְרֹר (meror), the bitter herbs of Passover; the place name מָרָה (Marah), where the water was bitter; and Naomi’s chosen name מָרָא (Mara). Bitterness in Scripture is real grief honestly named, and God meets it — He sweetened Marah’s water and filled Naomi’s empty arms.",
+      "members": [
+        {
+          "strongs": "H4843",
+          "sense": "מָרַר (marar) — to be bitter or to make bitter; to deal bitterly.",
+          "anchor": "Exodus 1:14",
+          "en": "bitter"
+        },
+        {
+          "strongs": "H4751",
+          "sense": "מַר (mar) — bitter, bitterness (of taste or of soul).",
+          "anchor": "Exodus 15:23",
+          "en": "bitter"
+        },
+        {
+          "strongs": "H4844",
+          "sense": "מְרֹר (meror) — a bitter herb, eaten at Passover.",
+          "anchor": "Exodus 12:8",
+          "en": "bitter herbs"
+        },
+        {
+          "strongs": "H4785",
+          "sense": "מָרָה (Marah) — ‘bitter’, the place of the bitter water in the wilderness.",
+          "anchor": "Exodus 15:23",
+          "en": "Marah"
+        },
+        {
+          "strongs": "H4755",
+          "sense": "מָרָא (Mara) — ‘bitter’, the name Naomi chose for herself.",
+          "anchor": "Ruth 1:20",
+          "en": "Mara"
         }
       ]
     }
