@@ -7181,7 +7181,9 @@
         "steal",
         "thief",
         "rob",
-        "robbery"
+        "robbery",
+        "raiders",
+        "plundered"
       ],
       "intro": "Hebrew separates taking by stealth from taking by force. גָּנַב (ganav) is to steal secretly — and, figuratively, to ‘steal the heart’, to deceive; גַּנָּב (gannav) is the thief. גָּזַל (gazal) is to seize openly, to rob by force, with its nouns גָּזֵל and גְּזֵלָה, robbery. The law treats both as sins against God as well as the neighbor, to be repaired with restitution (Leviticus 6:1–7).",
       "members": [
@@ -7214,6 +7216,18 @@
           "sense": "Robbery, plunder — the thing taken by force.",
           "anchor": "Leviticus 6:4",
           "en": "robbery"
+        },
+        {
+          "strongs": "H8154",
+          "sense": "שָׁסָה (shasah) — to plunder, to raid; the plunderers God let loose on unfaithful Israel (‘raiders who plundered them’).",
+          "anchor": "Judges 2:14",
+          "en": "raiders"
+        },
+        {
+          "strongs": "H8155",
+          "sense": "שָׁסַס (shasas) — to plunder, a twin of שָׁסָה; open, violent seizing of goods, not secret theft like גָּנַב.",
+          "anchor": "Judges 2:14",
+          "en": "plundered"
         }
       ]
     },
