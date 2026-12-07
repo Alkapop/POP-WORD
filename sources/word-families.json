@@ -5393,7 +5393,8 @@
       "english": [
         "be still",
         "Be silent",
-        "still"
+        "still",
+        "stand still"
       ],
       "intro": "Three Hebrew verbs call for silence before God. חָרַשׁ (charash) is to be silent, to keep quiet, to stop striving — ‘Yahweh will fight for you, and you shall be still’ (Exodus 14:14); in Zephaniah 3:17 God Himself ‘will calm you’ (be silent) in His love. הָסָה (hasah) is ‘Hush!’ — ‘Be silent at the presence of the Lord Yahweh’ (Zephaniah 1:7). דָּמַם (damam) is to be dumb, motionless, struck still — the nations ‘as still as a stone’ (Exodus 15:16). Charash is trusting quiet, hasah the hush of awe, damam the stillness of fear.",
       "members": [
@@ -5420,6 +5421,12 @@
           "sense": "סָכַת (sakat): to keep quiet and attend — silence that listens, used only once (Deuteronomy 27:9)",
           "anchor": "Deuteronomy 27:9",
           "en": "silent"
+        },
+        {
+          "strongs": "H2814",
+          "sense": "חָשָׁה (chashah) — to hush, to keep quiet, to hold back and do nothing; the Danites' ‘Do you stand still?’",
+          "anchor": "Judges 18:9",
+          "en": "stand still"
         }
       ]
     },
@@ -7965,7 +7972,8 @@
         "wages",
         "hire",
         "reward",
-        "hired servant"
+        "hired servant",
+        "hired"
       ],
       "intro": "שָׂכָר (sakar) is pay for work done, hire — and so ‘reward’: God tells Abram, ‘I am your shield, your exceedingly great reward’ (15:1); Leah calls her son Issachar because ‘God has given me my hire’ (30:18). מַשְׂכֹּרֶת (maskoret) is wages, the agreed payment, the word of Laban’s bargaining: ‘what will your wages be?’ (29:15), wages he ‘changed ten times’ (31:7). God Himself is the reward no employer can cheat.",
       "members": [
@@ -7986,6 +7994,12 @@
           "sense": "A hired worker, one paid wages.",
           "anchor": "Exodus 12:45",
           "en": "hired servant"
+        },
+        {
+          "strongs": "H7936",
+          "sense": "שָׂכַר (sakar) — to hire, to pay wages; Leah ‘hired’ Jacob, Balak hired Balaam, Micah hired a Levite.",
+          "anchor": "Genesis 30:16",
+          "en": "hired"
         }
       ]
     },
