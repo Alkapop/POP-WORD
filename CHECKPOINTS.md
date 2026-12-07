@@ -673,8 +673,9 @@ The second Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e55752
 | 3 | Leviticus | ✅ built & verified |
 | 4 | Numbers | ✅ built & verified |
 | 5 | Deuteronomy | ✅ built & verified — the Torah is complete |
-| 6 | Joshua | next — WEB text already on disk |
-| 7 | Judges | WEB text already on disk |
+| 6 | Joshua | ✅ built & verified |
+| 7 | Judges | next — WEB text already on disk |
+| 8 | Ruth | WEB text already on disk |
 | 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
 | — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
 
@@ -828,3 +829,32 @@ The fifth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e557524
   - G5 app test 104/104; scroll test 23/23; word-study regression 21/21.
   - English-in-verse: 48,551 tags across the nine OT books, 0 bad. Cyrillic scan 0.
   - Family audit 0 / 0 and Strong's-definition check 0 in all nine OT books.
+
+## 2026-12-07 — Joshua
+
+The sixth Old Testament book and the first history book, at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 7KB | bridges from Deuteronomy's Road Ahead: Moses' death (Deuteronomy 34), Joshua 1:1-9 |
+| Chapters 1–24 | 1.8MB in all | every verse tagged; 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter. Allotment and list chapters (12–21) are generated verse by verse with brief notes that still name every family |
+| Final Masterclass Review | 10KB | Road Ahead → Judges and Ruth, both quoted exactly (Ruth fetched this session) |
+
+- **Hard passages** get the strongest reading plus one honest sentence: Rahab's lie (2), the herem and the destruction
+  of Jericho and Ai (6–8), Achan's family (7), the Gibeonite treaty (9), the sun standing still (10), the extent of the
+  conquest against Judges 1 and the towns not taken (13, 15:63, 16:10, 17:12-13), the town-count mismatches in the
+  allotment lists, ‘Judah at the Jordan’ (19:34), Gath Rimmon repeated in 21:25, 21:45 beside the unconquered towns,
+  the altar of witness (22), and mixed marriage as a matter of faith, not race (23:12).
+- **Hebrew word families:** 182 families in all, 1,078 words. Joshua added the hide family (and named it in earlier
+  Genesis–Deuteronomy notes and Zephaniah 2:3), and extended hide, man (+ gever), remnant (+ sarid), rest, love,
+  rebel (+ mered), jealous (+ qanno) and darkness (+ maaphel).
+- **Text fetched:** Ruth 1–4 (WEB), for the Road Ahead.
+- **Tests updated:** the scroll test expects 10 OT books open and 29 sealed. The app test's "Ready to read" check runs
+  with the Law group selected, so it still expects the five books of Moses.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 38 content folders: exit 0 (9,926 referenced quotations in all; 415 in Joshua).
+  - G3 ✅ all 26 Joshua documents, verse tap + lexicon panel, no console errors.
+  - G5 app test 104/104; scroll test 0 failures; word-study regression 0 failures.
+  - English-in-verse: 0 bad in all ten OT books. Cyrillic scan 0.
+  - Family audit 0 / 0 and Strong's-definition check 0 in all ten OT books.

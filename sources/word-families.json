@@ -3193,7 +3193,8 @@
         "gracious",
         "mercy",
         "for nothing",
-        "godly"
+        "godly",
+        "favor"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3286,6 +3287,12 @@
           "sense": "חָבַב (chavav): to cherish, hold in the bosom — used only here",
           "anchor": "Deuteronomy 33:3",
           "en": "loves"
+        },
+        {
+          "strongs": "H8467",
+          "sense": "תְּחִנָּה (techinnah) — favour, grace; also a plea for grace; from חָנַן ‘be gracious’.",
+          "anchor": "Joshua 11:20",
+          "en": "favor"
         }
       ]
     },
@@ -4065,6 +4072,12 @@
           "sense": "A solemn rest, a special Sabbath.",
           "anchor": "Exodus 16:23",
           "en": "solemn rest"
+        },
+        {
+          "strongs": "H8252",
+          "sense": "שָׁקַט (shaqat) — to be quiet, undisturbed; ‘the land had rest’ — peace after war, the refrain of Joshua and Judges.",
+          "anchor": "Joshua 11:23",
+          "en": "rest"
         }
       ]
     },
@@ -4291,6 +4304,12 @@
           "sense": "Man, men — mortal humanity, often in the plural ‘men’ of a place.",
           "anchor": "Genesis 24:13",
           "en": "men"
+        },
+        {
+          "strongs": "H1397",
+          "sense": "גֶּבֶר (gever) — a man in his strength, a warrior; from גָּבַר ‘be strong’; used for picking out one person at a time, ‘man by man’.",
+          "anchor": "Joshua 7:14",
+          "en": "man"
         }
       ]
     },
@@ -6011,6 +6030,12 @@
           "sense": "סָרַר (sarar) — to be stubborn, refractory; to turn away and refuse correction.",
           "anchor": "Deuteronomy 21:18",
           "en": "stubborn"
+        },
+        {
+          "strongs": "H4777",
+          "sense": "מֶרֶד (mered) — rebellion, the noun of מָרַד ‘rebel’: open revolt against a lord; used once, of the altar by the Jordan.",
+          "anchor": "Joshua 22:22",
+          "en": "rebellion"
         }
       ]
     },
@@ -6167,6 +6192,70 @@
           "sense": "דָּבֵק (daveq) — clinging, joined; one who holds fast (adjective).",
           "anchor": "Deuteronomy 4:4",
           "en": "faithful"
+        }
+      ]
+    },
+    {
+      "id": "hide-hebrew",
+      "name": "Hide, Conceal & Secret",
+      "lang": "Hebrew",
+      "english": [
+        "hide",
+        "hid",
+        "hidden",
+        "secret",
+        "secretly",
+        "conceal"
+      ],
+      "intro": "English ‘hide’ covers several Hebrew words. סָתַר (satar) is to cover from view — God ‘hiding His face’ — and its noun סֵתֶר (sether) is the secret or hiding place; צָפַן (tsaphan) is to store away like treasure; טָמַן (taman) is to bury or cover over; חָבָא (chava) is to withdraw into hiding; עָלַם (alam) is to turn a blind eye; כָּחַד (kachad) is to keep back, conceal. In Joshua 2 Rahab ‘hid’ the spies with צָפַן and טָמַן, and told them to ‘hide’ (חָבָא) in the hills.",
+      "members": [
+        {
+          "strongs": "H5641",
+          "sense": "סָתַר (satar) — to hide, cover from view; used of God hiding His face in judgment.",
+          "anchor": "Deuteronomy 31:17",
+          "en": "hide"
+        },
+        {
+          "strongs": "H5643",
+          "sense": "סֵתֶר (sether) — a covering, secret place; what is done ‘in secret’, or God's shelter.",
+          "anchor": "Deuteronomy 27:15",
+          "en": "secret"
+        },
+        {
+          "strongs": "H6845",
+          "sense": "צָפַן (tsaphan) — to hide by storing away, treasure up, protect.",
+          "anchor": "Joshua 2:4",
+          "en": "hid"
+        },
+        {
+          "strongs": "H2934",
+          "sense": "טָמַן (taman) — to hide by covering over or burying.",
+          "anchor": "Joshua 2:6",
+          "en": "hidden"
+        },
+        {
+          "strongs": "H2247",
+          "sense": "חָבָה (chavah) — to withdraw, hide oneself away.",
+          "anchor": "Joshua 2:16",
+          "en": "Hide"
+        },
+        {
+          "strongs": "H5956",
+          "sense": "עָלַם (alam) — to veil from sight; to turn a blind eye, ‘hide yourself’ from a need.",
+          "anchor": "Deuteronomy 22:3",
+          "en": "hide"
+        },
+        {
+          "strongs": "H3582",
+          "sense": "כָּחַד (kachad) — to conceal, keep back; also to cut off, make disappear.",
+          "anchor": "Genesis 47:18",
+          "en": "hide"
+        },
+        {
+          "strongs": "H2244",
+          "sense": "חָבָא (chava) — to hide, withdraw into hiding; Adam hiding from God (Genesis 3:8, 10), Rahab hiding the messengers.",
+          "anchor": "Joshua 6:17",
+          "en": "hid"
         }
       ]
     },
@@ -6971,6 +7060,12 @@
           "sense": "Jealousy, zeal — burning concern for what belongs to you; also envy.",
           "anchor": "Numbers 5:14",
           "en": "jealousy"
+        },
+        {
+          "strongs": "H7072",
+          "sense": "קַנּוֹא (qanno) — jealous, a later spelling of קַנָּא, used only of God: ‘a holy God … a jealous God’ who will not share His people with idols.",
+          "anchor": "Joshua 24:19",
+          "en": "jealous"
         }
       ]
     },
@@ -8064,6 +8159,12 @@
           "sense": "A fugitive, one who escapes — a survivor of disaster.",
           "anchor": "Numbers 21:29",
           "en": "fugitives"
+        },
+        {
+          "strongs": "H8300",
+          "sense": "שָׂרִיד (sarid) — a survivor, one who escapes a disaster; ‘he left no one remaining’ is literally ‘no survivor’.",
+          "anchor": "Joshua 10:28",
+          "en": "remaining"
         }
       ]
     },
@@ -8461,6 +8562,12 @@
           "sense": "A light, luminary — a light-giver: the sun and moon, or the lamp of the sanctuary.",
           "anchor": "Leviticus 24:2",
           "en": "light"
+        },
+        {
+          "strongs": "H3990",
+          "sense": "מַאֲפֵל (maaphel) — thick darkness, something opaque; the cloud-darkness God put between Israel and Egypt at the sea.",
+          "anchor": "Joshua 24:7",
+          "en": "darkness"
         }
       ]
     },
