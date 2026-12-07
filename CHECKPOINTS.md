@@ -675,8 +675,8 @@ The second Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e55752
 | 5 | Deuteronomy | ✅ built & verified — the Torah is complete |
 | 6 | Joshua | ✅ built & verified |
 | 7 | Judges | ✅ built & verified |
-| 8 | Ruth | next — WEB text already on disk |
-| 9–10 | 1 and 2 Samuel | WEB text already on disk |
+| 8 | Ruth | ✅ built & verified |
+| 9–10 | 1 and 2 Samuel | next — WEB text already on disk |
 | 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
 | — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
 
@@ -895,3 +895,31 @@ The seventh Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575
     failures; word-study regression 0 failures.
   - English-in-verse: 0 bad in every Judges chapter. Cyrillic scan 0.
   - Family audit 0 / 0 and Strong's-definition check 0 in all eleven OT books.
+
+## 2026-12-07 — Ruth
+
+The eighth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 8KB | bridges from Judges' Road Ahead: ‘in the days when the judges judged’, the same town of Bethlehem, ‘right in whose eyes?’, and the missing king |
+| Chapters 1–4 | 167KB in all | every verse tagged; 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter |
+| Final Masterclass Review | 8KB | Road Ahead → 1 and 2 Samuel, both quoted exactly |
+
+- **Hard passages** get the strongest reading plus one honest sentence: Elimelech's move to Moab and the sons' Moabite
+  marriages (1), Naomi's bitter lament against the Almighty (1:20-21), the midnight scene at the threshing floor read as
+  a bold but pure marriage proposal, with the suggestive vocabulary named honestly (3), the redeemer and husband's-brother
+  laws and the sandal custom (4), and the Moabite in Yahweh's assembly (Deuteronomy 23:3).
+- **Hebrew word families:** 186 families in all, 1115 words. Ruth added the Hebrew return family (שׁוּב, סוּר, פָּנָה,
+  הָפַךְ) and the Hebrew bitter family (מָרַר, מַר, מְרֹר, מָרָה, מָרָא), and extended know (+ נָכַר, מוֹדַע, מוֹדַעַת)
+  and work (+ פֹּעַל). `name-fams.py` named the new families in about 130 earlier Old Testament notes (391 sentences,
+  now written as ‘lemma (translit) is from the X family: sense’). These sentences live only in `content/`, so after
+  re-expanding any older chapter, re-run `name-fams.py` on that book.
+- **Tests updated:** the scroll test expects 12 OT books open and 27 sealed.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 39 content folders: exit 0 (10,438 referenced quotations in all; 120 in Ruth).
+  - G3 ✅ all 6 Ruth documents, verse tap + lexicon panel, no console errors.
+  - G5 app test 104/104; scroll test 0 failures; word-study regression 0 failures.
+  - English-in-verse: 0 bad in every Ruth chapter. Cyrillic scan 0.
+  - Family audit 0 / 0 and Strong's-definition check 0 in all twelve OT books.
