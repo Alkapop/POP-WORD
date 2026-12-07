@@ -6071,6 +6071,45 @@
       ]
     },
     {
+      "id": "riddle-hebrew",
+      "name": "Riddle, Parable & Proverb",
+      "lang": "Hebrew",
+      "english": [
+        "riddle",
+        "riddles",
+        "parable",
+        "proverb",
+        "speak in proverbs"
+      ],
+      "intro": "Hebrew has a family of words for sayings that must be worked out. חִידָה is a riddle or dark saying, a knot to untie (from חוּד, to tie a knot); מָשָׁל is a likeness, a parable or proverb — and its verb מָשַׁל (to speak in proverbs) sounds the same as מָשַׁל (to rule). Samson's riddle, Balaam's parables and God's plain speech to Moses ‘not in riddles’ all belong here.",
+      "members": [
+        {
+          "strongs": "H2420",
+          "sense": "חִידָה (chidah) — a riddle, puzzle or dark saying; something knotted that must be untied.",
+          "anchor": "Judges 14:12",
+          "en": "riddle"
+        },
+        {
+          "strongs": "H2330",
+          "sense": "חוּד (chud) — to tie a knot; to put forward a riddle.",
+          "anchor": "Judges 14:12",
+          "en": "tell you a riddle"
+        },
+        {
+          "strongs": "H4912",
+          "sense": "מָשָׁל (mashal) — a likeness; a parable, proverb or poetic oracle, often a byword.",
+          "anchor": "Numbers 23:7",
+          "en": "parable"
+        },
+        {
+          "strongs": "H4911",
+          "sense": "מָשַׁל (mashal) — to speak in proverbs or parables; a homonym of מָשַׁל, to rule.",
+          "anchor": "Numbers 21:27",
+          "en": "speak in proverbs"
+        }
+      ]
+    },
+    {
       "id": "hear-hebrew",
       "name": "Hear, Listen & Obey",
       "lang": "Hebrew",
