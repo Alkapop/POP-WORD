@@ -6171,6 +6171,64 @@
       ]
     },
     {
+      "id": "hide-hebrew",
+      "name": "Hide, Conceal & Secret",
+      "lang": "Hebrew",
+      "english": [
+        "hide",
+        "hid",
+        "hidden",
+        "secret",
+        "secretly",
+        "conceal"
+      ],
+      "intro": "English ‘hide’ covers several Hebrew words. סָתַר (satar) is to cover from view — God ‘hiding His face’ — and its noun סֵתֶר (sether) is the secret or hiding place; צָפַן (tsaphan) is to store away like treasure; טָמַן (taman) is to bury or cover over; חָבָא (chava) is to withdraw into hiding; עָלַם (alam) is to turn a blind eye; כָּחַד (kachad) is to keep back, conceal. In Joshua 2 Rahab ‘hid’ the spies with צָפַן and טָמַן, and told them to ‘hide’ (חָבָא) in the hills.",
+      "members": [
+        {
+          "strongs": "H5641",
+          "sense": "סָתַר (satar) — to hide, cover from view; used of God hiding His face in judgment.",
+          "anchor": "Deuteronomy 31:17",
+          "en": "hide"
+        },
+        {
+          "strongs": "H5643",
+          "sense": "סֵתֶר (sether) — a covering, secret place; what is done ‘in secret’, or God's shelter.",
+          "anchor": "Deuteronomy 27:15",
+          "en": "secret"
+        },
+        {
+          "strongs": "H6845",
+          "sense": "צָפַן (tsaphan) — to hide by storing away, treasure up, protect.",
+          "anchor": "Joshua 2:4",
+          "en": "hid"
+        },
+        {
+          "strongs": "H2934",
+          "sense": "טָמַן (taman) — to hide by covering over or burying.",
+          "anchor": "Joshua 2:6",
+          "en": "hidden"
+        },
+        {
+          "strongs": "H2247",
+          "sense": "חָבָה (chavah) — to withdraw, hide oneself away.",
+          "anchor": "Joshua 2:16",
+          "en": "Hide"
+        },
+        {
+          "strongs": "H5956",
+          "sense": "עָלַם (alam) — to veil from sight; to turn a blind eye, ‘hide yourself’ from a need.",
+          "anchor": "Deuteronomy 22:3",
+          "en": "hide"
+        },
+        {
+          "strongs": "H3582",
+          "sense": "כָּחַד (kachad) — to conceal, keep back; also to cut off, make disappear.",
+          "anchor": "Genesis 47:18",
+          "en": "hide"
+        }
+      ]
+    },
+    {
       "id": "circumcise-hebrew",
       "name": "Circumcise & Uncircumcised",
       "lang": "Hebrew",
