@@ -6306,14 +6306,16 @@
     },
     {
       "id": "sleep-hebrew",
-      "name": "Sleep & Deep Sleep",
+      "name": "Sleep, Deep Sleep & Waking",
       "lang": "Hebrew",
       "english": [
         "sleep",
         "slept",
-        "deep sleep"
+        "deep sleep",
+        "awoke",
+        "awake"
       ],
-      "intro": "English ‘sleep’ hides several Hebrew words. יָשֵׁן (yashen) is ordinary sleeping, and because a sleeper is slack it can also mean ‘grown old, long kept’; שֵׁנָה (shenah) is the noun, sleep itself; תַּרְדֵּמָה (tardemah) is the deep sleep or trance God sends — on Adam (Genesis 2:21) and on Abram at the covenant (Genesis 15:12); רָדַם (radam) is to be stunned, dead asleep — Sisera before Jael's tent peg (Judges 4:21). Ordinary rest, God-given trance and fatal stupor are different things.",
+      "intro": "English ‘sleep’ hides several Hebrew words. יָשֵׁן (yashen) is ordinary sleeping, and because a sleeper is slack it can also mean ‘grown old, long kept’; שֵׁנָה (shenah) is the noun, sleep itself; תַּרְדֵּמָה (tardemah) is the deep sleep or trance God sends — on Adam (Genesis 2:21) and on Abram at the covenant (Genesis 15:12); רָדַם (radam) is to be stunned, dead asleep — Sisera before Jael's tent peg (Judges 4:21). Ordinary rest, God-given trance and fatal stupor are different things. Its opposite is יָקַץ (yaqats), to wake out of sleep — Jacob at Bethel, Samson on Delilah's knees.",
       "members": [
         {
           "strongs": "H3462",
@@ -6338,6 +6340,12 @@
           "sense": "רָדַם (radam) — to be stunned with sleep, dead asleep; Sisera exhausted in Jael's tent, Jonah in the ship.",
           "anchor": "Judges 4:21",
           "en": "deep sleep"
+        },
+        {
+          "strongs": "H3364",
+          "sense": "יָקַץ (yaqats) — to awake, to wake out of sleep; Jacob woke at Bethel, Samson woke without knowing Yahweh had left him.",
+          "anchor": "Genesis 28:16",
+          "en": "awakened"
         }
       ]
     },
@@ -7165,7 +7173,8 @@
         "deal falsely",
         "deceive",
         "lie",
-        "wiles"
+        "wiles",
+        "lies"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -7252,6 +7261,12 @@
           "sense": "סוּת (sut) — to entice, incite, lure; to prod someone quietly toward wrong.",
           "anchor": "Deuteronomy 13:6",
           "en": "entices"
+        },
+        {
+          "strongs": "H3577",
+          "sense": "כָּזָב (kazav) — a lie, falsehood; the noun of כָּזַב, to lie; Samson's ‘lies’ to Delilah.",
+          "anchor": "Judges 16:10",
+          "en": "lies"
         }
       ]
     },
@@ -7739,7 +7754,8 @@
         "play",
         "mock",
         "mocking",
-        "caressing"
+        "caressing",
+        "entertain"
       ],
       "intro": "צָחַק (tsachaq) is to laugh — Abraham ‘fell on his face, and laughed’ (Genesis 17:17), and Sarah laughed in the tent (18:12). The same verb names Isaac, יִצְחָק (Yitschaq), ‘he laughs’. But laughter can turn: Ishmael was ‘mocking’ (21:9), Isaac was ‘caressing’ Rebekah (26:8), Potiphar's wife said the Hebrew came ‘to mock us’ (39:14), and at the golden calf the people ‘rose up to play’ (Exodus 32:6). צְחֹק (tsechoq) is laughter itself: ‘God has made me laugh’ (Genesis 21:6). שָׂחַק (sachaq) is a later spelling of the same idea, to laugh, play or make sport. Laughter in Scripture can be joyful faith, unbelief, mockery or idolatrous revelry.",
       "members": [
@@ -7754,6 +7770,12 @@
           "sense": "Laughter.",
           "anchor": "Genesis 21:6",
           "en": "laugh"
+        },
+        {
+          "strongs": "H7832",
+          "sense": "שָׂחַק (sachaq) — to laugh, to play, to make sport; a later spelling of צָחַק: the Philistines make Samson their ‘entertainment’.",
+          "anchor": "Judges 16:25",
+          "en": "entertain"
         }
       ]
     },
