@@ -3174,6 +3174,12 @@
           "sense": "Iniquity, trouble — emptiness, wickedness that ends in nothing.",
           "anchor": "Numbers 23:21",
           "en": "iniquity"
+        },
+        {
+          "strongs": "H1100",
+          "sense": "בְּלִיַּעַל (beliyyaal) — worthlessness, ‘no-profit’; ‘sons of Belial’ are good-for-nothing, wicked men. Paul uses Belial as a name for Satan (2 Corinthians 6:15).",
+          "anchor": "Deuteronomy 13:13",
+          "en": "wicked"
         }
       ]
     },
@@ -5231,6 +5237,12 @@
           "sense": "עֶוֶל (evel): injustice, unrighteousness — a twisting of what is right, especially in trade and courts",
           "anchor": "Leviticus 19:15",
           "en": "injustice"
+        },
+        {
+          "strongs": "H3474",
+          "sense": "יָשַׁר (yashar) — to be straight, level, right; ‘right in one's eyes’ — the verb behind Judges' refrain, where the adjective is יָשָׁר.",
+          "anchor": "Judges 14:3",
+          "en": "pleases"
         }
       ]
     },
@@ -5371,6 +5383,12 @@
           "sense": "יָגֹר (yagor): to dread, to shrink back in fear",
           "anchor": "Deuteronomy 28:60",
           "en": "afraid"
+        },
+        {
+          "strongs": "H2730",
+          "sense": "חָרֵד (chared) — trembling, fearful; the adjective of חָרַד: those who tremble are sent home.",
+          "anchor": "Judges 7:3",
+          "en": "trembling"
         }
       ]
     },
@@ -5381,7 +5399,8 @@
       "english": [
         "be still",
         "Be silent",
-        "still"
+        "still",
+        "stand still"
       ],
       "intro": "Three Hebrew verbs call for silence before God. חָרַשׁ (charash) is to be silent, to keep quiet, to stop striving — ‘Yahweh will fight for you, and you shall be still’ (Exodus 14:14); in Zephaniah 3:17 God Himself ‘will calm you’ (be silent) in His love. הָסָה (hasah) is ‘Hush!’ — ‘Be silent at the presence of the Lord Yahweh’ (Zephaniah 1:7). דָּמַם (damam) is to be dumb, motionless, struck still — the nations ‘as still as a stone’ (Exodus 15:16). Charash is trusting quiet, hasah the hush of awe, damam the stillness of fear.",
       "members": [
@@ -5408,6 +5427,12 @@
           "sense": "סָכַת (sakat): to keep quiet and attend — silence that listens, used only once (Deuteronomy 27:9)",
           "anchor": "Deuteronomy 27:9",
           "en": "silent"
+        },
+        {
+          "strongs": "H2814",
+          "sense": "חָשָׁה (chashah) — to hush, to keep quiet, to hold back and do nothing; the Danites' ‘Do you stand still?’",
+          "anchor": "Judges 18:9",
+          "en": "stand still"
         }
       ]
     },
@@ -6065,6 +6090,45 @@
       ]
     },
     {
+      "id": "riddle-hebrew",
+      "name": "Riddle, Parable & Proverb",
+      "lang": "Hebrew",
+      "english": [
+        "riddle",
+        "riddles",
+        "parable",
+        "proverb",
+        "speak in proverbs"
+      ],
+      "intro": "Hebrew has a family of words for sayings that must be worked out. חִידָה is a riddle or dark saying, a knot to untie (from חוּד, to tie a knot); מָשָׁל is a likeness, a parable or proverb — and its verb מָשַׁל (to speak in proverbs) sounds the same as מָשַׁל (to rule). Samson's riddle, Balaam's parables and God's plain speech to Moses ‘not in riddles’ all belong here.",
+      "members": [
+        {
+          "strongs": "H2420",
+          "sense": "חִידָה (chidah) — a riddle, puzzle or dark saying; something knotted that must be untied.",
+          "anchor": "Judges 14:12",
+          "en": "riddle"
+        },
+        {
+          "strongs": "H2330",
+          "sense": "חוּד (chud) — to tie a knot; to put forward a riddle.",
+          "anchor": "Judges 14:12",
+          "en": "tell you a riddle"
+        },
+        {
+          "strongs": "H4912",
+          "sense": "מָשָׁל (mashal) — a likeness; a parable, proverb or poetic oracle, often a byword.",
+          "anchor": "Numbers 23:7",
+          "en": "parable"
+        },
+        {
+          "strongs": "H4911",
+          "sense": "מָשַׁל (mashal) — to speak in proverbs or parables; a homonym of מָשַׁל, to rule.",
+          "anchor": "Numbers 21:27",
+          "en": "speak in proverbs"
+        }
+      ]
+    },
+    {
       "id": "hear-hebrew",
       "name": "Hear, Listen & Obey",
       "lang": "Hebrew",
@@ -6256,6 +6320,51 @@
           "sense": "חָבָא (chava) — to hide, withdraw into hiding; Adam hiding from God (Genesis 3:8, 10), Rahab hiding the messengers.",
           "anchor": "Joshua 6:17",
           "en": "hid"
+        }
+      ]
+    },
+    {
+      "id": "sleep-hebrew",
+      "name": "Sleep, Deep Sleep & Waking",
+      "lang": "Hebrew",
+      "english": [
+        "sleep",
+        "slept",
+        "deep sleep",
+        "awoke",
+        "awake"
+      ],
+      "intro": "English ‘sleep’ hides several Hebrew words. יָשֵׁן (yashen) is ordinary sleeping, and because a sleeper is slack it can also mean ‘grown old, long kept’; שֵׁנָה (shenah) is the noun, sleep itself; תַּרְדֵּמָה (tardemah) is the deep sleep or trance God sends — on Adam (Genesis 2:21) and on Abram at the covenant (Genesis 15:12); רָדַם (radam) is to be stunned, dead asleep — Sisera before Jael's tent peg (Judges 4:21). Ordinary rest, God-given trance and fatal stupor are different things. Its opposite is יָקַץ (yaqats), to wake out of sleep — Jacob at Bethel, Samson on Delilah's knees.",
+      "members": [
+        {
+          "strongs": "H3462",
+          "sense": "יָשֵׁן (yashen) — to sleep; by extension to be slack, to grow old or stale (‘long kept’ grain, an ‘old’ disease).",
+          "anchor": "Genesis 41:5",
+          "en": "slept"
+        },
+        {
+          "strongs": "H8142",
+          "sense": "שֵׁנָה (shenah) — sleep, the noun; Jacob woke ‘out of his sleep’ at Bethel.",
+          "anchor": "Genesis 28:16",
+          "en": "sleep"
+        },
+        {
+          "strongs": "H8639",
+          "sense": "תַּרְדֵּמָה (tardemah) — a deep sleep or trance sent by God: Adam's side opened, Abram's covenant vision.",
+          "anchor": "Genesis 2:21",
+          "en": "deep sleep"
+        },
+        {
+          "strongs": "H7290",
+          "sense": "רָדַם (radam) — to be stunned with sleep, dead asleep; Sisera exhausted in Jael's tent, Jonah in the ship.",
+          "anchor": "Judges 4:21",
+          "en": "deep sleep"
+        },
+        {
+          "strongs": "H3364",
+          "sense": "יָקַץ (yaqats) — to awake, to wake out of sleep; Jacob woke at Bethel, Samson woke without knowing Yahweh had left him.",
+          "anchor": "Genesis 28:16",
+          "en": "awakened"
         }
       ]
     },
@@ -7083,7 +7192,8 @@
         "deal falsely",
         "deceive",
         "lie",
-        "wiles"
+        "wiles",
+        "lies"
       ],
       "intro": "Genesis is full of deceit, and Hebrew has many words for it. נָשָׁא (nasha) is to beguile, to lead astray by false promise — the serpent ‘deceived me’ (3:13). תָּעַע (taa) is to mock, to play the trickster: Jacob fears he will seem ‘a deceiver’ (27:12). מִרְמָה (mirmah) is deceit, treachery, a betrayal of trust: ‘Your brother came with deceit’ (27:35). רָמָה (ramah) is to betray, to cheat: Laban ‘deceived’ Jacob (29:25) — the deceiver deceived. הָתַל (hatal) is to trifle with, to cheat by repeated tricks (31:7).",
       "members": [
@@ -7170,6 +7280,12 @@
           "sense": "סוּת (sut) — to entice, incite, lure; to prod someone quietly toward wrong.",
           "anchor": "Deuteronomy 13:6",
           "en": "entices"
+        },
+        {
+          "strongs": "H3577",
+          "sense": "כָּזָב (kazav) — a lie, falsehood; the noun of כָּזַב, to lie; Samson's ‘lies’ to Delilah.",
+          "anchor": "Judges 16:10",
+          "en": "lies"
         }
       ]
     },
@@ -7181,7 +7297,9 @@
         "steal",
         "thief",
         "rob",
-        "robbery"
+        "robbery",
+        "raiders",
+        "plundered"
       ],
       "intro": "Hebrew separates taking by stealth from taking by force. גָּנַב (ganav) is to steal secretly — and, figuratively, to ‘steal the heart’, to deceive; גַּנָּב (gannav) is the thief. גָּזַל (gazal) is to seize openly, to rob by force, with its nouns גָּזֵל and גְּזֵלָה, robbery. The law treats both as sins against God as well as the neighbor, to be repaired with restitution (Leviticus 6:1–7).",
       "members": [
@@ -7214,6 +7332,18 @@
           "sense": "Robbery, plunder — the thing taken by force.",
           "anchor": "Leviticus 6:4",
           "en": "robbery"
+        },
+        {
+          "strongs": "H8154",
+          "sense": "שָׁסָה (shasah) — to plunder, to raid; the plunderers God let loose on unfaithful Israel (‘raiders who plundered them’).",
+          "anchor": "Judges 2:14",
+          "en": "raiders"
+        },
+        {
+          "strongs": "H8155",
+          "sense": "שָׁסַס (shasas) — to plunder, a twin of שָׁסָה; open, violent seizing of goods, not secret theft like גָּנַב.",
+          "anchor": "Judges 2:14",
+          "en": "plundered"
         }
       ]
     },
@@ -7643,7 +7773,8 @@
         "play",
         "mock",
         "mocking",
-        "caressing"
+        "caressing",
+        "entertain"
       ],
       "intro": "צָחַק (tsachaq) is to laugh — Abraham ‘fell on his face, and laughed’ (Genesis 17:17), and Sarah laughed in the tent (18:12). The same verb names Isaac, יִצְחָק (Yitschaq), ‘he laughs’. But laughter can turn: Ishmael was ‘mocking’ (21:9), Isaac was ‘caressing’ Rebekah (26:8), Potiphar's wife said the Hebrew came ‘to mock us’ (39:14), and at the golden calf the people ‘rose up to play’ (Exodus 32:6). צְחֹק (tsechoq) is laughter itself: ‘God has made me laugh’ (Genesis 21:6). שָׂחַק (sachaq) is a later spelling of the same idea, to laugh, play or make sport. Laughter in Scripture can be joyful faith, unbelief, mockery or idolatrous revelry.",
       "members": [
@@ -7658,6 +7789,12 @@
           "sense": "Laughter.",
           "anchor": "Genesis 21:6",
           "en": "laugh"
+        },
+        {
+          "strongs": "H7832",
+          "sense": "שָׂחַק (sachaq) — to laugh, to play, to make sport; a later spelling of צָחַק: the Philistines make Samson their ‘entertainment’.",
+          "anchor": "Judges 16:25",
+          "en": "entertain"
         }
       ]
     },
@@ -7668,7 +7805,8 @@
       "english": [
         "sing",
         "song",
-        "songs"
+        "songs",
+        "sing praise"
       ],
       "intro": "שִׁיר (shir) is to sing — ‘I will sing to Yahweh’ (Exodus 15:1); its noun שִׁיר / שִׁירָה (shir, shirah) is a song — the first song in the Bible is the Song of the Sea, and Laban spoke of sending Jacob off ‘with songs’ (Genesis 31:27). זִמְרָת (zimrat) is music, a song of praise, especially with instruments — ‘Yah is my strength and song’ (Exodus 15:2). Shir is the song sung; zimrah is music offered as praise. Its cousins in the joy family, רָנַן (ranan) and רִנָּה (rinnah), are the ringing shout.",
       "members": [
@@ -7689,6 +7827,12 @@
           "sense": "Music, a song of praise.",
           "anchor": "Exodus 15:2",
           "en": "song"
+        },
+        {
+          "strongs": "H2167",
+          "sense": "זָמַר (zamar) — to make music, to sing praise with instruments; paired with שִׁיר in Deborah's song: ‘I will sing … I will sing praise’.",
+          "anchor": "Judges 5:3",
+          "en": "sing praise"
         }
       ]
     },
@@ -7834,7 +7978,8 @@
         "wages",
         "hire",
         "reward",
-        "hired servant"
+        "hired servant",
+        "hired"
       ],
       "intro": "שָׂכָר (sakar) is pay for work done, hire — and so ‘reward’: God tells Abram, ‘I am your shield, your exceedingly great reward’ (15:1); Leah calls her son Issachar because ‘God has given me my hire’ (30:18). מַשְׂכֹּרֶת (maskoret) is wages, the agreed payment, the word of Laban’s bargaining: ‘what will your wages be?’ (29:15), wages he ‘changed ten times’ (31:7). God Himself is the reward no employer can cheat.",
       "members": [
@@ -7855,6 +8000,12 @@
           "sense": "A hired worker, one paid wages.",
           "anchor": "Exodus 12:45",
           "en": "hired servant"
+        },
+        {
+          "strongs": "H7936",
+          "sense": "שָׂכַר (sakar) — to hire, to pay wages; Leah ‘hired’ Jacob, Balak hired Balaam, Micah hired a Levite.",
+          "anchor": "Genesis 30:16",
+          "en": "hired"
         }
       ]
     },
@@ -8379,7 +8530,8 @@
       "english": [
         "salvation",
         "saved",
-        "delivered"
+        "delivered",
+        "deliverance"
       ],
       "intro": "יָשַׁע (yasha) is to save, to deliver into a wide, safe place: ‘Yahweh saved Israel that day out of the hand of the Egyptians’ (Exodus 14:30). יְשׁוּעָה (yeshuah) is salvation, deliverance, victory — the noun: ‘I have waited for your salvation, Yahweh’ (49:18); ‘He has become my salvation’ (Exodus 15:2). The name Joshua — and Jesus — comes from this root: ‘Yahweh saves’. נָצַל (natsal) is to snatch away, to rescue out of someone’s grasp: Moses ‘delivered’ Reuel’s daughters from the shepherds (Exodus 2:19), and God says ‘I have come down to deliver them out of the hand of the Egyptians’ (Exodus 3:8). Yasha opens a wide safe space; natsal pulls out of danger.",
       "members": [
@@ -8400,6 +8552,12 @@
           "sense": "To snatch away, rescue, deliver out of a hand.",
           "anchor": "Exodus 2:19",
           "en": "delivered"
+        },
+        {
+          "strongs": "H8668",
+          "sense": "תְּשׁוּעָה (teshuah) — deliverance, victory, rescue: the noun of a deliverance accomplished, from the same root as יְשׁוּעָה.",
+          "anchor": "Judges 15:18",
+          "en": "deliverance"
         }
       ]
     },
@@ -8423,6 +8581,12 @@
           "strongs": "H5828",
           "sense": "Help, a helper.",
           "anchor": "Exodus 18:4",
+          "en": "help"
+        },
+        {
+          "strongs": "H5833",
+          "sense": "עֶזְרָה (ezrah) — help, aid; the help Meroz refused to bring to Yahweh against the mighty.",
+          "anchor": "Judges 5:23",
           "en": "help"
         }
       ]
@@ -8460,7 +8624,8 @@
         "sign",
         "token",
         "wonders",
-        "pole"
+        "pole",
+        "incomprehensible"
       ],
       "intro": "Three Hebrew words describe God’s marvellous acts. אוֹת (ot) is a sign, a token, a signal that points beyond itself — the lights ‘for signs’ (Genesis 1:14), the rainbow as the ‘token’ of the covenant (9:12), and the sign God gives Moses (Exodus 3:12; 4:8). מוֹפֵת (mopheth) is a wonder, a portent, a startling event that shows God’s power — ‘all the wonders’ Moses must do before Pharaoh (Exodus 4:21). פָּלָא (pala) is to be extraordinary, beyond human ability — ‘Is anything too hard for Yahweh?’ (Genesis 18:14), and God’s ‘wonders’ in Egypt (Exodus 3:20). A sign teaches, a wonder startles, and pala marks what only God can do.",
       "members": [
@@ -8493,6 +8658,12 @@
           "sense": "A banner, signal pole — something raised high to be seen.",
           "anchor": "Numbers 21:8",
           "en": "pole"
+        },
+        {
+          "strongs": "H6383",
+          "sense": "פִּלְאִי (pili) — wonderful, beyond understanding; the angel's name is ‘too wonderful’ to be known, from the same root as פֶּלֶא (wonder).",
+          "anchor": "Judges 13:18",
+          "en": "incomprehensible"
         }
       ]
     },
@@ -8971,7 +9142,8 @@
         "swear",
         "swore",
         "oath",
-        "covenant"
+        "covenant",
+        "uttered a curse"
       ],
       "intro": "שָׁבַע (shava) is to swear — related to שֶׁבַע (sheva), seven, as if ‘to seven oneself’: at Beersheba, ‘the well of the oath’ or ‘of seven’, Abraham gives seven ewe lambs and says “I will swear” (21:24). שְׁבוּעָה (shevuah) is the oath sworn (24:8). אָלָה (alah) is an oath with a curse attached — the penalty invoked on the one who breaks it (24:41). בְּרִית (berit) is a covenant, a binding bond sealed by oath and often by sacrifice — God’s covenant with Noah (Genesis 9:9), with Abraham (15:18; 17:7), and at Sinai (Exodus 19:5; 24:8). An oath binds a word; a covenant binds two parties together.",
       "members": [
@@ -8998,6 +9170,12 @@
           "sense": "A covenant, a binding agreement sealed by oath.",
           "anchor": "Genesis 9:9",
           "en": "covenant"
+        },
+        {
+          "strongs": "H422",
+          "sense": "אָלָה (alah) — to swear a curse, to put under an oath; the verb of אָלָה, the curse-oath.",
+          "anchor": "Judges 17:2",
+          "en": "uttered a curse"
         }
       ]
     },
@@ -9044,7 +9222,8 @@
       "lang": "Hebrew",
       "english": [
         "tested",
-        "test"
+        "test",
+        "refine"
       ],
       "intro": "נָסָה (nasah) is to test, to put to the proof — to find out what is really there: ‘God tested Abraham’ (22:1). It is never temptation to sin from God’s side; it is proving faith. בָּחַן (bachan) is to test as metal is assayed, to examine closely: Joseph says to his brothers, ‘By this you shall be tested’ (42:15). nasah looks at the trial set; bachan at the close examination of what is inside.",
       "members": [
@@ -9065,6 +9244,12 @@
           "sense": "מַסָּה (massah) — a testing, trial; the proving God brought on Egypt and on Israel (from נָסָה).",
           "anchor": "Deuteronomy 4:34",
           "en": "trials"
+        },
+        {
+          "strongs": "H6884",
+          "sense": "צָרַף (tsaraph) — to smelt, refine metal; to test by burning away the dross.",
+          "anchor": "Judges 7:4",
+          "en": "test"
         }
       ]
     },

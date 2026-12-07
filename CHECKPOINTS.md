@@ -674,8 +674,9 @@ The second Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e55752
 | 4 | Numbers | ✅ built & verified |
 | 5 | Deuteronomy | ✅ built & verified — the Torah is complete |
 | 6 | Joshua | ✅ built & verified |
-| 7 | Judges | next — WEB text already on disk |
-| 8 | Ruth | WEB text already on disk |
+| 7 | Judges | ✅ built & verified |
+| 8 | Ruth | next — WEB text already on disk |
+| 9–10 | 1 and 2 Samuel | WEB text already on disk |
 | 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
 | — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
 
@@ -858,3 +859,39 @@ The sixth Old Testament book and the first history book, at full MASTER-FORMAT d
   - G5 app test 104/104; scroll test 0 failures; word-study regression 0 failures.
   - English-in-verse: 0 bad in all ten OT books. Cyrillic scan 0.
   - Family audit 0 / 0 and Strong's-definition check 0 in all ten OT books.
+
+## 2026-12-07 — Judges
+
+The seventh Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 7KB | bridges from Joshua's Road Ahead: Joshua's death, the generation that did not know Yahweh (2:10-12), the cycle of sin, oppression, crying out and deliverance |
+| Chapters 1–21 | 1.7MB in all | every verse tagged; 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter |
+| Final Masterclass Review | 10KB | Road Ahead → Ruth and 1 Samuel, both quoted exactly (1 and 2 Samuel fetched this session) |
+
+- **Hard passages** get the strongest reading plus one honest sentence: the incomplete conquest (1), Ehud and Eglon (3),
+  Jael and Sisera (4–5), Gideon's fleece and ephod (6–8), Abimelech (9), Jephthah's vow and his daughter (11),
+  Samson's character, the Spirit's power on a flawed man, and his death as a warrior's act rather than a pattern (13–16),
+  Micah's household idol (17), Dan's theft and Moses' grandson with the suspended-nun 'Manasseh' (18), Gibeah handled
+  pastorally beside Sodom, with a word to survivors of abuse (19), the civil war where justice became slaughter (20),
+  and the rash oaths, Jabesh Gilead and the Shiloh abductions, named as wrong (21).
+- **Hebrew word families:** 184 families in all, 1,102 words. Judges added the Hebrew riddle family (חִידָה, חוּד,
+  מָשָׁל) and extended steal, song, help, test, fear, sign, salvation (+ teshuah), sleep (renamed 'Sleep, Deep Sleep &
+  Waking', + yaqats), laugh (+ sachaq), deceive (+ kazav), righteous (+ yashar), oath (+ alah), wages (+ sakar),
+  silence (+ chashah) and evil (+ beliyyaal). Earlier notes were patched to name them (Genesis 9, 30, 41;
+  Numbers 12, 21, 23, 24; Deuteronomy 13, 15, 23, 28; Malachi 3).
+- **Text fetched:** 1 Samuel 1–31 and 2 Samuel 1–24 (WEB), for the Road Ahead. `build/fetch-nt.mjs` now maps the
+  numbered OT books and Song of Solomon.
+- **Fixed:** an old Malachi 1 quote of 2 Samuel 24:24 ('that which costs me nothing') is now the exact WEB text, which
+  the verifier can check now that 2 Samuel is on disk.
+- **Tests updated:** the scroll test expects 11 OT books open and 28 sealed. The app test's "Ready to read" check runs
+  with the Law group selected, so it still expects the five books of Moses.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 38 content folders: exit 0 (10,318 referenced quotations in all; 390 in Judges).
+  - G3 ✅ all 23 Judges documents, verse tap + lexicon panel, no console errors.
+  - G5 app test 104/104 (one run hit a timing flake on the picker's Escape check; the rerun passed). Scroll test 0
+    failures; word-study regression 0 failures.
+  - English-in-verse: 0 bad in every Judges chapter. Cyrillic scan 0.
+  - Family audit 0 / 0 and Strong's-definition check 0 in all eleven OT books.

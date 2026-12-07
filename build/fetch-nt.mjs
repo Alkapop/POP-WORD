@@ -29,7 +29,9 @@ const API = {
   '1thessalonians': '1 thessalonians', '2thessalonians': '2 thessalonians',
   '1timothy': '1 timothy', '2timothy': '2 timothy',
   '1peter': '1 peter', '2peter': '2 peter',
-  '1john': '1 john', '2john': '2 john', '3john': '3 john'
+  '1john': '1 john', '2john': '2 john', '3john': '3 john',
+  '1samuel': '1 samuel', '2samuel': '2 samuel', '1kings': '1 kings', '2kings': '2 kings',
+  '1chronicles': '1 chronicles', '2chronicles': '2 chronicles', songofsolomon: 'song of solomon'
 };
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
