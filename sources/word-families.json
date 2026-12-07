@@ -7719,7 +7719,8 @@
       "english": [
         "sing",
         "song",
-        "songs"
+        "songs",
+        "sing praise"
       ],
       "intro": "שִׁיר (shir) is to sing — ‘I will sing to Yahweh’ (Exodus 15:1); its noun שִׁיר / שִׁירָה (shir, shirah) is a song — the first song in the Bible is the Song of the Sea, and Laban spoke of sending Jacob off ‘with songs’ (Genesis 31:27). זִמְרָת (zimrat) is music, a song of praise, especially with instruments — ‘Yah is my strength and song’ (Exodus 15:2). Shir is the song sung; zimrah is music offered as praise. Its cousins in the joy family, רָנַן (ranan) and רִנָּה (rinnah), are the ringing shout.",
       "members": [
@@ -7740,6 +7741,12 @@
           "sense": "Music, a song of praise.",
           "anchor": "Exodus 15:2",
           "en": "song"
+        },
+        {
+          "strongs": "H2167",
+          "sense": "זָמַר (zamar) — to make music, to sing praise with instruments; paired with שִׁיר in Deborah's song: ‘I will sing … I will sing praise’.",
+          "anchor": "Judges 5:3",
+          "en": "sing praise"
         }
       ]
     },
@@ -8474,6 +8481,12 @@
           "strongs": "H5828",
           "sense": "Help, a helper.",
           "anchor": "Exodus 18:4",
+          "en": "help"
+        },
+        {
+          "strongs": "H5833",
+          "sense": "עֶזְרָה (ezrah) — help, aid; the help Meroz refused to bring to Yahweh against the mighty.",
+          "anchor": "Judges 5:23",
           "en": "help"
         }
       ]
