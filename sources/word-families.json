@@ -8530,7 +8530,8 @@
         "sign",
         "token",
         "wonders",
-        "pole"
+        "pole",
+        "incomprehensible"
       ],
       "intro": "Three Hebrew words describe God’s marvellous acts. אוֹת (ot) is a sign, a token, a signal that points beyond itself — the lights ‘for signs’ (Genesis 1:14), the rainbow as the ‘token’ of the covenant (9:12), and the sign God gives Moses (Exodus 3:12; 4:8). מוֹפֵת (mopheth) is a wonder, a portent, a startling event that shows God’s power — ‘all the wonders’ Moses must do before Pharaoh (Exodus 4:21). פָּלָא (pala) is to be extraordinary, beyond human ability — ‘Is anything too hard for Yahweh?’ (Genesis 18:14), and God’s ‘wonders’ in Egypt (Exodus 3:20). A sign teaches, a wonder startles, and pala marks what only God can do.",
       "members": [
@@ -8563,6 +8564,12 @@
           "sense": "A banner, signal pole — something raised high to be seen.",
           "anchor": "Numbers 21:8",
           "en": "pole"
+        },
+        {
+          "strongs": "H6383",
+          "sense": "פִּלְאִי (pili) — wonderful, beyond understanding; the angel's name is ‘too wonderful’ to be known, from the same root as פֶּלֶא (wonder).",
+          "anchor": "Judges 13:18",
+          "en": "incomprehensible"
         }
       ]
     },
