@@ -6260,6 +6260,43 @@
       ]
     },
     {
+      "id": "sleep-hebrew",
+      "name": "Sleep & Deep Sleep",
+      "lang": "Hebrew",
+      "english": [
+        "sleep",
+        "slept",
+        "deep sleep"
+      ],
+      "intro": "English ‘sleep’ hides several Hebrew words. יָשֵׁן (yashen) is ordinary sleeping, and because a sleeper is slack it can also mean ‘grown old, long kept’; שֵׁנָה (shenah) is the noun, sleep itself; תַּרְדֵּמָה (tardemah) is the deep sleep or trance God sends — on Adam (Genesis 2:21) and on Abram at the covenant (Genesis 15:12); רָדַם (radam) is to be stunned, dead asleep — Sisera before Jael's tent peg (Judges 4:21). Ordinary rest, God-given trance and fatal stupor are different things.",
+      "members": [
+        {
+          "strongs": "H3462",
+          "sense": "יָשֵׁן (yashen) — to sleep; by extension to be slack, to grow old or stale (‘long kept’ grain, an ‘old’ disease).",
+          "anchor": "Genesis 41:5",
+          "en": "slept"
+        },
+        {
+          "strongs": "H8142",
+          "sense": "שֵׁנָה (shenah) — sleep, the noun; Jacob woke ‘out of his sleep’ at Bethel.",
+          "anchor": "Genesis 28:16",
+          "en": "sleep"
+        },
+        {
+          "strongs": "H8639",
+          "sense": "תַּרְדֵּמָה (tardemah) — a deep sleep or trance sent by God: Adam's side opened, Abram's covenant vision.",
+          "anchor": "Genesis 2:21",
+          "en": "deep sleep"
+        },
+        {
+          "strongs": "H7290",
+          "sense": "רָדַם (radam) — to be stunned with sleep, dead asleep; Sisera exhausted in Jael's tent, Jonah in the ship.",
+          "anchor": "Judges 4:21",
+          "en": "deep sleep"
+        }
+      ]
+    },
+    {
       "id": "circumcise-hebrew",
       "name": "Circumcise & Uncircumcised",
       "lang": "Hebrew",
