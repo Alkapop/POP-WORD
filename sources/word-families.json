@@ -3347,6 +3347,12 @@
           "sense": "To be good, go well (verb).",
           "anchor": "Numbers 11:18",
           "en": "well"
+        },
+        {
+          "strongs": "H4315",
+          "sense": "מֵיטָב (meitav) — the best, the best part (from יָטַב, to be good).",
+          "anchor": "1 Samuel 15:9",
+          "en": "best"
         }
       ]
     },
@@ -3866,6 +3872,12 @@
           "strongs": "H4410",
           "sense": "מְלוּכָה (melukhah) — kingship, royal rule, the kingdom as office (from מָלַךְ, to reign).",
           "anchor": "1 Samuel 10:16",
+          "en": "kingdom"
+        },
+        {
+          "strongs": "H4468",
+          "sense": "מַמְלָכוּת (mamlakhut) — kingdom, royal rule, reign.",
+          "anchor": "1 Samuel 15:28",
           "en": "kingdom"
         }
       ]
@@ -4475,6 +4487,12 @@
           "sense": "חֶמְדָּה (chemdah) — what is desired, precious, delightful (from חָמַד, to desire).",
           "anchor": "1 Samuel 9:20",
           "en": "desirable"
+        },
+        {
+          "strongs": "H2656",
+          "sense": "חֵפֶץ (chephets) — delight, pleasure, desire; what one takes pleasure in.",
+          "anchor": "1 Samuel 15:22",
+          "en": "delight"
         }
       ]
     },
@@ -4520,6 +4538,37 @@
           "sense": "Sorrow, grief.",
           "anchor": "Genesis 42:38",
           "en": "sorrow"
+        }
+      ]
+    },
+    {
+      "id": "relent-hebrew",
+      "name": "Regret, Relent & Comfort",
+      "lang": "Hebrew",
+      "english": [
+        "repent",
+        "grieves",
+        "grieved",
+        "sorry",
+        "relent",
+        "relented",
+        "comfort",
+        "comforted",
+        "comforting"
+      ],
+      "intro": "One Hebrew root lies behind English ‘repent’, ‘grieve’, ‘be sorry’, ‘relent’ and ‘comfort’. נָחַם (nacham) is first to breathe deeply, sigh: so to feel sorrow or regret, to change one's course (relent), or to be consoled and to console. ‘Yahweh was sorry that he had made man’ (Genesis 6:6); ‘It grieves me that I have set up Saul’ (1 Samuel 15:11); yet ‘he is not a man, that he should repent’ (1 Samuel 15:29). נִחוּם is comfort, consolation. Context decides whether נָחַם is grief, a change of action, or comfort; it is different from שׁוּב, to turn back (the return family).",
+      "members": [
+        {
+          "strongs": "H5162",
+          "sense": "נָחַם (nacham) — to sigh; to be sorry, regret, relent; to be comforted, to comfort.",
+          "anchor": "1 Samuel 15:29",
+          "en": "repent"
+        },
+        {
+          "strongs": "H5150",
+          "sense": "נִחוּם (nichum) — comfort, consolation, compassion.",
+          "anchor": "Zechariah 1:13",
+          "en": "comforting"
         }
       ]
     },
@@ -4835,6 +4884,12 @@
           "sense": "Willing, generous; noble, a noble.",
           "anchor": "Exodus 35:22",
           "en": "willing-hearted"
+        },
+        {
+          "strongs": "H14",
+          "sense": "אָבָה (avah) — to be willing, consent, agree.",
+          "anchor": "1 Samuel 15:9",
+          "en": "willing"
         }
       ]
     },
@@ -6414,6 +6469,12 @@
           "sense": "אֹזֶן (ozen) — the ear; to ‘uncover the ear’ is to reveal something.",
           "anchor": "1 Samuel 3:11",
           "en": "ears"
+        },
+        {
+          "strongs": "H7181",
+          "sense": "קָשַׁב (qashav) — to listen closely, pay attention, heed.",
+          "anchor": "1 Samuel 15:22",
+          "en": "listen"
         }
       ]
     },
@@ -7884,6 +7945,12 @@
           "sense": "מָאַס (maas) — to reject, refuse, cast away; to loathe.",
           "anchor": "1 Samuel 8:7",
           "en": "rejected"
+        },
+        {
+          "strongs": "H5240",
+          "sense": "נְמִבְזֶה (nemibzeh) — despised, worthless, vile (from בָּזָה).",
+          "anchor": "1 Samuel 15:9",
+          "en": "vile"
         }
       ]
     },
@@ -8304,6 +8371,40 @@
           "sense": "Praise, rejoicing — a celebration of thanksgiving, especially for harvest.",
           "anchor": "Leviticus 19:24",
           "en": "praise"
+        }
+      ]
+    },
+    {
+      "id": "bow-hebrew",
+      "name": "Bow Down & Worship",
+      "lang": "Hebrew",
+      "english": [
+        "worship",
+        "worshiped",
+        "bowed",
+        "bow",
+        "bows down",
+        "bowed down"
+      ],
+      "intro": "English ‘worship’ and ‘bow’ hide several Hebrew words, all about the body. שָׁחָה (shachah) is to bow low, fall face down: the main Old Testament word for worship, used for bowing to God and to people. קָדַד (qadad) is to bow the head: Abraham's servant ‘bowed his head, and worshiped’ (Genesis 24:26). כָּרַע (kara) is to bend the knee, kneel, crouch. קָדַד bows the head, כָּרַע bends the knee, שָׁחָה goes all the way to the ground. Worship in Hebrew is a posture before it is a song.",
+      "members": [
+        {
+          "strongs": "H7812",
+          "sense": "שָׁחָה (shachah) — to bow down, prostrate oneself; to worship.",
+          "anchor": "1 Samuel 15:25",
+          "en": "worship"
+        },
+        {
+          "strongs": "H6915",
+          "sense": "קָדַד (qadad) — to bow the head in reverence.",
+          "anchor": "Genesis 24:26",
+          "en": "bowed"
+        },
+        {
+          "strongs": "H3766",
+          "sense": "כָּרַע (kara) — to bend the knee, kneel, bow down, crouch.",
+          "anchor": "Judges 7:5",
+          "en": "bows down"
         }
       ]
     },
@@ -9949,6 +10050,12 @@
           "sense": "טָלֶה (taleh) — a young lamb, still suckling.",
           "anchor": "1 Samuel 7:9",
           "en": "lamb"
+        },
+        {
+          "strongs": "H3733",
+          "sense": "כַּר (kar) — a young ram, a fat lamb.",
+          "anchor": "1 Samuel 15:9",
+          "en": "lambs"
         }
       ]
     },
