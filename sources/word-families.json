@@ -3489,6 +3489,12 @@
           "sense": "Generations, family history; the order of birth.",
           "anchor": "Genesis 2:4",
           "en": "generations"
+        },
+        {
+          "strongs": "H8622",
+          "sense": "תְּקוּפָה (tequphah) — a circuit, the turning of the year or of a season; ‘when the time had come round’.",
+          "anchor": "1 Samuel 1:20",
+          "en": "time"
         }
       ]
     },
@@ -6938,6 +6944,34 @@
       ]
     },
     {
+      "id": "ask-hebrew",
+      "name": "Ask, Request & Lend",
+      "lang": "Hebrew",
+      "english": [
+        "ask",
+        "asked",
+        "request",
+        "petition",
+        "lent",
+        "given"
+      ],
+      "intro": "English ‘ask’ usually renders שָׁאַל (shaal): to ask a question, to inquire of God, to request, and in one form to ‘make asked’, that is, to lend or give over. Its noun שְׁאֵלָה (sheelah) is the thing asked, a petition. 1 Samuel is built on this root: Hannah asks for a son and names him Samuel, ‘because I have asked him of Yahweh’ (1:20); she then gives back the one she asked for (1:28); and Israel asks for a king and is given שָׁאוּל, Saul, whose name means ‘asked for’. Asking is different from seeking (דָּרַשׁ, בָּקַשׁ, in the pray family), which is to search out God or His will.",
+      "members": [
+        {
+          "strongs": "H7592",
+          "sense": "שָׁאַל (shaal) — to ask, inquire, request, demand; in the hiphil, to grant what was asked, to lend or give over.",
+          "anchor": "1 Samuel 1:27",
+          "en": "asked"
+        },
+        {
+          "strongs": "H7596",
+          "sense": "שְׁאֵלָה (sheelah) — a petition, the thing requested; also a loan.",
+          "anchor": "1 Samuel 1:27",
+          "en": "petition"
+        }
+      ]
+    },
+    {
       "id": "prophet-hebrew",
       "name": "Prophet & Prophesy",
       "lang": "Hebrew",
@@ -7597,6 +7631,12 @@
           "strongs": "H7937",
           "sense": "שָׁכַר (shakar): to become drunk, to drink one's fill — the verb of שֵׁכָר ‘strong drink’",
           "anchor": "Deuteronomy 32:42",
+          "en": "drunk"
+        },
+        {
+          "strongs": "H7910",
+          "sense": "שִׁכּוֹר (shikkor) — drunk, intoxicated; a drunkard.",
+          "anchor": "1 Samuel 1:13",
           "en": "drunk"
         }
       ]
