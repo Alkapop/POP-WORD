@@ -6128,6 +6128,12 @@
           "sense": "יָשַׁב (yashav) — to sit, to stay, to live, to dwell; the everyday word for settling down in a place.",
           "anchor": "2 Samuel 2:3",
           "en": "lived"
+        },
+        {
+          "strongs": "H4186",
+          "sense": "מוֹשָׁב (moshav) — a seat, a dwelling; the place where people live, and those who live there.",
+          "anchor": "2 Samuel 9:12",
+          "en": "lived"
         }
       ]
     },
@@ -9462,6 +9468,36 @@
           "sense": "מַדְוֶה (madveh) — disease, a sickness that weakens and wastes.",
           "anchor": "Deuteronomy 7:15",
           "en": "diseases"
+        }
+      ]
+    },
+    {
+      "id": "lame-hebrew",
+      "name": "Lame & Limping",
+      "lang": "Hebrew",
+      "english": [
+        "lame",
+        "limped"
+      ],
+      "intro": "English ‘lame’ hides more than one Hebrew word. פִּסֵּחַ (pisseach) is the ordinary word for a lame person, one who cannot walk well, barred from priestly service (Leviticus 21:18) yet welcomed to the king's table (2 Samuel 9:13). נָכֶה (nakheh) means ‘smitten’, struck or crippled, describing the injury that made Mephibosheth lame (2 Samuel 9:3). צָלַע (tsala) is to limp, to walk lopsided, as Jacob limped after wrestling with God (Genesis 32:31).",
+      "members": [
+        {
+          "strongs": "H6455",
+          "sense": "פִּסֵּחַ (pisseach) — lame, crippled in the feet.",
+          "anchor": "2 Samuel 9:13",
+          "en": "lame"
+        },
+        {
+          "strongs": "H5223",
+          "sense": "נָכֶה (nakheh) — smitten, struck, crippled; of the spirit, broken.",
+          "anchor": "2 Samuel 9:3",
+          "en": "lame"
+        },
+        {
+          "strongs": "H6760",
+          "sense": "צָלַע (tsala) — to limp, to walk unevenly.",
+          "anchor": "Genesis 32:31",
+          "en": "limped"
         }
       ]
     },
