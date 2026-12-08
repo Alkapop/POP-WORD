@@ -6892,6 +6892,12 @@
           "sense": "To become poor — to sink low, to be made weak.",
           "anchor": "Leviticus 25:25",
           "en": "becomes poor"
+        },
+        {
+          "strongs": "H7533",
+          "sense": "רָצַץ (ratsats) — to crush, break in pieces; to oppress harshly.",
+          "anchor": "1 Samuel 12:3",
+          "en": "oppressed"
         }
       ]
     },
@@ -7838,6 +7844,46 @@
           "sense": "נָטַשׁ (natash) — to let go, leave, cast off, abandon; to let lie fallow.",
           "anchor": "Deuteronomy 32:15",
           "en": "abandoned"
+        }
+      ]
+    },
+    {
+      "id": "vain-hebrew",
+      "name": "Vain, Empty & Worthless",
+      "lang": "Hebrew",
+      "english": [
+        "vain",
+        "vanities",
+        "vanity",
+        "empty",
+        "formless",
+        "worthless"
+      ],
+      "intro": "English ‘vain’ and ‘empty’ hide several Hebrew words. תֹּהוּ (tohu) is formlessness, a desert waste, nothing: the earth was ‘formless’ (Genesis 1:2), and idols are ‘vain things which can’t profit’ (1 Samuel 12:21). הֶבֶל (hevel) is breath, vapour, what vanishes: idols are ‘vanities’ (Deuteronomy 32:21), and Ecclesiastes cries ‘vanity of vanities’. שָׁוְא (shav) is emptiness that deceives, falsehood: taking God's name ‘in vain’ (Exodus 20:7). רִיק (riq) is empty, for nothing: sowing seed ‘in vain’ (Leviticus 26:16). תֹּהוּ is shapeless, הֶבֶל fleeting, שָׁוְא false, רִיק fruitless.",
+      "members": [
+        {
+          "strongs": "H8414",
+          "sense": "תֹּהוּ (tohu) — formlessness, emptiness, a waste; what is nothing and useless.",
+          "anchor": "1 Samuel 12:21",
+          "en": "vain"
+        },
+        {
+          "strongs": "H1892",
+          "sense": "הֶבֶל (hevel) — breath, vapour; what is fleeting and empty, vanity.",
+          "anchor": "Deuteronomy 32:21",
+          "en": "vanities"
+        },
+        {
+          "strongs": "H7723",
+          "sense": "שָׁוְא (shav) — emptiness, falsehood; what is worthless or deceptive; in vain.",
+          "anchor": "Exodus 20:7",
+          "en": "vain"
+        },
+        {
+          "strongs": "H7385",
+          "sense": "רִיק (riq) — emptiness; something worthless; for nothing, in vain.",
+          "anchor": "Leviticus 26:16",
+          "en": "vain"
         }
       ]
     },

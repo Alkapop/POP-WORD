@@ -4,8 +4,8 @@
    - Data files carry a content hash (?v=…), so once cached they never change: cache-first.
    - The page and the catalog are network-first, so a new deploy shows up on the next visit.
    Only runs on http(s); opening index.html from disk (file://) never uses it. */
-var VERSION = 'e3dd5a55b5';
-var SHELL = ["./","index.html","css/style.css?v=6d0d74cbf7","js/app.js?v=a5fc2db8fb","js/icons.js?v=2a76b7e4a0","js/loader.js?v=72289e0303","js/music.js?v=7846706518","js/nav.js?v=095a26d43f","js/render.js?v=0e90c42471","js/scroll.js?v=407e365a07","js/search.js?v=5c26d613e3","js/sound.js?v=dd979ce71c","data/registry.js?v=be3f001f6e","manifest.webmanifest?v=42becaf3ca","data/catalog.js?v=5f94bf2655","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png"];
+var VERSION = '636a33f39b';
+var SHELL = ["./","index.html","css/style.css?v=6d0d74cbf7","js/app.js?v=a5fc2db8fb","js/icons.js?v=2a76b7e4a0","js/loader.js?v=72289e0303","js/music.js?v=7846706518","js/nav.js?v=095a26d43f","js/render.js?v=0e90c42471","js/scroll.js?v=407e365a07","js/search.js?v=5c26d613e3","js/sound.js?v=dd979ce71c","data/registry.js?v=be3f001f6e","manifest.webmanifest?v=42becaf3ca","data/catalog.js?v=4199c0f5be","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png"];
 var SHELL_CACHE = 'popword-shell-' + VERSION;
 var DATA_CACHE = 'popword-data-v1';
 
