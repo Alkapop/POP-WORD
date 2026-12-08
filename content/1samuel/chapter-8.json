@@ -1,0 +1,1290 @@
+{
+  "type": "chapterStudy",
+  "book": "1 Samuel",
+  "chapter": 8,
+  "chapterTitle": "Give Us a King",
+  "themeTitle": "“They Have Rejected Me as the King over Them”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "When Samuel was old, he made his sons judges over Israel.",
+      "understanding": "וַיָּשֶׂם אֶת־בָּנָיו שֹׁפְטִים לְיִשְׂרָאֵל, “When Samuel was old, he made his sons judges over Israel.” — שְׁמוּאֵל, Samuel; זָקֵן, old; שׂוּם, made — appointed; בֵּן, sons; שָׁפַט (shaphat), from the Hebrew judge family: judges — to judge and lead; it differs from its siblings דִּין (to plead) and מִשְׁפָּט (justice, v. 3); יִשְׂרָאֵל, Israel. Samuel repeats Eli's mistake: he gives office to sons who are not fit for it.",
+      "words": [
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H2204",
+          "hebrew": "זָקֵן",
+          "translit": "zâqên",
+          "english": "old"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "made"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judges"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "Now the name of his firstborn was Joel; and the name of his second, Abijah. They were judges in Beersheba.",
+      "understanding": "וַיְהִי שֶׁם־בְּנוֹ הַבְּכוֹר יוֹאֵל, “Now the name of his firstborn was Joel; and the name of his second, Abijah. They were judges in Beersheba.” — שֵׁם, name — twice; בְּכוֹר (bekhor), from the Hebrew firstborn family: firstborn; it differs from רֵאשִׁית, the first part; יוֹאֵל, Joel — ‘Yahweh is God’; מִשְׁנֶה, second; אֲבִיָּה, Abijah — ‘Yahweh is my father’: good names, bad lives; שָׁפַט (shaphat), from the Hebrew judge family: judges; בְּאֵר שֶׁבַע, Beersheba — far to the south, away from their father's eye.",
+      "words": [
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H1060",
+          "hebrew": "בְּכוֹר",
+          "translit": "bᵉkôwr",
+          "english": "firstborn"
+        },
+        {
+          "strongs": "H3100",
+          "hebrew": "יוֹאֵל",
+          "translit": "Yôwʼêl",
+          "english": "Joel"
+        },
+        {
+          "strongs": "H4932",
+          "hebrew": "מִשְׁנֶה",
+          "translit": "mishneh",
+          "english": "second"
+        },
+        {
+          "strongs": "H29",
+          "hebrew": "אֲבִיָּה",
+          "translit": "ʼĂbîyâh",
+          "english": "Abijah"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judges"
+        },
+        {
+          "strongs": "H884",
+          "hebrew": "בְּאֵר שֶׁבַע",
+          "translit": "Bᵉʼêr Shebaʻ",
+          "english": "Beersheba"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "His sons didn’t walk in his ways, but turned away after dishonest gain, took bribes, and perverted justice.",
+      "understanding": "וַיִּטּוּ מִשְׁפָּט, “His sons didn’t walk in his ways, but turned away after dishonest gain, took bribes, and perverted justice.” — בֵּן, sons; הָלַךְ, walk; דֶּרֶךְ, ways; נָטָה, turned away — and ‘perverted’: the same verb twice: they bent toward gain and bent justice; אַחַר, after; בֶּצַע, dishonest gain — profit cut off unjustly; לָקַח, took; שַׁחַד, bribes — forbidden in Exodus 23:8 and Deuteronomy 16:19; מִשְׁפָּט (mishpat), from the Hebrew judge family: justice — the verdict that should be straight; it differs from שָׁפַט, the act of judging. Judges who take bribes are the opposite of judges.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walk"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "ways"
+        },
+        {
+          "strongs": "H5186",
+          "hebrew": "נָטָה",
+          "translit": "nâṭâh",
+          "english": "turned away"
+        },
+        {
+          "strongs": "H310",
+          "hebrew": "אַחַר",
+          "translit": "ʼachar",
+          "english": "after"
+        },
+        {
+          "strongs": "H1215",
+          "hebrew": "בֶּצַע",
+          "translit": "betsaʻ",
+          "english": "dishonest gain"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        },
+        {
+          "strongs": "H7810",
+          "hebrew": "שַׁחַד",
+          "translit": "shachad",
+          "english": "bribes"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "justice"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "Then all the elders of Israel gathered themselves together and came to Samuel to Ramah.",
+      "understanding": "וַיִּתְקַבְּצוּ כֹּל זִקְנֵי יִשְׂרָאֵל, “Then all the elders of Israel gathered themselves together and came to Samuel to Ramah.” — זָקֵן, elders; יִשְׂרָאֵל, Israel; קָבַץ (qavats), from the Hebrew gather family: gathered — assembled together; it differs from אָסַף, to collect; בּוֹא, came; שְׁמוּאֵל, Samuel; רָמָה, Ramah. The leaders act together: this is a national request, not a riot.",
+      "words": [
+        {
+          "strongs": "H2205",
+          "hebrew": "זָקֵן",
+          "translit": "zâqên",
+          "english": "elders"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H6908",
+          "hebrew": "קָבַץ",
+          "translit": "qâbats",
+          "english": "gathered"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H7414",
+          "hebrew": "רָמָה",
+          "translit": "Râmâh",
+          "english": "Ramah"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "They said to him, “Behold, you are old, and your sons don’t walk in your ways. Now make us a king to judge us like all the nations.”",
+      "understanding": "שִׂימָה־לָּנוּ מֶלֶךְ לְשָׁפְטֵנוּ כְּכָל־הַגּוֹיִם, “They said to him, “Behold, you are old, and your sons don’t walk in your ways. Now make us a king to judge us like all the nations.”” — זָקֵן, old; בֵּן, sons; הָלַךְ, walk; דֶּרֶךְ, ways; שׂוּם, make — ‘set over us’, the very word of Deuteronomy 17:14-15; מֶלֶךְ (melekh), from the Hebrew rule family: king — it differs from its siblings מָשַׁל (to rule) and שֹׁפֵט (a judge); שָׁפַט (shaphat), from the Hebrew judge family: judge — to lead and rule; גּוֹי (goy), from the Hebrew nation family: nations — the Gentile peoples; it differs from עַם, God's people: Israel was called to be different from the nations, and now asks to be like them.",
+      "words": [
+        {
+          "strongs": "H2204",
+          "hebrew": "זָקֵן",
+          "translit": "zâqên",
+          "english": "old"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walk"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "ways"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "make"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judge"
+        },
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nations"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "But the thing displeased Samuel, when they said, “Give us a king to judge us.” Samuel prayed to Yahweh.",
+      "understanding": "תְּנָה־לָּנוּ מֶלֶךְ לְשָׁפְטֵנוּ, “But the thing displeased Samuel, when they said, “Give us a king to judge us.”\nSamuel prayed to Yahweh.” — יְהֹוָה, from the god-names family: Yahweh; דָּבָר (davar), from the Hebrew word family: thing; רָעַע (raa), from the Hebrew evil family: displeased — ‘it was evil in Samuel's eyes’; it differs from רַע, evil as a noun; שְׁמוּאֵל, Samuel; נָתַן, Give; מֶלֶךְ (melekh), from the Hebrew rule family: king; שָׁפַט (shaphat), from the Hebrew judge family: judge; פָּלַל (palal), from the Hebrew pray family: prayed — Samuel takes his hurt to God before he answers.",
+      "words": [
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "thing"
+        },
+        {
+          "strongs": "H7489",
+          "hebrew": "רָעַע",
+          "translit": "râʻaʻ",
+          "english": "displeased"
+        },
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "Give"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judge"
+        },
+        {
+          "strongs": "H6419",
+          "hebrew": "פָּלַל",
+          "translit": "pâlal",
+          "english": "prayed"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Yahweh said to Samuel, “Listen to the voice of the people in all that they tell you; for they have not rejected you, but they have rejected me as the king over them.",
+      "understanding": "כִּי־אֹתִי מָאֲסוּ מִמְּלֹךְ עֲלֵיהֶם, “Yahweh said to Samuel, “Listen to the voice of the people in all that they tell you; for they have not rejected you, but they have rejected me as the king over them.” — יְהֹוָה, from the god-names family: Yahweh; שְׁמוּאֵל, Samuel; שָׁמַע (shama), from the Hebrew hear family: Listen; קוֹל, voice; עַם (am), from the Hebrew nation family: people; אָמַר, tell; מָאַס (maas), from the Hebrew despise family: rejected — twice: to refuse and cast away; it differs from its siblings בָּזָה (to despise) and נָאַץ (to scorn): rejection is a decision; מָלַךְ (malakh), from the Hebrew rule family: king — ‘from reigning over them’: the verb of reigning; it differs from its sibling מֶלֶךְ, the king himself. God, not Samuel, is the one rejected.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "Listen"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "tell"
+        },
+        {
+          "strongs": "H3988",
+          "hebrew": "מָאַס",
+          "translit": "mâʼaç",
+          "english": "rejected"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "king"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "According to all the works which they have done since the day that I brought them up out of Egypt even to this day, in that they have forsaken me, and served other gods, so they also do to you.",
+      "understanding": "וַיַּעַזְבֻנִי וַיַּעַבְדוּ אֱלֹהִים אֲחֵרִים, “According to all the works which they have done since the day that I brought them up out of Egypt even to this day, in that they have forsaken me, and served other gods, so they also do to you.” — מַעֲשֶׂה (maaseh), from the Hebrew work family: works — their deeds; with עָבַד (avad), from the same work family: served — what they did and whom they served; עָשָׂה (asah), from the Hebrew create family: done — and ‘do’; יוֹם (yom), from the Hebrew time family: day — twice; עָלָה, brought up; מִצְרַיִם, Egypt; עָזַב (azav), from the Hebrew forsake family: forsaken — to leave and abandon; it differs from נָטַשׁ, to let go; אֱלֹהִים (Elohim), from the god-names family: gods; אַחֵר, other. Israel's whole history is one of forsaking God; Samuel shares God's experience.",
+      "words": [
+        {
+          "strongs": "H4639",
+          "hebrew": "מַעֲשֶׂה",
+          "translit": "maʻăseh",
+          "english": "works"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "done"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "brought"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H5800",
+          "hebrew": "עָזַב",
+          "translit": "ʻâzab",
+          "english": "forsaken"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "served"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "gods"
+        },
+        {
+          "strongs": "H312",
+          "hebrew": "אַחֵר",
+          "translit": "ʼachêr",
+          "english": "other"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Now therefore listen to their voice. However you shall protest solemnly to them, and shall show them the way of the king who will reign over them.”",
+      "understanding": "וְהִגַּדְתָּ לָהֶם מִשְׁפַּט הַמֶּלֶךְ, “Now therefore listen to their voice. However you shall protest solemnly to them, and shall show them the way of the king who will reign over them.”” — שָׁמַע (shama), from the Hebrew hear family: listen; קוֹל, voice; עוּד (ud), from the Hebrew witness family: protest solemnly — ‘testify, testify against them’: warn them as a witness; it differs from עֵד, the witness himself; נָגַד, show; מִשְׁפָּט (mishpat), from the Hebrew judge family: way — ‘the justice of the king’, his rights and customs: they wanted a king to ‘judge’ them; here is how he will ‘judge’; מֶלֶךְ (melekh), from the Hebrew rule family: king — with מָלַךְ, reign, from the same rule family: the king and his reigning.",
+      "words": [
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H5749",
+          "hebrew": "עוּד",
+          "translit": "ʻûwd",
+          "english": "protest solemnly"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "show"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "way"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "reign"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Samuel told all Yahweh’s words to the people who asked him for a king.",
+      "understanding": "הַשֹּׁאֲלִים מֵאִתּוֹ מֶלֶךְ, “Samuel told all Yahweh’s words to the people who asked him for a king.” — יְהֹוָה, from the god-names family: Yahweh; שְׁמוּאֵל, Samuel; אָמַר, told; דָּבָר (davar), from the Hebrew word family: words; עַם (am), from the Hebrew nation family: people; שָׁאַל (shaal), from the Hebrew ask family: asked — Hannah ‘asked’ for a son and gave him to God; Israel ‘asks’ for a king, and will receive Saul, ‘Asked-for’; it differs from דָּרַשׁ, to seek God; מֶלֶךְ (melekh), from the Hebrew rule family: king.",
+      "words": [
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "told"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H7592",
+          "hebrew": "שָׁאַל",
+          "translit": "shâʼal",
+          "english": "asked"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "He said, “This will be the way of the king who shall reign over you: he will take your sons, and appoint them as his servants, for his chariots, and to be his horsemen; and they will run before his chariots.",
+      "understanding": "אֶת־בְּנֵיכֶם יִקָּח, “He said, “This will be the way of the king who shall reign over you: he will take your sons, and appoint them as his servants, for his chariots, and to be his horsemen; and they will run before his chariots.” — מִשְׁפָּט (mishpat), from the Hebrew judge family: way; מֶלֶךְ (melekh), from the Hebrew rule family: king; with מָלַךְ (malakh), from the same rule family: reign; לָקַח, take — the key word of the speech, four times in v. 11-17: a king takes; בֵּן, sons; שׂוּם, appoint; מֶרְכָּבָה, chariots — twice; פָּרָשׁ, horsemen; רוּץ, run — runners before the chariot, a sign of royal pomp (2 Samuel 15:1).",
+      "words": [
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "way"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "reign"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "appoint"
+        },
+        {
+          "strongs": "H4818",
+          "hebrew": "מֶרְכָּבָה",
+          "translit": "merkâbâh",
+          "english": "chariots"
+        },
+        {
+          "strongs": "H6571",
+          "hebrew": "פָּרָשׁ",
+          "translit": "pârâsh",
+          "english": "horsemen"
+        },
+        {
+          "strongs": "H7323",
+          "hebrew": "רוּץ",
+          "translit": "rûwts",
+          "english": "run"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "He will appoint them to him for captains of thousands, and captains of fifties; and he will assign some to plow his ground, and to reap his harvest, and to make his instruments of war, and the instruments of his chariots.",
+      "understanding": "וְלַעֲשׂוֹת כְּלֵי־מִלְחַמְתּוֹ, “He will appoint them to him for captains of thousands, and captains of fifties; and he will assign some to plow his ground, and to reap his harvest, and to make his instruments of war, and the instruments of his chariots.” — שׂוּם, appoint; שַׂר, captains — officers; אֶלֶף, thousands; חֲמִשִּׁים, fifties; חָרַשׁ (charash), from the Hebrew silence family: plow — the same letters as ‘to be silent’ (7:8), but here the other meaning, to cut furrows; it differs from דָּמַם, to be still; קָצַר, reap; קָצִיר, harvest; עָשָׂה (asah), from the Hebrew create family: make; כְּלִי, instruments — twice; מִלְחָמָה, war; רֶכֶב, chariots. Free farmers will become the king's labourers.",
+      "words": [
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "appoint"
+        },
+        {
+          "strongs": "H8269",
+          "hebrew": "שַׂר",
+          "translit": "sar",
+          "english": "captains"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousands"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifties"
+        },
+        {
+          "strongs": "H2790",
+          "hebrew": "חָרַשׁ",
+          "translit": "chârash",
+          "english": "plow"
+        },
+        {
+          "strongs": "H7114",
+          "hebrew": "קָצַר",
+          "translit": "qâtsar",
+          "english": "reap"
+        },
+        {
+          "strongs": "H7105",
+          "hebrew": "קָצִיר",
+          "translit": "qâtsîyr",
+          "english": "harvest"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H3627",
+          "hebrew": "כְּלִי",
+          "translit": "kᵉlîy",
+          "english": "instruments"
+        },
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "war"
+        },
+        {
+          "strongs": "H7393",
+          "hebrew": "רֶכֶב",
+          "translit": "rekeb",
+          "english": "chariots"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "He will take your daughters to be perfumers, to be cooks, and to be bakers.",
+      "understanding": "וְאֶת־בְּנוֹתֵיכֶם יִקָּח, “He will take your daughters to be perfumers, to be cooks, and to be bakers.” — בַּת, daughters; לָקַח, take; רַקָּחָה, perfumers — mixers of ointments; טַבָּחָה, cooks — literally ‘butchers’; אָפָה, bakers. The palace kitchen will be staffed with Israel's daughters.",
+      "words": [
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        },
+        {
+          "strongs": "H7548",
+          "hebrew": "רַקָּחָה",
+          "translit": "raqqâchâh",
+          "english": "perfumers"
+        },
+        {
+          "strongs": "H2879",
+          "hebrew": "טַבָּחָה",
+          "translit": "ṭabbâchâh",
+          "english": "cooks"
+        },
+        {
+          "strongs": "H644",
+          "hebrew": "אָפָה",
+          "translit": "ʼâphâh",
+          "english": "bakers"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "He will take your fields, your vineyards, and your olive groves, even their best, and give them to his servants.",
+      "understanding": "וְאֶת־שְׂדוֹתֵיכֶם וְאֶת־כַּרְמֵיכֶם, “He will take your fields, your vineyards, and your olive groves, even their best, and give them to his servants.” — שָׂדֶה, fields; כֶּרֶם, vineyards; זַיִת, olive groves; טוֹב (tov), from the Hebrew good family: best; לָקַח, take; נָתַן, give; עֶבֶד (eved), from the Hebrew servant family: servants — the king's officials. Land was God's gift to each family (Leviticus 25:23); the king will treat it as his to give away, as Ahab did with Naboth (1 Kings 21).",
+      "words": [
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "fields"
+        },
+        {
+          "strongs": "H3754",
+          "hebrew": "כֶּרֶם",
+          "translit": "kerem",
+          "english": "vineyards"
+        },
+        {
+          "strongs": "H2132",
+          "hebrew": "זַיִת",
+          "translit": "zayith",
+          "english": "olive groves"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "best"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "give"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "He will take one tenth of your seed, and of your vineyards, and give it to his officers, and to his servants.",
+      "understanding": "וְזַרְעֵיכֶם וְכַרְמֵיכֶם יַעְשֹׂר, “He will take one tenth of your seed, and of your vineyards, and give it to his officers, and to his servants.” — זֶרַע, seed — grain; כֶּרֶם, vineyards; עָשַׂר (asar), from the Hebrew tithe family: take one tenth — to tithe; it differs from its sibling מַעֲשֵׂר, the tithe itself: the tenth that belonged to God (Leviticus 27:30) will be demanded by a man; נָתַן, give; סָרִיס, officers — court officials; עֶבֶד (eved), from the Hebrew servant family: servants.",
+      "words": [
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "seed"
+        },
+        {
+          "strongs": "H3754",
+          "hebrew": "כֶּרֶם",
+          "translit": "kerem",
+          "english": "vineyards"
+        },
+        {
+          "strongs": "H6237",
+          "hebrew": "עָשַׂר",
+          "translit": "ʻâsar",
+          "english": "take one tenth"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "give"
+        },
+        {
+          "strongs": "H5631",
+          "hebrew": "סָרִיס",
+          "translit": "çârîyç",
+          "english": "officers"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "He will take your male servants, your female servants, your best young men, and your donkeys, and assign them to his own work.",
+      "understanding": "וְעָשָׂה לִמְלַאכְתּוֹ, “He will take your male servants, your female servants, your best young men, and your donkeys, and assign them to his own work.” — עֶבֶד (eved), from the Hebrew servant family: male servants — with שִׁפְחָה (shiphchah), from the same servant family: female servants — male and female slaves; טוֹב (tov), from the Hebrew good family: best; בָּחוּר (bachur), from the Hebrew choose family: young men — ‘the chosen ones’, men in their prime; it differs from בָּחַר, to choose; חֲמוֹר, donkeys; לָקַח, take; מְלָאכָה (melakhah), from the Hebrew work family: work — his business, his projects; it differs from עֲבֹדָה, service.",
+      "words": [
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "male servants"
+        },
+        {
+          "strongs": "H8198",
+          "hebrew": "שִׁפְחָה",
+          "translit": "shiphchâh",
+          "english": "female servants"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "best"
+        },
+        {
+          "strongs": "H970",
+          "hebrew": "בָּחוּר",
+          "translit": "bâchûwr",
+          "english": "young men"
+        },
+        {
+          "strongs": "H2543",
+          "hebrew": "חֲמוֹר",
+          "translit": "chămôwr",
+          "english": "donkeys"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        },
+        {
+          "strongs": "H4399",
+          "hebrew": "מְלָאכָה",
+          "translit": "mᵉlâʼkâh",
+          "english": "work"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "He will take one tenth of your flocks; and you will be his servants.",
+      "understanding": "וְאַתֶּם תִּהְיוּ־לוֹ לַעֲבָדִים, “He will take one tenth of your flocks; and you will be his servants.” — צֹאן, flocks; עָשַׂר (asar), from the Hebrew tithe family: take one tenth; עֶבֶד (eved), from the Hebrew servant family: servants — ‘you will be his slaves’: the nation God freed from slavery in Egypt chooses a new master.",
+      "words": [
+        {
+          "strongs": "H6629",
+          "hebrew": "צֹאן",
+          "translit": "tsôʼn",
+          "english": "flocks"
+        },
+        {
+          "strongs": "H6237",
+          "hebrew": "עָשַׂר",
+          "translit": "ʻâsar",
+          "english": "take one tenth"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "You will cry out in that day because of your king whom you will have chosen for yourselves; and Yahweh will not answer you in that day.”",
+      "understanding": "וּזְעַקְתֶּם בַּיּוֹם הַהוּא, “You will cry out in that day because of your king whom you will have chosen for yourselves; and Yahweh will not answer you in that day.”” — יְהֹוָה, from the god-names family: Yahweh; זָעַק (zaaq), from the Hebrew cry family: cry out — the cry of Israel in Egypt (Exodus 2:23), now against their own king; it differs from צָעַק, a shriek; יוֹם (yom), from the Hebrew time family: day — twice; מֶלֶךְ (melekh), from the Hebrew rule family: king; בָּחַר (bachar), from the Hebrew choose family: chosen — ‘whom you have chosen for yourselves’; it differs from its sibling בָּחוּר (v. 16), a chosen young man; עָנָה, answer — in the judges' days God answered their cry; this time He will not.",
+      "words": [
+        {
+          "strongs": "H2199",
+          "hebrew": "זָעַק",
+          "translit": "zâʻaq",
+          "english": "cry out"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H977",
+          "hebrew": "בָּחַר",
+          "translit": "bâchar",
+          "english": "chosen"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6030",
+          "hebrew": "עָנָה",
+          "translit": "ʻânâh",
+          "english": "answer"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "But the people refused to listen to the voice of Samuel; and they said, “No; but we will have a king over us,",
+      "understanding": "לֹּא כִּי אִם־מֶלֶךְ יִהְיֶה עָלֵינוּ, “But the people refused to listen to the voice of Samuel; and they said, “No; but we will have a king over us,” — עַם (am), from the Hebrew nation family: people; מָאֵן, refused; שָׁמַע (shama), from the Hebrew hear family: listen — they ‘refused to hear’ the voice of Samuel, the one God called to hear (3:10); קוֹל, voice; שְׁמוּאֵל, Samuel; מֶלֶךְ (melekh), from the Hebrew rule family: king.",
+      "words": [
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3985",
+          "hebrew": "מָאֵן",
+          "translit": "mâʼên",
+          "english": "refused"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "that we also may be like all the nations, and that our king may judge us, and go out before us, and fight our battles.”",
+      "understanding": "וְנִלְחַם אֶת־מִלְחֲמֹתֵנוּ, “that we also may be like all the nations, and that our king may judge us, and go out before us, and fight our battles.”” — גּוֹי (goy), from the Hebrew nation family: nations; מֶלֶךְ (melekh), from the Hebrew rule family: king; שָׁפַט (shaphat), from the Hebrew judge family: judge; יָצָא, go out; לָחַם, fight; מִלְחָמָה, battles — but in 7:10 God had fought their battle with thunder: ‘the battle is Yahweh's’ (17:47).",
+      "words": [
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nations"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judge"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H3898",
+          "hebrew": "לָחַם",
+          "translit": "lâcham",
+          "english": "fight"
+        },
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "battles"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "Samuel heard all the words of the people, and he rehearsed them in the ears of Yahweh.",
+      "understanding": "וַיְדַבְּרֵם בְּאָזְנֵי יְהוָה, “Samuel heard all the words of the people, and he rehearsed them in the ears of Yahweh.” — יְהֹוָה, from the god-names family: Yahweh; שְׁמוּאֵל, Samuel; שָׁמַע (shama), from the Hebrew hear family: heard — with אֹזֶן (ozen), from the same hear family: ears — Samuel hears the people and speaks into God's ears: the prophet stands between; דָּבָר (davar), from the Hebrew word family: words; עַם (am), from the Hebrew nation family: people; דָבַר, rehearsed — repeated.",
+      "words": [
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "heard"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "rehearsed"
+        },
+        {
+          "strongs": "H241",
+          "hebrew": "אֹזֶן",
+          "translit": "ʼôzen",
+          "english": "ears"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Yahweh said to Samuel, “Listen to their voice, and make them a king.” Samuel said to the men of Israel, “Everyone go to your own city.”",
+      "understanding": "וְהִמְלַכְתָּ לָהֶם מֶלֶךְ, “Yahweh said to Samuel, “Listen to their voice, and make them a king.”\nSamuel said to the men of Israel, “Everyone go to your own city.”” — יְהֹוָה, from the god-names family: Yahweh; שְׁמוּאֵל, Samuel — twice; שָׁמַע (shama), from the Hebrew hear family: Listen; קוֹל, voice; מָלַךְ (malakh), from the Hebrew rule family: king — ‘make a king reign over them’, the causative verb; it differs from מֶלֶךְ, the king; אֱנוֹשׁ (enosh), from the Hebrew man family: men; יִשְׂרָאֵל, Israel; הָלַךְ, go; עִיר, city. God gives them what they ask, which is sometimes the hardest answer.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "Listen"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "king"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "go"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Elders at Ramah",
+      "verseRef": "v. 4-5",
+      "image": "See the grey-bearded elders of every tribe standing at old Samuel's door, pointing toward the great kingdoms on the horizon with their palaces and chariots.",
+      "meaning": "“Now make us a king to judge us like all the nations.” (v. 5)."
+    },
+    {
+      "title": "A Hand That Takes",
+      "verseRef": "v. 11-17",
+      "image": "Picture a royal hand reaching into every Israelite home: taking sons for chariots, daughters for the kitchen, the best fields, a tenth of every flock, until the people themselves become servants.",
+      "meaning": "“He will take one tenth of your flocks; and you will be his servants.” (v. 17)."
+    },
+    {
+      "title": "A Rejected King",
+      "verseRef": "v. 7",
+      "image": "Imagine an empty throne in heaven, and a people turning their backs on it to look for a man to sit on an earthly one.",
+      "meaning": "“They have not rejected you, but they have rejected me as the king over them.” (v. 7)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Corrupt Sons (v. 1-3)",
+        "body": "Samuel appoints his sons as judges, but they take bribes and pervert justice."
+      },
+      {
+        "label": "The Request (v. 4-9)",
+        "body": "The elders ask for a king like the nations; God says they have rejected Him and tells Samuel to warn them."
+      },
+      {
+        "label": "The Ways of the King (v. 10-18)",
+        "body": "Samuel warns that a king will take their sons, daughters, land and produce, and make them servants."
+      },
+      {
+        "label": "Insistence and Consent (v. 19-22)",
+        "body": "The people refuse to listen; God tells Samuel to give them a king."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "A Reasonable Request?",
+        "paragraphs": [
+          "The elders had real reasons. Samuel was old, and “his sons didn’t walk in his ways, but turned away after dishonest gain, took bribes, and perverted justice.” (v. 3). The Philistine threat had not gone away. And Moses had foreseen a day when Israel would say, ‘I will set a king over me, like all the nations’, and had allowed it: “you shall surely set him king over yourselves, whom Yahweh your God chooses.” (Deuteronomy 17:15).",
+          "So was the request a sin? The text gives two answers that fit together. Kingship itself was not evil; God had planned a king from the line of Judah (Genesis 49:10) and Hannah had sung of “his king” and “his anointed” (2:10). But the motive was wrong: “like all the nations” (v. 5, 20), and a king to “fight our battles” (v. 20), as if Yahweh had not just fought for them at Mizpah. The sin was not wanting a king; it was wanting a king instead of God."
+        ]
+      },
+      {
+        "heading": "They Have Rejected Me",
+        "paragraphs": [
+          "Samuel was hurt: “the thing displeased Samuel” (v. 6). But he did the right thing: he prayed. God's answer moved the focus from Samuel to Himself: “they have not rejected you, but they have rejected me as the king over them.” (v. 7). It was the same pattern as always: “they have forsaken me, and served other gods, so they also do to you.” (v. 8).",
+          "Gideon had refused a crown with the words, “Yahweh shall rule over you.” (Judges 8:23). The elders now want a visible king. There is a deep human desire for a leader we can see, rather than trusting a God we cannot see. God does not force them. He says three times, “Listen to their voice” (v. 7, 9, 22). Sometimes God's judgment is to give us what we insist on."
+        ]
+      },
+      {
+        "heading": "The King Who Takes",
+        "paragraphs": [
+          "God tells Samuel to warn them about “the way of the king” (v. 9). The Hebrew is מִשְׁפָּט, ‘justice’ or ‘rights’. They wanted a king “to judge us” (v. 5); here is how a king judges. The key word is ‘take’: “he will take your sons” (v. 11), “He will take your daughters” (v. 13), “He will take your fields” (v. 14), “He will take one tenth” (v. 15, 17). He will even take the tenth that belonged to God. The speech ends: “you will be his servants.” (v. 17).",
+          "Every word came true. Saul took the strongest men (14:52); Solomon's forced labour split the kingdom (1 Kings 12:4). The people God brought out of slavery in Egypt chose a new kind of slavery. And the saddest word is at the end: “You will cry out in that day because of your king whom you will have chosen for yourselves; and Yahweh will not answer you in that day.” (v. 18)."
+        ]
+      },
+      {
+        "heading": "We Will Have a King",
+        "paragraphs": [
+          "The people refuse to hear: “No; but we will have a king over us, that we also may be like all the nations, and that our king may judge us, and go out before us, and fight our battles.” (v. 19-20). The book has already shown who fights Israel's battles. Yet God says, “Listen to their voice, and make them a king.” (v. 22).",
+          "God's purposes are not defeated by human stubbornness. He will give them a king who reflects their wishes, Saul, and through his failure He will bring the king after His own heart, David, and finally the King of kings, from David's line."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The King Who Gives",
+      "paragraphs": [
+        "Israel later repeated the rejection in its darkest form. Before Pilate the chief priests cried, “We have no king but Caesar!” (John 19:15). Paul tells the story in a sentence: “Afterward they asked for a king, and God gave to them Saul the son of Kish” (Acts 13:21).",
+        "Jesus is the opposite of the king who takes. He says, “My Kingdom is not of this world. If my Kingdom were of this world, then my servants would fight” (John 18:36). He came not to take our sons and daughters but to give His life for them. Believers are called not to be ‘like all the nations’ but “a chosen race, a royal priesthood, a holy nation” (1 Peter 2:9), and “Don’t be conformed to this world” (Romans 12:2)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "rejected",
+      "hebrew": "מָאַס",
+      "translit": "mâʼaç",
+      "strongs": "H3988 (king מָלַךְ, mâlak, H4427)",
+      "verses": "v. 7",
+      "insight": "Strong's: “to spurn; also (intransitively) to disappear” מָאַס (maas), from the Hebrew despise family: to reject, cast away. It differs from its siblings בָּזָה (to think little of) and נָאַץ (to scorn). Israel rejects God as king; in 15:23 God rejects Saul for rejecting His word. Rejection answers rejection."
+    },
+    {
+      "english": "way",
+      "hebrew": "מִשְׁפָּט",
+      "translit": "mishpâṭ",
+      "strongs": "H4941 (judge שָׁפַט, shâphaṭ, H8199)",
+      "verses": "v. 3, 9, 11",
+      "insight": "Strong's: “properly, a verdict (favorable or unfavorable) pronounced judicially, especially a sentence or formal decree (human or (participant's) divine law, individual or collective), including the act, the place, the suit, the crime, and the penalty; abstractly, justice, including a participant's right or privilege (statutory or customary), or even a style” מִשְׁפָּט (mishpat), from the Hebrew judge family: justice, and so a king's rights or manner. Samuel's sons perverted מִשְׁפָּט (v. 3); the king's מִשְׁפָּט will be to take (v. 11)."
+    },
+    {
+      "english": "reign",
+      "hebrew": "מָלַךְ",
+      "translit": "mâlak",
+      "strongs": "H4427 (king מֶלֶךְ, melek, H4428)",
+      "verses": "v. 7, 9, 11, 22",
+      "insight": "Strong's: “to reign; inceptively, to ascend the throne; causatively, to induct into royalty; hence (by implication) to take counsel” מָלַךְ (malakh), from the Hebrew rule family: to reign, and in the causative, to make king. Israel rejected God ‘from reigning’ over them; God tells Samuel to ‘make them reign’ a king."
+    },
+    {
+      "english": "forsaken",
+      "hebrew": "עָזַב",
+      "translit": "ʻâzab",
+      "strongs": "H5800 (served עָבַד, ʻâbad, H5647)",
+      "verses": "v. 8",
+      "insight": "Strong's: “to loosen, i.e. relinquish, permit, etc.” עָזַב (azav), from the Hebrew forsake family: to let go, abandon. Israel's history is summed up as forsaking God to serve other gods. God's promise is the opposite: ‘I will not fail you nor forsake you’ (Deuteronomy 31:6; Hebrews 13:5)."
+    },
+    {
+      "english": "take one tenth",
+      "hebrew": "עָשַׂר",
+      "translit": "ʻâsar",
+      "strongs": "H6237 (take לָקַח, lâqach, H3947)",
+      "verses": "v. 15, 17",
+      "insight": "Strong's: “to tithe, i.e. to take or give atenth” עָשַׂר (asar), from the Hebrew tithe family: to take a tenth. The tithe belonged to Yahweh (Leviticus 27:30); a king will claim it for himself. Its sibling מַעֲשֵׂר is the tithe itself."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The Spirit uses Israel's request to search our own desires.",
+    "items": [
+      {
+        "title": "Who Is Your King?",
+        "body": "“They have rejected me as the king over them.” (v. 7). The Spirit exposes the ways we replace God with visible security."
+      },
+      {
+        "title": "Like the Nations",
+        "body": "“That we also may be like all the nations” (v. 20). The Spirit calls us to be different, not conformed to the world."
+      },
+      {
+        "title": "Pray Before You React",
+        "body": "“Samuel prayed to Yahweh.” (v. 6). The Spirit teaches us to take rejection and hurt to God first."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Your Visible King",
+        "body": "Is there a person, system or security you want to rely on instead of God (v. 5, 20)?"
+      },
+      {
+        "title": "Your Comparison",
+        "body": "Where are you wanting your life, family or church to be ‘like all the nations’ (v. 5)?"
+      },
+      {
+        "title": "Your Insistence",
+        "body": "Is there something you are demanding from God despite His clear warnings (v. 19)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Crown Him Again",
+        "body": "Read Revelation 19:16 and in prayer hand back to Jesus any area where you have set up another king."
+      },
+      {
+        "title": "Pray Your Hurt",
+        "body": "Next time you feel rejected, like Samuel, pray before you answer (v. 6)."
+      }
+    ]
+  },
+  "prayerReflection": "“Yahweh, You are my King. Forgive me for the times I have wanted to be like everyone else and looked for security in what I can see. I do not reject You; reign over me. Guard me from demanding what will enslave me. Thank You for Jesus, the King who does not take but gives His life for His people. Make me part of Your holy nation, different for Your glory. Amen.”",
+  "storyConnections": [
+    {
+      "title": "The Law of the King",
+      "ref": "Deuteronomy 17:14-20",
+      "relatedVerses": "v. 5, 11-17",
+      "summary": "Moses foresees Israel asking for a king and sets limits on his power."
+    },
+    {
+      "title": "Gideon Refuses a Crown",
+      "ref": "Judges 8:22-23",
+      "relatedVerses": "v. 7",
+      "summary": "Gideon tells Israel that Yahweh will rule over them."
+    },
+    {
+      "title": "Rehoboam and the Heavy Yoke",
+      "ref": "1 Kings 12:1-17",
+      "relatedVerses": "v. 11-18",
+      "summary": "The king's heavy demands split the kingdom, as Samuel had warned."
+    }
+  ]
+}

@@ -6420,6 +6420,12 @@
           "sense": "מִבְחָר (mivchar) — the choice, the best: what has been picked out as finest.",
           "anchor": "Genesis 23:6",
           "en": "best"
+        },
+        {
+          "strongs": "H970",
+          "sense": "בָּחוּר (bachur) — a young man in his prime, literally ‘a chosen one’ (from בָּחַר, to choose).",
+          "anchor": "1 Samuel 8:16",
+          "en": "young men"
         }
       ]
     },
@@ -7688,6 +7694,34 @@
           "sense": "מָאַס (maas) — to reject, refuse, cast away; to loathe.",
           "anchor": "1 Samuel 8:7",
           "en": "rejected"
+        }
+      ]
+    },
+    {
+      "id": "forsake-hebrew",
+      "name": "Forsake & Abandon",
+      "lang": "Hebrew",
+      "english": [
+        "forsake",
+        "forsaken",
+        "forsook",
+        "leave",
+        "abandon",
+        "abandoned"
+      ],
+      "intro": "English ‘forsake’ renders two main Hebrew verbs. עָזַב (azav) is to leave, let go, abandon: Israel ‘forsook’ Yahweh to serve other gods (Judges 10:6; 1 Samuel 8:8), but God promises, ‘I will not fail you nor forsake you’ (Deuteronomy 31:6). נָטַשׁ (natash) is to let go, cast off, leave lying, as a field left fallow or a people thrown off. עָזַב stresses walking away; נָטַשׁ stresses letting go of what you held.",
+      "members": [
+        {
+          "strongs": "H5800",
+          "sense": "עָזַב (azav) — to leave, forsake, abandon; also to let go, leave behind.",
+          "anchor": "1 Samuel 8:8",
+          "en": "forsaken"
+        },
+        {
+          "strongs": "H5203",
+          "sense": "נָטַשׁ (natash) — to let go, leave, cast off, abandon; to let lie fallow.",
+          "anchor": "Deuteronomy 32:15",
+          "en": "abandoned"
         }
       ]
     },
