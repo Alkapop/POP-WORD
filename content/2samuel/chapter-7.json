@@ -1,0 +1,1888 @@
+{
+  "type": "chapterStudy",
+  "book": "2 Samuel",
+  "chapter": 7,
+  "chapterTitle": "The Covenant with David",
+  "themeTitle": "“Yahweh will make you a house”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "When the king lived in his house, and Yahweh had given him rest from all his enemies all around,",
+      "understanding": "וַיְהִי כִּי־יָשַׁב הַמֶּלֶךְ בְּבֵיתוֹ וַיהוָה הֵנִיחַ־לוֹ מִסָּבִיב מִכָּל־אֹיְבָיו, “When the king lived in his house, and Yahweh had given him rest from all his enemies all around,” — יְהֹוָה, from the god-names family: Yahweh; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; יָשַׁב (yashav), from the Hebrew dwell family: lived — ‘sat’, settled at last; it differs from its sibling שָׁכַן, to tabernacle; בַּיִת, house — the word this chapter turns over fifteen times: David's palace, God's temple, David's dynasty; נוּחַ (nuach), from the Hebrew rest family: rest — settled peace, the rest promised in the land (Deuteronomy 12:10); it differs from its sibling שָׁבַת, to cease; אֹיֵב (oyev), from the Hebrew enemy family: enemies; it differs from its sibling צַר, a foe; סָבִיב, around.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "lived"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5117",
+          "hebrew": "נוּחַ",
+          "translit": "nûwach",
+          "english": "rest"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H5439",
+          "hebrew": "סָבִיב",
+          "translit": "çâbîyb",
+          "english": "around"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "the king said to Nathan the prophet, “See now, I dwell in a house of cedar, but God’s ark dwells within curtains.”",
+      "understanding": "רְאֵה נָא אָנֹכִי יוֹשֵׁב בְּבֵית אֲרָזִים וַאֲרוֹן הָאֱלֹהִים יֹשֵׁב בְּתוֹךְ הַיְרִיעָה, “the king said to Nathan the prophet, “See now, I dwell in a house of cedar, but God’s ark dwells within curtains.”” — אֱלֹהִים (Elohim), from the god-names family: God; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; נָתָן, Nathan — his first appearance; נָבִיא (navi), from the Hebrew prophet family: prophet — one who speaks for God; it differs from its sibling חֹזֶה, a seer; רָאָה (raah), from the Hebrew see family: See; it differs from its sibling נָבַט, to look; יָשַׁב (yashav), from the Hebrew dwell family: dwell — and ‘dwells’: the king ‘sits’ in cedar, the ark ‘sits’ in curtains; it differs from its sibling שָׁכַן, to tabernacle; אֶרֶז, cedar; אָרוֹן (aron), from the Hebrew ark family: ark; it differs from its sibling תֵּבָה, a box; יְרִיעָה, curtains — tent cloth (Exodus 26:1). A holy discomfort: David will not live better than his God.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H5416",
+          "hebrew": "נָתָן",
+          "translit": "Nâthân",
+          "english": "Nathan"
+        },
+        {
+          "strongs": "H5030",
+          "hebrew": "נָבִיא",
+          "translit": "nâbîyʼ",
+          "english": "prophet"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "See"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "dwell"
+        },
+        {
+          "strongs": "H730",
+          "hebrew": "אֶרֶז",
+          "translit": "ʼerez",
+          "english": "cedar"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H727",
+          "hebrew": "אָרוֹן",
+          "translit": "ʼârôwn",
+          "english": "ark"
+        },
+        {
+          "strongs": "H3407",
+          "hebrew": "יְרִיעָה",
+          "translit": "yᵉrîyʻâh",
+          "english": "curtains"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Nathan said to the king, “Go, do all that is in your heart; for Yahweh is with you.”",
+      "understanding": "כֹּל אֲשֶׁר בִּלְבָבְךָ לֵךְ עֲשֵׂה כִּי יְהוָה עִמָּךְ, “Nathan said to the king, “Go, do all that is in your heart; for Yahweh is with you.”” — יְהֹוָה, from the god-names family: Yahweh; נָתָן, Nathan; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; הָלַךְ, Go; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create; לֵבָב (levav), from the Hebrew heart family: heart; it differs from its sibling לֵב, the shorter form (v. 21, 27). Nathan speaks from good sense, not yet from revelation: a prophet can be sincere and still need God's correction.",
+      "words": [
+        {
+          "strongs": "H5416",
+          "hebrew": "נָתָן",
+          "translit": "Nâthân",
+          "english": "Nathan"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "Go"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "That same night, Yahweh’s word came to Nathan, saying,",
+      "understanding": "וַיְהִי בַּלַּיְלָה הַהוּא וַיְהִי דְּבַר־יְהוָה אֶל־נָתָן, “That same night, Yahweh’s word came to Nathan, saying,” — יְהֹוָה, from the god-names family: Yahweh; לַיִל, night — the same night: God corrects quickly; דָּבָר (davar), from the Hebrew word family: word; it differs from its sibling אִמְרָה, a saying; נָתָן, Nathan; אָמַר, saying.",
+      "words": [
+        {
+          "strongs": "H3915",
+          "hebrew": "לַיִל",
+          "translit": "layil",
+          "english": "night"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "word"
+        },
+        {
+          "strongs": "H5416",
+          "hebrew": "נָתָן",
+          "translit": "Nâthân",
+          "english": "Nathan"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "“Go and tell my servant David, ‘Yahweh says, “Should you build me a house for me to dwell in?",
+      "understanding": "הַאַתָּה תִּבְנֶה־לִּי בַיִת לְשִׁבְתִּי, ““Go and tell my servant David, ‘Yahweh says, “Should you build me a house for me to dwell in?” — יְהֹוָה, from the god-names family: Yahweh; הָלַךְ, Go; אָמַר, tell; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant — ‘my servant David’, the title God gave Moses (Numbers 12:7); דָּוִד, David; בָּנָה, build — the first move of the wordplay: David would build God a house; בַּיִת, house; יָשַׁב (yashav), from the Hebrew dwell family: dwell; it differs from its sibling שָׁכַן, to tabernacle. The question expects ‘No’; the parallel in 1 Chronicles 17:4 says it plainly.",
+      "words": [
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "Go"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "tell"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "build"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "dwell"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "For I have not lived in a house since the day that I brought the children of Israel up out of Egypt, even to this day, but have moved around in a tent and in a tabernacle.",
+      "understanding": "וָאֶהְיֶה מִתְהַלֵּךְ בְּאֹהֶל וּבְמִשְׁכָּן, “For I have not lived in a house since the day that I brought the children of Israel up out of Egypt, even to this day, but have moved around in a tent and in a tabernacle.” — יָשַׁב (yashav), from the Hebrew dwell family: lived; and אֹהֶל (ohel): tent; and מִשְׁכָּן (mishkan): tabernacle; three members of one family: God did not ‘sit’ in a house; He travelled in a tent and a dwelling-place, the מִשְׁכָּן where He ‘tabernacled’ (שָׁכַן) among His people; בַּיִת, house; יוֹם (yom), from the Hebrew time family: day — twice; it differs from its sibling עֵת, season; עָלָה, brought — ‘brought up’; בֵּן, children — ‘sons’; יִשְׂרָאֵל, Israel; מִצְרַיִם, Egypt; הָלַךְ, moved around — ‘walked about’.",
+      "words": [
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "lived"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "brought"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "moved around"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "tent"
+        },
+        {
+          "strongs": "H4908",
+          "hebrew": "מִשְׁכָּן",
+          "translit": "mishkân",
+          "english": "tabernacle"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "In all places in which I have walked with all the children of Israel, did I say a word to any of the tribes of Israel, whom I commanded to be shepherd of my people Israel, saying, ‘Why have you not built me a house of cedar?’”’",
+      "understanding": "הֲדָבָר דִּבַּרְתִּי אֶת־אַחַד שִׁבְטֵי יִשְׂרָאֵל, “In all places in which I have walked with all the children of Israel, did I say a word to any of the tribes of Israel, whom I commanded to be shepherd of my people Israel, saying, ‘Why have you not built me a house of cedar?’”’” — מָקוֹם, places; הָלַךְ, walked — God the travelling companion (Leviticus 26:12); בֵּן, children; יִשְׂרָאֵל, Israel — three times; דָּבָר (davar), from the Hebrew word family: word; it differs from its sibling אִמְרָה, a saying; שֵׁבֶט (shevet), from the Hebrew tribe family: tribes — the word also means ‘rod’, a ruler's staff (v. 14); the parallel in 1 Chronicles 17:6 reads ‘judges’, which fits: the tribal leaders; it differs from its sibling מַטֶּה, a tribe as a branch; צָוָה, commanded; רָעָה (raah), from the Hebrew keep family: shepherd — to tend and feed; it differs from its sibling שָׁמַר, to guard; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; אָמַר, saying; בָּנָה, built; בַּיִת, house; אֶרֶז, cedar. God never asked for a temple.",
+      "words": [
+        {
+          "strongs": "H4725",
+          "hebrew": "מָקוֹם",
+          "translit": "mâqôwm",
+          "english": "places"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walked"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "word"
+        },
+        {
+          "strongs": "H7626",
+          "hebrew": "שֵׁבֶט",
+          "translit": "shêbeṭ",
+          "english": "tribes"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H7462",
+          "hebrew": "רָעָה",
+          "translit": "râʻâh",
+          "english": "shepherd"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        },
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "built"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H730",
+          "hebrew": "אֶרֶז",
+          "translit": "ʼerez",
+          "english": "cedar"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Now therefore tell my servant David this, ‘Yahweh of Armies says, “I took you from the sheep pen, from following the sheep, to be prince over my people, over Israel.",
+      "understanding": "אֲנִי לְקַחְתִּיךָ מִן־הַנָּוֶה מֵאַחַר הַצֹּאן לִהְיוֹת נָגִיד, “Now therefore tell my servant David this, ‘Yahweh of Armies says, “I took you from the sheep pen, from following the sheep, to be prince over my people, over Israel.” — יְהוָה צְבָאוֹת (Yahweh Tsevaot), from the god-names family: Yahweh of Armies; אָמַר, tell; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant; דָּוִד, David; לָקַח, took; נָוֶה, sheep pen — the pasture; צֹאן, sheep — the youngest boy left with the flock (1 Samuel 16:11); נָגִיד (nagid), from the Hebrew rule family: prince — leader, God's appointee; it differs from its sibling מֶלֶךְ, king; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; יִשְׂרָאֵל, Israel. The covenant begins with grace: ‘I took you’.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "tell"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "Armies"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        },
+        {
+          "strongs": "H5116",
+          "hebrew": "נָוֶה",
+          "translit": "nâveh",
+          "english": "sheep pen"
+        },
+        {
+          "strongs": "H6629",
+          "hebrew": "צֹאן",
+          "translit": "tsôʼn",
+          "english": "sheep"
+        },
+        {
+          "strongs": "H5057",
+          "hebrew": "נָגִיד",
+          "translit": "nâgîyd",
+          "english": "prince"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "I have been with you wherever you went, and have cut off all your enemies from before you. I will make you a great name, like the name of the great ones who are in the earth.",
+      "understanding": "וְעָשִׂתִי לְךָ שֵׁם גָּדוֹל כְּשֵׁם הַגְּדֹלִים, “I have been with you wherever you went, and have cut off all your enemies from before you. I will make you a great name, like the name of the great ones who are in the earth.” — הָלַךְ, went; כָּרַת, cut off — the same verb used to ‘cut’ a covenant; אֹיֵב (oyev), from the Hebrew enemy family: enemies; it differs from its sibling צַר, a foe; פָּנִים, before; עָשָׂה (asah), from the Hebrew create family: make; it differs from its sibling בָּרָא, to create; גָּדוֹל, great — twice; שֵׁם, name — twice: what Babel grasped for (Genesis 11:4) and God promised Abram (Genesis 12:2), God now gives David; אֶרֶץ (erets), from the Hebrew earth family: earth; it differs from its sibling אֲדָמָה, ground.",
+      "words": [
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H3772",
+          "hebrew": "כָּרַת",
+          "translit": "kârath",
+          "english": "cut off"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "I will appoint a place for my people Israel, and will plant them, that they may dwell in their own place, and be moved no more. The children of wickedness will not afflict them any more, as at the first,",
+      "understanding": "וּנְטַעְתִּיו וְשָׁכַן תַּחְתָּיו וְלֹא יִרְגַּז עוֹד, “I will appoint a place for my people Israel, and will plant them, that they may dwell in their own place, and be moved no more. The children of wickedness will not afflict them any more, as at the first,” — שׂוּם, appoint; מָקוֹם, place — twice; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; יִשְׂרָאֵל, Israel; נָטַע, plant — a people rooted like a vine (Exodus 15:17); שָׁכַן (shakhan), from the Hebrew dwell family: dwell — settle and stay; it differs from its sibling יָשַׁב, to sit (v. 1-2); רָגַז (ragaz), from the Hebrew fear family: moved — ‘tremble’, be shaken; it differs from its sibling יָרֵא, to fear (v. 23); בֵּן, children; עֶוֶל (evel), from the Hebrew righteous family: wickedness — perversity, injustice; it differs from its sibling רָשָׁע, the wicked man; עָנָה (anah), from the Hebrew afflict family: afflict — press down, as in Egypt (Exodus 1:11); it differs from its sibling עֳנִי, affliction; רִאשׁוֹן, first.",
+      "words": [
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "appoint"
+        },
+        {
+          "strongs": "H4725",
+          "hebrew": "מָקוֹם",
+          "translit": "mâqôwm",
+          "english": "place"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H5193",
+          "hebrew": "נָטַע",
+          "translit": "nâṭaʻ",
+          "english": "plant"
+        },
+        {
+          "strongs": "H7931",
+          "hebrew": "שָׁכַן",
+          "translit": "shâkan",
+          "english": "dwell"
+        },
+        {
+          "strongs": "H7264",
+          "hebrew": "רָגַז",
+          "translit": "râgaz",
+          "english": "moved"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H5766",
+          "hebrew": "עֶוֶל",
+          "translit": "ʻevel",
+          "english": "wickedness"
+        },
+        {
+          "strongs": "H6031",
+          "hebrew": "עָנָה",
+          "translit": "ʻânâh",
+          "english": "afflict"
+        },
+        {
+          "strongs": "H7223",
+          "hebrew": "רִאשׁוֹן",
+          "translit": "riʼshôwn",
+          "english": "first"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "and as from the day that I commanded judges to be over my people Israel. I will cause you to rest from all your enemies. Moreover Yahweh tells you that Yahweh will make you a house.",
+      "understanding": "וְהִגִּיד לְךָ יְהוָה כִּי־בַיִת יַעֲשֶׂה־לְּךָ יְהוָה, “and as from the day that I commanded judges to be over my people Israel. I will cause you to rest from all your enemies. Moreover Yahweh tells you that Yahweh will make you a house.” — יְהֹוָה, from the god-names family: Yahweh — twice; יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, season; צָוָה, commanded; שָׁפַט (shaphat), from the Hebrew judge family: judges — the deliverers of the book of Judges; it differs from its sibling דִּין, to plead a cause; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; יִשְׂרָאֵל, Israel; נוּחַ (nuach), from the Hebrew rest family: rest; it differs from its sibling שָׁבַת, to cease; אֹיֵב (oyev), from the Hebrew enemy family: enemies; it differs from its sibling צַר, a foe; נָגַד, tells; עָשָׂה (asah), from the Hebrew create family: make; it differs from its sibling בָּרָא, to create; בַּיִת, house — the turn of the chapter: David wanted to build God a house (a temple); God will build David a house (a dynasty).",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judges"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H5117",
+          "hebrew": "נוּחַ",
+          "translit": "nûwach",
+          "english": "rest"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "tells"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "When your days are fulfilled, and you sleep with your fathers, I will set up your offspring after you, who will proceed out of your body, and I will establish his kingdom.",
+      "understanding": "וַהֲקִימֹתִי אֶת־זַרְעֲךָ אַחֲרֶיךָ, “When your days are fulfilled, and you sleep with your fathers, I will set up your offspring after you, who will proceed out of your body, and I will establish his kingdom.” — יוֹם (yom), from the Hebrew time family: days; it differs from its sibling עוֹלָם, forever (v. 13); מָלֵא, fulfilled; שָׁכַב (shakhav), from the Hebrew sleep family: sleep — ‘lie down’ with your fathers: death as sleep; it differs from its sibling יָשֵׁן, to fall asleep; אָב, fathers; קוּם, set up — ‘raise up’; זֶרַע, offspring — ‘seed’, the line that runs from Genesis 3:15 through Abraham (Genesis 22:18) to David; יָצָא, proceed; מֵעֶה, body — ‘inward parts’; כּוּן, establish — make firm; מַמְלָכָה (mamlakhah), from the Hebrew rule family: kingdom; it differs from its sibling כִּסֵּא, throne (v. 13).",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H4390",
+          "hebrew": "מָלֵא",
+          "translit": "mâlêʼ",
+          "english": "fulfilled"
+        },
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "sleep"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "set up"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "offspring"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "proceed"
+        },
+        {
+          "strongs": "H4578",
+          "hebrew": "מֵעֶה",
+          "translit": "mêʻeh",
+          "english": "body"
+        },
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "establish"
+        },
+        {
+          "strongs": "H4467",
+          "hebrew": "מַמְלָכָה",
+          "translit": "mamlâkâh",
+          "english": "kingdom"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "He will build a house for my name, and I will establish the throne of his kingdom forever.",
+      "understanding": "הוּא יִבְנֶה־בַּיִת לִשְׁמִי וְכֹנַנְתִּי אֶת־כִּסֵּא מַמְלַכְתּוֹ עַד־עוֹלָם, “He will build a house for my name, and I will establish the throne of his kingdom forever.” — בָּנָה, build — now the son builds; בַּיִת, house — Solomon's temple (1 Kings 8:20) and, in the fullest sense, the house of a greater Son (Hebrews 3:6); שֵׁם, name; כּוּן, establish; כִּסֵּא (kisse), from the Hebrew rule family: throne; and מַמְלָכָה (mamlakhah): kingdom; two members of one family: the seat and the realm; עוֹלָם (olam), from the Hebrew time family: forever — beyond sight, without end; it differs from its sibling יוֹם, day (v. 12).",
+      "words": [
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "build"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "establish"
+        },
+        {
+          "strongs": "H3678",
+          "hebrew": "כִּסֵּא",
+          "translit": "kiççêʼ",
+          "english": "throne"
+        },
+        {
+          "strongs": "H4467",
+          "hebrew": "מַמְלָכָה",
+          "translit": "mamlâkâh",
+          "english": "kingdom"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "forever"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "I will be his father, and he will be my son. If he commits iniquity, I will chasten him with the rod of men, and with the stripes of the children of men;",
+      "understanding": "אֲנִי אֶהְיֶה־לּוֹ לְאָב וְהוּא יִהְיֶה־לִּי לְבֵן, “I will be his father, and he will be my son. If he commits iniquity, I will chasten him with the rod of men, and with the stripes of the children of men;” — אָב, father; בֵּן, son — and ‘children’: the Father-Son covenant, the king as God's son (Psalm 2:7), fulfilled in Jesus (Hebrews 1:5); עָוָה (avah), from the Hebrew sin family: commits iniquity — ‘bends’, twists what is straight; it differs from its sibling חָטָא, to miss the mark; יָכַח (yakhach), from the Hebrew discipline family: chasten — correct, set right; it differs from its sibling יָסַר, to discipline by instruction; שֵׁבֶט (shevet), from the Hebrew tribe family: rod — the same word as ‘tribes’ (v. 7): the staff of rule becomes a rod of correction; it differs from its sibling מַטֶּה, a staff; אֱנוֹשׁ (enosh), from the Hebrew man family: men; and אָדָם (adam): men; two members of one family: frail mortals and the children of Adam — God's discipline comes through human hands and is measured, not destroying; נֶגַע (nega), from the Hebrew plague family: stripes — blows; it differs from its sibling מַגֵּפָה, a plague.",
+      "words": [
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H5753",
+          "hebrew": "עָוָה",
+          "translit": "ʻâvâh",
+          "english": "commits iniquity"
+        },
+        {
+          "strongs": "H3198",
+          "hebrew": "יָכַח",
+          "translit": "yâkach",
+          "english": "chasten"
+        },
+        {
+          "strongs": "H7626",
+          "hebrew": "שֵׁבֶט",
+          "translit": "shêbeṭ",
+          "english": "rod"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H5061",
+          "hebrew": "נֶגַע",
+          "translit": "negaʻ",
+          "english": "stripes"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "men"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "but my loving kindness will not depart from him, as I took it from Saul, whom I put away before you.",
+      "understanding": "וְחַסְדִּי לֹא־יָסוּר מִמֶּנּוּ, “but my loving kindness will not depart from him, as I took it from Saul, whom I put away before you.” — חֶסֶד (chesed), from the Hebrew love family: loving kindness — covenant loyalty that does not let go; it differs from its sibling אַהֲבָה, love; סוּר (sur), from the Hebrew return family: depart — three times: ‘depart’, ‘took’ and ‘put away’ all render one verb: God turned aside from Saul, but will never turn His kindness aside from David's son; it differs from its sibling שׁוּב, to return; שָׁאוּל, Saul; פָּנִים, before. Here the covenant is unconditional: sin will be disciplined, but the promise stands.",
+      "words": [
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "loving kindness"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "depart"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "Your house and your kingdom will be made sure forever before you. Your throne will be established forever.”’”",
+      "understanding": "וְנֶאְמַן בֵּיתְךָ וּמַמְלַכְתְּךָ עַד־עוֹלָם, “Your house and your kingdom will be made sure forever before you. Your throne will be established forever.”’”” — בַּיִת, house; מַמְלָכָה (mamlakhah), from the Hebrew rule family: kingdom; and כִּסֵּא (kisse): throne; two members of one family; אָמַן (aman), from the Hebrew believe family: made sure — made firm, faithful; the root of ‘Amen’; it differs from its sibling אֶמֶת, truth (v. 28); עוֹלָם (olam), from the Hebrew time family: forever — twice; it differs from its sibling יוֹם, day; פָּנִים, before; כּוּן, established. House, kingdom and throne: three gifts, each ‘forever’.",
+      "words": [
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H4467",
+          "hebrew": "מַמְלָכָה",
+          "translit": "mamlâkâh",
+          "english": "kingdom"
+        },
+        {
+          "strongs": "H539",
+          "hebrew": "אָמַן",
+          "translit": "ʼâman",
+          "english": "made sure"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "forever"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3678",
+          "hebrew": "כִּסֵּא",
+          "translit": "kiççêʼ",
+          "english": "throne"
+        },
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "established"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "Nathan spoke to David all these words, and according to all this vision.",
+      "understanding": "כְּכֹל הַדְּבָרִים הָאֵלֶּה וּכְכֹל הַחִזָּיוֹן הַזֶּה, “Nathan spoke to David all these words, and according to all this vision.” — נָתָן, Nathan — he lays aside his own word (v. 3) for God's; דָּבַר, spoke; דָּוִד, David; דָּבָר (davar), from the Hebrew word family: words; it differs from its sibling אִמְרָה, a saying; חִזָּיוֹן (chizzayon), from the Hebrew vision family: vision — a revelation of the night (v. 4); it differs from its sibling חָזוֹן, a vision (1 Samuel 3:1).",
+      "words": [
+        {
+          "strongs": "H5416",
+          "hebrew": "נָתָן",
+          "translit": "Nâthân",
+          "english": "Nathan"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H2384",
+          "hebrew": "חִזָּיוֹן",
+          "translit": "chizzâyôwn",
+          "english": "vision"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "Then David the king went in, and sat before Yahweh; and he said, “Who am I, Lord Yahweh, and what is my house, that you have brought me this far?",
+      "understanding": "מִי אָנֹכִי אֲדֹנָי יְהוִה וּמִי בֵיתִי, “Then David the king went in, and sat before Yahweh; and he said, “Who am I, Lord Yahweh, and what is my house, that you have brought me this far?” — אֲדֹנָי יְהֹוִה (Adonai Yahweh), from the god-names family: Lord Yahweh — the Master who is also the covenant God; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling נָגִיד, prince (v. 8); דָּוִד, David; בּוֹא, went in — and ‘brought’: he went in, because God had brought him; יָשַׁב (yashav), from the Hebrew dwell family: sat — the king who ‘sat’ in his palace (v. 1) now sits before God; it differs from its sibling שָׁכַן, to tabernacle; פָּנִים, before; בַּיִת, house. ‘Who am I?’ was Moses' question too (Exodus 3:11).",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "went in"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sat"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H136",
+          "hebrew": "אֲדֹנָי",
+          "translit": "ʼĂdônây",
+          "english": "Lord"
+        },
+        {
+          "strongs": "H3069",
+          "hebrew": "יְהֹוִה",
+          "translit": "Yᵉhôvih",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "This was yet a small thing in your eyes, Lord Yahweh; but you have spoken also of your servant’s house for a great while to come; and this among men, Lord Yahweh!",
+      "understanding": "וַתִּקְטַן עוֹד זֹאת בְּעֵינֶיךָ אֲדֹנָי יְהוִה, “This was yet a small thing in your eyes, Lord Yahweh; but you have spoken also of your servant’s house for a great while to come; and this among men, Lord Yahweh!” — אֲדֹנָי יְהֹוִה (Adonai Yahweh), from the god-names family: Lord Yahweh — twice; קָטֹן (qaton), from the Hebrew small family: small thing — making David king was a little thing to God beside this; it differs from its sibling צָעִיר, the youngest; עַיִן, eyes; דָּבַר, spoken; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant; בַּיִת, house; רָחוֹק, great while — ‘from far off’, into the distant future; אָדָם (adam), from the Hebrew man family: men — literally ‘and this is the law of man’: a hard phrase, perhaps ‘this is instruction for humanity’, a charter that reaches beyond Israel; it differs from its sibling אִישׁ, a man.",
+      "words": [
+        {
+          "strongs": "H6994",
+          "hebrew": "קָטֹן",
+          "translit": "qâṭôn",
+          "english": "small thing"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H136",
+          "hebrew": "אֲדֹנָי",
+          "translit": "ʼĂdônây",
+          "english": "Lord"
+        },
+        {
+          "strongs": "H3069",
+          "hebrew": "יְהֹוִה",
+          "translit": "Yᵉhôvih",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoken"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H7350",
+          "hebrew": "רָחוֹק",
+          "translit": "râchôwq",
+          "english": "great while"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "men"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "What more can David say to you? For you know your servant, Lord Yahweh.",
+      "understanding": "וְאַתָּה יָדַעְתָּ אֶת־עַבְדְּךָ אֲדֹנָי יְהוִה, “What more can David say to you? For you know your servant, Lord Yahweh.” — אֲדֹנָי יְהֹוִה (Adonai Yahweh), from the god-names family: Lord Yahweh; יָסַף, more — ‘add’; דָּוִד, David — he speaks of himself by name, overwhelmed; דָּבַר, say; יָדַע (yada), from the Hebrew know family: know — God knows His servant through and through; it differs from its sibling נָכַר, to recognise; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant.",
+      "words": [
+        {
+          "strongs": "H3254",
+          "hebrew": "יָסַף",
+          "translit": "yâçaph",
+          "english": "more"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "say"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H136",
+          "hebrew": "אֲדֹנָי",
+          "translit": "ʼĂdônây",
+          "english": "Lord"
+        },
+        {
+          "strongs": "H3069",
+          "hebrew": "יְהֹוִה",
+          "translit": "Yᵉhôvih",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "For your word’s sake, and according to your own heart, you have worked all this greatness, to make your servant know it.",
+      "understanding": "בַּעֲבוּר דְּבָרְךָ וּכְלִבְּךָ עָשִׂיתָ, “For your word’s sake, and according to your own heart, you have worked all this greatness, to make your servant know it.” — דָּבָר (davar), from the Hebrew word family: word — God acts for the sake of His own promise; it differs from its sibling אִמְרָה, a saying; לֵב (lev), from the Hebrew heart family: heart — God acts from His own heart, as He chose ‘a man after his own heart’ (1 Samuel 13:14); it differs from its sibling לֵבָב, the fuller form (v. 3); עָשָׂה (asah), from the Hebrew create family: worked; it differs from its sibling בָּרָא, to create; גְּדוּלָּה, greatness; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant; יָדַע (yada), from the Hebrew know family: know; it differs from its sibling נָכַר, to recognise.",
+      "words": [
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "word"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "worked"
+        },
+        {
+          "strongs": "H1420",
+          "hebrew": "גְּדוּלָה",
+          "translit": "gᵉdûwlâh",
+          "english": "greatness"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Therefore you are great, Yahweh God. For there is no one like you, neither is there any God besides you, according to all that we have heard with our ears.",
+      "understanding": "עַל־כֵּן גָּדַלְתָּ יְהוָה אֱלֹהִים כִּי־אֵין כָּמוֹךָ, “Therefore you are great, Yahweh God. For there is no one like you, neither is there any God besides you, according to all that we have heard with our ears.” — יְהוָה אֱלֹהִים (Yahweh Elohim), from the god-names family: Yahweh God — and אֱלֹהִים again: no God besides you; גָּדַל, great — ‘you are magnified’; זוּלָה, besides; שָׁמַע (shama), from the Hebrew hear family: heard; and אֹזֶן (ozen): ears; two members of one family: Israel's faith came by hearing what God had done (Deuteronomy 4:32-35).",
+      "words": [
+        {
+          "strongs": "H1431",
+          "hebrew": "גָּדַל",
+          "translit": "gâdal",
+          "english": "great"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H2108",
+          "hebrew": "זוּלָה",
+          "translit": "zûwlâh",
+          "english": "besides"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "heard"
+        },
+        {
+          "strongs": "H241",
+          "hebrew": "אֹזֶן",
+          "translit": "ʼôzen",
+          "english": "ears"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "What one nation in the earth is like your people, even like Israel, whom God went to redeem to himself for a people, and to make himself a name, and to do great things for you, and awesome things for your land, before your people, whom you redeemed to yourself out of Egypt, from the nations and their gods?",
+      "understanding": "וּמִי כְעַמְּךָ כְּיִשְׂרָאֵל גּוֹי אֶחָד בָּאָרֶץ, “What one nation in the earth is like your people, even like Israel, whom God went to redeem to himself for a people, and to make himself a name, and to do great things for you, and awesome things for your land, before your people, whom you redeemed to yourself out of Egypt, from the nations and their gods?” — אֱלֹהִים (Elohim), from the god-names family: God — and the same word for the nations' ‘gods’; אֶחָד, one; גּוֹי (goy), from the Hebrew nation family: nation — and ‘nations’; and עַם (am): people — three times; two members of one family: Israel is God's own ‘people’ among the ‘nations’; יִשְׂרָאֵל, Israel; אֶרֶץ (erets), from the Hebrew earth family: earth — and ‘land’; it differs from its sibling אֲדָמָה, ground; הָלַךְ, went — God Himself went to fetch His people; פָּדָה (padah), from the Hebrew redeem family: redeem — and ‘redeemed’: to ransom by paying the price (Exodus 13:13); it differs from its sibling גָּאַל, to redeem as next of kin; שׂוּם, make; שֵׁם, name; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create; גְּדוּלָּה, great things; יָרֵא (yare), from the Hebrew fear family: awesome — ‘fearful’ deeds that move people to reverent fear; it differs from its sibling פַּחַד, dread; מִצְרַיִם, Egypt.",
+      "words": [
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nation"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H6299",
+          "hebrew": "פָּדָה",
+          "translit": "pâdâh",
+          "english": "redeem"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "make"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H1420",
+          "hebrew": "גְּדוּלָה",
+          "translit": "gᵉdûwlâh",
+          "english": "great things"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "awesome"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "You established for yourself your people Israel to be your people forever; and you, Yahweh, became their God.",
+      "understanding": "וַתְּכוֹנֵן לְךָ אֶת־עַמְּךָ יִשְׂרָאֵל, “You established for yourself your people Israel to be your people forever; and you, Yahweh, became their God.” — יְהֹוָה and אֱלֹהִים (Elohim), from the god-names family: Yahweh, God — the covenant formula: ‘my people … your God’ (Exodus 6:7); כּוּן, established — the same verb God used of David's kingdom (v. 12-16); עַם (am), from the Hebrew nation family: people — twice; it differs from its sibling גּוֹי, nation; יִשְׂרָאֵל, Israel; עוֹלָם (olam), from the Hebrew time family: forever; it differs from its sibling יוֹם, day.",
+      "words": [
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "established"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "forever"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "Now, Yahweh God, the word that you have spoken concerning your servant, and concerning his house, confirm it forever, and do as you have spoken.",
+      "understanding": "הָקֵם עַד־עוֹלָם וַעֲשֵׂה כַּאֲשֶׁר דִּבַּרְתָּ, “Now, Yahweh God, the word that you have spoken concerning your servant, and concerning his house, confirm it forever, and do as you have spoken.” — יְהוָה אֱלֹהִים (Yahweh Elohim), from the god-names family: Yahweh God; דָּבָר (davar), from the Hebrew word family: word; it differs from its sibling אִמְרָה, a saying; דָּבַר, spoken — twice; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant; בַּיִת, house; קוּם, confirm — ‘make it stand’; עוֹלָם (olam), from the Hebrew time family: forever; it differs from its sibling יוֹם, day; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create. The best prayer asks God to do what He has already promised.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "word"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoken"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "confirm"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "forever"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "Let your name be magnified forever, saying, ‘Yahweh of Armies is God over Israel; and the house of your servant David will be established before you.’",
+      "understanding": "וְיִגְדַּל שִׁמְךָ עַד־עוֹלָם, “Let your name be magnified forever, saying, ‘Yahweh of Armies is God over Israel; and the house of your servant David will be established before you.’” — יְהוָה צְבָאוֹת (Yahweh Tsevaot) and אֱלֹהִים (Elohim), from the god-names family: Yahweh of Armies, God; שֵׁם, name; גָּדַל, magnified — the same verb as ‘great’ (v. 22): David wants God's name made great, more than his own (v. 9); עוֹלָם (olam), from the Hebrew time family: forever; it differs from its sibling יוֹם, day; אָמַר, saying; יִשְׂרָאֵל, Israel; בַּיִת, house; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant; דָּוִד, David; כּוּן, established; פָּנִים, before.",
+      "words": [
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H1431",
+          "hebrew": "גָּדַל",
+          "translit": "gâdal",
+          "english": "magnified"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "forever"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "Armies"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "established"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "For you, Yahweh of Armies, the God of Israel, have revealed to your servant, saying, ‘I will build you a house.’ Therefore your servant has found in his heart to pray this prayer to you.",
+      "understanding": "עַל־כֵּן מָצָא עַבְדְּךָ אֶת־לִבּוֹ לְהִתְפַּלֵּל אֵלֶיךָ אֶת־הַתְּפִלָּה הַזֹּאת, “For you, Yahweh of Armies, the God of Israel, have revealed to your servant, saying, ‘I will build you a house.’ Therefore your servant has found in his heart to pray this prayer to you.” — יְהוָה צְבָאוֹת (Yahweh Tsevaot) and אֱלֹהִים (Elohim), from the god-names family: Yahweh of Armies, the God of Israel; יִשְׂרָאֵל, Israel; גָּלָה (galah), from the Hebrew naked family: revealed — ‘uncovered the ear’: God laid His plan bare; it differs from its sibling עֶרְוָה, nakedness; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant — twice; אָמַר, saying; בָּנָה, build; בַּיִת, house; מָצָא, found — ‘found his heart’: the courage to ask; לֵב (lev), from the Hebrew heart family: heart; it differs from its sibling לֵבָב, the fuller form (v. 3); פָּלַל (palal), from the Hebrew pray family: pray; and תְּפִלָּה (tephillah): prayer; two members of one family: the verb and its noun — David prays this prayer because God promised first.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "Armies"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1540",
+          "hebrew": "גָּלָה",
+          "translit": "gâlâh",
+          "english": "revealed"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        },
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "build"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "found"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H6419",
+          "hebrew": "פָּלַל",
+          "translit": "pâlal",
+          "english": "pray"
+        },
+        {
+          "strongs": "H8605",
+          "hebrew": "תְּפִלָּה",
+          "translit": "tᵉphillâh",
+          "english": "prayer"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "“Now, O Lord Yahweh, you are God, and your words are truth, and you have promised this good thing to your servant.",
+      "understanding": "אַתָּה־הוּא הָאֱלֹהִים וּדְבָרֶיךָ יִהְיוּ אֱמֶת, ““Now, O Lord Yahweh, you are God, and your words are truth, and you have promised this good thing to your servant.” — אֲדֹנָי יְהֹוִה (Adonai Yahweh) and אֱלֹהִים (Elohim), from the god-names family: Lord Yahweh, God; דָּבָר (davar), from the Hebrew word family: words; it differs from its sibling אִמְרָה, a saying; אֶמֶת (emet), from the Hebrew believe family: truth — firm, reliable; it differs from its sibling אָמַן, made sure (v. 16); דָּבַר, promised — ‘spoken’; טוֹב (tov), from the Hebrew good family: good; it differs from its sibling יָטַב, to do good; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant.",
+      "words": [
+        {
+          "strongs": "H136",
+          "hebrew": "אֲדֹנָי",
+          "translit": "ʼĂdônây",
+          "english": "Lord"
+        },
+        {
+          "strongs": "H3069",
+          "hebrew": "יְהֹוִה",
+          "translit": "Yᵉhôvih",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H571",
+          "hebrew": "אֶמֶת",
+          "translit": "ʼemeth",
+          "english": "truth"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "promised"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "Now therefore let it please you to bless the house of your servant, that it may continue forever before you; for you, Lord Yahweh, have spoken it. Let the house of your servant be blessed forever with your blessing.”",
+      "understanding": "וּמִבִּרְכָתְךָ יְבֹרַךְ בֵּית־עַבְדְּךָ לְעוֹלָם, “Now therefore let it please you to bless the house of your servant, that it may continue forever before you; for you, Lord Yahweh, have spoken it. Let the house of your servant be blessed forever with your blessing.”” — אֲדֹנָי יְהֹוִה (Adonai Yahweh), from the god-names family: Lord Yahweh; יָאַל, please — ‘be pleased to’; בָרַךְ (barakh), from the Hebrew bless family: bless — and ‘blessed’; and בְּרָכָה (berakhah): blessing; two members of one family: the act and the gift, three times in one verse — the prayer ends where Abram's call began (Genesis 12:2); בַּיִת, house — twice; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant — twice; עוֹלָם (olam), from the Hebrew time family: forever — twice; it differs from its sibling יוֹם, day; פָּנִים, before; דָּבַר, spoken.",
+      "words": [
+        {
+          "strongs": "H2974",
+          "hebrew": "יָאַל",
+          "translit": "yâʼal",
+          "english": "please"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "bless"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "forever"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H136",
+          "hebrew": "אֲדֹנָי",
+          "translit": "ʼĂdônây",
+          "english": "Lord"
+        },
+        {
+          "strongs": "H3069",
+          "hebrew": "יְהֹוִה",
+          "translit": "Yᵉhôvih",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoken"
+        },
+        {
+          "strongs": "H1293",
+          "hebrew": "בְּרָכָה",
+          "translit": "Bᵉrâkâh",
+          "english": "blessing"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Cedar and Curtains",
+      "verseRef": "v. 1-2",
+      "image": "See David at rest in his new cedar palace, its fragrant panelled walls around him, looking out across the city to a plain tent where the ark of God sits behind hanging curtains.",
+      "meaning": "“See now, I dwell in a house of cedar, but God’s ark dwells within curtains.” (v. 2)."
+    },
+    {
+      "title": "From the Sheep Pen",
+      "verseRef": "v. 8-9",
+      "image": "Picture a boy in a dusty sheepfold outside Bethlehem, staff in hand, forgotten by his family, and then the same face years later under a crown, with God saying: it was I who took you.",
+      "meaning": "“I took you from the sheep pen, from following the sheep, to be prince over my people, over Israel.” (v. 8)."
+    },
+    {
+      "title": "The King Who Sat Down",
+      "verseRef": "v. 18",
+      "image": "Imagine the king leaving his throne room, walking into the tent, and sitting on the ground before the ark, speechless, saying only: who am I?",
+      "meaning": "“Who am I, Lord Yahweh, and what is my house, that you have brought me this far?” (v. 18)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "David's Plan (v. 1-3)",
+        "body": "At rest in his palace, David wants to build a house for the ark; Nathan approves at first."
+      },
+      {
+        "label": "God's Answer: I Will Build You a House (v. 4-17)",
+        "body": "God declines David's temple, recalls His grace to David, and promises him a dynasty: a son who will build the temple, a Father-Son bond, discipline without rejection, and a house, kingdom and throne established forever."
+      },
+      {
+        "label": "David's Prayer (v. 18-29)",
+        "body": "David sits before Yahweh in humble wonder, praises the God without equal who redeemed Israel, and asks Him to do what He has spoken."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Rest and a Holy Restlessness",
+        "paragraphs": [
+          "The chapter opens in peace: “Yahweh had given him rest from all his enemies all around” (v. 1). The rest promised to Israel in the land has arrived, and David's first thought is for God's honour. He says to Nathan, “See now, I dwell in a house of cedar, but God’s ark dwells within curtains.” (v. 2).",
+          "Nathan answers with good sense: “Go, do all that is in your heart; for Yahweh is with you.” (v. 3). But a good idea is not the same as God's word. That very night God speaks (v. 4). The prophet must take back what he said. Even godly plans must be laid before God before they are carried out."
+        ]
+      },
+      {
+        "heading": "The Great Reversal",
+        "paragraphs": [
+          "God asks, “Should you build me a house for me to dwell in?” (v. 5). He has never needed one: He “moved around in a tent and in a tabernacle” (v. 6), travelling with His people. Then God reminds David who has been doing the building all along: “I took you from the sheep pen” (v. 8). “I have been with you wherever you went” (v. 9).",
+          "Then comes the turn on which the whole chapter hangs: “Yahweh will make you a house.” (v. 11). The Hebrew word בַּיִת carries three meanings here. David's house is his palace (v. 1); God's house would be a temple (v. 5, 13); and the house God builds for David is a dynasty, a family line of kings (v. 11, 16). The Hebrew for ‘son’ (בֵּן) even sounds like the verb ‘build’ (בָּנָה): God builds a house by giving sons. David offered God a building; God gives David a family that will last forever. Grace always outbuilds us."
+        ]
+      },
+      {
+        "heading": "The Promise to the Son",
+        "paragraphs": [
+          "God promises David an heir “who will proceed out of your body” (v. 12). “He will build a house for my name, and I will establish the throne of his kingdom forever.” (v. 13). The relationship will be personal: “I will be his father, and he will be my son.” (v. 14).",
+          "The next words are sobering: “If he commits iniquity, I will chasten him with the rod of men” (v. 14). This fits Solomon and the kings after him, who sinned and were disciplined, until the kingdom was divided and Judah went into exile. Yet the promise does not fail: “but my loving kindness will not depart from him, as I took it from Saul” (v. 15). Unlike the covenant at Sinai, this one rests on God's חֶסֶד. Sin brings the rod, but not rejection. “Your throne will be established forever.” (v. 16).",
+          "How can a promise ‘forever’ survive the exile, when no son of David sat on a throne for centuries? The prophets and psalms kept hoping for a coming son of David. The New Testament says the promise reached its full meaning in Jesus. He is the Son who never committed iniquity, yet He took “the stripes of the children of men” (v. 14) on Himself: “by whose stripes you were healed.” (1 Peter 2:24). The near fulfilment is Solomon; the final fulfilment is Christ."
+        ]
+      },
+      {
+        "heading": "Who Am I?",
+        "paragraphs": [
+          "David's response is one of the great prayers of the Bible. “Then David the king went in, and sat before Yahweh” (v. 18). He does not boast; he wonders: “Who am I, Lord Yahweh, and what is my house, that you have brought me this far?” (v. 18). He sees that God's grace has its source in God alone: “For your word’s sake, and according to your own heart, you have worked all this greatness” (v. 21).",
+          "His praise moves from himself to God's people and God's name: “Therefore you are great, Yahweh God. For there is no one like you” (v. 22). Then he simply asks God to keep His word: “confirm it forever, and do as you have spoken.” (v. 25). The promise gave him boldness: “Therefore your servant has found in his heart to pray this prayer to you.” (v. 27). Real prayer is not trying to change God's mind. It is taking hold of what He has promised: “you are God, and your words are truth” (v. 28)."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The Son of David",
+      "paragraphs": [
+        "The New Testament opens by calling Jesus “Jesus Christ, the son of David” (Matthew 1:1). Gabriel tells Mary in the words of this chapter: “The Lord God will give him the throne of his father, David, and he will reign over the house of Jacob forever. There will be no end to his Kingdom.” (Luke 1:32-33). Peter says David knew “he would raise up the Christ to sit on his throne” (Acts 2:30).",
+        "Hebrews quotes verse 14 directly about Jesus: “I will be to him a Father, and he will be to me a Son” (Hebrews 1:5). The house He builds is not made of stone: “Christ is faithful as a Son over his house; whose house we are” (Hebrews 3:6). Through Him the promise widens to all who believe: “I will be to you a Father. You will be to me sons and daughters” (2 Corinthians 6:18). At the end of the Bible Jesus says, “I am the root and the offspring of David” (Revelation 22:16)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "throne",
+      "hebrew": "כִּסֵּא",
+      "translit": "kiççêʼ",
+      "strongs": "H3678 (kingdom מַמְלָכָה, mamlâkâh, H4467)",
+      "verses": "v. 13, 16",
+      "insight": "Strong's: “properly, covered, i.e. a throne (as canopied)” כִּסֵּא (kisse), from the Hebrew rule family: a seat of honour, a royal throne. In this chapter the throne stands for the right to rule handed from father to son. God promises David's throne will be “established forever” (v. 16), which is why Gabriel says Jesus will receive “the throne of his father, David” (Luke 1:32). It differs from its sibling מַמְלָכָה, the kingdom itself."
+    },
+    {
+      "english": "loving kindness",
+      "hebrew": "חֵסֵד",
+      "translit": "chêçêd",
+      "strongs": "H2617 (depart סוּר, çûwr, H5493)",
+      "verses": "v. 15",
+      "insight": "Strong's: “kindness; by implication (towards God) piety; rarely (by opposition) reproof, or (subject.) beauty” חֶסֶד (chesed), from the Hebrew love family: steadfast love, covenant loyalty. This is the word that makes the Davidic covenant unbreakable: God will discipline David's son, but His חֶסֶד will not ‘turn aside’ (סוּר) from him as it did from Saul. It differs from its sibling אַהֲבָה, love as affection."
+    },
+    {
+      "english": "rest",
+      "hebrew": "נוּחַ",
+      "translit": "nûwach",
+      "strongs": "H5117 (enemies אֹיֵב, ʼôyêb, H341)",
+      "verses": "v. 1, 11",
+      "insight": "Strong's: “to rest, i.e. settle down; used in a great variety of applications, literal and figurative, intransitive, transitive and causative (to dwell, stay, let fall, place, let alone, withdraw, give comfort, etc.)” נוּחַ (nuach), from the Hebrew rest family: to settle, to be at rest. The rest promised through Moses (Deuteronomy 12:10) is given to David, yet Hebrews says a deeper rest still remains for God's people. It differs from its sibling שָׁבַת, to cease from work."
+    },
+    {
+      "english": "chasten",
+      "hebrew": "יָכַח",
+      "translit": "yâkach",
+      "strongs": "H3198 (rod שֵׁבֶט, shêbeṭ, H7626)",
+      "verses": "v. 14",
+      "insight": "Strong's: “to be right (i.e. correct); reciprocal, to argue; causatively, to decide, justify or convict” יָכַח (yakhach), from the Hebrew discipline family: to correct, to put right. God's chastening of David's sons is the correction of a Father, not the rejection of a judge (Hebrews 12:6-7). It differs from its sibling יָסַר, to discipline by instruction."
+    },
+    {
+      "english": "prayer",
+      "hebrew": "תְּפִלָּה",
+      "translit": "tᵉphillâh",
+      "strongs": "H8605 (pray פָּלַל, pâlal, H6419)",
+      "verses": "v. 27",
+      "insight": "Strong's: “intercession, supplication; by implication, a hymn” תְּפִלָּה (tephillah), from the Hebrew pray family: a prayer, an intercession. David's prayer is born from God's promise: because God revealed ‘I will build you a house’, David found courage to pray. It differs from its sibling פָּלַל, the verb to pray."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The Spirit turns our plans for God into wonder at God's plans for us.",
+    "items": [
+      {
+        "title": "God Builds First",
+        "body": "“Yahweh will make you a house.” (v. 11). Before we can do anything for God, He has already done more for us."
+      },
+      {
+        "title": "A Father's Discipline",
+        "body": "“I will be his father, and he will be my son.” (v. 14). The Spirit assures us that God's correction comes from a Father's love, and His kindness does not depart."
+      },
+      {
+        "title": "Pray the Promises",
+        "body": "“confirm it forever, and do as you have spoken.” (v. 25). The Spirit teaches us to pray God's own words back to Him with confidence."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Your Plans",
+        "body": "Have you brought your plans for serving God to Him in prayer, or only to people who agree with you?"
+      },
+      {
+        "title": "Your Story",
+        "body": "Can you name your own ‘sheep pen’, the place God took you from? Do you remember that it was His doing?"
+      },
+      {
+        "title": "Your Prayers",
+        "body": "Do your prayers rest on what you want, or on what God has said?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "A ‘Who Am I?’ Prayer",
+        "body": "Sit quietly before God this week and list the ways He has brought you “this far”. Thank Him for each one."
+      },
+      {
+        "title": "Pray a Promise",
+        "body": "Choose one promise of God in Scripture and pray it back to Him each day this week: ‘do as you have spoken’."
+      }
+    ]
+  },
+  "prayerReflection": "“Lord Yahweh, who am I, that You have brought me this far? You took me from nothing and gave me a place in Your house. Thank You for Jesus, the Son of David, whose throne will never end. When You discipline me, help me trust Your Father's heart and Your unfailing kindness. Do as You have spoken, and let Your name be great forever. Amen.”",
+  "storyConnections": [
+    {
+      "title": "Solomon Builds the House",
+      "ref": "1 Kings 8:17-20",
+      "relatedVerses": "v. 12-13",
+      "summary": "At the temple's dedication Solomon declares that God kept His word to David: the son has built the house for Yahweh's name."
+    },
+    {
+      "title": "The Call of Abram",
+      "ref": "Genesis 12:1-3",
+      "relatedVerses": "v. 9, 29",
+      "summary": "God promises Abram a great name and blessing for all families of the earth, the promise David's covenant carries forward."
+    },
+    {
+      "title": "Gabriel's Message to Mary",
+      "ref": "Luke 1:30-33",
+      "relatedVerses": "v. 12-16",
+      "summary": "The angel announces that Mary's son will receive the throne of His father David and reign forever."
+    }
+  ]
+}
