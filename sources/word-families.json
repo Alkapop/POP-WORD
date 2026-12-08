@@ -5426,6 +5426,46 @@
       ]
     },
     {
+      "id": "break-hebrew",
+      "name": "Break, Break Out & Breach",
+      "lang": "Hebrew",
+      "english": [
+        "break",
+        "broke",
+        "broken",
+        "broken out",
+        "breach",
+        "broken down"
+      ],
+      "intro": "English ‘break’ hides several Hebrew verbs. שָׁבַר (shavar) is to shatter or break in pieces, as Moses broke the tablets (Exodus 32:19). פָּרַץ (parats) is to break out or burst through, as God broke through David's enemies ‘like the breach of waters’ (2 Samuel 5:20) and broke out against Uzzah (6:8); its noun פֶּרֶץ (perets) is the breach itself, the name of Judah's son Perez. נָתַץ (natats) is to tear down or demolish, as Gideon's town found Baal's altar ‘broken down’ (Judges 6:28).",
+      "members": [
+        {
+          "strongs": "H7665",
+          "sense": "שָׁבַר (shavar) — to break, shatter, break in pieces; figuratively, a broken heart.",
+          "anchor": "Exodus 32:19",
+          "en": "broke"
+        },
+        {
+          "strongs": "H6555",
+          "sense": "פָּרַץ (parats) — to break out, burst through, break down a wall; to spread out, increase.",
+          "anchor": "2 Samuel 5:20",
+          "en": "broken"
+        },
+        {
+          "strongs": "H6556",
+          "sense": "פֶּרֶץ (perets) — a breach, a break in a wall; a bursting out.",
+          "anchor": "2 Samuel 5:20",
+          "en": "breach"
+        },
+        {
+          "strongs": "H5422",
+          "sense": "נָתַץ (natats) — to tear down, demolish, break down (an altar, a wall, a house).",
+          "anchor": "Judges 6:28",
+          "en": "broken down"
+        }
+      ]
+    },
+    {
       "id": "righteous-hebrew",
       "name": "Righteous & Righteousness",
       "lang": "Hebrew",
