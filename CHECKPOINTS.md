@@ -923,3 +923,44 @@ The eighth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e55752
   - G5 app test 104/104; scroll test 0 failures; word-study regression 0 failures.
   - English-in-verse: 0 bad in every Ruth chapter. Cyrillic scan 0.
   - Family audit 0 / 0 and Strong's-definition check 0 in all twelve OT books.
+
+## 2026-12-08 — 1 Samuel
+
+The ninth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 8KB | bridges from Ruth's Road Ahead: David's name at the end of Ruth, Elkanah of the hill country of Ephraim, Shiloh when Yahweh's word was rare, and ‘give us a king’ |
+| Chapters 1–31 | 2.3MB in all | every verse tagged; 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter |
+| Final Masterclass Review | 12KB | Road Ahead → 2 Samuel and 1 Kings, both quoted exactly |
+
+- **Hard passages** get the strongest reading plus one honest sentence:
+  - Eli's sons (2);
+  - the ark among the Philistines, and Beth Shemesh (5–6);
+  - whether asking for a king was a sin (8–12);
+  - Saul's rejection and the ban on Amalek (13, 15);
+  - God ‘regretting’ Saul's kingship (15:11 versus 15:29);
+  - the evil spirit from Yahweh (16:14);
+  - Goliath's height (17);
+  - David and Jonathan read honestly as covenant friendship;
+  - David's lies at Nob and the slaughter of the priests (21–22);
+  - respect for Yahweh's anointed (24, 26), which is not a rule that abuse must be hidden;
+  - Abigail, and polygamy (25);
+  - David's raids among the Philistines (27);
+  - the medium of Endor (28);
+  - Saul's death, compared with the Amalekite's story in 2 Samuel 1 (31), and treated pastorally.
+- **Hebrew word families:** 201 families in all, 1229 words.
+  - **New in 1 Samuel (15):** ask, exalt, despise, news, forsake, small, reproach, vain, fool, wait, spoil, bow & worship, relent, see and war.
+  - **Extended:** 66 new members in older families, including rule +מֶלֶךְ (king), idol +עָצָב and afflict +יָצַר.
+  - `name-fams.py` named them in earlier OT notes.
+- **Also fixed:**
+  - Luke 9 quoted 2 Kings 4 in an older wording; it now quotes the exact WEB of 2 Kings 4:44, which is now on disk.
+  - Search set `data-done` too early, before the loading jobs were counted. The first render now waits for them, which fixes a race in the G5 phrase-ranking test.
+- **Tests updated:** the scroll test expects 13 OT books open and 26 sealed.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 40 content folders: exit 0 (710 referenced quotations in 1 Samuel).
+  - G3 ✅ all 33 1 Samuel documents, verse tap + lexicon panel, no console errors.
+  - G5 app test 104/104; scroll test 0 failures; word-study regression 21/21.
+  - English-in-verse: 0 bad in every 1 Samuel chapter. Cyrillic scan 0.
+  - Family audit 0 / 0 and Strong's-definition check 0 in all thirteen OT books.

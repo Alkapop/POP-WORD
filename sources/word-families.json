@@ -3134,6 +3134,12 @@
           "sense": "To go astray, sin by mistake.",
           "anchor": "Numbers 15:28",
           "en": "errs"
+        },
+        {
+          "strongs": "H5753",
+          "sense": "עָוָה (avah) — to bend, twist; to do wrong, be perverse.",
+          "anchor": "1 Samuel 20:30",
+          "en": "perverse"
         }
       ]
     },
@@ -3180,6 +3186,12 @@
           "sense": "בְּלִיַּעַל (beliyyaal) — worthlessness, ‘no-profit’; ‘sons of Belial’ are good-for-nothing, wicked men. Paul uses Belial as a name for Satan (2 Corinthians 6:15).",
           "anchor": "Deuteronomy 13:13",
           "en": "wicked"
+        },
+        {
+          "strongs": "H7455",
+          "sense": "רֹעַ (roa) — badness, evil, wickedness of heart.",
+          "anchor": "1 Samuel 17:28",
+          "en": "naughtiness"
         }
       ]
     },
@@ -3200,7 +3212,8 @@
         "mercy",
         "for nothing",
         "godly",
-        "favor"
+        "favor",
+        "uncle"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3299,6 +3312,12 @@
           "sense": "תְּחִנָּה (techinnah) — favour, grace; also a plea for grace; from חָנַן ‘be gracious’.",
           "anchor": "Joshua 11:20",
           "en": "favor"
+        },
+        {
+          "strongs": "H1730",
+          "sense": "דּוֹד (dod) — a beloved one, lover, friend; also an uncle, a beloved relative.",
+          "anchor": "1 Samuel 10:14",
+          "en": "uncle"
         }
       ]
     },
@@ -3340,6 +3359,12 @@
           "sense": "To be good, go well (verb).",
           "anchor": "Numbers 11:18",
           "en": "well"
+        },
+        {
+          "strongs": "H4315",
+          "sense": "מֵיטָב (meitav) — the best, the best part (from יָטַב, to be good).",
+          "anchor": "1 Samuel 15:9",
+          "en": "best"
         }
       ]
     },
@@ -3411,6 +3436,12 @@
           "sense": "Might, strength, mighty deeds; victory.",
           "anchor": "Exodus 32:18",
           "en": "victory"
+        },
+        {
+          "strongs": "H2394",
+          "sense": "חׇזְקָה (chozqah) — force, violence, vehemence (from חָזַק, to be strong).",
+          "anchor": "1 Samuel 2:16",
+          "en": "force"
         }
       ]
     },
@@ -3489,6 +3520,12 @@
           "sense": "Generations, family history; the order of birth.",
           "anchor": "Genesis 2:4",
           "en": "generations"
+        },
+        {
+          "strongs": "H8622",
+          "sense": "תְּקוּפָה (tequphah) — a circuit, the turning of the year or of a season; ‘when the time had come round’.",
+          "anchor": "1 Samuel 1:20",
+          "en": "time"
         }
       ]
     },
@@ -3615,6 +3652,12 @@
           "sense": "פְּסִיל (pasil) — a carved idol, an image cut from wood or stone (plural of the same root as פֶּסֶל).",
           "anchor": "Deuteronomy 7:5",
           "en": "engraved images"
+        },
+        {
+          "strongs": "H6091",
+          "sense": "עָצָב (atsav) — an idol, a shaped image (from a root meaning to carve or to grieve).",
+          "anchor": "1 Samuel 31:9",
+          "en": "idols"
         }
       ]
     },
@@ -3627,7 +3670,8 @@
         "ground",
         "land",
         "dry ground",
-        "dry land"
+        "dry land",
+        "world"
       ],
       "intro": "English ‘earth’ hides two Hebrew words. אֶרֶץ (erets) is the earth as a whole, or a land or country. אֲדָמָה (adamah) is the ground, the soil that is farmed — and it gives its name to אָדָם (adam), man, who was formed from it (Genesis 2:7).",
       "members": [
@@ -3660,6 +3704,12 @@
           "sense": "Dry land, dry ground.",
           "anchor": "Exodus 14:21",
           "en": "dry land"
+        },
+        {
+          "strongs": "H8398",
+          "sense": "תֵּבֵל (tevel) — the world, the inhabited earth.",
+          "anchor": "1 Samuel 2:8",
+          "en": "world"
         }
       ]
     },
@@ -3767,7 +3817,7 @@
     },
     {
       "id": "rule-hebrew",
-      "name": "Rule, Dominion & Subdue",
+      "name": "Rule, Reign & King",
       "lang": "Hebrew",
       "english": [
         "dominion",
@@ -3776,7 +3826,9 @@
         "reigned",
         "governor",
         "kingdom",
-        "ruler"
+        "ruler",
+        "king",
+        "prince"
       ],
       "intro": "Genesis 1 uses three words for ruling. מָשַׁל (mashal) is the general word: to rule, to govern, used of the sun and moon ruling day and night. רָדָה (radah) is to have dominion, to tread down — the word for humanity’s rule over the creatures. כָּבַשׁ (kabash) is to subdue, to bring under control. The commission to rule is given to the image of God, so it is rule that reflects His care, not tyranny.",
       "members": [
@@ -3821,6 +3873,36 @@
           "sense": "A prince, a ruler, a chief.",
           "anchor": "Exodus 16:22",
           "en": "rulers"
+        },
+        {
+          "strongs": "H4428",
+          "sense": "מֶלֶךְ (melekh) — a king, the one who reigns (from מָלַךְ, to reign).",
+          "anchor": "1 Samuel 2:10",
+          "en": "king"
+        },
+        {
+          "strongs": "H5057",
+          "sense": "נָגִיד (nagid) — a leader, prince, one who goes in front; a ruler appointed by another.",
+          "anchor": "1 Samuel 9:16",
+          "en": "prince"
+        },
+        {
+          "strongs": "H4410",
+          "sense": "מְלוּכָה (melukhah) — kingship, royal rule, the kingdom as office (from מָלַךְ, to reign).",
+          "anchor": "1 Samuel 10:16",
+          "en": "kingdom"
+        },
+        {
+          "strongs": "H4468",
+          "sense": "מַמְלָכוּת (mamlakhut) — kingdom, royal rule, reign.",
+          "anchor": "1 Samuel 15:28",
+          "en": "kingdom"
+        },
+        {
+          "strongs": "H4438",
+          "sense": "מַלְכוּת (malkhut) — reign, royal power, kingdom.",
+          "anchor": "1 Samuel 20:31",
+          "en": "kingdom"
         }
       ]
     },
@@ -3935,6 +4017,18 @@
           "sense": "Increase, brood — a growing number (from רָבָה).",
           "anchor": "Numbers 32:14",
           "en": "increase"
+        },
+        {
+          "strongs": "H4768",
+          "sense": "מַרְבִּית (marbith) — increase, the greater part, offspring; also interest on a loan.",
+          "anchor": "1 Samuel 2:33",
+          "en": "increase"
+        },
+        {
+          "strongs": "H7233",
+          "sense": "רְבָבָה (revavah) — a multitude; ten thousand, a myriad.",
+          "anchor": "1 Samuel 29:5",
+          "en": "ten thousands"
         }
       ]
     },
@@ -4141,6 +4235,12 @@
           "sense": "Profaned, defiled — literally ‘pierced’, the slain; figuratively, a woman made common, unfit for a priest.",
           "anchor": "Leviticus 21:7",
           "en": "profane"
+        },
+        {
+          "strongs": "H2486",
+          "sense": "חָלִילָה (chalilah) — ‘far be it!’, literally ‘a profane thing!’ (from חָלַל, to profane).",
+          "anchor": "1 Samuel 2:30",
+          "en": "Far be it"
         }
       ]
     },
@@ -4209,6 +4309,12 @@
           "sense": "Splendour, majesty — beauty and honour; ‘goodly’ fruit.",
           "anchor": "Leviticus 23:40",
           "en": "goodly"
+        },
+        {
+          "strongs": "H350",
+          "sense": "אִי־כָבוֹד (Ikhavod) — Ichabod, ‘no glory’ or ‘where is the glory?’, the name given at the loss of the ark.",
+          "anchor": "1 Samuel 4:21",
+          "en": "Ichabod"
         }
       ]
     },
@@ -4220,7 +4326,8 @@
         "work",
         "cultivate",
         "service",
-        "serve"
+        "serve",
+        "actions"
       ],
       "intro": "מְלָאכָה (melakah) is work, a task or craft — the word for God’s work of creation and for the work forbidden on the Sabbath. עָבַד (avad) is to work and to serve: to till the ground, and to serve God in worship — Adam was put in the garden to ‘cultivate’ (avad) and ‘keep’ it, the same pair of verbs later used for the priests’ service in the tabernacle. עֲבֹדָה (avodah) is work or service, from hard slavery in Egypt to the service of God.",
       "members": [
@@ -4253,6 +4360,12 @@
           "sense": "פֹּעַל (poal) — a deed, an act done; what a person has done, as something God sees and repays.",
           "anchor": "Ruth 2:12",
           "en": "work"
+        },
+        {
+          "strongs": "H5949",
+          "sense": "עֲלִילָה (alilah) — a deed, action, doing (of God or of man).",
+          "anchor": "1 Samuel 2:3",
+          "en": "actions"
         }
       ]
     },
@@ -4296,6 +4409,12 @@
           "sense": "מוֹדַעַת (modaat) — kinship, a known kinsman (from יָדַע, to know).",
           "anchor": "Ruth 3:2",
           "en": "kinsman"
+        },
+        {
+          "strongs": "H1844",
+          "sense": "דֵּעָה (deah) — knowledge.",
+          "anchor": "1 Samuel 2:3",
+          "en": "knowledge"
         }
       ]
     },
@@ -4352,7 +4471,8 @@
         "delight",
         "desire",
         "pleasant",
-        "lusted"
+        "lusted",
+        "desirable"
       ],
       "intro": "Genesis 3 uses three words for wanting. חָמַד (chamad) is to delight in, to desire something as attractive — the trees were ‘pleasant’ (2:9) and the fruit was ‘to be desired’ (3:6); the tenth commandment uses it: ‘you shall not covet’. תַּאֲוָה (taavah) is a longing, a craving, a delight to the senses. תְּשׁוּקָה (teshuqah) is a longing that reaches towards someone — used of the woman’s desire for her husband (3:16) and of sin’s desire for Cain (4:7).",
       "members": [
@@ -4385,6 +4505,24 @@
           "sense": "אַוָּה (avvah) — longing, appetite; the soul's desire (from אָוָה).",
           "anchor": "Deuteronomy 12:15",
           "en": "desire"
+        },
+        {
+          "strongs": "H2654",
+          "sense": "חָפֵץ (chaphets) — to delight in, take pleasure in, desire, be pleased or willing.",
+          "anchor": "1 Samuel 2:25",
+          "en": "intended"
+        },
+        {
+          "strongs": "H2532",
+          "sense": "חֶמְדָּה (chemdah) — what is desired, precious, delightful (from חָמַד, to desire).",
+          "anchor": "1 Samuel 9:20",
+          "en": "desirable"
+        },
+        {
+          "strongs": "H2656",
+          "sense": "חֵפֶץ (chephets) — delight, pleasure, desire; what one takes pleasure in.",
+          "anchor": "1 Samuel 15:22",
+          "en": "delight"
         }
       ]
     },
@@ -4430,6 +4568,37 @@
           "sense": "Sorrow, grief.",
           "anchor": "Genesis 42:38",
           "en": "sorrow"
+        }
+      ]
+    },
+    {
+      "id": "relent-hebrew",
+      "name": "Regret, Relent & Comfort",
+      "lang": "Hebrew",
+      "english": [
+        "repent",
+        "grieves",
+        "grieved",
+        "sorry",
+        "relent",
+        "relented",
+        "comfort",
+        "comforted",
+        "comforting"
+      ],
+      "intro": "One Hebrew root lies behind English ‘repent’, ‘grieve’, ‘be sorry’, ‘relent’ and ‘comfort’. נָחַם (nacham) is first to breathe deeply, sigh: so to feel sorrow or regret, to change one's course (relent), or to be consoled and to console. ‘Yahweh was sorry that he had made man’ (Genesis 6:6); ‘It grieves me that I have set up Saul’ (1 Samuel 15:11); yet ‘he is not a man, that he should repent’ (1 Samuel 15:29). נִחוּם is comfort, consolation. Context decides whether נָחַם is grief, a change of action, or comfort; it is different from שׁוּב, to turn back (the return family).",
+      "members": [
+        {
+          "strongs": "H5162",
+          "sense": "נָחַם (nacham) — to sigh; to be sorry, regret, relent; to be comforted, to comfort.",
+          "anchor": "1 Samuel 15:29",
+          "en": "repent"
+        },
+        {
+          "strongs": "H5150",
+          "sense": "נִחוּם (nichum) — comfort, consolation, compassion.",
+          "anchor": "Zechariah 1:13",
+          "en": "comforting"
         }
       ]
     },
@@ -4500,6 +4669,56 @@
           "sense": "עֵצָה (etsah): counsel, advice, a plan",
           "anchor": "Deuteronomy 32:28",
           "en": "counsel"
+        },
+        {
+          "strongs": "H2940",
+          "sense": "טַעַם (taam) — taste; discernment, good sense; behaviour that shows judgment.",
+          "anchor": "1 Samuel 21:13",
+          "en": "behavior"
+        },
+        {
+          "strongs": "H6191",
+          "sense": "עָרַם (aram) — to be shrewd, crafty; to act with cunning or prudence.",
+          "anchor": "1 Samuel 23:22",
+          "en": "crafty"
+        },
+        {
+          "strongs": "H7922",
+          "sense": "שֶׂכֶל (sekel) — good sense, insight, understanding; prudence that sees what to do.",
+          "anchor": "1 Samuel 25:3",
+          "en": "intelligent"
+        }
+      ]
+    },
+    {
+      "id": "fool-hebrew",
+      "name": "Fool & Folly",
+      "lang": "Hebrew",
+      "english": [
+        "foolish",
+        "foolishly",
+        "fool",
+        "folly"
+      ],
+      "intro": "English ‘fool’ and ‘folly’ hide several Hebrew words, and none of them means simply low intelligence. סָכַל (sakhal) is to act foolishly, to go wrong by not trusting God: Saul ‘has done foolishly’ (1 Samuel 13:13) and later confesses, ‘I have played the fool’ (1 Samuel 26:21). נָבָל (naval) is the fool who is morally empty and godless, the man who says in his heart there is no God; Nabal of Carmel bears the name (1 Samuel 25:25). נְבָלָה (nevalah) is the shameful deed such a fool does, ‘folly in Israel’ (Genesis 34:7). Proverbs adds כְּסִיל and אֱוִיל, the dull and the stubborn fool. In Scripture folly is a moral and spiritual failure, not a lack of brains.",
+      "members": [
+        {
+          "strongs": "H5528",
+          "sense": "סָכַל (sakhal) — to act foolishly, to do something senseless or wrong.",
+          "anchor": "1 Samuel 13:13",
+          "en": "foolishly"
+        },
+        {
+          "strongs": "H5036",
+          "sense": "נָבָל (naval) — foolish, senseless; morally and spiritually empty, godless.",
+          "anchor": "Deuteronomy 32:6",
+          "en": "foolish"
+        },
+        {
+          "strongs": "H5039",
+          "sense": "נְבָלָה (nevalah) — folly, a shameful, wicked deed.",
+          "anchor": "Genesis 34:7",
+          "en": "folly"
         }
       ]
     },
@@ -4648,6 +4867,12 @@
           "sense": "Near; one who comes near.",
           "anchor": "Numbers 1:51",
           "en": "near"
+        },
+        {
+          "strongs": "H5066",
+          "sense": "נָגַשׁ (nagash) — to come near, approach, draw close; to bring near.",
+          "anchor": "1 Samuel 7:10",
+          "en": "came near"
         }
       ]
     },
@@ -4707,6 +4932,12 @@
           "sense": "Willing, generous; noble, a noble.",
           "anchor": "Exodus 35:22",
           "en": "willing-hearted"
+        },
+        {
+          "strongs": "H14",
+          "sense": "אָבָה (avah) — to be willing, consent, agree.",
+          "anchor": "1 Samuel 15:9",
+          "en": "willing"
         }
       ]
     },
@@ -5284,7 +5515,8 @@
         "trembling",
         "pangs",
         "tremble",
-        "melted"
+        "melted",
+        "troubled"
       ],
       "intro": "Hebrew has many words for fear. יָרֵא (yare) is the common verb: to be afraid — and also to revere, as in ‘the fear of the LORD’. מוֹרָא (mora) is fear, awe, the fear something inspires. חַת (chath) is dread, terror that shatters. פַּחַד (pachad) is sudden alarm, trembling — Jacob even calls God ‘the Fear of Isaac’ (31:42). אֵימָה (eymah) is terror, horror, like the darkness that fell on Abram (15:12).",
       "members": [
@@ -5413,6 +5645,18 @@
           "sense": "חָרֵד (chared) — trembling, fearful; the adjective of חָרַד: those who tremble are sent home.",
           "anchor": "Judges 7:3",
           "en": "trembling"
+        },
+        {
+          "strongs": "H2731",
+          "sense": "חֲרָדָה (charadah) — trembling, terror, anxiety (from חָרַד, to tremble).",
+          "anchor": "1 Samuel 14:15",
+          "en": "trembling"
+        },
+        {
+          "strongs": "H1204",
+          "sense": "בָּעַת (baat) — to terrify, frighten, overwhelm with dread.",
+          "anchor": "1 Samuel 16:14",
+          "en": "troubled"
         }
       ]
     },
@@ -5500,6 +5744,38 @@
       ]
     },
     {
+      "id": "wait-hebrew",
+      "name": "Wait & Hope",
+      "lang": "Hebrew",
+      "english": [
+        "wait",
+        "waited",
+        "stayed",
+        "hope"
+      ],
+      "intro": "English ‘wait’ hides several Hebrew words. יָחַל (yachal) is to wait with patient hope, to hold out: Saul was told to ‘wait seven days’ (1 Samuel 10:8) and could not. קָוָה (qavah) is to wait eagerly, to look for with longing, from the idea of a stretched cord: ‘I have waited for your salvation, Yahweh’ (Genesis 49:18). חָכָה (chakhah) is to wait, to linger, to hold back. יָחַל stresses endurance, קָוָה expectant longing, חָכָה delay.",
+      "members": [
+        {
+          "strongs": "H3176",
+          "sense": "יָחַל (yachal) — to wait, hope, be patient, hold out.",
+          "anchor": "1 Samuel 10:8",
+          "en": "Wait"
+        },
+        {
+          "strongs": "H6960",
+          "sense": "קָוָה (qavah) — to wait for, look eagerly for, hope; also to bind together, gather.",
+          "anchor": "Genesis 49:18",
+          "en": "waited"
+        },
+        {
+          "strongs": "H2442",
+          "sense": "חָכָה (chakhah) — to wait, linger, hold back, long for.",
+          "anchor": "2 Kings 7:9",
+          "en": "wait"
+        }
+      ]
+    },
+    {
       "id": "servant-hebrew",
       "name": "Servant, Maidservant & Slave",
       "lang": "Hebrew",
@@ -5507,7 +5783,8 @@
         "servant",
         "servants",
         "household",
-        "ministered"
+        "ministered",
+        "served"
       ],
       "intro": "English ‘servant’ hides three words in Genesis. עֶבֶד (eved), from עָבַד, to work and serve, is a servant or slave — and also a title of honour: Abraham, Moses and David are called ‘the servant of the LORD’. שִׁפְחָה (shiphchah) is a female servant of the household, like Hagar (16:1). אָמָה (amah) is a maidservant or slave woman, often one who could become a wife (21:10).",
       "members": [
@@ -5540,6 +5817,12 @@
           "sense": "To minister, to serve as an attendant — personal service, later of priests before God.",
           "anchor": "Genesis 39:4",
           "en": "ministered"
+        },
+        {
+          "strongs": "H6633",
+          "sense": "צָבָא (tsava) — to muster, to serve in an organised company; the root of צְבָאוֹת, ‘armies’, used of the Levites' service and of the women who served at the tent door.",
+          "anchor": "1 Samuel 2:22",
+          "en": "served"
         }
       ]
     },
@@ -5747,7 +6030,8 @@
         "tabernacle",
         "tent",
         "settled",
-        "booth"
+        "booth",
+        "habitation"
       ],
       "intro": "שָׁכַן (shakhan) is to settle, to dwell, to stay near — ‘Let them make me a sanctuary, that I may dwell among them’ (Exodus 25:8); Yahweh's glory ‘settled on Mount Sinai’ (24:16). From it comes מִשְׁכָּן (mishkan), the dwelling-place, the tabernacle (25:9), and the later word Shekinah for God's dwelling presence. אֹהֶל (ohel) is a tent — the tents of the patriarchs (Genesis 12:8) and the ‘Tent of Meeting’ (אֹהֶל מוֹעֵד). The God of heaven chooses to live in a tent among a travelling people; John writes that the Word ‘lived among us’ — literally ‘tabernacled’ (John 1:14).",
       "members": [
@@ -5779,6 +6063,12 @@
           "strongs": "H7933",
           "sense": "שֶׁכֶן (shekhen) — a dwelling, habitation; the place where God causes His name to dwell (from שָׁכַן).",
           "anchor": "Deuteronomy 12:5",
+          "en": "habitation"
+        },
+        {
+          "strongs": "H4583",
+          "sense": "מָעוֹן (maon) — a dwelling, habitation, lair; God's dwelling place.",
+          "anchor": "1 Samuel 2:29",
           "en": "habitation"
         }
       ]
@@ -6085,6 +6375,12 @@
           "sense": "מֶרֶד (mered) — rebellion, the noun of מָרַד ‘rebel’: open revolt against a lord; used once, of the altar by the Jordan.",
           "anchor": "Joshua 22:22",
           "en": "rebellion"
+        },
+        {
+          "strongs": "H4780",
+          "sense": "מַרְדּוּת (mardut) — rebelliousness.",
+          "anchor": "1 Samuel 20:30",
+          "en": "rebellious"
         }
       ]
     },
@@ -6124,6 +6420,12 @@
           "sense": "הָפַךְ (haphakh) — to turn over, overturn, change into something else.",
           "anchor": "Exodus 7:17",
           "en": "turned"
+        },
+        {
+          "strongs": "H8666",
+          "sense": "תְּשׁוּבָה (teshuvah) — a return, a coming back; the turning of the year; an answer (from שׁוּב).",
+          "anchor": "1 Samuel 7:17",
+          "en": "return"
         }
       ]
     },
@@ -6200,7 +6502,8 @@
         "listen",
         "obey",
         "give ear",
-        "ear"
+        "ear",
+        "ears"
       ],
       "intro": "Hebrew has no separate word for ‘obey’: the same verb שָׁמַע (shama) means to hear, to listen and to obey — real hearing is doing. Deuteronomy builds on it: “Hear, Israel” (6:4). Beside it, אָזַן (azan) is ‘to give ear’, to lean in and listen closely, used of God listening to prayer and of heaven and earth called to attend.",
       "members": [
@@ -6215,6 +6518,50 @@
           "sense": "אָזַן (azan) — to give ear, to listen closely (from אֹזֶן, ear); often paired with shama in poetry.",
           "anchor": "Deuteronomy 32:1",
           "en": "Give ear"
+        },
+        {
+          "strongs": "H8052",
+          "sense": "שְׁמוּעָה (shemuah) — something heard: a report, news, rumour.",
+          "anchor": "1 Samuel 2:24",
+          "en": "report"
+        },
+        {
+          "strongs": "H241",
+          "sense": "אֹזֶן (ozen) — the ear; to ‘uncover the ear’ is to reveal something.",
+          "anchor": "1 Samuel 3:11",
+          "en": "ears"
+        },
+        {
+          "strongs": "H7181",
+          "sense": "קָשַׁב (qashav) — to listen closely, pay attention, heed.",
+          "anchor": "1 Samuel 15:22",
+          "en": "listen"
+        }
+      ]
+    },
+    {
+      "id": "news-hebrew",
+      "name": "News & Good News",
+      "lang": "Hebrew",
+      "english": [
+        "news",
+        "brought the news",
+        "good news",
+        "tidings"
+      ],
+      "intro": "English ‘news’ and ‘good news’ render a Hebrew root בשׂר. The verb בָּשַׂר (basar) is to bring news, usually good news, from a messenger running from the battle; its noun בְּשׂוֹרָה (besorah) is the news itself, or the reward for bringing it. In the prophets the same verb announces God's salvation (Isaiah 52:7), and the Greek translators rendered it εὐαγγελίζω, the word behind ‘gospel’. It differs from שְׁמוּעָה (in the hear family), a report or rumour that is heard.",
+      "members": [
+        {
+          "strongs": "H1319",
+          "sense": "בָּשַׂר (basar) — to bring news, to announce (usually good news); to herald.",
+          "anchor": "1 Samuel 4:17",
+          "en": "brought the news"
+        },
+        {
+          "strongs": "H1309",
+          "sense": "בְּשׂוֹרָה (besorah) — news, tidings; the reward for good news.",
+          "anchor": "2 Samuel 18:20",
+          "en": "news"
         }
       ]
     },
@@ -6292,6 +6639,18 @@
           "sense": "מִבְחָר (mivchar) — the choice, the best: what has been picked out as finest.",
           "anchor": "Genesis 23:6",
           "en": "best"
+        },
+        {
+          "strongs": "H970",
+          "sense": "בָּחוּר (bachur) — a young man in his prime, literally ‘a chosen one’ (from בָּחַר, to choose).",
+          "anchor": "1 Samuel 8:16",
+          "en": "young men"
+        },
+        {
+          "strongs": "H1262",
+          "sense": "בָּרָה (barah) — to select, pick out; also to eat.",
+          "anchor": "1 Samuel 17:8",
+          "en": "Choose"
         }
       ]
     },
@@ -6319,6 +6678,12 @@
           "sense": "דָּבֵק (daveq) — clinging, joined; one who holds fast (adjective).",
           "anchor": "Deuteronomy 4:4",
           "en": "faithful"
+        },
+        {
+          "strongs": "H7194",
+          "sense": "קָשַׁר (qashar) — to tie, bind together; to be knit to; also to bind oneself in a conspiracy.",
+          "anchor": "1 Samuel 18:1",
+          "en": "knit"
         }
       ]
     },
@@ -6383,6 +6748,12 @@
           "sense": "חָבָא (chava) — to hide, withdraw into hiding; Adam hiding from God (Genesis 3:8, 10), Rahab hiding the messengers.",
           "anchor": "Joshua 6:17",
           "en": "hid"
+        },
+        {
+          "strongs": "H4224",
+          "sense": "מַחֲבֵא (machave) — a hiding place, lurking place, refuge.",
+          "anchor": "1 Samuel 23:23",
+          "en": "lurking places"
         }
       ]
     },
@@ -6428,6 +6799,18 @@
           "sense": "יָקַץ (yaqats) — to awake, to wake out of sleep; Jacob woke at Bethel, Samson woke without knowing Yahweh had left him.",
           "anchor": "Genesis 28:16",
           "en": "awakened"
+        },
+        {
+          "strongs": "H3463",
+          "sense": "יָשֵׁן (yashen) — asleep, sleeping (the adjective).",
+          "anchor": "1 Samuel 26:7",
+          "en": "sleeping"
+        },
+        {
+          "strongs": "H6974",
+          "sense": "קוּץ (quts) — to awake, wake up.",
+          "anchor": "1 Samuel 26:12",
+          "en": "awake"
         }
       ]
     },
@@ -6627,6 +7010,12 @@
           "sense": "A judge, a magistrate.",
           "anchor": "Exodus 21:22",
           "en": "judges"
+        },
+        {
+          "strongs": "H1781",
+          "sense": "דַּיָּן (dayyan) — a judge, one who decides a case and pleads for the wronged.",
+          "anchor": "1 Samuel 24:15",
+          "en": "judge"
         }
       ]
     },
@@ -6731,6 +7120,30 @@
           "sense": "To become poor — to sink low, to be made weak.",
           "anchor": "Leviticus 25:25",
           "en": "becomes poor"
+        },
+        {
+          "strongs": "H7533",
+          "sense": "רָצַץ (ratsats) — to crush, break in pieces; to oppress harshly.",
+          "anchor": "1 Samuel 12:3",
+          "en": "oppressed"
+        },
+        {
+          "strongs": "H7326",
+          "sense": "רוּשׁ (rush) — to be poor, in want, destitute.",
+          "anchor": "1 Samuel 18:23",
+          "en": "poor"
+        },
+        {
+          "strongs": "H4689",
+          "sense": "מָצוֹק (matsoq) — a narrow place; distress, straits, hardship.",
+          "anchor": "1 Samuel 22:2",
+          "en": "distress"
+        },
+        {
+          "strongs": "H3334",
+          "sense": "יָצַר (yatsar) — to be narrow, hemmed in; to be in distress.",
+          "anchor": "1 Samuel 30:6",
+          "en": "distressed"
         }
       ]
     },
@@ -6763,6 +7176,87 @@
           "sense": "To be brought low, humbled — to bend the knee.",
           "anchor": "Leviticus 26:41",
           "en": "humbled"
+        },
+        {
+          "strongs": "H8213",
+          "sense": "שָׁפֵל (shaphel) — to be low, to bring low, humble, abase; the opposite of רוּם, to exalt.",
+          "anchor": "1 Samuel 2:7",
+          "en": "brings low"
+        }
+      ]
+    },
+    {
+      "id": "exalt-hebrew",
+      "name": "Exalt, Lift Up & High",
+      "lang": "Hebrew",
+      "english": [
+        "exalted",
+        "lifts up",
+        "exalt",
+        "proudly",
+        "high",
+        "haughty",
+        "height"
+      ],
+      "intro": "English ‘exalt’ and ‘lift up’ hide several Hebrew words. רוּם (rum) is to be high or to raise up: God exalts the horn of the humble and lifts the needy from the dust (1 Samuel 2:7-8). גָּבַהּ (gavah) is to be high, and often to be lofty in heart, proud; its adjective גָּבֹהַּ (gavoah) is tall or haughty. Scripture sets them against the words for bringing low (שָׁפֵל, in the humble family): God brings down the proud and raises up the lowly.",
+      "members": [
+        {
+          "strongs": "H7311",
+          "sense": "רוּם (rum) — to be high, to rise; to raise up, exalt, lift up (a horn, a person, a hand).",
+          "anchor": "1 Samuel 2:7",
+          "en": "lifts up"
+        },
+        {
+          "strongs": "H1361",
+          "sense": "גָּבַהּ (gavah) — to be high, to soar; to be lofty, proud, haughty in heart.",
+          "anchor": "Deuteronomy 8:14",
+          "en": "lifted up"
+        },
+        {
+          "strongs": "H1364",
+          "sense": "גָּבֹהַּ (gavoah) — high, tall; lofty, proud, arrogant.",
+          "anchor": "1 Samuel 2:3",
+          "en": "proudly"
+        },
+        {
+          "strongs": "H1363",
+          "sense": "גֹּבַהּ (govah) — height, loftiness; and so pride, haughtiness.",
+          "anchor": "1 Samuel 16:7",
+          "en": "height"
+        }
+      ]
+    },
+    {
+      "id": "small-hebrew",
+      "name": "Small, Least & Young",
+      "lang": "Hebrew",
+      "english": [
+        "small",
+        "smallest",
+        "little",
+        "least",
+        "youngest",
+        "younger"
+      ],
+      "intro": "English ‘small’, ‘little’, ‘least’ and ‘youngest’ hide two main Hebrew words. קָטֹן / קָטָן (qaton, qatan) is small in size, number or age: David was ‘the youngest’ (1 Samuel 16:11), and Samuel told Saul he had been ‘little in his own sight’ (1 Samuel 15:17). צָעִיר (tsair) is little, young, and so lowly or insignificant: the younger child, the least family. Both are used of the ones God surprisingly chooses.",
+      "members": [
+        {
+          "strongs": "H6996",
+          "sense": "קָטָן (qatan) — small, little, young, least (in size, number, age or importance).",
+          "anchor": "1 Samuel 9:21",
+          "en": "smallest"
+        },
+        {
+          "strongs": "H6994",
+          "sense": "קָטֹן (qaton) — to be small, insignificant, unworthy.",
+          "anchor": "Genesis 32:10",
+          "en": "not worthy"
+        },
+        {
+          "strongs": "H6810",
+          "sense": "צָעִיר (tsair) — little, young, least; lowly in age, number or value.",
+          "anchor": "1 Samuel 9:21",
+          "en": "least"
         }
       ]
     },
@@ -6830,6 +7324,18 @@
           "sense": "Thummim, ‘perfections’: the oracle kept in the breastplate.",
           "anchor": "Exodus 28:30",
           "en": "Thummim"
+        },
+        {
+          "strongs": "H3632",
+          "sense": "כָּלִיל (kalil) — complete, entire; a whole offering, burned up completely.",
+          "anchor": "1 Samuel 7:9",
+          "en": "whole"
+        },
+        {
+          "strongs": "H1580",
+          "sense": "גָּמַל (gamal) — to deal out fully, repay (good or ill); also to ripen or wean.",
+          "anchor": "1 Samuel 24:17",
+          "en": "done"
         }
       ]
     },
@@ -6938,6 +7444,34 @@
       ]
     },
     {
+      "id": "ask-hebrew",
+      "name": "Ask, Request & Lend",
+      "lang": "Hebrew",
+      "english": [
+        "ask",
+        "asked",
+        "request",
+        "petition",
+        "lent",
+        "given"
+      ],
+      "intro": "English ‘ask’ usually renders שָׁאַל (shaal): to ask a question, to inquire of God, to request, and in one form to ‘make asked’, that is, to lend or give over. Its noun שְׁאֵלָה (sheelah) is the thing asked, a petition. 1 Samuel is built on this root: Hannah asks for a son and names him Samuel, ‘because I have asked him of Yahweh’ (1:20); she then gives back the one she asked for (1:28); and Israel asks for a king and is given שָׁאוּל, Saul, whose name means ‘asked for’. Asking is different from seeking (דָּרַשׁ, בָּקַשׁ, in the pray family), which is to search out God or His will.",
+      "members": [
+        {
+          "strongs": "H7592",
+          "sense": "שָׁאַל (shaal) — to ask, inquire, request, demand; in the hiphil, to grant what was asked, to lend or give over.",
+          "anchor": "1 Samuel 1:27",
+          "en": "asked"
+        },
+        {
+          "strongs": "H7596",
+          "sense": "שְׁאֵלָה (sheelah) — a petition, the thing requested; also a loan.",
+          "anchor": "1 Samuel 1:27",
+          "en": "petition"
+        }
+      ]
+    },
+    {
       "id": "prophet-hebrew",
       "name": "Prophet & Prophesy",
       "lang": "Hebrew",
@@ -6946,7 +7480,8 @@
         "prophets",
         "prophesy",
         "prophesied",
-        "prophetess"
+        "prophetess",
+        "seer"
       ],
       "intro": "נָבִיא (navi) is the prophet: one called to speak for God, God's ‘mouth’ to the people (Exodus 7:1). The verb נָבָא (nava) is to prophesy — to speak, sometimes to burst out in inspired praise, under the Spirit's power; נְבִיאָה (neviah) is a prophetess, like Miriam. Compare the seer words חֹזֶה and רֹאֶה, which stress seeing the vision; נָבִיא stresses being called and sent to speak.",
       "members": [
@@ -6967,6 +7502,18 @@
           "sense": "Prophetess — a woman who speaks for God.",
           "anchor": "Exodus 15:20",
           "en": "prophetess"
+        },
+        {
+          "strongs": "H7203",
+          "sense": "רֹאֶה (roeh) — a seer, one who sees what God shows; the older name for a prophet (from רָאָה, to see).",
+          "anchor": "1 Samuel 9:9",
+          "en": "seer"
+        },
+        {
+          "strongs": "H2374",
+          "sense": "חֹזֶה (chozeh) — a seer, one who beholds visions; a prophet who serves a king.",
+          "anchor": "2 Samuel 24:11",
+          "en": "seer"
         }
       ]
     },
@@ -7012,6 +7559,64 @@
           "sense": "To see, behold — especially to see by revelation; the root of ‘seer’ (חֹזֶה).",
           "anchor": "Numbers 24:4",
           "en": "sees"
+        },
+        {
+          "strongs": "H2377",
+          "sense": "חָזוֹן (chazon) — a vision, a revelation seen by a prophet; an oracle.",
+          "anchor": "1 Samuel 3:1",
+          "en": "visions"
+        }
+      ]
+    },
+    {
+      "id": "see-hebrew",
+      "name": "See, Look & Appearance",
+      "lang": "Hebrew",
+      "english": [
+        "see",
+        "saw",
+        "seen",
+        "look",
+        "looks",
+        "looked",
+        "provide",
+        "provided",
+        "sight",
+        "appearance",
+        "form",
+        "face"
+      ],
+      "intro": "English ‘see’, ‘look’ and ‘appearance’ hide several Hebrew words. רָאָה (raah) is the common word to see, perceive, look at; it can also mean ‘to see to’, provide: ‘Yahweh Will Provide’ (Genesis 22:14) and ‘I have provided a king’ (1 Samuel 16:1) are both ‘I have seen’. נָבַט (navat) is to look intently, gaze at: ‘Don’t look on his face’ (1 Samuel 16:7). מַרְאֶה (mareh) is what is seen, the sight or outward appearance; רֳאִי (roi) is looks, appearance; תֹּאַר (toar) is form, figure, shapeliness. The great verse is 1 Samuel 16:7: man looks at what is before the eyes, Yahweh sees the heart. Seeing in a vision is the separate vision family (חָזָה).",
+      "members": [
+        {
+          "strongs": "H7200",
+          "sense": "רָאָה (raah) — to see, look, perceive, consider; also to see to, provide.",
+          "anchor": "1 Samuel 16:7",
+          "en": "see"
+        },
+        {
+          "strongs": "H5027",
+          "sense": "נָבַט (navat) — to look intently, gaze at, regard.",
+          "anchor": "1 Samuel 16:7",
+          "en": "look"
+        },
+        {
+          "strongs": "H4758",
+          "sense": "מַרְאֶה (mareh) — sight, appearance, what is seen; a vision.",
+          "anchor": "Genesis 2:9",
+          "en": "sight"
+        },
+        {
+          "strongs": "H7210",
+          "sense": "רֳאִי (roi) — looks, appearance; sight, a spectacle.",
+          "anchor": "1 Samuel 16:12",
+          "en": "appearance"
+        },
+        {
+          "strongs": "H8389",
+          "sense": "תֹּאַר (toar) — form, outline, figure; good looks.",
+          "anchor": "Genesis 29:17",
+          "en": "form"
         }
       ]
     },
@@ -7103,6 +7708,12 @@
           "sense": "To make firstborn — to give the birthright, or to bear the first fruit.",
           "anchor": "Leviticus 27:26",
           "en": "made"
+        },
+        {
+          "strongs": "H1067",
+          "sense": "בְּכִירָה (bekhirah) — the firstborn daughter, the eldest daughter.",
+          "anchor": "1 Samuel 14:49",
+          "en": "firstborn"
         }
       ]
     },
@@ -7238,6 +7849,12 @@
           "sense": "קַנּוֹא (qanno) — jealous, a later spelling of קַנָּא, used only of God: ‘a holy God … a jealous God’ who will not share His people with idols.",
           "anchor": "Joshua 24:19",
           "en": "jealous"
+        },
+        {
+          "strongs": "H5770",
+          "sense": "עָוַן (avan) — to eye with suspicion, watch jealously.",
+          "anchor": "1 Samuel 18:9",
+          "en": "watched"
         }
       ]
     },
@@ -7411,6 +8028,40 @@
       ]
     },
     {
+      "id": "spoil-hebrew",
+      "name": "Plunder, Spoil & Prey",
+      "lang": "Hebrew",
+      "english": [
+        "plunder",
+        "spoil",
+        "spoils",
+        "booty",
+        "prey",
+        "captured"
+      ],
+      "intro": "English ‘plunder’, ‘spoil’ and ‘prey’ hide several Hebrew words. שָׁלָל (shalal) is the booty taken after a victory, the goods stripped from the defeated: Saul's men ‘pounced on the plunder’ (1 Samuel 14:32). בָּזַז (bazaz) is the act of plundering, seizing as prey: ‘let us … take plunder among them’ (1 Samuel 14:36). בַּז (baz) is the prey itself, what is seized. שָׁלָל is the loot, בָּזַז the seizing, בַּז the victim seized. They differ from the steal family, which is secret theft and robbery.",
+      "members": [
+        {
+          "strongs": "H7998",
+          "sense": "שָׁלָל (shalal) — plunder, spoil, booty taken in war.",
+          "anchor": "1 Samuel 14:30",
+          "en": "plunder"
+        },
+        {
+          "strongs": "H962",
+          "sense": "בָּזַז (bazaz) — to plunder, seize as spoil, take as prey.",
+          "anchor": "1 Samuel 14:36",
+          "en": "plunder"
+        },
+        {
+          "strongs": "H957",
+          "sense": "בַּז (baz) — plunder, prey; what is seized.",
+          "anchor": "Numbers 14:3",
+          "en": "captured"
+        }
+      ]
+    },
+    {
       "id": "hate-hebrew",
       "name": "Hate & Hold a Grudge",
       "lang": "Hebrew",
@@ -7446,6 +8097,162 @@
           "sense": "Hatred — settled hostility.",
           "anchor": "Numbers 35:20",
           "en": "hatred"
+        }
+      ]
+    },
+    {
+      "id": "despise-hebrew",
+      "name": "Despise, Scorn & Reject",
+      "lang": "Hebrew",
+      "english": [
+        "despised",
+        "despise",
+        "scorn",
+        "rejected",
+        "reject",
+        "abhor"
+      ],
+      "intro": "English ‘despise’ and ‘reject’ hide several Hebrew verbs. בָּזָה (bazah) is to think little of, to hold in contempt, as Esau despised his birthright. נָאַץ (naats) is to scorn, to treat with contempt, often God's word or offering. מָאַס (maas) is to reject, refuse, cast away: Israel rejected Yahweh as king (1 Samuel 8:7), and Yahweh rejected Saul (15:23). The first two are attitudes of contempt; the third is a decision to cast off.",
+      "members": [
+        {
+          "strongs": "H959",
+          "sense": "בָּזָה (bazah) — to despise, hold in contempt, think little of.",
+          "anchor": "Genesis 25:34",
+          "en": "despised"
+        },
+        {
+          "strongs": "H5006",
+          "sense": "נָאַץ (naats) — to scorn, spurn, treat with contempt, provoke by contempt.",
+          "anchor": "1 Samuel 2:17",
+          "en": "despised"
+        },
+        {
+          "strongs": "H3988",
+          "sense": "מָאַס (maas) — to reject, refuse, cast away; to loathe.",
+          "anchor": "1 Samuel 8:7",
+          "en": "rejected"
+        },
+        {
+          "strongs": "H5240",
+          "sense": "נְמִבְזֶה (nemibzeh) — despised, worthless, vile (from בָּזָה).",
+          "anchor": "1 Samuel 15:9",
+          "en": "vile"
+        }
+      ]
+    },
+    {
+      "id": "reproach-hebrew",
+      "name": "Reproach, Defy & Shame",
+      "lang": "Hebrew",
+      "english": [
+        "reproach",
+        "dishonor",
+        "defy",
+        "defied",
+        "ashamed",
+        "shame",
+        "disgrace",
+        "harmed"
+      ],
+      "intro": "English ‘reproach’, ‘dishonor’, ‘defy’ and ‘shame’ hide several Hebrew words. חֶרְפָּה (cherpah) is reproach, disgrace heaped on someone: Rachel's ‘reproach’ (Genesis 30:23), the ‘reproach of Egypt’ rolled away (Joshua 5:9). Its verb חָרַף (charaph) is to taunt or defy: Goliath ‘defies’ the armies of the living God (1 Samuel 17:10). בּוֹשׁ (bosh) is to be ashamed, the inner sense of shame: Adam and Eve ‘were not ashamed’ (Genesis 2:25). כָּלַם (kalam) is to be humiliated, hurt, put to disgrace. חֶרְפָּה and חָרַף come from outside; בּוֹשׁ and כָּלַם are felt within.",
+      "members": [
+        {
+          "strongs": "H2781",
+          "sense": "חֶרְפָּה (cherpah) — reproach, disgrace, scorn heaped on someone.",
+          "anchor": "1 Samuel 11:2",
+          "en": "dishonor"
+        },
+        {
+          "strongs": "H2778",
+          "sense": "חָרַף (charaph) — to reproach, taunt, defy, scorn.",
+          "anchor": "1 Samuel 17:10",
+          "en": "defy"
+        },
+        {
+          "strongs": "H954",
+          "sense": "בּוֹשׁ (bosh) — to be ashamed, put to shame, disappointed.",
+          "anchor": "Genesis 2:25",
+          "en": "ashamed"
+        },
+        {
+          "strongs": "H3637",
+          "sense": "כָּלַם (kalam) — to be humiliated, hurt, put to disgrace.",
+          "anchor": "1 Samuel 25:15",
+          "en": "harmed"
+        },
+        {
+          "strongs": "H1322",
+          "sense": "בֹּשֶׁת (boshet) — shame, disgrace; the shameful thing.",
+          "anchor": "1 Samuel 20:30",
+          "en": "shame"
+        }
+      ]
+    },
+    {
+      "id": "forsake-hebrew",
+      "name": "Forsake & Abandon",
+      "lang": "Hebrew",
+      "english": [
+        "forsake",
+        "forsaken",
+        "forsook",
+        "leave",
+        "abandon",
+        "abandoned"
+      ],
+      "intro": "English ‘forsake’ renders two main Hebrew verbs. עָזַב (azav) is to leave, let go, abandon: Israel ‘forsook’ Yahweh to serve other gods (Judges 10:6; 1 Samuel 8:8), but God promises, ‘I will not fail you nor forsake you’ (Deuteronomy 31:6). נָטַשׁ (natash) is to let go, cast off, leave lying, as a field left fallow or a people thrown off. עָזַב stresses walking away; נָטַשׁ stresses letting go of what you held.",
+      "members": [
+        {
+          "strongs": "H5800",
+          "sense": "עָזַב (azav) — to leave, forsake, abandon; also to let go, leave behind.",
+          "anchor": "1 Samuel 8:8",
+          "en": "forsaken"
+        },
+        {
+          "strongs": "H5203",
+          "sense": "נָטַשׁ (natash) — to let go, leave, cast off, abandon; to let lie fallow.",
+          "anchor": "Deuteronomy 32:15",
+          "en": "abandoned"
+        }
+      ]
+    },
+    {
+      "id": "vain-hebrew",
+      "name": "Vain, Empty & Worthless",
+      "lang": "Hebrew",
+      "english": [
+        "vain",
+        "vanities",
+        "vanity",
+        "empty",
+        "formless",
+        "worthless"
+      ],
+      "intro": "English ‘vain’ and ‘empty’ hide several Hebrew words. תֹּהוּ (tohu) is formlessness, a desert waste, nothing: the earth was ‘formless’ (Genesis 1:2), and idols are ‘vain things which can’t profit’ (1 Samuel 12:21). הֶבֶל (hevel) is breath, vapour, what vanishes: idols are ‘vanities’ (Deuteronomy 32:21), and Ecclesiastes cries ‘vanity of vanities’. שָׁוְא (shav) is emptiness that deceives, falsehood: taking God's name ‘in vain’ (Exodus 20:7). רִיק (riq) is empty, for nothing: sowing seed ‘in vain’ (Leviticus 26:16). תֹּהוּ is shapeless, הֶבֶל fleeting, שָׁוְא false, רִיק fruitless.",
+      "members": [
+        {
+          "strongs": "H8414",
+          "sense": "תֹּהוּ (tohu) — formlessness, emptiness, a waste; what is nothing and useless.",
+          "anchor": "1 Samuel 12:21",
+          "en": "vain"
+        },
+        {
+          "strongs": "H1892",
+          "sense": "הֶבֶל (hevel) — breath, vapour; what is fleeting and empty, vanity.",
+          "anchor": "Deuteronomy 32:21",
+          "en": "vanities"
+        },
+        {
+          "strongs": "H7723",
+          "sense": "שָׁוְא (shav) — emptiness, falsehood; what is worthless or deceptive; in vain.",
+          "anchor": "Exodus 20:7",
+          "en": "vain"
+        },
+        {
+          "strongs": "H7385",
+          "sense": "רִיק (riq) — emptiness; something worthless; for nothing, in vain.",
+          "anchor": "Leviticus 26:16",
+          "en": "vain"
         }
       ]
     },
@@ -7498,6 +8305,47 @@
           "sense": "Hostility, enmity — the state of being enemies.",
           "anchor": "Numbers 35:21",
           "en": "hostility"
+        },
+        {
+          "strongs": "H6145",
+          "sense": "עָר (ar) — a foe, an adversary watching for harm.",
+          "anchor": "1 Samuel 28:16",
+          "en": "adversary"
+        }
+      ]
+    },
+    {
+      "id": "war-hebrew",
+      "name": "War, Battle & Battle Line",
+      "lang": "Hebrew",
+      "english": [
+        "battle",
+        "war",
+        "fight",
+        "fighting",
+        "armies",
+        "ranks",
+        "army"
+      ],
+      "intro": "English ‘battle’, ‘fight’ and ‘army’ hide several Hebrew words. מִלְחָמָה (milchamah) is war or battle, the engagement itself: ‘the battle is Yahweh’s’ (1 Samuel 17:47). לָחַם (lacham) is the verb, to fight, wage war; it shares its letters with לֶחֶם, bread, as if war ‘devours’. מַעֲרָכָה (maarakhah) is an arrangement in rows, and so a battle line, an army drawn up for battle (and the rows of showbread). The camp where an army sleeps is the separate camp family (מַחֲנֶה), and ‘armies’ in the title Yahweh of Armies is צָבָא, a host.",
+      "members": [
+        {
+          "strongs": "H4421",
+          "sense": "מִלְחָמָה (milchamah) — war, battle, the fighting itself.",
+          "anchor": "1 Samuel 17:47",
+          "en": "battle"
+        },
+        {
+          "strongs": "H3898",
+          "sense": "לָחַם (lacham) — to fight, make war, do battle.",
+          "anchor": "1 Samuel 17:10",
+          "en": "fight"
+        },
+        {
+          "strongs": "H4634",
+          "sense": "מַעֲרָכָה (maarakhah) — an arrangement in rows; a battle line, an army drawn up.",
+          "anchor": "1 Samuel 17:10",
+          "en": "armies"
         }
       ]
     },
@@ -7554,6 +8402,18 @@
           "sense": "To take refuge, flee for protection; to trust in.",
           "anchor": "Deuteronomy 32:37",
           "en": "took refuge"
+        },
+        {
+          "strongs": "H4686",
+          "sense": "מְצוּדָה / מָצוּד (metsudah) — a stronghold, fortress; also a net, a place of capture.",
+          "anchor": "1 Samuel 22:4",
+          "en": "stronghold"
+        },
+        {
+          "strongs": "H4679",
+          "sense": "מְצַד (metsad) — a stronghold, mountain fastness, hard-to-reach hiding place.",
+          "anchor": "1 Samuel 23:14",
+          "en": "strongholds"
         }
       ]
     },
@@ -7597,6 +8457,12 @@
           "strongs": "H7937",
           "sense": "שָׁכַר (shakar): to become drunk, to drink one's fill — the verb of שֵׁכָר ‘strong drink’",
           "anchor": "Deuteronomy 32:42",
+          "en": "drunk"
+        },
+        {
+          "strongs": "H7910",
+          "sense": "שִׁכּוֹר (shikkor) — drunk, intoxicated; a drunkard.",
+          "anchor": "1 Samuel 1:13",
           "en": "drunk"
         }
       ]
@@ -7750,6 +8616,40 @@
           "sense": "Praise, rejoicing — a celebration of thanksgiving, especially for harvest.",
           "anchor": "Leviticus 19:24",
           "en": "praise"
+        }
+      ]
+    },
+    {
+      "id": "bow-hebrew",
+      "name": "Bow Down & Worship",
+      "lang": "Hebrew",
+      "english": [
+        "worship",
+        "worshiped",
+        "bowed",
+        "bow",
+        "bows down",
+        "bowed down"
+      ],
+      "intro": "English ‘worship’ and ‘bow’ hide several Hebrew words, all about the body. שָׁחָה (shachah) is to bow low, fall face down: the main Old Testament word for worship, used for bowing to God and to people. קָדַד (qadad) is to bow the head: Abraham's servant ‘bowed his head, and worshiped’ (Genesis 24:26). כָּרַע (kara) is to bend the knee, kneel, crouch. קָדַד bows the head, כָּרַע bends the knee, שָׁחָה goes all the way to the ground. Worship in Hebrew is a posture before it is a song.",
+      "members": [
+        {
+          "strongs": "H7812",
+          "sense": "שָׁחָה (shachah) — to bow down, prostrate oneself; to worship.",
+          "anchor": "1 Samuel 15:25",
+          "en": "worship"
+        },
+        {
+          "strongs": "H6915",
+          "sense": "קָדַד (qadad) — to bow the head in reverence.",
+          "anchor": "Genesis 24:26",
+          "en": "bowed"
+        },
+        {
+          "strongs": "H3766",
+          "sense": "כָּרַע (kara) — to bend the knee, kneel, bow down, crouch.",
+          "anchor": "Judges 7:5",
+          "en": "bows down"
         }
       ]
     },
@@ -7968,6 +8868,12 @@
           "strongs": "H2282",
           "sense": "A festival, a pilgrim feast.",
           "anchor": "Exodus 10:9",
+          "en": "feast"
+        },
+        {
+          "strongs": "H4960",
+          "sense": "מִשְׁתֶּה (mishteh) — a banquet, a feast with drinking.",
+          "anchor": "1 Samuel 25:36",
           "en": "feast"
         }
       ]
@@ -8379,6 +9285,12 @@
           "sense": "שָׂרִיד (sarid) — a survivor, one who escapes a disaster; ‘he left no one remaining’ is literally ‘no survivor’.",
           "anchor": "Joshua 10:28",
           "en": "remaining"
+        },
+        {
+          "strongs": "H3498",
+          "sense": "יָתַר (yathar) — to be left over, remain; to leave a remainder.",
+          "anchor": "1 Samuel 2:36",
+          "en": "left"
         }
       ]
     },
@@ -8621,6 +9533,12 @@
           "sense": "תְּשׁוּעָה (teshuah) — deliverance, victory, rescue: the noun of a deliverance accomplished, from the same root as יְשׁוּעָה.",
           "anchor": "Judges 15:18",
           "en": "deliverance"
+        },
+        {
+          "strongs": "H4422",
+          "sense": "מָלַט (malat) — to slip away, escape; to rescue, deliver, save a life.",
+          "anchor": "1 Samuel 19:11",
+          "en": "save"
         }
       ]
     },
@@ -8630,7 +9548,8 @@
       "lang": "Hebrew",
       "english": [
         "help",
-        "helper"
+        "helper",
+        "Ebenezer"
       ],
       "intro": "עָזַר (azar) is to help, to surround with protection and aid — ‘the God of your father, who will help you’ (Genesis 49:25). Its noun עֵזֶר (ezer) is help, a helper — the woman made as ‘a helper comparable to him’ (Genesis 2:18), and, far more often, God Himself: Moses names his son Eliezer, ‘My God is help’, for ‘my father’s God was my help’ (Exodus 18:4). An ezer is not an inferior; the word is used most of God. Samuel later raises the stone Ebenezer, ‘stone of help’.",
       "members": [
@@ -8651,6 +9570,12 @@
           "sense": "עֶזְרָה (ezrah) — help, aid; the help Meroz refused to bring to Yahweh against the mighty.",
           "anchor": "Judges 5:23",
           "en": "help"
+        },
+        {
+          "strongs": "H72",
+          "sense": "אֶבֶן הָעֵזֶר (Even haEzer) — Ebenezer, ‘the stone of help’, a place name.",
+          "anchor": "1 Samuel 7:12",
+          "en": "Ebenezer"
         }
       ]
     },
@@ -9376,6 +10301,18 @@
           "sense": "A young sheep, a lamb.",
           "anchor": "Genesis 30:32",
           "en": "sheep"
+        },
+        {
+          "strongs": "H2924",
+          "sense": "טָלֶה (taleh) — a young lamb, still suckling.",
+          "anchor": "1 Samuel 7:9",
+          "en": "lamb"
+        },
+        {
+          "strongs": "H3733",
+          "sense": "כַּר (kar) — a young ram, a fat lamb.",
+          "anchor": "1 Samuel 15:9",
+          "en": "lambs"
         }
       ]
     },
@@ -9441,6 +10378,12 @@
           "sense": "Weeping, a time of weeping.",
           "anchor": "Genesis 50:4",
           "en": "weeping"
+        },
+        {
+          "strongs": "H5091",
+          "sense": "נָהָה (nahah) — to lament, wail, mourn; to long after.",
+          "anchor": "1 Samuel 7:2",
+          "en": "lamented"
         }
       ]
     },

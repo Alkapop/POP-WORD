@@ -1,0 +1,1789 @@
+{
+  "type": "chapterStudy",
+  "book": "1 Samuel",
+  "chapter": 19,
+  "chapterTitle": "Escape by Night",
+  "themeTitle": "“David fled, and escaped”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Saul spoke to Jonathan his son, and to all his servants, that they should kill David. But Jonathan, Saul’s son, greatly delighted in David.",
+      "understanding": "וִיהוֹנָתָן בֶּן־שָׁאוּל חָפֵץ בְּדָוִד מְאֹד, “Saul spoke to Jonathan his son, and to all his servants, that they should kill David. But Jonathan, Saul’s son, greatly delighted in David.” — שָׁאוּל, Saul — and ‘Saul’s’; דָבַר, spoke; יְהוֹנָתָן, Jonathan — twice; בֵּן, son — twice; עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling שִׁפְחָה, a maidservant; מוּת, kill — ‘to put to death’: now openly; דָּוִד, David — twice; חָפֵץ (chafets), from the Hebrew desire family: delighted — took pleasure in; it differs from its sibling חָמַד, to covet: the word Saul used falsely in 18:22 is true of Jonathan; מְאֹד, greatly.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "kill"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H2654",
+          "hebrew": "חָפֵץ",
+          "translit": "châphêts",
+          "english": "delighted"
+        },
+        {
+          "strongs": "H3966",
+          "hebrew": "מְאֹד",
+          "translit": "mᵉʼôd",
+          "english": "greatly"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "Jonathan told David, saying, “Saul my father seeks to kill you. Now therefore, please take care of yourself in the morning, and live in a secret place, and hide yourself.",
+      "understanding": "וְיָשַׁבְתָּ בַסֵּתֶר וְנַחְבֵּאתָ, “Jonathan told David, saying, “Saul my father seeks to kill you. Now therefore, please take care of yourself in the morning, and live in a secret place, and hide yourself.” — יְהוֹנָתָן, Jonathan; נָגַד, told; דָּוִד, David; אָמַר, saying; שָׁאוּל, Saul; אָב, father; בָּקַשׁ (baqash), from the Hebrew pray family: seeks — searches for; it differs from its sibling דָּרַשׁ, to inquire; מוּת, kill; שָׁמַר (shamar), from the Hebrew keep family: take care — guard yourself; it differs from its sibling רָעָה, to shepherd; בֹּקֶר, morning; יָשַׁב, live — ‘stay’; סֵתֶר (seter), from the Hebrew hide family: secret place — with חָבָא (chava), from the same hide family: hide — a hiding place and the act of hiding; סֵתֶר is cover, חָבָא is to withdraw from sight.",
+      "words": [
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H1245",
+          "hebrew": "בָּקַשׁ",
+          "translit": "bâqash",
+          "english": "seeks"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "kill"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "take care"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "live"
+        },
+        {
+          "strongs": "H5643",
+          "hebrew": "סֵתֶר",
+          "translit": "çêther",
+          "english": "secret place"
+        },
+        {
+          "strongs": "H2244",
+          "hebrew": "חָבָא",
+          "translit": "châbâʼ",
+          "english": "hide"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "I will go out and stand beside my father in the field where you are, and I will talk with my father about you; and if I see anything, I will tell you.”",
+      "understanding": "וַאֲנִי אֲדַבֵּר בְּךָ אֶל־אָבִי, “I will go out and stand beside my father in the field where you are, and I will talk with my father about you; and if I see anything, I will tell you.”” — יָצָא, go out; עָמַד, stand; יָד, beside — ‘at the hand of’; אָב, father — twice; שָׂדֶה, field; דָבַר, talk; רָאָה (raah), from the Hebrew see family: see; it differs from its sibling נָבַט, to gaze; נָגַד, tell. Jonathan risks his place to plead for his friend.",
+      "words": [
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "stand"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "beside"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "field"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "talk"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "tell"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "Jonathan spoke good of David to Saul his father, and said to him, “Don’t let the king sin against his servant, against David; because he has not sinned against you, and because his works have been very good toward you;",
+      "understanding": "אַל־יֶחֱטָא הַמֶּלֶךְ בְּעַבְדּוֹ בְדָוִד, “Jonathan spoke good of David to Saul his father, and said to him, “Don’t let the king sin against his servant, against David; because he has not sinned against you, and because his works have been very good toward you;” — יְהוֹנָתָן, Jonathan; דָבַר, spoke; טוֹב (tov), from the Hebrew good family: good — twice: ‘spoke good’ and ‘very good’; it differs from its sibling יָטַב, to do well; דָּוִד, David — twice; שָׁאוּל, Saul; אָב, father; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָשַׁל, to rule; חָטָא (chata), from the Hebrew sin family: sin — and ‘sinned’: to miss the mark; Jonathan warns his father that killing David is sin; it differs from its sibling עָוֹן, iniquity; עֶבֶד (eved), from the Hebrew servant family: servant; מַעֲשֶׂה (maaseh), from the Hebrew work family: works — deeds; it differs from its sibling עָבַד, to serve; מְאֹד, very.",
+      "words": [
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H2398",
+          "hebrew": "חָטָא",
+          "translit": "châṭâʼ",
+          "english": "sin"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H4639",
+          "hebrew": "מַעֲשֶׂה",
+          "translit": "maʻăseh",
+          "english": "works"
+        },
+        {
+          "strongs": "H3966",
+          "hebrew": "מְאֹד",
+          "translit": "mᵉʼôd",
+          "english": "very"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "for he put his life in his hand, and struck the Philistine, and Yahweh worked a great victory for all Israel. You saw it, and rejoiced. Why then will you sin against innocent blood, to kill David without a cause?”",
+      "understanding": "לָמָּה תֶחֱטָא בְּדָם נָקִי, “for he put his life in his hand, and struck the Philistine, and Yahweh worked a great victory for all Israel. You saw it, and rejoiced. Why then will you sin against innocent blood, to kill David without a cause?”” — יְהֹוָה, from the god-names family: Yahweh; שִׂים, put; נֶפֶשׁ (nephesh), from the Hebrew life family: life — ‘he put his soul in his hand’, risked his life; it differs from its sibling חַי, alive; כַּף, hand — the palm; נָכָה (nakah), from the Hebrew kill family: struck; it differs from its sibling הָרַג, to slay; פְּלִשְׁתִּי, Philistine; יְהוָה; עָשָׂה (asah), from the Hebrew create family: worked; it differs from its sibling בָּרָא, to create; תְּשׁוּעָה (teshuah), from the Hebrew salvation family: victory — salvation, deliverance; it differs from its sibling נָצַל, to snatch away: the victory was God's; גָּדוֹל, great; יִשְׂרָאֵל, Israel; רָאָה (raah), from the Hebrew see family: saw; שָׂמַח (samach), from the Hebrew joy family: rejoiced; it differs from its sibling גִּיל, to exult; חָטָא (chata), from the Hebrew sin family: sin; נָקִי, innocent; דָּם, blood; מוּת, kill; דָּוִד, David; חִנָּם (chinnam), from the Hebrew love family: without a cause — ‘for nothing’, from the root of חֵן, grace; it differs from its sibling חָנַן, to be gracious.",
+      "words": [
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "put"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "life"
+        },
+        {
+          "strongs": "H3709",
+          "hebrew": "כַּף",
+          "translit": "kaph",
+          "english": "hand"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistine"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "worked"
+        },
+        {
+          "strongs": "H8668",
+          "hebrew": "תְּשׁוּעָה",
+          "translit": "tᵉshûwʻâh",
+          "english": "victory"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "saw"
+        },
+        {
+          "strongs": "H8055",
+          "hebrew": "שָׂמַח",
+          "translit": "sâmach",
+          "english": "rejoiced"
+        },
+        {
+          "strongs": "H2398",
+          "hebrew": "חָטָא",
+          "translit": "châṭâʼ",
+          "english": "sin"
+        },
+        {
+          "strongs": "H5355",
+          "hebrew": "נָקִי",
+          "translit": "nâqîy",
+          "english": "innocent"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "blood"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "kill"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H2600",
+          "hebrew": "חִנָּם",
+          "translit": "chinnâm",
+          "english": "without a cause"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Saul listened to the voice of Jonathan: and Saul swore, “As Yahweh lives, he shall not be put to death.”",
+      "understanding": "חַי־יְהוָה אִם־יוּמָת, “Saul listened to the voice of Jonathan: and Saul swore, “As Yahweh lives, he shall not be put to death.”” — יְהֹוָה, from the god-names family: Yahweh; שָׁאוּל, Saul — twice; שָׁמַע (shama), from the Hebrew hear family: listened; it differs from its sibling אֹזֶן, the ear; קוֹל, voice; יְהוֹנָתָן, Jonathan; שָׁבַע (shava), from the Hebrew oath family: swore; it differs from its sibling בְּרִית, a covenant; יְהוָה; חַי (chai), from the Hebrew life family: lives; מוּת, death — ‘he shall not be put to death’. Saul's oath will not last (v. 10); his oaths are rash (14:24, 44).",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listened"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H7650",
+          "hebrew": "שָׁבַע",
+          "translit": "shâbaʻ",
+          "english": "swore"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "lives"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "death"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Jonathan called David, and Jonathan showed him all those things. Then Jonathan brought David to Saul, and he was in his presence, as before.",
+      "understanding": "וַיְהִי לְפָנָיו כְּאֶתְמוֹל שִׁלְשׁוֹם, “Jonathan called David, and Jonathan showed him all those things. Then Jonathan brought David to Saul, and he was in his presence, as before.” — יְהוֹנָתָן, Jonathan — three times; קָרָא, called; דָּוִד, David — twice; נָגַד, showed; דָּבָר (davar), from the Hebrew word family: things; it differs from its sibling אִמְרָה, utterance; בּוֹא, brought; שָׁאוּל, Saul; פָּנִים, presence; אֶתְמוֹל, before — ‘as yesterday and the day before’.",
+      "words": [
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "called"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "showed"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "things"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "brought"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "presence"
+        },
+        {
+          "strongs": "H865",
+          "hebrew": "אֶתְמוֹל",
+          "translit": "ʼethmôwl",
+          "english": "before"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "There was war again. David went out, and fought with the Philistines, and killed them with a great slaughter; and they fled before him.",
+      "understanding": "וַיַּךְ בָּהֶם מַכָּה גְדוֹלָה, “There was war again. David went out, and fought with the Philistines, and killed them with a great slaughter; and they fled before him.” — יָסַף, again; מִלְחָמָה (milchamah), from the Hebrew war family: war — with לָחַם (lacham), from the same war family: fought; דָּוִד, David; יָצָא, went out; פְּלִשְׁתִּי, Philistines; נָכָה (nakah), from the Hebrew kill family: killed — with מַכָּה (makkah), from the Hebrew plague family: slaughter — ‘struck them with a great striking’, the noun from the same root; it differs from its sibling נֶגַע, a stroke; גָּדוֹל, great; נוּס (nus), from the Hebrew flee family: fled; it differs from its sibling בָּרַח, to run away; פָּנִים, before. David's success provokes the next attack.",
+      "words": [
+        {
+          "strongs": "H3254",
+          "hebrew": "יָסַף",
+          "translit": "yâçaph",
+          "english": "again"
+        },
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "war"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "went out"
+        },
+        {
+          "strongs": "H3898",
+          "hebrew": "לָחַם",
+          "translit": "lâcham",
+          "english": "fought"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "killed"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great"
+        },
+        {
+          "strongs": "H4347",
+          "hebrew": "מַכָּה",
+          "translit": "makkâh",
+          "english": "slaughter"
+        },
+        {
+          "strongs": "H5127",
+          "hebrew": "נוּס",
+          "translit": "nûwç",
+          "english": "fled"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "An evil spirit from Yahweh was on Saul, as he sat in his house with his spear in his hand; and David was playing with his hand.",
+      "understanding": "וַתְּהִי רוּחַ יְהוָה רָעָה אֶל־שָׁאוּל, “An evil spirit from Yahweh was on Saul, as he sat in his house with his spear in his hand; and David was playing with his hand.” — יְהֹוָה, from the god-names family: Yahweh; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling רָשָׁע, wicked; רוּחַ (ruach), from the Hebrew spirit family: spirit; it differs from its sibling נְשָׁמָה, breath; יְהוָה; שָׁאוּל, Saul; יָשַׁב, sat; בַּיִת, house; חֲנִית, spear; יָד, hand — twice; דָּוִד, David; נָגַן, playing. The scene of 18:10 repeats.",
+      "words": [
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H7307",
+          "hebrew": "רוּחַ",
+          "translit": "rûwach",
+          "english": "spirit"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sat"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H2595",
+          "hebrew": "חֲנִית",
+          "translit": "chănîyth",
+          "english": "spear"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5059",
+          "hebrew": "נָגַן",
+          "translit": "nâgan",
+          "english": "playing"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Saul sought to pin David to the wall with the spear; but he slipped away out of Saul’s presence, and he stuck the spear into the wall. David fled, and escaped that night.",
+      "understanding": "וַיִּפְטַר מִפְּנֵי שָׁאוּל, “Saul sought to pin David to the wall with the spear; but he slipped away out of Saul’s presence, and he stuck the spear into the wall. David fled, and escaped that night.” — שָׁאוּל, Saul — and ‘Saul’s’; בָּקַשׁ (baqash), from the Hebrew pray family: sought; נָכָה (nakah), from the Hebrew kill family: pin — and ‘stuck’; דָּוִד, David — twice; קִיר, wall — twice; חֲנִית, spear — twice; פָּטַר, slipped away — burst away; פָּנִים, presence; נוּס (nus), from the Hebrew flee family: fled; מָלַט (malat), from the Hebrew salvation family: escaped — slipped out; it differs from its sibling נָצַל, to snatch away; לַיִל, night. David never returns to Saul's court as a servant.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H1245",
+          "hebrew": "בָּקַשׁ",
+          "translit": "bâqash",
+          "english": "sought"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "pin"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7023",
+          "hebrew": "קִיר",
+          "translit": "qîyr",
+          "english": "wall"
+        },
+        {
+          "strongs": "H2595",
+          "hebrew": "חֲנִית",
+          "translit": "chănîyth",
+          "english": "spear"
+        },
+        {
+          "strongs": "H6362",
+          "hebrew": "פָּטַר",
+          "translit": "pâṭar",
+          "english": "slipped away"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "presence"
+        },
+        {
+          "strongs": "H5127",
+          "hebrew": "נוּס",
+          "translit": "nûwç",
+          "english": "fled"
+        },
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "escaped"
+        },
+        {
+          "strongs": "H3915",
+          "hebrew": "לַיִל",
+          "translit": "layil",
+          "english": "night"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "Saul sent messengers to David’s house, to watch him, and to kill him in the morning. Michal, David’s wife, told him, saying, “If you don’t save your life tonight, tomorrow you will be killed.”",
+      "understanding": "אִם־אֵינְךָ מְמַלֵּט אֶת־נַפְשְׁךָ הַלַּיְלָה, “Saul sent messengers to David’s house, to watch him, and to kill him in the morning. Michal, David’s wife, told him, saying, “If you don’t save your life tonight, tomorrow you will be killed.”” — שָׁאוּל, Saul; שָׁלַח, sent; מַלְאָךְ, messengers; דָּוִד, David — and ‘David’s’; בַּיִת, house; שָׁמַר (shamar), from the Hebrew keep family: watch — the guard word, used for evil; מוּת, kill — and ‘killed’; בֹּקֶר, morning; מִיכַל, Michal; אִשָּׁה (ishshah), from the Hebrew man family: wife; it differs from its sibling אִישׁ, a man; נָגַד, told; מָלַט (malat), from the Hebrew salvation family: save — ‘if you do not let your soul escape’; it differs from its sibling יָשַׁע, to save; נֶפֶשׁ (nephesh), from the Hebrew life family: life; לַיִל, tonight; מָחָר, tomorrow. Psalm 59 is titled for this night: ‘when Saul sent, and they watched the house to kill him’.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "messengers"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "watch"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "kill"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H4324",
+          "hebrew": "מִיכָל",
+          "translit": "Mîykâl",
+          "english": "Michal"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "wife"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "save"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "life"
+        },
+        {
+          "strongs": "H3915",
+          "hebrew": "לַיִל",
+          "translit": "layil",
+          "english": "tonight"
+        },
+        {
+          "strongs": "H4279",
+          "hebrew": "מָחָר",
+          "translit": "mâchâr",
+          "english": "tomorrow"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "So Michal let David down through the window. He went away, fled, and escaped.",
+      "understanding": "וַתֹּרֶד מִיכַל אֶת־דָּוִד בְּעַד הַחַלּוֹן, “So Michal let David down through the window. He went away, fled, and escaped.” — מִיכַל, Michal; יָרַד, let — ‘brought down’; דָּוִד, David; חַלּוֹן, window — as Rahab let the spies down (Joshua 2:15); הָלַךְ, went away; בָּרַח (barach), from the Hebrew flee family: fled — to bolt, run off; it differs from its sibling נוּס, to flee in defeat; מָלַט (malat), from the Hebrew salvation family: escaped. Three verbs of escape pile up.",
+      "words": [
+        {
+          "strongs": "H4324",
+          "hebrew": "מִיכָל",
+          "translit": "Mîykâl",
+          "english": "Michal"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "let"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H2474",
+          "hebrew": "חַלּוֹן",
+          "translit": "challôwn",
+          "english": "window"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went away"
+        },
+        {
+          "strongs": "H1272",
+          "hebrew": "בָּרַח",
+          "translit": "bârach",
+          "english": "fled"
+        },
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "escaped"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "Michal took the teraphim, and laid it in the bed, and put a pillow of goats’ hair at its head, and covered it with clothes.",
+      "understanding": "וַתִּקַּח מִיכַל אֶת־הַתְּרָפִים, “Michal took the teraphim, and laid it in the bed, and put a pillow of goats’ hair at its head, and covered it with clothes.” — מִיכַל, Michal; לָקַח, took; תְּרָפִים (teraphim), from the Hebrew idol family: teraphim — a household idol, here large enough to look like a man in bed; it differs from its sibling פֶּסֶל, a carved image: Michal, like Rachel (Genesis 31:19), keeps one; שׂוּם, laid; מִטָּה, bed; כְּבִיר, pillow — a net or mat; עֵז, goats’ — goat hair, like dark hair; מְרַאֲשָׁה, head; כָּסָה, covered; בֶּגֶד (beged), from the Hebrew garment family: clothes; it differs from its sibling שִׂמְלָה, a mantle.",
+      "words": [
+        {
+          "strongs": "H4324",
+          "hebrew": "מִיכָל",
+          "translit": "Mîykâl",
+          "english": "Michal"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        },
+        {
+          "strongs": "H8655",
+          "hebrew": "תְּרָפִים",
+          "translit": "tᵉrâphîym",
+          "english": "teraphim"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "laid"
+        },
+        {
+          "strongs": "H4296",
+          "hebrew": "מִטָּה",
+          "translit": "miṭṭâh",
+          "english": "bed"
+        },
+        {
+          "strongs": "H3523",
+          "hebrew": "כְּבִיר",
+          "translit": "kᵉbîyr",
+          "english": "pillow"
+        },
+        {
+          "strongs": "H5795",
+          "hebrew": "עֵז",
+          "translit": "ʻêz",
+          "english": "goats’"
+        },
+        {
+          "strongs": "H4763",
+          "hebrew": "מְרַאֲשָׁה",
+          "translit": "mᵉraʼăshâh",
+          "english": "head"
+        },
+        {
+          "strongs": "H3680",
+          "hebrew": "כָּסָה",
+          "translit": "kâçâh",
+          "english": "covered"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "When Saul sent messengers to take David, she said, “He is sick.”",
+      "understanding": "וַתֹּאמֶר חֹלֶה הוּא, “When Saul sent messengers to take David, she said, “He is sick.”” — שָׁאוּל, Saul; שָׁלַח, sent; מַלְאָךְ, messengers; לָקַח, take; דָּוִד, David; אָמַר, said; חָלָה (chalah), from the Hebrew sick family: sick — Michal lies to protect her husband; it differs from its sibling רָפָא, to heal.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "messengers"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H2470",
+          "hebrew": "חָלָה",
+          "translit": "châlâh",
+          "english": "sick"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "Saul sent the messengers to see David, saying, “Bring him up to me in the bed, that I may kill him.”",
+      "understanding": "הַעֲלוּ אֹתוֹ בַמִּטָּה אֵלַי לַהֲמִתוֹ, “Saul sent the messengers to see David, saying, “Bring him up to me in the bed, that I may kill him.”” — שָׁאוּל, Saul; שָׁלַח, sent; מַלְאָךְ, messengers; רָאָה (raah), from the Hebrew see family: see; דָּוִד, David; עָלָה, Bring him up; מִטָּה, bed — even a sick man is not spared; מוּת, kill.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "messengers"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "Bring him up"
+        },
+        {
+          "strongs": "H4296",
+          "hebrew": "מִטָּה",
+          "translit": "miṭṭâh",
+          "english": "bed"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "kill"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "When the messengers came in, behold, the teraphim was in the bed, with the pillow of goats’ hair at its head.",
+      "understanding": "וְהִנֵּה הַתְּרָפִים אֶל־הַמִּטָּה, “When the messengers came in, behold, the teraphim was in the bed, with the pillow of goats’ hair at its head.” — מַלְאָךְ, messengers; בּוֹא, came in; תְּרָפִים (teraphim), from the Hebrew idol family: teraphim — the idol lies where the anointed king should be; כְּבִיר, pillow; עֵז, goats’; מְרַאֲשָׁה, head; מִטָּה, bed.",
+      "words": [
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "messengers"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came in"
+        },
+        {
+          "strongs": "H8655",
+          "hebrew": "תְּרָפִים",
+          "translit": "tᵉrâphîym",
+          "english": "teraphim"
+        },
+        {
+          "strongs": "H3523",
+          "hebrew": "כְּבִיר",
+          "translit": "kᵉbîyr",
+          "english": "pillow"
+        },
+        {
+          "strongs": "H5795",
+          "hebrew": "עֵז",
+          "translit": "ʻêz",
+          "english": "goats’"
+        },
+        {
+          "strongs": "H4763",
+          "hebrew": "מְרַאֲשָׁה",
+          "translit": "mᵉraʼăshâh",
+          "english": "head"
+        },
+        {
+          "strongs": "H4296",
+          "hebrew": "מִטָּה",
+          "translit": "miṭṭâh",
+          "english": "bed"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "Saul said to Michal, “Why have you deceived me thus, and let my enemy go, so that he is escaped?” Michal answered Saul, “He said to me, ‘Let me go! Why should I kill you?’”",
+      "understanding": "לָמָּה כָּכָה רִמִּיתָנִי, “Saul said to Michal, “Why have you deceived me thus, and let my enemy go, so that he is escaped?”\nMichal answered Saul, “He said to me, ‘Let me go! Why should I kill you?’”” — שָׁאוּל, Saul — twice; מִיכַל, Michal — twice; רָמָה (ramah), from the Hebrew deceive family: deceived — to betray, trick; it differs from its sibling נָשָׁא, to beguile; שָׁלַח, go — ‘let go’; אֹיֵב (oyev), from the Hebrew enemy family: enemy — Saul calls his son-in-law ‘my enemy’; it differs from its sibling צַר, a foe; מָלַט (malat), from the Hebrew salvation family: escaped; אָמַר, answered; מוּת, kill. Michal adds a second lie to protect herself.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H4324",
+          "hebrew": "מִיכָל",
+          "translit": "Mîykâl",
+          "english": "Michal"
+        },
+        {
+          "strongs": "H7411",
+          "hebrew": "רָמָה",
+          "translit": "râmâh",
+          "english": "deceived"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "go"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemy"
+        },
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "escaped"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "answered"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "kill"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "Now David fled and escaped, and came to Samuel at Ramah, and told him all that Saul had done to him. He and Samuel went and lived in Naioth.",
+      "understanding": "וַיֵּלֶךְ הוּא וּשְׁמוּאֵל וַיֵּשְׁבוּ בְּנָוֹת, “Now David fled and escaped, and came to Samuel at Ramah, and told him all that Saul had done to him. He and Samuel went and lived in Naioth.” — דָּוִד, David; בָּרַח (barach), from the Hebrew flee family: fled; מָלַט (malat), from the Hebrew salvation family: escaped; בּוֹא, came; שְׁמוּאֵל, Samuel — twice: David runs to the prophet who anointed him; רָמָה, Ramah; נָגַד, told; שָׁאוּל, Saul; עָשָׂה (asah), from the Hebrew create family: done; הָלַךְ, went; יָשַׁב, lived; נָוִית, Naioth — ‘dwellings’, perhaps the prophets' houses in Ramah.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H1272",
+          "hebrew": "בָּרַח",
+          "translit": "bârach",
+          "english": "fled"
+        },
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "escaped"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H7414",
+          "hebrew": "רָמָה",
+          "translit": "Râmâh",
+          "english": "Ramah"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "done"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "lived"
+        },
+        {
+          "strongs": "H5121",
+          "hebrew": "נָוִית",
+          "translit": "Nâvîyth",
+          "english": "Naioth"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "Saul was told, saying, “Behold, David is at Naioth in Ramah.”",
+      "understanding": "הִנֵּה דָוִד בְּנָוֹת בָּרָמָה, “Saul was told, saying, “Behold, David is at Naioth in Ramah.”” — שָׁאוּל, Saul; נָגַד, told; אָמַר, saying; דָּוִד, David; נָוִית, Naioth; רָמָה, Ramah.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "saying"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5121",
+          "hebrew": "נָוִית",
+          "translit": "Nâvîyth",
+          "english": "Naioth"
+        },
+        {
+          "strongs": "H7414",
+          "hebrew": "רָמָה",
+          "translit": "Râmâh",
+          "english": "Ramah"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Saul sent messengers to seize David: and when they saw the company of the prophets prophesying, and Samuel standing as head over them, God’s Spirit came on Saul’s messengers, and they also prophesied.",
+      "understanding": "וַתְּהִי עַל־מַלְאֲכֵי שָׁאוּל רוּחַ אֱלֹהִים וַיִּתְנַבְּאוּ גַּם־הֵמָּה, “Saul sent messengers to seize David: and when they saw the company of the prophets prophesying, and Samuel standing as head over them, God’s Spirit came on Saul’s messengers, and they also prophesied.” — שָׁאוּל, Saul — and ‘Saul’s’; שָׁלַח, sent; מַלְאָךְ, messengers — twice; לָקַח, seize; דָּוִד, David; רָאָה (raah), from the Hebrew see family: saw; לַהֲקָה, company — an assembly; נָבִיא (navi), from the Hebrew prophet family: prophets — with נָבָא (nava), from the same prophet family: prophesying — and ‘prophesied’: the prophet and the act of prophesying; שְׁמוּאֵל, Samuel; עָמַד, standing; נָצַב, head — ‘stationed over them’; רוּחַ (ruach), from the Hebrew spirit family: Spirit; אֱלֹהִים (Elohim), from the god-names family: God’s. The Spirit disarms the soldiers.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "messengers"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "seize"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "saw"
+        },
+        {
+          "strongs": "H3862",
+          "hebrew": "לַהֲקָה",
+          "translit": "lahăqâh",
+          "english": "company"
+        },
+        {
+          "strongs": "H5030",
+          "hebrew": "נָבִיא",
+          "translit": "nâbîyʼ",
+          "english": "prophets"
+        },
+        {
+          "strongs": "H5012",
+          "hebrew": "נָבָא",
+          "translit": "nâbâʼ",
+          "english": "prophesying"
+        },
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "standing"
+        },
+        {
+          "strongs": "H5324",
+          "hebrew": "נָצַב",
+          "translit": "nâtsab",
+          "english": "head"
+        },
+        {
+          "strongs": "H7307",
+          "hebrew": "רוּחַ",
+          "translit": "rûwach",
+          "english": "Spirit"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God’s"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "When Saul was told, he sent other messengers, and they also prophesied. Saul sent messengers again the third time, and they also prophesied.",
+      "understanding": "וַיֹּסֶף שָׁאוּל וַיִּשְׁלַח מַלְאָכִים שְׁלִשִׁים, “When Saul was told, he sent other messengers, and they also prophesied. Saul sent messengers again the third time, and they also prophesied.” — שָׁאוּל, Saul — twice; נָגַד, told; שָׁלַח, sent — twice; מַלְאָךְ, messengers — twice; אַחֵר, other; נָבָא (nava), from the Hebrew prophet family: prophesied — three times; יָסַף, again; שְׁלִישִׁי, third — like the three captains of 2 Kings 1.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "messengers"
+        },
+        {
+          "strongs": "H312",
+          "hebrew": "אַחֵר",
+          "translit": "ʼachêr",
+          "english": "other"
+        },
+        {
+          "strongs": "H5012",
+          "hebrew": "נָבָא",
+          "translit": "nâbâʼ",
+          "english": "prophesied"
+        },
+        {
+          "strongs": "H3254",
+          "hebrew": "יָסַף",
+          "translit": "yâçaph",
+          "english": "again"
+        },
+        {
+          "strongs": "H7992",
+          "hebrew": "שְׁלִישִׁי",
+          "translit": "shᵉlîyshîy",
+          "english": "third"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Then he also went to Ramah, and came to the great well that is in Secu: and he asked, “Where are Samuel and David?” One said, “Behold, they are at Naioth in Ramah.”",
+      "understanding": "אֵיפֹה שְׁמוּאֵל וְדָוִד, “Then he also went to Ramah, and came to the great well that is in Secu: and he asked, “Where are Samuel and David?”\nOne said, “Behold, they are at Naioth in Ramah.”” — הָלַךְ, went; רָמָה, Ramah — twice; בּוֹא, came; בּוֹר, well — a cistern; גָּדוֹל, great; שֵׂכוּ, Secu; שָׁאַל (shaal), from the Hebrew ask family: asked; it differs from its sibling שְׁאֵלָה, a request; שְׁמוּאֵל, Samuel; דָּוִד, David; נָוִית, Naioth.",
+      "words": [
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H7414",
+          "hebrew": "רָמָה",
+          "translit": "Râmâh",
+          "english": "Ramah"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H953",
+          "hebrew": "בּוֹר",
+          "translit": "bôwr",
+          "english": "well"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great"
+        },
+        {
+          "strongs": "H7906",
+          "hebrew": "שֵׂכוּ",
+          "translit": "Sêkûw",
+          "english": "Secu"
+        },
+        {
+          "strongs": "H7592",
+          "hebrew": "שָׁאַל",
+          "translit": "shâʼal",
+          "english": "asked"
+        },
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5121",
+          "hebrew": "נָוִית",
+          "translit": "Nâvîyth",
+          "english": "Naioth"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "He went there to Naioth in Ramah. Then God’s Spirit came on him also, and he went on, and prophesied, until he came to Naioth in Ramah.",
+      "understanding": "וַתְּהִי עָלָיו גַּם־הוּא רוּחַ אֱלֹהִים, “He went there to Naioth in Ramah. Then God’s Spirit came on him also, and he went on, and prophesied, until he came to Naioth in Ramah.” — הָלַךְ, went — and ‘went on’; נָוִית, Naioth — twice; רָמָה, Ramah — twice; רוּחַ (ruach), from the Hebrew spirit family: Spirit; it differs from its sibling נְשָׁמָה, breath; אֱלֹהִים (Elohim), from the god-names family: God’s; נָבָא (nava), from the Hebrew prophet family: prophesied — Saul cannot reach David; the Spirit overpowers him on the road; בּוֹא, came.",
+      "words": [
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H5121",
+          "hebrew": "נָוִית",
+          "translit": "Nâvîyth",
+          "english": "Naioth"
+        },
+        {
+          "strongs": "H7414",
+          "hebrew": "רָמָה",
+          "translit": "Râmâh",
+          "english": "Ramah"
+        },
+        {
+          "strongs": "H7307",
+          "hebrew": "רוּחַ",
+          "translit": "rûwach",
+          "english": "Spirit"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God’s"
+        },
+        {
+          "strongs": "H5012",
+          "hebrew": "נָבָא",
+          "translit": "nâbâʼ",
+          "english": "prophesied"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "He also stripped off his clothes, and he also prophesied before Samuel, and lay down naked all that day and all that night. Therefore they say, “Is Saul also among the prophets?”",
+      "understanding": "הֲגַם שָׁאוּל בַּנְּבִאִים, “He also stripped off his clothes, and he also prophesied before Samuel, and lay down naked all that day and all that night. Therefore they say, “Is Saul also among the prophets?”” — פָּשַׁט, stripped off; בֶּגֶד (beged), from the Hebrew garment family: clothes — perhaps his royal outer garments; it differs from its sibling מְעִיל, the robe; נָבָא (nava), from the Hebrew prophet family: prophesied — with נָבִיא (navi), from the same prophet family: prophets; פָּנִים, before; שְׁמוּאֵל, Samuel; נָפַל, lay down — ‘fell’; עָרוֹם (arom), from the Hebrew naked family: naked — stripped, humiliated; it differs from its sibling עֶרְוָה, nakedness exposed in shame; יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, a season; לַיִל, night; אָמַר, say; שָׁאוּל, Saul. The proverb of 10:11-12 returns with a darker meaning.",
+      "words": [
+        {
+          "strongs": "H6584",
+          "hebrew": "פָּשַׁט",
+          "translit": "pâshaṭ",
+          "english": "stripped off"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H5012",
+          "hebrew": "נָבָא",
+          "translit": "nâbâʼ",
+          "english": "prophesied"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H8050",
+          "hebrew": "שְׁמוּאֵל",
+          "translit": "Shᵉmûwʼêl",
+          "english": "Samuel"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "lay down"
+        },
+        {
+          "strongs": "H6174",
+          "hebrew": "עָרוֹם",
+          "translit": "ʻârôwm",
+          "english": "naked"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H3915",
+          "hebrew": "לַיִל",
+          "translit": "layil",
+          "english": "night"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "say"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H5030",
+          "hebrew": "נָבִיא",
+          "translit": "nâbîyʼ",
+          "english": "prophets"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Friend Who Pleads",
+      "verseRef": "v. 4-6",
+      "image": "See Jonathan standing in the field beside his father, reminding him of the day the giant fell and the whole nation shouted for joy.",
+      "meaning": "“Why then will you sin against innocent blood, to kill David without a cause?” (v. 5)."
+    },
+    {
+      "title": "The Rope at the Window",
+      "verseRef": "v. 11-13",
+      "image": "Picture Michal lowering David from the window into the dark, then dressing an idol in the bed with goat hair on the pillow, while soldiers wait outside the door.",
+      "meaning": "“Michal let David down through the window. He went away, fled, and escaped.” (v. 12)."
+    },
+    {
+      "title": "Soldiers Who Cannot Arrest",
+      "verseRef": "v. 20-24",
+      "image": "Imagine three squads of armed men walking up to the prophets' houses and falling into worship, and the king himself lying stripped on the ground before Samuel.",
+      "meaning": "“God’s Spirit came on Saul’s messengers, and they also prophesied.” (v. 20)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Jonathan Pleads for David (v. 1-7)",
+        "body": "Saul orders David's death; Jonathan reasons with him, and Saul swears not to kill David."
+      },
+      {
+        "label": "The Spear Again (v. 8-10)",
+        "body": "After another victory the evil spirit returns, and David escapes the spear."
+      },
+      {
+        "label": "Michal's Rescue (v. 11-17)",
+        "body": "Michal lets David down through the window and deceives Saul's messengers with the teraphim."
+      },
+      {
+        "label": "The Spirit at Naioth (v. 18-24)",
+        "body": "David flees to Samuel; every party Saul sends, and Saul himself, is overcome by God's Spirit."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "A Friend Speaks Good",
+        "paragraphs": [
+          "Saul now orders David's death openly. Jonathan does not hide in silence. He warns David, then stands beside his father and speaks up: “Don’t let the king sin against his servant, against David; because he has not sinned against you, and because his works have been very good toward you” (v. 4). He reminds Saul of the giant: “Yahweh worked a great victory for all Israel. You saw it, and rejoiced.” (v. 5). Shedding innocent blood ‘for nothing’ is sin.",
+          "Saul listens and swears, “As Yahweh lives, he shall not be put to death.” (v. 6). For a moment the friendship of one man turns a king from murder. But Saul's oaths do not hold; after the next victory the spear flies again (v. 9-10)."
+        ]
+      },
+      {
+        "heading": "Michal, the Window and the Idol",
+        "paragraphs": [
+          "Saul sends men to watch David's house and kill him in the morning. Michal, who loved David (18:20), warns him: “If you don’t save your life tonight, tomorrow you will be killed.” (v. 11). She lowers him from the window, as Rahab lowered the spies (Joshua 2:15). Psalm 59 is titled for this night.",
+          "Then she lays the teraphim, a household idol, in the bed with goat hair on the pillow, and tells the soldiers David is sick. The narrator does not comment, but the details speak. There is an idol in David's house; Samuel had said that stubbornness is ‘as idolatry and teraphim’ (15:23). Michal, like Rachel (Genesis 31:19, 34), uses the idol to deceive her father. Her lies protect a man from murder, and Scripture records them honestly without praising them; the deliverance comes from God, who uses even flawed people."
+        ]
+      },
+      {
+        "heading": "The Spirit Disarms the King",
+        "paragraphs": [
+          "David runs to Samuel at Ramah. Saul sends soldiers, and they meet the company of prophets. “God’s Spirit came on Saul’s messengers, and they also prophesied.” (v. 20). It happens three times. Then Saul goes himself, and the Spirit comes on him on the road. He strips off his royal garments and lies on the ground before Samuel all day and night.",
+          "This is not a sign that Saul is restored. It is God protecting His anointed by overpowering the one who hunts him. At Saul's anointing the question “Is Saul also among the prophets?” (10:11) expressed surprise at a new man; now it marks his humiliation. The same Spirit who empowers can also restrain, and no army can arrest the one God is keeping."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Escape and the Sovereign Spirit",
+      "paragraphs": [
+        "Paul escaped Damascus the same way: “Through a window I was let down in a basket by the wall, and escaped his hands.” (2 Corinthians 11:33). Jesus told His disciples, “But when they persecute you in this city, flee into the next” (Matthew 10:23). Fleeing danger is not a lack of faith.",
+        "God's Spirit can speak even through those who oppose His purposes. Caiaphas, plotting Jesus' death, “didn’t say this of himself, but being high priest that year, he prophesied that Jesus would die for the nation,” (John 11:51). A spiritual experience is not proof of a right heart."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "escaped",
+      "hebrew": "מָלַט",
+      "translit": "mâlaṭ",
+      "strongs": "H4422 (fled בָּרַח, bârach, H1272)",
+      "verses": "v. 10, 11, 12, 17, 18",
+      "insight": "Strong's: “properly, to be smooth, i.e. (by implication) to escape (as if by slipperiness); causatively, to release or rescue; specifically, to bring forth young, emit sparks” מָלַט (malat), from the Hebrew salvation family: to slip away, escape, rescue. Five times in this chapter David ‘slips away’. Its siblings are נָצַל (to snatch away) and יָשַׁע (to save)."
+    },
+    {
+      "english": "teraphim",
+      "hebrew": "תְּרָפִים",
+      "translit": "tᵉrâphîym",
+      "strongs": "H8655 (bed מִטָּה, miṭṭâh, H4296)",
+      "verses": "v. 13, 16",
+      "insight": "Strong's: “Teraphim (singular or plural) a family idol” תְּרָפִים (teraphim), from the Hebrew idol family: household idols, perhaps used for divination. Rachel stole her father's (Genesis 31:19); Samuel ranked them with rebellion (15:23); Josiah removed them (2 Kings 23:24)."
+    },
+    {
+      "english": "prophesied",
+      "hebrew": "נָבָא",
+      "translit": "nâbâʼ",
+      "strongs": "H5012 (prophets נָבִיא, nâbîyʼ, H5030)",
+      "verses": "v. 20, 21, 23, 24",
+      "insight": "Strong's: “to prophesy, i.e. speak (or sing) by inspiration (in prediction or simple discourse)” נָבָא (nava), from the Hebrew prophet family: to prophesy, speak or sing under the Spirit's power. Its sibling נָבִיא is the prophet. In this chapter it is overwhelming, ecstatic speech that stops Saul's men."
+    },
+    {
+      "english": "hide",
+      "hebrew": "חָבָא",
+      "translit": "châbâʼ",
+      "strongs": "H2244 (secret place סֵתֶר, çêther, H5643)",
+      "verses": "v. 2",
+      "insight": "Strong's: “to secrete” חָבָא (chava), from the Hebrew hide family: to hide oneself, withdraw from sight. Adam and Eve hid (Genesis 3:8); David will hide in caves. Its sibling סֵתֶר is the hiding place, the ‘secret place’ that becomes a picture of God's shelter."
+    },
+    {
+      "english": "deceived",
+      "hebrew": "רָמָה",
+      "translit": "râmâh",
+      "strongs": "H7411 (enemy אֹיֵב, ʼôyêb, H341)",
+      "verses": "v. 17",
+      "insight": "Strong's: “to hurl; specifically, to shoot; figuratively, to delude or betray (as if causing to fall)” רָמָה (ramah), from the Hebrew deceive family: to betray, trick. Jacob used it of Laban (Genesis 29:25). Saul accuses his daughter of the very treachery he planned against David (18:21)."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "God's Spirit protects His anointed and exposes the hunter.",
+    "items": [
+      {
+        "title": "The Spirit Guards",
+        "body": "“God’s Spirit came on Saul’s messengers, and they also prophesied.” (v. 20). No plan can reach the one God keeps."
+      },
+      {
+        "title": "Courage to Speak Up",
+        "body": "“Jonathan spoke good of David to Saul his father” (v. 4). The Spirit gives boldness to defend the innocent."
+      },
+      {
+        "title": "Gifts Are Not Proof",
+        "body": "Saul prophesied but did not repent (v. 24). The Spirit looks for a changed heart, not only experiences."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Your Voice",
+        "body": "Is there someone being treated unjustly whom you could speak up for, as Jonathan did (v. 4-5)?"
+      },
+      {
+        "title": "Your Hidden Idols",
+        "body": "Is there a ‘teraphim’ in your house, something you keep that God has called idolatry (v. 13)?"
+      },
+      {
+        "title": "Your Refuge",
+        "body": "When you are hunted by fear, do you run to God's people and His presence, as David ran to Samuel (v. 18)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Speak Good",
+        "body": "This week, speak well of someone to a person who is against them (v. 4)."
+      },
+      {
+        "title": "Remove the Idol",
+        "body": "Name one thing you trust in place of God, and give it up in prayer."
+      }
+    ]
+  },
+  "prayerReflection": "“Yahweh, You watched over David through the night when killers waited at his door. Thank You for friends who speak up for me and for Your Spirit who guards me. Remove every idol from my house. Give me Jonathan's courage to defend the innocent. And keep my heart soft, so that I do not only have spiritual moments, but truly turn to You. Amen.”",
+  "storyConnections": [
+    {
+      "title": "Rahab's Window",
+      "ref": "Joshua 2:15-16",
+      "relatedVerses": "v. 12",
+      "summary": "A woman lets God's servants down through a window and sends them to safety."
+    },
+    {
+      "title": "Rachel and the Teraphim",
+      "ref": "Genesis 31:19-35",
+      "relatedVerses": "v. 13-17",
+      "summary": "A daughter hides household idols and deceives her father."
+    },
+    {
+      "title": "Saul Among the Prophets",
+      "ref": "1 Samuel 10:9-13",
+      "relatedVerses": "v. 23-24",
+      "summary": "The proverb first marked Saul's new beginning; now it marks his humiliation."
+    }
+  ]
+}

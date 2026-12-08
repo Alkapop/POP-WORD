@@ -1,0 +1,1527 @@
+{
+  "type": "chapterStudy",
+  "book": "1 Samuel",
+  "chapter": 24,
+  "chapterTitle": "Mercy in the Cave",
+  "themeTitle": "“My hand will not be on you”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "When Saul had returned from following the Philistines, he was told, “Behold, David is in the wilderness of En Gedi.”",
+      "understanding": "הִנֵּה דָוִד בְּמִדְבַּר עֵין גֶּדִי, “When Saul had returned from following the Philistines, he was told, “Behold, David is in the wilderness of En Gedi.”” — שָׁאוּל, Saul; שׁוּב (shuv), from the Hebrew return family: returned — he comes back from the Philistine raid that saved David at the Rock of Parting (23:28); it differs from its sibling סוּר, to turn aside; אַחַר, following; פְּלִשְׁתִּי, Philistines; נָגַד, told — the informers never stop; דָּוִד, David; מִדְבָּר, wilderness; עֵין גֶּדִי, En Gedi — ‘spring of the young goat’, an oasis of caves above the Dead Sea.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "returned"
+        },
+        {
+          "strongs": "H310",
+          "hebrew": "אַחַר",
+          "translit": "ʼachar",
+          "english": "following"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H5872",
+          "hebrew": "עֵין גֶּדִי",
+          "translit": "ʻÊyn Gedîy",
+          "english": "En Gedi"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "Then Saul took three thousand chosen men out of all Israel, and went to seek David and his men on the rocks of the wild goats.",
+      "understanding": "עַל־פְּנֵי צוּרֵי הַיְּעֵלִים, “Then Saul took three thousand chosen men out of all Israel, and went to seek David and his men on the rocks of the wild goats.” — שָׁאוּל, Saul; לָקַח, took; שָׁלוֹשׁ, three; אֶלֶף, thousand — against David's six hundred; בָּחַר (bachar), from the Hebrew choose family: chosen — picked troops; it differs from its sibling בָּחוּר, a chosen young man; אִישׁ (ish), from the Hebrew man family: men — the soldiers; and אֱנוֹשׁ (enosh): men — David's band; אִישׁ is a man in his strength, אֱנוֹשׁ a man in his frailty; יִשְׂרָאֵל, Israel; הָלַךְ, went; בָּקַשׁ (baqash), from the Hebrew pray family: seek — the same verb used for seeking God's face, here bent on murder; it differs from its sibling פָּלַל, to pray; דָּוִד, David; צוּר (tsur), from the Hebrew rock family: rocks — cliffs; it differs from its sibling סֶלַע, a crag; יָעֵל, wild goats — ibex, at home on ledges where an army cannot march.",
+      "words": [
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "three"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousand"
+        },
+        {
+          "strongs": "H977",
+          "hebrew": "בָּחַר",
+          "translit": "bâchar",
+          "english": "chosen"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H1245",
+          "hebrew": "בָּקַשׁ",
+          "translit": "bâqash",
+          "english": "seek"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H6697",
+          "hebrew": "צוּר",
+          "translit": "tsûwr",
+          "english": "rocks"
+        },
+        {
+          "strongs": "H3277",
+          "hebrew": "יָעֵל",
+          "translit": "yâʻêl",
+          "english": "wild goats"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "He came to the sheep pens by the way, where there was a cave; and Saul went in to relieve himself. Now David and his men were staying in the innermost parts of the cave.",
+      "understanding": "וַיָּבֹא שָׁאוּל לְהָסֵךְ אֶת־רַגְלָיו, “He came to the sheep pens by the way, where there was a cave; and Saul went in to relieve himself. Now David and his men were staying in the innermost parts of the cave.” — בּוֹא, came; גְּדֵרָה, sheep pens — stone folds built across cave mouths; דֶּרֶךְ, way; מְעָרָה, cave; שָׁאוּל, Saul; סָכַךְ, relieve himself — literally ‘to cover his feet’, a polite Hebrew phrase; the king is alone, defenceless and unaware; דָּוִד, David; אֱנוֹשׁ (enosh), from the Hebrew man family: men; it differs from its sibling אִישׁ, a man in his strength; יָשַׁב, staying; יְרֵכָה, innermost parts — ‘the flanks’, the deep recesses in the dark.",
+      "words": [
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H1448",
+          "hebrew": "גְּדֵרָה",
+          "translit": "gᵉdêrâh",
+          "english": "sheep pens"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "way"
+        },
+        {
+          "strongs": "H4631",
+          "hebrew": "מְעָרָה",
+          "translit": "mᵉʻârâh",
+          "english": "cave"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H5526",
+          "hebrew": "סָכַךְ",
+          "translit": "çâkak",
+          "english": "relieve himself"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "staying"
+        },
+        {
+          "strongs": "H3411",
+          "hebrew": "יְרֵכָה",
+          "translit": "yᵉrêkâh",
+          "english": "innermost parts"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "David’s men said to him, “Behold, the day of which Yahweh said to you, ‘Behold, I will deliver your enemy into your hand, and you shall do to him as it shall seem good to you.’” Then David arose, and cut off the skirt of Saul’s robe secretly.",
+      "understanding": "וַיִּכְרֹת אֶת־כְּנַף־הַמְּעִיל אֲשֶׁר־לְשָׁאוּל בַּלָּט, “David’s men said to him, “Behold, the day of which Yahweh said to you, ‘Behold, I will deliver your enemy into your hand, and you shall do to him as it shall seem good to you.’” Then David arose, and cut off the skirt of Saul’s robe secretly.” — יְהֹוָה, from the god-names family: Yahweh; דָּוִד, David’s — twice; אֱנוֹשׁ (enosh), from the Hebrew man family: men; אָמַר, said; יוֹם (yom), from the Hebrew time family: day — ‘this is the day’; it differs from its sibling עֵת, a season; יְהוָה — twice: the men put a word in God's mouth that Scripture never records; נָתַן, deliver; אֹיֵב (oyev), from the Hebrew enemy family: enemy; it differs from its sibling צַר, a foe; יָד, hand; יָטַב (yatav), from the Hebrew good family: seem good — ‘be good in your eyes’; it differs from its sibling טוֹב, the adjective good (v. 17); קוּם, arose; כָּרַת, cut off — the verb also used to ‘cut’ a covenant; כָּנָף, skirt — the hem or corner of the garment; מְעִיל (meil), from the Hebrew garment family: robe — the royal outer robe; it differs from its sibling בֶּגֶד, an ordinary garment; לָט (lat), from the Hebrew magic family: secretly — ‘in quiet’; the same word names the Egyptian magicians' secret arts (Exodus 7:22); it differs from its sibling כָּשַׁף, sorcery; שָׁאוּל, Saul’s.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "deliver"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemy"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H3190",
+          "hebrew": "יָטַב",
+          "translit": "yâṭab",
+          "english": "seem good"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "arose"
+        },
+        {
+          "strongs": "H3772",
+          "hebrew": "כָּרַת",
+          "translit": "kârath",
+          "english": "cut off"
+        },
+        {
+          "strongs": "H3671",
+          "hebrew": "כָּנָף",
+          "translit": "kânâph",
+          "english": "skirt"
+        },
+        {
+          "strongs": "H4598",
+          "hebrew": "מְעִיל",
+          "translit": "mᵉʻîyl",
+          "english": "robe"
+        },
+        {
+          "strongs": "H3909",
+          "hebrew": "לָט",
+          "translit": "lâṭ",
+          "english": "secretly"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "Afterward, David’s heart struck him, because he had cut off Saul’s skirt.",
+      "understanding": "וַיַּךְ לֵב־דָּוִד אֹתוֹ, “Afterward, David’s heart struck him, because he had cut off Saul’s skirt.” — דָּוִד, David’s; לֵב (lev), from the Hebrew heart family: heart; it differs from its sibling לֵבָב, the fuller form; נָכָה (nakah), from the Hebrew kill family: struck — the word for striking a blow in battle; David did not strike Saul, but his heart struck David; it differs from its sibling הָרַג, to kill (v. 10); כָּרַת, cut off; שָׁאוּל, Saul’s; כָּנָף, skirt — even a symbolic act against God's anointed wounded his conscience.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        },
+        {
+          "strongs": "H3772",
+          "hebrew": "כָּרַת",
+          "translit": "kârath",
+          "english": "cut off"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H3671",
+          "hebrew": "כָּנָף",
+          "translit": "kânâph",
+          "english": "skirt"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "He said to his men, “Yahweh forbid that I should do this thing to my lord, Yahweh’s anointed, to stretch out my hand against him, since he is Yahweh’s anointed.”",
+      "understanding": "חָלִילָה לִּי מֵיְהוָה, “He said to his men, “Yahweh forbid that I should do this thing to my lord, Yahweh’s anointed, to stretch out my hand against him, since he is Yahweh’s anointed.”” — יְהֹוָה, from the god-names family: Yahweh; אָמַר, said; אֱנוֹשׁ (enosh), from the Hebrew man family: men; יְהוָה — three times; חָלִילָה (chalilah), from the Hebrew holy family: forbid — ‘a profane thing!’, the opposite of holy; it differs from its sibling קֹדֶשׁ, holiness; אָדוֹן, lord; מָשִׁיחַ (mashiach), from the Hebrew anoint family: anointed — twice; the word that becomes ‘Messiah’; it differs from its sibling מָשַׁח, the act of anointing; שָׁלַח, stretch out; יָד, hand.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H2486",
+          "hebrew": "חָלִילָה",
+          "translit": "châlîylâh",
+          "english": "forbid"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "lord"
+        },
+        {
+          "strongs": "H4899",
+          "hebrew": "מָשִׁיחַ",
+          "translit": "mâshîyach",
+          "english": "anointed"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "stretch out"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "So David checked his men with these words, and didn’t allow them to rise against Saul. Saul rose up out of the cave, and went on his way.",
+      "understanding": "וַיְשַׁסַּע דָּוִד אֶת־אֲנָשָׁיו בַּדְּבָרִים, “So David checked his men with these words, and didn’t allow them to rise against Saul. Saul rose up out of the cave, and went on his way.” — דָּוִד, David; שָׁסַע, checked — ‘tore apart’: he split his men from their plan with sharp words; אֱנוֹשׁ (enosh), from the Hebrew man family: men; דָּבָר (davar), from the Hebrew word family: words; it differs from its sibling אִמְרָה, a saying; נָתַן, allow; קוּם, rise — and ‘rose up’; שָׁאוּל, Saul; מְעָרָה, cave; הָלַךְ, went; דֶּרֶךְ, way.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H8156",
+          "hebrew": "שָׁסַע",
+          "translit": "shâçaʻ",
+          "english": "checked"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "allow"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "rise"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H4631",
+          "hebrew": "מְעָרָה",
+          "translit": "mᵉʻârâh",
+          "english": "cave"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "way"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "David also arose afterward, and went out of the cave, and cried after Saul, saying, “My lord the king!” When Saul looked behind him, David bowed with his face to the earth, and showed respect.",
+      "understanding": "וַיִּקֹּד דָּוִד אַפַּיִם אַרְצָה וַיִּשְׁתָּחוּ, “David also arose afterward, and went out of the cave, and cried after Saul, saying, “My lord the king!”\nWhen Saul looked behind him, David bowed with his face to the earth, and showed respect.” — דָּוִד, David — twice; קוּם, arose; יָצָא, went out; מְעָרָה, cave; קָרָא, cried; שָׁאוּל, Saul — twice; אָדוֹן, lord; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; נָבַט (navat), from the Hebrew see family: looked — a turning look; it differs from its sibling רָאָה, to see; קָדַד (qadad), from the Hebrew bow family: bowed — to bend the head; and שָׁחָה (shachah): showed respect — to lie flat in homage; two members of one family: first the bowed head, then the whole body; אַף (aph), from the Hebrew anger family: face — ‘nostrils’, the same word as flaring anger; it differs from its sibling חֵמָה, heat; אֶרֶץ (erets), from the Hebrew earth family: earth; it differs from its sibling אֲדָמָה, the ground.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "arose"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "went out"
+        },
+        {
+          "strongs": "H4631",
+          "hebrew": "מְעָרָה",
+          "translit": "mᵉʻârâh",
+          "english": "cave"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "cried"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "lord"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H5027",
+          "hebrew": "נָבַט",
+          "translit": "nâbaṭ",
+          "english": "looked"
+        },
+        {
+          "strongs": "H6915",
+          "hebrew": "קָדַד",
+          "translit": "qâdad",
+          "english": "bowed"
+        },
+        {
+          "strongs": "H639",
+          "hebrew": "אַף",
+          "translit": "ʼaph",
+          "english": "face"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H7812",
+          "hebrew": "שָׁחָה",
+          "translit": "shâchâh",
+          "english": "showed respect"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "David said to Saul, “Why do you listen to men’s words, saying, ‘Behold, David seeks to harm you?’",
+      "understanding": "לָמָּה תִשְׁמַע אֶת־דִּבְרֵי אָדָם, “David said to Saul, “Why do you listen to men’s words, saying, ‘Behold, David seeks to harm you?’” — דָּוִד, David — twice; שָׁאוּל, Saul; שָׁמַע (shama), from the Hebrew hear family: listen; it differs from its sibling אֹזֶן, the ear; אָדָם (adam), from the Hebrew man family: men’s — ‘of mankind’; it differs from its sibling אִישׁ, a man; דָּבָר (davar), from the Hebrew word family: words — slander; בָּקַשׁ (baqash), from the Hebrew pray family: seeks; רַע (ra), from the Hebrew evil family: harm; it differs from its sibling רֹעַ, badness. David blames the advisers, giving Saul a way back.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "men’s"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H1245",
+          "hebrew": "בָּקַשׁ",
+          "translit": "bâqash",
+          "english": "seeks"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "harm"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Behold, today your eyes have seen how Yahweh had delivered you today into my hand in the cave. Some urged me to kill you; but I spared you; and I said, I will not stretch out my hand against my lord; for he is Yahweh’s anointed.",
+      "understanding": "וַתָּחָס עָלֶיךָ, “Behold, today your eyes have seen how Yahweh had delivered you today into my hand in the cave. Some urged me to kill you; but I spared you; and I said, I will not stretch out my hand against my lord; for he is Yahweh’s anointed.” — יְהֹוָה, from the god-names family: Yahweh; יוֹם (yom), from the Hebrew time family: today — twice; עַיִן, eyes; רָאָה (raah), from the Hebrew see family: seen; it differs from its sibling נָבַט, to look; יְהוָה — twice; נָתַן, delivered; יָד, hand — twice; מְעָרָה, cave; אָמַר, urged — ‘said’; הָרַג (harag), from the Hebrew kill family: kill; it differs from its sibling נָכָה, to strike (v. 5); חוּס, spared — ‘my eye pitied you’; שָׁלַח, stretch out; אָדוֹן, lord; מָשִׁיחַ (mashiach), from the Hebrew anoint family: anointed; it differs from its sibling מָשַׁח, to anoint.",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "seen"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "delivered"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H4631",
+          "hebrew": "מְעָרָה",
+          "translit": "mᵉʻârâh",
+          "english": "cave"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "urged"
+        },
+        {
+          "strongs": "H2026",
+          "hebrew": "הָרַג",
+          "translit": "hârag",
+          "english": "kill"
+        },
+        {
+          "strongs": "H2347",
+          "hebrew": "חוּס",
+          "translit": "chûwç",
+          "english": "spared"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "stretch out"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "lord"
+        },
+        {
+          "strongs": "H4899",
+          "hebrew": "מָשִׁיחַ",
+          "translit": "mâshîyach",
+          "english": "anointed"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "Moreover, my father, behold, yes, see the skirt of your robe in my hand; for in that I cut off the skirt of your robe, and didn’t kill you, know and see that there is neither evil nor disobedience in my hand, and I have not sinned against you, though you hunt for my life to take it.",
+      "understanding": "אֵין בְּיָדִי רָעָה וָפֶשַׁע וְלֹא־חָטָאתִי לָךְ, “Moreover, my father, behold, yes, see the skirt of your robe in my hand; for in that I cut off the skirt of your robe, and didn’t kill you, know and see that there is neither evil nor disobedience in my hand, and I have not sinned against you, though you hunt for my life to take it.” — אָב, father — David still calls him father; רָאָה (raah), from the Hebrew see family: see — and ‘know and see’; it differs from its sibling נָבַט, to look; כָּנָף, skirt — twice; מְעִיל (meil), from the Hebrew garment family: robe — twice; it differs from its sibling בֶּגֶד, a garment; יָד, hand — twice; כָּרַת, cut off; הָרַג (harag), from the Hebrew kill family: kill; it differs from its sibling נָכָה, to strike; יָדַע (yada), from the Hebrew know family: know; it differs from its sibling נָכַר, to recognise; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling רֹעַ, badness; פֶּשַׁע (pesha), from the Hebrew sin family: disobedience — ‘revolt’, rebellion against a lord; and חָטָא (chata): sinned — ‘to miss the mark’; two members of one family: David denies both revolt and failure; צָדָה, hunt; נֶפֶשׁ (nephesh), from the Hebrew life family: life; it differs from its sibling חַי, alive; לָקַח, take.",
+      "words": [
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H3671",
+          "hebrew": "כָּנָף",
+          "translit": "kânâph",
+          "english": "skirt"
+        },
+        {
+          "strongs": "H4598",
+          "hebrew": "מְעִיל",
+          "translit": "mᵉʻîyl",
+          "english": "robe"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H3772",
+          "hebrew": "כָּרַת",
+          "translit": "kârath",
+          "english": "cut off"
+        },
+        {
+          "strongs": "H2026",
+          "hebrew": "הָרַג",
+          "translit": "hârag",
+          "english": "kill"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H6588",
+          "hebrew": "פֶּשַׁע",
+          "translit": "peshaʻ",
+          "english": "disobedience"
+        },
+        {
+          "strongs": "H2398",
+          "hebrew": "חָטָא",
+          "translit": "châṭâʼ",
+          "english": "sinned"
+        },
+        {
+          "strongs": "H6658",
+          "hebrew": "צָדָה",
+          "translit": "tsâdâh",
+          "english": "hunt"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "life"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "May Yahweh judge between me and you, and may Yahweh avenge me of you; but my hand will not be on you.",
+      "understanding": "יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶךָ וּנְקָמַנִי יְהוָה מִמֶּךָּ, “May Yahweh judge between me and you, and may Yahweh avenge me of you; but my hand will not be on you.” — יְהֹוָה, from the god-names family: Yahweh; יְהוָה — twice; שָׁפַט (shaphat), from the Hebrew judge family: judge — to decide between two parties; it differs from its sibling דַּיָּן, a judge (v. 15); נָקַם (naqam), from the Hebrew avenge family: avenge — David hands vengeance to God; it differs from its sibling נָקָם, vengeance as a noun; יָד, hand — ‘my hand will not be on you’.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judge"
+        },
+        {
+          "strongs": "H5358",
+          "hebrew": "נָקַם",
+          "translit": "nâqam",
+          "english": "avenge"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "As the proverb of the ancients says, ‘Out of the wicked comes wickedness;’ but my hand will not be on you.",
+      "understanding": "מֵרְשָׁעִים יֵצֵא רֶשַׁע, “As the proverb of the ancients says, ‘Out of the wicked comes wickedness;’ but my hand will not be on you.” — מָשָׁל (mashal), from the Hebrew riddle family: proverb; it differs from its sibling חִידָה, a riddle; קַדְמוֹנִי, ancients; רָשָׁע (rasha), from the Hebrew righteous family: wicked — the wrongdoer; and רֶשַׁע (resha): wickedness — the wrong itself; two members of one family: wicked deeds come from wicked people, so if David were wicked he would have struck; יָצָא, comes; יָד, hand.",
+      "words": [
+        {
+          "strongs": "H4912",
+          "hebrew": "מָשָׁל",
+          "translit": "mâshâl",
+          "english": "proverb"
+        },
+        {
+          "strongs": "H6931",
+          "hebrew": "קַדְמוֹנִי",
+          "translit": "qadmôwnîy",
+          "english": "ancients"
+        },
+        {
+          "strongs": "H7563",
+          "hebrew": "רָשָׁע",
+          "translit": "râshâʻ",
+          "english": "wicked"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "comes"
+        },
+        {
+          "strongs": "H7562",
+          "hebrew": "רֶשַׁע",
+          "translit": "reshaʻ",
+          "english": "wickedness"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "Against whom has the king of Israel come out? Whom do you pursue? A dead dog? A flea?",
+      "understanding": "אַחֲרֵי כֶּלֶב מֵת אַחֲרֵי פַּרְעֹשׁ אֶחָד, “Against whom has the king of Israel come out? Whom do you pursue? A dead dog? A flea?” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; יִשְׂרָאֵל, Israel; יָצָא, come out; רָדַף, pursue; מוּת, dead; כֶּלֶב, dog — the lowest insult, used by Goliath (17:43); פַּרְעֹשׁ, flea — one tiny insect; the king of Israel with three thousand men is chasing a flea.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "come out"
+        },
+        {
+          "strongs": "H7291",
+          "hebrew": "רָדַף",
+          "translit": "râdaph",
+          "english": "pursue"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "dead"
+        },
+        {
+          "strongs": "H3611",
+          "hebrew": "כֶּלֶב",
+          "translit": "keleb",
+          "english": "dog"
+        },
+        {
+          "strongs": "H6550",
+          "hebrew": "פַּרְעֹשׁ",
+          "translit": "parʻôsh",
+          "english": "flea"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "May Yahweh therefore be judge, and give sentence between me and you, and see, and plead my cause, and deliver me out of your hand.”",
+      "understanding": "וְיָרֵב אֶת־רִיבִי וְיִשְׁפְּטֵנִי מִיָּדֶךָ, “May Yahweh therefore be judge, and give sentence between me and you, and see, and plead my cause, and deliver me out of your hand.”” — יְהֹוָה, from the god-names family: Yahweh; יְהוָה; דַּיָּן (dayyan), from the Hebrew judge family: judge — the one who hears a case; and שָׁפַט (shaphat): give sentence — and again, rendered ‘deliver’: ‘may He judge me out of your hand’, a verdict that rescues; two members of one family; רָאָה (raah), from the Hebrew see family: see; it differs from its sibling נָבַט, to look; רִיב (riv), from the Hebrew strife family: plead — to argue a lawsuit; and רִיב (riv): cause — the lawsuit itself; the verb and the noun of one family: God as both judge and defence lawyer; יָד, hand.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1781",
+          "hebrew": "דַּיָּן",
+          "translit": "dayân",
+          "english": "judge"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "give sentence"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H7378",
+          "hebrew": "רִיב",
+          "translit": "rîyb",
+          "english": "plead"
+        },
+        {
+          "strongs": "H7379",
+          "hebrew": "רִיב",
+          "translit": "rîyb",
+          "english": "cause"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "deliver"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "It came to pass, when David had finished speaking these words to Saul, that Saul said, “Is that your voice, my son David?” Saul lifted up his voice, and wept.",
+      "understanding": "הֲקֹלְךָ זֶה בְּנִי דָוִד, “It came to pass, when David had finished speaking these words to Saul, that Saul said, “Is that your voice, my son David?” Saul lifted up his voice, and wept.” — כָּלָה, finished; דָּוִד, David — twice; דָבַר, speaking; דָּבָר (davar), from the Hebrew word family: words; it differs from its sibling אִמְרָה, a saying; שָׁאוּל, Saul — twice; קוֹל, voice — twice; בֵּן, son — the man he calls ‘the son of Jesse’ (20:27) is now ‘my son’; נָשָׂא, lifted up; בָּכָה (bakhah), from the Hebrew mourn family: wept; it differs from its sibling סָפַד, to lament for the dead.",
+      "words": [
+        {
+          "strongs": "H3615",
+          "hebrew": "כָּלָה",
+          "translit": "kâlâh",
+          "english": "finished"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "speaking"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "lifted up"
+        },
+        {
+          "strongs": "H1058",
+          "hebrew": "בָּכָה",
+          "translit": "bâkâh",
+          "english": "wept"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "He said to David, “You are more righteous than I; for you have done good to me, whereas I have done evil to you.",
+      "understanding": "צַדִּיק אַתָּה מִמֶּנִּי, “He said to David, “You are more righteous than I; for you have done good to me, whereas I have done evil to you.” — דָּוִד, David; צַדִּיק (tsaddiq), from the Hebrew righteous family: righteous — Saul confesses that David is in the right; it differs from its sibling רָשָׁע, wicked (v. 13); גָּמַל (gamal), from the Hebrew whole family: done — ‘dealt out’, twice: good dealt for evil, evil dealt for good; it differs from its sibling שָׁלַם, to repay in full (v. 19); טוֹב (tov), from the Hebrew good family: good; it differs from its sibling יָטַב, to be good (v. 4); רַע (ra), from the Hebrew evil family: evil; it differs from its sibling רֹעַ, badness.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "righteous"
+        },
+        {
+          "strongs": "H1580",
+          "hebrew": "גָּמַל",
+          "translit": "gâmal",
+          "english": "done"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "You have declared today how you have dealt well with me, because when Yahweh had delivered me up into your hand, you didn’t kill me.",
+      "understanding": "אֲשֶׁר סִגְּרַנִי יְהוָה בְּיָדְךָ, “You have declared today how you have dealt well with me, because when Yahweh had delivered me up into your hand, you didn’t kill me.” — יְהֹוָה, from the god-names family: Yahweh; נָגַד, declared; יוֹם (yom), from the Hebrew time family: today; it differs from its sibling עֵת, a season; עָשָׂה (asah), from the Hebrew create family: dealt — ‘done’; it differs from its sibling בָּרָא, to create; טוֹב (tov), from the Hebrew good family: well — ‘good’; it differs from its sibling יָטַב, to be good; יְהוָה; סָגַר, delivered — ‘shut me up’ into your hand, the verb Saul hoped Keilah would use for David (23:12); יָד, hand; הָרַג (harag), from the Hebrew kill family: kill; it differs from its sibling נָכָה, to strike.",
+      "words": [
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "declared"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "dealt"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "well"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5462",
+          "hebrew": "סָגַר",
+          "translit": "çâgar",
+          "english": "delivered"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H2026",
+          "hebrew": "הָרַג",
+          "translit": "hârag",
+          "english": "kill"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "For if a man finds his enemy, will he let him go away unharmed? Therefore may Yahweh reward you good for that which you have done to me today.",
+      "understanding": "וַיהוָה יְשַׁלֶּמְךָ טוֹבָה, “For if a man finds his enemy, will he let him go away unharmed? Therefore may Yahweh reward you good for that which you have done to me today.” — יְהֹוָה, from the god-names family: Yahweh; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling אֱנוֹשׁ, frail man; מָצָא, finds; אֹיֵב (oyev), from the Hebrew enemy family: enemy; it differs from its sibling צַר, a foe; שָׁלַח, go away; טוֹב (tov), from the Hebrew good family: unharmed — ‘on a good road’ — and good; it differs from its sibling יָטַב, to be good; יְהוָה; שָׁלַם (shalam), from the Hebrew whole family: reward — to pay back in full; it differs from its sibling גָּמַל, to deal out (v. 17); עָשָׂה (asah), from the Hebrew create family: done; it differs from its sibling בָּרָא, to create; יוֹם (yom), from the Hebrew time family: today.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "finds"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemy"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "go away"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "unharmed"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7999",
+          "hebrew": "שָׁלַם",
+          "translit": "shâlam",
+          "english": "reward"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "done"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Now, behold, I know that you will surely be king, and that the kingdom of Israel will be established in your hand.",
+      "understanding": "מָלֹךְ תִּמְלוֹךְ, “Now, behold, I know that you will surely be king, and that the kingdom of Israel will be established in your hand.” — יָדַע (yada), from the Hebrew know family: know; it differs from its sibling נָכַר, to recognise; מָלַךְ (malakh), from the Hebrew rule family: be king — ‘reigning you will reign’; and מַמְלָכָה (mamlakhah): kingdom — the realm itself; two members of one family: the king Saul says David will be, and the kingdom he will hold; יִשְׂרָאֵל, Israel; קוּם, established — ‘will stand’; יָד, hand.",
+      "words": [
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "be king"
+        },
+        {
+          "strongs": "H4467",
+          "hebrew": "מַמְלָכָה",
+          "translit": "mamlâkâh",
+          "english": "kingdom"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "established"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "Swear now therefore to me by Yahweh, that you will not cut off my offspring after me, and that you will not destroy my name out of my father’s house.”",
+      "understanding": "הִשָּׁבְעָה לִּי בַּיהוָה, “Swear now therefore to me by Yahweh, that you will not cut off my offspring after me, and that you will not destroy my name out of my father’s house.”” — יְהֹוָה, from the god-names family: Yahweh; שָׁבַע (shava), from the Hebrew oath family: Swear; it differs from its sibling בְּרִית, a covenant; יְהוָה; כָּרַת, cut off — the same verb as cutting the robe (v. 4); זֶרַע, offspring — ‘seed’; שָׁמַד (shamad), from the Hebrew destroy family: destroy; it differs from its sibling שָׁחַת, to ruin; שֵׁם, name; אָב, father’s; בַּיִת, house — Saul asks what Jonathan asked (20:15).",
+      "words": [
+        {
+          "strongs": "H7650",
+          "hebrew": "שָׁבַע",
+          "translit": "shâbaʻ",
+          "english": "Swear"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3772",
+          "hebrew": "כָּרַת",
+          "translit": "kârath",
+          "english": "cut off"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "offspring"
+        },
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroy"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father’s"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "David swore to Saul. Saul went home, but David and his men went up to the stronghold.",
+      "understanding": "וְדָוִד וַאֲנָשָׁיו עָלוּ עַל־הַמְּצוּדָה, “David swore to Saul. Saul went home, but David and his men went up to the stronghold.” — דָּוִד, David — twice; שָׁבַע (shava), from the Hebrew oath family: swore; it differs from its sibling בְּרִית, a covenant; שָׁאוּל, Saul; הָלַךְ, went; בַּיִת, home; אֱנוֹשׁ (enosh), from the Hebrew man family: men; it differs from its sibling אִישׁ, a man; עָלָה, went up; מָצוּד (matsud), from the Hebrew refuge family: stronghold — David does not trust Saul's tears; it differs from its sibling מִקְלָט, a city of refuge.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7650",
+          "hebrew": "שָׁבַע",
+          "translit": "shâbaʻ",
+          "english": "swore"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "home"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "went up"
+        },
+        {
+          "strongs": "H4686",
+          "hebrew": "מָצוּד",
+          "translit": "mâtsûwd",
+          "english": "stronghold"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Knife in the Dark",
+      "verseRef": "v. 3-5",
+      "image": "See the deep cave at En Gedi, David's men pressing close and whispering ‘this is the day’, and David creeping forward with a blade, cutting only a corner of cloth, then pulling back with a pounding heart.",
+      "meaning": "“Afterward, David’s heart struck him, because he had cut off Saul’s skirt.” (v. 5)."
+    },
+    {
+      "title": "Face to the Ground",
+      "verseRef": "v. 8-11",
+      "image": "Picture David stepping into the sunlight behind the king, calling out, then bowing low with the torn piece of royal robe held up in his hand as proof.",
+      "meaning": "“See the skirt of your robe in my hand” (v. 11)."
+    },
+    {
+      "title": "The King Weeping",
+      "verseRef": "v. 16-20",
+      "image": "Imagine Saul, surrounded by three thousand soldiers, lifting up his voice and weeping as he hears the voice of the man he has hunted.",
+      "meaning": "“You are more righteous than I; for you have done good to me, whereas I have done evil to you.” (v. 17)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Cave at En Gedi (v. 1-7)",
+        "body": "Saul enters the cave where David hides. David's men urge him to strike; he cuts off the edge of Saul's robe, is struck in conscience, and restrains his men."
+      },
+      {
+        "label": "David's Appeal (v. 8-15)",
+        "body": "David bows to Saul, shows the piece of robe as proof of his innocence, and hands the case to Yahweh as Judge."
+      },
+      {
+        "label": "Saul's Confession (v. 16-22)",
+        "body": "Saul weeps, declares David more righteous, admits David will be king, and asks for an oath to spare his family. They part."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "‘This Is the Day’",
+        "paragraphs": [
+          "Saul goes into a cave to relieve himself, unaware that David and his men are hidden in its depths. The men see God's hand in it: “Behold, the day of which Yahweh said to you” (v. 4). Scripture records no such word. They may have built it from promises that David would be king (16:1, 23:17), but they turned a promise into a licence to kill.",
+          "This is the hardest temptation: a sin that looks like providence. The opportunity was real, the enemy was real, the promise was real. Only the method was wrong. David will not take the throne by his own hand. He will receive it from God's hand."
+        ]
+      },
+      {
+        "heading": "A Heart That Struck Him",
+        "paragraphs": [
+          "David cuts off a corner of Saul's robe. It seems a small thing, a trophy without blood. Yet “David’s heart struck him, because he had cut off Saul’s skirt.” (v. 5). The verb is נָכָה, the word for striking an enemy. David did not strike Saul; his heart struck David.",
+          "The act was not harmless. In 15:27, “Saul grabbed the skirt of his robe, and it tore.” (1 Samuel 15:27), and Samuel said, “Yahweh has torn the kingdom of Israel from you today” (1 Samuel 15:28). Cutting the king's hem looked like seizing the kingdom. David's tender conscience recognised it at once: “Yahweh forbid that I should do this thing to my lord, Yahweh’s anointed, to stretch out my hand against him, since he is Yahweh’s anointed.” (v. 6)."
+        ]
+      },
+      {
+        "heading": "Respect for the Anointed",
+        "paragraphs": [
+          "David honours the office even though the man is wicked. The title מָשִׁיחַ, ‘anointed’, is the word that becomes ‘Messiah’. Saul was still God's anointed, and only God could remove him. David repeats the rule in chapter 26: “who can stretch out his hand against Yahweh’s anointed, and be guiltless?” (1 Samuel 26:9). He keeps it even after Saul's death: “Why were you not afraid to stretch out your hand to destroy Yahweh’s anointed?” (2 Samuel 1:14).",
+          "This does not mean that leaders may never be resisted or that abuse must be hidden. David fled, defended himself, and spoke plainly about Saul's wrong. What he refused was to take God's judgement into his own hands."
+        ]
+      },
+      {
+        "heading": "Let Yahweh Judge",
+        "paragraphs": [
+          "David steps into the open and bows low. He calls Saul ‘my father’ and ‘my lord the king’, shows the piece of robe, and denies both kinds of sin: there is no פֶּשַׁע, revolt, and no חָטָא, failure, in his hand (v. 11). Then he hands the case to God: “May Yahweh judge between me and you, and may Yahweh avenge me of you; but my hand will not be on you.” (v. 12).",
+          "The Hebrew in verse 15 piles up court words. Yahweh is the judge (דַּיָּן), He will ‘plead my cause’ (רִיב, the lawsuit), and ‘judge me out of your hand’ (שָׁפַט), which the WEB renders ‘deliver’. God is both Judge and Defender. David calls himself a dead dog and a flea (v. 14), too small to be worth a king's army."
+        ]
+      },
+      {
+        "heading": "Tears Without Change",
+        "paragraphs": [
+          "Saul weeps: “Is that your voice, my son David?” (v. 16). He confesses, “You are more righteous than I; for you have done good to me, whereas I have done evil to you.” (v. 17), and even says, “I know that you will surely be king, and that the kingdom of Israel will be established in your hand.” (v. 20).",
+          "But he asks only for his own family's safety, not for forgiveness from God, and within two chapters he is hunting David again (26:2). David is wise: he swears the oath, but he does not go home with Saul. “Saul went home, but David and his men went up to the stronghold.” (v. 22). Forgiveness is free; trust must be earned. David later keeps the oath, showing kindness to Jonathan's son (2 Samuel 9:1, 21:7). Honesty requires noting that 2 Samuel 21 also hands seven of Saul's descendants to the Gibeonites; that hard passage is treated there."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Leaving Room for God",
+      "paragraphs": [
+        "Paul gives the same command: “Don’t seek revenge yourselves, beloved, but give place to God’s wrath.” (Romans 12:19), and “Don’t be overcome by evil, but overcome evil with good.” (Romans 12:21). David overcame Saul's evil with good, and Saul himself confessed it.",
+        "Jesus went further than David. He taught, “love your enemies, bless those who curse you, do good to those who hate you” (Matthew 5:44), and when He suffered He “committed himself to him who judges righteously.” (1 Peter 2:23). He could have called legions of angels, but He told Peter, “Put your sword back into its place” (Matthew 26:52). The true Anointed did not seize the kingdom; He received it from the Father through the cross."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "anointed",
+      "hebrew": "מָשִׁיחַ",
+      "translit": "mâshîyach",
+      "strongs": "H4899 (lord אָדוֹן, ʼâdôwn, H113)",
+      "verses": "v. 6, 10",
+      "insight": "Strong's: “anointed; usually a consecrated person (as a king, priest, or saint); specifically, the Messiah” מָשִׁיחַ (mashiach), from the Hebrew anoint family: the anointed one. Through Greek this word becomes ‘Christ’. David protects the anointed king because the anointing came from God; it differs from its sibling מָשַׁח, the act of pouring the oil."
+    },
+    {
+      "english": "judge",
+      "hebrew": "שָׁפַט",
+      "translit": "shâphaṭ",
+      "strongs": "H8199 (judge דַּיָּן, dayân, H1781; plead רִיב, rîyb, H7378)",
+      "verses": "v. 12, 15",
+      "insight": "Strong's: “to judge, i.e. pronounce sentence (for or against); by implication, to vindicate or punish; by extenssion, to govern; passively, to litigate (literally or figuratively)” שָׁפַט (shaphat), from the Hebrew judge family: to decide a case. A verdict for the innocent is rescue, so the WEB renders it ‘deliver’ in v. 15. It differs from its sibling דַּיָּן, the judge as a person."
+    },
+    {
+      "english": "disobedience",
+      "hebrew": "פֶּשַׁע",
+      "translit": "peshaʻ",
+      "strongs": "H6588 (sinned חָטָא, châṭâʼ, H2398)",
+      "verses": "v. 11",
+      "insight": "Strong's: “a revolt (national, moral or religious)” פֶּשַׁע (pesha), from the Hebrew sin family: rebellion against a rightful lord. David denies both פֶּשַׁע and חָטָא, ‘missing the mark’. Saul's own life was the true revolt against Yahweh."
+    },
+    {
+      "english": "skirt",
+      "hebrew": "כָּנָף",
+      "translit": "kânâph",
+      "strongs": "H3671 (robe מְעִיל, mᵉʻîyl, H4598)",
+      "verses": "v. 4, 5, 11",
+      "insight": "Strong's: “an edge or extremity; specifically (of a bird or army) a wing, (of a garment or bedclothing) a flap, (of the earth) a quarter, (of a building) a pinnacle” כָּנָף (kanaph): a wing or hem. Ruth asked Boaz to spread his כָּנָף over her (Ruth 3:9). Cutting the king's hem was a picture of tearing away the kingdom (15:27-28)."
+    },
+    {
+      "english": "righteous",
+      "hebrew": "צַדִּיק",
+      "translit": "tsaddîyq",
+      "strongs": "H6662 (done גָּמַל, gâmal, H1580; reward שָׁלַם, shâlam, H7999)",
+      "verses": "v. 17",
+      "insight": "Strong's: “just” צַדִּיק (tsaddiq), from the Hebrew righteous family: one who is in the right. Saul's verdict, ‘more righteous than I’, echoes Judah's words about Tamar (Genesis 38:26). It differs from its sibling רָשָׁע, the wicked one (v. 13)."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The Spirit trains the conscience and teaches us to leave judgement with God.",
+    "items": [
+      {
+        "title": "A Tender Conscience",
+        "body": "“David’s heart struck him” (v. 5). The Spirit warns us early, even over small acts, before they grow."
+      },
+      {
+        "title": "God's Timing, God's Way",
+        "body": "“My hand will not be on you.” (v. 12). The Spirit teaches us to wait for God's promises instead of grasping them."
+      },
+      {
+        "title": "Good for Evil",
+        "body": "“You have done good to me, whereas I have done evil to you.” (v. 17). The Spirit gives power to repay evil with good."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Your Opportunities",
+        "body": "Is there a ‘this is the day’ moment where you are tempted to grab by your own hand what God has promised (v. 4)?"
+      },
+      {
+        "title": "Your Conscience",
+        "body": "When your heart strikes you over something small, do you listen or explain it away (v. 5)?"
+      },
+      {
+        "title": "Your Revenge",
+        "body": "Who has wronged you? Have you handed that case to God, or are you still pursuing it yourself (v. 12)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Hand Over the Case",
+        "body": "Write down one wrong done to you, pray Romans 12:19 over it, and tell God you are leaving the judgement with Him."
+      },
+      {
+        "title": "One Act of Good",
+        "body": "This week do one concrete good thing for someone who has treated you badly, while keeping wise boundaries."
+      }
+    ]
+  },
+  "prayerReflection": "“Yahweh, Judge of all the earth, keep my hand from seizing what You have not yet given. Make my heart tender, so that it strikes me when I go wrong. I hand over to You every wrong done to me; plead my cause and judge rightly. Teach me to repay evil with good, like Jesus, who entrusted Himself to You. Amen.”",
+  "storyConnections": [
+    {
+      "title": "Joseph Forgives His Brothers",
+      "ref": "Genesis 50:19-21",
+      "relatedVerses": "v. 12, 17",
+      "summary": "A wronged man refuses to take God's place as judge and repays evil with good."
+    },
+    {
+      "title": "Samuel's Torn Robe",
+      "ref": "1 Samuel 15:27-28",
+      "relatedVerses": "v. 4-5",
+      "summary": "A torn hem becomes a sign that the kingdom is torn from Saul."
+    },
+    {
+      "title": "David Spares Saul Again",
+      "ref": "1 Samuel 26:7-12",
+      "relatedVerses": "v. 6-10",
+      "summary": "At Hachilah David once more refuses to strike the sleeping king, taking his spear and water jar instead."
+    }
+  ]
+}
