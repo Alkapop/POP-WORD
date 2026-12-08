@@ -4594,6 +4594,38 @@
       ]
     },
     {
+      "id": "fool-hebrew",
+      "name": "Fool & Folly",
+      "lang": "Hebrew",
+      "english": [
+        "foolish",
+        "foolishly",
+        "fool",
+        "folly"
+      ],
+      "intro": "English ‘fool’ and ‘folly’ hide several Hebrew words, and none of them means simply low intelligence. סָכַל (sakhal) is to act foolishly, to go wrong by not trusting God: Saul ‘has done foolishly’ (1 Samuel 13:13) and later confesses, ‘I have played the fool’ (1 Samuel 26:21). נָבָל (naval) is the fool who is morally empty and godless, the man who says in his heart there is no God; Nabal of Carmel bears the name (1 Samuel 25:25). נְבָלָה (nevalah) is the shameful deed such a fool does, ‘folly in Israel’ (Genesis 34:7). Proverbs adds כְּסִיל and אֱוִיל, the dull and the stubborn fool. In Scripture folly is a moral and spiritual failure, not a lack of brains.",
+      "members": [
+        {
+          "strongs": "H5528",
+          "sense": "סָכַל (sakhal) — to act foolishly, to do something senseless or wrong.",
+          "anchor": "1 Samuel 13:13",
+          "en": "foolishly"
+        },
+        {
+          "strongs": "H5036",
+          "sense": "נָבָל (naval) — foolish, senseless; morally and spiritually empty, godless.",
+          "anchor": "Deuteronomy 32:6",
+          "en": "foolish"
+        },
+        {
+          "strongs": "H5039",
+          "sense": "נְבָלָה (nevalah) — folly, a shameful, wicked deed.",
+          "anchor": "Genesis 34:7",
+          "en": "folly"
+        }
+      ]
+    },
+    {
       "id": "offering-hebrew",
       "name": "Offering & Sacrifice",
       "lang": "Hebrew",
@@ -5592,6 +5624,38 @@
           "sense": "Amen — ‘surely, so be it’: a firm agreement, from אָמַן, to be firm.",
           "anchor": "Numbers 5:22",
           "en": "Amen"
+        }
+      ]
+    },
+    {
+      "id": "wait-hebrew",
+      "name": "Wait & Hope",
+      "lang": "Hebrew",
+      "english": [
+        "wait",
+        "waited",
+        "stayed",
+        "hope"
+      ],
+      "intro": "English ‘wait’ hides several Hebrew words. יָחַל (yachal) is to wait with patient hope, to hold out: Saul was told to ‘wait seven days’ (1 Samuel 10:8) and could not. קָוָה (qavah) is to wait eagerly, to look for with longing, from the idea of a stretched cord: ‘I have waited for your salvation, Yahweh’ (Genesis 49:18). חָכָה (chakhah) is to wait, to linger, to hold back. יָחַל stresses endurance, קָוָה expectant longing, חָכָה delay.",
+      "members": [
+        {
+          "strongs": "H3176",
+          "sense": "יָחַל (yachal) — to wait, hope, be patient, hold out.",
+          "anchor": "1 Samuel 10:8",
+          "en": "Wait"
+        },
+        {
+          "strongs": "H6960",
+          "sense": "קָוָה (qavah) — to wait for, look eagerly for, hope; also to bind together, gather.",
+          "anchor": "Genesis 49:18",
+          "en": "waited"
+        },
+        {
+          "strongs": "H2442",
+          "sense": "חָכָה (chakhah) — to wait, linger, hold back, long for.",
+          "anchor": "2 Kings 7:9",
+          "en": "wait"
         }
       ]
     },
