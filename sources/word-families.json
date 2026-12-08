@@ -5541,6 +5541,12 @@
           "sense": "חָרֵד (chared) — trembling, fearful; the adjective of חָרַד: those who tremble are sent home.",
           "anchor": "Judges 7:3",
           "en": "trembling"
+        },
+        {
+          "strongs": "H2731",
+          "sense": "חֲרָדָה (charadah) — trembling, terror, anxiety (from חָרַד, to tremble).",
+          "anchor": "1 Samuel 14:15",
+          "en": "trembling"
         }
       ]
     },
@@ -7461,6 +7467,12 @@
           "sense": "To make firstborn — to give the birthright, or to bear the first fruit.",
           "anchor": "Leviticus 27:26",
           "en": "made"
+        },
+        {
+          "strongs": "H1067",
+          "sense": "בְּכִירָה (bekhirah) — the firstborn daughter, the eldest daughter.",
+          "anchor": "1 Samuel 14:49",
+          "en": "firstborn"
         }
       ]
     },
@@ -7765,6 +7777,40 @@
           "sense": "שָׁסַס (shasas) — to plunder, a twin of שָׁסָה; open, violent seizing of goods, not secret theft like גָּנַב.",
           "anchor": "Judges 2:14",
           "en": "plundered"
+        }
+      ]
+    },
+    {
+      "id": "spoil-hebrew",
+      "name": "Plunder, Spoil & Prey",
+      "lang": "Hebrew",
+      "english": [
+        "plunder",
+        "spoil",
+        "spoils",
+        "booty",
+        "prey",
+        "captured"
+      ],
+      "intro": "English ‘plunder’, ‘spoil’ and ‘prey’ hide several Hebrew words. שָׁלָל (shalal) is the booty taken after a victory, the goods stripped from the defeated: Saul's men ‘pounced on the plunder’ (1 Samuel 14:32). בָּזַז (bazaz) is the act of plundering, seizing as prey: ‘let us … take plunder among them’ (1 Samuel 14:36). בַּז (baz) is the prey itself, what is seized. שָׁלָל is the loot, בָּזַז the seizing, בַּז the victim seized. They differ from the steal family, which is secret theft and robbery.",
+      "members": [
+        {
+          "strongs": "H7998",
+          "sense": "שָׁלָל (shalal) — plunder, spoil, booty taken in war.",
+          "anchor": "1 Samuel 14:30",
+          "en": "plunder"
+        },
+        {
+          "strongs": "H962",
+          "sense": "בָּזַז (bazaz) — to plunder, seize as spoil, take as prey.",
+          "anchor": "1 Samuel 14:36",
+          "en": "plunder"
+        },
+        {
+          "strongs": "H957",
+          "sense": "בַּז (baz) — plunder, prey; what is seized.",
+          "anchor": "Numbers 14:3",
+          "en": "captured"
         }
       ]
     },
