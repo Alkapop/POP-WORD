@@ -4721,6 +4721,32 @@
       ]
     },
     {
+      "id": "devise-hebrew",
+      "name": "Devise, Plan & Thought",
+      "lang": "Hebrew",
+      "english": [
+        "devises",
+        "means",
+        "meant",
+        "thoughts"
+      ],
+      "intro": "English ‘devise’, ‘mean’ and ‘thought’ hide a Hebrew word family built on חָשַׁב (chashav), to weave together, to reckon, to plan. The verb is used both of human scheming and of God's purposes: Joseph's brothers ‘meant’ evil, but God ‘meant’ it for good (Genesis 50:20). Its noun מַחֲשָׁבָה (machashavah) is a plan, a thought or a skilful design, from the ‘thoughts’ of the human heart (Genesis 6:5) to the ‘means’ God devises to bring the banished home (2 Samuel 14:14).",
+      "members": [
+        {
+          "strongs": "H2803",
+          "sense": "חָשַׁב (chashav) — to weave together; to reckon, think, plan or devise.",
+          "anchor": "Genesis 50:20",
+          "en": "meant"
+        },
+        {
+          "strongs": "H4284",
+          "sense": "מַחֲשָׁבָה (machashavah) — a thought, a plan, a design or device.",
+          "anchor": "Genesis 6:5",
+          "en": "thoughts"
+        }
+      ]
+    },
+    {
       "id": "fool-hebrew",
       "name": "Fool & Folly",
       "lang": "Hebrew",
