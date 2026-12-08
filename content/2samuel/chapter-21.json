@@ -1,0 +1,1902 @@
+{
+  "type": "chapterStudy",
+  "book": "2 Samuel",
+  "chapter": 21,
+  "chapterTitle": "The Gibeonites, Rizpah and the Giants",
+  "themeTitle": "Broken Oaths, a Mother's Vigil and the Lamp of Israel",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "There was a famine in the days of David for three years, year after year; and David sought the face of Yahweh. Yahweh said, “It is for Saul, and for his bloody house, because he put the Gibeonites to death.”",
+      "understanding": "וַיְבַקֵּשׁ דָּוִד אֶת־פְּנֵי יְהוָה, “There was a famine in the days of David for three years, year after year; and David sought the face of Yahweh. Yahweh said, “It is for Saul, and for his bloody house, because he put the Gibeonites to death.”” — יְהֹוָה, from the god-names family: Yahweh; רָעָב, famine; יוֹם (yom), from the Hebrew time family: days; it differs from its sibling עֵת, season; and שָׁנֶה (shaneh): years — three, ‘year after year’; two members of one family; דָּוִד, David; שָׁלֹשׁ, three; בָּקַשׁ (baqash), from the Hebrew pray family: sought — he searched for God's face; it differs from its sibling פָּלַל, to pray; פָּנִים, face; יְהֹוָה, Yahweh; אָמַר, said; שָׁאוּל, Saul; דָּם, bloody — ‘house of bloods’, bloodguilt; בַּיִת, house; מוּת, put … to death; גִּבְעֹנִי, Gibeonites. God names a hidden sin from the past.",
+      "words": [
+        {
+          "strongs": "H7458",
+          "hebrew": "רָעָב",
+          "translit": "râʻâb",
+          "english": "famine"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "three"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H1245",
+          "hebrew": "בָּקַשׁ",
+          "translit": "bâqash",
+          "english": "sought"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "face"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H1818",
+          "hebrew": "דָּם",
+          "translit": "dâm",
+          "english": "bloody"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "put"
+        },
+        {
+          "strongs": "H1393",
+          "hebrew": "גִּבְעֹנִי",
+          "translit": "Gibʻônîy",
+          "english": "Gibeonites"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "The king called the Gibeonites, and said to them (now the Gibeonites were not of the children of Israel, but of the remnant of the Amorites, and the children of Israel had sworn to them; and Saul sought to kill them in his zeal for the children of Israel and Judah);",
+      "understanding": "וּבְנֵי יִשְׂרָאֵל נִשְׁבְּעוּ לָהֶם, “The king called the Gibeonites, and said to them (now the Gibeonites were not of the children of Israel, but of the remnant of the Amorites, and the children of Israel had sworn to them; and Saul sought to kill them in his zeal for the children of Israel and Judah);” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; קָרָא, called; גִּבְעֹנִי, Gibeonites — twice; בֵּן, children — three times; יִשְׂרָאֵל, Israel — three times; יֶתֶר (yeter), from the Hebrew remnant family: remnant; it differs from its sibling שְׁאֵרִית, a remainder; אֱמֹרִי, Amorites; שָׁבַע (shava), from the Hebrew oath family: sworn — Joshua's oath of Joshua 9:15; it differs from its sibling בְּרִית, a covenant; שָׁאוּל, Saul; בָּקַשׁ (baqash), from the Hebrew pray family: sought; it differs from its sibling פָּלַל, to pray; נָכָה (nakhah), from the Hebrew kill family: kill; it differs from its sibling הָרַג, to slay; קָנָא (qana), from the Hebrew jealous family: zeal — a misdirected zeal; it differs from its sibling קַנָּא, jealous as an adjective; יְהוּדָה, Judah.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "called"
+        },
+        {
+          "strongs": "H1393",
+          "hebrew": "גִּבְעֹנִי",
+          "translit": "Gibʻônîy",
+          "english": "Gibeonites"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3499",
+          "hebrew": "יֶתֶר",
+          "translit": "yether",
+          "english": "remnant"
+        },
+        {
+          "strongs": "H567",
+          "hebrew": "אֱמֹרִי",
+          "translit": "ʼĔmôrîy",
+          "english": "Amorites"
+        },
+        {
+          "strongs": "H7650",
+          "hebrew": "שָׁבַע",
+          "translit": "shâbaʻ",
+          "english": "sworn"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H1245",
+          "hebrew": "בָּקַשׁ",
+          "translit": "bâqash",
+          "english": "sought"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "kill"
+        },
+        {
+          "strongs": "H7065",
+          "hebrew": "קָנָא",
+          "translit": "qânâʼ",
+          "english": "zeal"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "and David said to the Gibeonites, “What should I do for you? And with what should I make atonement, that you may bless Yahweh’s inheritance?”",
+      "understanding": "וּבַמָּה אֲכַפֵּר וּבָרְכוּ אֶת־נַחֲלַת יְהוָה, “and David said to the Gibeonites, “What should I do for you? And with what should I make atonement, that you may bless Yahweh’s inheritance?”” — יְהֹוָה, from the god-names family: Yahweh; דָּוִד, David; גִּבְעֹנִי, Gibeonites; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create; כָּפַר (kaphar), from the Hebrew atone family: make atonement — ‘cover’ the wrong; it differs from its sibling כֹּפֶר, a ransom; בָרַךְ (barakh), from the Hebrew bless family: bless; it differs from its sibling קָלַל, to curse; נַחֲלָה (nachalah), from the Hebrew inherit family: inheritance; it differs from its sibling חֵלֶק, a portion; יְהֹוָה, Yahweh.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H1393",
+          "hebrew": "גִּבְעֹנִי",
+          "translit": "Gibʻônîy",
+          "english": "Gibeonites"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H3722",
+          "hebrew": "כָּפַר",
+          "translit": "kâphar",
+          "english": "make atonement"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "bless"
+        },
+        {
+          "strongs": "H5159",
+          "hebrew": "נַחֲלָה",
+          "translit": "nachălâh",
+          "english": "inheritance"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "The Gibeonites said to him, “It is no matter of silver or gold between us and Saul, or his house; neither is it for us to put any man to death in Israel.” He said, “Whatever you say, that I will do for you.”",
+      "understanding": "אֵין־לָנוּ כֶּסֶף וְזָהָב עִם־שָׁאוּל, “The Gibeonites said to him, “It is no matter of silver or gold between us and Saul, or his house; neither is it for us to put any man to death in Israel.”\nHe said, “Whatever you say, that I will do for you.”” — גִּבְעֹנִי, Gibeonites; כֶּסֶף, silver; זָהָב, gold — no money can pay for blood (Numbers 35:31); שָׁאוּל, Saul; בַּיִת, house; מוּת, put … to death; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling אָדָם, mankind; יִשְׂרָאֵל, Israel; אָמַר, say; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create.",
+      "words": [
+        {
+          "strongs": "H1393",
+          "hebrew": "גִּבְעֹנִי",
+          "translit": "Gibʻônîy",
+          "english": "Gibeonites"
+        },
+        {
+          "strongs": "H3701",
+          "hebrew": "כֶּסֶף",
+          "translit": "keçeph",
+          "english": "silver"
+        },
+        {
+          "strongs": "H2091",
+          "hebrew": "זָהָב",
+          "translit": "zâhâb",
+          "english": "gold"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "put"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "say"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "They said to the king, “The man who consumed us, and who devised against us, that we should be destroyed from remaining in any of the borders of Israel,",
+      "understanding": "הָאִישׁ אֲשֶׁר כִּלָּנוּ וַאֲשֶׁר דִּמָּה־לָנוּ, “They said to the king, “The man who consumed us, and who devised against us, that we should be destroyed from remaining in any of the borders of Israel,” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling אָדָם, mankind; כָּלָה, consumed — ‘made an end of us’; דָּמָה, devised — ‘planned’; שָׁמַד (shamad), from the Hebrew destroy family: destroyed — wiped out; it differs from its sibling שָׁחַת, to ruin; יָצַב, remaining — ‘to stand’; גְּבוּל, borders; יִשְׂרָאֵל, Israel. Saul's ‘zeal’ had become an attempt at ethnic cleansing against people under oath.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H3615",
+          "hebrew": "כָּלָה",
+          "translit": "kâlâh",
+          "english": "consumed"
+        },
+        {
+          "strongs": "H1819",
+          "hebrew": "דָּמָה",
+          "translit": "dâmâh",
+          "english": "devised"
+        },
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroyed"
+        },
+        {
+          "strongs": "H3320",
+          "hebrew": "יָצַב",
+          "translit": "yâtsab",
+          "english": "remaining"
+        },
+        {
+          "strongs": "H1366",
+          "hebrew": "גְּבוּל",
+          "translit": "gᵉbûwl",
+          "english": "borders"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "let seven men of his sons be delivered to us, and we will hang them up to Yahweh in Gibeah of Saul, the chosen of Yahweh.” The king said, “I will give them.”",
+      "understanding": "וְהוֹקַעֲנוּם לַיהוָה בְּגִבְעַת שָׁאוּל בְּחִיר יְהוָה, “let seven men of his sons be delivered to us, and we will hang them up to Yahweh in Gibeah of Saul, the chosen of Yahweh.”\nThe king said, “I will give them.”” — יְהֹוָה, from the god-names family: Yahweh; שֶׁבַע, seven; אֱנוֹשׁ (enosh), from the Hebrew man family: men; it differs from its sibling אִישׁ, a man; בֵּן, sons; נָתַן, delivered — and ‘give’; יָקַע, hang — ‘expose’, impale; יְהֹוָה, Yahweh — twice; גִּבְעָה, Gibeah — Saul's own town; שָׁאוּל, Saul; בָּחִיר (bachir), from the Hebrew choose family: chosen — the Gibeonites bitterly call Saul ‘Yahweh's chosen’; it differs from its sibling בָּחַר, to choose; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign.",
+      "words": [
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "delivered"
+        },
+        {
+          "strongs": "H3363",
+          "hebrew": "יָקַע",
+          "translit": "yâqaʻ",
+          "english": "hang"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1390",
+          "hebrew": "גִּבְעָה",
+          "translit": "Gibʻâh",
+          "english": "Gibeah"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H972",
+          "hebrew": "בָּחִיר",
+          "translit": "bâchîyr",
+          "english": "chosen"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "But the king spared Mephibosheth, the son of Jonathan the son of Saul, because of Yahweh’s oath that was between them, between David and Jonathan the son of Saul.",
+      "understanding": "עַל־שְׁבֻעַת יְהוָה אֲשֶׁר בֵּינֹתָם, “But the king spared Mephibosheth, the son of Jonathan the son of Saul, because of Yahweh’s oath that was between them, between David and Jonathan the son of Saul.” — יְהֹוָה, from the god-names family: Yahweh; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; חָמַל (chamal), from the Hebrew love family: spared — ‘had pity on’; it differs from its sibling רָחַם, to have compassion; מְפִיבֹשֶׁת, Mephibosheth; בֵּן, son — three times; יְהוֹנָתָן, Jonathan — twice; שָׁאוּל, Saul — twice; שְׁבוּעָה (shevuah), from the Hebrew oath family: oath — the oath of 1 Samuel 20:42; it differs from its sibling בְּרִית, a covenant; יְהֹוָה, Yahweh; דָּוִד, David. One oath was broken by Saul; another is kept by David.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H2550",
+          "hebrew": "חָמַל",
+          "translit": "châmal",
+          "english": "spared"
+        },
+        {
+          "strongs": "H4648",
+          "hebrew": "מְפִיבֹשֶׁת",
+          "translit": "Mᵉphîybôsheth",
+          "english": "Mephibosheth"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H7621",
+          "hebrew": "שְׁבוּעָה",
+          "translit": "shᵉbûwʻâh",
+          "english": "oath"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "But the king took the two sons of Rizpah the daughter of Aiah, whom she bore to Saul, Armoni and Mephibosheth; and the five sons of Michal the daughter of Saul, whom she bore to Adriel the son of Barzillai the Meholathite.",
+      "understanding": "וַיִּקַּח הַמֶּלֶךְ אֶת־שְׁנֵי בְּנֵי רִצְפָּה, “But the king took the two sons of Rizpah the daughter of Aiah, whom she bore to Saul, Armoni and Mephibosheth; and the five sons of Michal the daughter of Saul, whom she bore to Adriel the son of Barzillai the Meholathite.” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; לָקַח, took; שְׁנַיִם, two; בֵּן, sons — four times; רִצְפָּה, Rizpah — the concubine Ishbosheth accused Abner over (3:7); בַּת, daughter — twice; אַיָּה, Aiah; יָלַד, bore — twice; שָׁאוּל, Saul — twice; אַרְמֹנִי, Armoni; מְפִיבֹשֶׁת, Mephibosheth — a different man of the same name; חָמֵשׁ, five; מִיכָל, Michal — most Hebrew manuscripts; some read Merab, who married Adriel (1 Samuel 18:19); עַדְרִיאֵל, Adriel; בַּרְזִלַּי, Barzillai; מְחֹלָתִי, Meholathite.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H7532",
+          "hebrew": "רִצְפָּה",
+          "translit": "Ritspâh",
+          "english": "Rizpah"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughter"
+        },
+        {
+          "strongs": "H345",
+          "hebrew": "אַיָּה",
+          "translit": "ʼAyâh",
+          "english": "Aiah"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "bore"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H764",
+          "hebrew": "אַרְמֹנִי",
+          "translit": "ʼArmônîy",
+          "english": "Armoni"
+        },
+        {
+          "strongs": "H4648",
+          "hebrew": "מְפִיבֹשֶׁת",
+          "translit": "Mᵉphîybôsheth",
+          "english": "Mephibosheth"
+        },
+        {
+          "strongs": "H2568",
+          "hebrew": "חָמֵשׁ",
+          "translit": "châmêsh",
+          "english": "five"
+        },
+        {
+          "strongs": "H4324",
+          "hebrew": "מִיכָל",
+          "translit": "Mîykâl",
+          "english": "Michal"
+        },
+        {
+          "strongs": "H5741",
+          "hebrew": "עַדְרִיאֵל",
+          "translit": "ʻAdrîyʼêl",
+          "english": "Adriel"
+        },
+        {
+          "strongs": "H1271",
+          "hebrew": "בַּרְזִלַּי",
+          "translit": "Barzillay",
+          "english": "Barzillai"
+        },
+        {
+          "strongs": "H4259",
+          "hebrew": "מְחֹלָתִי",
+          "translit": "Mᵉchôlâthîy",
+          "english": "Meholathite"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "He delivered them into the hands of the Gibeonites, and they hanged them on the mountain before Yahweh, and all seven of them fell together. They were put to death in the days of harvest, in the first days, at the beginning of barley harvest.",
+      "understanding": "וַיֹּקִיעֻם בָּהָר לִפְנֵי יְהוָה, “He delivered them into the hands of the Gibeonites, and they hanged them on the mountain before Yahweh, and all seven of them fell together. They were put to death in the days of harvest, in the first days, at the beginning of barley harvest.” — יְהֹוָה, from the god-names family: Yahweh; נָתַן, delivered; יָד, hands; גִּבְעֹנִי, Gibeonites; יָקַע, hanged; הַר, mountain; פָּנִים, before; יְהֹוָה, Yahweh; שֶׁבַע, seven; נָפַל, fell; יַחַד, together; מוּת, put to death; יוֹם (yom), from the Hebrew time family: days; it differs from its sibling עֵת, season — twice; קָצִיר, harvest — twice; רִאשׁוֹן, first; תְּחִלָּה, beginning; שְׂעֹרָה, barley — mid-spring.",
+      "words": [
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "delivered"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hands"
+        },
+        {
+          "strongs": "H1393",
+          "hebrew": "גִּבְעֹנִי",
+          "translit": "Gibʻônîy",
+          "english": "Gibeonites"
+        },
+        {
+          "strongs": "H3363",
+          "hebrew": "יָקַע",
+          "translit": "yâqaʻ",
+          "english": "hanged"
+        },
+        {
+          "strongs": "H2022",
+          "hebrew": "הַר",
+          "translit": "har",
+          "english": "mountain"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fell"
+        },
+        {
+          "strongs": "H3162",
+          "hebrew": "יַחַד",
+          "translit": "yachad",
+          "english": "together"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "put to death"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H7105",
+          "hebrew": "קָצִיר",
+          "translit": "qâtsîyr",
+          "english": "harvest"
+        },
+        {
+          "strongs": "H7223",
+          "hebrew": "רִאשׁוֹן",
+          "translit": "riʼshôwn",
+          "english": "first"
+        },
+        {
+          "strongs": "H8462",
+          "hebrew": "תְּחִלָּה",
+          "translit": "tᵉchillâh",
+          "english": "beginning"
+        },
+        {
+          "strongs": "H8184",
+          "hebrew": "שְׂעֹרָה",
+          "translit": "sᵉʻôrâh",
+          "english": "barley"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Rizpah the daughter of Aiah took sackcloth, and spread it for herself on the rock, from the beginning of harvest until water poured on them from the sky. She allowed neither the birds of the sky to rest on them by day, nor the animals of the field by night.",
+      "understanding": "וַתִּקַּח רִצְפָּה בַת־אַיָּה אֶת־הַשַּׂק, “Rizpah the daughter of Aiah took sackcloth, and spread it for herself on the rock, from the beginning of harvest until water poured on them from the sky. She allowed neither the birds of the sky to rest on them by day, nor the animals of the field by night.” — רִצְפָּה, Rizpah; בַּת, daughter; אַיָּה, Aiah; לָקַח, took; שַׂק, sackcloth — the cloth of mourning; נָטָה, spread; צוּר (tsur), from the Hebrew rock family: rock; it differs from its sibling סֶלַע, a crag; תְּחִלָּה, beginning; קָצִיר, harvest; נָתַךְ, poured; מַיִם, water; שָׁמַיִם, sky — twice; the autumn rains, a sign the famine was ending; נָתַן, allowed; עוֹף, birds; נוּחַ (nuach), from the Hebrew rest family: rest — ‘settle’; it differs from its sibling שָׁבַת, to cease; יוֹמָם, by day; חַי (chai), from the Hebrew life family: animals — ‘living things’; it differs from its sibling נֶפֶשׁ, a soul; שָׂדֶה, field; לַיְלָה, night. A mother's vigil for months.",
+      "words": [
+        {
+          "strongs": "H7532",
+          "hebrew": "רִצְפָּה",
+          "translit": "Ritspâh",
+          "english": "Rizpah"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughter"
+        },
+        {
+          "strongs": "H345",
+          "hebrew": "אַיָּה",
+          "translit": "ʼAyâh",
+          "english": "Aiah"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        },
+        {
+          "strongs": "H8242",
+          "hebrew": "שַׂק",
+          "translit": "saq",
+          "english": "sackcloth"
+        },
+        {
+          "strongs": "H5186",
+          "hebrew": "נָטָה",
+          "translit": "nâṭâh",
+          "english": "spread"
+        },
+        {
+          "strongs": "H6697",
+          "hebrew": "צוּר",
+          "translit": "tsûwr",
+          "english": "rock"
+        },
+        {
+          "strongs": "H8462",
+          "hebrew": "תְּחִלָּה",
+          "translit": "tᵉchillâh",
+          "english": "beginning"
+        },
+        {
+          "strongs": "H7105",
+          "hebrew": "קָצִיר",
+          "translit": "qâtsîyr",
+          "english": "harvest"
+        },
+        {
+          "strongs": "H5413",
+          "hebrew": "נָתַךְ",
+          "translit": "nâthak",
+          "english": "poured"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "allowed"
+        },
+        {
+          "strongs": "H5775",
+          "hebrew": "עוֹף",
+          "translit": "ʻôwph",
+          "english": "birds"
+        },
+        {
+          "strongs": "H5117",
+          "hebrew": "נוּחַ",
+          "translit": "nûwach",
+          "english": "rest"
+        },
+        {
+          "strongs": "H3119",
+          "hebrew": "יוֹמָם",
+          "translit": "yôwmâm",
+          "english": "by day"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "animals"
+        },
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "field"
+        },
+        {
+          "strongs": "H3915",
+          "hebrew": "לַיִל",
+          "translit": "layil",
+          "english": "night"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "David was told what Rizpah the daughter of Aiah, the concubine of Saul, had done.",
+      "understanding": "וַיֻּגַּד לְדָוִד אֵת אֲשֶׁר־עָשְׂתָה רִצְפָּה, “David was told what Rizpah the daughter of Aiah, the concubine of Saul, had done.” — נָגַד, told; דָּוִד, David; עָשָׂה (asah), from the Hebrew create family: done; it differs from its sibling בָּרָא, to create; רִצְפָּה, Rizpah; בַּת, daughter; אַיָּה, Aiah; פִּילֶגֶשׁ, concubine; שָׁאוּל, Saul.",
+      "words": [
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "done"
+        },
+        {
+          "strongs": "H7532",
+          "hebrew": "רִצְפָּה",
+          "translit": "Ritspâh",
+          "english": "Rizpah"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughter"
+        },
+        {
+          "strongs": "H345",
+          "hebrew": "אַיָּה",
+          "translit": "ʼAyâh",
+          "english": "Aiah"
+        },
+        {
+          "strongs": "H6370",
+          "hebrew": "פִּילֶגֶשׁ",
+          "translit": "pîylegesh",
+          "english": "concubine"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "So David went and took the bones of Saul and the bones of Jonathan his son from the men of Jabesh Gilead, who had stolen them from the street of Beth Shan, where the Philistines had hanged them, in the day that the Philistines killed Saul in Gilboa;",
+      "understanding": "וַיִּקַּח אֶת־עַצְמוֹת שָׁאוּל, “So David went and took the bones of Saul and the bones of Jonathan his son from the men of Jabesh Gilead, who had stolen them from the street of Beth Shan, where the Philistines had hanged them, in the day that the Philistines killed Saul in Gilboa;” — דָּוִד, David; הָלַךְ, went; לָקַח, took; עֶצֶם, bones — twice; שָׁאוּל, Saul — twice; יְהוֹנָתָן, Jonathan; בֵּן, son; בַּעַל (baal), from the Hebrew man family: men — ‘the lords of’ Jabesh; it differs from its sibling אִישׁ, a man; יָבֵשׁ, Jabesh — whose men rescued the bodies (1 Samuel 31:11-13); גָּנַב (ganav), from the Hebrew steal family: stolen — taken secretly; it differs from its sibling גָּזַל, to rob; רְחֹב, street; בֵּית שְׁאָן, Beth Shan; פְּלִשְׁתִּי, Philistines — twice; תָּלָה, hanged; יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, season; נָכָה (nakhah), from the Hebrew kill family: killed; it differs from its sibling הָרַג, to slay; גִּלְבֹּעַ, Gilboa.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        },
+        {
+          "strongs": "H6106",
+          "hebrew": "עֶצֶם",
+          "translit": "ʻetsem",
+          "english": "bones"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H1167",
+          "hebrew": "בַּעַל",
+          "translit": "baʻal",
+          "english": "men"
+        },
+        {
+          "strongs": "H3003",
+          "hebrew": "יָבֵשׁ",
+          "translit": "Yâbêsh",
+          "english": "Jabesh"
+        },
+        {
+          "strongs": "H1589",
+          "hebrew": "גָּנַב",
+          "translit": "gânab",
+          "english": "stolen"
+        },
+        {
+          "strongs": "H7339",
+          "hebrew": "רְחֹב",
+          "translit": "rᵉchôb",
+          "english": "street"
+        },
+        {
+          "strongs": "H1052",
+          "hebrew": "בֵּית שְׁאָן",
+          "translit": "Bêyth Shᵉʼân",
+          "english": "Beth Shan"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H8518",
+          "hebrew": "תָּלָה",
+          "translit": "tâlâh",
+          "english": "hanged"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "killed"
+        },
+        {
+          "strongs": "H1533",
+          "hebrew": "גִּלְבֹּעַ",
+          "translit": "Gilbôaʻ",
+          "english": "Gilboa"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "and he brought up from there the bones of Saul and the bones of Jonathan his son. They also gathered the bones of those who were hanged.",
+      "understanding": "וַיַּאַסְפוּ אֶת־עַצְמוֹת הַמּוּקָעִים, “and he brought up from there the bones of Saul and the bones of Jonathan his son. They also gathered the bones of those who were hanged.” — עָלָה, brought up; עֶצֶם, bones — three times; שָׁאוּל, Saul; יְהוֹנָתָן, Jonathan; בֵּן, son; אָסַף (asaph), from the Hebrew gather family: gathered — the seven are gathered with Saul and Jonathan; it differs from its sibling קָבַץ, to collect; יָקַע, hanged.",
+      "words": [
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "brought up"
+        },
+        {
+          "strongs": "H6106",
+          "hebrew": "עֶצֶם",
+          "translit": "ʻetsem",
+          "english": "bones"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H622",
+          "hebrew": "אָסַף",
+          "translit": "ʼâçaph",
+          "english": "gathered"
+        },
+        {
+          "strongs": "H3363",
+          "hebrew": "יָקַע",
+          "translit": "yâqaʻ",
+          "english": "hanged"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "They buried the bones of Saul and Jonathan his son in the country of Benjamin in Zela, in the tomb of Kish his father: and they performed all that the king commanded. After that, God answered prayer for the land.",
+      "understanding": "וַיֵּעָתֵר אֱלֹהִים לָאָרֶץ אַחֲרֵי־כֵן, “They buried the bones of Saul and Jonathan his son in the country of Benjamin in Zela, in the tomb of Kish his father: and they performed all that the king commanded. After that, God answered prayer for the land.” — יְהֹוָה, from the god-names family: Yahweh; קָבַר, buried; עֶצֶם, bones; שָׁאוּל, Saul; יְהוֹנָתָן, Jonathan; בֵּן, son; אֶרֶץ (erets), from the Hebrew earth family: country — and ‘land’; it differs from its sibling אֲדָמָה, soil; בִּנְיָמִין, Benjamin; צֶלַע, Zela; קֶבֶר, tomb; קִישׁ, Kish; אָב, father; עָשָׂה (asah), from the Hebrew create family: performed; it differs from its sibling בָּרָא, to create; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; צָוָה, commanded; אֱלֹהִים, God; עָתַר (athar), from the Hebrew pray family: answered prayer — ‘was entreated’; it differs from its sibling פָּלַל, to pray. God answers after the honourable burial.",
+      "words": [
+        {
+          "strongs": "H6912",
+          "hebrew": "קָבַר",
+          "translit": "qâbar",
+          "english": "buried"
+        },
+        {
+          "strongs": "H6106",
+          "hebrew": "עֶצֶם",
+          "translit": "ʻetsem",
+          "english": "bones"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "country"
+        },
+        {
+          "strongs": "H1144",
+          "hebrew": "בִּנְיָמִין",
+          "translit": "Binyâmîyn",
+          "english": "Benjamin"
+        },
+        {
+          "strongs": "H6762",
+          "hebrew": "צֶלַע",
+          "translit": "Tselaʻ",
+          "english": "Zela"
+        },
+        {
+          "strongs": "H6913",
+          "hebrew": "קֶבֶר",
+          "translit": "qeber",
+          "english": "tomb"
+        },
+        {
+          "strongs": "H7027",
+          "hebrew": "קִישׁ",
+          "translit": "Qîysh",
+          "english": "Kish"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "performed"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H6279",
+          "hebrew": "עָתַר",
+          "translit": "ʻâthar",
+          "english": "answered prayer"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "The Philistines had war again with Israel; and David went down, and his servants with him, and fought against the Philistines. David grew faint;",
+      "understanding": "וַיָּעַף דָּוִד, “The Philistines had war again with Israel; and David went down, and his servants with him, and fought against the Philistines. David grew faint;” — פְּלִשְׁתִּי, Philistines — twice; מִלְחָמָה (milchamah), from the Hebrew war family: war; and לָחַם (lacham): fought; two members of one family; יִשְׂרָאֵל, Israel; דָּוִד, David — twice; יָרַד, went down; עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling שִׁפְחָה, a maidservant; עוּף (uph), from the Hebrew weary family: grew faint — the giant-killer is now tired; it differs from its sibling עָיֵף, weary.",
+      "words": [
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "war"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "went down"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H3898",
+          "hebrew": "לָחַם",
+          "translit": "lâcham",
+          "english": "fought"
+        },
+        {
+          "strongs": "H5774",
+          "hebrew": "עוּף",
+          "translit": "ʻûwph",
+          "english": "grew faint"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "and Ishbibenob, who was of the sons of the giant, the weight of whose spear was three hundred shekels of brass in weight, he being armed with a new sword, thought he would kill David.",
+      "understanding": "וְיִשְׁבּוֹ בְּנֹב אֲשֶׁר בִּילִידֵי הָרָפָה, “and Ishbibenob, who was of the sons of the giant, the weight of whose spear was three hundred shekels of brass in weight, he being armed with a new sword, thought he would kill David.” — יִשְׁבּוֹ בְּנֹב, Ishbibenob; יָלִיד, sons — ‘those born’; רָפָא, giant — ‘Rapha’, the Rephaim; מִשְׁקָל, weight — twice; קַיִן, spear; שָׁלֹשׁ, three; מֵאָה, hundred — about 3.4 kg, half of Goliath's spearhead (1 Samuel 17:7); נְחֹשֶׁת, brass; חָגַר, armed — ‘girded’; חָדָשׁ, new; אָמַר, thought — ‘said’; נָכָה (nakhah), from the Hebrew kill family: kill; it differs from its sibling הָרַג, to slay; דָּוִד, David.",
+      "words": [
+        {
+          "strongs": "H3430",
+          "hebrew": "יִשְׁבּוֹ בְּנֹב",
+          "translit": "Yishbôw bᵉ-Nôb",
+          "english": "Ishbibenob"
+        },
+        {
+          "strongs": "H3211",
+          "hebrew": "יָלִיד",
+          "translit": "yâlîyd",
+          "english": "sons"
+        },
+        {
+          "strongs": "H7497",
+          "hebrew": "רָפָא",
+          "translit": "râphâʼ",
+          "english": "giant"
+        },
+        {
+          "strongs": "H4948",
+          "hebrew": "מִשְׁקָל",
+          "translit": "mishqâl",
+          "english": "weight"
+        },
+        {
+          "strongs": "H7013",
+          "hebrew": "קַיִן",
+          "translit": "qayin",
+          "english": "spear"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "three"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        },
+        {
+          "strongs": "H5178",
+          "hebrew": "נְחֹשֶׁת",
+          "translit": "nᵉchôsheth",
+          "english": "brass"
+        },
+        {
+          "strongs": "H2296",
+          "hebrew": "חָגַר",
+          "translit": "châgar",
+          "english": "armed"
+        },
+        {
+          "strongs": "H2319",
+          "hebrew": "חָדָשׁ",
+          "translit": "châdâsh",
+          "english": "new"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "thought"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "kill"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "But Abishai the son of Zeruiah helped him, and struck the Philistine, and killed him. Then the men of David swore to him, saying, “Don’t go out with us to battle any more, so that you don’t quench the lamp of Israel.”",
+      "understanding": "וְלֹא תְכַבֶּה אֶת־נֵר יִשְׂרָאֵל, “But Abishai the son of Zeruiah helped him, and struck the Philistine, and killed him. Then the men of David swore to him, saying, “Don’t go out with us to battle any more, so that you don’t quench the lamp of Israel.”” — אֲבִישַׁי, Abishai; בֵּן, son; צְרוּיָה, Zeruiah; עָזַר (azar), from the Hebrew help family: helped; it differs from its sibling עֵזֶר, a helper; נָכָה (nakhah), from the Hebrew kill family: struck; it differs from its sibling הָרַג, to slay; פְּלִשְׁתִּי, Philistine; מוּת, killed; אֱנוֹשׁ (enosh), from the Hebrew man family: men; it differs from its sibling אִישׁ, a man; דָּוִד, David; שָׁבַע (shava), from the Hebrew oath family: swore; it differs from its sibling בְּרִית, a covenant; יָצָא, go out; מִלְחָמָה (milchamah), from the Hebrew war family: battle; it differs from its sibling לָחַם, to fight; כָּבָה, quench; נִיר, lamp — the light of God's promised dynasty (1 Kings 11:36); יִשְׂרָאֵל, Israel.",
+      "words": [
+        {
+          "strongs": "H52",
+          "hebrew": "אֲבִישַׁי",
+          "translit": "ʼĂbîyshay",
+          "english": "Abishai"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H6870",
+          "hebrew": "צְרוּיָה",
+          "translit": "Tsᵉrûwyâh",
+          "english": "Zeruiah"
+        },
+        {
+          "strongs": "H5826",
+          "hebrew": "עָזַר",
+          "translit": "ʻâzar",
+          "english": "helped"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistine"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "killed"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7650",
+          "hebrew": "שָׁבַע",
+          "translit": "shâbaʻ",
+          "english": "swore"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "go out"
+        },
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "battle"
+        },
+        {
+          "strongs": "H3518",
+          "hebrew": "כָּבָה",
+          "translit": "kâbâh",
+          "english": "quench"
+        },
+        {
+          "strongs": "H5216",
+          "hebrew": "נִיר",
+          "translit": "nîyr",
+          "english": "lamp"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "After this, that there was again war with the Philistines at Gob. Then Sibbecai the Hushathite killed Saph, who was of the sons of the giant.",
+      "understanding": "וַתְּהִי־עוֹד הַמִּלְחָמָה בְּגוֹב, “After this, that there was again war with the Philistines at Gob. Then Sibbecai the Hushathite killed Saph, who was of the sons of the giant.” — מִלְחָמָה (milchamah), from the Hebrew war family: war; it differs from its sibling לָחַם, to fight; פְּלִשְׁתִּי, Philistines; גֹּב, Gob; סִבְּכַי, Sibbecai; חֻשָׁתִי, Hushathite; נָכָה (nakhah), from the Hebrew kill family: killed; it differs from its sibling הָרַג, to slay; סַף, Saph; יָלִיד, sons; רָפָא, giant — ‘Rapha’, the Rephaim.",
+      "words": [
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "war"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H1359",
+          "hebrew": "גֹּב",
+          "translit": "Gôb",
+          "english": "Gob"
+        },
+        {
+          "strongs": "H5444",
+          "hebrew": "סִבְּכַי",
+          "translit": "Çibbᵉkay",
+          "english": "Sibbecai"
+        },
+        {
+          "strongs": "H2843",
+          "hebrew": "חֻשָׁתִי",
+          "translit": "Chushâthîy",
+          "english": "Hushathite"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "killed"
+        },
+        {
+          "strongs": "H5593",
+          "hebrew": "סַף",
+          "translit": "Çaph",
+          "english": "Saph"
+        },
+        {
+          "strongs": "H3211",
+          "hebrew": "יָלִיד",
+          "translit": "yâlîyd",
+          "english": "sons"
+        },
+        {
+          "strongs": "H7497",
+          "hebrew": "רָפָא",
+          "translit": "râphâʼ",
+          "english": "giant"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "There was again war with the Philistines at Gob; and Elhanan the son of Jaare-Oregim the Bethlehemite killed Goliath the Gittite’s brother, the staff of whose spear was like a weaver’s beam.",
+      "understanding": "וַיַּךְ אֶלְחָנָן בֶּן־יַעְרֵי אֹרְגִים, “There was again war with the Philistines at Gob; and Elhanan the son of Jaare-Oregim the Bethlehemite killed Goliath the Gittite’s brother, the staff of whose spear was like a weaver’s beam.” — מִלְחָמָה (milchamah), from the Hebrew war family: war; it differs from its sibling לָחַם, to fight; פְּלִשְׁתִּי, Philistines; גֹּב, Gob; אֶלְחָנָן, Elhanan; בֵּן, son; יַעֲרֵי אֹרְגִים, Jaare-Oregim; בֵּית הַלַּחְמִי, Bethlehemite; נָכָה (nakhah), from the Hebrew kill family: killed; it differs from its sibling הָרַג, to slay; גׇּלְיַת, Goliath — ‘brother’ is supplied from 1 Chronicles 20:5, which names him Lahmi; גִּתִּי, Gittite; עֵץ, staff — ‘wood’; חֲנִית, spear; מָנוֹר, beam; אָרַג, weaver's.",
+      "words": [
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "war"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H1359",
+          "hebrew": "גֹּב",
+          "translit": "Gôb",
+          "english": "Gob"
+        },
+        {
+          "strongs": "H445",
+          "hebrew": "אֶלְחָנָן",
+          "translit": "ʼElchânân",
+          "english": "Elhanan"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H3296",
+          "hebrew": "יַעֲרֵי אֹרְגִים",
+          "translit": "Yaʻărêy ʼÔrᵉgîym",
+          "english": "Jaare-Oregim"
+        },
+        {
+          "strongs": "H1022",
+          "hebrew": "בֵּית הַלַּחְמִי",
+          "translit": "Bêyth hal-Lachmîy",
+          "english": "Bethlehemite"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "killed"
+        },
+        {
+          "strongs": "H1555",
+          "hebrew": "גׇּלְיַת",
+          "translit": "Golyath",
+          "english": "Goliath"
+        },
+        {
+          "strongs": "H1663",
+          "hebrew": "גִּתִּי",
+          "translit": "Gittîy",
+          "english": "Gittite"
+        },
+        {
+          "strongs": "H6086",
+          "hebrew": "עֵץ",
+          "translit": "ʻêts",
+          "english": "staff"
+        },
+        {
+          "strongs": "H2595",
+          "hebrew": "חֲנִית",
+          "translit": "chănîyth",
+          "english": "spear"
+        },
+        {
+          "strongs": "H4500",
+          "hebrew": "מָנוֹר",
+          "translit": "mânôwr",
+          "english": "beam"
+        },
+        {
+          "strongs": "H707",
+          "hebrew": "אָרַג",
+          "translit": "ʼârag",
+          "english": "weaver"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "There was again war at Gath, where there was a man of great stature, who had six fingers on every hand, and six toes on every foot, twenty four in count; and he also was born to the giant.",
+      "understanding": "וְאֶצְבְּעֹת יָדָיו וְאֶצְבְּעֹת רַגְלָיו שֵׁשׁ וָשֵׁשׁ, “There was again war at Gath, where there was a man of great stature, who had six fingers on every hand, and six toes on every foot, twenty four in count; and he also was born to the giant.” — מִלְחָמָה (milchamah), from the Hebrew war family: war; it differs from its sibling לָחַם, to fight; גַּת, Gath; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling אָדָם, mankind; מָדוֹן, stature; אֶצְבַּע, fingers; שֵׁשׁ, six — twice; יָד, hand; רֶגֶל, foot; עֶשְׂרִים, twenty; אַרְבַּע, four; מִסְפָּר (mispar), from the Hebrew count family: count — ‘number’; it differs from its sibling פָּקַד, to number, to muster; יָלַד, born; רָפָא, giant — ‘Rapha’, the Rephaim.",
+      "words": [
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "war"
+        },
+        {
+          "strongs": "H1661",
+          "hebrew": "גַּת",
+          "translit": "Gath",
+          "english": "Gath"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H4067",
+          "hebrew": "מָדוֹן",
+          "translit": "mâdôwn",
+          "english": "stature"
+        },
+        {
+          "strongs": "H676",
+          "hebrew": "אֶצְבַּע",
+          "translit": "ʼetsbaʻ",
+          "english": "fingers"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "six"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "foot"
+        },
+        {
+          "strongs": "H6242",
+          "hebrew": "עֶשְׂרִים",
+          "translit": "ʻesrîym",
+          "english": "twenty"
+        },
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "four"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "count"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "born"
+        },
+        {
+          "strongs": "H7497",
+          "hebrew": "רָפָא",
+          "translit": "râphâʼ",
+          "english": "giant"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "When he defied Israel, Jonathan the son of Shimei, David’s brother, killed him.",
+      "understanding": "וַיְחָרֵף אֶת־יִשְׂרָאֵל, “When he defied Israel, Jonathan the son of Shimei, David’s brother, killed him.” — חָרַף (charaph), from the Hebrew reproach family: defied — ‘taunted’, as Goliath did (1 Samuel 17:10); it differs from its sibling חֶרְפָּה, a reproach; יִשְׂרָאֵל, Israel; יְהוֹנָתָן, Jonathan; בֵּן, son; שִׁמְעִי, Shimei — Shimeah, Jesse's son; אָח, brother; דָּוִד, David; נָכָה (nakhah), from the Hebrew kill family: killed; it differs from its sibling הָרַג, to slay.",
+      "words": [
+        {
+          "strongs": "H2778",
+          "hebrew": "חָרַף",
+          "translit": "châraph",
+          "english": "defied"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H8096",
+          "hebrew": "שִׁמְעִי",
+          "translit": "Shimʻîy",
+          "english": "Shimei"
+        },
+        {
+          "strongs": "H251",
+          "hebrew": "אָח",
+          "translit": "ʼâch",
+          "english": "brother"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "killed"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "These four were born to the giant in Gath; and they fell by the hand of David, and by the hand of his servants.",
+      "understanding": "וַיִּפְּלוּ בְיַד־דָּוִד וּבְיַד־עֲבָדָיו, “These four were born to the giant in Gath; and they fell by the hand of David, and by the hand of his servants.” — אַרְבַּע, four; יָלַד, born; רָפָא, giant — ‘Rapha’, the Rephaim; גַּת, Gath; נָפַל, fell; יָד, hand — twice; דָּוִד, David; עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling שִׁפְחָה, a maidservant. The king and his servants together.",
+      "words": [
+        {
+          "strongs": "H702",
+          "hebrew": "אַרְבַּע",
+          "translit": "ʼarbaʻ",
+          "english": "four"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "born"
+        },
+        {
+          "strongs": "H7497",
+          "hebrew": "רָפָא",
+          "translit": "râphâʼ",
+          "english": "giant"
+        },
+        {
+          "strongs": "H1661",
+          "hebrew": "גַּת",
+          "translit": "Gath",
+          "english": "Gath"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fell"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Three Dry Years",
+      "verseRef": "v. 1",
+      "image": "See cracked fields and empty barns for a third year, and a king on his knees asking why, until God names a sin buried years before.",
+      "meaning": "“It is for Saul, and for his bloody house, because he put the Gibeonites to death.” (v. 1). Hidden wrongs are not forgotten by God."
+    },
+    {
+      "title": "A Mother on the Rock",
+      "verseRef": "v. 10",
+      "image": "Picture a woman sitting on a rock through the long dry months, sackcloth spread beneath her, waving away vultures by day and jackals by night, until the first rain falls.",
+      "meaning": "“She allowed neither the birds of the sky to rest on them by day, nor the animals of the field by night.” (v. 10). Love keeps watch when it can do nothing else."
+    },
+    {
+      "title": "The Lamp That Must Not Go Out",
+      "verseRef": "v. 15-17",
+      "image": "Imagine an aging warrior, out of breath on the battlefield, a giant with a new sword closing in, and a nephew leaping in just in time.",
+      "meaning": "“Don’t go out with us to battle any more, so that you don’t quench the lamp of Israel.” (v. 17). God guards the light of His promise even when His servant grows weak."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Famine and Its Cause (v. 1-2)",
+        "body": "Three years of famine; David seeks Yahweh; the cause is Saul's killing of the Gibeonites, who were protected by Israel's oath."
+      },
+      {
+        "label": "The Gibeonites' Demand (v. 3-9)",
+        "body": "David asks how to make atonement; they refuse money and ask for seven of Saul's descendants; David spares Mephibosheth and hands over seven, who are executed at Gibeah."
+      },
+      {
+        "label": "Rizpah's Vigil (v. 10-14)",
+        "body": "Rizpah guards the bodies until the rain; David buries the bones of Saul, Jonathan and the seven in the family tomb; then God answers prayer for the land."
+      },
+      {
+        "label": "Four Giants Fall (v. 15-22)",
+        "body": "In wars with the Philistines, David grows faint and is rescued by Abishai; his men keep him from battle; four descendants of the giants are killed by David's servants."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "A Famine with a Hidden Cause",
+        "paragraphs": [
+          "This chapter and the next three form an appendix to 2 Samuel, not in time order. The famine probably happened earlier in David's reign. For three years the rain fails, and David does the right thing: he “sought the face of Yahweh” (v. 1).",
+          "God's answer goes back a generation. Long before, Joshua and the leaders of Israel had sworn an oath by Yahweh to protect the Gibeonites (Joshua 9:15). Even when they learned they had been tricked, the princes said: “We have sworn to them by Yahweh, the God of Israel. Now therefore we may not touch them.” (Joshua 9:19). Saul, “in his zeal for the children of Israel and Judah” (v. 2), tried to wipe them out. An oath in God's name had been broken, and innocent blood had been shed.",
+          "The law taught that shed blood pollutes the land: “No atonement can be made for the land for the blood that is shed in it, but by the blood of him who shed it.” (Numbers 35:33). Saul was dead, but the guilt of his “bloody house” (v. 1) was still on Israel."
+        ]
+      },
+      {
+        "heading": "The Hardest Part of the Chapter",
+        "paragraphs": [
+          "David asks the Gibeonites: “And with what should I make atonement, that you may bless Yahweh’s inheritance?” (v. 3). They refuse money (v. 4) and ask for seven of Saul's sons, to be hanged ‘before Yahweh’ at Gibeah, Saul's town (v. 6). David agrees, sparing Mephibosheth because of his oath to Jonathan (v. 7).",
+          "This is deeply troubling, and it should be. The law says: “The fathers shall not be put to death for the children, neither shall the children be put to death for the fathers.” (Deuteronomy 24:16). How can seven men die for Saul's sin? The strongest reading is that Saul's house shared in the killing; God calls it his “bloody house” (v. 1), suggesting that family members carried out or profited from the massacre. In the ancient world a treaty violation was also seen as the guilt of the whole ruling house.",
+          "An honest reader should also note what the text does and does not say. God reveals the cause of the famine, but He does not command this form of execution; it is the Gibeonites' demand and David's decision. And the narrator says God answered prayer only “After that” (v. 14), after David honoured the dead with a proper burial. Some readers see the executions as just recompense; others see a grim political act that God, in mercy, still used. The text leaves the tension visible rather than hiding it."
+        ]
+      },
+      {
+        "heading": "Rizpah's Love",
+        "paragraphs": [
+          "Rizpah, Saul's concubine, had lost two sons. She does what she can: she spreads sackcloth on the rock and guards the bodies from vultures and wild animals, from the barley harvest in spring “until water poured on them from the sky” (v. 10), perhaps months later.",
+          "Her silent protest moves the king. David is told (v. 11), and he finally does what should have been done long ago: he gathers the bones of Saul and Jonathan from Jabesh Gilead, along with the bones of the seven, and buries them all in Kish's family tomb (v. 12-14). Only then do we read: “After that, God answered prayer for the land.” (v. 14).",
+          "Rizpah has no speech in the Bible, but her love speaks. She shows that grief and dignity matter to God, and that a mother's faithfulness can turn a king's heart."
+        ]
+      },
+      {
+        "heading": "Giants and a Tired King",
+        "paragraphs": [
+          "The last section tells of four battles with Philistine giants, descendants of ‘Rapha’. In the first, “David grew faint” (v. 15). The young man who once ran toward Goliath is now old and tired, and a giant with a new sword nearly kills him. Abishai saves him (v. 17).",
+          "His men make him promise not to go to battle again: “so that you don’t quench the lamp of Israel.” (v. 17). The lamp is the dynasty God promised (7:16). God's promise does not depend on David's strength.",
+          "One verse needs care. Verse 19 in Hebrew says Elhanan killed ‘Goliath the Gittite’; the WEB adds “brother” from 1 Chronicles 20:5, which names the giant Lahmi, Goliath's brother. Some think ‘Goliath’ was a family or title name, others a copying slip. Either way, David still killed the famous Goliath (1 Samuel 17).",
+          "The chapter ends: “they fell by the hand of David, and by the hand of his servants.” (v. 22). Giants fall when the king and his people fight together."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The Blood That Speaks Better",
+      "paragraphs": [
+        "This chapter shows how serious bloodshed and broken oaths are to God. Atonement in the Old Testament was costly, painful and incomplete. In Christ it is finished: “the blood of Jesus Christ, his Son, cleanses us from all sin.” (1 John 1:7). We come “to the blood of sprinkling that speaks better than that of Abel.” (Hebrews 12:24).",
+        "Seven men were hanged ‘before Yahweh’, and the law said that one who is hanged is under God's curse (Deuteronomy 21:23). Paul says: “Christ redeemed us from the curse of the law, having become a curse for us.” (Galatians 3:13). No more sons of a guilty house need be hanged; the innocent Son took the curse.",
+        "Rizpah's vigil reminds us of the women who stood at the cross: “But there were standing by the cross of Jesus his mother, and his mother’s sister, Mary the wife of Clopas, and Mary Magdalene.” (John 19:25). And the lamp of Israel finds its fullness in Jesus: “I am the light of the world.” (John 8:12)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "make atonement",
+      "hebrew": "כָּפַר",
+      "translit": "kâphar",
+      "strongs": "H3722 (bless בָרַךְ, bârak, H1288)",
+      "verses": "v. 3",
+      "insight": "Strong's: “to cover (specifically with bitumen); figuratively, to expiate or condone, to placate or cancel” כָּפַר (kaphar), from the Hebrew atone family: to cover, to make atonement. David asks how to cover the wrong so that the Gibeonites can bless Israel again. The same word is used for the Day of Atonement. It differs from its sibling כֹּפֶר, a ransom price, which the Gibeonites refuse (v. 4)."
+    },
+    {
+      "english": "oath",
+      "hebrew": "שְׁבוּעָה",
+      "translit": "shᵉbûwʻâh",
+      "strongs": "H7621 (sworn שָׁבַע, shâbaʻ, H7650)",
+      "verses": "v. 2, 7",
+      "insight": "Strong's: “properly, something sworn, i.e. an oath” שְׁבוּעָה (shevuah), from the Hebrew oath family: an oath. Two oaths shape this chapter: Israel's oath to the Gibeonites, which Saul broke, and David's oath to Jonathan, which David keeps by sparing Mephibosheth. It differs from its sibling בְּרִית, a covenant."
+    },
+    {
+      "english": "hang",
+      "hebrew": "יָקַע",
+      "translit": "yâqaʻ",
+      "strongs": "H3363 (hanged תָּלָה, tâlâh, H8518)",
+      "verses": "v. 6, 9, 13",
+      "insight": "Strong's: “properly, to sever oneself, i.e. (by implication) to be dislocated; figuratively, to abandon; causatively, to impale (and thus allow to drop to pieces by rotting)” יָקַע (yaqa): to expose, to impale. It is a different word from תָּלָה, ‘hang’, used for Saul's body at Beth Shan (v. 12). It was used for the leaders at Baal Peor (Numbers 25:4)."
+    },
+    {
+      "english": "answered prayer",
+      "hebrew": "עָתַר",
+      "translit": "ʻâthar",
+      "strongs": "H6279 (sought בָּקַשׁ, bâqash, H1245)",
+      "verses": "v. 14",
+      "insight": "Strong's: “to burn incense in worship, i.e. intercede (reciprocally, listen to prayer)” עָתַר (athar), from the Hebrew pray family: to entreat, and to be entreated. In this form God ‘lets Himself be entreated’ for the land. The chapter begins with David seeking God's face (v. 1) and ends with God hearing. It differs from its sibling פָּלַל, to pray, to intercede."
+    },
+    {
+      "english": "lamp",
+      "hebrew": "נִיר",
+      "translit": "nîyr",
+      "strongs": "H5216 (quench כָּבָה, kâbâh, H3518)",
+      "verses": "v. 17",
+      "insight": "Strong's: “a lamp (i.e. the burner) or light (literally or figuratively)” נִיר (nir): a lamp. David is ‘the lamp of Israel’. God later says He gives David ‘a lamp’ in Jerusalem (1 Kings 11:36), the promise that his line will not be put out. That light shines fully in the Son of David."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In a dark chapter the Spirit shows God's faithfulness to His word and His care for the grieving.",
+    "items": [
+      {
+        "title": "Seek the Face of God",
+        "body": "“David sought the face of Yahweh.” (v. 1). The Spirit leads us to bring our troubles to God and to listen when He shows us a hidden cause."
+      },
+      {
+        "title": "Keep Your Word",
+        "body": "Saul broke an oath; David kept one (v. 7). The Spirit makes us people whose word can be trusted."
+      },
+      {
+        "title": "God Sees the Rizpahs",
+        "body": "A grieving mother's silent vigil reached the king (v. 11). The Spirit honours faithful love that no one else notices."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Your Hidden Wrongs",
+        "body": "Is there an old injustice in your life or family that has never been made right?"
+      },
+      {
+        "title": "Your Promises",
+        "body": "Have you broken a promise in the name of a good cause, as Saul did?"
+      },
+      {
+        "title": "Your Weakness",
+        "body": "Are you willing, like David, to let others fight for you when you grow weak?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Make It Right",
+        "body": "Ask God to show you one past wrong to put right this week, and take a first step."
+      },
+      {
+        "title": "Sit with the Grieving",
+        "body": "Visit or call someone who is mourning, and simply stay with them, as Rizpah stayed."
+      }
+    ]
+  },
+  "prayerReflection": "“Lord God, You keep Your word even when we forget ours. Show me any hidden wrong I have done, and give me courage to make it right. Thank You that Jesus became a curse for me, so that my guilt is covered by His blood. Comfort every Rizpah who keeps watch over the dead, and teach me to stay with those who grieve. When I grow faint, send helpers and keep Your lamp burning in me. Amen.”",
+  "storyConnections": [
+    {
+      "title": "The Oath to the Gibeonites",
+      "ref": "Joshua 9:3-27",
+      "relatedVerses": "v. 1-2",
+      "summary": "Israel swore by Yahweh to let the Gibeonites live, even after discovering their trick."
+    },
+    {
+      "title": "Jabesh Gilead Rescues Saul's Body",
+      "ref": "1 Samuel 31:8-13",
+      "relatedVerses": "v. 12",
+      "summary": "The men of Jabesh took the bodies of Saul and his sons from the wall of Beth Shan."
+    },
+    {
+      "title": "David and Goliath",
+      "ref": "1 Samuel 17:1-58",
+      "relatedVerses": "v. 15-22",
+      "summary": "The young David defeated the first giant; now his servants finish the work."
+    }
+  ]
+}

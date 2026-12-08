@@ -3318,6 +3318,18 @@
           "sense": "דּוֹד (dod) — a beloved one, lover, friend; also an uncle, a beloved relative.",
           "anchor": "1 Samuel 10:14",
           "en": "uncle"
+        },
+        {
+          "strongs": "H3039",
+          "sense": "יְדִיד (yedid) — beloved, dearly loved; the root of the name Jedidiah, ‘beloved of Yahweh’.",
+          "anchor": "Deuteronomy 33:12",
+          "en": "beloved"
+        },
+        {
+          "strongs": "H2616",
+          "sense": "חָסַד (chasad) — to show kindness, to be faithful in love.",
+          "anchor": "2 Samuel 22:26",
+          "en": "show yourself merciful"
         }
       ]
     },
@@ -3442,6 +3454,12 @@
           "sense": "חׇזְקָה (chozqah) — force, violence, vehemence (from חָזַק, to be strong).",
           "anchor": "1 Samuel 2:16",
           "en": "force"
+        },
+        {
+          "strongs": "H2390",
+          "sense": "חָזֵק (chazeq) — strong, growing strong; the adjective of חָזַק.",
+          "anchor": "2 Samuel 3:1",
+          "en": "stronger"
         }
       ]
     },
@@ -3903,6 +3921,18 @@
           "sense": "מַלְכוּת (malkhut) — reign, royal power, kingdom.",
           "anchor": "1 Samuel 20:31",
           "en": "kingdom"
+        },
+        {
+          "strongs": "H3678",
+          "sense": "כִּסֵּא (kisse) — a throne, the seat of royal rule; by extension, the royal power itself.",
+          "anchor": "2 Samuel 3:10",
+          "en": "throne"
+        },
+        {
+          "strongs": "H8269",
+          "sense": "שַׂר (sar) — a prince, chief, captain or official: any head person under the king.",
+          "anchor": "2 Samuel 10:3",
+          "en": "princes"
         }
       ]
     },
@@ -3973,6 +4003,12 @@
           "sense": "To live.",
           "anchor": "Exodus 33:20",
           "en": "live"
+        },
+        {
+          "strongs": "H5314",
+          "sense": "נָפַשׁ (naphash) — to take breath, to be refreshed.",
+          "anchor": "2 Samuel 16:14",
+          "en": "refreshed"
         }
       ]
     },
@@ -4178,6 +4214,12 @@
           "sense": "שָׁקַט (shaqat) — to be quiet, undisturbed; ‘the land had rest’ — peace after war, the refrain of Joshua and Judges.",
           "anchor": "Joshua 11:23",
           "en": "rest"
+        },
+        {
+          "strongs": "H3240",
+          "sense": "יָנַח (yanach) — to set down, to leave in place, to let alone; to cause to rest.",
+          "anchor": "2 Samuel 16:11",
+          "en": "Leave"
         }
       ]
     },
@@ -4459,6 +4501,12 @@
           "sense": "גֶּבֶר (gever) — a man in his strength, a warrior; from גָּבַר ‘be strong’; used for picking out one person at a time, ‘man by man’.",
           "anchor": "Joshua 7:14",
           "en": "man"
+        },
+        {
+          "strongs": "H1167",
+          "sense": "בַּעַל (baal) — a master, owner or lord; a husband as the head of the household; also ‘one who has’ something.",
+          "anchor": "2 Samuel 11:26",
+          "en": "husband"
         }
       ]
     },
@@ -4691,6 +4739,32 @@
       ]
     },
     {
+      "id": "devise-hebrew",
+      "name": "Devise, Plan & Thought",
+      "lang": "Hebrew",
+      "english": [
+        "devises",
+        "means",
+        "meant",
+        "thoughts"
+      ],
+      "intro": "English ‘devise’, ‘mean’ and ‘thought’ hide a Hebrew word family built on חָשַׁב (chashav), to weave together, to reckon, to plan. The verb is used both of human scheming and of God's purposes: Joseph's brothers ‘meant’ evil, but God ‘meant’ it for good (Genesis 50:20). Its noun מַחֲשָׁבָה (machashavah) is a plan, a thought or a skilful design, from the ‘thoughts’ of the human heart (Genesis 6:5) to the ‘means’ God devises to bring the banished home (2 Samuel 14:14).",
+      "members": [
+        {
+          "strongs": "H2803",
+          "sense": "חָשַׁב (chashav) — to weave together; to reckon, think, plan or devise.",
+          "anchor": "Genesis 50:20",
+          "en": "meant"
+        },
+        {
+          "strongs": "H4284",
+          "sense": "מַחֲשָׁבָה (machashavah) — a thought, a plan, a design or device.",
+          "anchor": "Genesis 6:5",
+          "en": "thoughts"
+        }
+      ]
+    },
+    {
       "id": "fool-hebrew",
       "name": "Fool & Folly",
       "lang": "Hebrew",
@@ -4803,6 +4877,12 @@
           "sense": "To wave — to move an offering to and fro before Yahweh.",
           "anchor": "Leviticus 7:30",
           "en": "waved"
+        },
+        {
+          "strongs": "H5258",
+          "sense": "נָסַךְ (nasakh) — to pour out, especially a drink offering; to cast metal.",
+          "anchor": "2 Samuel 23:16",
+          "en": "poured"
         }
       ]
     },
@@ -5146,6 +5226,12 @@
           "sense": "Anointed; the anointed one, Messiah.",
           "anchor": "Leviticus 4:3",
           "en": "anointed"
+        },
+        {
+          "strongs": "H5480",
+          "sense": "סוּךְ (sukh) — to rub oil on the body, the everyday anointing of grooming and refreshment, not the sacred anointing of מָשַׁח.",
+          "anchor": "2 Samuel 12:20",
+          "en": "anointed"
         }
       ]
     },
@@ -5410,6 +5496,58 @@
           "sense": "A waste, ruin — a place laid waste.",
           "anchor": "Leviticus 26:31",
           "en": "waste"
+        },
+        {
+          "strongs": "H1104",
+          "sense": "בָּלַע (bala) — to swallow up, to engulf, to consume utterly.",
+          "anchor": "2 Samuel 20:20",
+          "en": "swallow up"
+        }
+      ]
+    },
+    {
+      "id": "break-hebrew",
+      "name": "Break, Break Out & Breach",
+      "lang": "Hebrew",
+      "english": [
+        "break",
+        "broke",
+        "broken",
+        "broken out",
+        "breach",
+        "broken down"
+      ],
+      "intro": "English ‘break’ hides several Hebrew verbs. שָׁבַר (shavar) is to shatter or break in pieces, as Moses broke the tablets (Exodus 32:19). פָּרַץ (parats) is to break out or burst through, as God broke through David's enemies ‘like the breach of waters’ (2 Samuel 5:20) and broke out against Uzzah (6:8); its noun פֶּרֶץ (perets) is the breach itself, the name of Judah's son Perez. נָתַץ (natats) is to tear down or demolish, as Gideon's town found Baal's altar ‘broken down’ (Judges 6:28).",
+      "members": [
+        {
+          "strongs": "H7665",
+          "sense": "שָׁבַר (shavar) — to break, shatter, break in pieces; figuratively, a broken heart.",
+          "anchor": "Exodus 32:19",
+          "en": "broke"
+        },
+        {
+          "strongs": "H6555",
+          "sense": "פָּרַץ (parats) — to break out, burst through, break down a wall; to spread out, increase.",
+          "anchor": "2 Samuel 5:20",
+          "en": "broken"
+        },
+        {
+          "strongs": "H6556",
+          "sense": "פֶּרֶץ (perets) — a breach, a break in a wall; a bursting out.",
+          "anchor": "2 Samuel 5:20",
+          "en": "breach"
+        },
+        {
+          "strongs": "H5422",
+          "sense": "נָתַץ (natats) — to tear down, demolish, break down (an altar, a wall, a house).",
+          "anchor": "Judges 6:28",
+          "en": "broken down"
+        },
+        {
+          "strongs": "H6565",
+          "sense": "פָּרַר (parar) — to break up, to frustrate, to make void.",
+          "anchor": "2 Samuel 15:34",
+          "en": "defeat"
         }
       ]
     },
@@ -5657,6 +5795,12 @@
           "sense": "בָּעַת (baat) — to terrify, frighten, overwhelm with dread.",
           "anchor": "1 Samuel 16:14",
           "en": "troubled"
+        },
+        {
+          "strongs": "H4549",
+          "sense": "מָסַס (masas) — to melt, to dissolve; of the heart, to lose all courage.",
+          "anchor": "2 Samuel 17:10",
+          "en": "melt"
         }
       ]
     },
@@ -6070,6 +6214,24 @@
           "sense": "מָעוֹן (maon) — a dwelling, habitation, lair; God's dwelling place.",
           "anchor": "1 Samuel 2:29",
           "en": "habitation"
+        },
+        {
+          "strongs": "H3427",
+          "sense": "יָשַׁב (yashav) — to sit, to stay, to live, to dwell; the everyday word for settling down in a place.",
+          "anchor": "2 Samuel 2:3",
+          "en": "lived"
+        },
+        {
+          "strongs": "H4186",
+          "sense": "מוֹשָׁב (moshav) — a seat, a dwelling; the place where people live, and those who live there.",
+          "anchor": "2 Samuel 9:12",
+          "en": "lived"
+        },
+        {
+          "strongs": "H5116",
+          "sense": "נָוֶה (naveh) — a pasture, a home, a habitation.",
+          "anchor": "2 Samuel 15:25",
+          "en": "habitation"
         }
       ]
     },
@@ -6451,6 +6613,12 @@
           "sense": "A saying, an utterance, speech.",
           "anchor": "Genesis 4:23",
           "en": "speech"
+        },
+        {
+          "strongs": "H4405",
+          "sense": "מִלָּה (millah) — a word, a speech, an utterance; a poetic word for what is said.",
+          "anchor": "2 Samuel 23:2",
+          "en": "word"
         }
       ]
     },
@@ -6651,6 +6819,12 @@
           "sense": "בָּרָה (barah) — to select, pick out; also to eat.",
           "anchor": "1 Samuel 17:8",
           "en": "Choose"
+        },
+        {
+          "strongs": "H972",
+          "sense": "בָּחִיר (bachir) — chosen, select; one whom God has chosen.",
+          "anchor": "2 Samuel 21:6",
+          "en": "chosen"
         }
       ]
     },
@@ -6684,6 +6858,12 @@
           "sense": "קָשַׁר (qashar) — to tie, bind together; to be knit to; also to bind oneself in a conspiracy.",
           "anchor": "1 Samuel 18:1",
           "en": "knit"
+        },
+        {
+          "strongs": "H7195",
+          "sense": "קֶשֶׁר (qesher) — a binding together; an unlawful alliance, a conspiracy.",
+          "anchor": "2 Samuel 15:12",
+          "en": "conspiracy"
         }
       ]
     },
@@ -6811,6 +6991,18 @@
           "sense": "קוּץ (quts) — to awake, wake up.",
           "anchor": "1 Samuel 26:12",
           "en": "awake"
+        },
+        {
+          "strongs": "H7901",
+          "sense": "שָׁכַב (shakhav) — to lie down: for rest, for sleep, in death (‘sleep with your fathers’), or of a man and woman together.",
+          "anchor": "2 Samuel 7:12",
+          "en": "sleep"
+        },
+        {
+          "strongs": "H4904",
+          "sense": "מִשְׁכָּב (mishkav) — a bed, a place of lying down; also the act of lying with someone.",
+          "anchor": "2 Samuel 11:2",
+          "en": "bed"
         }
       ]
     },
@@ -6898,6 +7090,32 @@
       ]
     },
     {
+      "id": "sprout-hebrew",
+      "name": "Sprout & Branch",
+      "lang": "Hebrew",
+      "english": [
+        "grow",
+        "Branch",
+        "sprouted",
+        "spring"
+      ],
+      "intro": "English ‘grow’, ‘spring up’ and ‘Branch’ hide one Hebrew root. צָמַח (tsamach) is to sprout, to spring up, as God made every tree ‘to grow’ in Eden (Genesis 2:9) and as David hopes God will make his house sprout (2 Samuel 23:5). צֶמַח (tsemach) is the sprout itself, and the prophets use it as a name for the coming King: ‘my servant, the Branch’ (Zechariah 3:8), the man who will build Yahweh’s temple (Zechariah 6:12).",
+      "members": [
+        {
+          "strongs": "H6779",
+          "sense": "צָמַח (tsamach) — to sprout, spring up, grow; to cause to grow.",
+          "anchor": "Genesis 2:9",
+          "en": "grow"
+        },
+        {
+          "strongs": "H6780",
+          "sense": "צֶמַח (tsemach) — a sprout, a growth; the Branch, a title of the Messiah.",
+          "anchor": "Zechariah 3:8",
+          "en": "Branch"
+        }
+      ]
+    },
+    {
       "id": "book-hebrew",
       "name": "Book, Scroll & Recount",
       "lang": "Hebrew",
@@ -6926,6 +7144,12 @@
           "sense": "A roll, a scroll.",
           "anchor": "Zechariah 5:1",
           "en": "scroll"
+        },
+        {
+          "strongs": "H3789",
+          "sense": "כָּתַב (katav) — to write, to engrave, to record in writing.",
+          "anchor": "2 Samuel 11:14",
+          "en": "wrote"
         }
       ]
     },
@@ -6965,6 +7189,18 @@
           "sense": "Oversight, charge, visitation — the care entrusted to someone, or God's coming in judgment.",
           "anchor": "Numbers 3:32",
           "en": "oversight"
+        },
+        {
+          "strongs": "H4487",
+          "sense": "מָנָה (manah) — to count, to number, to assign or appoint by number.",
+          "anchor": "2 Samuel 24:1",
+          "en": "count"
+        },
+        {
+          "strongs": "H4662",
+          "sense": "מִפְקָד (miphqad) — a numbering, a census; an appointed muster.",
+          "anchor": "2 Samuel 24:9",
+          "en": "counting"
         }
       ]
     },
@@ -7182,6 +7418,12 @@
           "sense": "שָׁפֵל (shaphel) — to be low, to bring low, humble, abase; the opposite of רוּם, to exalt.",
           "anchor": "1 Samuel 2:7",
           "en": "brings low"
+        },
+        {
+          "strongs": "H8217",
+          "sense": "שָׁפָל (shaphal) — low, humble, of little account.",
+          "anchor": "2 Samuel 6:22",
+          "en": "worthless"
         }
       ]
     },
@@ -7336,6 +7578,12 @@
           "sense": "גָּמַל (gamal) — to deal out fully, repay (good or ill); also to ripen or wean.",
           "anchor": "1 Samuel 24:17",
           "en": "done"
+        },
+        {
+          "strongs": "H1578",
+          "sense": "גְּמוּלָה (gemulah) — a dealing, a recompense, a reward.",
+          "anchor": "2 Samuel 19:36",
+          "en": "reward"
         }
       ]
     },
@@ -7440,6 +7688,12 @@
           "sense": "To seek, to search for; to seek God's face.",
           "anchor": "Exodus 33:7",
           "en": "sought"
+        },
+        {
+          "strongs": "H8605",
+          "sense": "תְּפִלָּה (tephillah) — a prayer, an intercession; also a hymn.",
+          "anchor": "2 Samuel 7:27",
+          "en": "prayer"
         }
       ]
     },
@@ -7565,6 +7819,12 @@
           "sense": "חָזוֹן (chazon) — a vision, a revelation seen by a prophet; an oracle.",
           "anchor": "1 Samuel 3:1",
           "en": "visions"
+        },
+        {
+          "strongs": "H2384",
+          "sense": "חִזָּיוֹן (chizzayon) — a vision, a revelation given by night.",
+          "anchor": "2 Samuel 7:17",
+          "en": "vision"
         }
       ]
     },
@@ -8253,6 +8513,12 @@
           "sense": "רִיק (riq) — emptiness; something worthless; for nothing, in vain.",
           "anchor": "Leviticus 26:16",
           "en": "vain"
+        },
+        {
+          "strongs": "H7386",
+          "sense": "רֵיק (reyq) — empty, worthless; of people, a good-for-nothing.",
+          "anchor": "2 Samuel 6:20",
+          "en": "vain"
         }
       ]
     },
@@ -8414,6 +8680,24 @@
           "sense": "מְצַד (metsad) — a stronghold, mountain fastness, hard-to-reach hiding place.",
           "anchor": "1 Samuel 23:14",
           "en": "strongholds"
+        },
+        {
+          "strongs": "H4869",
+          "sense": "מִשְׂגָּב (misgav) — a high place out of reach; a high tower, a secure height.",
+          "anchor": "2 Samuel 22:3",
+          "en": "high tower"
+        },
+        {
+          "strongs": "H4498",
+          "sense": "מָנוֹס (manos) — a place of flight; a refuge, an escape.",
+          "anchor": "2 Samuel 22:3",
+          "en": "refuge"
+        },
+        {
+          "strongs": "H4581",
+          "sense": "מָעוֹז (maoz) — a fortified place; a stronghold, a strong fortress.",
+          "anchor": "2 Samuel 22:33",
+          "en": "strong fortress"
         }
       ]
     },
@@ -8722,6 +9006,24 @@
           "sense": "שָׂמֵחַ (sameach) — joyful, glad; the adjective of שָׂמַח: a person full of joy.",
           "anchor": "Deuteronomy 16:15",
           "en": "joyful"
+        },
+        {
+          "strongs": "H5937",
+          "sense": "עָלַז (alaz) — to exult, to jump for joy, to triumph.",
+          "anchor": "2 Samuel 1:20",
+          "en": "triumph"
+        },
+        {
+          "strongs": "H3769",
+          "sense": "כָּרַר (karar) — to whirl, to dance in circles with all one's strength.",
+          "anchor": "2 Samuel 6:14",
+          "en": "danced"
+        },
+        {
+          "strongs": "H6339",
+          "sense": "פָּזַז (pazaz) — to leap, to spring about for joy.",
+          "anchor": "2 Samuel 6:16",
+          "en": "leaping"
         }
       ]
     },
@@ -8796,6 +9098,12 @@
           "sense": "זָמַר (zamar) — to make music, to sing praise with instruments; paired with שִׁיר in Deborah's song: ‘I will sing … I will sing praise’.",
           "anchor": "Judges 5:3",
           "en": "sing praise"
+        },
+        {
+          "strongs": "H2158",
+          "sense": "זָמִיר (zamir) — a song, a psalm; ‘the sweet psalmist’, one who sings.",
+          "anchor": "2 Samuel 23:1",
+          "en": "psalmist"
         }
       ]
     },
@@ -9127,6 +9435,18 @@
           "sense": "שִׁקּוּץ (shiqquts): a detestable thing — almost always an idol, the ‘abomination’ of pagan worship (the ‘abomination of desolation’, Daniel 11:31)",
           "anchor": "Deuteronomy 29:17",
           "en": "abominations"
+        },
+        {
+          "strongs": "H1252",
+          "sense": "בֹּר (bor) — cleanness, purity.",
+          "anchor": "2 Samuel 22:21",
+          "en": "cleanness"
+        },
+        {
+          "strongs": "H1305",
+          "sense": "בָּרַר (barar) — to cleanse, to make pure; to choose out, to prove.",
+          "anchor": "2 Samuel 22:27",
+          "en": "pure"
         }
       ]
     },
@@ -9291,6 +9611,12 @@
           "sense": "יָתַר (yathar) — to be left over, remain; to leave a remainder.",
           "anchor": "1 Samuel 2:36",
           "en": "left"
+        },
+        {
+          "strongs": "H3499",
+          "sense": "יֶתֶר (yeter) — what is left over, the rest; also excess or pre-eminence, and a cord.",
+          "anchor": "2 Samuel 10:10",
+          "en": "rest"
         }
       ]
     },
@@ -9356,6 +9682,98 @@
           "sense": "מַדְוֶה (madveh) — disease, a sickness that weakens and wastes.",
           "anchor": "Deuteronomy 7:15",
           "en": "diseases"
+        },
+        {
+          "strongs": "H605",
+          "sense": "אָנַשׁ (anash) — to be frail, weak, desperately or incurably sick.",
+          "anchor": "2 Samuel 12:15",
+          "en": "very sick"
+        }
+      ]
+    },
+    {
+      "id": "weary-hebrew",
+      "name": "Weary & Faint",
+      "lang": "Hebrew",
+      "english": [
+        "weary",
+        "faint",
+        "famished",
+        "labored"
+      ],
+      "intro": "English ‘weary’ and ‘faint’ hide several Hebrew words. עָיֵף (ayeph) is to be exhausted, drained and thirsty, as Esau came in ‘famished’ (Genesis 25:29) and David's people came ‘weary’ to the Jordan (2 Samuel 16:14). יָעֵף (yaeph) pictures tiredness from a long, hard road, those ‘faint in the wilderness’ (2 Samuel 16:2). יָגַע (yaga) is to toil until one is worn out, the labour behind every harvest (Joshua 24:13).",
+      "members": [
+        {
+          "strongs": "H5889",
+          "sense": "עָיֵף (ayeph) — weary, exhausted, faint with thirst or hunger.",
+          "anchor": "2 Samuel 16:14",
+          "en": "weary"
+        },
+        {
+          "strongs": "H3287",
+          "sense": "יָעֵף (yaeph) — tired, faint from a long journey.",
+          "anchor": "2 Samuel 16:2",
+          "en": "faint"
+        },
+        {
+          "strongs": "H3021",
+          "sense": "יָגַע (yaga) — to toil, to labour until worn out; to be weary.",
+          "anchor": "Joshua 24:13",
+          "en": "labored"
+        },
+        {
+          "strongs": "H3023",
+          "sense": "יָגֵעַ (yagea) — tired out, weary from toil.",
+          "anchor": "2 Samuel 17:2",
+          "en": "weary"
+        },
+        {
+          "strongs": "H7504",
+          "sense": "רָפֶה (rapheh) — slack, limp, without strength.",
+          "anchor": "2 Samuel 17:2",
+          "en": "exhausted"
+        },
+        {
+          "strongs": "H5774",
+          "sense": "עוּף (uph) — to fly; by implication, to faint, to grow weary.",
+          "anchor": "2 Samuel 21:15",
+          "en": "grew faint"
+        },
+        {
+          "strongs": "H7503",
+          "sense": "רָפָה (raphah) — to sink, slacken, let drop; to grow weak; to let alone.",
+          "anchor": "2 Samuel 24:16",
+          "en": "withdraw"
+        }
+      ]
+    },
+    {
+      "id": "lame-hebrew",
+      "name": "Lame & Limping",
+      "lang": "Hebrew",
+      "english": [
+        "lame",
+        "limped"
+      ],
+      "intro": "English ‘lame’ hides more than one Hebrew word. פִּסֵּחַ (pisseach) is the ordinary word for a lame person, one who cannot walk well, barred from priestly service (Leviticus 21:18) yet welcomed to the king's table (2 Samuel 9:13). נָכֶה (nakheh) means ‘smitten’, struck or crippled, describing the injury that made Mephibosheth lame (2 Samuel 9:3). צָלַע (tsala) is to limp, to walk lopsided, as Jacob limped after wrestling with God (Genesis 32:31).",
+      "members": [
+        {
+          "strongs": "H6455",
+          "sense": "פִּסֵּחַ (pisseach) — lame, crippled in the feet.",
+          "anchor": "2 Samuel 9:13",
+          "en": "lame"
+        },
+        {
+          "strongs": "H5223",
+          "sense": "נָכֶה (nakheh) — smitten, struck, crippled; of the spirit, broken.",
+          "anchor": "2 Samuel 9:3",
+          "en": "lame"
+        },
+        {
+          "strongs": "H6760",
+          "sense": "צָלַע (tsala) — to limp, to walk unevenly.",
+          "anchor": "Genesis 32:31",
+          "en": "limped"
         }
       ]
     },
@@ -9539,6 +9957,24 @@
           "sense": "מָלַט (malat) — to slip away, escape; to rescue, deliver, save a life.",
           "anchor": "1 Samuel 19:11",
           "en": "save"
+        },
+        {
+          "strongs": "H3468",
+          "sense": "יֶשַׁע (yesha) — safety, salvation, deliverance.",
+          "anchor": "2 Samuel 22:3",
+          "en": "salvation"
+        },
+        {
+          "strongs": "H6403",
+          "sense": "פָּלַט (palat) — to slip out, escape; to bring to safety, to deliver.",
+          "anchor": "2 Samuel 22:2",
+          "en": "deliverer"
+        },
+        {
+          "strongs": "H2502",
+          "sense": "חָלַץ (chalats) — to draw out, pull off; to rescue, to deliver.",
+          "anchor": "2 Samuel 22:20",
+          "en": "delivered"
         }
       ]
     },
@@ -10263,6 +10699,12 @@
           "sense": "Discipline, chastisement — correction and instruction.",
           "anchor": "Deuteronomy 11:2",
           "en": "chastisement"
+        },
+        {
+          "strongs": "H3198",
+          "sense": "יָכַח (yakhach) — to correct, to reprove, to set right; to argue a case.",
+          "anchor": "2 Samuel 7:14",
+          "en": "chasten"
         }
       ]
     },
@@ -10384,6 +10826,18 @@
           "sense": "נָהָה (nahah) — to lament, wail, mourn; to long after.",
           "anchor": "1 Samuel 7:2",
           "en": "lamented"
+        },
+        {
+          "strongs": "H6969",
+          "sense": "קוּן (qun) — to chant a lament, to wail a funeral dirge.",
+          "anchor": "2 Samuel 1:17",
+          "en": "lamented"
+        },
+        {
+          "strongs": "H7015",
+          "sense": "קִינָה (qinah) — a lament, a dirge sung for the dead.",
+          "anchor": "2 Samuel 1:17",
+          "en": "lamentation"
         }
       ]
     },

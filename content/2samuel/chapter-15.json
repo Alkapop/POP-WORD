@@ -1,0 +1,2456 @@
+{
+  "type": "chapterStudy",
+  "book": "2 Samuel",
+  "chapter": 15,
+  "chapterTitle": "Absalom's Revolt and David's Flight",
+  "themeTitle": "“Let him do to me as seems good to him.”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "After this, Absalom prepared a chariot and horses for himself, and fifty men to run before him.",
+      "understanding": "וַיַּעַשׂ לוֹ אַבְשָׁלוֹם מֶרְכָּבָה וְסֻסִים, “After this, Absalom prepared a chariot and horses for himself, and fifty men to run before him.” — אַבְשָׁלוֹם, Absalom; עָשָׂה (asah), from the Hebrew create family: prepared; it differs from its sibling בָּרָא, to create; מֶרְכָּבָה, chariot; סוּס, horses — the very things the law warned kings not to multiply (Deuteronomy 17:16); חֲמִשִּׁים, fifty; אִישׁ (ish), from the Hebrew man family: men; it differs from its sibling אָדָם, mankind; רוּץ, run — a royal escort, like the king Samuel warned about (1 Samuel 8:11); פָּנִים, before.",
+      "words": [
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "prepared"
+        },
+        {
+          "strongs": "H4818",
+          "hebrew": "מֶרְכָּבָה",
+          "translit": "merkâbâh",
+          "english": "chariot"
+        },
+        {
+          "strongs": "H5483",
+          "hebrew": "סוּס",
+          "translit": "çûwç",
+          "english": "horses"
+        },
+        {
+          "strongs": "H2572",
+          "hebrew": "חֲמִשִּׁים",
+          "translit": "chămishshîym",
+          "english": "fifty"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H7323",
+          "hebrew": "רוּץ",
+          "translit": "rûwts",
+          "english": "run"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "Absalom rose up early, and stood beside the way of the gate. When any man had a suit which should come to the king for judgment, then Absalom called to him, and said, “What city are you from?” He said, “Your servant is of one of the tribes of Israel.”",
+      "understanding": "וְעָמַד עַל־יַד דֶּרֶךְ הַשָּׁעַר, “Absalom rose up early, and stood beside the way of the gate. When any man had a suit which should come to the king for judgment, then Absalom called to him, and said, “What city are you from?”\nHe said, “Your servant is of one of the tribes of Israel.”” — אַבְשָׁלוֹם, Absalom — twice; שָׁכַם, rose up early; עָמַד, stood; יָד, beside; דֶּרֶךְ, way; שַׁעַר, gate — where justice was done; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling אָדָם, mankind; רִיב (riv), from the Hebrew strife family: suit — a legal case; it differs from its sibling נָצָה, to fight; בּוֹא, come; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; מִשְׁפָּט (mishpat), from the Hebrew judge family: judgment; it differs from its sibling שָׁפַט, to judge; קָרָא, called; עִיר, city; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant; אֶחָד, one; שֵׁבֶט (shevet), from the Hebrew tribe family: tribes; it differs from its sibling מַטֶּה, a tribe as a staff; יִשְׂרָאֵל, Israel.",
+      "words": [
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H7925",
+          "hebrew": "שָׁכַם",
+          "translit": "shâkam",
+          "english": "rose up early"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "stood"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "beside"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "way"
+        },
+        {
+          "strongs": "H8179",
+          "hebrew": "שַׁעַר",
+          "translit": "shaʻar",
+          "english": "gate"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7379",
+          "hebrew": "רִיב",
+          "translit": "rîyb",
+          "english": "suit"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "judgment"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "called"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        },
+        {
+          "strongs": "H7626",
+          "hebrew": "שֵׁבֶט",
+          "translit": "shêbeṭ",
+          "english": "tribes"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Absalom said to him, “Behold, your matters are good and right; but there is no man deputized by the king to hear you.”",
+      "understanding": "רְאֵה דְבָרֶיךָ טוֹבִים וּנְכֹחִים, “Absalom said to him, “Behold, your matters are good and right; but there is no man deputized by the king to hear you.”” — אַבְשָׁלוֹם, Absalom; דָּבָר (davar), from the Hebrew word family: matters; it differs from its sibling אִמְרָה, a saying; טוֹב (tov), from the Hebrew good family: good; it differs from its sibling יָטַב, to do good; נָכֹחַ, right — ‘straight’; he agrees with everyone without hearing the other side; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; שָׁמַע (shama), from the Hebrew hear family: hear; it differs from its sibling אֹזֶן, ear.",
+      "words": [
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "matters"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H5228",
+          "hebrew": "נָכֹחַ",
+          "translit": "nâkôach",
+          "english": "right"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "hear"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "Absalom said moreover, “Oh that I were made judge in the land, that every man who has any suit or cause might come to me, and I would do him justice!”",
+      "understanding": "מִי־יְשִׂמֵנִי שֹׁפֵט בָּאָרֶץ, “Absalom said moreover, “Oh that I were made judge in the land, that every man who has any suit or cause might come to me, and I would do him justice!”” — אַבְשָׁלוֹם, Absalom; שׂוּם, made; שָׁפַט (shaphat), from the Hebrew judge family: judge; and מִשְׁפָּט (mishpat): cause; two members of one family: he offers himself as the judge the land lacks; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, soil; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling אָדָם, mankind; רִיב (riv), from the Hebrew strife family: suit; it differs from its sibling נָצָה, to fight; בּוֹא, come; צָדַק (tsadaq), from the Hebrew righteous family: do him justice — ‘make him righteous’, declare him in the right; it differs from its sibling צַדִּיק, righteous. A promise of justice from a man who took justice into his own hands (13:28).",
+      "words": [
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "made"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judge"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7379",
+          "hebrew": "רִיב",
+          "translit": "rîyb",
+          "english": "suit"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "cause"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H6663",
+          "hebrew": "צָדַק",
+          "translit": "tsâdaq",
+          "english": "do him justice"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "It was so, that when any man came near to bow down to him, he stretched out his hand, and took hold of him, and kissed him.",
+      "understanding": "וְשָׁלַח אֶת־יָדוֹ וְהֶחֱזִיק לוֹ וְנָשַׁק לוֹ, “It was so, that when any man came near to bow down to him, he stretched out his hand, and took hold of him, and kissed him.” — אִישׁ (ish), from the Hebrew man family: man — ‘any man’; it differs from its sibling אָדָם, mankind; קָרַב (qarav), from the Hebrew near family: came near; it differs from its sibling נָגַשׁ, to draw near; שָׁחָה (shachah), from the Hebrew bow family: bow down; it differs from its sibling קָדַד, to bow the head; שָׁלַח, stretched out; יָד, hand; חָזַק (chazaq), from the Hebrew power family and the Hebrew harden family: took hold; it differs from its sibling כֹּחַ, strength; נָשַׁק, kissed — the kiss he received from David (14:33), now used to win hearts.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "came near"
+        },
+        {
+          "strongs": "H7812",
+          "hebrew": "שָׁחָה",
+          "translit": "shâchâh",
+          "english": "bow down"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "stretched out"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H2388",
+          "hebrew": "חָזַק",
+          "translit": "châzaq",
+          "english": "took hold"
+        },
+        {
+          "strongs": "H5401",
+          "hebrew": "נָשַׁק",
+          "translit": "nâshaq",
+          "english": "kissed"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Absalom did this sort of thing to all Israel who came to the king for judgment. So Absalom stole the hearts of the men of Israel.",
+      "understanding": "וַיְגַנֵּב אַבְשָׁלוֹם אֶת־לֵב אַנְשֵׁי יִשְׂרָאֵל, “Absalom did this sort of thing to all Israel who came to the king for judgment. So Absalom stole the hearts of the men of Israel.” — אַבְשָׁלוֹם, Absalom — twice; עָשָׂה (asah), from the Hebrew create family: did; it differs from its sibling בָּרָא, to create; דָּבָר (davar), from the Hebrew word family: sort of thing; it differs from its sibling אִמְרָה, a saying; יִשְׂרָאֵל, Israel — twice; בּוֹא, came; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; מִשְׁפָּט (mishpat), from the Hebrew judge family: judgment; it differs from its sibling שָׁפַט, to judge; גָּנַב (ganav), from the Hebrew steal family: stole — ‘stole the heart’, deceived; it differs from its sibling גָּזַל, to rob by force; לֵב (lev), from the Hebrew heart family: hearts; it differs from its sibling לֵבָב, the fuller form; אִישׁ (ish), from the Hebrew man family: men; it differs from its sibling אָדָם, mankind.",
+      "words": [
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "sort of thing"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "judgment"
+        },
+        {
+          "strongs": "H1589",
+          "hebrew": "גָּנַב",
+          "translit": "gânab",
+          "english": "stole"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "hearts"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "At the end of forty years, Absalom said to the king, “Please let me go and pay my vow, which I have vowed to Yahweh, in Hebron.",
+      "understanding": "אֲשַׁלֵּם אֶת־נִדְרִי אֲשֶׁר־נָדַרְתִּי לַיהוָה, “At the end of forty years, Absalom said to the king, “Please let me go and pay my vow, which I have vowed to Yahweh, in Hebron.” — יְהֹוָה, from the god-names family: Yahweh; קֵץ, end; אַרְבָּעִים, forty — probably ‘four’ years in the original (as the Greek and Syriac read), counted from Absalom's return; שָׁנֶה (shaneh), from the Hebrew time family: years; it differs from its sibling עֵת, season; אַבְשָׁלוֹם, Absalom; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; הָלַךְ, go; שָׁלַם (shalam), from the Hebrew whole family: pay — make complete; it differs from its sibling שָׁלוֹם, peace; נֶדֶר (neder), from the Hebrew vow family: vow; and נָדַר (nadar): vowed; two members of one family; יְהֹוָה, Yahweh; חֶבְרוֹן, Hebron — where David was first made king (2:4).",
+      "words": [
+        {
+          "strongs": "H7093",
+          "hebrew": "קֵץ",
+          "translit": "qêts",
+          "english": "end"
+        },
+        {
+          "strongs": "H705",
+          "hebrew": "אַרְבָּעִים",
+          "translit": "ʼarbâʻîym",
+          "english": "forty"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "go"
+        },
+        {
+          "strongs": "H7999",
+          "hebrew": "שָׁלַם",
+          "translit": "shâlam",
+          "english": "pay"
+        },
+        {
+          "strongs": "H5088",
+          "hebrew": "נֶדֶר",
+          "translit": "neder",
+          "english": "vow"
+        },
+        {
+          "strongs": "H5087",
+          "hebrew": "נָדַר",
+          "translit": "nâdar",
+          "english": "vowed"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H2275",
+          "hebrew": "חֶבְרוֹן",
+          "translit": "Chebrôwn",
+          "english": "Hebron"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "For your servant vowed a vow while I stayed at Geshur in Syria, saying, ‘If Yahweh shall indeed bring me again to Jerusalem, then I will serve Yahweh.’”",
+      "understanding": "וְעָבַדְתִּי אֶת־יְהוָה, “For your servant vowed a vow while I stayed at Geshur in Syria, saying, ‘If Yahweh shall indeed bring me again to Jerusalem, then I will serve Yahweh.’”” — יְהֹוָה, from the god-names family: Yahweh; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant; נָדַר (nadar), from the Hebrew vow family: vowed; and נֶדֶר (neder): vow; two members of one family; יָשַׁב (yashav), from the Hebrew dwell family: stayed; it differs from its sibling שָׁכַן, to tabernacle; גְּשׁוּר, Geshur; אֲרָם, Syria; יְהֹוָה, Yahweh — twice; שׁוּב (shuv), from the Hebrew return family: bring me again; it differs from its sibling סוּר, to turn aside; יְרוּשָׁלַיִם, Jerusalem; עָבַד (avad), from the Hebrew work family: serve — ‘worship’; it differs from its sibling מְלָאכָה, work. Religion used as a cover for rebellion.",
+      "words": [
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H5087",
+          "hebrew": "נָדַר",
+          "translit": "nâdar",
+          "english": "vowed"
+        },
+        {
+          "strongs": "H5088",
+          "hebrew": "נֶדֶר",
+          "translit": "neder",
+          "english": "vow"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "stayed"
+        },
+        {
+          "strongs": "H1650",
+          "hebrew": "גְּשׁוּר",
+          "translit": "Gᵉshûwr",
+          "english": "Geshur"
+        },
+        {
+          "strongs": "H758",
+          "hebrew": "אֲרָם",
+          "translit": "ʼĂrâm",
+          "english": "Syria"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "bring me again"
+        },
+        {
+          "strongs": "H3389",
+          "hebrew": "יְרוּשָׁלַ͏ִם",
+          "translit": "Yᵉrûwshâlaim",
+          "english": "Jerusalem"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "serve"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "The king said to him, “Go in peace.” So he arose, and went to Hebron.",
+      "understanding": "לֵךְ בְּשָׁלוֹם, “The king said to him, “Go in peace.”\nSo he arose, and went to Hebron.” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; הָלַךְ, Go — and ‘went’; שָׁלוֹם (shalom), from the Hebrew whole family: peace — David's last words to his son: ‘go in peace’; it differs from its sibling שָׁלַם, to complete; קוּם, arose; חֶבְרוֹן, Hebron.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "Go"
+        },
+        {
+          "strongs": "H7965",
+          "hebrew": "שָׁלוֹם",
+          "translit": "shâlôwm",
+          "english": "peace"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "arose"
+        },
+        {
+          "strongs": "H2275",
+          "hebrew": "חֶבְרוֹן",
+          "translit": "Chebrôwn",
+          "english": "Hebron"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "But Absalom sent spies throughout all the tribes of Israel, saying, “As soon as you hear the sound of the trumpet, then you shall say, ‘Absalom is king in Hebron!’”",
+      "understanding": "מָלַךְ אַבְשָׁלוֹם בְּחֶבְרוֹן, “But Absalom sent spies throughout all the tribes of Israel, saying, “As soon as you hear the sound of the trumpet, then you shall say, ‘Absalom is king in Hebron!’”” — אַבְשָׁלוֹם, Absalom — twice; שָׁלַח, sent; רָגַל (ragal), from the Hebrew spy family: spies — secret agents; it differs from its sibling תּוּר, to scout; שֵׁבֶט (shevet), from the Hebrew tribe family: tribes; it differs from its sibling מַטֶּה, a staff; יִשְׂרָאֵל, Israel; שָׁמַע (shama), from the Hebrew hear family: hear; it differs from its sibling אֹזֶן, ear; קוֹל, sound; שׁוֹפָר (shophar), from the Hebrew trumpet family: trumpet; it differs from its sibling חֲצֹצְרָה, the silver trumpet; מָלַךְ (malakh), from the Hebrew rule family: is king — ‘reigns’; it differs from its sibling מֶלֶךְ, a king; חֶבְרוֹן, Hebron.",
+      "words": [
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H7270",
+          "hebrew": "רָגַל",
+          "translit": "râgal",
+          "english": "spies"
+        },
+        {
+          "strongs": "H7626",
+          "hebrew": "שֵׁבֶט",
+          "translit": "shêbeṭ",
+          "english": "tribes"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "hear"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "sound"
+        },
+        {
+          "strongs": "H7782",
+          "hebrew": "שׁוֹפָר",
+          "translit": "shôwphâr",
+          "english": "trumpet"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "is king"
+        },
+        {
+          "strongs": "H2275",
+          "hebrew": "חֶבְרוֹן",
+          "translit": "Chebrôwn",
+          "english": "Hebron"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "Two hundred men went with Absalom out of Jerusalem, who were invited, and went in their simplicity; and they didn’t know anything.",
+      "understanding": "וְהֹלְכִים לְתֻמָּם, “Two hundred men went with Absalom out of Jerusalem, who were invited, and went in their simplicity; and they didn’t know anything.” — מָאתַיִם, Two hundred; אִישׁ (ish), from the Hebrew man family: men; it differs from its sibling אָדָם, mankind; הָלַךְ, went — twice; אַבְשָׁלוֹם, Absalom; יְרוּשָׁלַיִם, Jerusalem; קָרָא, invited; תֹּם (tom), from the Hebrew whole family: simplicity — ‘in their innocence’; it differs from its sibling תָּמַם, to finish; יָדַע (yada), from the Hebrew know family: know; it differs from its sibling נָכַר, to recognise; דָּבָר (davar), from the Hebrew word family: anything; it differs from its sibling אִמְרָה, a saying. Innocent people used as cover.",
+      "words": [
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H3389",
+          "hebrew": "יְרוּשָׁלַ͏ִם",
+          "translit": "Yᵉrûwshâlaim",
+          "english": "Jerusalem"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "invited"
+        },
+        {
+          "strongs": "H8537",
+          "hebrew": "תֹּם",
+          "translit": "tôm",
+          "english": "simplicity"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "anything"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Absalom sent for Ahithophel the Gilonite, David’s counselor, from his city, even from Giloh, while he was offering the sacrifices. The conspiracy was strong; for the people increased continually with Absalom.",
+      "understanding": "וַיְהִי הַקֶּשֶׁר אַמִּץ, “Absalom sent for Ahithophel the Gilonite, David’s counselor, from his city, even from Giloh, while he was offering the sacrifices. The conspiracy was strong; for the people increased continually with Absalom.” — אַבְשָׁלוֹם, Absalom — twice; שָׁלַח, sent; אֲחִיתֹפֶל, Ahithophel — probably Bathsheba's grandfather (11:3; 23:34); גִּילֹנִי, Gilonite; דָּוִד, David; יָעַץ (yaats), from the Hebrew wisdom family: counselor; it differs from its sibling חָכְמָה, wisdom; עִיר, city; גִּלֹה, Giloh; זָבַח (zavach), from the Hebrew offering family: offering; and זֶבַח (zevach): sacrifices; two members of one family; קֶשֶׁר (qesher), from the Hebrew cling family: conspiracy — a binding together; it differs from its sibling דָּבַק, to cling; אַמִּיץ, strong; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; רַב, increased.",
+      "words": [
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H302",
+          "hebrew": "אֲחִיתֹפֶל",
+          "translit": "ʼĂchîythôphel",
+          "english": "Ahithophel"
+        },
+        {
+          "strongs": "H1526",
+          "hebrew": "גִּילֹנִי",
+          "translit": "Gîylônîy",
+          "english": "Gilonite"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H3289",
+          "hebrew": "יָעַץ",
+          "translit": "yâʻats",
+          "english": "counselor"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H1542",
+          "hebrew": "גִּלֹה",
+          "translit": "Gilôh",
+          "english": "Giloh"
+        },
+        {
+          "strongs": "H2076",
+          "hebrew": "זָבַח",
+          "translit": "zâbach",
+          "english": "offering"
+        },
+        {
+          "strongs": "H2077",
+          "hebrew": "זֶבַח",
+          "translit": "zebach",
+          "english": "sacrifices"
+        },
+        {
+          "strongs": "H7195",
+          "hebrew": "קֶשֶׁר",
+          "translit": "qesher",
+          "english": "conspiracy"
+        },
+        {
+          "strongs": "H533",
+          "hebrew": "אַמִּיץ",
+          "translit": "ʼammîyts",
+          "english": "strong"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H7227",
+          "hebrew": "רַב",
+          "translit": "rab",
+          "english": "increased"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "A messenger came to David, saying, “The hearts of the men of Israel are after Absalom.”",
+      "understanding": "הָיָה לֶב־אִישׁ יִשְׂרָאֵל אַחֲרֵי אַבְשָׁלוֹם, “A messenger came to David, saying, “The hearts of the men of Israel are after Absalom.”” — בּוֹא, came; נָגַד, messenger — ‘one who tells’; דָּוִד, David; לֵב (lev), from the Hebrew heart family: hearts; it differs from its sibling לֵבָב, the fuller form; אִישׁ (ish), from the Hebrew man family: men; it differs from its sibling אָדָם, mankind; יִשְׂרָאֵל, Israel; אַחַר, after; אַבְשָׁלוֹם, Absalom.",
+      "words": [
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "messenger"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "hearts"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "David said to all his servants who were with him at Jerusalem, “Arise, and let us flee; or else none of us will escape from Absalom. Hurry to depart, lest he overtake us quickly, and bring down evil on us, and strike the city with the edge of the sword.”",
+      "understanding": "קוּמוּ וְנִבְרָחָה, “David said to all his servants who were with him at Jerusalem, “Arise, and let us flee; or else none of us will escape from Absalom. Hurry to depart, lest he overtake us quickly, and bring down evil on us, and strike the city with the edge of the sword.”” — דָּוִד, David; עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling שִׁפְחָה, a maidservant; יְרוּשָׁלַיִם, Jerusalem; קוּם, Arise; בָּרַח (barach), from the Hebrew flee family: flee — run away; it differs from its sibling נוּס, to flee in battle; פְּלֵיטָה (peletah), from the Hebrew remnant family: escape; it differs from its sibling שְׁאֵרִית, a remnant; אַבְשָׁלוֹם, Absalom; מָהַר, Hurry; הָלַךְ, depart; נָשַׂג, overtake; נָדַח, bring down — ‘thrust’ evil upon us, the word for the banished in 14:14; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling רָעַע, to do evil; נָכָה (nakah), from the Hebrew kill family: strike; it differs from its sibling הָרַג, to kill; עִיר, city; פֶּה, edge — ‘mouth’; חֶרֶב, sword — Nathan's sword (12:10). David leaves to spare the city.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H3389",
+          "hebrew": "יְרוּשָׁלַ͏ִם",
+          "translit": "Yᵉrûwshâlaim",
+          "english": "Jerusalem"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "Arise"
+        },
+        {
+          "strongs": "H1272",
+          "hebrew": "בָּרַח",
+          "translit": "bârach",
+          "english": "flee"
+        },
+        {
+          "strongs": "H6413",
+          "hebrew": "פְּלֵיטָה",
+          "translit": "pᵉlêyṭâh",
+          "english": "escape"
+        },
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H4116",
+          "hebrew": "מָהַר",
+          "translit": "mâhar",
+          "english": "Hurry"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "depart"
+        },
+        {
+          "strongs": "H5381",
+          "hebrew": "נָשַׂג",
+          "translit": "nâsag",
+          "english": "overtake"
+        },
+        {
+          "strongs": "H5080",
+          "hebrew": "נָדַח",
+          "translit": "nâdach",
+          "english": "bring down"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "strike"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H6310",
+          "hebrew": "פֶּה",
+          "translit": "peh",
+          "english": "edge"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "The king’s servants said to the king, “Behold, your servants are ready to do whatever my lord the king chooses.”",
+      "understanding": "כְּכֹל אֲשֶׁר־יִבְחַר אֲדֹנִי הַמֶּלֶךְ, “The king’s servants said to the king, “Behold, your servants are ready to do whatever my lord the king chooses.”” — עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling שִׁפְחָה, a maidservant; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign — three times; אָדוֹן, lord; בָּחַר (bachar), from the Hebrew choose family: chooses; it differs from its sibling בָּחוּר, a chosen young man.",
+      "words": [
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "lord"
+        },
+        {
+          "strongs": "H977",
+          "hebrew": "בָּחַר",
+          "translit": "bâchar",
+          "english": "chooses"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "The king went out, and all his household after him. The king left ten women, who were concubines, to keep the house.",
+      "understanding": "וַיַּעֲזֹב הַמֶּלֶךְ אֵת עֶשֶׂר נָשִׁים פִּלַגְשִׁים, “The king went out, and all his household after him. The king left ten women, who were concubines, to keep the house.” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign — twice; יָצָא, went out; בַּיִת, household — and ‘house’; עָזַב (azav), from the Hebrew forsake family: left; it differs from its sibling נָטַשׁ, to abandon; עֶשֶׂר, ten; אִשָּׁה (ishah), from the Hebrew man family: women; it differs from its sibling אִישׁ, a man; פִּילֶגֶשׁ, concubines — they will suffer what Nathan foretold (12:11; 16:22); שָׁמַר (shamar), from the Hebrew keep family: keep; it differs from its sibling נָצַר, to guard.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "went out"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "household"
+        },
+        {
+          "strongs": "H5800",
+          "hebrew": "עָזַב",
+          "translit": "ʻâzab",
+          "english": "left"
+        },
+        {
+          "strongs": "H6235",
+          "hebrew": "עֶשֶׂר",
+          "translit": "ʻeser",
+          "english": "ten"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "women"
+        },
+        {
+          "strongs": "H6370",
+          "hebrew": "פִּילֶגֶשׁ",
+          "translit": "pîylegesh",
+          "english": "concubines"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "keep"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "The king went out, and all the people after him; and they stayed in Beth Merhak.",
+      "understanding": "וַיַּעַמְדוּ בֵּית הַמֶּרְחָק, “The king went out, and all the people after him; and they stayed in Beth Merhak.” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; יָצָא, went out; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; עָמַד, stayed — ‘stood’; בַּיִת, Beth; מֶרְחָק, Merhak — ‘the far house’, the last house of the city.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "went out"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "stayed"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "Beth"
+        },
+        {
+          "strongs": "H4801",
+          "hebrew": "מֶרְחָק",
+          "translit": "merchâq",
+          "english": "Merhak"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "All his servants passed on beside him; and all the Cherethites, and all the Pelethites, and all the Gittites, six hundred men who came after him from Gath, passed on before the king.",
+      "understanding": "וְכָל־הַכְּרֵתִי וְכָל־הַפְּלֵתִי, “All his servants passed on beside him; and all the Cherethites, and all the Pelethites, and all the Gittites, six hundred men who came after him from Gath, passed on before the king.” — עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling שִׁפְחָה, a maidservant; עָבַר, passed on — twice; כְּרֵתִי, Cherethites; פְּלֵתִי, Pelethites — the royal bodyguard (8:18); גִּתִּי, Gittites — Philistines from Gath, loyal to David; שֵׁשׁ, six; מֵאָה, hundred; אִישׁ (ish), from the Hebrew man family: men; it differs from its sibling אָדָם, mankind; בּוֹא, came; גַּת, Gath; פָּנִים, before; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign.",
+      "words": [
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "passed on"
+        },
+        {
+          "strongs": "H3774",
+          "hebrew": "כְּרֵתִי",
+          "translit": "Kᵉrêthîy",
+          "english": "Cherethites"
+        },
+        {
+          "strongs": "H6432",
+          "hebrew": "פְּלֵתִי",
+          "translit": "Pᵉlêthîy",
+          "english": "Pelethites"
+        },
+        {
+          "strongs": "H1663",
+          "hebrew": "גִּתִּי",
+          "translit": "Gittîy",
+          "english": "Gittites"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "six"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundred"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H1661",
+          "hebrew": "גַּת",
+          "translit": "Gath",
+          "english": "Gath"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "Then the king said to Ittai the Gittite, “Why do you also go with us? Return, and stay with the king; for you are a foreigner, and also an exile. Return to your own place.",
+      "understanding": "כִּי־נָכְרִי אַתָּה וְגַם־גֹּלֶה אַתָּה, “Then the king said to Ittai the Gittite, “Why do you also go with us? Return, and stay with the king; for you are a foreigner, and also an exile. Return to your own place.” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign — twice; אִתַּי, Ittai; גִּתִּי, Gittite; שׁוּב (shuv), from the Hebrew return family: Return — twice; it differs from its sibling סוּר, to turn aside; יָשַׁב (yashav), from the Hebrew dwell family: stay; it differs from its sibling שָׁכַן, to tabernacle; נָכְרִי (nokhri), from the Hebrew sojourn family: foreigner; it differs from its sibling גֵּר, a resident alien; גָּלָה (galah), from the Hebrew naked family: exile — ‘uncovered’, carried away; it differs from its sibling עֶרְוָה, nakedness; מָקוֹם, place.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H863",
+          "hebrew": "אִתַּי",
+          "translit": "ʼIttay",
+          "english": "Ittai"
+        },
+        {
+          "strongs": "H1663",
+          "hebrew": "גִּתִּי",
+          "translit": "Gittîy",
+          "english": "Gittite"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "Return"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "stay"
+        },
+        {
+          "strongs": "H5237",
+          "hebrew": "נׇכְרִי",
+          "translit": "nokrîy",
+          "english": "foreigner"
+        },
+        {
+          "strongs": "H1540",
+          "hebrew": "גָּלָה",
+          "translit": "gâlâh",
+          "english": "exile"
+        },
+        {
+          "strongs": "H4725",
+          "hebrew": "מָקוֹם",
+          "translit": "mâqôwm",
+          "english": "place"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Whereas you came but yesterday, should I today make you go up and down with us, since I go where I may? Return, and take back your brothers. Mercy and truth be with you.”",
+      "understanding": "חֶסֶד וֶאֱמֶת, “Whereas you came but yesterday, should I today make you go up and down with us, since I go where I may? Return, and take back your brothers. Mercy and truth be with you.”” — בּוֹא, came; תְּמוֹל, yesterday; יוֹם (yom), from the Hebrew time family: today; it differs from its sibling עֵת, season; נוּעַ, go up and down — ‘wander’; הָלַךְ, go; שׁוּב (shuv), from the Hebrew return family: take back — and ‘Return’; it differs from its sibling סוּר, to turn aside; אָח, brothers; חֶסֶד (chesed), from the Hebrew love family: Mercy — covenant loyalty; it differs from its sibling רַחַם, compassion; אֱמֶת (emet), from the Hebrew believe family: truth — faithfulness; it differs from its sibling אָמַן, to believe. David blesses the foreigner with the pair that describes God (Exodus 34:6).",
+      "words": [
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H8543",
+          "hebrew": "תְּמוֹל",
+          "translit": "tᵉmôwl",
+          "english": "yesterday"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        },
+        {
+          "strongs": "H5128",
+          "hebrew": "נוּעַ",
+          "translit": "nûwaʻ",
+          "english": "go up and down"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "go"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "take back"
+        },
+        {
+          "strongs": "H251",
+          "hebrew": "אָח",
+          "translit": "ʼâch",
+          "english": "brothers"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "Mercy"
+        },
+        {
+          "strongs": "H571",
+          "hebrew": "אֶמֶת",
+          "translit": "ʼemeth",
+          "english": "truth"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "Ittai answered the king, and said, “As Yahweh lives, and as my lord the king lives, surely in what place my lord the king is, whether for death or for life, your servant will be there also.”",
+      "understanding": "אִם־לְמָוֶת אִם־לְחַיִּים, “Ittai answered the king, and said, “As Yahweh lives, and as my lord the king lives, surely in what place my lord the king is, whether for death or for life, your servant will be there also.”” — יְהֹוָה, from the god-names family: Yahweh; אִתַּי, Ittai; עָנָה, answered; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign — three times; חַי (chai), from the Hebrew life family: lives; it differs from its sibling נֶפֶשׁ, a soul; יְהֹוָה, Yahweh; אָדוֹן, lord — twice; מָקוֹם, place; מָוֶת, death; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a maidservant. A foreigner speaks like Ruth (Ruth 1:16-17): loyal in life and death.",
+      "words": [
+        {
+          "strongs": "H863",
+          "hebrew": "אִתַּי",
+          "translit": "ʼIttay",
+          "english": "Ittai"
+        },
+        {
+          "strongs": "H6030",
+          "hebrew": "עָנָה",
+          "translit": "ʻânâh",
+          "english": "answered"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "lives"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "lord"
+        },
+        {
+          "strongs": "H4725",
+          "hebrew": "מָקוֹם",
+          "translit": "mâqôwm",
+          "english": "place"
+        },
+        {
+          "strongs": "H4194",
+          "hebrew": "מָוֶת",
+          "translit": "mâveth",
+          "english": "death"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "David said to Ittai, “Go and pass over.” Ittai the Gittite passed over, and all his men, and all the little ones who were with him.",
+      "understanding": "וְכָל־הַטַּף אֲשֶׁר אִתּוֹ, “David said to Ittai, “Go and pass over.” Ittai the Gittite passed over, and all his men, and all the little ones who were with him.” — דָּוִד, David; אִתַּי, Ittai — twice; הָלַךְ, Go; עָבַר, passed over — the word of crossing, repeated like a drumbeat as the king leaves — twice; גִּתִּי, Gittite; אִישׁ (ish), from the Hebrew man family: men; it differs from its sibling אָדָם, mankind; טַף (taph), from the Hebrew children family: little ones; it differs from its sibling יֶלֶד, a child.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H863",
+          "hebrew": "אִתַּי",
+          "translit": "ʼIttay",
+          "english": "Ittai"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "Go"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "pass over"
+        },
+        {
+          "strongs": "H1663",
+          "hebrew": "גִּתִּי",
+          "translit": "Gittîy",
+          "english": "Gittite"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H2945",
+          "hebrew": "טַף",
+          "translit": "ṭaph",
+          "english": "little ones"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "All the country wept with a loud voice, and all the people passed over. The king also himself passed over the brook Kidron, and all the people passed over, toward the way of the wilderness.",
+      "understanding": "וְכָל־הָאָרֶץ בּוֹכִים קוֹל גָּדוֹל, “All the country wept with a loud voice, and all the people passed over. The king also himself passed over the brook Kidron, and all the people passed over, toward the way of the wilderness.” — אֶרֶץ (erets), from the Hebrew earth family: country — ‘the land’; it differs from its sibling אֲדָמָה, soil; בָּכָה (bakhah), from the Hebrew mourn family: wept; it differs from its sibling אָבַל, to mourn; גָּדוֹל, loud; קוֹל, voice; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; עָבַר, passed over — the word of crossing, repeated like a drumbeat as the king leaves — four times; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; נַחַל, brook; קִדְרוֹן, Kidron — the valley Jesus crossed on the night He was betrayed (John 18:1); דֶּרֶךְ, way; מִדְבָּר, wilderness.",
+      "words": [
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "country"
+        },
+        {
+          "strongs": "H1058",
+          "hebrew": "בָּכָה",
+          "translit": "bâkâh",
+          "english": "wept"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "loud"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "passed over"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H5158",
+          "hebrew": "נַחַל",
+          "translit": "nachal",
+          "english": "brook"
+        },
+        {
+          "strongs": "H6939",
+          "hebrew": "קִדְרוֹן",
+          "translit": "Qidrôwn",
+          "english": "Kidron"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "way"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "Behold, Zadok also came, and all the Levites with him, bearing the ark of the covenant of God; and they set down God’s ark; and Abiathar went up, until all the people finished passing out of the city.",
+      "understanding": "נֹשְׂאִים אֶת־אֲרוֹן בְּרִית הָאֱלֹהִים, “Behold, Zadok also came, and all the Levites with him, bearing the ark of the covenant of God; and they set down God’s ark; and Abiathar went up, until all the people finished passing out of the city.” — יְהֹוָה, from the god-names family: Yahweh; צָדוֹק, Zadok; לֵוִי, Levites; נָשָׂא, bearing; אָרוֹן (aron), from the Hebrew ark family: ark; it differs from its sibling תֵּבָה, Noah's ship — twice; בְּרִית (berit), from the Hebrew oath family: covenant; it differs from its sibling שְׁבוּעָה, an oath; אֱלֹהִים, God — twice; יָצַק, set down; אֶבְיָתָר, Abiathar; עָלָה, went up — perhaps ‘offered up’ sacrifices; תָּמַם (tamam), from the Hebrew whole family: finished; it differs from its sibling תָּמִים, whole; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; עָבַר, passing; עִיר, city.",
+      "words": [
+        {
+          "strongs": "H6659",
+          "hebrew": "צָדוֹק",
+          "translit": "Tsâdôwq",
+          "english": "Zadok"
+        },
+        {
+          "strongs": "H3881",
+          "hebrew": "לֵוִיִּי",
+          "translit": "Lêvîyîy",
+          "english": "Levites"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "bearing"
+        },
+        {
+          "strongs": "H727",
+          "hebrew": "אָרוֹן",
+          "translit": "ʼârôwn",
+          "english": "ark"
+        },
+        {
+          "strongs": "H1285",
+          "hebrew": "בְּרִית",
+          "translit": "bᵉrîyth",
+          "english": "covenant"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3332",
+          "hebrew": "יָצַק",
+          "translit": "yâtsaq",
+          "english": "set down"
+        },
+        {
+          "strongs": "H54",
+          "hebrew": "אֶבְיָתָר",
+          "translit": "ʼEbyâthâr",
+          "english": "Abiathar"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "went up"
+        },
+        {
+          "strongs": "H8552",
+          "hebrew": "תָּמַם",
+          "translit": "tâmam",
+          "english": "finished"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "passing"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "The king said to Zadok, “Carry God’s ark back into the city. If I find favor in Yahweh’s eyes, he will bring me again, and show me both it, and his habitation;",
+      "understanding": "הָשֵׁב אֶת־אֲרוֹן הָאֱלֹהִים הָעִיר, “The king said to Zadok, “Carry God’s ark back into the city. If I find favor in Yahweh’s eyes, he will bring me again, and show me both it, and his habitation;” — יְהֹוָה, from the god-names family: Yahweh; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; צָדוֹק, Zadok; שׁוּב (shuv), from the Hebrew return family: Carry … back — and ‘bring me again’; it differs from its sibling סוּר, to turn aside; אָרוֹן (aron), from the Hebrew ark family: ark; it differs from its sibling תֵּבָה, Noah's ship — David will not use the ark as a lucky charm (1 Samuel 4:3); אֱלֹהִים, God; עִיר, city; מָצָא, find; חֵן (chen), from the Hebrew love family: favor; it differs from its sibling חֶסֶד, covenant kindness; יְהֹוָה, Yahweh; עַיִן, eyes; רָאָה (raah), from the Hebrew see family: show — ‘let me see’; it differs from its sibling נָבַט, to look; נָוֶה (naveh), from the Hebrew dwell family: habitation — His dwelling; it differs from its sibling מִשְׁכָּן, tabernacle.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H6659",
+          "hebrew": "צָדוֹק",
+          "translit": "Tsâdôwq",
+          "english": "Zadok"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "Carry"
+        },
+        {
+          "strongs": "H727",
+          "hebrew": "אָרוֹן",
+          "translit": "ʼârôwn",
+          "english": "ark"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "find"
+        },
+        {
+          "strongs": "H2580",
+          "hebrew": "חֵן",
+          "translit": "chên",
+          "english": "favor"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "show"
+        },
+        {
+          "strongs": "H5116",
+          "hebrew": "נָוֶה",
+          "translit": "nâveh",
+          "english": "habitation"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "but if he says, ‘I have no delight in you;’ behold, here am I. Let him do to me as seems good to him.”",
+      "understanding": "הִנְנִי יַעֲשֶׂה־לִּי כַּאֲשֶׁר טוֹב בְּעֵינָיו, “but if he says, ‘I have no delight in you;’ behold, here am I. Let him do to me as seems good to him.”” — אָמַר, says; חָפֵץ (chaphets), from the Hebrew desire family: delight; it differs from its sibling חָמַד, to covet; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create; טוֹב (tov), from the Hebrew good family: good; it differs from its sibling יָטַב, to do good. Here am I: the surrender of a man who knows he deserves discipline (12:10) and trusts God's will.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "says"
+        },
+        {
+          "strongs": "H2654",
+          "hebrew": "חָפֵץ",
+          "translit": "châphêts",
+          "english": "delight"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "The king said also to Zadok the priest, “Aren’t you a seer? Return into the city in peace, and your two sons with you, Ahimaaz your son, and Jonathan the son of Abiathar.",
+      "understanding": "הֲרוֹאֶה אַתָּה, “The king said also to Zadok the priest, “Aren’t you a seer? Return into the city in peace, and your two sons with you, Ahimaaz your son, and Jonathan the son of Abiathar.” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; צָדוֹק, Zadok; כֹּהֵן (kohen), from the Hebrew priest family: priest; it differs from its sibling כָּהַן, to serve as priest; רָאָה (raah), from the Hebrew see family: seer — ‘one who sees’, or ‘do you see?’; it differs from its sibling נָבַט, to look; שׁוּב (shuv), from the Hebrew return family: Return; it differs from its sibling סוּר, to turn aside; עִיר, city; שָׁלוֹם (shalom), from the Hebrew whole family: peace; it differs from its sibling שָׁלַם, to complete; שְׁנַיִם, two; בֵּן, sons — and ‘son’; אֲחִימַעַץ, Ahimaaz; יְהוֹנָתָן, Jonathan; אֶבְיָתָר, Abiathar.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H6659",
+          "hebrew": "צָדוֹק",
+          "translit": "Tsâdôwq",
+          "english": "Zadok"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "seer"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "Return"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H7965",
+          "hebrew": "שָׁלוֹם",
+          "translit": "shâlôwm",
+          "english": "peace"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H290",
+          "hebrew": "אֲחִימַעַץ",
+          "translit": "ʼĂchîymaʻats",
+          "english": "Ahimaaz"
+        },
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H54",
+          "hebrew": "אֶבְיָתָר",
+          "translit": "ʼEbyâthâr",
+          "english": "Abiathar"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "Behold, I will stay at the fords of the wilderness, until word comes from you to inform me.”",
+      "understanding": "בְּעַבְרוֹת הַמִּדְבָּר, “Behold, I will stay at the fords of the wilderness, until word comes from you to inform me.”” — מָהַהּ, stay — ‘linger’; עֲבָרָה, fords — the Jordan crossings; מִדְבָּר, wilderness; בּוֹא, comes; דָּבָר (davar), from the Hebrew word family: word; it differs from its sibling אִמְרָה, a saying; נָגַד, inform.",
+      "words": [
+        {
+          "strongs": "H4102",
+          "hebrew": "מָהַהּ",
+          "translit": "mâhahh",
+          "english": "stay"
+        },
+        {
+          "strongs": "H5679",
+          "hebrew": "עֲבָרָה",
+          "translit": "ʻăbârâh",
+          "english": "fords"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "comes"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "word"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "inform"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "Zadok therefore and Abiathar carried God’s ark to Jerusalem again; and they stayed there.",
+      "understanding": "וַיָּשֶׁב צָדוֹק וְאֶבְיָתָר, “Zadok therefore and Abiathar carried God’s ark to Jerusalem again; and they stayed there.” — יְהֹוָה, from the god-names family: Yahweh; צָדוֹק, Zadok; אֶבְיָתָר, Abiathar; שׁוּב (shuv), from the Hebrew return family: carried — ‘brought back’; it differs from its sibling סוּר, to turn aside; אָרוֹן (aron), from the Hebrew ark family: ark; it differs from its sibling תֵּבָה, Noah's ship; אֱלֹהִים, God; יְרוּשָׁלַיִם, Jerusalem; יָשַׁב (yashav), from the Hebrew dwell family: stayed; it differs from its sibling שָׁכַן, to tabernacle.",
+      "words": [
+        {
+          "strongs": "H6659",
+          "hebrew": "צָדוֹק",
+          "translit": "Tsâdôwq",
+          "english": "Zadok"
+        },
+        {
+          "strongs": "H54",
+          "hebrew": "אֶבְיָתָר",
+          "translit": "ʼEbyâthâr",
+          "english": "Abiathar"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "carried"
+        },
+        {
+          "strongs": "H727",
+          "hebrew": "אָרוֹן",
+          "translit": "ʼârôwn",
+          "english": "ark"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3389",
+          "hebrew": "יְרוּשָׁלַ͏ִם",
+          "translit": "Yᵉrûwshâlaim",
+          "english": "Jerusalem"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "stayed"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "David went up by the ascent of the Mount of Olives, and wept as he went up; and he had his head covered, and went barefoot: and all the people who were with him each covered his head, and they went up, weeping as they went up.",
+      "understanding": "עֹלֶה וּבוֹכֶה וְרֹאשׁ לוֹ חָפוּי, “David went up by the ascent of the Mount of Olives, and wept as he went up; and he had his head covered, and went barefoot: and all the people who were with him each covered his head, and they went up, weeping as they went up.” — דָּוִד, David; עָלָה, went up — three times; מַעֲלֶה, ascent; הַר, Mount; זַיִת, Olives — where the Son of David would later weep over Jerusalem (Luke 19:41); בָּכָה (bakhah), from the Hebrew mourn family: wept — and ‘weeping’; it differs from its sibling אָבַל, to mourn; רֹאשׁ, head — twice; חָפָה, covered — twice, a sign of grief and shame; יָחֵף, barefoot; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; אִישׁ (ish), from the Hebrew man family: each — ‘every man’; it differs from its sibling אָדָם, mankind.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "went up"
+        },
+        {
+          "strongs": "H4608",
+          "hebrew": "מַעֲלֶה",
+          "translit": "maʻăleh",
+          "english": "ascent"
+        },
+        {
+          "strongs": "H2022",
+          "hebrew": "הַר",
+          "translit": "har",
+          "english": "Mount"
+        },
+        {
+          "strongs": "H2132",
+          "hebrew": "זַיִת",
+          "translit": "zayith",
+          "english": "Olives"
+        },
+        {
+          "strongs": "H1058",
+          "hebrew": "בָּכָה",
+          "translit": "bâkâh",
+          "english": "wept"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H2645",
+          "hebrew": "חָפָה",
+          "translit": "châphâh",
+          "english": "covered"
+        },
+        {
+          "strongs": "H3182",
+          "hebrew": "יָחֵף",
+          "translit": "yâchêph",
+          "english": "barefoot"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "each"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "Someone told David, saying, “Ahithophel is among the conspirators with Absalom.” David said, “Yahweh, please turn the counsel of Ahithophel into foolishness.”",
+      "understanding": "סַכֶּל־נָא אֶת־עֲצַת אֲחִיתֹפֶל יְהוָה, “Someone told David, saying, “Ahithophel is among the conspirators with Absalom.”\nDavid said, “Yahweh, please turn the counsel of Ahithophel into foolishness.”” — יְהֹוָה, from the god-names family: Yahweh; נָגַד, told; דָּוִד, David — twice; אֲחִיתֹפֶל, Ahithophel — twice; קָשַׁר (qashar), from the Hebrew cling family: conspirators — ‘those bound together’; it differs from its sibling דָּבַק, to cling; אַבְשָׁלוֹם, Absalom; יְהֹוָה, Yahweh; עֵצָה (etsah), from the Hebrew wisdom family: counsel; it differs from its sibling חָכְמָה, wisdom; סָכַל (sakhal), from the Hebrew fool family: foolishness — ‘make foolish’; it differs from its sibling נָבָל, a fool. A one-line prayer that God will answer (17:14).",
+      "words": [
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H302",
+          "hebrew": "אֲחִיתֹפֶל",
+          "translit": "ʼĂchîythôphel",
+          "english": "Ahithophel"
+        },
+        {
+          "strongs": "H7194",
+          "hebrew": "קָשַׁר",
+          "translit": "qâshar",
+          "english": "conspirators"
+        },
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6098",
+          "hebrew": "עֵצָה",
+          "translit": "ʻêtsâh",
+          "english": "counsel"
+        },
+        {
+          "strongs": "H5528",
+          "hebrew": "סָכַל",
+          "translit": "çâkal",
+          "english": "foolishness"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "When David had come to the top, where God was worshiped, behold, Hushai the Archite came to meet him with his coat torn, and earth on his head.",
+      "understanding": "וְהִנֵּה לִקְרָאתוֹ חוּשַׁי הָאַרְכִּי, “When David had come to the top, where God was worshiped, behold, Hushai the Archite came to meet him with his coat torn, and earth on his head.” — יְהֹוָה, from the god-names family: Yahweh; דָּוִד, David; בּוֹא, come — and ‘came’; רֹאשׁ, top — and ‘head’; אֱלֹהִים, God; שָׁחָה (shachah), from the Hebrew bow family: worshiped; it differs from its sibling קָדַד, to bow the head; חוּשַׁי, Hushai — the answer to David's prayer walks up the hill; אַרְכִּי, Archite; קִרְאָה, meet; כְּתֹנֶת (ketonet), from the Hebrew garment family: coat; it differs from its sibling בֶּגֶד, a garment; קָרַע, torn; אֲדָמָה (adamah), from the Hebrew earth family: earth; it differs from its sibling אֶרֶץ, land.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "top"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H7812",
+          "hebrew": "שָׁחָה",
+          "translit": "shâchâh",
+          "english": "worshiped"
+        },
+        {
+          "strongs": "H2365",
+          "hebrew": "חוּשַׁי",
+          "translit": "Chûwshay",
+          "english": "Hushai"
+        },
+        {
+          "strongs": "H757",
+          "hebrew": "אַרְכִּי",
+          "translit": "ʼArkîy",
+          "english": "Archite"
+        },
+        {
+          "strongs": "H7125",
+          "hebrew": "קִרְאָה",
+          "translit": "qirʼâh",
+          "english": "meet"
+        },
+        {
+          "strongs": "H3801",
+          "hebrew": "כְּתֹנֶת",
+          "translit": "kᵉthôneth",
+          "english": "coat"
+        },
+        {
+          "strongs": "H7167",
+          "hebrew": "קָרַע",
+          "translit": "qâraʻ",
+          "english": "torn"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "David said to him, “If you pass on with me, then you will be a burden to me;",
+      "understanding": "וְהָיִיתָ עָלַי לְמַשָּׂא, “David said to him, “If you pass on with me, then you will be a burden to me;” — דָּוִד, David; עָבַר, pass on; מַשָּׂא, burden — an older man would slow the flight.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "pass on"
+        },
+        {
+          "strongs": "H4853",
+          "hebrew": "מַשָּׂא",
+          "translit": "massâʼ",
+          "english": "burden"
+        }
+      ]
+    },
+    {
+      "v": 34,
+      "text": "but if you return to the city, and tell Absalom, ‘I will be your servant, O king. As I have been your father’s servant in time past, so will I now be your servant; then will you defeat for me the counsel of Ahithophel.’",
+      "understanding": "וְהֵפַרְתָּה לִי אֵת עֲצַת אֲחִיתֹפֶל, “but if you return to the city, and tell Absalom, ‘I will be your servant, O king. As I have been your father’s servant in time past, so will I now be your servant; then will you defeat for me the counsel of Ahithophel.’” — שׁוּב (shuv), from the Hebrew return family: return; it differs from its sibling סוּר, to turn aside; עִיר, city; אָמַר, tell; אַבְשָׁלוֹם, Absalom; עֶבֶד (eved), from the Hebrew servant family: servant — three times; it differs from its sibling שִׁפְחָה, a maidservant; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; אָב, father; פָּרַר (parar), from the Hebrew break family: defeat — ‘break’, frustrate; it differs from its sibling שָׁבַר, to shatter; עֵצָה (etsah), from the Hebrew wisdom family: counsel; it differs from its sibling חָכְמָה, wisdom; אֲחִיתֹפֶל, Ahithophel. David answers prayer with a plan: faith and action together.",
+      "words": [
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "return"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "tell"
+        },
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H6565",
+          "hebrew": "פָּרַר",
+          "translit": "pârar",
+          "english": "defeat"
+        },
+        {
+          "strongs": "H6098",
+          "hebrew": "עֵצָה",
+          "translit": "ʻêtsâh",
+          "english": "counsel"
+        },
+        {
+          "strongs": "H302",
+          "hebrew": "אֲחִיתֹפֶל",
+          "translit": "ʼĂchîythôphel",
+          "english": "Ahithophel"
+        }
+      ]
+    },
+    {
+      "v": 35,
+      "text": "Don’t you have Zadok and Abiathar the priests there with you? Therefore whatever you hear out of the king’s house, tell it to Zadok and Abiathar the priests.",
+      "understanding": "וְהָיָה כָּל־הַדָּבָר אֲשֶׁר תִּשְׁמַע, “Don’t you have Zadok and Abiathar the priests there with you? Therefore whatever you hear out of the king’s house, tell it to Zadok and Abiathar the priests.” — צָדוֹק, Zadok — twice; אֶבְיָתָר, Abiathar — twice; כֹּהֵן (kohen), from the Hebrew priest family: priests — twice; it differs from its sibling כָּהַן, to serve as priest; שָׁמַע (shama), from the Hebrew hear family: hear; it differs from its sibling אֹזֶן, ear; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; בַּיִת, house; נָגַד, tell.",
+      "words": [
+        {
+          "strongs": "H6659",
+          "hebrew": "צָדוֹק",
+          "translit": "Tsâdôwq",
+          "english": "Zadok"
+        },
+        {
+          "strongs": "H54",
+          "hebrew": "אֶבְיָתָר",
+          "translit": "ʼEbyâthâr",
+          "english": "Abiathar"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priests"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "hear"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "tell"
+        }
+      ]
+    },
+    {
+      "v": 36,
+      "text": "Behold, they have there with them their two sons, Ahimaaz, Zadok’s son, and Jonathan, Abiathar’s son. Send to me everything that you shall hear by them.”",
+      "understanding": "וּשְׁלַחְתֶּם בְּיָדָם אֵלַי, “Behold, they have there with them their two sons, Ahimaaz, Zadok’s son, and Jonathan, Abiathar’s son. Send to me everything that you shall hear by them.”” — שְׁנַיִם, two; בֵּן, sons — and ‘son’; אֲחִימַעַץ, Ahimaaz; צָדוֹק, Zadok; יְהוֹנָתָן, Jonathan; אֶבְיָתָר, Abiathar; שָׁלַח, Send; שָׁמַע (shama), from the Hebrew hear family: hear; it differs from its sibling אֹזֶן, ear.",
+      "words": [
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H290",
+          "hebrew": "אֲחִימַעַץ",
+          "translit": "ʼĂchîymaʻats",
+          "english": "Ahimaaz"
+        },
+        {
+          "strongs": "H6659",
+          "hebrew": "צָדוֹק",
+          "translit": "Tsâdôwq",
+          "english": "Zadok"
+        },
+        {
+          "strongs": "H3083",
+          "hebrew": "יְהוֹנָתָן",
+          "translit": "Yᵉhôwnâthân",
+          "english": "Jonathan"
+        },
+        {
+          "strongs": "H54",
+          "hebrew": "אֶבְיָתָר",
+          "translit": "ʼEbyâthâr",
+          "english": "Abiathar"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "Send"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "hear"
+        }
+      ]
+    },
+    {
+      "v": 37,
+      "text": "So Hushai, David’s friend, came into the city; and Absalom came into Jerusalem.",
+      "understanding": "וַיָּבֹא חוּשַׁי רֵעֶה דָוִד הָעִיר, “So Hushai, David’s friend, came into the city; and Absalom came into Jerusalem.” — חוּשַׁי, Hushai; רֵעֶה, friend — a royal title, ‘the king's friend’; דָּוִד, David; בּוֹא, came — twice; עִיר, city; אַבְשָׁלוֹם, Absalom; יְרוּשָׁלַיִם, Jerusalem. The two men enter the city at the same moment: the usurper and God's answer to prayer.",
+      "words": [
+        {
+          "strongs": "H2365",
+          "hebrew": "חוּשַׁי",
+          "translit": "Chûwshay",
+          "english": "Hushai"
+        },
+        {
+          "strongs": "H7463",
+          "hebrew": "רֵעֶה",
+          "translit": "rêʻeh",
+          "english": "friend"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H53",
+          "hebrew": "אֲבִישָׁלוֹם",
+          "translit": "ʼĂbîyshâlôwm",
+          "english": "Absalom"
+        },
+        {
+          "strongs": "H3389",
+          "hebrew": "יְרוּשָׁלַ͏ִם",
+          "translit": "Yᵉrûwshâlaim",
+          "english": "Jerusalem"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Man at the Gate",
+      "verseRef": "v. 2-6",
+      "image": "See a handsome prince standing every morning at the city gate, smiling, catching travellers by the hand, kissing them and whispering, ‘If only I were judge.’",
+      "meaning": "“So Absalom stole the hearts of the men of Israel.” (v. 6). Charm without truth is theft."
+    },
+    {
+      "title": "Barefoot on the Mount of Olives",
+      "verseRef": "v. 30",
+      "image": "Picture an old king climbing a stony hill, head covered, feet bare, weeping, with a crowd of weeping people following him away from his city.",
+      "meaning": "“David went up by the ascent of the Mount of Olives, and wept as he went up” (v. 30). Centuries later the Son of David would weep on the same hill."
+    },
+    {
+      "title": "The Ark Sent Back",
+      "verseRef": "v. 25-26",
+      "image": "Imagine the priests setting down the golden chest beside the road, and the king gently telling them to carry it back, choosing to trust God rather than hold on to a symbol.",
+      "meaning": "“If I find favor in Yahweh’s eyes, he will bring me again” (v. 25). Faith does not try to control God."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Stealing Hearts (v. 1-6)",
+        "body": "Absalom gathers a royal escort and wins the people by promising justice at the city gate, kissing all who come near."
+      },
+      {
+        "label": "The Coup at Hebron (v. 7-12)",
+        "body": "Pretending to pay a vow, Absalom goes to Hebron, sends spies through the tribes, takes along two hundred unknowing guests, and gains Ahithophel; the conspiracy grows."
+      },
+      {
+        "label": "David Leaves Jerusalem (v. 13-23)",
+        "body": "Hearing that Israel's heart is with Absalom, David flees; his servants, the guard and six hundred Gittites go with him; Ittai the foreigner swears loyalty; the whole land weeps as they cross the Kidron."
+      },
+      {
+        "label": "The Ark Returned (v. 24-29)",
+        "body": "Zadok and Abiathar bring the ark, but David sends it back, trusting God's will, and arranges for their sons to carry news."
+      },
+      {
+        "label": "Prayer and a Plan (v. 30-37)",
+        "body": "Weeping on the Mount of Olives, David hears that Ahithophel has joined Absalom and prays; Hushai arrives and is sent back as a friend inside the palace."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The Politics of Charm",
+        "paragraphs": [
+          "Absalom begins with appearances: “Absalom prepared a chariot and horses for himself, and fifty men to run before him.” (v. 1). Then he goes to the gate, where people came for justice. To every man he says, “Behold, your matters are good and right; but there is no man deputized by the king to hear you.” (v. 3). He never hears the other side. He simply tells everyone they are right and the king is the problem.",
+          "“Oh that I were made judge in the land, that every man who has any suit or cause might come to me, and I would do him justice!” (v. 4). When people bow, he lifts them up and kisses them (v. 5). It looks humble and warm. But the narrator names it: “So Absalom stole the hearts of the men of Israel.” (v. 6). The verb is the one used for theft and deception. David's neglect gave Absalom his chance, but Absalom's charm was a lie."
+        ]
+      },
+      {
+        "heading": "Religion as a Cover",
+        "paragraphs": [
+          "Absalom asks leave to pay a vow in Hebron: “If Yahweh shall indeed bring me again to Jerusalem, then I will serve Yahweh.” (v. 8). David answers with his last blessing to his son: “Go in peace.” (v. 9). But Absalom has sent secret agents throughout Israel: “As soon as you hear the sound of the trumpet, then you shall say, ‘Absalom is king in Hebron!’” (v. 10). He chooses Hebron, where David himself was first made king.",
+          "Two hundred guests go with him “in their simplicity; and they didn’t know anything.” (v. 11). He also wins Ahithophel, David's wisest counsellor, probably Bathsheba's grandfather, who may have had his own reasons for bitterness. “The conspiracy was strong; for the people increased continually with Absalom.” (v. 12). The sword Nathan spoke of has now turned against David's throne."
+        ]
+      },
+      {
+        "heading": "David Leaves, and Learns Who Is Loyal",
+        "paragraphs": [
+          "David does not fight for his city. “Arise, and let us flee; or else none of us will escape from Absalom.” (v. 14). He leaves to spare Jerusalem from the sword. As he goes, true loyalty appears. His servants say, “your servants are ready to do whatever my lord the king chooses.” (v. 15). The most surprising loyalty comes from a foreigner, Ittai of Gath, a Philistine who had joined David only the day before.",
+          "David tries to send him back, blessing him with God's own words: “Mercy and truth be with you.” (v. 20). Ittai answers like Ruth: “surely in what place my lord the king is, whether for death or for life, your servant will be there also.” (v. 21). Then “All the country wept with a loud voice” (v. 23) as the king crossed the brook Kidron toward the wilderness."
+        ]
+      },
+      {
+        "heading": "Sending the Ark Back",
+        "paragraphs": [
+          "The priests bring the ark, but David sends it back. Years before, Israel had carried the ark into battle as a lucky charm and lost it (1 Samuel 4). David will not try to force God's hand: “If I find favor in Yahweh’s eyes, he will bring me again, and show me both it, and his habitation; but if he says, ‘I have no delight in you;’ behold, here am I. Let him do to me as seems good to him.” (v. 25-26).",
+          "This is the humility of a forgiven man. David knows the disaster comes partly from his own sin (12:10-11). He does not demand his throne back; he places himself in God's hands. Yet trust is not passivity. He also arranges for Zadok's and Abiathar's sons to bring him news (v. 27-28)."
+        ]
+      },
+      {
+        "heading": "Tears, Prayer and Hushai",
+        "paragraphs": [
+          "Then comes one of the saddest pictures in the Bible: “David went up by the ascent of the Mount of Olives, and wept as he went up; and he had his head covered, and went barefoot” (v. 30). The king who once danced before the ark now walks barefoot in grief. The psalm titled for this flight (Psalm 3) shows his heart: many say there is no help for him in God, yet God is his shield.",
+          "The worst news arrives: “Ahithophel is among the conspirators with Absalom.” (v. 31). David prays a single sentence: “Yahweh, please turn the counsel of Ahithophel into foolishness.” (v. 31). At the top of the hill, “where God was worshiped” (v. 32), the answer is already walking toward him: Hushai, his friend, with torn coat and earth on his head. David sends him back to defeat Ahithophel's counsel from inside (v. 34). Prayer and wise action go together, and God will answer exactly (17:14)."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The Rejected King on the Mount of Olives",
+      "paragraphs": [
+        "David's road out of Jerusalem is the road Jesus later walked. David crossed the Kidron and climbed the Mount of Olives weeping; Jesus “went out with his disciples over the brook Kidron, where there was a garden” (John 18:1), and earlier, “When he came near, he saw the city and wept over it” (Luke 19:41). David was betrayed by his trusted counsellor Ahithophel, who later hanged himself (2 Samuel 17:23); Jesus was betrayed by Judas, who “went away and hanged himself.” (Matthew 27:5).",
+        "David said, “Let him do to me as seems good to him.” (v. 26). On the same hill Jesus prayed, “nevertheless, not what I desire, but what you desire.” (Matthew 26:39). The difference is that David suffered partly for his own sin, while Jesus suffered for ours. He “suffered outside of the gate.” (Hebrews 13:12), and we are invited to follow Him as Ittai followed David: “Let us therefore go out to him outside of the camp, bearing his reproach.” (Hebrews 13:13)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "stole",
+      "hebrew": "גָּנַב",
+      "translit": "gânab",
+      "strongs": "H1589 (hearts לֵב, lêb, H3820)",
+      "verses": "v. 6",
+      "insight": "Strong's: “to thieve (literally or figuratively); by implication, to deceive” גָּנַב (ganav), from the Hebrew steal family: to steal, to deceive. The commandment ‘You shall not steal’ uses this verb. Absalom ‘stole the heart’ of Israel, winning by deception what belonged to God's anointed. Jacob did the same to Laban (Genesis 31:20, ‘deceived’). It differs from its sibling גָּזַל, to rob openly by force."
+    },
+    {
+      "english": "conspiracy",
+      "hebrew": "קֶשֶׁר",
+      "translit": "qesher",
+      "strongs": "H7195 (conspirators קָשַׁר, qâshar, H7194)",
+      "verses": "v. 12, 31",
+      "insight": "Strong's: “an (unlawful) alliance” קֶשֶׁר (qesher), from the Hebrew cling family: a knot, a binding together. Its verb קָשַׁר is ‘to tie’, used of Jonathan's soul ‘knit’ to David (1 Samuel 18:1). The same binding that can make loyal friendship can also make a conspiracy. It differs from its sibling דָּבַק, to cling in loyalty, as Ruth clung to Naomi."
+    },
+    {
+      "english": "passed over",
+      "hebrew": "עָבַר",
+      "translit": "ʻâbar",
+      "strongs": "H5674 (Kidron קִדְרוֹן, Qidrôwn, H6939)",
+      "verses": "v. 18, 22-24, 33",
+      "insight": "Strong's: “to cross over; used very widely of any transition (literal or figurative; transitive, intransitive, intensive, causative); specifically, to cover (in copulation)” עָבַר (avar): to pass over, to cross. The verb is repeated again and again in verses 18-24 like the steps of a long procession. It is the verb of Israel crossing the Jordan into the land (Joshua 3:17); now the king crosses the other way, into the wilderness. From the same root comes עֲבָרָה, ‘fords’ (v. 28)."
+    },
+    {
+      "english": "counsel",
+      "hebrew": "עֵצָה",
+      "translit": "ʻêtsâh",
+      "strongs": "H6098 (foolishness סָכַל, çâkal, H5528)",
+      "verses": "v. 31, 34",
+      "insight": "Strong's: “advice; by implication, plan; also prudence” עֵצָה (etsah), from the Hebrew wisdom family: advice, plan. Ahithophel's counsel was treated ‘as if a man inquired at the oracle of God’ (16:23). David prays that God will make it foolish, and sends Hushai to ‘defeat’ it. It differs from its sibling חָכְמָה, wisdom: counsel is wisdom turned into a plan, and it can be good or evil."
+    },
+    {
+      "english": "Mercy",
+      "hebrew": "חֵסֵד",
+      "translit": "chêçêd",
+      "strongs": "H2617 (truth אֶמֶת, ʼemeth, H571)",
+      "verses": "v. 20",
+      "insight": "Strong's: “kindness; by implication (towards God) piety; rarely (by opposition) reproof, or (subject.) beauty” חֶסֶד (chesed), from the Hebrew love family: loyal, covenant love. Paired with אֱמֶת, ‘truth’, it describes God Himself: ‘abundant in loving kindness and truth’ (Exodus 34:6). David, losing everything, blesses a foreigner with God's faithful love, and Ittai answers with chesed of his own. It differs from its sibling רַחַם, compassion."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "In David's darkest road the Spirit reveals faith that surrenders and prays.",
+    "items": [
+      {
+        "title": "Discern Charm",
+        "body": "“So Absalom stole the hearts of the men of Israel.” (v. 6). The Spirit gives discernment to see through flattery and promises that bypass truth."
+      },
+      {
+        "title": "Surrender to God's Will",
+        "body": "“Let him do to me as seems good to him.” (v. 26). The Spirit teaches us to trust God without trying to control Him."
+      },
+      {
+        "title": "Pray, Then Act",
+        "body": "“Yahweh, please turn the counsel of Ahithophel into foolishness.” (v. 31). The Spirit answers short prayers and leads us to the wise next step."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Your Heart",
+        "body": "Who or what is quietly stealing your heart away from God and the people you are committed to?"
+      },
+      {
+        "title": "Your Loyalty",
+        "body": "Are you an Ittai to those God has placed over you or beside you, loyal in hard times as well as good?"
+      },
+      {
+        "title": "Your Trust",
+        "body": "Are you trying to use God, His symbols or religious acts, to get what you want, or are you willing to say, ‘Here am I’?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "The One-Line Prayer",
+        "body": "When bad news comes this week, stop and pray one honest sentence to God before you react."
+      },
+      {
+        "title": "Speak Loyalty",
+        "body": "Encourage one leader, friend or family member who is going through a hard time, and tell them you are with them."
+      }
+    ]
+  },
+  "prayerReflection": "“Lord, when I walk my own Mount of Olives with tears, be my shield. Guard my heart from flattery and from those who would steal it. Make me loyal like Ittai and humble like David: here am I; do with me as seems good to You. Turn every evil counsel against Your people into foolishness, and give me wisdom to act as well as pray. In Jesus' name. Amen.”",
+  "storyConnections": [
+    {
+      "title": "Ruth's Loyalty",
+      "ref": "Ruth 1:16-17",
+      "relatedVerses": "v. 21",
+      "summary": "A foreigner refuses to leave and binds herself to Naomi in life and death."
+    },
+    {
+      "title": "The Ark in Battle",
+      "ref": "1 Samuel 4:3-11",
+      "relatedVerses": "v. 24-26",
+      "summary": "Israel carries the ark as a charm into battle and loses it to the Philistines."
+    },
+    {
+      "title": "Gethsemane",
+      "ref": "Matthew 26:36-46",
+      "relatedVerses": "v. 26, 30",
+      "summary": "Jesus prays on the Mount of Olives, ‘not what I desire, but what you desire’, and is betrayed by a friend."
+    }
+  ]
+}

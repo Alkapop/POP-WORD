@@ -676,7 +676,9 @@ The second Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e55752
 | 6 | Joshua | ✅ built & verified |
 | 7 | Judges | ✅ built & verified |
 | 8 | Ruth | ✅ built & verified |
-| 9–10 | 1 and 2 Samuel | next — WEB text already on disk |
+| 9 | 1 Samuel | ✅ built & verified |
+| 10 | 2 Samuel | ✅ built & verified |
+| 11–12 | 1 and 2 Kings | next — WEB text already on disk |
 | 40–66 | Matthew – Revelation | ✅ the whole New Testament is built & verified |
 | — | Haggai, Zechariah, Zephaniah, Malachi | ✅ on disk and built |
 
@@ -964,3 +966,38 @@ The ninth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e557524
   - G5 app test 104/104; scroll test 0 failures; word-study regression 21/21.
   - English-in-verse: 0 bad in every 1 Samuel chapter. Cyrillic scan 0.
   - Family audit 0 / 0 and Strong's-definition check 0 in all thirteen OT books.
+
+## 2026-12-08 — 2 Samuel
+
+The tenth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 8KB | bridges from the 1 Samuel Road Ahead: the same days at Ziklag, Judah anointing David, Jabesh Gilead, all Israel anointing him, and the promise of 7:16 |
+| Chapters 1–24 | 2.0MB in all | every verse tagged; 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter |
+| Final Masterclass Review | 16KB | Road Ahead → 1 and 2 Kings, both quoted exactly |
+
+- **Hard passages** get the strongest reading plus one honest sentence:
+  - the Amalekite's story against 1 Samuel 31 (1);
+  - Joab's murders of Asahel's killer Abner, and later Amasa (3, 20);
+  - Uzzah (6);
+  - David and Bathsheba and the murder of Uriah, with Bathsheba not blamed (11–12);
+  - the death of the child (12);
+  - Amnon and Tamar, handled pastorally, with Tamar's voice heard (13);
+  - Absalom's revolt and David's concubines (15–16, 20), read as victims;
+  - Shimei's pardon, with 1 Kings 2 later (16, 19);
+  - the Gibeonite execution weighed against Deuteronomy 24:16 (21);
+  - ‘my righteousness’ in David's song read in context (22);
+  - the census: Yahweh or Satan inciting (24, with 1 Chronicles 21 paraphrased), and the number and price differences.
+- **Hebrew word families:** 206 families in all, 1293 words.
+  - **New in 2 Samuel (5):** break, lame, devise, weary, and sprout & branch.
+  - **Extended:** dozens of new members in older families, including rule +שַׂר, sleep +שָׁכַב, dwell +יָשַׁב, salvation +יֶשַׁע, refuge +מִשְׂגָּב and count +מָנָה.
+  - `name-fams.py` named them in earlier OT notes.
+- **Tests updated:** the scroll test expects 14 OT books open and 25 sealed.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 41 content folders: exit 0 (657 referenced quotations in 2 Samuel).
+  - G3 ✅ all 26 2 Samuel documents, verse tap + lexicon panel, no console errors.
+  - G5 app test 104/104; scroll test 0 failures; word-study regression 21/21.
+  - English-in-verse: 0 bad in every 2 Samuel chapter. Cyrillic scan 0.
+  - Family audit 0 / 0 and Strong's-definition check 0 in all fourteen OT books.
