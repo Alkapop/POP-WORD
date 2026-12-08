@@ -3411,6 +3411,12 @@
           "sense": "Might, strength, mighty deeds; victory.",
           "anchor": "Exodus 32:18",
           "en": "victory"
+        },
+        {
+          "strongs": "H2394",
+          "sense": "חׇזְקָה (chozqah) — force, violence, vehemence (from חָזַק, to be strong).",
+          "anchor": "1 Samuel 2:16",
+          "en": "force"
         }
       ]
     },
@@ -3633,7 +3639,8 @@
         "ground",
         "land",
         "dry ground",
-        "dry land"
+        "dry land",
+        "world"
       ],
       "intro": "English ‘earth’ hides two Hebrew words. אֶרֶץ (erets) is the earth as a whole, or a land or country. אֲדָמָה (adamah) is the ground, the soil that is farmed — and it gives its name to אָדָם (adam), man, who was formed from it (Genesis 2:7).",
       "members": [
@@ -3666,6 +3673,12 @@
           "sense": "Dry land, dry ground.",
           "anchor": "Exodus 14:21",
           "en": "dry land"
+        },
+        {
+          "strongs": "H8398",
+          "sense": "תֵּבֵל (tevel) — the world, the inhabited earth.",
+          "anchor": "1 Samuel 2:8",
+          "en": "world"
         }
       ]
     },
@@ -3773,7 +3786,7 @@
     },
     {
       "id": "rule-hebrew",
-      "name": "Rule, Dominion & Subdue",
+      "name": "Rule, Reign & King",
       "lang": "Hebrew",
       "english": [
         "dominion",
@@ -3782,7 +3795,8 @@
         "reigned",
         "governor",
         "kingdom",
-        "ruler"
+        "ruler",
+        "king"
       ],
       "intro": "Genesis 1 uses three words for ruling. מָשַׁל (mashal) is the general word: to rule, to govern, used of the sun and moon ruling day and night. רָדָה (radah) is to have dominion, to tread down — the word for humanity’s rule over the creatures. כָּבַשׁ (kabash) is to subdue, to bring under control. The commission to rule is given to the image of God, so it is rule that reflects His care, not tyranny.",
       "members": [
@@ -3827,6 +3841,12 @@
           "sense": "A prince, a ruler, a chief.",
           "anchor": "Exodus 16:22",
           "en": "rulers"
+        },
+        {
+          "strongs": "H4428",
+          "sense": "מֶלֶךְ (melekh) — a king, the one who reigns (from מָלַךְ, to reign).",
+          "anchor": "1 Samuel 2:10",
+          "en": "king"
         }
       ]
     },
@@ -3940,6 +3960,12 @@
           "strongs": "H8635",
           "sense": "Increase, brood — a growing number (from רָבָה).",
           "anchor": "Numbers 32:14",
+          "en": "increase"
+        },
+        {
+          "strongs": "H4768",
+          "sense": "מַרְבִּית (marbith) — increase, the greater part, offspring; also interest on a loan.",
+          "anchor": "1 Samuel 2:33",
           "en": "increase"
         }
       ]
@@ -4147,6 +4173,12 @@
           "sense": "Profaned, defiled — literally ‘pierced’, the slain; figuratively, a woman made common, unfit for a priest.",
           "anchor": "Leviticus 21:7",
           "en": "profane"
+        },
+        {
+          "strongs": "H2486",
+          "sense": "חָלִילָה (chalilah) — ‘far be it!’, literally ‘a profane thing!’ (from חָלַל, to profane).",
+          "anchor": "1 Samuel 2:30",
+          "en": "Far be it"
         }
       ]
     },
@@ -4226,7 +4258,8 @@
         "work",
         "cultivate",
         "service",
-        "serve"
+        "serve",
+        "actions"
       ],
       "intro": "מְלָאכָה (melakah) is work, a task or craft — the word for God’s work of creation and for the work forbidden on the Sabbath. עָבַד (avad) is to work and to serve: to till the ground, and to serve God in worship — Adam was put in the garden to ‘cultivate’ (avad) and ‘keep’ it, the same pair of verbs later used for the priests’ service in the tabernacle. עֲבֹדָה (avodah) is work or service, from hard slavery in Egypt to the service of God.",
       "members": [
@@ -4259,6 +4292,12 @@
           "sense": "פֹּעַל (poal) — a deed, an act done; what a person has done, as something God sees and repays.",
           "anchor": "Ruth 2:12",
           "en": "work"
+        },
+        {
+          "strongs": "H5949",
+          "sense": "עֲלִילָה (alilah) — a deed, action, doing (of God or of man).",
+          "anchor": "1 Samuel 2:3",
+          "en": "actions"
         }
       ]
     },
@@ -4302,6 +4341,12 @@
           "sense": "מוֹדַעַת (modaat) — kinship, a known kinsman (from יָדַע, to know).",
           "anchor": "Ruth 3:2",
           "en": "kinsman"
+        },
+        {
+          "strongs": "H1844",
+          "sense": "דֵּעָה (deah) — knowledge.",
+          "anchor": "1 Samuel 2:3",
+          "en": "knowledge"
         }
       ]
     },
@@ -4391,6 +4436,12 @@
           "sense": "אַוָּה (avvah) — longing, appetite; the soul's desire (from אָוָה).",
           "anchor": "Deuteronomy 12:15",
           "en": "desire"
+        },
+        {
+          "strongs": "H2654",
+          "sense": "חָפֵץ (chaphets) — to delight in, take pleasure in, desire, be pleased or willing.",
+          "anchor": "1 Samuel 2:25",
+          "en": "intended"
         }
       ]
     },
@@ -5513,7 +5564,8 @@
         "servant",
         "servants",
         "household",
-        "ministered"
+        "ministered",
+        "served"
       ],
       "intro": "English ‘servant’ hides three words in Genesis. עֶבֶד (eved), from עָבַד, to work and serve, is a servant or slave — and also a title of honour: Abraham, Moses and David are called ‘the servant of the LORD’. שִׁפְחָה (shiphchah) is a female servant of the household, like Hagar (16:1). אָמָה (amah) is a maidservant or slave woman, often one who could become a wife (21:10).",
       "members": [
@@ -5546,6 +5598,12 @@
           "sense": "To minister, to serve as an attendant — personal service, later of priests before God.",
           "anchor": "Genesis 39:4",
           "en": "ministered"
+        },
+        {
+          "strongs": "H6633",
+          "sense": "צָבָא (tsava) — to muster, to serve in an organised company; the root of צְבָאוֹת, ‘armies’, used of the Levites' service and of the women who served at the tent door.",
+          "anchor": "1 Samuel 2:22",
+          "en": "served"
         }
       ]
     },
@@ -5753,7 +5811,8 @@
         "tabernacle",
         "tent",
         "settled",
-        "booth"
+        "booth",
+        "habitation"
       ],
       "intro": "שָׁכַן (shakhan) is to settle, to dwell, to stay near — ‘Let them make me a sanctuary, that I may dwell among them’ (Exodus 25:8); Yahweh's glory ‘settled on Mount Sinai’ (24:16). From it comes מִשְׁכָּן (mishkan), the dwelling-place, the tabernacle (25:9), and the later word Shekinah for God's dwelling presence. אֹהֶל (ohel) is a tent — the tents of the patriarchs (Genesis 12:8) and the ‘Tent of Meeting’ (אֹהֶל מוֹעֵד). The God of heaven chooses to live in a tent among a travelling people; John writes that the Word ‘lived among us’ — literally ‘tabernacled’ (John 1:14).",
       "members": [
@@ -5785,6 +5844,12 @@
           "strongs": "H7933",
           "sense": "שֶׁכֶן (shekhen) — a dwelling, habitation; the place where God causes His name to dwell (from שָׁכַן).",
           "anchor": "Deuteronomy 12:5",
+          "en": "habitation"
+        },
+        {
+          "strongs": "H4583",
+          "sense": "מָעוֹן (maon) — a dwelling, habitation, lair; God's dwelling place.",
+          "anchor": "1 Samuel 2:29",
           "en": "habitation"
         }
       ]
@@ -6221,6 +6286,12 @@
           "sense": "אָזַן (azan) — to give ear, to listen closely (from אֹזֶן, ear); often paired with shama in poetry.",
           "anchor": "Deuteronomy 32:1",
           "en": "Give ear"
+        },
+        {
+          "strongs": "H8052",
+          "sense": "שְׁמוּעָה (shemuah) — something heard: a report, news, rumour.",
+          "anchor": "1 Samuel 2:24",
+          "en": "report"
         }
       ]
     },
@@ -6769,6 +6840,46 @@
           "sense": "To be brought low, humbled — to bend the knee.",
           "anchor": "Leviticus 26:41",
           "en": "humbled"
+        },
+        {
+          "strongs": "H8213",
+          "sense": "שָׁפֵל (shaphel) — to be low, to bring low, humble, abase; the opposite of רוּם, to exalt.",
+          "anchor": "1 Samuel 2:7",
+          "en": "brings low"
+        }
+      ]
+    },
+    {
+      "id": "exalt-hebrew",
+      "name": "Exalt, Lift Up & High",
+      "lang": "Hebrew",
+      "english": [
+        "exalted",
+        "lifts up",
+        "exalt",
+        "proudly",
+        "high",
+        "haughty"
+      ],
+      "intro": "English ‘exalt’ and ‘lift up’ hide several Hebrew words. רוּם (rum) is to be high or to raise up: God exalts the horn of the humble and lifts the needy from the dust (1 Samuel 2:7-8). גָּבַהּ (gavah) is to be high, and often to be lofty in heart, proud; its adjective גָּבֹהַּ (gavoah) is tall or haughty. Scripture sets them against the words for bringing low (שָׁפֵל, in the humble family): God brings down the proud and raises up the lowly.",
+      "members": [
+        {
+          "strongs": "H7311",
+          "sense": "רוּם (rum) — to be high, to rise; to raise up, exalt, lift up (a horn, a person, a hand).",
+          "anchor": "1 Samuel 2:7",
+          "en": "lifts up"
+        },
+        {
+          "strongs": "H1361",
+          "sense": "גָּבַהּ (gavah) — to be high, to soar; to be lofty, proud, haughty in heart.",
+          "anchor": "Deuteronomy 8:14",
+          "en": "lifted up"
+        },
+        {
+          "strongs": "H1364",
+          "sense": "גָּבֹהַּ (gavoah) — high, tall; lofty, proud, arrogant.",
+          "anchor": "1 Samuel 2:3",
+          "en": "proudly"
         }
       ]
     },
@@ -7480,6 +7591,40 @@
           "sense": "Hatred — settled hostility.",
           "anchor": "Numbers 35:20",
           "en": "hatred"
+        }
+      ]
+    },
+    {
+      "id": "despise-hebrew",
+      "name": "Despise, Scorn & Reject",
+      "lang": "Hebrew",
+      "english": [
+        "despised",
+        "despise",
+        "scorn",
+        "rejected",
+        "reject",
+        "abhor"
+      ],
+      "intro": "English ‘despise’ and ‘reject’ hide several Hebrew verbs. בָּזָה (bazah) is to think little of, to hold in contempt, as Esau despised his birthright. נָאַץ (naats) is to scorn, to treat with contempt, often God's word or offering. מָאַס (maas) is to reject, refuse, cast away: Israel rejected Yahweh as king (1 Samuel 8:7), and Yahweh rejected Saul (15:23). The first two are attitudes of contempt; the third is a decision to cast off.",
+      "members": [
+        {
+          "strongs": "H959",
+          "sense": "בָּזָה (bazah) — to despise, hold in contempt, think little of.",
+          "anchor": "Genesis 25:34",
+          "en": "despised"
+        },
+        {
+          "strongs": "H5006",
+          "sense": "נָאַץ (naats) — to scorn, spurn, treat with contempt, provoke by contempt.",
+          "anchor": "1 Samuel 2:17",
+          "en": "despised"
+        },
+        {
+          "strongs": "H3988",
+          "sense": "מָאַס (maas) — to reject, refuse, cast away; to loathe.",
+          "anchor": "1 Samuel 8:7",
+          "en": "rejected"
         }
       ]
     },
@@ -8419,6 +8564,12 @@
           "sense": "שָׂרִיד (sarid) — a survivor, one who escapes a disaster; ‘he left no one remaining’ is literally ‘no survivor’.",
           "anchor": "Joshua 10:28",
           "en": "remaining"
+        },
+        {
+          "strongs": "H3498",
+          "sense": "יָתַר (yathar) — to be left over, remain; to leave a remainder.",
+          "anchor": "1 Samuel 2:36",
+          "en": "left"
         }
       ]
     },
