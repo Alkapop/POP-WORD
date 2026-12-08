@@ -4247,6 +4247,12 @@
           "sense": "Splendour, majesty — beauty and honour; ‘goodly’ fruit.",
           "anchor": "Leviticus 23:40",
           "en": "goodly"
+        },
+        {
+          "strongs": "H350",
+          "sense": "אִי־כָבוֹד (Ikhavod) — Ichabod, ‘no glory’ or ‘where is the glory?’, the name given at the loss of the ark.",
+          "anchor": "1 Samuel 4:21",
+          "en": "Ichabod"
         }
       ]
     },
@@ -6299,6 +6305,32 @@
           "sense": "אֹזֶן (ozen) — the ear; to ‘uncover the ear’ is to reveal something.",
           "anchor": "1 Samuel 3:11",
           "en": "ears"
+        }
+      ]
+    },
+    {
+      "id": "news-hebrew",
+      "name": "News & Good News",
+      "lang": "Hebrew",
+      "english": [
+        "news",
+        "brought the news",
+        "good news",
+        "tidings"
+      ],
+      "intro": "English ‘news’ and ‘good news’ render a Hebrew root בשׂר. The verb בָּשַׂר (basar) is to bring news, usually good news, from a messenger running from the battle; its noun בְּשׂוֹרָה (besorah) is the news itself, or the reward for bringing it. In the prophets the same verb announces God's salvation (Isaiah 52:7), and the Greek translators rendered it εὐαγγελίζω, the word behind ‘gospel’. It differs from שְׁמוּעָה (in the hear family), a report or rumour that is heard.",
+      "members": [
+        {
+          "strongs": "H1319",
+          "sense": "בָּשַׂר (basar) — to bring news, to announce (usually good news); to herald.",
+          "anchor": "1 Samuel 4:17",
+          "en": "brought the news"
+        },
+        {
+          "strongs": "H1309",
+          "sense": "בְּשׂוֹרָה (besorah) — news, tidings; the reward for good news.",
+          "anchor": "2 Samuel 18:20",
+          "en": "news"
         }
       ]
     },
@@ -8834,7 +8866,8 @@
       "lang": "Hebrew",
       "english": [
         "help",
-        "helper"
+        "helper",
+        "Ebenezer"
       ],
       "intro": "עָזַר (azar) is to help, to surround with protection and aid — ‘the God of your father, who will help you’ (Genesis 49:25). Its noun עֵזֶר (ezer) is help, a helper — the woman made as ‘a helper comparable to him’ (Genesis 2:18), and, far more often, God Himself: Moses names his son Eliezer, ‘My God is help’, for ‘my father’s God was my help’ (Exodus 18:4). An ezer is not an inferior; the word is used most of God. Samuel later raises the stone Ebenezer, ‘stone of help’.",
       "members": [
@@ -8855,6 +8888,12 @@
           "sense": "עֶזְרָה (ezrah) — help, aid; the help Meroz refused to bring to Yahweh against the mighty.",
           "anchor": "Judges 5:23",
           "en": "help"
+        },
+        {
+          "strongs": "H72",
+          "sense": "אֶבֶן הָעֵזֶר (Even haEzer) — Ebenezer, ‘the stone of help’, a place name.",
+          "anchor": "1 Samuel 7:12",
+          "en": "Ebenezer"
         }
       ]
     },
