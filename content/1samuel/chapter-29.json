@@ -1,0 +1,950 @@
+{
+  "type": "chapterStudy",
+  "book": "1 Samuel",
+  "chapter": 29,
+  "chapterTitle": "Sent Back from Battle",
+  "themeTitle": "“Return, and go in peace”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Now the Philistines gathered together all their armies to Aphek; and the Israelites encamped by the spring which is in Jezreel.",
+      "understanding": "וַיִּקְבְּצוּ פְלִשְׁתִּים אֶת־כָּל־מַחֲנֵיהֶם אֲפֵקָה, “Now the Philistines gathered together all their armies to Aphek; and the Israelites encamped by the spring which is in Jezreel.” — פְּלִשְׁתִּי, Philistines; קָבַץ (qavats), from the Hebrew gather family: gathered; it differs from its sibling אָסַף, to gather in; מַחֲנֶה (machaneh), from the Hebrew camp family: armies; and חָנָה (chanah): encamped; two members of one family: the Philistine camps and Israel's encampment face each other; אֲפֵק, Aphek — where Israel lost the ark (4:1); יִשְׂרָאֵל, Israelites; עַיִן, spring — ‘eye’, a fountain; יִזְרְעֶאל, Jezreel — the valley below Gilboa.",
+      "words": [
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H6908",
+          "hebrew": "קָבַץ",
+          "translit": "qâbats",
+          "english": "gathered"
+        },
+        {
+          "strongs": "H4264",
+          "hebrew": "מַחֲנֶה",
+          "translit": "machăneh",
+          "english": "armies"
+        },
+        {
+          "strongs": "H663",
+          "hebrew": "אֲפֵק",
+          "translit": "ʼĂphêq",
+          "english": "Aphek"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israelites"
+        },
+        {
+          "strongs": "H2583",
+          "hebrew": "חָנָה",
+          "translit": "chânâh",
+          "english": "encamped"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "spring"
+        },
+        {
+          "strongs": "H3157",
+          "hebrew": "יִזְרְעֵאל",
+          "translit": "Yizrᵉʻêʼl",
+          "english": "Jezreel"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "The lords of the Philistines passed on by hundreds and by thousands; and David and his men passed on in the rear with Achish.",
+      "understanding": "וְדָוִד וַאֲנָשָׁיו עֹבְרִים בָּאַחֲרֹנָה עִם־אָכִישׁ, “The lords of the Philistines passed on by hundreds and by thousands; and David and his men passed on in the rear with Achish.” — סֶרֶן, lords — the five rulers of the Philistine cities; פְּלִשְׁתִּי, Philistines; עָבַר, passed on — twice; מֵאָה, hundreds; אֶלֶף, thousands; דָּוִד, David; אֱנוֹשׁ (enosh), from the Hebrew man family: men; it differs from its sibling אִישׁ, a man; אַחֲרוֹן, rear — David marches as Achish's bodyguard (28:2); אֲכִישׁ, Achish.",
+      "words": [
+        {
+          "strongs": "H5633",
+          "hebrew": "סֶרֶן",
+          "translit": "çeren",
+          "english": "lords"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "passed on"
+        },
+        {
+          "strongs": "H3967",
+          "hebrew": "מֵאָה",
+          "translit": "mêʼâh",
+          "english": "hundreds"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousands"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H314",
+          "hebrew": "אַחֲרוֹן",
+          "translit": "ʼachărôwn",
+          "english": "rear"
+        },
+        {
+          "strongs": "H397",
+          "hebrew": "אֲכִישׁ",
+          "translit": "ʼĂkîysh",
+          "english": "Achish"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Then the princes of the Philistines said, “What about these Hebrews?” Achish said to the princes of the Philistines, “Isn’t this David, the servant of Saul the king of Israel, who has been with me these days, or rather these years, and I have found no fault in him since he fell away to today?”",
+      "understanding": "מָה הָעִבְרִים הָאֵלֶּה, “Then the princes of the Philistines said, “What about these Hebrews?”\nAchish said to the princes of the Philistines, “Isn’t this David, the servant of Saul the king of Israel, who has been with me these days, or rather these years, and I have found no fault in him since he fell away to today?”” — שַׂר, princes — twice; פְּלִשְׁתִּי, Philistines — twice; עִבְרִי, Hebrews — the name foreigners used for Israel; אֲכִישׁ, Achish; דָּוִד, David; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling אָמָה, a handmaid; שָׁאוּל, Saul; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; יִשְׂרָאֵל, Israel; יוֹם (yom), from the Hebrew time family: days — and ‘today’; and שָׁנֶה (shanah): years; two members of one family: ‘these days, or these years’; מָצָא, found; מְאוּמָה, fault — ‘anything’; נָפַל, fell away — deserted.",
+      "words": [
+        {
+          "strongs": "H8269",
+          "hebrew": "שַׂר",
+          "translit": "sar",
+          "english": "princes"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H5680",
+          "hebrew": "עִבְרִי",
+          "translit": "ʻIbrîy",
+          "english": "Hebrews"
+        },
+        {
+          "strongs": "H397",
+          "hebrew": "אֲכִישׁ",
+          "translit": "ʼĂkîysh",
+          "english": "Achish"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "found"
+        },
+        {
+          "strongs": "H3972",
+          "hebrew": "מְאוּמָה",
+          "translit": "mᵉʼûwmâh",
+          "english": "fault"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fell away"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "But the princes of the Philistines were angry with him; and the princes of the Philistines said to him, “Make the man return, that he may go back to his place where you have appointed him, and let him not go down with us to battle, lest in the battle he become an adversary to us. For with what should this fellow reconcile himself to his lord? Should it not be with the heads of these men?",
+      "understanding": "וְלֹא־יִהְיֶה־לָּנוּ לְשָׂטָן בַּמִּלְחָמָה, “But the princes of the Philistines were angry with him; and the princes of the Philistines said to him, “Make the man return, that he may go back to his place where you have appointed him, and let him not go down with us to battle, lest in the battle he become an adversary to us. For with what should this fellow reconcile himself to his lord? Should it not be with the heads of these men?” — שַׂר, princes — twice; פְּלִשְׁתִּי, Philistines — twice; קָצַף (qatsaph), from the Hebrew anger family: angry — to burst out in rage; it differs from its sibling אַף, the nostril, anger; אִישׁ (ish), from the Hebrew man family: man; and אֱנוֹשׁ (enosh): men; two members of one family; שׁוּב (shuv), from the Hebrew return family: return — and ‘go back’; it differs from its sibling סוּר, to turn aside; מָקוֹם, place; פָּקַד (paqad), from the Hebrew count family: appointed; it differs from its sibling מִסְפָּר, a number; יָרַד, go down; מִלְחָמָה (milchamah), from the Hebrew war family: battle — twice; it differs from its sibling לָחַם, to fight; שָׂטָן (satan), from the Hebrew enemy family: adversary — ‘a satan’, an opponent who turns against you; it differs from its sibling אֹיֵב, an enemy; רָצָה (ratsah), from the Hebrew accept family: reconcile — ‘make himself pleasing’; it differs from its sibling רָצוֹן, favour; אָדוֹן, lord; רֹאשׁ, heads.",
+      "words": [
+        {
+          "strongs": "H8269",
+          "hebrew": "שַׂר",
+          "translit": "sar",
+          "english": "princes"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H7107",
+          "hebrew": "קָצַף",
+          "translit": "qâtsaph",
+          "english": "angry"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "return"
+        },
+        {
+          "strongs": "H4725",
+          "hebrew": "מָקוֹם",
+          "translit": "mâqôwm",
+          "english": "place"
+        },
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "appointed"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "go down"
+        },
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "battle"
+        },
+        {
+          "strongs": "H7854",
+          "hebrew": "שָׂטָן",
+          "translit": "sâṭân",
+          "english": "adversary"
+        },
+        {
+          "strongs": "H7521",
+          "hebrew": "רָצָה",
+          "translit": "râtsâh",
+          "english": "reconcile"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "lord"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "heads"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "Isn’t this David, of whom people sang to one another in dances, saying, ‘Saul has slain his thousands, and David his ten thousands?’”",
+      "understanding": "הִכָּה שָׁאוּל בַּאֲלָפָיו וְדָוִד בְּרִבְבֹתָיו, “Isn’t this David, of whom people sang to one another in dances, saying,\n‘Saul has slain his thousands,\nand David his ten thousands?’”” — דָּוִד, David — twice; עָנָה, sang — ‘answered’ in turn; מְחֹלָה (mecholah), from the Hebrew joy family: dances; it differs from its sibling שִׂמְחָה, gladness; שָׁאוּל, Saul; נָכָה (nakah), from the Hebrew kill family: slain; it differs from its sibling הָרַג, to kill; אֶלֶף, thousands; רְבָבָה (revavah), from the Hebrew multiply family: ten thousands — a myriad; it differs from its sibling רָבָה, to multiply. The song that made Saul jealous (18:7) now saves David from fighting Saul.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H6030",
+          "hebrew": "עָנָה",
+          "translit": "ʻânâh",
+          "english": "sang"
+        },
+        {
+          "strongs": "H4246",
+          "hebrew": "מְחֹלָה",
+          "translit": "mᵉchôlâh",
+          "english": "dances"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "slain"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousands"
+        },
+        {
+          "strongs": "H7233",
+          "hebrew": "רְבָבָה",
+          "translit": "rᵉbâbâh",
+          "english": "ten thousands"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Then Achish called David, and said to him, “As Yahweh lives, you have been upright, and your going out and your coming in with me in the army is good in my sight; for I have not found evil in you since the day of your coming to me to this day. Nevertheless, the lords don’t favor you.",
+      "understanding": "חַי־יְהוָה כִּי־יָשָׁר אַתָּה, “Then Achish called David, and said to him, “As Yahweh lives, you have been upright, and your going out and your coming in with me in the army is good in my sight; for I have not found evil in you since the day of your coming to me to this day. Nevertheless, the lords don’t favor you.” — יְהֹוָה, from the god-names family: Yahweh; אֲכִישׁ, Achish; קָרָא, called; דָּוִד, David; חַי (chai), from the Hebrew life family: lives; it differs from its sibling נֶפֶשׁ, a soul; יְהוָה — a Philistine king swears by Israel's God; יָשָׁר (yashar), from the Hebrew righteous family: upright — straight; it differs from its sibling צַדִּיק, righteous; יָצָא, going out; בּוֹא, coming in; מַחֲנֶה (machaneh), from the Hebrew camp family: army; it differs from its sibling חָנָה, to encamp; טוֹב (tov), from the Hebrew good family: good — and ‘favor’; it differs from its sibling יָטַב, to be good; עַיִן, sight; מָצָא, found; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling בְּלִיַּעַל, worthlessness; יוֹם (yom), from the Hebrew time family: day — twice; it differs from its sibling עֵת, a season; סֶרֶן, lords.",
+      "words": [
+        {
+          "strongs": "H397",
+          "hebrew": "אֲכִישׁ",
+          "translit": "ʼĂkîysh",
+          "english": "Achish"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "called"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "lives"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3477",
+          "hebrew": "יָשָׁר",
+          "translit": "yâshâr",
+          "english": "upright"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "going out"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "coming in"
+        },
+        {
+          "strongs": "H4264",
+          "hebrew": "מַחֲנֶה",
+          "translit": "machăneh",
+          "english": "army"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "sight"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "found"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H5633",
+          "hebrew": "סֶרֶן",
+          "translit": "çeren",
+          "english": "lords"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "favor"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Therefore now return, and go in peace, that you not displease the lords of the Philistines.”",
+      "understanding": "וְעַתָּה שׁוּב וְלֵךְ בְּשָׁלוֹם, “Therefore now return, and go in peace, that you not displease the lords of the Philistines.”” — שׁוּב (shuv), from the Hebrew return family: return; it differs from its sibling סוּר, to turn aside; הָלַךְ, go; שָׁלוֹם (shalom), from the Hebrew whole family: peace; it differs from its sibling שָׁלֵם, complete; רַע (ra), from the Hebrew evil family: displease — ‘do evil in the eyes of’; it differs from its sibling בְּלִיַּעַל, worthlessness; סֶרֶן, lords; פְּלִשְׁתִּי, Philistines.",
+      "words": [
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "return"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "go"
+        },
+        {
+          "strongs": "H7965",
+          "hebrew": "שָׁלוֹם",
+          "translit": "shâlôwm",
+          "english": "peace"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "displease"
+        },
+        {
+          "strongs": "H5633",
+          "hebrew": "סֶרֶן",
+          "translit": "çeren",
+          "english": "lords"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "David said to Achish, “But what have I done? What have you found in your servant so long as I have been before you to this day, that I may not go and fight against the enemies of my lord the king?”",
+      "understanding": "וְנִלְחַמְתִּי בְּאֹיְבֵי אֲדֹנִי הַמֶּלֶךְ, “David said to Achish, “But what have I done? What have you found in your servant so long as I have been before you to this day, that I may not go and fight against the enemies of my lord the king?”” — דָּוִד, David; אֲכִישׁ, Achish; עָשָׂה (asah), from the Hebrew create family: done; it differs from its sibling בָּרָא, to create; מָצָא, found; עֶבֶד (eved), from the Hebrew servant family: servant; it differs from its sibling אָמָה, a handmaid; יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, a season; בּוֹא, go; לָחַם (lacham), from the Hebrew war family: fight; it differs from its sibling מִלְחָמָה, battle; אֹיֵב (oyev), from the Hebrew enemy family: enemies; it differs from its sibling שָׂטָן, an adversary (v. 4); אָדוֹן, lord; מֶלֶךְ (melekh), from the Hebrew rule family: king — deliberately ambiguous: ‘my lord the king’ could mean Achish or Saul.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H397",
+          "hebrew": "אֲכִישׁ",
+          "translit": "ʼĂkîysh",
+          "english": "Achish"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "done"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "found"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "go"
+        },
+        {
+          "strongs": "H3898",
+          "hebrew": "לָחַם",
+          "translit": "lâcham",
+          "english": "fight"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "lord"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Achish answered David, “I know that you are good in my sight, as an angel of God. Notwithstanding the princes of the Philistines have said, ‘He shall not go up with us to the battle.’",
+      "understanding": "טוֹב אַתָּה בְּעֵינַי כְּמַלְאַךְ אֱלֹהִים, “Achish answered David, “I know that you are good in my sight, as an angel of God. Notwithstanding the princes of the Philistines have said, ‘He shall not go up with us to the battle.’” — אֲכִישׁ, Achish; עָנָה, answered; דָּוִד, David; יָדַע (yada), from the Hebrew know family: know; it differs from its sibling נָכַר, to recognise; טוֹב (tov), from the Hebrew good family: good; it differs from its sibling יָטַב, to be good; עַיִן, sight; מַלְאָךְ, angel — ‘messenger’; אֱלֹהִים (Elohim), from the god-names family: God; שַׂר, princes; פְּלִשְׁתִּי, Philistines; אָמַר, said; עָלָה, go up; מִלְחָמָה (milchamah), from the Hebrew war family: battle; it differs from its sibling לָחַם, to fight.",
+      "words": [
+        {
+          "strongs": "H397",
+          "hebrew": "אֲכִישׁ",
+          "translit": "ʼĂkîysh",
+          "english": "Achish"
+        },
+        {
+          "strongs": "H6030",
+          "hebrew": "עָנָה",
+          "translit": "ʻânâh",
+          "english": "answered"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "sight"
+        },
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "angel"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H8269",
+          "hebrew": "שַׂר",
+          "translit": "sar",
+          "english": "princes"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "go up"
+        },
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "battle"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Therefore now rise up early in the morning with the servants of your lord who have come with you; and as soon as you are up early in the morning, and have light, depart.”",
+      "understanding": "וְאוֹר לָכֶם וָלֵכוּ, “Therefore now rise up early in the morning with the servants of your lord who have come with you; and as soon as you are up early in the morning, and have light, depart.”” — שָׁכַם, rise up early — and ‘up early’; בֹּקֶר, morning — twice; עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling אָמָה, a handmaid; אָדוֹן, lord — Saul, Achish implies; בּוֹא, come; אוֹר (or), from the Hebrew darkness family: light — ‘when it is light for you’; it differs from its sibling חֹשֶׁךְ, darkness; הָלַךְ, depart.",
+      "words": [
+        {
+          "strongs": "H7925",
+          "hebrew": "שָׁכַם",
+          "translit": "shâkam",
+          "english": "rise up early"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "lord"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H215",
+          "hebrew": "אוֹר",
+          "translit": "ʼôwr",
+          "english": "light"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "depart"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "So David rose up early, he and his men, to depart in the morning, to return into the land of the Philistines, and the Philistines went up to Jezreel.",
+      "understanding": "וַיַּשְׁכֵּם דָּוִד, “So David rose up early, he and his men, to depart in the morning, to return into the land of the Philistines, and the Philistines went up to Jezreel.” — דָּוִד, David; שָׁכַם, rose up early; אֱנוֹשׁ (enosh), from the Hebrew man family: men; it differs from its sibling אִישׁ, a man; הָלַךְ, depart; בֹּקֶר, morning; שׁוּב (shuv), from the Hebrew return family: return; it differs from its sibling סוּר, to turn aside; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, soil; פְּלִשְׁתִּי, Philistines — twice; עָלָה, went up; יִזְרְעֶאל, Jezreel. David goes south; the Philistines go north to the battle that will kill Saul.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7925",
+          "hebrew": "שָׁכַם",
+          "translit": "shâkam",
+          "english": "rose up early"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "depart"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "return"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "went up"
+        },
+        {
+          "strongs": "H3157",
+          "hebrew": "יִזְרְעֵאל",
+          "translit": "Yizrᵉʻêʼl",
+          "english": "Jezreel"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "At the Back of the Column",
+      "verseRef": "v. 2-3",
+      "image": "See the Philistine army marching north in hundreds and thousands, and at the very back David's six hundred, carrying Philistine weapons toward Israel.",
+      "meaning": "“What about these Hebrews?” (v. 3)."
+    },
+    {
+      "title": "The Song That Saved Him",
+      "verseRef": "v. 5",
+      "image": "Picture the Philistine commanders remembering the women of Israel dancing and singing about David's ten thousands, and their suspicion hardening.",
+      "meaning": "“Saul has slain his thousands, and David his ten thousands?” (v. 5)."
+    },
+    {
+      "title": "Two Roads at Dawn",
+      "verseRef": "v. 10-11",
+      "image": "Imagine first light at Aphek: David's men turning south, while the Philistine army moves north toward Jezreel and Gilboa.",
+      "meaning": "“So David rose up early, he and his men, to depart in the morning” (v. 11)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Armies Gather (v. 1-2)",
+        "body": "The Philistines muster at Aphek; David marches at the rear with Achish."
+      },
+      {
+        "label": "The Commanders Object (v. 3-5)",
+        "body": "The Philistine princes refuse to fight beside a Hebrew who might turn against them."
+      },
+      {
+        "label": "Achish Sends David Away (v. 6-11)",
+        "body": "Achish praises David but sends him home; David leaves at dawn."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Trapped by His Own Lie",
+        "paragraphs": [
+          "David has lived sixteen months pretending to be Achish's loyal servant. Now the lie demands its price: he is marching with the Philistines against Israel, against Saul and Jonathan. There is no good way out. If he fights Israel, he betrays God's people; if he turns on the Philistines, he betrays the man who sheltered him.",
+          "David himself seems to have no plan. He even protests when sent away: “that I may not go and fight against the enemies of my lord the king?” (v. 8). His words are deliberately ambiguous, but he cannot escape by cleverness."
+        ]
+      },
+      {
+        "heading": "God Uses Enemies",
+        "paragraphs": [
+          "God's rescue comes through the suspicion of David's enemies. The princes ask, “What about these Hebrews?” (v. 3), and they fear David will become an ‘adversary’, a שָׂטָן, in the battle (v. 4). They remember the song: “Saul has slain his thousands, and David his ten thousands?” (v. 5). The song that once made Saul jealous now keeps David from fighting Saul.",
+          "David did not ask God for help in this chapter, and God helped him anyway. This is grace: God protecting His anointed from the consequences of his own poor decisions. As at the Rock of Parting (23:27-28), God uses the Philistines to turn David's path."
+        ]
+      },
+      {
+        "heading": "Praise from a Pagan",
+        "paragraphs": [
+          "Achish swears by Yahweh that David has been “upright” (v. 6), and says, “I know that you are good in my sight, as an angel of God.” (v. 9). There is irony here: the Philistine king trusts David completely, yet his trust rests on David's deception (27:10-12).",
+          "Achish sends him home with the words “return, and go in peace” (v. 7). David leaves at dawn, and the Philistines go north. The next chapter shows why God sent David back so quickly: his own town is burning."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "A Way of Escape",
+      "paragraphs": [
+        "Paul promises: “God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape” (1 Corinthians 10:13). God opened a door David could not open.",
+        "And Paul says, “We know that all things work together for good for those who love God, to those who are called according to his purpose.” (Romans 8:28). Even the Philistines' suspicion worked for David's good and for the kingdom God had promised."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "adversary",
+      "hebrew": "שָׂטָן",
+      "translit": "sâṭân",
+      "strongs": "H7854 (enemies אֹיֵב, ʼôyêb, H341)",
+      "verses": "v. 4",
+      "insight": "Strong's: “an opponent; especially (with the article prefixed) Satan, the arch-enemy of good” שָׂטָן (satan), from the Hebrew enemy family: an opponent, an accuser. The princes fear David will become a ‘satan’ in battle. Later the word becomes the name of the great Accuser (Job 1:6). It differs from its sibling אֹיֵב, an enemy."
+    },
+    {
+      "english": "reconcile",
+      "hebrew": "רָצָה",
+      "translit": "râtsâh",
+      "strongs": "H7521 (lord אָדוֹן, ʼâdôwn, H113)",
+      "verses": "v. 4",
+      "insight": "Strong's: “to be pleased with; specifically, to satisfy adebt” רָצָה (ratsah), from the Hebrew accept family: to be pleased with, to find acceptance. The princes think David would buy back Saul's favour with Philistine heads. The same verb is used when God accepts an offering. It differs from its sibling רָצוֹן, favour."
+    },
+    {
+      "english": "lords",
+      "hebrew": "סֶרֶן",
+      "translit": "çeren",
+      "strongs": "H5633 (princes שַׂר, sar, H8269)",
+      "verses": "v. 2, 6, 7",
+      "insight": "Strong's: “an axle; figuratively, a peer” סֶרֶן (seren): one of the five Philistine city-rulers. Achish was one king among equals, and the others outvoted him. God used their politics to free David."
+    },
+    {
+      "english": "Hebrews",
+      "hebrew": "עִבְרִי",
+      "translit": "ʻIbrîy",
+      "strongs": "H5680 (Philistines פְּלִשְׁתִּי, Pᵉlishtîy, H6430)",
+      "verses": "v. 3",
+      "insight": "Strong's: “an Eberite (i.e. Hebrew) or descendant of Eber” עִבְרִי (ivri): a Hebrew. Foreigners used the name for Israelites, sometimes with contempt (4:6, 14:11). However long David lived in Philistia, he was still a Hebrew in their eyes."
+    },
+    {
+      "english": "ten thousands",
+      "hebrew": "רְבָבָה",
+      "translit": "rᵉbâbâh",
+      "strongs": "H7233 (thousands אֶלֶף, ʼeleph, H505)",
+      "verses": "v. 5",
+      "insight": "Strong's: “abundance (in number), i.e. (specifically) a myriad (whether definite or indefinite)” רְבָבָה (revavah), from the Hebrew multiply family: a myriad. It differs from its sibling רָבָה, to multiply."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The Spirit opens ways of escape we cannot make ourselves.",
+    "items": [
+      {
+        "title": "Unasked Grace",
+        "body": "“Return, and go in peace” (v. 7). God sometimes rescues us before we even pray."
+      },
+      {
+        "title": "Enemies as Instruments",
+        "body": "“He shall not go up with us to the battle.” (v. 9). The Spirit can use opposition to protect us."
+      },
+      {
+        "title": "Your Past Speaks",
+        "body": "“David his ten thousands” (v. 5). What God did through you before can guard you later."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Your Traps",
+        "body": "Has a past compromise put you in a place where every option looks wrong?"
+      },
+      {
+        "title": "Your Closed Doors",
+        "body": "Is there a door God closed through other people that you resented, but which actually protected you?"
+      },
+      {
+        "title": "Your Witness",
+        "body": "Do outsiders see you as clearly belonging to God's people, as the princes saw David as a Hebrew (v. 3)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Thank Him for a Closed Door",
+        "body": "Write down one time God blocked your plans, and thank Him for what He spared you from."
+      },
+      {
+        "title": "Untangle a Compromise",
+        "body": "Ask God to show one compromise you need to leave, and take one step out of it this week."
+      }
+    ]
+  },
+  "prayerReflection": "“Faithful God, thank You for the ways of escape You make when I have walked into traps of my own making. Use even my opponents to guard me. Forgive my compromises, and bring me back to my own people and my own calling. Let me go in Your peace. Amen.”",
+  "storyConnections": [
+    {
+      "title": "The Rock of Parting",
+      "ref": "1 Samuel 23:26-28",
+      "relatedVerses": "v. 1-11",
+      "summary": "A Philistine raid calls Saul away just as he closes in on David."
+    },
+    {
+      "title": "Abraham Sent Away by Pharaoh",
+      "ref": "Genesis 12:17-20",
+      "relatedVerses": "v. 6-7",
+      "summary": "A foreign king discovers the truth and sends God's man away, protecting him from himself."
+    },
+    {
+      "title": "Paul's Way of Escape",
+      "ref": "Acts 23:12-24",
+      "relatedVerses": "v. 4-10",
+      "summary": "A plot is uncovered and a Roman commander sends God's servant away at night."
+    }
+  ]
+}
