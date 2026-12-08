@@ -3200,7 +3200,8 @@
         "mercy",
         "for nothing",
         "godly",
-        "favor"
+        "favor",
+        "uncle"
       ],
       "intro": "Hebrew describes God's love from several angles: choosing love, covenant loyalty, womb-deep compassion and undeserved favour. Zechariah 7:9 puts kindness and compassion side by side.",
       "members": [
@@ -3299,6 +3300,12 @@
           "sense": "תְּחִנָּה (techinnah) — favour, grace; also a plea for grace; from חָנַן ‘be gracious’.",
           "anchor": "Joshua 11:20",
           "en": "favor"
+        },
+        {
+          "strongs": "H1730",
+          "sense": "דּוֹד (dod) — a beloved one, lover, friend; also an uncle, a beloved relative.",
+          "anchor": "1 Samuel 10:14",
+          "en": "uncle"
         }
       ]
     },
@@ -3854,6 +3861,12 @@
           "sense": "נָגִיד (nagid) — a leader, prince, one who goes in front; a ruler appointed by another.",
           "anchor": "1 Samuel 9:16",
           "en": "prince"
+        },
+        {
+          "strongs": "H4410",
+          "sense": "מְלוּכָה (melukhah) — kingship, royal rule, the kingdom as office (from מָלַךְ, to reign).",
+          "anchor": "1 Samuel 10:16",
+          "en": "kingdom"
         }
       ]
     },
