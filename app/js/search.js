@@ -363,7 +363,9 @@ window.POPSearch = (function () {
       });
     });
 
+    res.setup = true;   /* jobs not counted yet: don't report "done" */
     render(res);
+    res.setup = false;
 
     /* the bigger searches need their data first */
     var wantText = nq.length >= 2 && !(res.ref && res.ref.kind !== 'book' && toks.length <= 3 && /\d/.test(q));
@@ -557,7 +559,7 @@ window.POPSearch = (function () {
     statusEl.innerHTML = busy
       ? '<span class="quill"></span> Searching ' + (S.notes ? 'the Bible text and study notes' : 'the Bible text') + '… ' + Math.round(100 * res.loaded / res.total) + '%'
       : (res.failed ? 'Some books could not be searched (offline?). ' : '') + (n ? n + ' result' + (n === 1 ? '' : 's') : '');
-    el.setAttribute('data-done', res.done || !res.total ? '1' : '0');
+    el.setAttribute('data-done', res.done || (!res.total && !res.setup) ? '1' : '0');
   }
 
   function chapterTitle(ref) {
