@@ -3997,6 +3997,12 @@
           "sense": "To live.",
           "anchor": "Exodus 33:20",
           "en": "live"
+        },
+        {
+          "strongs": "H5314",
+          "sense": "נָפַשׁ (naphash) — to take breath, to be refreshed.",
+          "anchor": "2 Samuel 16:14",
+          "en": "refreshed"
         }
       ]
     },
@@ -4202,6 +4208,12 @@
           "sense": "שָׁקַט (shaqat) — to be quiet, undisturbed; ‘the land had rest’ — peace after war, the refrain of Joshua and Judges.",
           "anchor": "Joshua 11:23",
           "en": "rest"
+        },
+        {
+          "strongs": "H3240",
+          "sense": "יָנַח (yanach) — to set down, to leave in place, to let alone; to cause to rest.",
+          "anchor": "2 Samuel 16:11",
+          "en": "Leave"
         }
       ]
     },
@@ -9560,6 +9572,38 @@
           "sense": "אָנַשׁ (anash) — to be frail, weak, desperately or incurably sick.",
           "anchor": "2 Samuel 12:15",
           "en": "very sick"
+        }
+      ]
+    },
+    {
+      "id": "weary-hebrew",
+      "name": "Weary & Faint",
+      "lang": "Hebrew",
+      "english": [
+        "weary",
+        "faint",
+        "famished",
+        "labored"
+      ],
+      "intro": "English ‘weary’ and ‘faint’ hide several Hebrew words. עָיֵף (ayeph) is to be exhausted, drained and thirsty, as Esau came in ‘famished’ (Genesis 25:29) and David's people came ‘weary’ to the Jordan (2 Samuel 16:14). יָעֵף (yaeph) pictures tiredness from a long, hard road, those ‘faint in the wilderness’ (2 Samuel 16:2). יָגַע (yaga) is to toil until one is worn out, the labour behind every harvest (Joshua 24:13).",
+      "members": [
+        {
+          "strongs": "H5889",
+          "sense": "עָיֵף (ayeph) — weary, exhausted, faint with thirst or hunger.",
+          "anchor": "2 Samuel 16:14",
+          "en": "weary"
+        },
+        {
+          "strongs": "H3287",
+          "sense": "יָעֵף (yaeph) — tired, faint from a long journey.",
+          "anchor": "2 Samuel 16:2",
+          "en": "faint"
+        },
+        {
+          "strongs": "H3021",
+          "sense": "יָגַע (yaga) — to toil, to labour until worn out; to be weary.",
+          "anchor": "Joshua 24:13",
+          "en": "labored"
         }
       ]
     },
