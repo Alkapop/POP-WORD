@@ -3180,6 +3180,12 @@
           "sense": "בְּלִיַּעַל (beliyyaal) — worthlessness, ‘no-profit’; ‘sons of Belial’ are good-for-nothing, wicked men. Paul uses Belial as a name for Satan (2 Corinthians 6:15).",
           "anchor": "Deuteronomy 13:13",
           "en": "wicked"
+        },
+        {
+          "strongs": "H7455",
+          "sense": "רֹעַ (roa) — badness, evil, wickedness of heart.",
+          "anchor": "1 Samuel 17:28",
+          "en": "naughtiness"
         }
       ]
     },
@@ -6591,6 +6597,12 @@
           "sense": "בָּחוּר (bachur) — a young man in his prime, literally ‘a chosen one’ (from בָּחַר, to choose).",
           "anchor": "1 Samuel 8:16",
           "en": "young men"
+        },
+        {
+          "strongs": "H1262",
+          "sense": "בָּרָה (barah) — to select, pick out; also to eat.",
+          "anchor": "1 Samuel 17:8",
+          "en": "Choose"
         }
       ]
     },
@@ -8179,6 +8191,41 @@
           "sense": "Hostility, enmity — the state of being enemies.",
           "anchor": "Numbers 35:21",
           "en": "hostility"
+        }
+      ]
+    },
+    {
+      "id": "war-hebrew",
+      "name": "War, Battle & Battle Line",
+      "lang": "Hebrew",
+      "english": [
+        "battle",
+        "war",
+        "fight",
+        "fighting",
+        "armies",
+        "ranks",
+        "army"
+      ],
+      "intro": "English ‘battle’, ‘fight’ and ‘army’ hide several Hebrew words. מִלְחָמָה (milchamah) is war or battle, the engagement itself: ‘the battle is Yahweh’s’ (1 Samuel 17:47). לָחַם (lacham) is the verb, to fight, wage war; it shares its letters with לֶחֶם, bread, as if war ‘devours’. מַעֲרָכָה (maarakhah) is an arrangement in rows, and so a battle line, an army drawn up for battle (and the rows of showbread). The camp where an army sleeps is the separate camp family (מַחֲנֶה), and ‘armies’ in the title Yahweh of Armies is צָבָא, a host.",
+      "members": [
+        {
+          "strongs": "H4421",
+          "sense": "מִלְחָמָה (milchamah) — war, battle, the fighting itself.",
+          "anchor": "1 Samuel 17:47",
+          "en": "battle"
+        },
+        {
+          "strongs": "H3898",
+          "sense": "לָחַם (lacham) — to fight, make war, do battle.",
+          "anchor": "1 Samuel 17:10",
+          "en": "fight"
+        },
+        {
+          "strongs": "H4634",
+          "sense": "מַעֲרָכָה (maarakhah) — an arrangement in rows; a battle line, an army drawn up.",
+          "anchor": "1 Samuel 17:10",
+          "en": "armies"
         }
       ]
     },
