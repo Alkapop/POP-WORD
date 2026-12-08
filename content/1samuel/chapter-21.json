@@ -1,0 +1,1163 @@
+{
+  "type": "chapterStudy",
+  "book": "1 Samuel",
+  "chapter": 21,
+  "chapterTitle": "Holy Bread and a Feigned Madness",
+  "themeTitle": "“There is none like that. Give it to me.”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Then David came to Nob to Ahimelech the priest. Ahimelech came to meet David trembling, and said to him, “Why are you alone, and no man with you?”",
+      "understanding": "וַיֶּחֱרַד אֲחִימֶלֶךְ לִקְרַאת דָּוִד, “Then David came to Nob to Ahimelech the priest. Ahimelech came to meet David trembling, and said to him, “Why are you alone, and no man with you?”” — דָּוִד, David — twice; בּוֹא, came — twice; נֹב, Nob — the city of priests near Jerusalem, where the tabernacle now stood after Shiloh; אֲחִימֶלֶךְ, Ahimelech — twice: great-grandson of Eli, perhaps the Ahijah of 14:3; כֹּהֵן (kohen), from the Hebrew priest family: priest; it differs from its sibling כָּהַן, to serve as priest; קִרְאָה, meet; חָרַד (charad), from the Hebrew fear family: trembling — the same shudder as at Bethlehem (16:4); it differs from its sibling יָרֵא, to fear; בַּד, alone; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling אָדָם, mankind.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H5011",
+          "hebrew": "נֹב",
+          "translit": "Nôb",
+          "english": "Nob"
+        },
+        {
+          "strongs": "H288",
+          "hebrew": "אֲחִימֶלֶךְ",
+          "translit": "ʼĂchîymelek",
+          "english": "Ahimelech"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H7125",
+          "hebrew": "קִרְאָה",
+          "translit": "qirʼâh",
+          "english": "meet"
+        },
+        {
+          "strongs": "H2729",
+          "hebrew": "חָרַד",
+          "translit": "chârad",
+          "english": "trembling"
+        },
+        {
+          "strongs": "H905",
+          "hebrew": "בַּד",
+          "translit": "bad",
+          "english": "alone"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "David said to Ahimelech the priest, “The king has commanded me to do something, and has said to me, ‘Let no one know anything about the business about which I send you, and what I have commanded you. I have sent the young men to a certain place.’",
+      "understanding": "הַמֶּלֶךְ צִוַּנִי דָבָר, “David said to Ahimelech the priest, “The king has commanded me to do something, and has said to me, ‘Let no one know anything about the business about which I send you, and what I have commanded you. I have sent the young men to a certain place.’” — דָּוִד, David; אֲחִימֶלֶךְ, Ahimelech; כֹּהֵן (kohen), from the Hebrew priest family: priest; מֶלֶךְ (melekh), from the Hebrew rule family: king — David claims Saul sent him: a lie; it differs from its sibling מָשַׁל, to rule; צָוָה, commanded — twice; דָּבָר (davar), from the Hebrew word family: something — and ‘business’; it differs from its sibling אִמְרָה, utterance; יָדַע (yada), from the Hebrew know family: know; it differs from its sibling נָכַר, to recognise; שָׁלַח, send; נַעַר (naar), from the Hebrew children family: young men; it differs from its sibling יֶלֶד, a child; מָקוֹם, place — ‘such and such a place’.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H288",
+          "hebrew": "אֲחִימֶלֶךְ",
+          "translit": "ʼĂchîymelek",
+          "english": "Ahimelech"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "something"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "send"
+        },
+        {
+          "strongs": "H5288",
+          "hebrew": "נַעַר",
+          "translit": "naʻar",
+          "english": "young men"
+        },
+        {
+          "strongs": "H4725",
+          "hebrew": "מָקוֹם",
+          "translit": "mâqôwm",
+          "english": "place"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Now therefore what is under your hand? Please give me five loaves of bread in my hand, or whatever is available.”",
+      "understanding": "תְּנָה בְיָדִי אוֹ הַנִּמְצָא, “Now therefore what is under your hand? Please give me five loaves of bread in my hand, or whatever is available.”” — יָד, hand — twice; נָתַן, give; חָמֵשׁ, five; לֶחֶם, bread — ‘five loaves of bread’; מָצָא, available — ‘whatever is found’. The fugitive king-elect is hungry.",
+      "words": [
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "give"
+        },
+        {
+          "strongs": "H2568",
+          "hebrew": "חָמֵשׁ",
+          "translit": "châmêsh",
+          "english": "five"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "available"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "The priest answered David, and said, “I have no common bread, but there is holy bread; if only the young men have kept themselves from women.”",
+      "understanding": "אֵין־לֶחֶם חֹל אֶל־תַּחַת יָדִי כִּי־אִם־לֶחֶם קֹדֶשׁ, “The priest answered David, and said, “I have no common bread, but there is holy bread; if only the young men have kept themselves from women.”” — כֹּהֵן (kohen), from the Hebrew priest family: priest; עָנָה, answered; דָּוִד, David; חֹל (chol), from the Hebrew holy family: common — ordinary, profane; with קֹדֶשׁ (qodesh), from the same holy family: holy — the two poles: common and holy (Leviticus 10:10); לֶחֶם, bread; נַעַר (naar), from the Hebrew children family: young men; שָׁמַר (shamar), from the Hebrew keep family: kept — guarded themselves; it differs from its sibling רָעָה, to shepherd; אִשָּׁה (ishshah), from the Hebrew man family: women; it differs from its sibling אִישׁ, a man. Soldiers on campaign kept themselves from sexual relations (Deuteronomy 23:9-10; 2 Samuel 11:11).",
+      "words": [
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H6030",
+          "hebrew": "עָנָה",
+          "translit": "ʻânâh",
+          "english": "answered"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H2455",
+          "hebrew": "חֹל",
+          "translit": "chôl",
+          "english": "common"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qôdesh",
+          "english": "holy"
+        },
+        {
+          "strongs": "H5288",
+          "hebrew": "נַעַר",
+          "translit": "naʻar",
+          "english": "young men"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "kept"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "women"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "David answered the priest, and said to him, “Truly, women have been kept from us as usual these three days. When I came out, the vessels of the young men were holy, though it was only a common journey. How much more then today shall their vessels be holy?”",
+      "understanding": "וַיְהִי כְלֵי־הַנְּעָרִים קֹדֶשׁ, “David answered the priest, and said to him, “Truly, women have been kept from us as usual these three days. When I came out, the vessels of the young men were holy, though it was only a common journey. How much more then today shall their vessels be holy?”” — דָּוִד, David; עָנָה, answered; כֹּהֵן (kohen), from the Hebrew priest family: priest; אִשָּׁה (ishshah), from the Hebrew man family: women; עָצַר, kept — restrained, held back; it differs from שָׁמַר (v. 4); יָצָא, came out; כְּלִי, vessels — their bags or bodies; נַעַר (naar), from the Hebrew children family: young men; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy — with חֹל (chol), from the same holy family: common — and קָדַשׁ (qadash), from the same holy family: holy — ‘be holy’: the noun, the opposite, and the verb; דֶּרֶךְ, journey; יוֹם (yom), from the Hebrew time family: today; it differs from its sibling עֵת, a season.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H6030",
+          "hebrew": "עָנָה",
+          "translit": "ʻânâh",
+          "english": "answered"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "women"
+        },
+        {
+          "strongs": "H6113",
+          "hebrew": "עָצָר",
+          "translit": "ʻâtsâr",
+          "english": "kept"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "came out"
+        },
+        {
+          "strongs": "H3627",
+          "hebrew": "כְּלִי",
+          "translit": "kᵉlîy",
+          "english": "vessels"
+        },
+        {
+          "strongs": "H5288",
+          "hebrew": "נַעַר",
+          "translit": "naʻar",
+          "english": "young men"
+        },
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qôdesh",
+          "english": "holy"
+        },
+        {
+          "strongs": "H2455",
+          "hebrew": "חֹל",
+          "translit": "chôl",
+          "english": "common"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "journey"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        },
+        {
+          "strongs": "H6942",
+          "hebrew": "קָדַשׁ",
+          "translit": "qâdash",
+          "english": "be holy"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "So the priest gave him holy bread; for there was no bread there but the show bread that was taken from before Yahweh, to put hot bread in the day when it was taken away.",
+      "understanding": "כִּי לֹא־הָיָה שָׁם לֶחֶם כִּי־אִם־לֶחֶם הַפָּנִים, “So the priest gave him holy bread; for there was no bread there but the show bread that was taken from before Yahweh, to put hot bread in the day when it was taken away.” — יְהֹוָה, from the god-names family: Yahweh; כֹּהֵן (kohen), from the Hebrew priest family: priest; נָתַן, gave; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy; it differs from its sibling חֹל, common; לֶחֶם, bread — four times; פָּנִים, show — ‘the bread of the Presence’, the twelve loaves set before Yahweh each Sabbath (Leviticus 24:5-9), and ‘before’; סוּר (sur), from the Hebrew return family: taken — removed; it differs from its sibling שׁוּב, to return; יְהוָה; שׂוּם, put; חֹם, hot; יוֹם (yom), from the Hebrew time family: day; לָקַח, taken away. The old loaves had just been replaced; they were for priests only (Leviticus 24:9), but mercy to the hungry outweighs the rule (Matthew 12:3-7).",
+      "words": [
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "gave"
+        },
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qôdesh",
+          "english": "holy"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "show"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "taken"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "put"
+        },
+        {
+          "strongs": "H2527",
+          "hebrew": "חֹם",
+          "translit": "chôm",
+          "english": "hot"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "taken away"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Now a certain man of the servants of Saul was there that day, detained before Yahweh; and his name was Doeg the Edomite, the best of the herdsmen who belonged to Saul.",
+      "understanding": "וְשָׁם אִישׁ מֵעַבְדֵי שָׁאוּל בַּיּוֹם הַהוּא נֶעְצָר לִפְנֵי יְהוָה, “Now a certain man of the servants of Saul was there that day, detained before Yahweh; and his name was Doeg the Edomite, the best of the herdsmen who belonged to Saul.” — יְהֹוָה, from the god-names family: Yahweh; אִישׁ (ish), from the Hebrew man family: man; עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling שִׁפְחָה, a maidservant; שָׁאוּל, Saul — twice; יוֹם (yom), from the Hebrew time family: day; עָצַר, detained — ‘held back before Yahweh’, perhaps under a vow or uncleanness; פָּנִים, before; יְהוָה; שֵׁם, name; דֹּאֵג, Doeg; אֱדֹמִי, Edomite — a foreigner from Esau's people; אַבִּיר, best — the mightiest, the chief; רָעָה (raah), from the Hebrew keep family: herdsmen — shepherds; it differs from its sibling שָׁמַר, to guard. One watching man will cost eighty-five lives (22:18).",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H6113",
+          "hebrew": "עָצָר",
+          "translit": "ʻâtsâr",
+          "english": "detained"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "before"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H1673",
+          "hebrew": "דֹּאֵג",
+          "translit": "Dôʼêg",
+          "english": "Doeg"
+        },
+        {
+          "strongs": "H130",
+          "hebrew": "אֱדֹמִי",
+          "translit": "ʼĔdômîy",
+          "english": "Edomite"
+        },
+        {
+          "strongs": "H47",
+          "hebrew": "אַבִּיר",
+          "translit": "ʼabbîyr",
+          "english": "best"
+        },
+        {
+          "strongs": "H7462",
+          "hebrew": "רָעָה",
+          "translit": "râʻâh",
+          "english": "herdsmen"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "David said to Ahimelech, “Isn’t there here under your hand spear or sword? For I have neither brought my sword nor my weapons with me, because the king’s business required haste.”",
+      "understanding": "כִּי־הָיָה דְבַר־הַמֶּלֶךְ נָחוּץ, “David said to Ahimelech, “Isn’t there here under your hand spear or sword? For I have neither brought my sword nor my weapons with me, because the king’s business required haste.”” — דָּוִד, David; אֲחִימֶלֶךְ, Ahimelech; יָד, hand; חֲנִית, spear; חֶרֶב, sword — twice; לָקַח, brought; כְּלִי, weapons; מֶלֶךְ (melekh), from the Hebrew rule family: king’s; דָּבָר (davar), from the Hebrew word family: business; נָחַץ, required haste — was urgent: the lie continues.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H288",
+          "hebrew": "אֲחִימֶלֶךְ",
+          "translit": "ʼĂchîymelek",
+          "english": "Ahimelech"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H2595",
+          "hebrew": "חֲנִית",
+          "translit": "chănîyth",
+          "english": "spear"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "brought"
+        },
+        {
+          "strongs": "H3627",
+          "hebrew": "כְּלִי",
+          "translit": "kᵉlîy",
+          "english": "weapons"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "business"
+        },
+        {
+          "strongs": "H5169",
+          "hebrew": "נָחַץ",
+          "translit": "nâchats",
+          "english": "required haste"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "The priest said, “Behold, the sword of Goliath the Philistine, whom you killed in the valley of Elah, is here wrapped in a cloth behind the ephod. If you would like to take that, take it; for there is no other except that here.” David said, “There is none like that. Give it to me.”",
+      "understanding": "חֶרֶב גָּלְיָת הַפְּלִשְׁתִּי, “The priest said, “Behold, the sword of Goliath the Philistine, whom you killed in the valley of Elah, is here wrapped in a cloth behind the ephod. If you would like to take that, take it; for there is no other except that here.”\nDavid said, “There is none like that. Give it to me.”” — כֹּהֵן (kohen), from the Hebrew priest family: priest; חֶרֶב, sword; גׇּלְיַת, Goliath; פְּלִשְׁתִּי, Philistine; נָכָה (nakah), from the Hebrew kill family: killed; it differs from its sibling הָרַג, to slay; עֵמֶק, valley; אֵלָה, Elah; לוּט, wrapped; שִׂמְלָה (simlah), from the Hebrew garment family: cloth; it differs from its sibling בֶּגֶד, a garment; אֵפוֹד, ephod — the priestly vest used for inquiring of God; the giant's sword was kept as a trophy of God's victory; לָקַח, take — twice; דָּוִד, David; נָתַן, Give. The weapon of the past victory is given to David again.",
+      "words": [
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priest"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        },
+        {
+          "strongs": "H1555",
+          "hebrew": "גׇּלְיַת",
+          "translit": "Golyath",
+          "english": "Goliath"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistine"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "killed"
+        },
+        {
+          "strongs": "H6010",
+          "hebrew": "עֵמֶק",
+          "translit": "ʻêmeq",
+          "english": "valley"
+        },
+        {
+          "strongs": "H425",
+          "hebrew": "אֵלָה",
+          "translit": "ʼÊlâh",
+          "english": "Elah"
+        },
+        {
+          "strongs": "H3874",
+          "hebrew": "לוּט",
+          "translit": "lûwṭ",
+          "english": "wrapped"
+        },
+        {
+          "strongs": "H8071",
+          "hebrew": "שִׂמְלָה",
+          "translit": "simlâh",
+          "english": "cloth"
+        },
+        {
+          "strongs": "H646",
+          "hebrew": "אֵפוֹד",
+          "translit": "ʼêphôwd",
+          "english": "ephod"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "take"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "Give"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "David arose, and fled that day for fear of Saul, and went to Achish the king of Gath.",
+      "understanding": "וַיָּבֹא אֶל־אָכִישׁ מֶלֶךְ גַּת, “David arose, and fled that day for fear of Saul, and went to Achish the king of Gath.” — דָּוִד, David; קוּם, arose; בָּרַח (barach), from the Hebrew flee family: fled; it differs from its sibling נוּס, to flee in defeat; יוֹם (yom), from the Hebrew time family: day; פָּנִים, for fear of — ‘from the face of’; שָׁאוּל, Saul; בּוֹא, went; אָכִישׁ, Achish; מֶלֶךְ (melekh), from the Hebrew rule family: king; גַּת, Gath — Goliath's home town, and David carries Goliath's sword.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "arose"
+        },
+        {
+          "strongs": "H1272",
+          "hebrew": "בָּרַח",
+          "translit": "bârach",
+          "english": "fled"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "for fear of"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "went"
+        },
+        {
+          "strongs": "H397",
+          "hebrew": "אֲכִישׁ",
+          "translit": "ʼĂkîysh",
+          "english": "Achish"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1661",
+          "hebrew": "גַּת",
+          "translit": "Gath",
+          "english": "Gath"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "The servants of Achish said to him, “Isn’t this David the king of the land? Didn’t they sing to one another about him in dances, saying, ‘Saul has slain his thousands, and David his ten thousands?’”",
+      "understanding": "הֲלוֹא־זֶה דָוִד מֶלֶךְ הָאָרֶץ, “The servants of Achish said to him, “Isn’t this David the king of the land? Didn’t they sing to one another about him in dances, saying,\n‘Saul has slain his thousands,\nand David his ten thousands?’”” — עֶבֶד (eved), from the Hebrew servant family: servants; אָכִישׁ, Achish; דָּוִד, David — twice; מֶלֶךְ (melekh), from the Hebrew rule family: king — the Philistines call David ‘king of the land’; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, soil; עָנָה, sing; מְחֹלָה (mecholah), from the Hebrew joy family: dances; it differs from its sibling שִׂמְחָה, joy; שָׁאוּל, Saul; נָכָה (nakah), from the Hebrew kill family: slain; אֶלֶף, thousands; רְבָבָה, ten thousands. The song that made Saul jealous now endangers David.",
+      "words": [
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H397",
+          "hebrew": "אֲכִישׁ",
+          "translit": "ʼĂkîysh",
+          "english": "Achish"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H6030",
+          "hebrew": "עָנָה",
+          "translit": "ʻânâh",
+          "english": "sing"
+        },
+        {
+          "strongs": "H4246",
+          "hebrew": "מְחֹלָה",
+          "translit": "mᵉchôlâh",
+          "english": "dances"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "slain"
+        },
+        {
+          "strongs": "H505",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
+          "english": "thousands"
+        },
+        {
+          "strongs": "H7233",
+          "hebrew": "רְבָבָה",
+          "translit": "rᵉbâbâh",
+          "english": "ten thousands"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "David laid up these words in his heart, and was very afraid of Achish the king of Gath.",
+      "understanding": "וַיָּשֶׂם דָּוִד אֶת־הַדְּבָרִים הָאֵלֶּה בִּלְבָבוֹ, “David laid up these words in his heart, and was very afraid of Achish the king of Gath.” — דָּוִד, David; שׂוּם, laid — ‘put these words in his heart’; דָּבָר (davar), from the Hebrew word family: words; לֵבָב (levav), from the Hebrew heart family: heart; it differs from its sibling לֵב only in form; יָרֵא (yare), from the Hebrew fear family: afraid — the giant-slayer is afraid; it differs from its sibling חָרַד, to tremble; מְאֹד, very; אָכִישׁ, Achish; מֶלֶךְ (melekh), from the Hebrew rule family: king; גַּת, Gath. Psalm 56 is titled for this moment: ‘when the Philistines seized him in Gath’.",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "laid"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "afraid"
+        },
+        {
+          "strongs": "H3966",
+          "hebrew": "מְאֹד",
+          "translit": "mᵉʼôd",
+          "english": "very"
+        },
+        {
+          "strongs": "H397",
+          "hebrew": "אֲכִישׁ",
+          "translit": "ʼĂkîysh",
+          "english": "Achish"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1661",
+          "hebrew": "גַּת",
+          "translit": "Gath",
+          "english": "Gath"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "He changed his behavior before them, and pretended to be insane in their hands, and scribbled on the doors of the gate, and let his spittle fall down on his beard.",
+      "understanding": "וַיְשַׁנּוֹ אֶת־טַעְמוֹ בְּעֵינֵיהֶם וַיִּתְהֹלֵל בְּיָדָם, “He changed his behavior before them, and pretended to be insane in their hands, and scribbled on the doors of the gate, and let his spittle fall down on his beard.” — שָׁנָה, changed; טַעַם (taam), from the Hebrew wisdom family: behavior — his ‘taste’, his good sense; it differs from its sibling חָכְמָה, wisdom: he hides his sense; עַיִן, before them — ‘in their eyes’; הָלַל (halal), from the Hebrew praise family: pretended to be insane — the same verb as ‘praise’ (hallelujah), here in a form meaning to act wildly, to rave; it differs from its sibling יָדָה, to give thanks; יָד, hands; תָּוָה, scribbled — made marks; דֶּלֶת, doors; שַׁעַר, gate; רִיר, spittle; יָרַד, fall down; זָקָן, beard. Psalm 34 is titled for this escape.",
+      "words": [
+        {
+          "strongs": "H8138",
+          "hebrew": "שָׁנָה",
+          "translit": "shânâh",
+          "english": "changed"
+        },
+        {
+          "strongs": "H2940",
+          "hebrew": "טַעַם",
+          "translit": "ṭaʻam",
+          "english": "behavior"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "before them"
+        },
+        {
+          "strongs": "H1984",
+          "hebrew": "הָלַל",
+          "translit": "hâlal",
+          "english": "pretended to be insane"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hands"
+        },
+        {
+          "strongs": "H8427",
+          "hebrew": "תָּוָה",
+          "translit": "tâvâh",
+          "english": "scribbled"
+        },
+        {
+          "strongs": "H1817",
+          "hebrew": "דֶּלֶת",
+          "translit": "deleth",
+          "english": "doors"
+        },
+        {
+          "strongs": "H8179",
+          "hebrew": "שַׁעַר",
+          "translit": "shaʻar",
+          "english": "gate"
+        },
+        {
+          "strongs": "H7388",
+          "hebrew": "רִיר",
+          "translit": "rîyr",
+          "english": "spittle"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "fall down"
+        },
+        {
+          "strongs": "H2206",
+          "hebrew": "זָקָן",
+          "translit": "zâqân",
+          "english": "beard"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "Then Achish said to his servants, “Look, you see the man is insane. Why then have you brought him to me?",
+      "understanding": "הִנֵּה תִרְאוּ אִישׁ מִשְׁתַּגֵּעַ, “Then Achish said to his servants, “Look, you see the man is insane. Why then have you brought him to me?” — אָכִישׁ, Achish; עֶבֶד (eved), from the Hebrew servant family: servants; רָאָה (raah), from the Hebrew see family: see; it differs from its sibling נָבַט, to gaze; אִישׁ (ish), from the Hebrew man family: man; שָׁגַע, insane — raving; בּוֹא, brought.",
+      "words": [
+        {
+          "strongs": "H397",
+          "hebrew": "אֲכִישׁ",
+          "translit": "ʼĂkîysh",
+          "english": "Achish"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7696",
+          "hebrew": "שָׁגַע",
+          "translit": "shâgaʻ",
+          "english": "insane"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "brought"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "Do I lack madmen, that you have brought this fellow to play the madman in my presence? Should this fellow come into my house?”",
+      "understanding": "חֲסַר מְשֻׁגָּעִים אָנִי, “Do I lack madmen, that you have brought this fellow to play the madman in my presence? Should this fellow come into my house?”” — חָסֵר, lack; שָׁגַע, madmen — and ‘play the madman’; בּוֹא, brought — and ‘come’; פָּנִים, presence; בַּיִת, house. Achish's dry joke saves David: the Philistines do not take the ‘madman’ seriously.",
+      "words": [
+        {
+          "strongs": "H2638",
+          "hebrew": "חָסֵר",
+          "translit": "châçêr",
+          "english": "lack"
+        },
+        {
+          "strongs": "H7696",
+          "hebrew": "שָׁגַע",
+          "translit": "shâgaʻ",
+          "english": "madmen"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "brought"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "presence"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Bread from the Holy Table",
+      "verseRef": "v. 3-6",
+      "image": "See the old priest lifting the twelve loaves from before Yahweh, still faintly warm, and placing them in the hands of a hungry fugitive.",
+      "meaning": "“So the priest gave him holy bread” (v. 6)."
+    },
+    {
+      "title": "The Watching Edomite",
+      "verseRef": "v. 7",
+      "image": "Picture a silent man in the shadow of the sanctuary, Saul's chief herdsman, missing nothing.",
+      "meaning": "“His name was Doeg the Edomite” (v. 7)."
+    },
+    {
+      "title": "Spittle on the Beard",
+      "verseRef": "v. 12-15",
+      "image": "Imagine the hero of Israel clawing marks on the gate of Gath, drool running into his beard, while the king who could have killed him rolls his eyes.",
+      "meaning": "“Do I lack madmen, that you have brought this fellow to play the madman in my presence?” (v. 15)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "David at Nob (v. 1-6)",
+        "body": "David lies to Ahimelech and receives the holy bread."
+      },
+      {
+        "label": "Doeg Watching (v. 7)",
+        "body": "Saul's chief herdsman sees everything."
+      },
+      {
+        "label": "Goliath's Sword (v. 8-9)",
+        "body": "David takes the giant's sword kept behind the ephod."
+      },
+      {
+        "label": "David in Gath (v. 10-15)",
+        "body": "Recognised by Achish's servants, David pretends to be mad and escapes."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "A Lie at the Sanctuary",
+        "paragraphs": [
+          "Alone and hungry, David comes to Nob, where the priests now serve. Ahimelech trembles: “Why are you alone, and no man with you?” (v. 1). David answers with a lie: the king has sent him on a secret mission. He asks for bread and later for a weapon, adding that ‘the king’s business required haste’ (v. 8).",
+          "Scripture does not hide David's sin. The lie seems small and clever, but a man named Doeg is watching (v. 7). In the next chapter eighty-five priests and their families will die. David himself will confess: “I am responsible for the death of all the persons of your father’s house.” (22:22). Even God's anointed is not above His truth, and our lies have consequences for others."
+        ]
+      },
+      {
+        "heading": "Holy Bread for the Hungry",
+        "paragraphs": [
+          "Ahimelech has only the bread of the Presence, the twelve loaves set before Yahweh each Sabbath and then eaten by the priests in a holy place (Leviticus 24:5-9). He asks only that the men have kept themselves ceremonially clean, and he gives it. Common and holy are the two categories God gave Israel to distinguish (Leviticus 10:10).",
+          "Jesus defended this act: “Haven’t you read what David did, when he was hungry, and those who were with him; how he entered into God’s house, and ate the show bread, which was not lawful for him to eat, neither for those who were with him, but only for the priests?” (Matthew 12:3-4). God's ceremonial laws serve human life; mercy to the hungry is the law's true aim. Mark says it happened ‘at the time of Abiathar the high priest’ (Mark 2:26); Abiathar was Ahimelech's son, the one who survived (22:20) and became David's famous high priest, so the phrase points to his era."
+        ]
+      },
+      {
+        "heading": "Goliath's Sword and Goliath's Town",
+        "paragraphs": [
+          "David asks for a weapon. The only one is Goliath's sword, wrapped in a cloth behind the ephod. “There is none like that. Give it to me.” (v. 9). The trophy of God's victory becomes David's weapon in exile.",
+          "Then, in fear, David runs to Gath, Goliath's own city, carrying Goliath's sword. The servants recognise him: “Isn’t this David the king of the land?” (v. 11). The song that made Saul jealous now puts David in danger. David, who did not fear the giant, “was very afraid of Achish the king of Gath.” (v. 12)."
+        ]
+      },
+      {
+        "heading": "Praise and Madness",
+        "paragraphs": [
+          "David pretends to be mad. The Hebrew verb is הָלַל, the word for praise, here in a form meaning to act wildly. He scratches the gate and lets spit run into his beard. Achish's scorn saves him: “Do I lack madmen?” (v. 15).",
+          "From this low moment come two psalms. Psalm 56 is titled ‘when the Philistines seized him in Gath’, and Psalm 34 is titled for the time he ‘pretended to be insane’: ‘I sought Yahweh, and he answered me, and delivered me from all my fears’. The man who played the madman before Achish learned to praise God for his rescue."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The Lord of the Sabbath",
+      "paragraphs": [
+        "Jesus used this chapter to show that God desires mercy: “The Sabbath was made for man, not man for the Sabbath.” (Mark 2:27). He is the true Bread of the Presence, given not only to priests but to all who hunger.",
+        "And David's weakness reminds us that even God's chosen king needed a greater Son of David who would never lie, never fear and never fail."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "holy",
+      "hebrew": "קֹדֶשׁ",
+      "translit": "qôdesh",
+      "strongs": "H6944 (common חֹל, chôl, H2455)",
+      "verses": "v. 4, 5, 6",
+      "insight": "Strong's: “a sacred place or thing; rarely abstract, sanctity” קֹדֶשׁ (qodesh), from the Hebrew holy family: holiness, a holy thing. Its sibling חֹל is the common, ordinary; קָדַשׁ is the verb, to be holy. The priest gives holy bread to meet human need."
+    },
+    {
+      "english": "pretended to be insane",
+      "hebrew": "הָלַל",
+      "translit": "hâlal",
+      "strongs": "H1984 (insane שָׁגַע, shâgaʻ, H7696)",
+      "verses": "v. 13",
+      "insight": "Strong's: “to be clear (orig. of sound, but usually of color); to shine; hence, to make ashow, to boast; and thus to be (clamorously) foolish; to rave; causatively, to celebrate; also to stultify” הָלַל (halal), from the Hebrew praise family: to shine, boast, praise; in one form, to rave. The same verb gives ‘hallelujah’. David's madness in Gath later becomes his praise in Psalm 34."
+    },
+    {
+      "english": "behavior",
+      "hebrew": "טַעַם",
+      "translit": "ṭaʻam",
+      "strongs": "H2940 (changed שָׁנָה, shânâh, H8138)",
+      "verses": "v. 13",
+      "insight": "Strong's: “properly, a taste, i.e. (figuratively) perception; by implication, intelligence; transitively, a mandate” טַעַם (taam), from the Hebrew wisdom family: taste, discernment, good sense. David ‘changed his sense’, hiding his wisdom behind madness. Psalm 34 says, ‘Oh taste and see that Yahweh is good’."
+    },
+    {
+      "english": "detained",
+      "hebrew": "עָצָר",
+      "translit": "ʻâtsâr",
+      "strongs": "H6113 (before פָּנִים, pânîym, H6440)",
+      "verses": "v. 5, 7",
+      "insight": "Strong's: “to inclose; by analogy, to hold back; also to maintain, rule, assemble” עָצַר (atsar): to hold back, restrain. The men ‘were kept’ from women (v. 5); Doeg was ‘held back before Yahweh’ (v. 7), perhaps by a vow. A man detained at the sanctuary becomes the informer."
+    },
+    {
+      "english": "priest",
+      "hebrew": "כֹּהֵן",
+      "translit": "kôhên",
+      "strongs": "H3548 (ephod אֵפוֹד, ʼêphôwd, H646)",
+      "verses": "v. 1, 2, 4, 5, 6, 9",
+      "insight": "Strong's: “literally one officiating, a priest; also (by courtesy) an acting priest (although a layman)” כֹּהֵן (kohen), from the Hebrew priest family: a priest. Ahimelech, of Eli's line, keeps the sanctuary at Nob. His kindness to David will cost his life."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The Spirit leads us into truth and into mercy.",
+    "items": [
+      {
+        "title": "Truth Matters",
+        "body": "David's lie at Nob led to deaths (22:22). The Spirit of truth calls us to honesty even under pressure."
+      },
+      {
+        "title": "Mercy over Ritual",
+        "body": "“So the priest gave him holy bread” (v. 6). The Spirit teaches us that God's laws serve love."
+      },
+      {
+        "title": "From Fear to Praise",
+        "body": "“David laid up these words in his heart, and was very afraid of Achish the king of Gath.” (v. 12). The Spirit turns our worst moments into songs of deliverance."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Your Small Lies",
+        "body": "Are you telling ‘necessary’ untruths that could harm others later (v. 2, 8)?"
+      },
+      {
+        "title": "Your Fear",
+        "body": "Where have you run, out of fear, into a more dangerous place (v. 10)?"
+      },
+      {
+        "title": "Your Mercy",
+        "body": "Do you put rules ahead of the real needs of hungry people (v. 6)?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Tell the Truth",
+        "body": "This week, correct one untruth you have told, even a small one."
+      },
+      {
+        "title": "Pray Psalm 34",
+        "body": "Read Psalm 34, written after this chapter, and thank God for one rescue in your life."
+      }
+    ]
+  },
+  "prayerReflection": "“Yahweh, You fed David with holy bread when he was hungry and alone. Forgive my lies and the fear that drives me into danger. Make me truthful, so that others are not harmed by my sin. Thank You for Jesus, the true Bread from heaven, given for me. When I am afraid, teach me to seek You, and turn my fears into praise. Amen.”",
+  "storyConnections": [
+    {
+      "title": "The Bread of the Presence",
+      "ref": "Leviticus 24:5-9",
+      "relatedVerses": "v. 4-6",
+      "summary": "The twelve loaves set before Yahweh every Sabbath, eaten by the priests in a holy place."
+    },
+    {
+      "title": "Abraham's Half-Truth",
+      "ref": "Genesis 20:1-13",
+      "relatedVerses": "v. 2, 13",
+      "summary": "Another man of faith lies out of fear among foreigners, and God still protects him."
+    },
+    {
+      "title": "Jesus and the Grain Fields",
+      "ref": "Matthew 12:1-8",
+      "relatedVerses": "v. 6",
+      "summary": "Jesus cites David eating the holy bread to show that God desires mercy."
+    }
+  ]
+}
