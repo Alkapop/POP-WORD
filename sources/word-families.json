@@ -4877,6 +4877,12 @@
           "sense": "To wave — to move an offering to and fro before Yahweh.",
           "anchor": "Leviticus 7:30",
           "en": "waved"
+        },
+        {
+          "strongs": "H5258",
+          "sense": "נָסַךְ (nasakh) — to pour out, especially a drink offering; to cast metal.",
+          "anchor": "2 Samuel 23:16",
+          "en": "poured"
         }
       ]
     },
@@ -6607,6 +6613,12 @@
           "sense": "A saying, an utterance, speech.",
           "anchor": "Genesis 4:23",
           "en": "speech"
+        },
+        {
+          "strongs": "H4405",
+          "sense": "מִלָּה (millah) — a word, a speech, an utterance; a poetic word for what is said.",
+          "anchor": "2 Samuel 23:2",
+          "en": "word"
         }
       ]
     },
@@ -7074,6 +7086,32 @@
           "sense": "רְבִיבִים (revivim): showers, abundant drops of rain",
           "anchor": "Deuteronomy 32:2",
           "en": "showers"
+        }
+      ]
+    },
+    {
+      "id": "sprout-hebrew",
+      "name": "Sprout & Branch",
+      "lang": "Hebrew",
+      "english": [
+        "grow",
+        "Branch",
+        "sprouted",
+        "spring"
+      ],
+      "intro": "English ‘grow’, ‘spring up’ and ‘Branch’ hide one Hebrew root. צָמַח (tsamach) is to sprout, to spring up, as God made every tree ‘to grow’ in Eden (Genesis 2:9) and as David hopes God will make his house sprout (2 Samuel 23:5). צֶמַח (tsemach) is the sprout itself, and the prophets use it as a name for the coming King: ‘my servant, the Branch’ (Zechariah 3:8), the man who will build Yahweh’s temple (Zechariah 6:12).",
+      "members": [
+        {
+          "strongs": "H6779",
+          "sense": "צָמַח (tsamach) — to sprout, spring up, grow; to cause to grow.",
+          "anchor": "Genesis 2:9",
+          "en": "grow"
+        },
+        {
+          "strongs": "H6780",
+          "sense": "צֶמַח (tsemach) — a sprout, a growth; the Branch, a title of the Messiah.",
+          "anchor": "Zechariah 3:8",
+          "en": "Branch"
         }
       ]
     },
@@ -9048,6 +9086,12 @@
           "sense": "זָמַר (zamar) — to make music, to sing praise with instruments; paired with שִׁיר in Deborah's song: ‘I will sing … I will sing praise’.",
           "anchor": "Judges 5:3",
           "en": "sing praise"
+        },
+        {
+          "strongs": "H2158",
+          "sense": "זָמִיר (zamir) — a song, a psalm; ‘the sweet psalmist’, one who sings.",
+          "anchor": "2 Samuel 23:1",
+          "en": "psalmist"
         }
       ]
     },
