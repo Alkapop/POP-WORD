@@ -5467,7 +5467,8 @@
         "trembling",
         "pangs",
         "tremble",
-        "melted"
+        "melted",
+        "troubled"
       ],
       "intro": "Hebrew has many words for fear. יָרֵא (yare) is the common verb: to be afraid — and also to revere, as in ‘the fear of the LORD’. מוֹרָא (mora) is fear, awe, the fear something inspires. חַת (chath) is dread, terror that shatters. פַּחַד (pachad) is sudden alarm, trembling — Jacob even calls God ‘the Fear of Isaac’ (31:42). אֵימָה (eymah) is terror, horror, like the darkness that fell on Abram (15:12).",
       "members": [
@@ -5602,6 +5603,12 @@
           "sense": "חֲרָדָה (charadah) — trembling, terror, anxiety (from חָרַד, to tremble).",
           "anchor": "1 Samuel 14:15",
           "en": "trembling"
+        },
+        {
+          "strongs": "H1204",
+          "sense": "בָּעַת (baat) — to terrify, frighten, overwhelm with dread.",
+          "anchor": "1 Samuel 16:14",
+          "en": "troubled"
         }
       ]
     },
@@ -7080,7 +7087,8 @@
         "exalt",
         "proudly",
         "high",
-        "haughty"
+        "haughty",
+        "height"
       ],
       "intro": "English ‘exalt’ and ‘lift up’ hide several Hebrew words. רוּם (rum) is to be high or to raise up: God exalts the horn of the humble and lifts the needy from the dust (1 Samuel 2:7-8). גָּבַהּ (gavah) is to be high, and often to be lofty in heart, proud; its adjective גָּבֹהַּ (gavoah) is tall or haughty. Scripture sets them against the words for bringing low (שָׁפֵל, in the humble family): God brings down the proud and raises up the lowly.",
       "members": [
@@ -7101,6 +7109,12 @@
           "sense": "גָּבֹהַּ (gavoah) — high, tall; lofty, proud, arrogant.",
           "anchor": "1 Samuel 2:3",
           "en": "proudly"
+        },
+        {
+          "strongs": "H1363",
+          "sense": "גֹּבַהּ (govah) — height, loftiness; and so pride, haughtiness.",
+          "anchor": "1 Samuel 16:7",
+          "en": "height"
         }
       ]
     },
@@ -7437,6 +7451,58 @@
           "sense": "חָזוֹן (chazon) — a vision, a revelation seen by a prophet; an oracle.",
           "anchor": "1 Samuel 3:1",
           "en": "visions"
+        }
+      ]
+    },
+    {
+      "id": "see-hebrew",
+      "name": "See, Look & Appearance",
+      "lang": "Hebrew",
+      "english": [
+        "see",
+        "saw",
+        "seen",
+        "look",
+        "looks",
+        "looked",
+        "provide",
+        "provided",
+        "sight",
+        "appearance",
+        "form",
+        "face"
+      ],
+      "intro": "English ‘see’, ‘look’ and ‘appearance’ hide several Hebrew words. רָאָה (raah) is the common word to see, perceive, look at; it can also mean ‘to see to’, provide: ‘Yahweh Will Provide’ (Genesis 22:14) and ‘I have provided a king’ (1 Samuel 16:1) are both ‘I have seen’. נָבַט (navat) is to look intently, gaze at: ‘Don’t look on his face’ (1 Samuel 16:7). מַרְאֶה (mareh) is what is seen, the sight or outward appearance; רֳאִי (roi) is looks, appearance; תֹּאַר (toar) is form, figure, shapeliness. The great verse is 1 Samuel 16:7: man looks at what is before the eyes, Yahweh sees the heart. Seeing in a vision is the separate vision family (חָזָה).",
+      "members": [
+        {
+          "strongs": "H7200",
+          "sense": "רָאָה (raah) — to see, look, perceive, consider; also to see to, provide.",
+          "anchor": "1 Samuel 16:7",
+          "en": "see"
+        },
+        {
+          "strongs": "H5027",
+          "sense": "נָבַט (navat) — to look intently, gaze at, regard.",
+          "anchor": "1 Samuel 16:7",
+          "en": "look"
+        },
+        {
+          "strongs": "H4758",
+          "sense": "מַרְאֶה (mareh) — sight, appearance, what is seen; a vision.",
+          "anchor": "Genesis 2:9",
+          "en": "sight"
+        },
+        {
+          "strongs": "H7210",
+          "sense": "רֳאִי (roi) — looks, appearance; sight, a spectacle.",
+          "anchor": "1 Samuel 16:12",
+          "en": "appearance"
+        },
+        {
+          "strongs": "H8389",
+          "sense": "תֹּאַר (toar) — form, outline, figure; good looks.",
+          "anchor": "Genesis 29:17",
+          "en": "form"
         }
       ]
     },
