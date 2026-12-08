@@ -1,0 +1,1780 @@
+{
+  "type": "chapterStudy",
+  "book": "2 Samuel",
+  "chapter": 2,
+  "chapterTitle": "King in Hebron, War at Gibeon",
+  "themeTitle": "“Shall the sword devour forever?”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "After this, David inquired of Yahweh, saying, “Shall I go up into any of the cities of Judah?” Yahweh said to him, “Go up.” David said, “Where shall I go up?” He said, “To Hebron.”",
+      "understanding": "וַיִּשְׁאַל דָּוִד בַּיהוָה, “After this, David inquired of Yahweh, saying, “Shall I go up into any of the cities of Judah?”\nYahweh said to him, “Go up.”\nDavid said, “Where shall I go up?”\nHe said, “To Hebron.”” — יְהֹוָה, from the god-names family: Yahweh; דָּוִד, David — three times; שָׁאַל (shaal), from the Hebrew ask family: inquired — David asks God before he moves, unlike Saul; it differs from its sibling שְׁאֵלָה, a request; עָלָה, go up — three times; עִיר, cities; יְהוּדָה, Judah; חֶבְרוֹן, Hebron — the town of Abraham's burial place (Genesis 23:19).",
+      "words": [
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7592",
+          "hebrew": "שָׁאַל",
+          "translit": "shâʼal",
+          "english": "inquired"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "go up"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "cities"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H2275",
+          "hebrew": "חֶבְרוֹן",
+          "translit": "Chebrôwn",
+          "english": "Hebron"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "So David went up there with his two wives, Ahinoam the Jezreelitess, and Abigail the wife of Nabal the Carmelite.",
+      "understanding": "וּשְׁתֵּי נָשָׁיו, “So David went up there with his two wives, Ahinoam the Jezreelitess, and Abigail the wife of Nabal the Carmelite.” — עָלָה, went up; אִשָּׁה (ishshah), from the Hebrew man family: wives; it differs from its sibling אִישׁ, a man; אֲחִינֹעַם, Ahinoam; יִזְרְעֵאלִית, Jezreelitess; אֲבִיגַיִל, Abigail; נָבָל, Nabal — ‘fool’ (1 Samuel 25:25); כַּרְמְלִי, Carmelite.",
+      "words": [
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "went up"
+        },
+        {
+          "strongs": "H802",
+          "hebrew": "אִשָּׁה",
+          "translit": "ʼishshâh",
+          "english": "wives"
+        },
+        {
+          "strongs": "H293",
+          "hebrew": "אֲחִינֹעַם",
+          "translit": "ʼĂchîynôʻam",
+          "english": "Ahinoam"
+        },
+        {
+          "strongs": "H3159",
+          "hebrew": "יִזְרְעֵאלִית",
+          "translit": "Yizrᵉʻêʼlîyth",
+          "english": "Jezreelitess"
+        },
+        {
+          "strongs": "H26",
+          "hebrew": "אֲבִיגַיִל",
+          "translit": "ʼĂbîygayil",
+          "english": "Abigail"
+        },
+        {
+          "strongs": "H5037",
+          "hebrew": "נָבָל",
+          "translit": "Nâbâl",
+          "english": "Nabal"
+        },
+        {
+          "strongs": "H3761",
+          "hebrew": "כַּרְמְלִי",
+          "translit": "Karmᵉlîy",
+          "english": "Carmelite"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "David brought up his men who were with him, every man with his household. They lived in the cities of Hebron.",
+      "understanding": "וַיֵּשְׁבוּ בְּעָרֵי חֶבְרוֹן, “David brought up his men who were with him, every man with his household. They lived in the cities of Hebron.” — עָלָה, brought up; אִישׁ (ish), from the Hebrew man family: men; it differs from its sibling אִשָּׁה, a woman (v. 2); בַּיִת, household — the men who shared David's exile now share his settling; יָשַׁב (yashav), from the Hebrew dwell family: lived — they ‘sat down’, settled at last after years on the run; it differs from its sibling שָׁכַן, to tabernacle; חֶבְרוֹן, Hebron.",
+      "words": [
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "brought up"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "household"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "lived"
+        },
+        {
+          "strongs": "H2275",
+          "hebrew": "חֶבְרוֹן",
+          "translit": "Chebrôwn",
+          "english": "Hebron"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "The men of Judah came, and there they anointed David king over the house of Judah. They told David, “The men of Jabesh Gilead were those who buried Saul.”",
+      "understanding": "וַיִּמְשְׁחוּ־שָׁם אֶת־דָּוִד לְמֶלֶךְ עַל־בֵּית יְהוּדָה, “The men of Judah came, and there they anointed David king over the house of Judah. They told David, “The men of Jabesh Gilead were those who buried Saul.”” — אִישׁ (ish), from the Hebrew man family: men; it differs from its sibling אֱנוֹשׁ, mortal man; יְהוּדָה, Judah; מָשַׁח (mashach), from the Hebrew anoint family: anointed — David's second anointing, now public; it differs from its sibling מָשִׁיחַ, the anointed one; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign (v. 9); בַּיִת, house; נָגַד, told; יָבֵשׁ, Jabesh; גִּלְעָד, Gilead; קָבַר, buried; שָׁאוּל, Saul.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H4886",
+          "hebrew": "מָשַׁח",
+          "translit": "mâshach",
+          "english": "anointed"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H3003",
+          "hebrew": "יָבֵשׁ",
+          "translit": "Yâbêsh",
+          "english": "Jabesh"
+        },
+        {
+          "strongs": "H1568",
+          "hebrew": "גִּלְעָד",
+          "translit": "Gilʻâd",
+          "english": "Gilead"
+        },
+        {
+          "strongs": "H6912",
+          "hebrew": "קָבַר",
+          "translit": "qâbar",
+          "english": "buried"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "David sent messengers to the men of Jabesh Gilead, and said to them, “Blessed are you by Yahweh, that you have shown this kindness to your lord, even to Saul, and have buried him.",
+      "understanding": "בְּרֻכִים אַתֶּם לַיהוָה אֲשֶׁר עֲשִׂיתֶם הַחֶסֶד הַזֶּה, “David sent messengers to the men of Jabesh Gilead, and said to them, “Blessed are you by Yahweh, that you have shown this kindness to your lord, even to Saul, and have buried him.” — יְהֹוָה, from the god-names family: Yahweh; מַלְאָךְ, messengers; בָרַךְ (barakh), from the Hebrew bless family: Blessed; it differs from its sibling קָלַל, to curse; חֶסֶד (chesed), from the Hebrew love family: kindness — loyal love to a dead king; it differs from its sibling אַהֲבָה, love; עָשָׂה (asah), from the Hebrew create family: shown — ‘done’; it differs from its sibling בָּרָא, to create; אָדוֹן, lord; שָׁאוּל, Saul; קָבַר, buried.",
+      "words": [
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "messengers"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "Blessed"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "shown"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "kindness"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "lord"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H6912",
+          "hebrew": "קָבַר",
+          "translit": "qâbar",
+          "english": "buried"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Now may Yahweh show loving kindness and truth to you. I also will reward you for this kindness, because you have done this thing.",
+      "understanding": "יַעַשׂ־יְהוָה עִמָּכֶם חֶסֶד וֶאֱמֶת, “Now may Yahweh show loving kindness and truth to you. I also will reward you for this kindness, because you have done this thing.” — יְהֹוָה, from the god-names family: Yahweh; עָשָׂה (asah), from the Hebrew create family: show; it differs from its sibling יָצַר, to form; חֶסֶד (chesed), from the Hebrew love family: loving kindness — God's covenant love; it differs from its sibling רַחֲמִים, compassion; אֱמֶת (emet), from the Hebrew believe family: truth — faithfulness that holds; it differs from its sibling אָמַן, to believe; טוֹב (tov), from the Hebrew good family: kindness — ‘this good’; it differs from its sibling יָטַב, to do well. David pairs God's חֶסֶד with his own טוֹבָה: God's love comes first, David's gift follows.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "show"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "loving kindness"
+        },
+        {
+          "strongs": "H571",
+          "hebrew": "אֶמֶת",
+          "translit": "ʼemeth",
+          "english": "truth"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "kindness"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Now therefore let your hands be strong, and be valiant; for Saul your lord is dead, and also the house of Judah have anointed me king over them.”",
+      "understanding": "תֶּחֱזַקְנָה יְדֵיכֶם וִהְיוּ לִבְנֵי־חַיִל, “Now therefore let your hands be strong, and be valiant; for Saul your lord is dead, and also the house of Judah have anointed me king over them.”” — חָזַק (chazaq), from the Hebrew power family and the Hebrew harden family: strong; and חַיִל (chayil): valiant — ‘sons of strength’; two members of one family: firmness of hand and courage in battle; יָד, hands; שָׁאוּל, Saul; אָדוֹן, lord; מוּת, dead; בַּיִת, house; יְהוּדָה, Judah; מָשַׁח (mashach), from the Hebrew anoint family: anointed; it differs from its sibling מָשִׁיחַ, an anointed one; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָשַׁל, to rule. David gently invites Jabesh to accept him.",
+      "words": [
+        {
+          "strongs": "H2388",
+          "hebrew": "חָזַק",
+          "translit": "châzaq",
+          "english": "strong"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hands"
+        },
+        {
+          "strongs": "H2428",
+          "hebrew": "חַיִל",
+          "translit": "chayil",
+          "english": "valiant"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "lord"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "dead"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H4886",
+          "hebrew": "מָשַׁח",
+          "translit": "mâshach",
+          "english": "anointed"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Now Abner the son of Ner, captain of Saul’s army, had taken Ishbosheth the son of Saul, and brought him over to Mahanaim;",
+      "understanding": "וְאַבְנֵר בֶּן־נֵר שַׂר־צָבָא אֲשֶׁר לְשָׁאוּל, “Now Abner the son of Ner, captain of Saul’s army, had taken Ishbosheth the son of Saul, and brought him over to Mahanaim;” — אַבְנֵר, Abner — Saul's cousin and general; נֵר, Ner; שַׂר, captain; שָׁאוּל, Saul — twice; לָקַח, taken; אִישׁ־בֹּשֶׁת, Ishbosheth — ‘man of shame’; his name was probably Eshbaal (1 Chronicles 8:33), later changed by scribes to avoid the name Baal; מַחֲנַיִם, Mahanaim — ‘two camps’, where Jacob saw God's angels (Genesis 32:2).",
+      "words": [
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H5369",
+          "hebrew": "נֵר",
+          "translit": "Nêr",
+          "english": "Ner"
+        },
+        {
+          "strongs": "H8269",
+          "hebrew": "שַׂר",
+          "translit": "sar",
+          "english": "captain"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "taken"
+        },
+        {
+          "strongs": "H378",
+          "hebrew": "אִישׁ־בֹּשֶׁת",
+          "translit": "ʼÎysh-Bôsheth",
+          "english": "Ishbosheth"
+        },
+        {
+          "strongs": "H4266",
+          "hebrew": "מַחֲנַיִם",
+          "translit": "Machănayim",
+          "english": "Mahanaim"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "and he made him king over Gilead, and over the Ashurites, and over Jezreel, and over Ephraim, and over Benjamin, and over all Israel.",
+      "understanding": "וַיַּמְלִכֵהוּ אֶל־הַגִּלְעָד, “and he made him king over Gilead, and over the Ashurites, and over Jezreel, and over Ephraim, and over Benjamin, and over all Israel.” — מָלַךְ (malakh), from the Hebrew rule family: made him king — Abner, not God, makes this king; it differs from its sibling מֶלֶךְ, a king (v. 4); גִּלְעָד, Gilead; יִזְרְעֶאל, Jezreel; אֶפְרַיִם, Ephraim; בִּנְיָמִין, Benjamin; יִשְׂרָאֵל, Israel.",
+      "words": [
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "made him king"
+        },
+        {
+          "strongs": "H1568",
+          "hebrew": "גִּלְעָד",
+          "translit": "Gilʻâd",
+          "english": "Gilead"
+        },
+        {
+          "strongs": "H3157",
+          "hebrew": "יִזְרְעֵאל",
+          "translit": "Yizrᵉʻêʼl",
+          "english": "Jezreel"
+        },
+        {
+          "strongs": "H669",
+          "hebrew": "אֶפְרַיִם",
+          "translit": "ʼEphrayim",
+          "english": "Ephraim"
+        },
+        {
+          "strongs": "H1144",
+          "hebrew": "בִּנְיָמִין",
+          "translit": "Binyâmîyn",
+          "english": "Benjamin"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Ishbosheth, Saul’s son, was forty years old when he began to reign over Israel, and he reigned two years. But the house of Judah followed David.",
+      "understanding": "וּשְׁתַּיִם שָׁנִים מָלָךְ, “Ishbosheth, Saul’s son, was forty years old when he began to reign over Israel, and he reigned two years. But the house of Judah followed David.” — אִישׁ־בֹּשֶׁת, Ishbosheth; שָׁאוּל, Saul; שָׁנֶה (shaneh), from the Hebrew time family: years — twice; it differs from its sibling יוֹם, a day (v. 11); מָלַךְ (malakh), from the Hebrew rule family: reign — twice; it differs from its sibling מֶלֶךְ, a king; יִשְׂרָאֵל, Israel; בַּיִת, house; יְהוּדָה, Judah; אַחַר, followed.",
+      "words": [
+        {
+          "strongs": "H378",
+          "hebrew": "אִישׁ־בֹּשֶׁת",
+          "translit": "ʼÎysh-Bôsheth",
+          "english": "Ishbosheth"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "reign"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H310",
+          "hebrew": "אַחַר",
+          "translit": "ʼachar",
+          "english": "followed"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "The time that David was king in Hebron over the house of Judah was seven years and six months.",
+      "understanding": "שֶׁבַע שָׁנִים וְשִׁשָּׁה חֳדָשִׁים, “The time that David was king in Hebron over the house of Judah was seven years and six months.” — יוֹם (yom), from the Hebrew time family: time — ‘the number of the days’; and שָׁנֶה (shaneh): years; and חֹדֶשׁ (chodesh): months — ‘new moons’; three members of one family: the many days add up to seven and a half years of waiting for the full kingdom; דָּוִד, David; מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; חֶבְרוֹן, Hebron; ",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "time"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H2275",
+          "hebrew": "חֶבְרוֹן",
+          "translit": "Chebrôwn",
+          "english": "Hebron"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H2320",
+          "hebrew": "חֹדֶשׁ",
+          "translit": "chôdesh",
+          "english": "months"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Abner the son of Ner, and the servants of Ishbosheth the son of Saul, went out from Mahanaim to Gibeon.",
+      "understanding": "וַיֵּצֵא אַבְנֵר מִמַּחֲנַיִם גִּבְעוֹנָה, “Abner the son of Ner, and the servants of Ishbosheth the son of Saul, went out from Mahanaim to Gibeon.” — אַבְנֵר, Abner; נֵר, Ner; עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling שָׁרַת, to minister; אִישׁ־בֹּשֶׁת, Ishbosheth; יָצָא, went out; מַחֲנַיִם, Mahanaim; גִּבְעוֹן, Gibeon.",
+      "words": [
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H378",
+          "hebrew": "אִישׁ־בֹּשֶׁת",
+          "translit": "ʼÎysh-Bôsheth",
+          "english": "Ishbosheth"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "went out"
+        },
+        {
+          "strongs": "H4266",
+          "hebrew": "מַחֲנַיִם",
+          "translit": "Machănayim",
+          "english": "Mahanaim"
+        },
+        {
+          "strongs": "H1391",
+          "hebrew": "גִּבְעוֹן",
+          "translit": "Gibʻôwn",
+          "english": "Gibeon"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "Joab the son of Zeruiah and David’s servants went out, and met them by the pool of Gibeon; and they sat down, the one on the one side of the pool, and the other on the other side of the pool.",
+      "understanding": "וַיִּפְגְּשׁוּם עַל־בְּרֵכַת גִּבְעוֹן, “Joab the son of Zeruiah and David’s servants went out, and met them by the pool of Gibeon; and they sat down, the one on the one side of the pool, and the other on the other side of the pool.” — יוֹאָב, Joab — David's nephew and general; צְרוּיָה, Zeruiah — David's sister; עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling עֲבֹדָה, service; פָּגַשׁ, met; בְּרֵכָה, pool — a great rock-cut pool still found at Gibeon; יָשַׁב (yashav), from the Hebrew dwell family: sat down — two armies facing each other; it differs from its sibling שָׁכַן, to dwell.",
+      "words": [
+        {
+          "strongs": "H3097",
+          "hebrew": "יוֹאָב",
+          "translit": "Yôwʼâb",
+          "english": "Joab"
+        },
+        {
+          "strongs": "H6870",
+          "hebrew": "צְרוּיָה",
+          "translit": "Tsᵉrûwyâh",
+          "english": "Zeruiah"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H6298",
+          "hebrew": "פָּגַשׁ",
+          "translit": "pâgash",
+          "english": "met"
+        },
+        {
+          "strongs": "H1295",
+          "hebrew": "בְּרֵכָה",
+          "translit": "bᵉrêkâh",
+          "english": "pool"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "sat down"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "Abner said to Joab, “Please let the young men arise and play before us!” Joab said, “Let them arise!”",
+      "understanding": "יָקוּמוּ נָא הַנְּעָרִים וִישַׂחֲקוּ לְפָנֵינוּ, “Abner said to Joab, “Please let the young men arise and play before us!”\nJoab said, “Let them arise!”” — אַבְנֵר, Abner; יוֹאָב, Joab; נַעַר (naar), from the Hebrew children family: young men; it differs from its sibling יֶלֶד, a child; קוּם, arise — twice; שָׂחַק (sachaq), from the Hebrew laugh family: play — ‘sport’; a contest of champions treated as entertainment; it differs from its sibling צָחַק, to laugh.",
+      "words": [
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H3097",
+          "hebrew": "יוֹאָב",
+          "translit": "Yôwʼâb",
+          "english": "Joab"
+        },
+        {
+          "strongs": "H5288",
+          "hebrew": "נַעַר",
+          "translit": "naʻar",
+          "english": "young men"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "arise"
+        },
+        {
+          "strongs": "H7832",
+          "hebrew": "שָׂחַק",
+          "translit": "sâchaq",
+          "english": "play"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "Then they arose and went over by number: twelve for Benjamin and for Ishbosheth the son of Saul, and twelve of David’s servants.",
+      "understanding": "וַיַּעַבְרוּ בְמִסְפָּר, “Then they arose and went over by number: twelve for Benjamin and for Ishbosheth the son of Saul, and twelve of David’s servants.” — קוּם, arose; עָבַר, went over; מִסְפָּר (mispar), from the Hebrew count family: number — twelve against twelve, the number of the tribes; it differs from its sibling פָּקַד, to number (v. 30); בִּנְיָמִין, Benjamin; אִישׁ־בֹּשֶׁת, Ishbosheth; עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling שִׁפְחָה, a maidservant.",
+      "words": [
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "arose"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "went over"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H1144",
+          "hebrew": "בִּנְיָמִין",
+          "translit": "Binyâmîyn",
+          "english": "Benjamin"
+        },
+        {
+          "strongs": "H378",
+          "hebrew": "אִישׁ־בֹּשֶׁת",
+          "translit": "ʼÎysh-Bôsheth",
+          "english": "Ishbosheth"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "They each caught his opponent by the head, and thrust his sword in his fellow’s side; so they fell down together: therefore that place in Gibeon was called Helkath Hazzurim.",
+      "understanding": "וַיִּפְּלוּ יַחְדָּו, “They each caught his opponent by the head, and thrust his sword in his fellow’s side; so they fell down together: therefore that place in Gibeon was called Helkath Hazzurim.” — חָזַק (chazaq), from the Hebrew power family and the Hebrew harden family: caught — seized; it differs from its sibling כֹּחַ, strength; רֹאשׁ, head; רֵעַ, fellow — the same word as ‘neighbour’: they kill their own brothers; חֶרֶב, sword; צַד, side; נָפַל, fell down; חֶלְקַת הַצֻּרִים, Helkath Hazzurim — ‘field of blades’ or ‘field of sides’. The ‘game’ ends with all twenty-four dead.",
+      "words": [
+        {
+          "strongs": "H2388",
+          "hebrew": "חָזַק",
+          "translit": "châzaq",
+          "english": "caught"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H7453",
+          "hebrew": "רֵעַ",
+          "translit": "rêaʻ",
+          "english": "fellow"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        },
+        {
+          "strongs": "H6654",
+          "hebrew": "צַד",
+          "translit": "tsad",
+          "english": "side"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fell down"
+        },
+        {
+          "strongs": "H2521",
+          "hebrew": "חֶלְקַת הַצֻּרִים",
+          "translit": "Chelqath hats-Tsurîym",
+          "english": "Helkath Hazzurim"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "The battle was very severe that day; and Abner was beaten, and the men of Israel, before David’s servants.",
+      "understanding": "וַתְּהִי הַמִּלְחָמָה קָשָׁה עַד־מְאֹד, “The battle was very severe that day; and Abner was beaten, and the men of Israel, before David’s servants.” — מִלְחָמָה (milchamah), from the Hebrew war family: battle; it differs from its sibling לָחַם, to fight (v. 28); קָשֶׁה (qasheh), from the Hebrew harden family: severe — hard, fierce; it differs from its sibling חָזַק, to be strong; מְאֹד, very; נָגַף (nagaph), from the Hebrew plague family: beaten — struck down, routed; it differs from its sibling מַגֵּפָה, a plague; אַבְנֵר, Abner; יִשְׂרָאֵל, Israel; עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling שָׁרַת, to serve.",
+      "words": [
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "battle"
+        },
+        {
+          "strongs": "H7186",
+          "hebrew": "קָשֶׁה",
+          "translit": "qâsheh",
+          "english": "severe"
+        },
+        {
+          "strongs": "H3966",
+          "hebrew": "מְאֹד",
+          "translit": "mᵉʼôd",
+          "english": "very"
+        },
+        {
+          "strongs": "H5062",
+          "hebrew": "נָגַף",
+          "translit": "nâgaph",
+          "english": "beaten"
+        },
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "The three sons of Zeruiah were there, Joab, and Abishai, and Asahel: and Asahel was as light of foot as a wild gazelle.",
+      "understanding": "וַעֲשָׂהאֵל קַל בְּרַגְלָיו כְּאַחַד הַצְּבָיִם, “The three sons of Zeruiah were there, Joab, and Abishai, and Asahel: and Asahel was as light of foot as a wild gazelle.” — צְרוּיָה, Zeruiah; יוֹאָב, Joab; אֲבִישַׁי, Abishai; עֲשָׂהאֵל, Asahel — twice; ‘God has made’; קַל, light; רֶגֶל, foot; צְבִי, gazelle — the same word as ‘glory’ in 1:19.",
+      "words": [
+        {
+          "strongs": "H6870",
+          "hebrew": "צְרוּיָה",
+          "translit": "Tsᵉrûwyâh",
+          "english": "Zeruiah"
+        },
+        {
+          "strongs": "H3097",
+          "hebrew": "יוֹאָב",
+          "translit": "Yôwʼâb",
+          "english": "Joab"
+        },
+        {
+          "strongs": "H52",
+          "hebrew": "אֲבִישַׁי",
+          "translit": "ʼĂbîyshay",
+          "english": "Abishai"
+        },
+        {
+          "strongs": "H6214",
+          "hebrew": "עֲשָׂהאֵל",
+          "translit": "ʻĂsâhʼêl",
+          "english": "Asahel"
+        },
+        {
+          "strongs": "H7031",
+          "hebrew": "קַל",
+          "translit": "qal",
+          "english": "light"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "foot"
+        },
+        {
+          "strongs": "H6643",
+          "hebrew": "צְבִי",
+          "translit": "tsᵉbîy",
+          "english": "gazelle"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "Asahel pursued Abner; and in going he didn’t turn to the right hand or to the left from following Abner.",
+      "understanding": "וַיִּרְדֹּף עֲשָׂהאֵל אַחֲרֵי אַבְנֵר, “Asahel pursued Abner; and in going he didn’t turn to the right hand or to the left from following Abner.” — עֲשָׂהאֵל, Asahel; רָדַף, pursued; אַבְנֵר, Abner — twice; נָטָה, turn; יָמִין, right hand; שְׂמֹאל, left. Asahel's focus is admirable and fatal.",
+      "words": [
+        {
+          "strongs": "H6214",
+          "hebrew": "עֲשָׂהאֵל",
+          "translit": "ʻĂsâhʼêl",
+          "english": "Asahel"
+        },
+        {
+          "strongs": "H7291",
+          "hebrew": "רָדַף",
+          "translit": "râdaph",
+          "english": "pursued"
+        },
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H5186",
+          "hebrew": "נָטָה",
+          "translit": "nâṭâh",
+          "english": "turn"
+        },
+        {
+          "strongs": "H3225",
+          "hebrew": "יָמִין",
+          "translit": "yâmîyn",
+          "english": "right hand"
+        },
+        {
+          "strongs": "H8040",
+          "hebrew": "שְׂמֹאול",
+          "translit": "sᵉmôʼwl",
+          "english": "left"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Then Abner looked behind him, and said, “Is that you, Asahel?” He answered, “It is.”",
+      "understanding": "וַיִּפֶן אַבְנֵר אַחֲרָיו, “Then Abner looked behind him, and said, “Is that you, Asahel?”\nHe answered, “It is.”” — אַבְנֵר, Abner; פָּנָה (panah), from the Hebrew return family: looked — turned to look; it differs from its sibling סוּר, to turn aside (v. 21); עֲשָׂהאֵל, Asahel.",
+      "words": [
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H6437",
+          "hebrew": "פָּנָה",
+          "translit": "pânâh",
+          "english": "looked"
+        },
+        {
+          "strongs": "H6214",
+          "hebrew": "עֲשָׂהאֵל",
+          "translit": "ʻĂsâhʼêl",
+          "english": "Asahel"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "Abner said to him, “Turn away to your right hand or to your left, and grab one of the young men, and take his armor.” But Asahel would not turn away from following him.",
+      "understanding": "נְטֵה לְךָ עַל־יְמִינְךָ אוֹ עַל־שְׂמֹאלֶךָ, “Abner said to him, “Turn away to your right hand or to your left, and grab one of the young men, and take his armor.” But Asahel would not turn away from following him.” — אַבְנֵר, Abner; נָטָה, Turn away; יָמִין, right hand; שְׂמֹאל, left; אָחַז, grab; נַעַר (naar), from the Hebrew children family: young men; it differs from its sibling יֶלֶד, a child; חֲלִיצָה, armor; אָבָה (avah), from the Hebrew willing family: would — ‘was not willing’; it differs from its sibling נָדַב, to volunteer; עֲשָׂהאֵל, Asahel. Abner offers him an easier prize.",
+      "words": [
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H5186",
+          "hebrew": "נָטָה",
+          "translit": "nâṭâh",
+          "english": "Turn away"
+        },
+        {
+          "strongs": "H3225",
+          "hebrew": "יָמִין",
+          "translit": "yâmîyn",
+          "english": "right hand"
+        },
+        {
+          "strongs": "H8040",
+          "hebrew": "שְׂמֹאול",
+          "translit": "sᵉmôʼwl",
+          "english": "left"
+        },
+        {
+          "strongs": "H270",
+          "hebrew": "אָחַז",
+          "translit": "ʼâchaz",
+          "english": "grab"
+        },
+        {
+          "strongs": "H5288",
+          "hebrew": "נַעַר",
+          "translit": "naʻar",
+          "english": "young men"
+        },
+        {
+          "strongs": "H2488",
+          "hebrew": "חֲלִיצָה",
+          "translit": "chălîytsâh",
+          "english": "armor"
+        },
+        {
+          "strongs": "H14",
+          "hebrew": "אָבָה",
+          "translit": "ʼâbâh",
+          "english": "would"
+        },
+        {
+          "strongs": "H6214",
+          "hebrew": "עֲשָׂהאֵל",
+          "translit": "ʻĂsâhʼêl",
+          "english": "Asahel"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Abner said again to Asahel, “Turn away from following me. Why should I strike you to the ground? How then could I look Joab your brother in the face?”",
+      "understanding": "סוּר לְךָ מֵאַחֲרָי, “Abner said again to Asahel, “Turn away from following me. Why should I strike you to the ground? How then could I look Joab your brother in the face?”” — אַבְנֵר, Abner; עֲשָׂהאֵל, Asahel; סוּר (sur), from the Hebrew return family: Turn away — turn aside; it differs from its sibling שׁוּב, to return (v. 26); נָכָה (nakah), from the Hebrew kill family: strike; it differs from its sibling הָרַג, to kill; אֶרֶץ (erets), from the Hebrew earth family: ground; it differs from its sibling אֲדָמָה, soil; נָשָׂא, look — ‘lift my face’; יוֹאָב, Joab; אָח, brother. Abner does not want a blood feud with Joab.",
+      "words": [
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H6214",
+          "hebrew": "עֲשָׂהאֵל",
+          "translit": "ʻĂsâhʼêl",
+          "english": "Asahel"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "Turn away"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "strike"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "ground"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "look"
+        },
+        {
+          "strongs": "H3097",
+          "hebrew": "יוֹאָב",
+          "translit": "Yôwʼâb",
+          "english": "Joab"
+        },
+        {
+          "strongs": "H251",
+          "hebrew": "אָח",
+          "translit": "ʼâch",
+          "english": "brother"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "However he refused to turn away. Therefore Abner with the back end of the spear struck him in the body, so that the spear came out behind him; and he fell down there, and died in the same place. As many as came to the place where Asahel fell down and died stood still.",
+      "understanding": "וַיְמָאֵן לָסוּר, “However he refused to turn away. Therefore Abner with the back end of the spear struck him in the body, so that the spear came out behind him; and he fell down there, and died in the same place. As many as came to the place where Asahel fell down and died stood still.” — מָאֵן, refused; סוּר (sur), from the Hebrew return family: turn away; it differs from its sibling פָּנָה, to turn the face (v. 20); אַבְנֵר, Abner; חֲנִית, spear — twice; נָכָה (nakah), from the Hebrew kill family: struck — with the butt end, perhaps sharpened for planting in the ground; it differs from its sibling רָצַח, to murder; חֹמֶשׁ, body — the belly; נָפַל, fell down — twice; מוּת, died — twice; עָמַד, stood still — the army stops at the place of death.",
+      "words": [
+        {
+          "strongs": "H3985",
+          "hebrew": "מָאֵן",
+          "translit": "mâʼên",
+          "english": "refused"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "turn away"
+        },
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H2595",
+          "hebrew": "חֲנִית",
+          "translit": "chănîyth",
+          "english": "spear"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        },
+        {
+          "strongs": "H2570",
+          "hebrew": "חֹמֶשׁ",
+          "translit": "chômesh",
+          "english": "body"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fell down"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "died"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "stood still"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "But Joab and Abishai pursued Abner. The sun went down when they had come to the hill of Ammah, that lies before Giah by the way of the wilderness of Gibeon.",
+      "understanding": "וַיִּרְדְּפוּ יוֹאָב וַאֲבִישַׁי אַחֲרֵי אַבְנֵר, “But Joab and Abishai pursued Abner. The sun went down when they had come to the hill of Ammah, that lies before Giah by the way of the wilderness of Gibeon.” — רָדַף, pursued; יוֹאָב, Joab; אֲבִישַׁי, Abishai; אַבְנֵר, Abner; שֶׁמֶשׁ, sun; בּוֹא, went down; גִּבְעָה, hill; אַמָּה, Ammah; גִּיחַ, Giah; מִדְבָּר, wilderness; גִּבְעוֹן, Gibeon.",
+      "words": [
+        {
+          "strongs": "H7291",
+          "hebrew": "רָדַף",
+          "translit": "râdaph",
+          "english": "pursued"
+        },
+        {
+          "strongs": "H3097",
+          "hebrew": "יוֹאָב",
+          "translit": "Yôwʼâb",
+          "english": "Joab"
+        },
+        {
+          "strongs": "H52",
+          "hebrew": "אֲבִישַׁי",
+          "translit": "ʼĂbîyshay",
+          "english": "Abishai"
+        },
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H8121",
+          "hebrew": "שֶׁמֶשׁ",
+          "translit": "shemesh",
+          "english": "sun"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "went down"
+        },
+        {
+          "strongs": "H1389",
+          "hebrew": "גִּבְעָה",
+          "translit": "gibʻâh",
+          "english": "hill"
+        },
+        {
+          "strongs": "H522",
+          "hebrew": "אַמָּה",
+          "translit": "ʼAmmâh",
+          "english": "Ammah"
+        },
+        {
+          "strongs": "H1520",
+          "hebrew": "גִּיחַ",
+          "translit": "Gîyach",
+          "english": "Giah"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H1391",
+          "hebrew": "גִּבְעוֹן",
+          "translit": "Gibʻôwn",
+          "english": "Gibeon"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "The children of Benjamin gathered themselves together after Abner, and became one band, and stood on the top of a hill.",
+      "understanding": "וַיִּתְקַבְּצוּ בְנֵי־בִנְיָמִן, “The children of Benjamin gathered themselves together after Abner, and became one band, and stood on the top of a hill.” — בֵּן, children; בִּנְיָמִין, Benjamin — Saul's tribe rallies; קָבַץ (qavats), from the Hebrew gather family: gathered themselves together; it differs from its sibling אָסַף, to gather in (v. 30 uses קָבַץ again); אַבְנֵר, Abner; אֲגֻדָּה, band — a ‘bundle’; עָמַד, stood; רֹאשׁ, top; גִּבְעָה, hill.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H1144",
+          "hebrew": "בִּנְיָמִין",
+          "translit": "Binyâmîyn",
+          "english": "Benjamin"
+        },
+        {
+          "strongs": "H6908",
+          "hebrew": "קָבַץ",
+          "translit": "qâbats",
+          "english": "gathered themselves together"
+        },
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H92",
+          "hebrew": "אֲגֻדָּה",
+          "translit": "ʼăguddâh",
+          "english": "band"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "stood"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "top"
+        },
+        {
+          "strongs": "H1389",
+          "hebrew": "גִּבְעָה",
+          "translit": "gibʻâh",
+          "english": "hill"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "Then Abner called to Joab, and said, “Shall the sword devour forever? Don’t you know that it will be bitterness in the latter end? How long will it be then, before you ask the people to return from following their brothers?”",
+      "understanding": "הֲלָנֶצַח תֹּאכַל חֶרֶב, “Then Abner called to Joab, and said, “Shall the sword devour forever? Don’t you know that it will be bitterness in the latter end? How long will it be then, before you ask the people to return from following their brothers?”” — אַבְנֵר, Abner; קָרָא, called; יוֹאָב, Joab; חֶרֶב, sword; אָכַל, devour — the sword ‘eats’; נֶצַח, forever; יָדַע (yada), from the Hebrew know family: know; it differs from its sibling נָכַר, to recognise; מַר (mar), from the Hebrew bitter family: bitterness; it differs from its sibling מָרַר, to be bitter; אַחֲרִית, latter end; שׁוּב (shuv), from the Hebrew return family: return; it differs from its sibling סוּר, to turn aside (v. 22); אָח, brothers. Abner, who started the ‘game’, now pleads for peace.",
+      "words": [
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "called"
+        },
+        {
+          "strongs": "H3097",
+          "hebrew": "יוֹאָב",
+          "translit": "Yôwʼâb",
+          "english": "Joab"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "devour"
+        },
+        {
+          "strongs": "H5331",
+          "hebrew": "נֶצַח",
+          "translit": "netsach",
+          "english": "forever"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H4751",
+          "hebrew": "מַר",
+          "translit": "mar",
+          "english": "bitterness"
+        },
+        {
+          "strongs": "H319",
+          "hebrew": "אַחֲרִית",
+          "translit": "ʼachărîyth",
+          "english": "latter end"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "return"
+        },
+        {
+          "strongs": "H251",
+          "hebrew": "אָח",
+          "translit": "ʼâch",
+          "english": "brothers"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "Joab said, “As God lives, if you had not spoken, surely then in the morning the people would have gone away, and not each followed his brother.”",
+      "understanding": "חַי הָאֱלֹהִים, “Joab said, “As God lives, if you had not spoken, surely then in the morning the people would have gone away, and not each followed his brother.”” — יוֹאָב, Joab; אֱלֹהִים (Elohim), from the god-names family: God; חַי (chay), from the Hebrew life family: lives — the oath ‘as God lives’; it differs from its sibling נֶפֶשׁ, soul; דָּבַר, spoken; בֹּקֶר, morning; אָח, brother. Joab claims he would have stopped anyway.",
+      "words": [
+        {
+          "strongs": "H3097",
+          "hebrew": "יוֹאָב",
+          "translit": "Yôwʼâb",
+          "english": "Joab"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "lives"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoken"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H251",
+          "hebrew": "אָח",
+          "translit": "ʼâch",
+          "english": "brother"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "So Joab blew the trumpet; and all the people stood still, and pursued Israel no more, and they fought no more.",
+      "understanding": "וַיִּתְקַע יוֹאָב בַּשּׁוֹפָר, “So Joab blew the trumpet; and all the people stood still, and pursued Israel no more, and they fought no more.” — יוֹאָב, Joab; תָּקַע (taqa), from the Hebrew trumpet family: blew; and שׁוֹפָר (shophar): trumpet — the ram's horn; two members of one family: the blast and the horn; the signal now ends a war between brothers; עָמַד, stood still; רָדַף, pursued; יִשְׂרָאֵל, Israel; לָחַם (lacham), from the Hebrew war family: fought; it differs from its sibling מִלְחָמָה, battle (v. 17).",
+      "words": [
+        {
+          "strongs": "H3097",
+          "hebrew": "יוֹאָב",
+          "translit": "Yôwʼâb",
+          "english": "Joab"
+        },
+        {
+          "strongs": "H8628",
+          "hebrew": "תָּקַע",
+          "translit": "tâqaʻ",
+          "english": "blew"
+        },
+        {
+          "strongs": "H7782",
+          "hebrew": "שׁוֹפָר",
+          "translit": "shôwphâr",
+          "english": "trumpet"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "stood still"
+        },
+        {
+          "strongs": "H7291",
+          "hebrew": "רָדַף",
+          "translit": "râdaph",
+          "english": "pursued"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3898",
+          "hebrew": "לָחַם",
+          "translit": "lâcham",
+          "english": "fought"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "Abner and his men went all that night through the Arabah; and they passed over the Jordan, and went through all Bithron, and came to Mahanaim.",
+      "understanding": "וַיַּעַבְרוּ אֶת־הַיַּרְדֵּן, “Abner and his men went all that night through the Arabah; and they passed over the Jordan, and went through all Bithron, and came to Mahanaim.” — אַבְנֵר, Abner; עֲרָבָה, Arabah — the Jordan valley; עָבַר, passed over; יַרְדֵּן, Jordan; בִּתְרוֹן, Bithron — ‘the ravine’; מַחֲנַיִם, Mahanaim.",
+      "words": [
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H6160",
+          "hebrew": "עֲרָבָה",
+          "translit": "ʻărâbâh",
+          "english": "Arabah"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "passed over"
+        },
+        {
+          "strongs": "H3383",
+          "hebrew": "יַרְדֵּן",
+          "translit": "Yardên",
+          "english": "Jordan"
+        },
+        {
+          "strongs": "H1338",
+          "hebrew": "בִּתְרוֹן",
+          "translit": "Bithrôwn",
+          "english": "Bithron"
+        },
+        {
+          "strongs": "H4266",
+          "hebrew": "מַחֲנַיִם",
+          "translit": "Machănayim",
+          "english": "Mahanaim"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "Joab returned from following Abner; and when he had gathered all the people together, nineteen men of David’s and Asahel were missing.",
+      "understanding": "וַיִּפָּקְדוּ מֵעַבְדֵי דָוִד, “Joab returned from following Abner; and when he had gathered all the people together, nineteen men of David’s and Asahel were missing.” — יוֹאָב, Joab; שׁוּב (shuv), from the Hebrew return family: returned; it differs from its sibling פָּנָה, to turn (v. 20); אַבְנֵר, Abner; קָבַץ (qavats), from the Hebrew gather family: gathered; it differs from its sibling אָסַף, to gather; פָּקַד (paqad), from the Hebrew count family: missing — counted and found lacking; it differs from its sibling מִסְפָּר, number (v. 15); עֲשָׂהאֵל, Asahel — named alone, because his death will drive the next chapter.",
+      "words": [
+        {
+          "strongs": "H3097",
+          "hebrew": "יוֹאָב",
+          "translit": "Yôwʼâb",
+          "english": "Joab"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "returned"
+        },
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H6908",
+          "hebrew": "קָבַץ",
+          "translit": "qâbats",
+          "english": "gathered"
+        },
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "missing"
+        },
+        {
+          "strongs": "H6214",
+          "hebrew": "עֲשָׂהאֵל",
+          "translit": "ʻĂsâhʼêl",
+          "english": "Asahel"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "But David’s servants had struck Benjamin and of Abner’s men so that three hundred sixty men died.",
+      "understanding": "וְעַבְדֵי דָוִד הִכּוּ מִבִּנְיָמִן, “But David’s servants had struck Benjamin and of Abner’s men so that three hundred sixty men died.” — עֶבֶד (eved), from the Hebrew servant family: servants; it differs from its sibling עֲבֹדָה, service; דָּוִד, David; נָכָה (nakah), from the Hebrew kill family: struck; it differs from its sibling הָרַג, to kill; בִּנְיָמִין, Benjamin; אַבְנֵר, Abner; מוּת, died — 360 dead against 20: a decisive but tragic victory.",
+      "words": [
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        },
+        {
+          "strongs": "H1144",
+          "hebrew": "בִּנְיָמִין",
+          "translit": "Binyâmîyn",
+          "english": "Benjamin"
+        },
+        {
+          "strongs": "H74",
+          "hebrew": "אַבְנֵר",
+          "translit": "ʼAbnêr",
+          "english": "Abner"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "died"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "They took up Asahel, and buried him in the tomb of his father, which was in Bethlehem. Joab and his men went all night, and the day broke on them at Hebron.",
+      "understanding": "וַיִּקְבְּרֻהוּ בְּקֶבֶר אָבִיו אֲשֶׁר בֵּית לָחֶם, “They took up Asahel, and buried him in the tomb of his father, which was in Bethlehem. Joab and his men went all night, and the day broke on them at Hebron.” — נָשָׂא, took up; עֲשָׂהאֵל, Asahel; קָבַר, buried; קֶבֶר, tomb; אָב, father; בֵּית לֶחֶם, Bethlehem — David's own town; יוֹאָב, Joab; אוֹר (or), from the Hebrew darkness family: day broke — ‘it became light’; it differs from its sibling חֹשֶׁךְ, darkness; חֶבְרוֹן, Hebron.",
+      "words": [
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "took up"
+        },
+        {
+          "strongs": "H6214",
+          "hebrew": "עֲשָׂהאֵל",
+          "translit": "ʻĂsâhʼêl",
+          "english": "Asahel"
+        },
+        {
+          "strongs": "H6912",
+          "hebrew": "קָבַר",
+          "translit": "qâbar",
+          "english": "buried"
+        },
+        {
+          "strongs": "H6913",
+          "hebrew": "קֶבֶר",
+          "translit": "qeber",
+          "english": "tomb"
+        },
+        {
+          "strongs": "H1035",
+          "hebrew": "בֵּית לֶחֶם",
+          "translit": "Bêyth Lechem",
+          "english": "Bethlehem"
+        },
+        {
+          "strongs": "H3097",
+          "hebrew": "יוֹאָב",
+          "translit": "Yôwʼâb",
+          "english": "Joab"
+        },
+        {
+          "strongs": "H215",
+          "hebrew": "אוֹר",
+          "translit": "ʼôwr",
+          "english": "day broke"
+        },
+        {
+          "strongs": "H2275",
+          "hebrew": "חֶבְרוֹן",
+          "translit": "Chebrôwn",
+          "english": "Hebron"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Anointed at Hebron",
+      "verseRef": "v. 1-4",
+      "image": "See David, after asking God where to go, climbing up to Hebron with his wives and his men and their families, and the elders of Judah pouring oil on his head.",
+      "meaning": "“There they anointed David king over the house of Judah.” (v. 4)."
+    },
+    {
+      "title": "Two Armies at the Pool",
+      "verseRef": "v. 12-16",
+      "image": "Picture two armies sitting on opposite sides of the great pool of Gibeon, and twenty-four young men stepping forward for a ‘game’ that ends with every one of them dead.",
+      "meaning": "“They each caught his opponent by the head, and thrust his sword in his fellow’s side” (v. 16)."
+    },
+    {
+      "title": "The Gazelle and the Spear",
+      "verseRef": "v. 18-23",
+      "image": "Imagine swift Asahel running like a gazelle after Abner, refusing every warning to turn aside, until the butt of Abner's spear stops him on the hillside.",
+      "meaning": "“However he refused to turn away.” (v. 23)."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "David Anointed in Hebron (v. 1-7)",
+        "body": "David inquires of Yahweh, settles in Hebron, is anointed king over Judah and thanks Jabesh Gilead."
+      },
+      {
+        "label": "Two Kings (v. 8-11)",
+        "body": "Abner makes Ishbosheth king over the northern tribes; David reigns over Judah for seven and a half years."
+      },
+      {
+        "label": "The Battle of Gibeon (v. 12-17)",
+        "body": "A contest of champions at the pool turns into full battle, and Abner's men are beaten."
+      },
+      {
+        "label": "Asahel's Death and the Truce (v. 18-32)",
+        "body": "Abner kills Asahel; Joab and Abishai pursue until Abner pleads for peace; the dead are counted and Asahel is buried in Bethlehem."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "David Asks Before He Moves",
+        "paragraphs": [
+          "Saul was dead and the way to the throne looked open, but David did not rush. “David inquired of Yahweh” (v. 1), asking, ‘Shall I go up into one of the cities of Judah?’ God answered, and David went where he was sent. The kingdom would come God's way.",
+          "In Hebron the men of Judah anointed him king (v. 4). It was the second of three anointings: first in secret by Samuel, now over Judah, later over all Israel (5:3). God's promises often come in stages."
+        ]
+      },
+      {
+        "heading": "Kindness to Jabesh",
+        "paragraphs": [
+          "David's first public act as king was to bless the men who buried Saul: “Blessed are you by Yahweh, that you have shown this kindness to your lord” (v. 5). He prays, “Now may Yahweh show loving kindness and truth to you.” (v. 6). The word is חֶסֶד, loyal covenant love.",
+          "This was generous and wise. David honoured loyalty even when it was loyalty to his rival, and he invited Jabesh, Saul's strongest supporters, to accept him (v. 7). A godly leader wins people with kindness, not threats."
+        ]
+      },
+      {
+        "heading": "Two Kings, One Promise",
+        "paragraphs": [
+          "Abner, Saul's general, did not accept David. He took Ishbosheth and “made him king over Gilead … and over all Israel.” (v. 9). The difference is clear: Judah anointed the king God had chosen; Abner made a king by his own will. For seven and a half years (v. 11) the nation was divided.",
+          "Ishbosheth's name means ‘man of shame’. 1 Chronicles calls him Eshbaal. The change was probably made by later scribes who refused to write the name of Baal and replaced it with ‘shame’ (בֹּשֶׁת), as Jeremiah 3:24 links shame and Baal worship."
+        ]
+      },
+      {
+        "heading": "The Sword That Devours",
+        "paragraphs": [
+          "What began as ‘play’ (v. 14) ended in twenty-four deaths and a bloody battle. Brothers killed brothers. Asahel, brave and fast, would not stop chasing Abner, even when Abner warned him twice. His death will lead to revenge in chapter 3.",
+          "Finally Abner calls out, “Shall the sword devour forever? Don’t you know that it will be bitterness in the latter end?” (v. 26). Civil war has no winners. Joab blows the trumpet and the fighting stops (v. 28), but the bitterness is not yet over."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Blessed Are the Peacemakers",
+      "paragraphs": [
+        "Abner's question echoes through history. Jesus warned, “all those who take the sword will die by the sword.” (Matthew 26:52). James asks where fights come from: “Don’t they come from your pleasures that war in your members?” (James 4:1).",
+        "Christ calls His people to end the cycle: “Blessed are the peacemakers, for they shall be called children of God.” (Matthew 5:9). And Paul writes, “If it is possible, as much as it is up to you, be at peace with all men.” (Romans 12:18)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "lived",
+      "hebrew": "יָשַׁב",
+      "translit": "yâshab",
+      "strongs": "H3427 (household בַּיִת, bayith, H1004)",
+      "verses": "v. 3, 13",
+      "insight": "Strong's: “properly, to sit down (specifically as judge. in ambush, in quiet); by implication, to dwell, to remain; causatively, to settle, to marry” יָשַׁב (yashav), from the Hebrew dwell family: to sit, to settle, to live. After years as a fugitive, David and his men finally ‘sit down’ in Hebron. It differs from its sibling שָׁכַן, to dwell as in a tent."
+    },
+    {
+      "english": "kindness",
+      "hebrew": "חֵסֵד",
+      "translit": "chêçêd",
+      "strongs": "H2617 (truth אֶמֶת, ʼemeth, H571)",
+      "verses": "v. 5, 6",
+      "insight": "Strong's: “kindness; by implication (towards God) piety; rarely (by opposition) reproof, or (subject.) beauty” חֶסֶד (chesed), from the Hebrew love family: loyal, covenant love. Jabesh showed it to Saul; David asks God to show it to them. It differs from its sibling אַהֲבָה, affection."
+    },
+    {
+      "english": "gazelle",
+      "hebrew": "צְבִי",
+      "translit": "tsᵉbîy",
+      "strongs": "H6643 (Asahel עֲשָׂהאֵל, ʻĂsâhʼêl, H6214)",
+      "verses": "v. 18",
+      "insight": "Strong's: “splendor (as conspicuous); also a gazelle (as beautiful)” צְבִי (tsevi): a gazelle, beauty. The word David used for Saul, Israel's ‘glory’ (1:19), here describes Asahel's speed. His gift became the cause of his death."
+    },
+    {
+      "english": "bitterness",
+      "hebrew": "מַר",
+      "translit": "mar",
+      "strongs": "H4751 (return שׁוּב, shûwb, H7725)",
+      "verses": "v. 26",
+      "insight": "Strong's: “bitter (literally or figuratively); also (as noun) bitterness, or (adverbially) bitterly” מַר (mar), from the Hebrew bitter family: bitter, bitterness. Abner warns that civil war will end in bitterness, as Naomi's losses made her ‘Mara’ (Ruth 1:20). It differs from its sibling מָרַר, to be bitter."
+    },
+    {
+      "english": "play",
+      "hebrew": "שָׂחַק",
+      "translit": "sâchaq",
+      "strongs": "H7832 (young men נַעַר, naʻar, H5288)",
+      "verses": "v. 14",
+      "insight": "Strong's: “to laugh (in pleasure or detraction); by implication, to play” שָׂחַק (sachaq), from the Hebrew laugh family: to laugh, to play, to make sport. War is treated as entertainment, and it ends in death. It differs from its sibling צָחַק, to laugh, the root of Isaac's name."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The Spirit teaches us to seek God's direction and to pursue peace.",
+    "items": [
+      {
+        "title": "Ask Before You Move",
+        "body": "“David inquired of Yahweh” (v. 1). The Spirit leads those who ask, especially when the way seems open."
+      },
+      {
+        "title": "Honour Loyalty",
+        "body": "“Blessed are you by Yahweh, that you have shown this kindness” (v. 5). The Spirit loves faithfulness wherever it is found."
+      },
+      {
+        "title": "Stop the Sword",
+        "body": "“Shall the sword devour forever?” (v. 26). The Spirit moves us to end conflicts before they end in bitterness."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Your Decisions",
+        "body": "Is there an open door you are about to walk through without asking God first?"
+      },
+      {
+        "title": "Your Rivals",
+        "body": "Can you honour good in people who were loyal to someone else, as David honoured Jabesh?"
+      },
+      {
+        "title": "Your Conflicts",
+        "body": "Is there a conflict in your family or church that started small and is still devouring? What would it take to blow the trumpet and stop?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Pray Before Deciding",
+        "body": "This week, before any significant decision, pause and ask God, ‘Shall I go up?’ and write what you sense."
+      },
+      {
+        "title": "Make Peace",
+        "body": "Take one step toward peace with someone you are in conflict with: a call, a message or an apology."
+      }
+    ]
+  },
+  "prayerReflection": "“Lord, teach me to ask You before I move, even when the way looks open. Make me generous to those who were loyal to others, and quick to bless faithfulness. Where my words or actions have started fights, forgive me, and make me a peacemaker before the sword devours and bitterness comes. Thank You that Jesus, the Son of David, brings peace. Amen.”",
+  "storyConnections": [
+    {
+      "title": "Abraham at Hebron",
+      "ref": "Genesis 23:17-20",
+      "relatedVerses": "v. 1-3",
+      "summary": "Abraham buys the cave of Machpelah near Hebron, the first piece of the promised land."
+    },
+    {
+      "title": "Jabesh Buries Saul",
+      "ref": "1 Samuel 31:11-13",
+      "relatedVerses": "v. 4-7",
+      "summary": "The valiant men of Jabesh recover the bodies of Saul and his sons and bury them."
+    },
+    {
+      "title": "Joab Avenges Asahel",
+      "ref": "2 Samuel 3:26-30",
+      "relatedVerses": "v. 18-23",
+      "summary": "Joab murders Abner at Hebron in revenge for his brother Asahel."
+    }
+  ]
+}
