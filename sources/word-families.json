@@ -7772,6 +7772,48 @@
       ]
     },
     {
+      "id": "reproach-hebrew",
+      "name": "Reproach, Defy & Shame",
+      "lang": "Hebrew",
+      "english": [
+        "reproach",
+        "dishonor",
+        "defy",
+        "defied",
+        "ashamed",
+        "shame",
+        "disgrace",
+        "harmed"
+      ],
+      "intro": "English ‘reproach’, ‘dishonor’, ‘defy’ and ‘shame’ hide several Hebrew words. חֶרְפָּה (cherpah) is reproach, disgrace heaped on someone: Rachel's ‘reproach’ (Genesis 30:23), the ‘reproach of Egypt’ rolled away (Joshua 5:9). Its verb חָרַף (charaph) is to taunt or defy: Goliath ‘defies’ the armies of the living God (1 Samuel 17:10). בּוֹשׁ (bosh) is to be ashamed, the inner sense of shame: Adam and Eve ‘were not ashamed’ (Genesis 2:25). כָּלַם (kalam) is to be humiliated, hurt, put to disgrace. חֶרְפָּה and חָרַף come from outside; בּוֹשׁ and כָּלַם are felt within.",
+      "members": [
+        {
+          "strongs": "H2781",
+          "sense": "חֶרְפָּה (cherpah) — reproach, disgrace, scorn heaped on someone.",
+          "anchor": "1 Samuel 11:2",
+          "en": "dishonor"
+        },
+        {
+          "strongs": "H2778",
+          "sense": "חָרַף (charaph) — to reproach, taunt, defy, scorn.",
+          "anchor": "1 Samuel 17:10",
+          "en": "defy"
+        },
+        {
+          "strongs": "H954",
+          "sense": "בּוֹשׁ (bosh) — to be ashamed, put to shame, disappointed.",
+          "anchor": "Genesis 2:25",
+          "en": "ashamed"
+        },
+        {
+          "strongs": "H3637",
+          "sense": "כָּלַם (kalam) — to be humiliated, hurt, put to disgrace.",
+          "anchor": "1 Samuel 25:15",
+          "en": "harmed"
+        }
+      ]
+    },
+    {
       "id": "forsake-hebrew",
       "name": "Forsake & Abandon",
       "lang": "Hebrew",
