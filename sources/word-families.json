@@ -6271,7 +6271,8 @@
         "listen",
         "obey",
         "give ear",
-        "ear"
+        "ear",
+        "ears"
       ],
       "intro": "Hebrew has no separate word for ‘obey’: the same verb שָׁמַע (shama) means to hear, to listen and to obey — real hearing is doing. Deuteronomy builds on it: “Hear, Israel” (6:4). Beside it, אָזַן (azan) is ‘to give ear’, to lean in and listen closely, used of God listening to prayer and of heaven and earth called to attend.",
       "members": [
@@ -6292,6 +6293,12 @@
           "sense": "שְׁמוּעָה (shemuah) — something heard: a report, news, rumour.",
           "anchor": "1 Samuel 2:24",
           "en": "report"
+        },
+        {
+          "strongs": "H241",
+          "sense": "אֹזֶן (ozen) — the ear; to ‘uncover the ear’ is to reveal something.",
+          "anchor": "1 Samuel 3:11",
+          "en": "ears"
         }
       ]
     },
@@ -7157,6 +7164,12 @@
           "sense": "To see, behold — especially to see by revelation; the root of ‘seer’ (חֹזֶה).",
           "anchor": "Numbers 24:4",
           "en": "sees"
+        },
+        {
+          "strongs": "H2377",
+          "sense": "חָזוֹן (chazon) — a vision, a revelation seen by a prophet; an oracle.",
+          "anchor": "1 Samuel 3:1",
+          "en": "visions"
         }
       ]
     },
