@@ -1001,3 +1001,42 @@ The tenth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e557524
   - G5 app test 104/104; scroll test 0 failures; word-study regression 21/21.
   - English-in-verse: 0 bad in every 2 Samuel chapter. Cyrillic scan 0.
   - Family audit 0 / 0 and Strong's-definition check 0 in all fourteen OT books.
+
+## 2026-12-14 — 1 Kings
+
+The eleventh Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3`.
+The WEB text of 1 and 2 Chronicles was fetched first, so parallel passages and the Road Ahead quote it exactly.
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 6KB | bridges from the 2 Samuel Road Ahead: David's oath (1:30), his charge (2:2), Solomon's throne established (2:12), the prayer for wisdom (3:9), 8:27 and 11:4 |
+| Chapters 1–22 | 2.2MB in all | every verse tagged; 3 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter |
+| Final Masterclass Review | 11KB | Road Ahead → 2 Kings and 1 Chronicles, both quoted exactly |
+
+- **Hard passages** get the strongest reading plus one honest sentence:
+  - the executions of Adonijah, Joab and Shimei (2);
+  - Pharaoh's daughter, and Solomon's 700 wives (3, 11);
+  - the two prostitutes (3);
+  - forced labour (5, 9);
+  - 'will God in very deed dwell on the earth?' (8);
+  - the deceived man of God and the lion (13);
+  - the good child's death, the coarse idiom, and cult prostitutes (14–15, 22);
+  - Hiel's sons: foundation sacrifice or curse (16);
+  - Elijah's killing of the Baal prophets, set beside Deuteronomy 13 and Luke 9:54–56 (18);
+  - Elijah's despair (19);
+  - the prophet's companion killed by a lion; Ahab sparing Ben Hadad (20);
+  - judgment delayed to Ahab's son (21);
+  - the lying spirit (22), with God's own truthfulness (Numbers 23:19, Hebrews 6:18).
+- **Hebrew word families:** 207 families in all, 1318 words.
+  - **New in 1 Kings (1):** tear & rend (קָרַע, קְרָעִים, פָּרַע, טָרַף, נָתַשׁ, פָּרַק).
+  - **Extended:** desire +חֵשֶׁק +חָפֵץ +מַחְמָד; rule; gift +שֹׁחַד; return +סָבַב; garment +אַדֶּרֶת; silence +דְּמָמָה; anger +זָעֵף; clean +תָּעַב; devise +בָּדָא; and others.
+  - `name-fams.py` named them in earlier OT notes.
+- **Tests updated:** the scroll test expects 15 OT books open and 24 sealed.
+- **Gate results:**
+  - G1 exit 0.
+  - G2 `--strict` on all 42 content folders: exit 0 (602 referenced quotations in 1 Kings).
+  - G3 ✅ all 24 1 Kings documents, verse tap + lexicon panel, no console errors.
+  - G5 app test 104/104; scroll test 0 failures; word-study regression 0 failures.
+  - English-in-verse: 0 bad in every 1 Kings chapter. Cyrillic scan 0.
+  - Family audit 0 / 0 and Strong's-definition check 0 in all fifteen OT books.
+- **Next in the queue:** 2 Kings (its WEB text is on disk).
