@@ -5588,6 +5588,46 @@
       ]
     },
     {
+      "id": "tear-hebrew",
+      "name": "Tear & Rend",
+      "lang": "Hebrew",
+      "english": [
+        "tear",
+        "tore",
+        "torn",
+        "rend",
+        "pieces",
+        "torn in pieces"
+      ],
+      "intro": "English ‘tear’ hides several Hebrew verbs. קָרַע (qara) is to rip cloth apart, used when mourners tear their clothes and when God ‘tears’ a kingdom from a king, as Samuel’s robe tore (1 Samuel 15:27-28) and Ahijah tore his new garment into twelve pieces (1 Kings 11:30); its noun קֶרַע (qera) is a torn piece. פָּרַם (param) also means to tear the clothes, in the priestly law of mourning (Leviticus 10:6). טָרַף (taraph) is the tearing of prey by a wild animal, as Jacob believed Joseph was ‘torn in pieces’ (Genesis 37:33).",
+      "members": [
+        {
+          "strongs": "H7167",
+          "sense": "קָרַע (qara) — to tear, rend, rip apart (clothes in grief; a kingdom taken away).",
+          "anchor": "1 Kings 11:11",
+          "en": "tear"
+        },
+        {
+          "strongs": "H7168",
+          "sense": "קֶרַע (qera) — a torn piece, a rag.",
+          "anchor": "1 Kings 11:30",
+          "en": "pieces"
+        },
+        {
+          "strongs": "H6533",
+          "sense": "פָּרַם (param) — to tear the garments (in mourning).",
+          "anchor": "Leviticus 10:6",
+          "en": "tear"
+        },
+        {
+          "strongs": "H2963",
+          "sense": "טָרַף (taraph) — to tear in pieces as a wild beast tears its prey.",
+          "anchor": "Genesis 37:33",
+          "en": "torn in pieces"
+        }
+      ]
+    },
+    {
       "id": "righteous-hebrew",
       "name": "Righteous & Righteousness",
       "lang": "Hebrew",
