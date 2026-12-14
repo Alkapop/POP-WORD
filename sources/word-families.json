@@ -3140,6 +3140,12 @@
           "sense": "עָוָה (avah) — to bend, twist; to do wrong, be perverse.",
           "anchor": "1 Samuel 20:30",
           "en": "perverse"
+        },
+        {
+          "strongs": "H6586",
+          "sense": "פָּשַׁע (pasha) — to rebel, to break away from rightful authority, to transgress.",
+          "anchor": "1 Kings 8:50",
+          "en": "transgressed"
         }
       ]
     },
@@ -3544,6 +3550,12 @@
           "sense": "תְּקוּפָה (tequphah) — a circuit, the turning of the year or of a season; ‘when the time had come round’.",
           "anchor": "1 Samuel 1:20",
           "en": "time"
+        },
+        {
+          "strongs": "H3391",
+          "sense": "יֶרַח (yerach) — a lunar month, a moon; the month as measured by the moon (older word, used with month names like Ethanim).",
+          "anchor": "1 Kings 8:2",
+          "en": "month"
         }
       ]
     },
@@ -3933,6 +3945,18 @@
           "sense": "שַׂר (sar) — a prince, chief, captain or official: any head person under the king.",
           "anchor": "2 Samuel 10:3",
           "en": "princes"
+        },
+        {
+          "strongs": "H4475",
+          "sense": "מֶמְשָׁלָה (memshalah) — rule, dominion; the realm or power of a ruler.",
+          "anchor": "1 Kings 9:19",
+          "en": "dominion"
+        },
+        {
+          "strongs": "H4436",
+          "sense": "מַלְכָּה (malkah) — a queen, a woman who reigns.",
+          "anchor": "1 Kings 10:1",
+          "en": "queen"
         }
       ]
     },
@@ -4571,6 +4595,30 @@
           "sense": "חֵפֶץ (chephets) — delight, pleasure, desire; what one takes pleasure in.",
           "anchor": "1 Samuel 15:22",
           "en": "delight"
+        },
+        {
+          "strongs": "H2836",
+          "sense": "חָשַׁק (chashaq) — to be attached to, to set one’s love or desire on; to long for.",
+          "anchor": "1 Kings 9:19",
+          "en": "desired"
+        },
+        {
+          "strongs": "H2837",
+          "sense": "חֵשֶׁק (chesheq) — a desire, a delight, the thing one longs for.",
+          "anchor": "1 Kings 9:1",
+          "en": "desire"
+        },
+        {
+          "strongs": "H2655",
+          "sense": "חָפֵץ (chaphets) — pleased with, wanting, delighting in; one who desires a thing.",
+          "anchor": "1 Kings 13:33",
+          "en": "wanted"
+        },
+        {
+          "strongs": "H4261",
+          "sense": "מַחְמָד (machmad) — something desirable, a delight, a precious thing the eye longs for.",
+          "anchor": "1 Kings 20:6",
+          "en": "pleasant"
         }
       ]
     },
@@ -4761,6 +4809,12 @@
           "sense": "מַחֲשָׁבָה (machashavah) — a thought, a plan, a design or device.",
           "anchor": "Genesis 6:5",
           "en": "thoughts"
+        },
+        {
+          "strongs": "H908",
+          "sense": "בָּדָא (bada) — to invent, make up out of one’s own mind; to devise what has no other source.",
+          "anchor": "1 Kings 12:33",
+          "en": "devised"
         }
       ]
     },
@@ -5042,6 +5096,18 @@
           "sense": "A gift (short form).",
           "anchor": "Numbers 18:11",
           "en": "gift"
+        },
+        {
+          "strongs": "H4991",
+          "sense": "מַתָּת (mattath) — a present, a gift given.",
+          "anchor": "1 Kings 13:7",
+          "en": "reward"
+        },
+        {
+          "strongs": "H7810",
+          "sense": "שֹׁחַד (shochad) — a gift given to sway someone: a bribe, a payment for favour.",
+          "anchor": "1 Kings 15:19",
+          "en": "present"
         }
       ]
     },
@@ -5314,6 +5380,12 @@
           "sense": "כַּעַס (kaas): provocation, vexation — the noun of כָּעַס ‘provoke to anger’",
           "anchor": "Deuteronomy 32:19",
           "en": "provocation"
+        },
+        {
+          "strongs": "H2198",
+          "sense": "זָעֵף (zaeph) — angry, raging, vexed; inwardly stormy.",
+          "anchor": "1 Kings 20:43",
+          "en": "angry"
         }
       ]
     },
@@ -5548,6 +5620,58 @@
           "sense": "פָּרַר (parar) — to break up, to frustrate, to make void.",
           "anchor": "2 Samuel 15:34",
           "en": "defeat"
+        }
+      ]
+    },
+    {
+      "id": "tear-hebrew",
+      "name": "Tear & Rend",
+      "lang": "Hebrew",
+      "english": [
+        "tear",
+        "tore",
+        "torn",
+        "rend",
+        "pieces",
+        "torn in pieces"
+      ],
+      "intro": "English ‘tear’ hides several Hebrew verbs. קָרַע (qara) is to rip cloth apart, used when mourners tear their clothes and when God ‘tears’ a kingdom from a king, as Samuel’s robe tore (1 Samuel 15:27-28) and Ahijah tore his new garment into twelve pieces (1 Kings 11:30); its noun קֶרַע (qera) is a torn piece. פָּרַם (param) also means to tear the clothes, in the priestly law of mourning (Leviticus 10:6). טָרַף (taraph) is the tearing of prey by a wild animal, as Jacob believed Joseph was ‘torn in pieces’ (Genesis 37:33).",
+      "members": [
+        {
+          "strongs": "H7167",
+          "sense": "קָרַע (qara) — to tear, rend, rip apart (clothes in grief; a kingdom taken away).",
+          "anchor": "1 Kings 11:11",
+          "en": "tear"
+        },
+        {
+          "strongs": "H7168",
+          "sense": "קֶרַע (qera) — a torn piece, a rag.",
+          "anchor": "1 Kings 11:30",
+          "en": "pieces"
+        },
+        {
+          "strongs": "H6533",
+          "sense": "פָּרַם (param) — to tear the garments (in mourning).",
+          "anchor": "Leviticus 10:6",
+          "en": "tear"
+        },
+        {
+          "strongs": "H2963",
+          "sense": "טָרַף (taraph) — to tear in pieces as a wild beast tears its prey.",
+          "anchor": "Genesis 37:33",
+          "en": "torn in pieces"
+        },
+        {
+          "strongs": "H5428",
+          "sense": "נָתַשׁ (nathash) — to tear away, pull up by the roots, uproot.",
+          "anchor": "1 Kings 14:15",
+          "en": "root up"
+        },
+        {
+          "strongs": "H6561",
+          "sense": "פָּרַק (paraq) — to break off, tear away, rip apart.",
+          "anchor": "1 Kings 19:11",
+          "en": "tore"
         }
       ]
     },
@@ -5845,6 +5969,12 @@
           "sense": "חָשָׁה (chashah) — to hush, to keep quiet, to hold back and do nothing; the Danites' ‘Do you stand still?’",
           "anchor": "Judges 18:9",
           "en": "stand still"
+        },
+        {
+          "strongs": "H1827",
+          "sense": "דְּמָמָה (demamah) — a hush, a calm stillness; quiet after noise.",
+          "anchor": "1 Kings 19:12",
+          "en": "still"
         }
       ]
     },
@@ -6232,6 +6362,12 @@
           "sense": "נָוֶה (naveh) — a pasture, a home, a habitation.",
           "anchor": "2 Samuel 15:25",
           "en": "habitation"
+        },
+        {
+          "strongs": "H2073",
+          "sense": "זְבוּל (zevul) — a lofty dwelling, an exalted residence, a house of habitation.",
+          "anchor": "1 Kings 8:13",
+          "en": "habitation"
         }
       ]
     },
@@ -6328,6 +6464,18 @@
           "sense": "To put on, to clothe, to wear.",
           "anchor": "Exodus 28:41",
           "en": "put"
+        },
+        {
+          "strongs": "H4403",
+          "sense": "מַלְבּוּשׁ (malbush) — clothing, apparel, a garment put on.",
+          "anchor": "1 Kings 10:5",
+          "en": "clothing"
+        },
+        {
+          "strongs": "H155",
+          "sense": "אַדֶּרֶת (addereth) — a wide cloak or mantle; the prophet’s robe.",
+          "anchor": "1 Kings 19:13",
+          "en": "mantle"
         }
       ]
     },
@@ -6588,6 +6736,12 @@
           "sense": "תְּשׁוּבָה (teshuvah) — a return, a coming back; the turning of the year; an answer (from שׁוּב).",
           "anchor": "1 Samuel 7:17",
           "en": "return"
+        },
+        {
+          "strongs": "H5437",
+          "sense": "סָבַב (sabab) — to turn around, go around, surround; to turn something back or about.",
+          "anchor": "1 Kings 18:37",
+          "en": "turned"
         }
       ]
     },
@@ -6704,6 +6858,12 @@
           "sense": "קָשַׁב (qashav) — to listen closely, pay attention, heed.",
           "anchor": "1 Samuel 15:22",
           "en": "listen"
+        },
+        {
+          "strongs": "H8088",
+          "sense": "שֵׁמַע (shema) — something heard: a report, a rumour, fame; news that travels by hearing.",
+          "anchor": "1 Kings 10:1",
+          "en": "fame"
         }
       ]
     },
@@ -9447,6 +9607,12 @@
           "sense": "בָּרַר (barar) — to cleanse, to make pure; to choose out, to prove.",
           "anchor": "2 Samuel 22:27",
           "en": "pure"
+        },
+        {
+          "strongs": "H8581",
+          "sense": "תָּעַב (taab) — to loathe, detest; to act abominably, doing what God calls an abomination (תּוֹעֵבָה).",
+          "anchor": "1 Kings 21:26",
+          "en": "abominably"
         }
       ]
     },
