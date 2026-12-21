@@ -1064,3 +1064,68 @@ The twelfth Old Testament book at full MASTER-FORMAT depth, on branch `2kings-dr
   - Hebrew name etymologies in chapters 2-5 (Gehazi, Jehoram, Naaman, sneeze, Elisha's double portion and others) checked against the offline Strong's dictionary and standard glosses: no change needed.
   - Word tags in chapters 10-19 audited against Strong's: five fixes (Rezin 16:5 H7276 to H7526; Jews 16:6 H3063 to H3064; 17:7 children to Israel; duplicate Lord removed 19:23; Edomites 8:21 H130 to H123).
 - **Next in the queue:** 1 Chronicles (parallel to Samuel and Kings; its WEB text is on disk).
+
+### 2 Kings brought into the house style (2026-12-21, branch `ccr-e5575242-rt9hz3`)
+2 Kings was written on `main` before `build/notes.mjs` and `build/audit-book.mjs` existed, so after merging it:
+- **Verse notes (all 719):** each now opens with its Hebrew phrase and the WEB verse in “…”, then the Yahweh
+  lead-in and one family clause per tagged member, composed by `composeNote()`.
+  - 63 notes that began in English got their first Hebrew phrase as the lead.
+  - 171 opening ‘…’ renderings that only echoed the now-quoted WEB verse were dropped. Literal renderings that
+    differ from the WEB were kept.
+  - Family asides already written by hand were not repeated.
+- **Lexicon (125 insights):** each opens with its Strong's definition and family clause (`composeInsight()`).
+  The `"H1875 (ask שָׁאַל, …, H7592)"` sibling form stays, as in every other book.
+- **Tags:** four given English that is word for word in the verse: 23:18 ‘no one’, 23:34 ‘took’, 24:20 ‘cast’, 25:6 ‘carried’.
+- **Hard passages:** 26 shrugs replaced with the strongest reading and its evidence. Examples:
+  - 3:27, whose wrath: קֶצֶף is God's wrath, with v. 14;
+  - 6:25, the dove's dung, read literally: the softened marginal reading, and vv. 28–29;
+  - 8:4, Gehazi before the king: 8:1's ‘had spoken’ steps back in time;
+  - 12:6–7, the priests' keep, and 12:18 with 2 Chronicles 24:17–24;
+  - 21:16, whose blood: v. 10;
+  - 21:23, the coup: v. 24;
+  - 22:14, why Huldah: v. 14.
+- **Two notes reworded** so that a book reference no longer follows the verse quotation (21:11, 23:13); G2 had
+  paired them as WRONG-REF.
+- **Checks:**
+  - `audit-book.mjs 2kings`: english, family, shape, strongs, cyrillic, selfsib, homonym and hedge all 0
+    (`kin` 145 is advice only);
+  - G2 `--strict` exits 0 (860 quotations);
+  - G3 ✅ all 27 documents, with verse tap and lexicon panel, and no console errors. This is its first G3 run.
+
+## 2026-12-21 — 1 Chronicles
+
+The thirteenth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3` (POP-WORD PR #31).
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 8KB | bridges from the 2 Kings Road Ahead: Jehoiachin lifted up (2 Kings 25:27, 29), Jeconiah's line to Zerubbabel (3:17, 19), the exile's verdict (9:1) and Saul's (10:13), the house fire cannot burn (17:14) |
+| Chapters 1–29 | 2.3MB in all | every verse tagged; visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter |
+| Final Masterclass Review | 13KB | Road Ahead → 2 Chronicles, quoted exactly, and Ezra, paraphrased because Ezra is not in `sources/bible/` |
+
+- **Written with the new tools from the start:**
+  - drafts as `Hebrew | note`, composed by `expand-draft.mjs`;
+  - checked by `audit-book.mjs` chapter by chapter;
+  - mid-book G3 run by `preview-check.sh`.
+- **Name-list verses (1–9)** each give a name meaning, from the Strong's derivation or a checked Scripture link,
+  and one line the reader can act on.
+- **Hard passages** get the strongest reading with its evidence:
+  - Saul's death and God's verdict (10:13–14);
+  - Satan and 2 Samuel 24:1 (21:1);
+  - the census totals, an unfinished count (21:5; 27:24);
+  - ‘a man of war’ (22:8; 28:3);
+  - the Levite ages (23:24–27);
+  - Asahel's division (27:7);
+  - Solomon made king ‘the second time’ (29:22).
+- **Word families:** 207 families, 1319 words.
+  - The pain family gains עֹצֶב (H6090), and the H4686 refuge sense is reworded.
+  - The engine now picks root-sharing siblings and never contrasts a word with itself.
+  - Four `other` senses: H2490 ‘began’, H2491 ‘slain’, H3885 ‘lodge’, H1540 ‘exile’.
+- **Gate results:**
+  - G1 exit 0: 44 books, 738 documents.
+  - G2 `--strict` exits 0 on all content folders (645 referenced quotations in 1 Chronicles).
+  - `audit-book.mjs 1chronicles`: every check 0 (`kin` 78 is advice only).
+  - G3 ✅ all 31 1 Chronicles documents and all 27 2 Kings documents, with verse tap and lexicon panel, and no
+    console errors.
+  - G5 app test 104/104.
+  - `perf-check.cjs` against `main`: home 1.1 s and Genesis 1 1.6 s, unchanged.
+- **Next in the queue:** 2 Chronicles (its WEB text is on disk).
