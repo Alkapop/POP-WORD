@@ -3,6 +3,8 @@
 POP-WORD is an offline Bible study app. This repo is where development happens.
 **Alkapop/POP-WORD-PAGES** is the live GitHub Pages site (served from `master`): it gets a
 copy of `app/` after every change here.
+**Design, code and content craft guide:** `../POP-WORD-PAGES/CLAUDE.md` (palette, fonts, spacing,
+breakpoints, A−/A+ scaling, JS/CSS conventions, lexicon shape). Read it before touching `app/`.
 
 ## Writing a book
 - Follow `MASTER-FORMAT-PROMPT.md` exactly: Master Introduction, **every** chapter, Final
@@ -10,6 +12,21 @@ copy of `app/` after every change here.
 - Content lives in `content/<book>/` (`master-introduction.json`, `chapter-N.json`,
   `final-review.json`). Chapters are usually drafted compactly and expanded with
   `node build/expand-draft.mjs <bookId> "<Book Name>" <draft.json>`.
+  - In an OT draft, write each verse note as `"<Hebrew phrase> | <note>"`. `build/notes.mjs` then
+    composes the house style: the Hebrew phrase, then “the WEB verse”, then the Yahweh lead-in,
+    the note, and one family clause per tagged family member. It also puts the Strong's definition
+    in front of each Hebrew lexicon insight.
+  - Then run `node build/audit-book.mjs <bookId>`. It checks English-in-verse, the family audit,
+    the Strong's definition, note shape and Cyrillic, and exits 1 on any failure; `kin` is only advice.
+  - The family clause pairs each word with a sibling: the same root if one exists (אִשָּׁה→אִישׁ),
+    never itself. To choose the sibling, give the tag a third element, `["H8435","generations","H1755"]`,
+    or a lexicon entry `"vs": "H1755"`.
+  - A member whose id also carries an unrelated sense (חָלַל ‘began’ vs ‘profane’) has
+    `"other": {"en": [...], "gloss": "..."}` in `word-families.json`; a tag whose English starts with one of
+    those words gets an "other sense" clause instead of a false family contrast. G1 validates the field.
+  - The audit also fails `selfsib` (a word contrasted with itself) and `homonym` (an other-sense tag given
+    the family contrast), and advises on `hedge`: a hard passage gets the strongest textual reading with its
+    evidence ('Ner named his son Kish…' with the verses), never 'the text does not settle it'.
 - Scripture is the exact WEB text from `sources/bible/<book>-<ch>.json`.
 
 ## Quotation rules (the verifier enforces them)
@@ -62,10 +79,11 @@ The list is `sources/word-families.json`.
    is filled from the id), so look each id up before using it.
 3. **G3** `NODE_PATH=$(npm root -g) node build/render-check.cjs app <bookId> [shotDir]` —
    every document renders in Chromium, verse tap + lexicon panel work, no console errors.
+   Mid-book (no intro/review yet): `build/preview-check.sh <bookId> <chaptersWritten>`, which runs it in a throwaway copy.
 4. **G4** copy `app/` into POP-WORD-PAGES with stale files removed
-   (`find ../POP-WORD-PAGES -mindepth 1 -maxdepth 1 ! -name .git ! -name LICENSE ! -name README.md ! -name .nojekyll -exec rm -rf {} +`
+   (`find ../POP-WORD-PAGES -mindepth 1 -maxdepth 1 ! -name .git ! -name LICENSE ! -name README.md ! -name .nojekyll ! -name CLAUDE.md -exec rm -rf {} +`
    then `cp -r app/. ../POP-WORD-PAGES/`), then `diff -rq app ../POP-WORD-PAGES` — only `.git`, LICENSE,
-   README.md and `.nojekyll` may differ.
+   README.md, `.nojekyll` and CLAUDE.md may differ.
 5. **G5** `NODE_PATH=$(npm root -g) node build/app-test.cjs [shotDir]` — loading, search, filters, Go-to,
    lexicon, offline app, layout at 360–1280px, reduced motion. Speed: `node build/perf-check.cjs <old app> app`.
 Log each book in `CHECKPOINTS.md`. Known backlog in older books: `FIXES-TODO.md`.
@@ -73,3 +91,19 @@ Log each book in `CHECKPOINTS.md`. Known backlog in older books: `FIXES-TODO.md`
 ## Git
 - Work on a feature branch in both repos; open draft PRs; merge only when the owner asks.
 - Never put model names in commits, PRs or files.
+
+## Mandatory Model-Switching Reminder Protocol (permanent)
+At the end of EVERY response, judge the next logical step and end the reply with this banner:
+```
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+▶ NEXT STEP: <one-line description>
+▶ USE: /model <opusplan | sonnet | haiku>   (or: Claude Pro Web Chat)
+▶ WHY: <one short reason>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
+- `/model opusplan` — starting a new page, designing new architecture, solving a complex UI/state bug.
+- `/model sonnet` — implementing an approved plan, building standard layouts, writing responsive CSS/JS.
+- `/model haiku` — adding scripture/lexicon entries, fixing typos, tweaking colours/spacing.
+- **Claude Pro Web Chat** — drafting or proofreading large blocks of theological/lexicon text, so API
+  credits aren't wasted.
+(Same rule as section 4 of `../POP-WORD-PAGES/CLAUDE.md`.)

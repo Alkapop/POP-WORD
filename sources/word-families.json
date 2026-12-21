@@ -4294,13 +4294,15 @@
           "strongs": "H2490",
           "sense": "To profane — to treat a holy thing as common; also, from the sense ‘to open up’, to begin.",
           "anchor": "Exodus 31:14",
-          "en": "profanes"
+          "en": "profanes",
+          "other": { "en": ["began", "begin", "begun", "beginning", "first", "piped"], "gloss": "to begin, to open a thing up" }
         },
         {
           "strongs": "H2491",
           "sense": "Profaned, defiled — literally ‘pierced’, the slain; figuratively, a woman made common, unfit for a priest.",
           "anchor": "Leviticus 21:7",
-          "en": "profane"
+          "en": "profane",
+          "other": { "en": ["slain", "wounded", "kill", "killed", "dead"], "gloss": "literally pierced: the slain, the fatally wounded" }
         },
         {
           "strongs": "H2486",
@@ -4663,6 +4665,12 @@
           "strongs": "H3015",
           "sense": "Sorrow, grief.",
           "anchor": "Genesis 42:38",
+          "en": "sorrow"
+        },
+        {
+          "strongs": "H6090",
+          "sense": "עֹצֶב (otsev) — pain, sorrow, hurt; from the same root as עָצַב, so also a thing shaped, an idol. Jabez’s mother bore him ‘with sorrow’, and his name echoes the word.",
+          "anchor": "1 Chronicles 4:9",
           "en": "sorrow"
         }
       ]
@@ -6513,7 +6521,8 @@
           "strongs": "H1540",
           "sense": "To uncover — to lay bare; also to reveal, and to go into exile.",
           "anchor": "Leviticus 18:6",
-          "en": "uncover"
+          "en": "uncover",
+          "other": { "en": ["carried", "captiv", "depart", "exile", "went into captivity"], "gloss": "to go into exile, to be carried away" }
         },
         {
           "strongs": "H6168",
@@ -6615,7 +6624,8 @@
           "strongs": "H3885",
           "sense": "To grumble, murmur; also to lodge, stay overnight.",
           "anchor": "Exodus 15:24",
-          "en": "murmured"
+          "en": "murmured",
+          "other": { "en": ["stay", "stayed", "lodge", "lodged", "camp", "camped", "remain", "spent the night"], "gloss": "to lodge, to stay the night" }
         },
         {
           "strongs": "H8519",
@@ -8831,7 +8841,7 @@
         },
         {
           "strongs": "H4686",
-          "sense": "מְצוּדָה / מָצוּד (metsudah) — a stronghold, fortress; also a net, a place of capture.",
+          "sense": "מָצוּד (matsud) — a stronghold, fortress, also written מְצוּדָה; also a net, a place of capture.",
           "anchor": "1 Samuel 22:4",
           "en": "stronghold"
         },
