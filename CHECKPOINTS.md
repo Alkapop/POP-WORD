@@ -1059,5 +1059,8 @@ The twelfth Old Testament book at full MASTER-FORMAT depth, on branch `2kings-dr
   - G2 `--strict` exit 0 (859 referenced quotations in 2 Kings).
   - G4 app copied into POP-WORD-PAGES; the only real changes are the 2 Kings files, catalog, concordance and search shards, index.html hashes and sw.js.
   - G3 (render check) and G5 (app test) not run: Playwright and Chromium are not installed on this machine.
-- **To check by a human:** the Babylonian ration tablets and BC dates in chapter 25, and the traditional Hebrew name etymologies hedged in chapters 2–5.
+- **Human-check follow-up (done):**
+  - Chapter 25 dates and archaeology corrected: siege start 588 BC given as the usual reckoning with the 587/586 debate noted; the siege length (about eighteen months) no longer contradicts the dates; four named commanders (not five); the Jaazaniah seal is from Tell en-Nasbeh, not Lachish; the Babylonian ration tablets date from about 592 BC, before the release; the 561 BC date is hedged.
+  - Hebrew name etymologies in chapters 2-5 (Gehazi, Jehoram, Naaman, sneeze, Elisha's double portion and others) checked against the offline Strong's dictionary and standard glosses: no change needed.
+  - Word tags in chapters 10-19 audited against Strong's: five fixes (Rezin 16:5 H7276 to H7526; Jews 16:6 H3063 to H3064; 17:7 children to Israel; duplicate Lord removed 19:23; Edomites 8:21 H130 to H123).
 - **Next in the queue:** 1 Chronicles (parallel to Samuel and Kings; its WEB text is on disk).
