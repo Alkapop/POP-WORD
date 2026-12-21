@@ -265,3 +265,22 @@ node build/render-check.cjs app <bookId>           # G3: optional, needs Playwri
 
 G4: copy `app/css`, `app/data`, `app/js`, `app/index.html` into POP-WORD-PAGES and confirm
 they are identical before pushing.
+
+## Exact quotes from books we do not hold
+These “…” quotes cite a book that is not in `sources/bible/`, so no gate can check them against the WEB.
+Either fetch that chapter and verify the quote, or turn it into a ‘paraphrase’.
+
+- `1corinthians/chapter-15.json` `.scripture[53].understanding`: Isaiah, “Death is καταπίνω — swallowed up, gulped down — εἰς νῖκος, i…”
+- `acts/master-introduction.json` `.coreTheme.paragraphs[1]`: Isaiah, “‘You are my witnesses,' says Yahweh, ‘with my servant whom I…”
+- `colossians/chapter-1.json` `.commentary.sections[1].paragraphs[1]`: Psalm, “I will also appoint him my firstborn, the highest of the kin…”
+- `colossians/chapter-1.json` `.lexicon[1].insight`: Psalm, “I will also appoint him my firstborn, the highest of the kin…”
+- `deuteronomy/chapter-11.json` `.commentary.ntConnection.paragraphs[0]`: Joel, “Be glad then, you children of Zion, and rejoice in Yahweh yo…”
+- `john/chapter-15.json` `.scripture[24].understanding`: Psalm, “They hated me without a cause…”
+- `luke/chapter-19.json` `.commentary.ntConnection.paragraphs[0]`: Ezekiel, “I myself will search for my sheep, and will seek them out… I…”
+- `romans/chapter-3.json` `.commentary.sections[1].paragraphs[1]`: Habakkuk, “Your eyes are too pure to look on evil; you cannot tolerate …”
+- `romans/chapter-3.json` `.commentary.ntConnection.paragraphs[0]`: Habakkuk, “will certainly come and will not delay…”
+- `zechariah/chapter-10.json` `.commentary.ntConnection.paragraphs[0]`: Psalm, “the stone which the builders rejected has become the corners…”
+- `zechariah/chapter-10.json` `.commentary.ntConnection.paragraphs[0]`: Isaiah, “hang all the glory of his father’s house…”
+- `zechariah/chapter-10.json` `.lexicon[2].insight`: Isaiah, “they will hang on him all the glory of his father’s house…”
+- `zechariah/chapter-6.json` `.commentary.ntConnection.paragraphs[0]`: Psalm, “Yahweh says to my Lord, ‘Sit at my right hand’… Yahweh has s…”
+- `zechariah/chapter-6.json` `.lexicon[3].insight`: Isaiah, “like a root out of dry ground…”
