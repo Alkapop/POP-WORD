@@ -22,6 +22,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadFamilies, composeNote, composeInsight } from './notes.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const [bookId, bookName, ...drafts] = process.argv.slice(2);
@@ -39,6 +40,7 @@ const DICT = {
   ...loadDict('strongs-greek-dictionary.js', 'strongsGreekDictionary'),
   ...loadDict('strongs-hebrew-dictionary.js', 'strongsHebrewDictionary')
 };
+const FAMS = loadFamilies(ROOT);
 const entry = (id, where) => {
   const e = DICT[id];
   if (!e) throw new Error(`${where}: Strong's ${id} not in the offline dictionary`);
@@ -64,6 +66,7 @@ for (const draftPath of drafts) {
         const e = entry(id, `${where}:${v.verse}`);
         return { strongs: id, hebrew: e.lemma, translit: e.translit ?? e.xlit, english };
       });
+      out.understanding = composeNote(understanding, out.text, out.words ?? [], DICT, FAMS);
       return out;
     });
 
@@ -76,7 +79,8 @@ for (const draftPath of drafts) {
       return {
         english: l.english, hebrew: e.lemma, translit: e.translit ?? e.xlit,
         strongs: also.length ? `${l.strongs} (${also.join('; ')})` : l.strongs,
-        verses: l.verses, insight: l.insight
+        verses: l.verses,
+        insight: l.strongs.startsWith('H') ? composeInsight(l.insight, l.strongs, l.english, DICT, FAMS) : l.insight
       };
     });
 
