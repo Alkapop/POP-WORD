@@ -18,6 +18,15 @@ breakpoints, A−/A+ scaling, JS/CSS conventions, lexicon shape). Read it before
     in front of each Hebrew lexicon insight.
   - Then run `node build/audit-book.mjs <bookId>`. It checks English-in-verse, the family audit,
     the Strong's definition, note shape and Cyrillic, and exits 1 on any failure; `kin` is only advice.
+  - The family clause pairs each word with a sibling: the same root if one exists (אִשָּׁה→אִישׁ),
+    never itself. To choose the sibling, give the tag a third element, `["H8435","generations","H1755"]`,
+    or a lexicon entry `"vs": "H1755"`.
+  - A member whose id also carries an unrelated sense (חָלַל ‘began’ vs ‘profane’) has
+    `"other": {"en": [...], "gloss": "..."}` in `word-families.json`; a tag whose English starts with one of
+    those words gets an "other sense" clause instead of a false family contrast. G1 validates the field.
+  - The audit also fails `selfsib` (a word contrasted with itself) and `homonym` (an other-sense tag given
+    the family contrast), and advises on `hedge`: a hard passage gets the strongest textual reading with its
+    evidence ('Ner named his son Kish…' with the verses), never 'the text does not settle it'.
 - Scripture is the exact WEB text from `sources/bible/<book>-<ch>.json`.
 
 ## Quotation rules (the verifier enforces them)

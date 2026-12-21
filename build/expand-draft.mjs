@@ -11,6 +11,8 @@
  * {
  *   "chapter": 1, "chapterTitle": "...", "themeTitle": "...",
  *   "verses": { "1": ["understanding note", [["G652","apostle"], ["G1577","assembly"]]], ... },
+ *     (a Hebrew tag may add a third element, the family sibling to contrast with: ["H802","wife","H376"];
+ *      a lexicon entry may set "vs" the same way)
  *   "visualMeditations": [...], "commentary": {...}, "holySpiritRevelation": {...},
  *   "lifeApplication": {...}, "prayerReflection": "...", "storyConnections": [...],
  *   "lexicon": [ { "strongs": "G3874", "also": [["G3870","verb"]], "english": "...",
@@ -62,11 +64,14 @@ for (const draftPath of drafts) {
     const scripture = src.verses.map(v => {
       const [understanding, ws = []] = d.verses[String(v.verse)];
       const out = { v: v.verse, text: v.text.replace(/\s+/g, ' ').trim(), understanding };
-      if (ws.length) out.words = ws.map(([id, english]) => {
+      // A tag is [id, english] or [id, english, siblingId]: the third element picks the family sibling
+      // the note contrasts it with (see build/notes.mjs). It shapes the note only; it is not stored.
+      const tags = ws.map(([id, english, vs]) => {
         const e = entry(id, `${where}:${v.verse}`);
-        return { strongs: id, hebrew: e.lemma, translit: e.translit ?? e.xlit, english };
+        return { strongs: id, hebrew: e.lemma, translit: e.translit ?? e.xlit, english, vs };
       });
-      out.understanding = composeNote(understanding, out.text, out.words ?? [], DICT, FAMS);
+      if (tags.length) out.words = tags.map(({ vs, ...w }) => w);
+      out.understanding = composeNote(understanding, out.text, tags, DICT, FAMS);
       return out;
     });
 
@@ -80,7 +85,7 @@ for (const draftPath of drafts) {
         english: l.english, hebrew: e.lemma, translit: e.translit ?? e.xlit,
         strongs: also.length ? `${l.strongs} (${also.join('; ')})` : l.strongs,
         verses: l.verses,
-        insight: l.strongs.startsWith('H') ? composeInsight(l.insight, l.strongs, l.english, DICT, FAMS) : l.insight
+        insight: l.strongs.startsWith('H') ? composeInsight(l.insight, l.strongs, l.english, DICT, FAMS, l.vs) : l.insight
       };
     });
 

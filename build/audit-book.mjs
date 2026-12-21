@@ -10,11 +10,16 @@
  *   shape     note opens with a Hebrew phrase and quotes the whole verse “…”
  *   strongs   every Hebrew lexicon insight opens with Strong's: “<the dictionary definition>”
  *   cyrillic  no Cyrillic look-alike letters anywhere
+ *   selfsib   no family clause contrasts a word with a sibling of the same lemma (שִׁיר vs שִׁיר)
+ *   homonym   a tag in a family member's second sense (`other` in word-families.json) is explained
+ *             as that sense, not given the family contrast
+ *   hedge     (advice, not a failure) a shrug at a hard passage ('the text does not settle it');
+ *             give the strongest reading with its evidence instead
  */
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadDict, loadFamilies, hasClause } from './notes.mjs';
+import { loadDict, loadFamilies, hasClause, otherSense } from './notes.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const [bookId, ...only] = process.argv.slice(2);
@@ -37,7 +42,12 @@ const files = readdirSync(dir).filter(f => /^chapter-\d+\.json$/.test(f))
   .filter(f => !only.length || only.includes(f.match(/\d+/)[0]))
   .sort((a, b) => parseInt(a.match(/\d+/)) - parseInt(b.match(/\d+/)));
 
-const n = { english: 0, family: 0, kin: 0, shape: 0, strongs: 0, cyrillic: 0 };
+const n = { english: 0, family: 0, kin: 0, shape: 0, strongs: 0, cyrillic: 0, selfsib: 0, homonym: 0, hedge: 0 };
+const ADVICE = new Set(['kin', 'hedge']);
+const HEDGE = /[^.;:]*\b(text (?:does not|doesn['’]t) (?:say|settle|explain)|does not settle|gives no reason|some think|better not to invent|leaves? the gap|no more detail)\b[^.;:]*/gi;
+const SELFSIB = /([\u0590-\u05FF][\u0590-\u05FF־]*) \([^)]*\), from the Hebrew [\w ]+? family: [^;]+; it differs from its sibling ([\u0590-\u05FF][\u0590-\u05FF־]*),/g;
+const strings = o => typeof o === 'string' ? [o] : Array.isArray(o) ? o.flatMap(strings)
+  : o && typeof o === 'object' ? Object.values(o).flatMap(strings) : [];
 const say = (k, msg) => { n[k]++; if (n[k] <= 25) console.log(`  ${k.padEnd(8)} ${msg}`); };
 let tags = 0;
 
@@ -46,6 +56,8 @@ for (const f of files) {
   const d = JSON.parse(raw);
   const ch = d.chapter;
   if (/[\u0400-\u04FF]/.test(raw)) say('cyrillic', `${f}`);
+  for (const t of strings(d)) for (const m of t.matchAll(HEDGE)) say('hedge', `${ch}: ${m[0].trim().slice(0, 110)}`);
+  for (const t of strings(d)) for (const m of t.matchAll(SELFSIB)) if (m[1] === m[2]) say('selfsib', `${ch}: ${m[1]}`);
   for (const v of d.scripture) {
     const u = v.understanding;
     if (!/^[\u0590-\u05FF]/.test(u) || !u.includes(`“${v.text}”`)) say('shape', `${ch}:${v.v}`);
@@ -53,6 +65,8 @@ for (const f of files) {
       tags++;
       if (!inVerse(w.english, v.text)) say('english', `${ch}:${v.v} ${w.strongs} ‘${w.english}’`);
       if (!hasClause(u, w.strongs, DICT, FAMS)) say('family', `${ch}:${v.v} ${w.strongs} ${w.hebrew} ‘${w.english}’`);
+      if (otherSense(w.strongs, w.english, FAMS) && u.includes(`family: ${w.english}; it differs from its sibling`))
+        say('homonym', `${ch}:${v.v} ${w.strongs} ${w.hebrew} ‘${w.english}’`);
       const fl = famEnglish.get(w.english.toLowerCase());
       if (fl && !FAMS.has(w.strongs) && w.strongs !== 'H3068')
         say('kin', `${ch}:${v.v} ${w.strongs} ${w.hebrew} ‘${w.english}’ — English listed by ${fl.join(', ')}`);
@@ -66,7 +80,7 @@ for (const f of files) {
   }
 }
 
-const bad = Object.entries(n).reduce((a, [k, c]) => a + (k === 'kin' ? 0 : c), 0);
+const bad = Object.entries(n).reduce((a, [k, c]) => a + (ADVICE.has(k) ? 0 : c), 0);
 console.log(`${bookId}: ${files.length} chapters, ${tags} tags — ` +
   Object.entries(n).map(([k, c]) => `${k} ${c}`).join(' · '));
 process.exit(bad ? 1 : 0);

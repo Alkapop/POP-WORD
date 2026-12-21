@@ -172,6 +172,13 @@ for (const bookId of bookDirs) {
         members++;
         checkStrongs(m.strongs, `${tag} ${m.strongs}`);
         if (!m.sense) errors.push(`${tag} ${m.strongs}: missing "sense"`);
+        if (m.other !== undefined) {
+          const o = m.other;
+          if (!o || !Array.isArray(o.en) || !o.en.length || !o.en.every(e => typeof e === 'string' && e.trim()))
+            errors.push(`${tag} ${m.strongs}: "other.en" must be a non-empty list of English words`);
+          if (!o || typeof o.gloss !== 'string' || !o.gloss.trim())
+            errors.push(`${tag} ${m.strongs}: "other.gloss" must be a string`);
+        }
         const r = String(m.anchor ?? '').match(/^(.+?)\s+(\d+):(\d+)$/);
         if (!r) { errors.push(`${tag} ${m.strongs}: anchor "${m.anchor}" is not "Book C:V"`); continue; }
         const src = join(ROOT, 'sources', 'bible', `${slug(r[1])}-${r[2]}.json`);
