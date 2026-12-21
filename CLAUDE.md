@@ -3,6 +3,8 @@
 POP-WORD is an offline Bible study app. This repo is where development happens.
 **Alkapop/POP-WORD-PAGES** is the live GitHub Pages site (served from `master`): it gets a
 copy of `app/` after every change here.
+**Design, code and content craft guide:** `../POP-WORD-PAGES/CLAUDE.md` (palette, fonts, spacing,
+breakpoints, A−/A+ scaling, JS/CSS conventions, lexicon shape). Read it before touching `app/`.
 
 ## Writing a book
 - Follow `MASTER-FORMAT-PROMPT.md` exactly: Master Introduction, **every** chapter, Final
@@ -63,9 +65,9 @@ The list is `sources/word-families.json`.
 3. **G3** `NODE_PATH=$(npm root -g) node build/render-check.cjs app <bookId> [shotDir]` —
    every document renders in Chromium, verse tap + lexicon panel work, no console errors.
 4. **G4** copy `app/` into POP-WORD-PAGES with stale files removed
-   (`find ../POP-WORD-PAGES -mindepth 1 -maxdepth 1 ! -name .git ! -name LICENSE ! -name README.md ! -name .nojekyll -exec rm -rf {} +`
+   (`find ../POP-WORD-PAGES -mindepth 1 -maxdepth 1 ! -name .git ! -name LICENSE ! -name README.md ! -name .nojekyll ! -name CLAUDE.md -exec rm -rf {} +`
    then `cp -r app/. ../POP-WORD-PAGES/`), then `diff -rq app ../POP-WORD-PAGES` — only `.git`, LICENSE,
-   README.md and `.nojekyll` may differ.
+   README.md, `.nojekyll` and CLAUDE.md may differ.
 5. **G5** `NODE_PATH=$(npm root -g) node build/app-test.cjs [shotDir]` — loading, search, filters, Go-to,
    lexicon, offline app, layout at 360–1280px, reduced motion. Speed: `node build/perf-check.cjs <old app> app`.
 Log each book in `CHECKPOINTS.md`. Known backlog in older books: `FIXES-TODO.md`.
@@ -73,3 +75,19 @@ Log each book in `CHECKPOINTS.md`. Known backlog in older books: `FIXES-TODO.md`
 ## Git
 - Work on a feature branch in both repos; open draft PRs; merge only when the owner asks.
 - Never put model names in commits, PRs or files.
+
+## Mandatory Model-Switching Reminder Protocol (permanent)
+At the end of EVERY response, judge the next logical step and end the reply with this banner:
+```
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+▶ NEXT STEP: <one-line description>
+▶ USE: /model <opusplan | sonnet | haiku>   (or: Claude Pro Web Chat)
+▶ WHY: <one short reason>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
+- `/model opusplan` — starting a new page, designing new architecture, solving a complex UI/state bug.
+- `/model sonnet` — implementing an approved plan, building standard layouts, writing responsive CSS/JS.
+- `/model haiku` — adding scripture/lexicon entries, fixing typos, tweaking colours/spacing.
+- **Claude Pro Web Chat** — drafting or proofreading large blocks of theological/lexicon text, so API
+  credits aren't wasted.
+(Same rule as section 4 of `../POP-WORD-PAGES/CLAUDE.md`.)
