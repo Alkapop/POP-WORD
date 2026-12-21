@@ -12,6 +12,12 @@ breakpoints, A−/A+ scaling, JS/CSS conventions, lexicon shape). Read it before
 - Content lives in `content/<book>/` (`master-introduction.json`, `chapter-N.json`,
   `final-review.json`). Chapters are usually drafted compactly and expanded with
   `node build/expand-draft.mjs <bookId> "<Book Name>" <draft.json>`.
+  - In an OT draft, write each verse note as `"<Hebrew phrase> | <note>"`. `build/notes.mjs` then
+    composes the house style: the Hebrew phrase, then “the WEB verse”, then the Yahweh lead-in,
+    the note, and one family clause per tagged family member. It also puts the Strong's definition
+    in front of each Hebrew lexicon insight.
+  - Then run `node build/audit-book.mjs <bookId>`. It checks English-in-verse, the family audit,
+    the Strong's definition, note shape and Cyrillic, and exits 1 on any failure; `kin` is only advice.
 - Scripture is the exact WEB text from `sources/bible/<book>-<ch>.json`.
 
 ## Quotation rules (the verifier enforces them)
@@ -64,6 +70,7 @@ The list is `sources/word-families.json`.
    is filled from the id), so look each id up before using it.
 3. **G3** `NODE_PATH=$(npm root -g) node build/render-check.cjs app <bookId> [shotDir]` —
    every document renders in Chromium, verse tap + lexicon panel work, no console errors.
+   Mid-book (no intro/review yet): `build/preview-check.sh <bookId> <chaptersWritten>`, which runs it in a throwaway copy.
 4. **G4** copy `app/` into POP-WORD-PAGES with stale files removed
    (`find ../POP-WORD-PAGES -mindepth 1 -maxdepth 1 ! -name .git ! -name LICENSE ! -name README.md ! -name .nojekyll ! -name CLAUDE.md -exec rm -rf {} +`
    then `cp -r app/. ../POP-WORD-PAGES/`), then `diff -rq app ../POP-WORD-PAGES` — only `.git`, LICENSE,
