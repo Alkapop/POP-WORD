@@ -1040,3 +1040,24 @@ The WEB text of 1 and 2 Chronicles was fetched first, so parallel passages and t
   - English-in-verse: 0 bad in every 1 Kings chapter. Cyrillic scan 0.
   - Family audit 0 / 0 and Strong's-definition check 0 in all fifteen OT books.
 - **Next in the queue:** 2 Kings (its WEB text is on disk).
+
+## 2026-12-21 — 2 Kings
+
+The twelfth Old Testament book at full MASTER-FORMAT depth, on branch `2kings-draft`.
+
+| Document | Notes |
+|---|---|
+| Master Introduction | bridges from the 1 Kings Road Ahead: Elijah's anointing commission (1 Kings 19:16), Ahab's house under judgment (1 Kings 21:21), the heart that drifted |
+| Chapters 1–25 | 719 verses, every verse tagged; 3–5 visual meditations, commentary, 5 lexicon entries, Holy Spirit revelation, life application, prayer, 3 story connections per chapter |
+| Final Masterclass Review | Road Ahead → 1 Chronicles and 2 Chronicles, both quoted exactly |
+
+- **Depth:** 2,760 characters per verse on average (content metric), every chapter at or above 2,700. 1 Kings is about 1,880; Ephesians about 2,710.
+- **Hard passages** get the strongest reading plus one honest sentence: the fire on the captains (1), the bears (2), Moab's king sacrificing his son (3), Elisha and Gehazi (5), the famine mothers (6), Jehu and Athaliah (9–11), Elisha's bones (13), Ahaz (16), the angel at Jerusalem (19), Hezekiah's pride (20), Manasseh (21), Josiah's death (23), the fall of Jerusalem (24–25).
+- **Quoting limit:** Psalms, Isaiah, Proverbs, Jeremiah, Hosea, Amos, Jonah and Ezra are not in `sources/bible/`, so they appear only as single-quoted paraphrase.
+- **Gate results:**
+  - G1 exit 0 (43 books, 707 documents).
+  - G2 `--strict` exit 0 (859 referenced quotations in 2 Kings).
+  - G4 app copied into POP-WORD-PAGES; the only real changes are the 2 Kings files, catalog, concordance and search shards, index.html hashes and sw.js.
+  - G3 (render check) and G5 (app test) not run: Playwright and Chromium are not installed on this machine.
+- **To check by a human:** the Babylonian ration tablets and BC dates in chapter 25, and the traditional Hebrew name etymologies hedged in chapters 2–5.
+- **Next in the queue:** 1 Chronicles (parallel to Samuel and Kings; its WEB text is on disk).

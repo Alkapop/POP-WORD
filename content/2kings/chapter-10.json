@@ -1,0 +1,2394 @@
+{
+  "type": "chapterStudy",
+  "book": "2 Kings",
+  "chapter": 10,
+  "chapterTitle": "Zeal for Yahweh, and the Heart Left Behind",
+  "themeTitle": "“Come with me, and see my zeal for Yahweh.”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Now Ahab had seventy sons in Samaria. Jehu wrote letters, and sent to Samaria, to the rulers of Jezreel, even the elders, and to those who brought up Ahab’s sons, saying,",
+      "understanding": "וּלְאַחְאָב שִׁבְעִים בָּנִים בְּשֹׁמְרוֹן — ‘and Ahab had seventy sons in Samaria’. Chapter 9 ended with Jezebel's body in the street; chapter 10 begins with the rest of the household of the man Jezebel married. The count שִׁבְעִים, seventy, is a round number of fullness in the Bible (Jacob's household going into Egypt was seventy), and here it names a dynasty's entire future. Jehu does not march on Samaria with an army; he writes. סְפָרִים, letters, are his first weapon, and they go to three groups: the שָׂרִים, the rulers of Jezreel (a title for officials of rank, different from the king), the זְקֵנִים, the elders (old men with authority in the city), and the אֹמְנִים, from אָמַן, the foster-fathers and nurses who ‘brought up’ the princes. Notice what אָמַן is: the root of ‘Amen’ and ‘faithful’. The men who raised these boys were meant to support them; Jehu's letter tests where their loyalty really lies. The setting also matters: Samaria was Omri's and Ahab's fortress capital, built on a hill the king had bought (1 Kings 16:24), so Jehu is writing to the very heart of the dynasty. A man who sends letters instead of soldiers is confident that the real battle has already been won in the hearts of the people who hold the city.",
+      "words": [
+        {
+          "strongs": "H7657",
+          "hebrew": "שִׁבְעִים",
+          "translit": "shibʻîym",
+          "english": "seventy"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H8111",
+          "hebrew": "שֹׁמְרוֹן",
+          "translit": "Shômᵉrôwn",
+          "english": "Samaria"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H5612",
+          "hebrew": "סֵפֶר",
+          "translit": "çêpher",
+          "english": "letters"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H8269",
+          "hebrew": "שַׂר",
+          "translit": "sar",
+          "english": "rulers"
+        },
+        {
+          "strongs": "H3157",
+          "hebrew": "יִזְרְעֵאל",
+          "translit": "Yizrᵉʻêʼl",
+          "english": "Jezreel"
+        },
+        {
+          "strongs": "H2205",
+          "hebrew": "זָקֵן",
+          "translit": "zâqên",
+          "english": "elders"
+        },
+        {
+          "strongs": "H539",
+          "hebrew": "אָמַן",
+          "translit": "ʼâman",
+          "english": "brought up"
+        },
+        {
+          "strongs": "H256",
+          "hebrew": "אַחְאָב",
+          "translit": "ʼAchʼâb",
+          "english": "Ahab"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "“Now as soon as this letter comes to you, since your master’s sons are with you, and you have chariots and horses, a fortified city also, and armor,",
+      "understanding": "וְעַתָּה כְּבֹא הַסֵּפֶר הַזֶּה אֲלֵיכֶם — ‘and now, as this letter comes to you’. The opening ‘and now’ (וְעַתָּה) is the formula of a decision, the same two words the angel used to Elijah in chapter 1. Jehu lists what they have: רֶכֶב, chariotry as a team and body (different from מֶרְכָּבָה, a single chariot), סוּסִים, horses, עִיר מִבְצָר, a fortified city, and נֶשֶׁק, armour or weapons gathered together. It is an honest list; it is also a dare. He is saying: you have every means to fight me, and no excuse for not choosing a side. The letter does not threaten; it offers a choice with the flattery of equal strength. A leader who tells you ‘you have everything you need’ is sometimes preparing to see whether you will use it.",
+      "words": [
+        {
+          "strongs": "H5612",
+          "hebrew": "סֵפֶר",
+          "translit": "çêpher",
+          "english": "letter"
+        },
+        {
+          "strongs": "H7393",
+          "hebrew": "רֶכֶב",
+          "translit": "rekeb",
+          "english": "chariots"
+        },
+        {
+          "strongs": "H5483",
+          "hebrew": "סוּס",
+          "translit": "çûwç",
+          "english": "horses"
+        },
+        {
+          "strongs": "H4013",
+          "hebrew": "מִבְצָר",
+          "translit": "mibtsâr",
+          "english": "fortified"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H5402",
+          "hebrew": "נֶשֶׁק",
+          "translit": "nesheq",
+          "english": "armor"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Select the best and fittest of your master’s sons, set him on his father’s throne, and fight for your master’s house.”",
+      "understanding": "וּרְאִיתֶם הַטּוֹב וְהַיָּשָׁר מִבְּנֵי אֲדֹנֵיכֶם — ‘you shall see the good and the upright among your master's sons’. The verb רָאָה, to see, is the WEB's ‘select’: Jehu tells them to look and judge. טוֹב, good, and יָשָׁר, straight, upright, are the two words that so often describe what is right in God's eyes; here they are turned into a political choice, ‘the best and fittest’. The offer is a set-up. If they put a prince on Ahab's כִּסֵּא, throne, and fight (לָחַם) for the בַּיִת, house, they declare war on Jehu and the God who has just anointed him. It is a loyalty test that no one can pass without choosing: everything that sounds like freedom is really a trap, because the weight of the previous chapter's blood already rests on the house they are asked to defend. Notice too what the letter does not say. It never mentions God, never mentions Elijah's word, never mentions justice. It speaks only of strength and choice. A message can be perfectly accurate and still leave out the one thing that makes the choice a moral one.",
+      "words": [
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "Select"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "best"
+        },
+        {
+          "strongs": "H3477",
+          "hebrew": "יָשָׁר",
+          "translit": "yâshâr",
+          "english": "fittest"
+        },
+        {
+          "strongs": "H3678",
+          "hebrew": "כִּסֵּא",
+          "translit": "kiççêʼ",
+          "english": "throne"
+        },
+        {
+          "strongs": "H3898",
+          "hebrew": "לָחַם",
+          "translit": "lâcham",
+          "english": "fight"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "But they were exceedingly afraid, and said, “Behold, the two kings didn’t stand before him! How then shall we stand?”",
+      "understanding": "וַיִּירְאוּ מְאֹד מְאֹד — ‘and they feared exceedingly, exceedingly’. The Hebrew doubles מְאֹד, ‘very’, so that fear fills the sentence. The verb יָרֵא is the common word for fear, from the same family as ‘fear of Yahweh’: the family has many members, among them פַּחַד, dread of a sudden terror, and אֵימָה, terror that falls on a person; יָרֵא is the broad, steady word for being afraid and also for reverent awe. Their reasoning is perfectly sound and perfectly faithless: הִנֵּה שְׁנֵי הַמְּלָכִים לֹא עָמְדוּ לְפָנָיו, the two kings could not stand before him, so how could we? The verb עָמַד, to stand, is also the word for taking a position and for holding firm. They count only human strength, and never consider that Jehu is carrying an assignment that Elijah heard on Horeb (1 Kings 19:16-17). They fear the right man for the wrong reason. Their fear is not unreasonable. Two kings had fallen: Joram of Israel by an arrow at Naboth's field and Ahaziah of Judah by Jehu's men (2 Kings 9:24, 27). What they have not asked is why those two kings fell, and who stands behind the man who brought them down.",
+      "words": [
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "afraid"
+        },
+        {
+          "strongs": "H3966",
+          "hebrew": "מְאֹד",
+          "translit": "mᵉʼôd",
+          "english": "exceedingly"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "stand"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "kings"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "He who was over the household, and he who was over the city, the elders also, and those who raised the children, sent to Jehu, saying, “We are your servants, and will do all that you ask us. We will not make any man king. You do that which is good in your eyes.”",
+      "understanding": "The five groups of v. 5 surrender in one breath: the one over the בַּיִת (the palace steward), the one over the עִיר (the city governor), the זְקֵנִים and the foster-fathers. Their words are עֲבָדֶיךָ אֲנַחְנוּ, ‘we are your servants’. The word עֶבֶד, servant or slave, is the word a vassal uses to a lord; but עֶבֶד is also what the prophets are to God. These men take the language of service and give it to the wrong master. Then comes a line that sounds like freedom and is the opposite: ‘Do what is good in your eyes’, הַטּוֹב בְּעֵינֶיךָ עֲשֵׂה. In the book of Judges that phrase described anarchy, every man doing what was right in his own eyes; here it is surrender dressed as deference. They hand over their conscience, so that Jehu may decide what is right and they will carry it out. A person who has no standard of his own will serve any standard that arrives with an army.",
+      "words": [
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "household"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        },
+        {
+          "strongs": "H2205",
+          "hebrew": "זָקֵן",
+          "translit": "zâqên",
+          "english": "elders"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "king"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Then he wrote a letter the second time to them, saying, “If you are on my side, and if you will listen to my voice, take the heads of the men who are your master’s sons, and come to me to Jezreel by tomorrow this time.” Now the king’s sons, being seventy persons, were with the great men of the city, who brought them up.",
+      "understanding": "Jehu's second letter strips away the pretence: אִם־לִי אַתֶּם וּלְקֹלִי אַתֶּם שֹׁמְעִים — ‘if you are mine and you are hearing my voice’. The verb שָׁמַע is the great Old Testament word for hearing that obeys; it is the first word of the Shema, and ‘listen to the voice’ (קוֹל) of God is Israel's whole covenant duty. Jehu uses the covenant's own grammar and applies it to himself. The demand itself is chilling: קְחוּ אֶת־רָאשֵׁי, ‘take the heads’ of the men, the sons of your master, and bring them to Jezreel ‘by this time tomorrow’. רֹאשׁ, head, is also ‘chief’: they are asked to remove the future leaders by removing their heads. Observe how a command can be perfect in its legality and still rotten in its method: Jehu's authority from God covers the end of Ahab's house; the text does not say it covers every method he chooses, and in the commentary we will keep that line clear. The second letter is shorter than the first and has no flattery in it. The first test asked whom they would choose; the second asks them to prove it with blood. Many betrayals are staged this way: first a polite question, then a price.",
+      "words": [
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "heads"
+        },
+        {
+          "strongs": "H4279",
+          "hebrew": "מָחָר",
+          "translit": "mâchâr",
+          "english": "tomorrow"
+        },
+        {
+          "strongs": "H3157",
+          "hebrew": "יִזְרְעֵאל",
+          "translit": "Yizrᵉʻêʼl",
+          "english": "Jezreel"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "city"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "When the letter came to them, they took the king’s sons and killed them, even seventy people, and put their heads in baskets, and sent them to him to Jezreel.",
+      "understanding": "וַיִּשְׁחֲטוּ שִׁבְעִים אִישׁ — ‘and they slaughtered seventy men’. The verb שָׁחַט means to slay, and in Leviticus it is the specific word for killing a sacrificial animal. Using it here is the narrator's quiet horror: seventy princes, many of them children, dispatched like animals on an altar. The heads go בַּדּוּדִים, in baskets (a דּוּד is a basket or pot, the same word used for baskets of figs and for cooking pots), and are sent to Jezreel. There is no commentary from the narrator, only the flat list of actions. The silence is a kind of verdict on the whole scene: what God had promised to Ahab's house (1 Kings 21:21-22) has come, and yet the way it comes is a warning about what human hands do with divine words. The men of Samaria obeyed a conqueror's letter in one night; they had not obeyed a prophet's word in thirty years. The text gives no hint that anyone in Samaria protested. That is part of what the passage records about the house of Ahab: a dynasty that had been built on fear was abandoned the moment a stronger fear arrived.",
+      "words": [
+        {
+          "strongs": "H7819",
+          "hebrew": "שָׁחַט",
+          "translit": "shâchaṭ",
+          "english": "killed"
+        },
+        {
+          "strongs": "H7657",
+          "hebrew": "שִׁבְעִים",
+          "translit": "shibʻîym",
+          "english": "seventy"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "heads"
+        },
+        {
+          "strongs": "H1736",
+          "hebrew": "דּוּדַי",
+          "translit": "dûwday",
+          "english": "baskets"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H3157",
+          "hebrew": "יִזְרְעֵאל",
+          "translit": "Yizrᵉʻêʼl",
+          "english": "Jezreel"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "A messenger came and told him, “They have brought the heads of the king’s sons.” He said, “Lay them in two heaps at the entrance of the gate until the morning.”",
+      "understanding": "וַיָּבֹא הַמַּלְאָךְ — the word מַלְאָךְ, messenger, is the same word translated ‘angel’ in other places; what decides the meaning is the sender. A human runner reports, and Jehu answers with a method that borrows the gate's life: שְׁנֵי צִבֻּרִים, two piles, at the entrance (פֶּתַח) of the שַׁעַר, the gate, until the morning. The city gate was the place of justice, trade and public judgment. Jehu turns it into a display. The גַּל, heap, appears elsewhere as a memorial of stones; צִבֻּר is a stack of anything. The heads remain there overnight so that the whole city will see. Ancient conquerors did this so that fear would finish what swords began; the narrator does not applaud it, and does not hide it.",
+      "words": [
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "messenger"
+        },
+        {
+          "strongs": "H6652",
+          "hebrew": "צִבֻּר",
+          "translit": "tsibbur",
+          "english": "heaps"
+        },
+        {
+          "strongs": "H6607",
+          "hebrew": "פֶּתַח",
+          "translit": "pethach",
+          "english": "entrance"
+        },
+        {
+          "strongs": "H8179",
+          "hebrew": "שַׁעַר",
+          "translit": "shaʻar",
+          "english": "gate"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "In the morning, he went out, and stood, and said to all the people, “You are righteous. Behold, I conspired against my master and killed him, but who killed all these?",
+      "understanding": "Jehu stands at dawn and speaks to the crowd: צַדִּקִים אַתֶּם, ‘you are righteous’, or better ‘you are innocent’: the adjective צַדִּיק is a legal term for someone who is in the right. He wants the people to be witnesses. Then the confession, almost a boast: אֲנִי קָשַׁרְתִּי עַל־אֲדֹנִי וָאֶהַרְגֵהוּ, ‘I conspired against my master and killed him’. קָשַׁר means to tie or bind, and a conspiracy is a ‘binding together’. The word הָרַג, to kill, is the one used for murder and slaughter, from the family that includes רָצַח, to murder, and שָׁחַט, to slaughter; it is not the word of the altar or of a trial. His question is shrewd: ‘but who killed all these?’ He knows the people will answer ‘the elders of Samaria did’. He has made them his accomplices, and an accomplice cannot easily turn against the one he has helped. Clever politics, and morally a snare. Jehu is also quietly reminding them of Naboth. The man who had been murdered for a vineyard was a righteous man in the same legal sense, and no one in Samaria had stood up for him; now the same crowd is told it is righteous for not standing up again.",
+      "words": [
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "righteous"
+        },
+        {
+          "strongs": "H7194",
+          "hebrew": "קָשַׁר",
+          "translit": "qâshar",
+          "english": "conspired"
+        },
+        {
+          "strongs": "H2026",
+          "hebrew": "הָרַג",
+          "translit": "hârag",
+          "english": "killed"
+        },
+        {
+          "strongs": "H113",
+          "hebrew": "אָדוֹן",
+          "translit": "ʼâdôwn",
+          "english": "master"
+        },
+        {
+          "strongs": "H2009",
+          "hebrew": "הִנֵּה",
+          "translit": "hinnêh",
+          "english": "Behold"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H1242",
+          "hebrew": "בֹּקֶר",
+          "translit": "bôqer",
+          "english": "morning"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Know now that nothing will fall to the earth of Yahweh’s word, which Yahweh spoke concerning Ahab’s house. For Yahweh has done that which he spoke by his servant Elijah.”",
+      "understanding": "דְּעוּ אֵפוֹא כִּי לֹא יִפֹּל מִדְּבַר יְהוָה אַרְצָה — ‘know then that nothing will fall to the ground of the word of Yahweh’. This is the verse that gives the whole of 2 Kings its backbone. The verb נָפַל, to fall, is used for something that fails, and Jehu quotes it exactly as Samuel's word was said of him in 1 Samuel 3:19 and as Joshua says in Joshua 21:45: no word of Yahweh falls. The word דָּבָר, word, is also ‘thing’ or ‘event’; the two are the same in Hebrew, so a word that does not fall is an event that does arrive. And he names the instrument: ‘by his servant Elijah’, עַבְדּוֹ אֵלִיָּהוּ. Jehu is right about the doctrine and the fulfilment. He is not right to treat his own method as automatically endorsed by it, and the book will show that distinction in the verses that follow. Compare Elijah's word with Jehu's telling of it: Elijah said that Ahab's house would be swept away like dung (1 Kings 14:10 uses that language of Jeroboam's house, and 1 Kings 21:22 says Ahab's would be made like it); the language of the verse is a report of fulfilment, so the narrator lets Jehu speak the doctrine and lets the reader judge the method.",
+      "words": [
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fall"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "word"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "done"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "So Jehu struck all that remained of Ahab’s house in Jezreel, with all his great men, his familiar friends, and his priests, until he left him no one remaining.",
+      "understanding": "וַיַּךְ יֵהוּא אֶת כָּל־הַנִּשְׁאָרִים לְבֵית־אַחְאָב בְּיִזְרְעֶאל — the verb נָכָה, to strike, covers everything from a slap to a massacre; the context decides, and here it is a massacre. The list widens beyond blood relations: גְּדֹלָיו, his great men; מְיֻדָּעָיו, his acquaintances or familiar friends (a word from the verb ‘to know’, those he knew well); and כֹּהֲנָיו, his priests, here the attendants of Ahab's cult. The goal is stated in the unusual Hebrew phrase עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד, ‘until he left him no survivor’. שָׂרִיד is the word for a survivor, the one who escapes (it is what Joshua used in Joshua 8:22 of the men of Ai). The thoroughness is the point: Elijah's words, ‘everyone who urinates against a wall’ (1 Kings 21:21), were a promise that the line would be cut off to the last man. God was not careless in His judgment; neither was Jehu careless in carrying it out. The question in the rest of the chapter is whether he was careful with God himself. The fact that priests are included shows that Ahab's religion was a state institution, not a private belief. The house of Ahab was the political head of a system; to end the dynasty meant removing the people who staffed its religion.",
+      "words": [
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        },
+        {
+          "strongs": "H7604",
+          "hebrew": "שָׁאַר",
+          "translit": "shâʼar",
+          "english": "remained"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great men"
+        },
+        {
+          "strongs": "H4828",
+          "hebrew": "מֵרֵעַ",
+          "translit": "mêrêaʻ",
+          "english": "familiar friends"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priests"
+        },
+        {
+          "strongs": "H8300",
+          "hebrew": "שָׂרִיד",
+          "translit": "sârîyd",
+          "english": "remaining"
+        },
+        {
+          "strongs": "H3157",
+          "hebrew": "יִזְרְעֵאל",
+          "translit": "Yizrᵉʻêʼl",
+          "english": "Jezreel"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "He arose and departed, and went to Samaria. As he was at the shearing house of the shepherds on the way,",
+      "understanding": "וַיָּקָם וַיֵּלֶךְ שֹׁמְרוֹן — ‘he rose and went to Samaria’. The sentence is almost brisk; there is no pause after the slaughter. On the way he comes to בֵּית־עֵקֶד הָרֹעִים, Beth-Eked of the shepherds, literally ‘house of binding of the shepherds’, a place where the shearing of sheep took place (the word עֵקֶד is from עָקַד, to bind, the same verb as in the binding of Isaac in Genesis 22). Shepherds are a hidden image in Kings and Chronicles: the king is called ‘shepherd’ of his people, and these shepherds of the house of the king's visit will now meet a scene of slaughter. The narrator marks the place by name so that readers can find it on the map, and so that they will remember it as the place where a king's sons were bound for death.",
+      "words": [
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "arose"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "departed"
+        },
+        {
+          "strongs": "H8111",
+          "hebrew": "שֹׁמְרוֹן",
+          "translit": "Shômᵉrôwn",
+          "english": "Samaria"
+        },
+        {
+          "strongs": "H1044",
+          "hebrew": "בֵּית עֵקֶד",
+          "translit": "Bêyth ʻÊqed",
+          "english": "shearing house"
+        },
+        {
+          "strongs": "H7462",
+          "hebrew": "רָעָה",
+          "translit": "râʻâh",
+          "english": "shepherds"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "Jehu met with the brothers of Ahaziah king of Judah, and said, “Who are you?” They answered, “We are the brothers of Ahaziah. We are going down to greet the children of the king and the children of the queen.”",
+      "understanding": "וַיִּמְצָא יֵהוּא אֶת־אֲחֵי אֲחַזְיָהוּ מֶלֶךְ־יְהוּדָה — ‘and Jehu found the brothers of Ahaziah king of Judah’. They are really cousins (2 Chronicles 22:8 calls them ‘the sons of the brothers of Ahaziah’), since all of Ahaziah's own brothers had been killed earlier by raiders; Hebrew אָח, brother, covers any near male kin. They answer his question ‘who are you?’ honestly: ‘We are Ahaziah's brothers, and we are going down to greet (לִשְׁלוֹם) the sons of the king and the sons of the queen.’ The word שָׁלוֹם is peace, wellbeing, and here a courtesy visit. The queen's title גְּבִירָה, a ‘mistress’, is for the queen mother, which means Jezebel. They have walked into a dying house on a social call, not knowing that every person they came to visit is already dead. They are allied by marriage with Ahab's line (Ahaziah of Judah's mother was Athaliah, Ahab's daughter), and that alliance is what puts their lives in danger.",
+      "words": [
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "met with"
+        },
+        {
+          "strongs": "H251",
+          "hebrew": "אָח",
+          "translit": "ʼâch",
+          "english": "brothers"
+        },
+        {
+          "strongs": "H274",
+          "hebrew": "אֲחַזְיָה",
+          "translit": "ʼĂchazyâh",
+          "english": "Ahaziah"
+        },
+        {
+          "strongs": "H7965",
+          "hebrew": "שָׁלוֹם",
+          "translit": "shâlôwm",
+          "english": "greet"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H1377",
+          "hebrew": "גְּבִירָה",
+          "translit": "gᵉbîyrâh",
+          "english": "queen"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "He said, “Take them alive!” They took them alive, and killed them at the pit of the shearing house, even forty-two men. He didn’t leave any of them.",
+      "understanding": "תִּפְשׂוּם חַיִּים — ‘Seize them alive.’ The word חַי, alive, is the plain adjective of life, from the family of חָיָה, to live. The order does not spare them; it removes the chance of escape. They killed them at the בּוֹר, the pit, or cistern, of the shearing house, forty-two men (אַרְבָּעִים וּשְׁנַיִם). The number forty-two will echo in Elisha's story, where forty-two boys are mauled in 2 Kings 2:24, and in Revelation's forty-two months. Here the number marks the end of the Judean royal family's males of that generation, and only a baby, Joash, survives (chapter 11). The narrator adds ‘he did not leave any of them’, וְלֹא־הִשְׁאִיר אִישׁ מֵהֶם, using the same verb שָׁאַר as in v. 11: the thoroughness is the same, the justification is thinner, and a careful reader will ask whether Elijah's word about Ahab's house covered visiting cousins from Judah. 2 Chronicles 22:7 says Ahaziah's fall was ‘of God’; it does not say the same of these men. The pit, בּוֹר, is also the word for a prison or a grave. Forty-two men are thrown into a place meant to hold water, and so a cistern at a shepherds' gathering place becomes a mass grave, one more image of how places meant for life can become places of death when judgment arrives.",
+      "words": [
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "alive"
+        },
+        {
+          "strongs": "H953",
+          "hebrew": "בּוֹר",
+          "translit": "bôwr",
+          "english": "pit"
+        },
+        {
+          "strongs": "H705",
+          "hebrew": "אַרְבָּעִים",
+          "translit": "ʼarbâʻîym",
+          "english": "forty"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "two"
+        },
+        {
+          "strongs": "H7604",
+          "hebrew": "שָׁאַר",
+          "translit": "shâʼar",
+          "english": "leave"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H7819",
+          "hebrew": "שָׁחַט",
+          "translit": "shâchaṭ",
+          "english": "killed"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "When he had departed from there, he met Jehonadab the son of Rechab coming to meet him. He greeted him, and said to him, “Is your heart right, as my heart is with your heart?” Jehonadab answered, “It is.” “If it is, give me your hand.” He gave him his hand; and he took him up to him into the chariot.",
+      "understanding": "וַיִּפְגַּע בִּיהוֹנָדָב בֶּן־רֵכָב — Jehu meets Jehonadab son of Rechab, whose very name means ‘Yahweh is willing’ (יְהוֹנָדָב). The Rechabites were a family devoted to strict simplicity: no wine, no houses, no vineyards, only tents (as Jeremiah 35 records, a text we can only paraphrase because it lies outside the offline sources). Jehu greets him (בָּרַךְ, literally ‘blessed him’, the word which also means to kneel and to bless) and asks: ‘Is your heart (לֵבָב) right (יָשָׁר) with my heart?’ The heart question is the right question. And then the reply יֵשׁ, ‘there is’, with the answer ‘give me your hand’, a handshake as a pledge. He takes him up into the chariot, מֶרְכָּבָה. The best question in the chapter is asked here by a man who will not live by its answer: is your heart right? Jehu asks it of Jehonadab and never asks it of himself.",
+      "words": [
+        {
+          "strongs": "H3082",
+          "hebrew": "יְהוֹנָדָב",
+          "translit": "Yᵉhôwnâdâb",
+          "english": "Jehonadab"
+        },
+        {
+          "strongs": "H7394",
+          "hebrew": "רֵכָב",
+          "translit": "Rêkâb",
+          "english": "Rechab"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "greeted"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H3477",
+          "hebrew": "יָשָׁר",
+          "translit": "yâshâr",
+          "english": "right"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H4818",
+          "hebrew": "מֶרְכָּבָה",
+          "translit": "merkâbâh",
+          "english": "chariot"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "He said, “Come with me, and see my zeal for Yahweh.” So they made him ride in his chariot.",
+      "understanding": "לְכָה אִתִּי וּרְאֵה בְּקִנְאָתִי לַיהוָה — ‘come with me and see my zeal for Yahweh’. קִנְאָה, zeal, is the same word as jealousy; the Hebrew has one word where English has two, and which one it means depends on whether the feeling is aimed at the right thing. God describes himself as a קַנָּא, jealous God (Exodus 20:5), and Phinehas had ‘zeal’ for God in Numbers 25. Zeal is not wrong. But notice the verb: ‘see’ (רְאֵה). Jehu invites Jehonadab to watch his zeal, which turns zeal into a spectacle. Real devotion is seen by God (and Jesus will say as much in the Sermon on the Mount); this is zeal that needs a witness. And the invitation puts the Rechabite in the chariot, lending Jehu the credit of a holy man's reputation. People who are zealous for appearances will always look for a respectable passenger. The Rechabite sat in the war chariot of a king who had just killed more than a hundred people. The Bible does not tell us what Jehonadab thought. It does tell us that his family kept their own vow to the end, and the decision to ride along is recorded as a fact and left to the reader to weigh.",
+      "words": [
+        {
+          "strongs": "H7068",
+          "hebrew": "קִנְאָה",
+          "translit": "qinʼâh",
+          "english": "zeal"
+        },
+        {
+          "strongs": "H7392",
+          "hebrew": "רָכַב",
+          "translit": "râkab",
+          "english": "ride"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H4818",
+          "hebrew": "מֶרְכָּבָה",
+          "translit": "merkâbâh",
+          "english": "chariot"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "When he came to Samaria, he struck all who remained to Ahab in Samaria, until he had destroyed him, according to Yahweh’s word, which he spoke to Elijah.",
+      "understanding": "The slaughter in Samaria is told in a single verse: וַיַּךְ אֶת־כָּל־הַנִּשְׁאָרִים לְאַחְאָב בְּשֹׁמְרוֹן עַד הִשְׁמִידוֹ, ‘he struck all who remained to Ahab in Samaria until he had destroyed him’. The verb שָׁמַד, to destroy, is used mostly for the extermination of whole peoples and idol cults; it is a strong word, from the family with שָׁחַת, to ruin, and כָּלָה, to finish, that all speak of ending something. It is Deuteronomy's word for what Israel was supposed to do to the idolatry of Canaan. Then the narrator gives the standard of the act: כִּדְבַר יְהוָה אֲשֶׁר דִּבֶּר אֶל־אֵלִיָּהוּ, ‘according to the word of Yahweh which he spoke to Elijah’. The fulfilment of the prophecy is the reason the narrator can record the massacre without condemning it. But the same verse that says the word is fulfilled does not say Jehu's heart was clean.",
+      "words": [
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        },
+        {
+          "strongs": "H7604",
+          "hebrew": "שָׁאַר",
+          "translit": "shâʼar",
+          "english": "remained"
+        },
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroyed"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "word"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H8111",
+          "hebrew": "שֹׁמְרוֹן",
+          "translit": "Shômᵉrôwn",
+          "english": "Samaria"
+        },
+        {
+          "strongs": "H256",
+          "hebrew": "אַחְאָב",
+          "translit": "ʼAchʼâb",
+          "english": "Ahab"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "Jehu gathered all the people together, and said to them, “Ahab served Baal a little; but Jehu will serve him much.",
+      "understanding": "אַחְאָב עָבַד אֶת־הַבַּעַל מְעָט יֵהוּא יַעַבְדֶנּוּ הַרְבֵּה — ‘Ahab served Baal a little; Jehu will serve him much.’ The statement is a lie, and it is built from two sharp Hebrew words. עָבַד is the verb for serving, working, and worshipping: the same verb that Moses was told to say to Pharaoh, ‘let my people go that they may serve me’. Jehu uses the language of worship as a disguise. מְעָט, a little, is an ironic understatement: Ahab had made Baal the national religion of Israel (1 Kings 16:31-32), and Jehu's joke only works because it is false. הַרְבֵּה, ‘much’, from רָבָה, to multiply, will be proved by the number of dead in the temple. The people are gathered (קָבַץ) as for a national assembly. This is a trap, and the trick is a lie told with a straight face; it is also the most effective way anyone ever emptied a pagan temple. The text does not comment on the ethics, and neither should we hurry to approve or condemn without noting that deception in war is common in the Bible (Joshua 8, Judges 3).",
+      "words": [
+        {
+          "strongs": "H6908",
+          "hebrew": "קָבַץ",
+          "translit": "qâbats",
+          "english": "gathered"
+        },
+        {
+          "strongs": "H1168",
+          "hebrew": "בַּעַל",
+          "translit": "Baʻal",
+          "english": "Baal"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "served"
+        },
+        {
+          "strongs": "H4592",
+          "hebrew": "מְעַט",
+          "translit": "mᵉʻaṭ",
+          "english": "little"
+        },
+        {
+          "strongs": "H7235",
+          "hebrew": "רָבָה",
+          "translit": "râbâh",
+          "english": "much"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H256",
+          "hebrew": "אַחְאָב",
+          "translit": "ʼAchʼâb",
+          "english": "Ahab"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "Now therefore call to me all the prophets of Baal, all of his worshipers, and all of his priests. Let no one be absent; for I have a great sacrifice to Baal. Whoever is absent, he shall not live.” But Jehu did deceptively, intending to destroy the worshipers of Baal.",
+      "understanding": "The proclamation uses all the words of an official feast: נְבִיאֵי הַבַּעַל, prophets of Baal, כָּל־עֹבְדָיו, all his servants or worshippers (עָבַד again), and כֹּהֲנָיו, his priests. The summons demands total attendance: אִישׁ אַל־יִפָּקֵד, ‘let no man be missed’, from פָּקַד, to visit, to muster, to count. The same verb is used in the census of Numbers. Jehu warns that whoever is missing will not חָיָה, live: he says it as a threat to those who stay away, and the reader knows it is the real threat to those who come. The narrator interrupts to tell the truth: Jehu acted בְּעָקְבָה, ‘in trickery’ (from the same root as Jacob's name), לְמַעַן הַאֲבִיד, ‘so as to destroy’, using אָבַד, to perish. A great sacrifice (זֶבַח גָּדוֹל) is announced; the real sacrifice will be the sacrificers. The narrator names the deceit without softening it. The proclamation also reveals what Jehu knew about the people. He assumed that those who loved Baal would want to be at a great sacrifice and would be afraid to miss it. His trap relied on the religious loyalty of the very people he meant to destroy.",
+      "words": [
+        {
+          "strongs": "H5030",
+          "hebrew": "נָבִיא",
+          "translit": "nâbîyʼ",
+          "english": "prophets"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "worshipers"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priests"
+        },
+        {
+          "strongs": "H6485",
+          "hebrew": "פָּקַד",
+          "translit": "pâqad",
+          "english": "absent"
+        },
+        {
+          "strongs": "H2077",
+          "hebrew": "זֶבַח",
+          "translit": "zebach",
+          "english": "sacrifice"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "live"
+        },
+        {
+          "strongs": "H6122",
+          "hebrew": "עׇקְבָה",
+          "translit": "ʻoqbâh",
+          "english": "deceptively"
+        },
+        {
+          "strongs": "H6",
+          "hebrew": "אָבַד",
+          "translit": "ʼâbad",
+          "english": "destroy"
+        },
+        {
+          "strongs": "H1168",
+          "hebrew": "בַּעַל",
+          "translit": "Baʻal",
+          "english": "Baal"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Jehu said, “Sanctify a solemn assembly for Baal!” So they proclaimed it.",
+      "understanding": "קַדְּשׁוּ עֲצָרָה לַבַּעַל — ‘sanctify a solemn assembly for Baal’. The verb קָדַשׁ, to make holy or set apart, is the key verb of Leviticus; the עֲצָרָה, solemn assembly (a restraining, a shutting-in), is the closing day of a feast, as in Leviticus 23:36. Jehu uses Yahweh's own vocabulary of worship for Baal's feast, and that is part of the point of the irony: the vocabulary of holy days exists because God made it, and Baal borrows it. The people קָרָא, proclaim it, and the announcement runs from town to town. A detail worth noticing is that the entire machinery of Israel's feasts is available to be used for good or evil; what matters is who stands behind it. The word ‘assembly’ is, however, a hint of what is coming: an עֲצָרָה is a shut-in gathering, and the doors of that temple will close on the worshippers.",
+      "words": [
+        {
+          "strongs": "H6942",
+          "hebrew": "קָדַשׁ",
+          "translit": "qâdash",
+          "english": "Sanctify"
+        },
+        {
+          "strongs": "H6116",
+          "hebrew": "עֲצָרָה",
+          "translit": "ʻătsârâh",
+          "english": "solemn assembly"
+        },
+        {
+          "strongs": "H1168",
+          "hebrew": "בַּעַל",
+          "translit": "Baʻal",
+          "english": "Baal"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "proclaimed"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "Jehu sent through all Israel; and all the worshipers of Baal came, so that there was not a man left that didn’t come. They came into the house of Baal; and the house of Baal was filled from one end to another.",
+      "understanding": "וַיִּשְׁלַח יֵהוּא בְּכָל־יִשְׂרָאֵל — Jehu sent through all Israel, and וַיָּבֹאוּ כָּל־עֹבְדֵי הַבַּעַל, and all the servants of Baal came, so that no one was left. The temple became full, וַיִּמָּלֵא, from מָלֵא, to fill, מִפֶּה לָפֶה, ‘from mouth to mouth’: the Hebrew idiom for ‘from one end to the other’ takes פֶּה, mouth, doubled. The picture is of a mouth that will close. The number of Baal's worshippers in Israel was thus large enough to fill a temple that Ahab had built in Samaria (1 Kings 16:32). This is a hard fact for anyone who thought the northern kingdom was uniformly faithful; Elijah's cry that he alone was left (1 Kings 19:10) did not mean that no one else was there, only that few stood up for God. Fashions of worship come to fill the buildings that rulers build for them.",
+      "words": [
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "worshipers"
+        },
+        {
+          "strongs": "H4390",
+          "hebrew": "מָלֵא",
+          "translit": "mâlêʼ",
+          "english": "filled"
+        },
+        {
+          "strongs": "H6310",
+          "hebrew": "פֶּה",
+          "translit": "peh",
+          "english": "end"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H1168",
+          "hebrew": "בַּעַל",
+          "translit": "Baʻal",
+          "english": "Baal"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "He said to him who kept the wardrobe, “Bring out robes for all the worshipers of Baal!” So he brought robes out to them.",
+      "understanding": "The man over the מֶלְתָּחָה, the wardrobe, is told to bring out לְבוּשׁ, vestments, for all the servants of Baal. The word מֶלְתָּחָה occurs only here; it means a vestry or a place where garments are spread out. The reason for the robes is practical: in the crowd, anyone dressed in the vestments will be known as a Baal worshipper, and anyone not wearing them will be marked as an intruder. The robes are a kind of ritual uniform; they will also serve as the ritual clothing in which they die. This is one of the strange ironies of the story: Baal's own ceremony supplies the means of picking out his people. It reminds the reader that clothing is the oldest sign of belonging. The New Testament remembers this when Jesus tells the story of the man without a wedding garment (Matthew 22:11-12), and when Revelation speaks of white robes for those who belong to the Lamb.",
+      "words": [
+        {
+          "strongs": "H4458",
+          "hebrew": "מֶלְתָּחָה",
+          "translit": "meltâchâh",
+          "english": "wardrobe"
+        },
+        {
+          "strongs": "H3830",
+          "hebrew": "לְבוּשׁ",
+          "translit": "lᵉbûwsh",
+          "english": "robes"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "Bring out"
+        },
+        {
+          "strongs": "H1168",
+          "hebrew": "בַּעַל",
+          "translit": "Baʻal",
+          "english": "Baal"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "worshipers"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "Jehu went with Jehonadab the son of Rechab into the house of Baal. Then he said to the worshipers of Baal, “Search, and see that none of the servants of Yahweh are here with you, but only the worshipers of Baal.”",
+      "understanding": "Jehu goes into the house of Baal with Jehonadab, and says, חַפְּשׂוּ וּרְאוּ, ‘search and see’: the verb חָפַשׂ, to search out, is used for a careful hunting through every corner, as when Laban searched for his gods or Joseph's steward searched the sacks. The command is a trick that sounds like a safeguard: let no servants of Yahweh be among you. The mixed company of a Baal feast was a real risk for someone who wanted to keep Yahweh's worshippers from sharing in Baal's fate. In the context the phrase עַבְדֵי יְהוָה, ‘servants of Yahweh’, tells us who the true עֶבֶד, servant, is: not the one who wears the robe but the one whom God calls His own. The search is the last mercy in the story, one more chance for anyone who has no business there to walk out before the doors are closed, and the narrator gives the reader no hint that anyone did.",
+      "words": [
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H2664",
+          "hebrew": "חָפַשׂ",
+          "translit": "châphas",
+          "english": "Search"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1168",
+          "hebrew": "בַּעַל",
+          "translit": "Baʻal",
+          "english": "Baal"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "worshipers"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "So they went in to offer sacrifices and burnt offerings. Now Jehu had appointed for himself eighty men outside, and said, “If any of the men whom I bring into your hands escape, he who lets him go, his life shall be for the life of him.”",
+      "understanding": "וַיָּבֹאוּ לַעֲשׂוֹת זְבָחִים וְעֹלוֹת — ‘and they went in to make sacrifices and burnt offerings’. The two words are different offerings: זֶבַח, a slaughter-offering which was shared in a meal, and עֹלָה, the whole burnt offering that goes up entirely to the god. They worship until the moment of their death. Meanwhile Jehu had appointed שְׁמֹנִים אִישׁ, eighty men, outside, with a warning: ‘if any escapes, his life (נֶפֶשׁ) is for his life’, נַפְשׁוֹ תַּחַת נַפְשׁוֹ. The substitution law of the Bible is turned into a guard's oath. The word נֶפֶשׁ, soul or life, is a person's whole self. The message is that nobody leaves; the guards' lives are answerable for the escapees. A trap is carefully built with a locked door, an armed ring outside, and a lie within. That level of planning shows Jehu is a thorough man, which is part of what the narrator is saying about him all through the chapter.",
+      "words": [
+        {
+          "strongs": "H2077",
+          "hebrew": "זֶבַח",
+          "translit": "zebach",
+          "english": "sacrifices"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offerings"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "appointed"
+        },
+        {
+          "strongs": "H8084",
+          "hebrew": "שְׁמֹנִים",
+          "translit": "shᵉmônîym",
+          "english": "eighty"
+        },
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "escape"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "life"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hands"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "As soon as he had finished offering the burnt offering, Jehu said to the guard and to the captains, “Go in and kill them! Let no one escape.” So they struck them with the edge of the sword. The guard and the captains threw the bodies out, and went to the inner shrine of the house of Baal.",
+      "understanding": "כְּכַלֹּתוֹ לַעֲשׂוֹת הָעֹלָה — as soon as he had finished the burnt offering, Jehu gave the order. The verb כָּלָה, to finish or complete, is the one for completing creation in Genesis 2:1-2; here it ends a pagan rite. The ‘guard’ is הָרָצִים, the runners (רוּץ, to run): the royal footmen who ran before the king's chariot. The ‘captains’ are הַשָּׁלִישִׁים, literally ‘the third men’, the third man on a chariot, who became the term for officers. They strike לְפִי־חָרֶב, ‘to the mouth of the sword’; the idiom is the Hebrew picture of a sword as a mouth that eats (the word פֶּה, mouth, again). The bodies are thrown out (שָׁלַךְ), a harsh sign of contempt. Then they go to the עִיר בֵּית־הַבַּעַל, which the WEB reads as ‘the inner shrine’ of the temple: the Hebrew literally has ‘the city of the house of Baal’, and translators generally take it as the sanctuary compound, so the ending is the same: the guards enter the heart of the cult. Nothing is spared. Only after the sacrifice is finished does he strike. He lets them complete their worship first. Whatever else we say about the plan, it is a plan that lets the idolaters stand in front of their god and see him do nothing.",
+      "words": [
+        {
+          "strongs": "H3615",
+          "hebrew": "כָּלָה",
+          "translit": "kâlâh",
+          "english": "finished"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offering"
+        },
+        {
+          "strongs": "H7323",
+          "hebrew": "רוּץ",
+          "translit": "rûwts",
+          "english": "guard"
+        },
+        {
+          "strongs": "H7991",
+          "hebrew": "שָׁלִישׁ",
+          "translit": "shâlîysh",
+          "english": "captains"
+        },
+        {
+          "strongs": "H2026",
+          "hebrew": "הָרַג",
+          "translit": "hârag",
+          "english": "kill"
+        },
+        {
+          "strongs": "H6310",
+          "hebrew": "פֶּה",
+          "translit": "peh",
+          "english": "edge"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        },
+        {
+          "strongs": "H7993",
+          "hebrew": "שָׁלַךְ",
+          "translit": "shâlak",
+          "english": "threw"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "inner shrine"
+        },
+        {
+          "strongs": "H1168",
+          "hebrew": "בַּעַל",
+          "translit": "Baʻal",
+          "english": "Baal"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "They brought out the pillars that were in the house of Baal, and burned them.",
+      "understanding": "The matstsebah, מַצֵּבָה, is a standing stone, a pillar set up as a monument or an object of worship. God told Israel to break them down (Exodus 23:24, Deuteronomy 12:3). Here they are ‘brought out’ from the house of Baal, וַיּוֹצִאוּ, and burned, שָׂרַף. A stone does not burn; most likely these were carved wooden pillars or wood-faced standing stones with wooden posts. Jehu's men do exactly what Deuteronomy asked for. The act is the first action in the whole story that agrees with the Torah in detail, and the narrator shows it without comment, letting the facts speak. Every pagan symbol that Ahab's reign planted in Israel is stripped out of its home and set on fire in the street.",
+      "words": [
+        {
+          "strongs": "H4676",
+          "hebrew": "מַצֵּבָה",
+          "translit": "matstsêbâh",
+          "english": "pillars"
+        },
+        {
+          "strongs": "H8313",
+          "hebrew": "שָׂרַף",
+          "translit": "sâraph",
+          "english": "burned"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H1168",
+          "hebrew": "בַּעַל",
+          "translit": "Baʻal",
+          "english": "Baal"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "They broke down the pillar of Baal, and broke down the house of Baal, and made it a latrine, to this day.",
+      "understanding": "The main pillar is broken (נָתַץ), and the house itself torn down, and it is made לְמַחֲרָאוֹת, a latrine or a place of waste, ‘to this day’. The verb נָתַץ is the Deuteronomy word for pulling down altars. It is a stronger word than שָׁבַר, to break: it means to tear apart brick by brick. The latrine is a deliberate insult. Baal's house, which had been the pride of Samaria, becomes the town's lavatory and a lasting reminder that the god who could not protect his own temple is no god at all. ‘To this day’ is the narrator speaking from a later time, showing that when 2 Kings was written the place was still known. It is a reminder that idols leave ruins and God's word leaves history. Compare Elijah on Carmel, who taunted Baal's prophets about their silent god (1 Kings 18:27). The latrine in Samaria is the last word on that silence: the god who never answered ends up with nothing left of his house but rubble.",
+      "words": [
+        {
+          "strongs": "H4676",
+          "hebrew": "מַצֵּבָה",
+          "translit": "matstsêbâh",
+          "english": "pillar"
+        },
+        {
+          "strongs": "H5422",
+          "hebrew": "נָתַץ",
+          "translit": "nâthats",
+          "english": "broke down"
+        },
+        {
+          "strongs": "H1168",
+          "hebrew": "בַּעַל",
+          "translit": "Baʻal",
+          "english": "Baal"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H4280",
+          "hebrew": "מַחֲרָאָה",
+          "translit": "machărâʼâh",
+          "english": "latrine"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "Thus Jehu destroyed Baal out of Israel.",
+      "understanding": "וַיַּשְׁמֵד יֵהוּא אֶת־הַבַּעַל מִיִּשְׂרָאֵל — ‘and Jehu destroyed Baal out of Israel’. The verb is again שָׁמַד, from v. 17, so the chapter's first judgment and its last judgment are both told with the same word. There is a real and honest triumph here: Ahab's cult, supported by Jezebel and her prophets, is gone from the national stage. The line closes the first half of the chapter on a moment of success, and it should be read as one. The next verse begins with ‘However’ and breaks the mood: a reformer who removes Baal but leaves the calves has done a good deed and an unfinished one. God praised him for the former (v. 30) and the narrator faults him for the latter (v. 31).",
+      "words": [
+        {
+          "strongs": "H8045",
+          "hebrew": "שָׁמַד",
+          "translit": "shâmad",
+          "english": "destroyed"
+        },
+        {
+          "strongs": "H1168",
+          "hebrew": "בַּעַל",
+          "translit": "Baʻal",
+          "english": "Baal"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "However, Jehu didn’t depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin, the golden calves that were in Bethel and that were in Dan.",
+      "understanding": "רַק חַטֹּאות יָרָבְעָם בֶּן־נְבָט אֲשֶׁר הֶחֱטִיא אֶת־יִשְׂרָאֵל לֹא־סָר יֵהוּא מֵאַחֲרֵיהֶם — ‘only the sins of Jeroboam son of Nebat, with which he made Israel sin, Jehu did not turn aside from after them’. The verb סוּר, to turn aside, is one of the great Bible verbs of repentance and apostasy; of the good kings the book says they ‘did not turn aside’ from David's ways, and here the phrase is bent: Jehu did not turn aside from the wrong way. The word חַטָּאת, sin, is the common word, and the verb הֶחֱטִיא is its causative: Jeroboam ‘caused Israel to sin’. The sin is named exactly: עֶגְלֵי הַזָּהָב, the golden calves, at בֵּית־אֵל and דָּן. Jeroboam made them as a political fence against Jerusalem (1 Kings 12:28-30), and the fence stayed up because every king found it useful. Jehu was a man who could pull down Baal's house and not touch a political religion that kept him on the throne.",
+      "words": [
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "depart"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sins"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H2091",
+          "hebrew": "זָהָב",
+          "translit": "zâhâb",
+          "english": "golden"
+        },
+        {
+          "strongs": "H5695",
+          "hebrew": "עֵגֶל",
+          "translit": "ʻêgel",
+          "english": "calves"
+        },
+        {
+          "strongs": "H1008",
+          "hebrew": "בֵּית־אֵל",
+          "translit": "Bêyth-ʼÊl",
+          "english": "Bethel"
+        },
+        {
+          "strongs": "H1835",
+          "hebrew": "דָּן",
+          "translit": "Dân",
+          "english": "Dan"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "Yahweh said to Jehu, “Because you have done well in executing that which is right in my eyes, and have done to Ahab’s house according to all that was in my heart, your descendants shall sit on the throne of Israel to the fourth generation.”",
+      "understanding": "God's own word to Jehu is generous: יַעַן אֲשֶׁר הֱטִיבֹתָ לַעֲשׂוֹת הַיָּשָׁר בְּעֵינַי, ‘because you have done well in doing the right in my eyes’. The verb יָטַב, to be good or to do well, is a different word from the more common עָשָׂה טוֹב; it means to do something thoroughly and well. And יָשָׁר, straight, upright, is the standard of the whole book. God commends the obedience that fulfilled His word on Ahab's house, and He pays it with a reward: בְּנֵי רְבִיעִים, ‘sons of the fourth’ (a fourth generation) will sit on Israel's throne. That promise is fulfilled in Jehoahaz, Joash, Jeroboam II and Zechariah. God keeps His promise even to a man whose heart is divided, because the promise was tied to what Jehu did, not to what he was. The same Yahweh who says ‘well done’ in v. 30 says ‘not with all his heart’ in v. 31; both are true. Observe also what God does not say. He does not say Jehu is righteous, or that his heart was whole, or that his methods were all approved. He says that the specific task of ending Ahab's house was done in line with His own heart, and He pays that exact wage. The generosity of God to partial obedience is one of the quiet themes of Kings.",
+      "words": [
+        {
+          "strongs": "H3190",
+          "hebrew": "יָטַב",
+          "translit": "yâṭab",
+          "english": "done well"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "executing"
+        },
+        {
+          "strongs": "H3477",
+          "hebrew": "יָשָׁר",
+          "translit": "yâshâr",
+          "english": "right"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "descendants"
+        },
+        {
+          "strongs": "H3678",
+          "hebrew": "כִּסֵּא",
+          "translit": "kiççêʼ",
+          "english": "throne"
+        },
+        {
+          "strongs": "H7243",
+          "hebrew": "רְבִיעִי",
+          "translit": "rᵉbîyʻîy",
+          "english": "fourth"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "But Jehu took no heed to walk in the law of Yahweh, the God of Israel, with all his heart. He didn’t depart from the sins of Jeroboam, with which he made Israel to sin.",
+      "understanding": "The verdict of the narrator: וְיֵהוּא לֹא שָׁמַר לָלֶכֶת בְּתוֹרַת־יְהוָה אֱלֹהֵי־יִשְׂרָאֵל בְּכָל־לְבָבוֹ — ‘Jehu did not take care to walk in the law of Yahweh the God of Israel with all his heart’. The verb שָׁמַר, to guard or keep, is the great verb of covenant faithfulness: Israel is to ‘keep’ the commandments. The verb הָלַךְ, to walk, is the way of life. תּוֹרָה, law or instruction, and כָּל־לֵבָב, all the heart, are the same words as Deuteronomy 6:5. This is what the book wanted Jehu to do and what he did not do. The heart he asked Jehonadab about in v. 15 was not his own. Notice that לֵבָב is the heart's fullness; Jehu's heart was partly given, to the cause of removing Baal, and partly held back, for the cause of keeping the throne secure. A divided heart can do an extraordinary amount of good, and it still falls short of ‘all’.",
+      "words": [
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "took no heed"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walk"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sins"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "In those days Yahweh began to cut away parts of Israel; and Hazael struck them in all the borders of Israel;",
+      "understanding": "בַּיָּמִים הָהֵם הֵחֵל יְהוָה לְקַצּוֹת בְּיִשְׂרָאֵל — ‘in those days Yahweh began to cut off parts of Israel’. The verb קָצָה, to cut off or to trim (it is used for cutting off the corners of a field, or the ends of a garment), is a measured word: this is not a sudden amputation but the first slicing. The narrator names the instrument as חֲזָאֵל, Hazael, the Syrian king whom Elisha had anointed in 2 Kings 8 (an anointing Elijah had been told about in 1 Kings 19:15), and says he struck (נָכָה) in all the borders (גְּבוּל) of Israel. The first cuts fall right after the revolution. It is one of the book's sharpest ironies: the man who has just destroyed Ahab's house is the king whose land begins to be eaten away, because he did not complete the reform. Reform that stops half-way does not stand still; it begins to lose ground. The sequence is also a pattern for the rest of the book: whenever the northern kings fail, a neighbouring power rises. Aram's rise under Hazael is not a random event in the history of the region but, as the writer insists, the work of Yahweh.",
+      "words": [
+        {
+          "strongs": "H7096",
+          "hebrew": "קָצָה",
+          "translit": "qâtsâh",
+          "english": "cut away"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H2371",
+          "hebrew": "חֲזָאֵל",
+          "translit": "Chăzâʼêl",
+          "english": "Hazael"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        },
+        {
+          "strongs": "H1366",
+          "hebrew": "גְּבוּל",
+          "translit": "gᵉbûwl",
+          "english": "borders"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "from the Jordan eastward, all the land of Gilead, the Gadites, and the Reubenites, and the Manassites, from Aroer, which is by the valley of the Arnon, even Gilead and Bashan.",
+      "understanding": "The list is geographic and exact: מִן־הַיַּרְדֵּן מִזְרָח הַשָּׁמֶשׁ, ‘from the Jordan toward the sunrise’, the whole land of גִּלְעָד, the Gadites (גָּדִי), the Reubenites (רְאוּבֵנִי) and the Manassites (מְנַשִּׁי), from עֲרוֹעֵר by the Arnon valley, to Gilead and בָּשָׁן, Bashan. This is the whole eastern frontier, the land Moses gave to two and a half tribes in Numbers 32 and Deuteronomy 3. It is the same inheritance that those tribes had asked for because it was good grazing land. Now it is the first to fall under Hazael. The Arnon is the southern limit of Israelite territory on that side, and Bashan the northern, so the cut runs the whole length of the Transjordan. The inheritance that was handed over by oath is being lost because the people who received it let the heart of the covenant go.",
+      "words": [
+        {
+          "strongs": "H3383",
+          "hebrew": "יַרְדֵּן",
+          "translit": "Yardên",
+          "english": "Jordan"
+        },
+        {
+          "strongs": "H1568",
+          "hebrew": "גִּלְעָד",
+          "translit": "Gilʻâd",
+          "english": "Gilead"
+        },
+        {
+          "strongs": "H1425",
+          "hebrew": "גָּדִי",
+          "translit": "Gâdîy",
+          "english": "Gadites"
+        },
+        {
+          "strongs": "H7206",
+          "hebrew": "רְאוּבֵנִי",
+          "translit": "Rᵉʼûwbênîy",
+          "english": "Reubenites"
+        },
+        {
+          "strongs": "H4519",
+          "hebrew": "מְנַשֶּׁה",
+          "translit": "Mᵉnashsheh",
+          "english": "Manassites"
+        },
+        {
+          "strongs": "H6177",
+          "hebrew": "עֲרוֹעֵר",
+          "translit": "ʻĂrôwʻêr",
+          "english": "Aroer"
+        },
+        {
+          "strongs": "H769",
+          "hebrew": "אַרְנוֹן",
+          "translit": "ʼArnôwn",
+          "english": "Arnon"
+        },
+        {
+          "strongs": "H1316",
+          "hebrew": "בָּשָׁן",
+          "translit": "Bâshân",
+          "english": "Bashan"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        }
+      ]
+    },
+    {
+      "v": 34,
+      "text": "Now the rest of the acts of Jehu, and all that he did, and all his might, aren’t they written in the book of the chronicles of the kings of Israel?",
+      "understanding": "The closing formula of a king's reign: וְיֶתֶר דִּבְרֵי יֵהוּא וְכָל־אֲשֶׁר עָשָׂה וְכָל־גְּבוּרָתוֹ — ‘the rest of the matters of Jehu, and all that he did, and all his might’. The word גְּבוּרָה, might or valour, comes from גֶּבֶר, a strong man. This is the word for a warrior's reputation: Jehu is known as a man of strength. The chronicle in question, סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי יִשְׂרָאֵל, ‘the book of the matters of the days of the kings of Israel’, is a source the writer uses and does not reproduce, a state archive that has since been lost. The formula is a quiet ending: whatever else Jehu did, the verdict that matters is not in the archives but in this chapter, in the two verdicts of v. 30 and v. 31.",
+      "words": [
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "acts"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H1369",
+          "hebrew": "גְּבוּרָה",
+          "translit": "gᵉbûwrâh",
+          "english": "might"
+        },
+        {
+          "strongs": "H5612",
+          "hebrew": "סֵפֶר",
+          "translit": "çêpher",
+          "english": "book"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "kings"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        }
+      ]
+    },
+    {
+      "v": 35,
+      "text": "Jehu slept with his fathers; and they buried him in Samaria. Jehoahaz his son reigned in his place.",
+      "understanding": "וַיִּשְׁכַּב יֵהוּא עִם־אֲבֹתָיו — ‘and Jehu lay down with his fathers’. The verb שָׁכַב, to lie down, is the ordinary euphemism for death in Kings, and to be buried בְּשֹׁמְרוֹן (קָבַר, to bury) means he had an ordinary royal burial in his own capital. His son יְהוֹאָחָז, Jehoahaz, reigned in his place, the first of the four generations promised in v. 30. This quiet burial matters. The man who killed seventy princes and was buried in peace is not an example of the wicked being punished at once; it is a reminder that Yahweh's accounts are kept for longer than a lifetime. The book will return to the house of Jehu in chapters 13 to 15, and the prophet Hosea will say that God's judgment on the blood of Jezreel is still to come (a text that lies outside the offline sources, so only paraphrased here). Samaria was Omri's city and Ahab's city, and now it is Jehu's burial place: the dynasty changed but the capital and the calves stayed the same. That continuity is the quiet judgment on the reform.",
+      "words": [
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "slept"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H6912",
+          "hebrew": "קָבַר",
+          "translit": "qâbar",
+          "english": "buried"
+        },
+        {
+          "strongs": "H8111",
+          "hebrew": "שֹׁמְרוֹן",
+          "translit": "Shômᵉrôwn",
+          "english": "Samaria"
+        },
+        {
+          "strongs": "H3099",
+          "hebrew": "יוֹאָחָז",
+          "translit": "Yôwʼâchâz",
+          "english": "Jehoahaz"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "reigned"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        }
+      ]
+    },
+    {
+      "v": 36,
+      "text": "The time that Jehu reigned over Israel in Samaria was twenty-eight years.",
+      "understanding": "וְהַיָּמִים אֲשֶׁר מָלַךְ יֵהוּא עַל־יִשְׂרָאֵל בְּשֹׁמְרוֹן עֶשְׂרִים וּשְׁמֹנֶה שָׁנָה — ‘and the days that Jehu reigned over Israel in Samaria were twenty-eight years’. שָׁנָה, a year, comes from שָׁנָה, to repeat or to change, the cycle of the sun. Twenty-eight years is the longest reign for any northern king in this stretch of the book, and for most of them Israel's neighbours were closing in. A good reign in length is not the same as a good reign in direction. The chapter began with a king sending letters and ends with a king buried, and between them lies the whole shape of a life that did several good things with a heart that was not whole. The lesson is carried by the structure of the chapter: zeal at the top, heart at the bottom.",
+      "words": [
+        {
+          "strongs": "H8083",
+          "hebrew": "שְׁמֹנֶה",
+          "translit": "shᵉmôneh",
+          "english": "twenty-eight"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "reigned"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H8111",
+          "hebrew": "שֹׁמְרוֹן",
+          "translit": "Shômᵉrôwn",
+          "english": "Samaria"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Seventy Baskets at the Gate",
+      "verseRef": "v. 6-8",
+      "image": "Dawn at the gate of Jezreel. Two long mounds stand at the entrance, with the wicker baskets they came in lying scattered beside them. A messenger stands in the cold light, and the watchmen look away. Only one man in the whole picture walks straight toward it.",
+      "meaning": "“They took the king’s sons and killed them, even seventy people, and put their heads in baskets, and sent them to him to Jezreel.” (v. 7). The word of God against Ahab's house has come to pass, and the scene shows what a fallen world looks like when it carries out God's judgment. Judgment is real, and it is never pretty."
+    },
+    {
+      "title": "The Handshake in the Chariot",
+      "verseRef": "v. 15-16",
+      "image": "A dusty road in the north. A king in a war chariot reins in beside a lean man in plain wool. They look at each other. Jehu reaches down, grips a hand, and pulls the stranger up beside him. The horses pull away toward Samaria.",
+      "meaning": "“Is your heart right, as my heart is with your heart?” (v. 15). It is the right question about the right thing. The man who asks it has a plan for the answer, and has not asked it of himself."
+    },
+    {
+      "title": "The Temple Packed to the Doors",
+      "verseRef": "v. 21-25",
+      "image": "A great hall in Samaria so full that men stand shoulder to shoulder. The air is thick with smoke and the smell of burnt offerings. Everyone wears the same borrowed vestments. At the back, one man in an ordinary cloak quietly steps away from the altar and the doors begin to close.",
+      "meaning": "“They came into the house of Baal; and the house of Baal was filled from one end to another.” (v. 21). The packed temple is the other side of the revival picture: a nation whose devotion is thick and loud and utterly mistaken. The fullness of a building says nothing about the truth of what is in it."
+    },
+    {
+      "title": "The Temple That Became a Latrine",
+      "verseRef": "v. 26-27",
+      "image": "A cold morning, a heap of rubble and ash in the centre of the city, children holding their noses as they hurry past. Where the pillar stood there is only a stain on the ground. Where the temple stood there is a public ditch.",
+      "meaning": "“They broke down the pillar of Baal, and broke down the house of Baal, and made it a latrine, to this day.” (v. 27). The god who had a house in Samaria ends as a joke in the street. What is built on a lie does not last, and what is built for God cannot be mocked."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Letters to Samaria (v. 1-11)",
+        "body": "Jehu tests the guardians of Ahab's seventy sons; they surrender, kill the princes and send their heads to Jezreel, and Jehu then strikes down the rest of Ahab's house in Jezreel."
+      },
+      {
+        "label": "The Cousins from Judah and the Rechabite (v. 12-17)",
+        "body": "On the way to Samaria Jehu kills forty-two relatives of Ahaziah of Judah, takes Jehonadab into his chariot, and finishes Ahab's house in Samaria."
+      },
+      {
+        "label": "The Feast of Baal (v. 18-28)",
+        "body": "Jehu pretends to be a greater servant of Baal than Ahab, fills Baal's temple, kills the worshippers, burns the pillar and turns the temple into a latrine."
+      },
+      {
+        "label": "The Verdicts (v. 29-31)",
+        "body": "Yahweh commends Jehu and promises four generations; the narrator says Jehu kept the golden calves and did not walk in the law with all his heart."
+      },
+      {
+        "label": "The Cutting Begins (v. 32-36)",
+        "body": "Hazael takes the land east of the Jordan; Jehu dies after twenty-eight years and Jehoahaz succeeds him."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What God Said and What Jehu Did",
+        "paragraphs": [
+          "The first half of the chapter is the working-out of a word. Years earlier God had told Elijah, “Anoint Jehu the son of Nimshi to be king over Israel” (1 Kings 19:16), and said of Ahab's house, “Behold, I will bring evil on you, and will utterly sweep you away” (1 Kings 21:21). Jehu himself says as much to the crowd: “Know now that nothing will fall to the earth of Yahweh’s word, which Yahweh spoke concerning Ahab’s house.” (v. 10). That is a true statement of how God works. What He says He does, down to the detail.",
+          "But a true word can be carried out in more than one way, and the chapter does not hide the difference. The prophet who anointed Jehu said, “You must strike your master Ahab’s house, that I may avenge the blood of my servants the prophets” (2 Kings 9:7). That authorises an end to Ahab's dynasty, not every action Jehu chooses. When a man is given authority to fulfil one command, the temptation is to treat every method as equally authorised. The honest reading is that God used a hard man to carry out a hard judgment, and that He judged the man's heart separately."
+        ]
+      },
+      {
+        "heading": "The Seventy Sons and the Forty-Two Cousins",
+        "paragraphs": [
+          "The killing of seventy princes is the hardest passage in the chapter, and it should be read as hard. The law says plainly, “The fathers shall not be put to death for the children, neither shall the children be put to death for the fathers. Every man shall be put to death for his own sin.” (Deuteronomy 24:16). The Hebrew word of the second commandment, which speaks of God ‘visiting the iniquity of the fathers on the children’ (Exodus 20:5), describes what God does in history; it never licenses human courts to do it. The strongest reading is that Elijah's word about the extinction of Ahab's house was a divine verdict about the dynasty, carried out in the usual violent way of the ancient Near East when a new king took over; the Bible records it, and records God's approval of the end of Ahab's line, without making every act in the process a model.",
+          "The cousins from Judah are harder still. Elijah's word concerned Ahab and Jezebel. The Chronicler says that Ahaziah's destruction ‘was of God’ (2 Chronicles 22:7) and that Jehu found the princes of Judah and the sons of Ahaziah's brothers and killed them (2 Chronicles 22:8). He does not say God ordered the forty-two. Here is one honest sentence: the text does not claim that every act of Jehu was commanded by God, and we should not claim it either."
+        ]
+      },
+      {
+        "heading": "Zeal: The Right Fire in the Wrong Heart",
+        "paragraphs": [
+          "‘Come with me, and see my zeal for Yahweh’ (v. 16). Zeal is not a bad thing. Jesus' disciples remembered that it was written, “Zeal for your house will eat me up.” (John 2:17). But zeal can be misdirected. Paul says of his own people, “they have a zeal for God, but not according to knowledge” (Romans 10:2), and of himself before his conversion, “concerning zeal, persecuting the assembly” (Philippians 3:6). A man can be deeply zealous and badly wrong.",
+          "Jehu's zeal had two marks. It was visible: he invited a witness to come and see. And it was selective: it was fierce against Baal, who threatened his throne, and silent about the golden calves, which protected it. This is the oldest test of religious passion. Where does your zeal stop? The things we attack with the most energy are often the things that cost us least. And the things we go quiet about are very often the things that would cost us the most."
+        ]
+      },
+      {
+        "heading": "Honest About the Trick",
+        "paragraphs": [
+          "Jehu's plan for the feast of Baal is a lie. The narrator says so in so many words: “But Jehu did deceptively, intending to destroy the worshipers of Baal.” (v. 19). The Bible does not hide this, and neither should we. There are two sides to say. On one side, the Old Testament does record deception in war without comment, as with the ambush of Ai in Joshua 8; the trap was aimed at those who had themselves been shedding the blood of God's servants. On the other, the story gives no warrant for believing that a good end makes every means good. The narrator tells us what Jehu did and then, a few verses later, tells us what Jehu was not.",
+          "The result was the end of Baal's public worship in Israel. That is a real victory, and it deserves to be honoured as one. Ahab and Jezebel had made Baal the faith of the throne and killed God's prophets; the temple of Baal is now a latrine. God's cause does advance, even through weak and mixed instruments, and the clear sign of it is that a house raised for a false god becomes a heap of rubble."
+        ]
+      },
+      {
+        "heading": "Half a Reform Is a Door Left Open",
+        "paragraphs": [
+          "The two verdicts on Jehu are placed side by side. God says, “Because you have done well in executing that which is right in my eyes” (v. 30), and then the narrator says, “But Jehu took no heed to walk in the law of Yahweh, the God of Israel, with all his heart.” (v. 31). Both are true. God rewards faithfulness to His word where He finds it, even in a flawed man. And He measures the whole heart.",
+          "The cost of the half-way reform is in the last paragraph of the chapter: “In those days Yahweh began to cut away parts of Israel” (v. 32). A reform that removes the most visible evil and keeps the political religion that shields the throne does not make the nation safe. Jesus said, “No one can serve two masters” (Matthew 6:24), and the principle works on a nation as it does on a person. The calves at Bethel and Dan were Jeroboam's solution to a political problem, and Jehu, like every king before him, found them too useful to remove."
+        ]
+      },
+      {
+        "heading": "Jehonadab and the Quiet Heart",
+        "paragraphs": [
+          "Jehonadab son of Rechab is the only man in the chapter who is asked the heart question and answers it plainly: “It is.” (v. 15). The Rechabites were a family who lived by an inherited vow of simplicity: no houses, no vineyards, no wine, only tents. Jeremiah 35, which we can only paraphrase here, records that centuries later their descendants were still keeping the rule of Jehonadab their father, and God held them up as an example to a disobedient Judah. Their loyalty to a human father's command was steadier than Judah's loyalty to God.",
+          "What are we to make of a man like this riding in Jehu's chariot? The narrator does not say. He records the handshake and the invitation and moves on. The Rechabites were outsiders to the political game, and Jehu wanted their moral credit. There is a warning for the faithful here: sincere people can be borrowed by other people's projects, and a clean reputation is exactly the thing an ambitious man wants to ride beside. The remedy is not to avoid every alliance but to ask, as Jehonadab was asked, whether the heart is right, and to keep asking it about the one who asks."
+        ]
+      },
+      {
+        "heading": "Ahab Humbled, and the Judgment Delayed",
+        "paragraphs": [
+          "It helps to remember how long God waited. When Elijah first pronounced judgment on Ahab for Naboth's vineyard, the king “tore his clothes, and put sackcloth on his flesh, and fasted” (1 Kings 21:27). God answered, “See how Ahab humbles himself before me? Because he humbles himself before me, I will not bring the evil in his days; but I will bring the evil on his house in his son’s day.” (1 Kings 21:29). That is the same God who describes Himself as “a merciful and gracious God, slow to anger” (Exodus 34:6). The judgment of 2 Kings 10 was not a sudden whim; it was a delayed sentence, postponed for a generation because a wicked king had briefly humbled himself.",
+          "The same Exodus passage goes on to say that God is the one “who will by no means clear the guilty, visiting the iniquity of the fathers on the children, and on the children’s children, on the third and on the fourth generation.” (Exodus 34:7). Both halves of that sentence are true in 2 Kings. God is patient with Ahab and then He acts; He promises Jehu four generations and then He cuts Israel's borders. The God of Kings is never impulsive. If we are shocked by the severity, the text asks us to notice how long the mercy lasted."
+        ]
+      },
+      {
+        "heading": "Why the Calves Stayed",
+        "paragraphs": [
+          "The calves of Jeroboam were not a theological accident. They were a political fence. “It is too much for you to go up to Jerusalem. Look and behold your gods, Israel, which brought you up out of the land of Egypt!” (1 Kings 12:28). Jeroboam wanted to keep the northern tribes from drifting back to the temple in the south and to David's heir, and so he gave them a religion near home. The text says, “This thing became a sin” (1 Kings 12:30).",
+          "Every king after him found the arrangement convenient. Removing the calves would have sent the people back to Jerusalem and exposed the throne. For Jehu, who had taken the crown by a coup, that was a risk too great. This is why the sin of Jeroboam survives the death of Baal: it is not a belief but a policy, and policies are harder to repent of than convictions, because they are tied to power, to income and to safety. Whatever in our life is there because it keeps us safe or comfortable is the likeliest candidate for our own calf at Bethel."
+        ]
+      },
+      {
+        "heading": "Reading Jehu Without Excuses and Without Contempt",
+        "paragraphs": [
+          "There are two ways to misread Jehu. One makes him a hero of the faith: God anointed him, God praised him, and so every deed was holy. The other makes him a simple butcher whose reforms were a mask. The chapter allows neither. God did use him; Yahweh said he had done well in what he was sent to do. The narrator did not hide the deceit, the cousins from Judah, or the calves.",
+          "The best reading holds three things together. First, God's judgment on Ahab's house was just, and it was carried out. Second, the human agent was mixed, and his mixture is recorded without apology. Third, God's patience with partial obedience is real, but it does not end the call to whole-heartedness. Compare the Pharisee in Jesus' parable who said, “I fast twice a week. I give tithes of all that I get.” (Luke 18:12). The things he said were true and the heart behind them was not; and Jesus also said that the pure in heart are the ones who will see God (Matthew 5:8)."
+        ]
+      },
+      {
+        "heading": "Walking Through the Day: A Slow Reading of the Chapter",
+        "paragraphs": [
+          "If you read the chapter slowly, you can see the whole day as one machine. At the start Jehu holds nothing in Samaria but two letters; by the end he has no rival left in Israel. Each stage depends on the one before it. The letters work because Joram and Ahaziah are already dead (v. 4). The heads at the gate work because the letters worked (v. 8). The speech to the crowd works because the heads are there (v. 9). The feast of Baal works because Ahab's house has fallen, and no one is left to protect the worshippers.",
+          "That sequence is what makes the chapter feel so cold, and it is also what makes it so instructive. Violence builds on itself. A man who has begun by killing a king finds that every next step is easier and every next victim more plausible. The Bible does not tell this story to celebrate the speed of it. It tells it so that we may see what the words of God cost when they are carried out through human hands, and so that we will not ask for such work lightly.",
+          "Set against that machine are four moments of real stillness in the text. Jehu stands at the gate at dawn and gives a speech (v. 9-10). He stops his chariot for a stranger and asks about his heart (v. 15). He stands in the temple and says ‘Search, and see’ (v. 23). And last he sits on a throne for twenty-eight years (v. 36). In each one the question is the same: what does this man believe, and where does his heart rest? The narrator answers with the plain sentence of v. 31, and leaves the reader to ask the same question of himself."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "Zeal According to Knowledge, and a Whole Heart",
+      "paragraphs": [
+        "The chapter's key question, ‘Is your heart right?’, is the question Jesus presses in the Sermon on the Mount and again with the Pharisees: “This people honors me with their lips, but their heart is far from me.” (Mark 7:6). He warns that religious activity is not the proof of belonging: “Not everyone who says to me, ‘Lord, Lord,’ will enter into the Kingdom of Heaven; but he who does the will of my Father who is in heaven.” (Matthew 7:21). Jehu did many things in the name of the Lord, and the narrator still says his heart was not whole.",
+        "The Church has its own version of Jehu's zeal. When James and John wanted to call down fire on a Samaritan village, Jesus turned and rebuked them: “You don’t know of what kind of spirit you are.” (Luke 9:55). And James himself warns that “the anger of man doesn’t produce the righteousness of God.” (James 1:20). Paul, who knew the passion of Jehu, said that his zeal as a persecutor was real and blameless in the law's terms and also wrong (Philippians 3:6). The New Testament does not tell us to feel less. It tells us to be zealous with knowledge, and to leave vengeance to God: “Don’t seek revenge yourselves, beloved, but give place to God’s wrath.” (Romans 12:19).",
+        "And the New Testament shows the whole-hearted alternative. The King who came after Jehu's line, and every other line, abides in the Father, and calls his disciples to abide in him: “Remain in me, and I in you. As the branch can’t bear fruit by itself, unless it remains in the vine, so neither can you, unless you remain in me.” (John 15:4). Where Jehu's reform stopped at the surface, Jesus offers a new heart. The first is a clean-up; the second is a new life.",
+        "Hebrews gives the New Testament remedy for a divided heart: “let us also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let us run with perseverance the race that is set before us” (Hebrews 12:1). The ‘sin which so easily entangles’ is exactly Jehu's golden calf: not the great obvious idol but the convenient one that is woven into how we live. And the passage ends by pointing to the one whose heart was never divided: “looking to Jesus, the author and perfecter of faith” (Hebrews 12:2).",
+        "There is a last New Testament echo in the way the chapter ends the line of Ahab with the word of God and in a final reckoning. In Revelation the Lord speaks to a church that tolerates ‘Jezebel’, who calls herself a prophetess; He says “I will kill her children with Death, and all the assemblies will know that I am he who searches the minds and hearts.” (Revelation 2:23). The phrase ‘searches the minds and hearts’ is the verdict on Jehu in a single clause: the God who weighed Jehu's deeds also weighed his heart, and He still does the same with every one of His people.",
+        "Finally, the contrast with Cain in the First Letter of John is worth holding next to this chapter: Cain “was of the evil one, and killed his brother. Why did he kill him? Because his deeds were evil, and his brother’s righteous.” (1 John 3:12). Jehu killed for a divine verdict, and the difference between a verdict carried out and a murder committed lies in whose word is behind the act. The Gospel puts an even higher bar on the disciple: not to take the sword, not to call down fire, but to be known by love, because the weapon of the Lamb is the cross. The chapter is not a model for how Christians treat enemies; it is a window into how seriously God takes idolatry and how patiently He takes a partial heart.",
+        "And because Jesus is called the Son of David, the true heir of every throne in Judah and Israel, the end of this chapter has a promise in it too. Jehu's dynasty lasted four generations and then faded. The kingdom of the Son of David has no fourth generation, because it has no end: ‘of his kingdom there will be no end’, as the angel said to Mary. What Jehu could only begin by cutting, Jesus finishes by giving His own life."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "zeal",
+      "hebrew": "קִנְאָה",
+      "translit": "qinʼâh",
+      "strongs": "H7068 (be jealous קָנָא, qânâʼ, H7065)",
+      "verses": "v. 16",
+      "insight": "קִנְאָה means zeal, jealousy and envy at once, from the verb קָנָא, to be intensely passionate for something. The Bible uses one word for the husband's right jealousy and the rival's wrong envy; the difference is the object, and whether the passion is for another's good or for one's own. God is a קַנָּא, a jealous God, who will not share His people (Exodus 20:5). Phinehas was zealous for God's honour and God commended him (Numbers 25). Jehu's phrase קִנְאָתִי לַיהוָה, ‘my zeal for Yahweh’, claims the same standing, and the word is tested by what follows it. The test the Bible gives is whether zeal costs the zealot anything: Jesus' zeal for His Father's house meant that it ‘ate Him up’ (John 2:17); Jehu's zeal could be watched from a chariot. In the Gospels the word is carried over into the Greek zēlos, and the disciples see in Jesus' cleansing of the temple the fulfilment of the Psalm that zeal for God's house consumes the righteous man (John 2:17). The same fire that burned in Jehu burned in Christ, but in Christ it burned toward the Father and toward the salvation of the very people He cleansed the temple for. The check on zeal is always the same: is it consumed for God's house, or consuming for my own?"
+    },
+    {
+      "english": "heart",
+      "hebrew": "לֵבָב",
+      "translit": "lêbâb",
+      "strongs": "H3824 (heart לֵב, lêb, H3820)",
+      "verses": "v. 15, 30, 31",
+      "insight": "לֵבָב and לֵב are the two forms of the Hebrew word for heart, and in the Old Testament the heart is the centre of the person: mind, will, desire and conscience together, not mainly feeling. ‘With all the heart’ (בְּכָל־לֵבָב) is Deuteronomy's measure of love for God (Deuteronomy 6:5). The word appears at the hinge of this chapter. Jehu asks Jehonadab whether his heart is right (v. 15); God says Jehu's deeds were according to ‘all that was in my heart’ (v. 30); the narrator says Jehu did not walk in the law ‘with all his heart’ (v. 31). The same word describes God's heart, Jehonadab's heart and Jehu's, and measures them. A deed can match God's heart while its doer's heart does not. The lesson is not despair but a deeper obedience: the aim is ‘all’. A practical note for readers: the Hebrew heart is where decisions are made. When the Bible says Jehu's heart was not whole, it does not mean he lacked feeling but that his decisions were split. The sin of the calves was a decision, made every day he kept them standing. A whole heart is a settled choice repeated until it becomes a way of life."
+    },
+    {
+      "english": "took no heed",
+      "hebrew": "שָׁמַר",
+      "translit": "shâmar",
+      "strongs": "H8104 (guard נָצַר, nâtsar, H5341)",
+      "verses": "v. 31",
+      "insight": "שָׁמַר means to guard, watch, keep, the word for a shepherd keeping a flock and for a sentry at his post. In the covenant it is the word for keeping God's commands: Israel is to ‘keep’ the law as one would keep a treasure. The WEB has ‘took no heed’, which captures the sense of the negative. Jehu did not guard the law's way as a sentry guards a gate; he guarded the calves. The point is that obedience in the Bible is not just doing a good thing now and then; it is a standing watch. Adam was put in the garden to ‘keep’ it (Genesis 2:15) and failed. The Hebrew expects a steady watchfulness that Jehu, for all his energy, did not have. The Hebrew phrase לֹא שָׁמַר לָלֶכֶת, ‘did not take care to walk’, joins two verbs: guarding and walking. Jehu walked fast, and he walked far, but he did not take care about where. The law is not a fence to climb but a road to be watched while you travel it, and the failure the narrator names is carelessness about the path rather than slowness on it."
+    },
+    {
+      "english": "destroyed",
+      "hebrew": "שָׁמַד",
+      "translit": "shâmad",
+      "strongs": "H8045 (perish אָבַד, ʼâbad, H6)",
+      "verses": "v. 17, 28",
+      "insight": "שָׁמַד, to destroy or exterminate, is among the severest verbs in the Hebrew Bible. It is used in Deuteronomy for the end of the Canaanite cults and of whole peoples who would not turn, and in the prophets for the end of a nation. It is used here twice, once for Ahab's line (v. 17) and once for Baal's cult (v. 28), and in both the sense is complete removal. The writer wants the reader to see the thoroughness of what Jehu did. And the hard fact of Kings is that the same verb will be applied to Israel itself when the northern kingdom is removed from the land (see 2 Kings 17). The word that ends Baal's rule in Israel is the word held in reserve for Israel if she will not turn. The Hebrew idea carries into the New Testament, where Peter says that every soul who will not listen to the prophet God raised up will be utterly destroyed from among the people (Acts 3:23, a paraphrase of Moses' words): those who refuse God's word do not simply lose a privilege, they lose their place among His people. It is a sober background to the gentler words of the Gospel, and it is why the offer of mercy is so urgent."
+    },
+    {
+      "english": "righteous",
+      "hebrew": "צַדִּיק",
+      "translit": "tsaddîyq",
+      "strongs": "H6662 (upright יָשָׁר, yâshâr, H3477)",
+      "verses": "v. 9",
+      "insight": "צַדִּיק is the legal word for someone who is in the right, who is in the clear before a judge. In the Bible a צַדִּיק is not a man who has never done wrong but one whose case has been found just. Jehu calls the people of Samaria צַדִּקִים, righteous or innocent, and the claim is a manoeuvre: by declaring them guiltless he makes them his partners in guilt. Compare God's own use of the word: He declares righteous those who trust Him (Genesis 15:6), and He alone justifies. Jehu's use of the word is a political shortcut to a verdict that only God can give. The caution for the reader is to listen to who is declaring someone righteous, and what the declaration is meant to achieve. Paul, in Romans, takes this word to its centre: God Himself is ‘just and the justifier’ of the one who has faith in Jesus (Romans 3:26). The people of Samaria were declared righteous by a conqueror who needed their silence. The believer is declared righteous by a Judge who has already carried the guilt. The same word, in the mouth of a different speaker, means the opposite of a trap."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "Through a reformer who cleaned out one idol and kept another, the Spirit searches what you have kept.",
+    "items": [
+      {
+        "title": "The Question You Ask Others",
+        "body": "“Is your heart right, as my heart is with your heart?” (v. 15). Jehu asked it of Jehonadab and never of himself. The Spirit turns that question around. It is easy to be sharp about other people's hearts. The question is for you first. There is a gentle side to it. Jehu did not ask because he wanted to know; the Spirit asks because He does. He is not hunting for a reason to condemn you, but for the unguarded place where He can begin to heal."
+      },
+      {
+        "title": "The Calves You Kept",
+        "body": "“However, Jehu didn’t depart from the sins of Jeroboam the son of Nebat” (v. 29). Jehu cleared the idols that threatened him and kept the one that served him. The Spirit asks which of your idols you keep because they are useful: security, reputation, a comfortable religion. The calf you keep is usually the one that has done you some good. That is why it stays. Bring it into the light and ask what it has really cost you: time with God, honesty with others, peace in your own home."
+      },
+      {
+        "title": "All the Heart",
+        "body": "“But Jehu took no heed to walk in the law of Yahweh, the God of Israel, with all his heart.” (v. 31). God is not asking for a better performance but for all of you. The Spirit does not shame but invites: bring the part you have held back, and let Him make it whole. Remember that ‘all’ does not mean ‘perfect’. David was called a man after God's heart and he sinned grievously. It means undivided: no hidden room, no reserved corner, no part of your life that you have decided God may not enter."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Selective Zeal Check",
+        "body": "What sins in other people do you attack with energy, and which of your own do you quietly leave alone? Write the two lists side by side. Then ask which list is shorter, and what that tells you about your zeal."
+      },
+      {
+        "title": "The Calf Check",
+        "body": "What have you kept, in work, habit or comfort, that you know does not please God but which has been useful to you? Name it without excuses."
+      },
+      {
+        "title": "The Show Check",
+        "body": "When you do something for God, do you want someone to see it? Think of the last act of devotion you told someone about, and ask whether it needed a witness. Consider whether you can be glad when God uses someone else's gift, quietly, with no credit going to you."
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Ask It of Yourself",
+        "body": "Tonight, take ten minutes and ask Jehu's question aloud to God: ‘Is my heart right with You?’ Then listen, write down what comes to mind, and tell Him which part you have been holding back. Do this again at the end of the week, and notice whether the answer has moved."
+      },
+      {
+        "title": "Remove One Calf",
+        "body": "This week choose one habit or arrangement you know is your ‘calf at Bethel’, something that supports your comfort at the cost of obedience. Take one real step to remove it, and tell a trusted friend so that it is not done in secret. Pray each day that week: 'Lord, give me a whole heart, and show me anything I have left standing that You would take down.'"
+      }
+    ]
+  },
+  "prayerReflection": "“Yahweh, God of Israel, thank You that Your word does not fall to the ground. You said what You would do to Ahab's house, and You did it. Thank You that Baal's house became a ruin and that You are still the only God. But search me, as You searched Jehu. Where I have been fierce against what costs me nothing and silent about what costs me everything, forgive me. Where I have kept my own golden calves because they are useful, show them to me, and give me the courage to pull them down. Give me a whole heart, not a half one, that walks in Your law with all of it. Keep me from zeal that needs an audience, and from anger that does not produce Your righteousness. Make me, in Jesus' name, a person whose obedience is quiet and complete. Thank You that You are slow to anger and abundant in loving kindness, and that You wait for a humbled heart as You waited for Ahab. Search me as You search the minds and hearts, and finish in me what You have begun. And when I am tempted to call down fire, remind me that You came to save and not to destroy. Amen.”",
+  "storyConnections": [
+    {
+      "title": "Phinehas and the Zeal That God Commended",
+      "ref": "Numbers 25:1-13",
+      "relatedVerses": "v. 16",
+      "summary": "When Israel joined itself to Baal of Peor, Phinehas acted in zeal for God and stopped the plague; God made a covenant of peace with him. Jehu's zeal is set beside it so that we can see what zeal looks like when God commends it. Both men were praised for acting against idolatry; the difference the Bible keeps recording is what each did afterwards. Phinehas received a covenant of peace and a priesthood that lasted; Jehu received four generations and a land that began to shrink."
+    },
+    {
+      "title": "Ahab and the Vineyard of Naboth",
+      "ref": "1 Kings 21:1-24",
+      "relatedVerses": "v. 10-11",
+      "summary": "Ahab and Jezebel took Naboth's vineyard by a false trial, and Elijah told Ahab that his house would be cut off; the end of Ahab's house in 2 Kings 10 is the answer to that word. The same word that was spoken at Naboth's field is the word Jehu repeats at the gate of Jezreel, and Jehu himself recalls it when he orders Joram's body thrown into Naboth's plot (2 Kings 9:25-26)."
+    },
+    {
+      "title": "The Rich Young Ruler Who Kept One Thing Back",
+      "ref": "Mark 10:17-22",
+      "relatedVerses": "v. 29-31",
+      "summary": "A man who had kept the commandments from his youth went away sad because he would not give up one thing; like Jehu, he had done much and kept back the one thing that mattered most. Jesus looked at him and loved him, and then asked for what the man could not give; the question was never whether he was good, but whether his heart was whole."
+    }
+  ]
+}
