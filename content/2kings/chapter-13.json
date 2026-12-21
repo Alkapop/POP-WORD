@@ -1,0 +1,1724 @@
+{
+  "type": "chapterStudy",
+  "book": "2 Kings",
+  "chapter": 13,
+  "chapterTitle": "Three Strikes and a Grave That Gave Life",
+  "themeTitle": "“Strike the ground”",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "In the twenty-third year of Joash the son of Ahaziah, king of Judah, Jehoahaz the son of Jehu began to reign over Israel in Samaria for seventeen years.",
+      "understanding": "בִּשְׁנַת עֶשְׂרִים וְשָׁלֹשׁ שָׁנָה לְיוֹאָשׁ בֶּן־אֲחַזְיָהוּ מֶלֶךְ יְהוּדָה מָלַךְ יְהוֹאָחָז בֶּן־יֵהוּא עַל־יִשְׂרָאֵל בְּשֹׁמְרוֹן — ‘in the twenty-third year of Joash son of Ahaziah king of Judah, Jehoahaz son of Jehu became king over Israel in Samaria’. The name יְהוֹאָחָז, Jehoahaz, means ‘Yahweh has grasped’ (from אָחַז, to seize or hold); a name that sounds like faith, given to a king whose reign will be one of weakness. The verse links the two kingdoms by year, the usual device of Kings. Jehoahaz was the first of the four generations promised to Jehu in 2 Kings 10:30, and the writer uses the same verb מָלַךְ, ‘to reign’, as everywhere. The number שְׁבַע עֶשְׂרֵה, seventeen years, is a respectable reign, and the next verses will show that it was a reign of defeat. The promise to Jehu is kept in length of line, but the throne it gives is smaller than the one he received.",
+      "words": [
+        {
+          "strongs": "H3099",
+          "hebrew": "יוֹאָחָז",
+          "translit": "Yôwʼâchâz",
+          "english": "Jehoahaz"
+        },
+        {
+          "strongs": "H3058",
+          "hebrew": "יֵהוּא",
+          "translit": "Yêhûwʼ",
+          "english": "Jehu"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "reign"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H8111",
+          "hebrew": "שֹׁמְרוֹן",
+          "translit": "Shômᵉrôwn",
+          "english": "Samaria"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seventeen"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "He did that which was evil in Yahweh’s sight, and followed the sins of Jeroboam the son of Nebat, with which he made Israel to sin. He didn’t depart from it.",
+      "understanding": "וַיַּעַשׂ הָרַע בְּעֵינֵי יְהוָה וַיֵּלֶךְ אַחַר חַטֹּאת יָרָבְעָם בֶּן־נְבָט — ‘and he did the evil in the eyes of Yahweh, and walked after the sins of Jeroboam son of Nebat’. רַע, evil or bad, is the broad Hebrew word for what is wrong, from the same family as the other evil words (the family includes רָשָׁע, wicked, and עָוֶל, injustice); רַע is the general term and covers moral and natural evil. The verb הָלַךְ, to walk, ‘walked after’ (אַחַר, behind), pictures a man following a leader's footsteps: Jehoahaz walked behind Jeroboam like a man behind a guide. The phrase ‘with which he made Israel to sin’ uses the causative of חָטָא, one man's policy leading a whole people into sin. And then the closing line לֹא־סָר מִמֶּנָּה, ‘he did not turn aside from it’. It is almost verbatim what was said of his father Jehu (2 Kings 10:29), so the one who began the reform of Israel is followed by a son who inherits its unfinished half. Half-obedience tends to be inherited whole.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "followed"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sins"
+        },
+        {
+          "strongs": "H3379",
+          "hebrew": "יָרׇבְעָם",
+          "translit": "Yârobʻâm",
+          "english": "Jeroboam"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "depart"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Yahweh’s anger burned against Israel, and he delivered them into the hand of Hazael king of Syria, and into the hand of Benhadad the son of Hazael, continually.",
+      "understanding": "וַיִּחַר־אַף יְהוָה בְּיִשְׂרָאֵל — ‘and the anger of Yahweh burned against Israel’. The verb חָרָה, to burn or glow, is joined with אַף, which means ‘nose’ or ‘nostril’ and then ‘anger’ (the Hebrew pictures anger as hot breath from the nose). Of the Hebrew anger family, אַף is the visible, physical heat; חֵמָה is the pouring-out; עֶבְרָה is the overflowing. God's anger is not a loss of temper but His settled response to covenant betrayal. The agents are named: וַיִּתְּנֵם בְּיַד חֲזָאֵל, ‘and he gave them into the hand of Hazael’, and into the hand of בֶּן־הֲדָד, Ben-hadad his son, ‘all the days’. The idea of being ‘given into the hand’ of an enemy is one of the book of Judges' key patterns: Israel sins, Yahweh delivers them to oppressors, they cry out, and He raises a deliverer. Here that cycle starts again at the end of the northern kingdom's history. The Hazael of the Syrian war is the same man whom Elisha had foreseen in tears (2 Kings 8:12).",
+      "words": [
+        {
+          "strongs": "H639",
+          "hebrew": "אַף",
+          "translit": "ʼaph",
+          "english": "anger"
+        },
+        {
+          "strongs": "H2734",
+          "hebrew": "חָרָה",
+          "translit": "chârâh",
+          "english": "burned"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "delivered"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H2371",
+          "hebrew": "חֲזָאֵל",
+          "translit": "Chăzâʼêl",
+          "english": "Hazael"
+        },
+        {
+          "strongs": "H758",
+          "hebrew": "אֲרָם",
+          "translit": "ʼĂrâm",
+          "english": "Syria"
+        },
+        {
+          "strongs": "H1130",
+          "hebrew": "בֶּן־הֲדַד",
+          "translit": "Ben-Hădad",
+          "english": "Benhadad"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "Jehoahaz begged Yahweh, and Yahweh listened to him; for he saw the oppression of Israel, how the king of Syria oppressed them.",
+      "understanding": "וַיְחַל יְהוֹאָחָז אֶת־פְּנֵי יְהוָה וַיִּשְׁמַע אֵלָיו יְהוָה — ‘and Jehoahaz entreated the face of Yahweh, and Yahweh listened to him’. The verb חָלָה in this form means to soften or to entreat, literally ‘to make the face sweet’; it is the verb of a petitioner who tries to appease a ruler's face. The very king who walked in Jeroboam's sin turns to Yahweh in distress. The Hebrew doesn't say his prayer was a repentance; it says it was a plea for relief. And God hears: שָׁמַע, to hear with attention, is the verb of a God who responds. The reason is stated: כִּי־רָאָה אֶת־לַחַץ יִשְׂרָאֵל, ‘for He saw the oppression of Israel’. The word לַחַץ, pressing or squeezing, is the noun from which the verb ‘oppress’ is formed; it is the word used of Egypt's oppression in Exodus 3:9. God's response was not triggered by the king's worthiness but by the people's pain. The same compassion that had heard Israel's groaning in Egypt hears Israel's groaning in Samaria.",
+      "words": [
+        {
+          "strongs": "H2470",
+          "hebrew": "חָלָה",
+          "translit": "châlâh",
+          "english": "begged"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listened"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "saw"
+        },
+        {
+          "strongs": "H3906",
+          "hebrew": "לַחַץ",
+          "translit": "lachats",
+          "english": "oppression"
+        },
+        {
+          "strongs": "H3905",
+          "hebrew": "לָחַץ",
+          "translit": "lâchats",
+          "english": "oppressed"
+        },
+        {
+          "strongs": "H758",
+          "hebrew": "אֲרָם",
+          "translit": "ʼĂrâm",
+          "english": "Syria"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "(Yahweh gave Israel a savior, so that they went out from under the hand of the Syrians; and the children of Israel lived in their tents as before.",
+      "understanding": "וַיִּתֵּן יְהוָה לְיִשְׂרָאֵל מוֹשִׁיעַ — ‘and Yahweh gave Israel a savior’. מוֹשִׁיעַ, from יָשַׁע, to save, is the participle ‘one who saves’; it is the same title the book of Judges gives to its deliverers (Judges 3:9, 15). The narrator does not name him, and commentators have suggested Joash, Jeroboam II, or even Elisha as the instrument. The honest reading is that the text leaves the savior unnamed on purpose: the focus is on the giver. The result is stated simply: they went out from under the hand of the Syrians, and the children of Israel dwelt in their tents (אֹהָלִים) ‘as before’ (כִּתְמוֹל שִׁלְשׁוֹם, literally ‘as yesterday, the day before’), an idiom for ordinary, normal life. Peace is described as a return to a settled life in the tents. The name of the savior is not the point; the point is that when God's people cry, He gives a savior. Hundreds of years later an angel would say to shepherds near Bethlehem, ‘a Savior has been born’.",
+      "words": [
+        {
+          "strongs": "H3467",
+          "hebrew": "יָשַׁע",
+          "translit": "yâshaʻ",
+          "english": "savior"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H758",
+          "hebrew": "אֲרָם",
+          "translit": "ʼĂrâm",
+          "english": "Syrians"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "tents"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "went"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Nevertheless they didn’t depart from the sins of the house of Jeroboam, with which he made Israel to sin, but walked in them; and the Asherah also remained in Samaria.)",
+      "understanding": "אַךְ לֹא־סָרוּ מֵחַטֹּאת בֵּית־יָרָבְעָם — ‘nevertheless they did not turn aside from the sins of the house of Jeroboam’. The word אַךְ, ‘nevertheless’ or ‘only’, is the hinge that turns every rescue in Kings back toward ruin. The same people God has just saved from Hazael go straight back to the golden calves. And the narrator adds: וְגַם הָאֲשֵׁרָה עָמְדָה בְּשֹׁמְרוֹן, ‘and also the Asherah stood in Samaria’. The Asherah was the wooden pole or tree-image of the Canaanite goddess, associated with Baal. Jehu had destroyed Baal's temple, but this symbol of the older fertility religion still stood in the capital. The verb עָמַד, to stand, is vivid: the pole stands, upright and unmoved, like a guard on duty. The rescue changed the circumstances but not the heart, and Israel's pattern was to take God's mercy as a way to carry on as before. The verse is a clean statement of the principle that deliverance without repentance does not heal.",
+      "words": [
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "depart"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sins"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3379",
+          "hebrew": "יָרׇבְעָם",
+          "translit": "Yârobʻâm",
+          "english": "Jeroboam"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walked"
+        },
+        {
+          "strongs": "H842",
+          "hebrew": "אֲשֵׁרָה",
+          "translit": "ʼăshêrâh",
+          "english": "Asherah"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "remained"
+        },
+        {
+          "strongs": "H8111",
+          "hebrew": "שֹׁמְרוֹן",
+          "translit": "Shômᵉrôwn",
+          "english": "Samaria"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "For he didn’t leave to Jehoahaz of the people any more than fifty horsemen, and ten chariots, and ten thousand footmen; for the king of Syria destroyed them, and made them like the dust in threshing.",
+      "understanding": "כִּי לֹא הִשְׁאִיר לִיהוֹאָחָז עָם כִּי אִם־חֲמִשִּׁים פָּרָשִׁים וַעֲשָׂרָה רֶכֶב וַעֲשֶׂרֶת אֲלָפִים רַגְלִי — ‘for he did not leave Jehoahaz any people except fifty horsemen and ten chariots and ten thousand footmen’. Compare these numbers with the glory days: Ahab had put two thousand chariots in the field at Qarqar, according to the Assyrian records, and Solomon had had thousands of horses (1 Kings 4:26). Now Jehoahaz has fifty horsemen (פָּרָשׁ, a horseman or war-steed) and ten chariots (רֶכֶב). The comparison is the narrator's quiet lament: a kingdom that once had a mighty army is left with a police force. And the cause: כִּי אִבְּדָם מֶלֶךְ אֲרָם, ‘for the king of Aram destroyed them’, וַיְשִׂמֵם כֶּעָפָר לָדוּשׁ, ‘and made them like dust at threshing’. The image comes from the threshing floor: when the oxen drag the sledge over the grain, the chaff becomes fine dust that the wind carries away (עָפָר, dust). Israel's army is crushed to powder.",
+      "words": [
+        {
+          "strongs": "H6571",
+          "hebrew": "פָּרָשׁ",
+          "translit": "pârâsh",
+          "english": "horsemen"
+        },
+        {
+          "strongs": "H7393",
+          "hebrew": "רֶכֶב",
+          "translit": "rekeb",
+          "english": "chariots"
+        },
+        {
+          "strongs": "H7273",
+          "hebrew": "רַגְלִי",
+          "translit": "raglîy",
+          "english": "footmen"
+        },
+        {
+          "strongs": "H758",
+          "hebrew": "אֲרָם",
+          "translit": "ʼĂrâm",
+          "english": "Syria"
+        },
+        {
+          "strongs": "H6",
+          "hebrew": "אָבַד",
+          "translit": "ʼâbad",
+          "english": "destroyed"
+        },
+        {
+          "strongs": "H6083",
+          "hebrew": "עָפָר",
+          "translit": "ʻâphâr",
+          "english": "dust"
+        },
+        {
+          "strongs": "H1758",
+          "hebrew": "דּוּשׁ",
+          "translit": "dûwsh",
+          "english": "threshing"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Now the rest of the acts of Jehoahaz, and all that he did, and his might, aren’t they written in the book of the chronicles of the kings of Israel?",
+      "understanding": "וְיֶתֶר דִּבְרֵי יְהוֹאָחָז וְכָל־אֲשֶׁר עָשָׂה וּגְבוּרָתוֹ — ‘and the rest of the acts of Jehoahaz, and all that he did, and his might’. The word גְבוּרָה, might, is used again as in Jehu's closing formula, and its ironic use here for a king with ten chariots is part of the writer's dry humour: there is not much might to record. The chronicle is again ‘the book of the matters of the days of the kings of Israel’. Notice that the writer does not reproduce anything from it: he repeats the formula and moves on. For the reader the formula is a reminder that the story of Kings is selective. The writer chooses what to tell in order to teach, and he is telling the story of Yahweh's dealings with His people, not an archive of all that the kings did.",
+      "words": [
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "acts"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H1369",
+          "hebrew": "גְּבוּרָה",
+          "translit": "gᵉbûwrâh",
+          "english": "might"
+        },
+        {
+          "strongs": "H5612",
+          "hebrew": "סֵפֶר",
+          "translit": "çêpher",
+          "english": "book"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "kings"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Jehoahaz slept with his fathers; and they buried him in Samaria; and Joash his son reigned in his place.",
+      "understanding": "וַיִּשְׁכַּב יְהוֹאָחָז עִם־אֲבֹתָיו וַיִּקְבְּרֻהוּ בְּשֹׁמְרוֹן וַיִּמְלֹךְ יוֹאָשׁ בְּנוֹ תַּחְתָּיו — ‘and Jehoahaz lay down with his fathers, and they buried him in Samaria, and Joash his son reigned in his place’. שָׁכַב, to lie down, is the standard euphemism for death; קָבַר, to bury, is the standard word for burial; and תַּחְתָּיו, ‘in his place’ or ‘under him’, is the standard way to say a successor takes the throne. Every phrase is stock. And that is exactly what makes it quietly tragic: the king's whole reign has been reduced to a formula. The narrator does not elaborate. The son's name is Joash or Jehoash (יוֹאָשׁ, יְהוֹאָשׁ), the same as the contemporary king of Judah, so that two kings of the divided kingdom share a name in this chapter, and the Hebrew uses both forms for each. Careful readers keep track by noting ‘Joash of Israel’ and ‘Jehoash of Judah’.",
+      "words": [
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "slept"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H6912",
+          "hebrew": "קָבַר",
+          "translit": "qâbar",
+          "english": "buried"
+        },
+        {
+          "strongs": "H8111",
+          "hebrew": "שֹׁמְרוֹן",
+          "translit": "Shômᵉrôwn",
+          "english": "Samaria"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "reigned"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "In the thirty-seventh year of Joash king of Judah, Jehoash the son of Jehoahaz began to reign over Israel in Samaria for sixteen years.",
+      "understanding": "בִּשְׁנַת שְׁלֹשִׁים וָשֶׁבַע שָׁנָה לְיוֹאָשׁ מֶלֶךְ יְהוּדָה מָלַךְ יְהוֹאָשׁ בֶּן־יְהוֹאָחָז עַל־יִשְׂרָאֵל בְּשֹׁמְרוֹן שֵׁשׁ עֶשְׂרֵה שָׁנָה — ‘in the thirty-seventh year of Joash king of Judah, Jehoash son of Jehoahaz began to reign over Israel in Samaria, sixteen years’. The numbers need care. Joash of Judah's reign was forty years, so his thirty-seventh year is only three years before his death; the northern Joash's sixteen years run through the last three years of Joash of Judah and into the reign of his son Amaziah. The chronological notes in Kings were kept by court scribes using different calendars, and later scholars have worked at the exact synchronisms; the plain point is the relationship of the two thrones. The writer places the two kingdoms in parallel not for curiosity but to say that the same God watches both, and both are measured by the same law. Joash of Israel is the third king in the line of Jehu, and the narrator gives him sixteen years: a reign long enough to show what he was.",
+      "words": [
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "thirty-seventh"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "year"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H3060",
+          "hebrew": "יְהוֹאָשׁ",
+          "translit": "Yᵉhôwʼâsh",
+          "english": "Jehoash"
+        },
+        {
+          "strongs": "H3099",
+          "hebrew": "יוֹאָחָז",
+          "translit": "Yôwʼâchâz",
+          "english": "Jehoahaz"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H8111",
+          "hebrew": "שֹׁמְרוֹן",
+          "translit": "Shômᵉrôwn",
+          "english": "Samaria"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "sixteen"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "reign"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "He did that which was evil in Yahweh’s sight. He didn’t depart from all the sins of Jeroboam the son of Nebat, with which he made Israel to sin; but he walked in them.",
+      "understanding": "The verdict is formulaic and exact: וַיַּעֲשֶׂה הָרַע בְּעֵינֵי יְהוָה לֹא סָר מִכָּל־חַטֹּאות יָרָבְעָם בֶּן־נְבָט אֲשֶׁר־הֶחֱטִיא אֶת־יִשְׂרָאֵל בָּהּ הָלָךְ — ‘he did the evil in the eyes of Yahweh; he did not turn aside from all the sins of Jeroboam son of Nebat, with which he made Israel sin; in them he walked’. The word כָּל, ‘all’, is the new element: he did not turn aside from any of Jeroboam's sins. The verb הָלַךְ, walked, is the same as in v. 2, but now it is the last word of the Hebrew sentence, as if he is still walking. This is also the verse that will be remembered of the whole house of Jehu: not one of them turned. The writer's verdict is calm. Three kings, three identical verdicts: Jehu, Jehoahaz, Joash. A pattern of the same sin by three generations is a lesson about how a policy hardens into a tradition.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "depart"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sins"
+        },
+        {
+          "strongs": "H3379",
+          "hebrew": "יָרׇבְעָם",
+          "translit": "Yârobʻâm",
+          "english": "Jeroboam"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walked"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Now the rest of the acts of Joash, and all that he did, and his might with which he fought against Amaziah king of Judah, aren’t they written in the book of the chronicles of the kings of Israel?",
+      "understanding": "וְיֶתֶר דִּבְרֵי יוֹאָשׁ וְכָל־אֲשֶׁר עָשָׂה וּגְבוּרָתוֹ אֲשֶׁר נִלְחַם עִם אֲמַצְיָהוּ מֶלֶךְ־יְהוּדָה — ‘and the rest of the acts of Joash, and all that he did, and his might with which he fought against Amaziah king of Judah’. The verb לָחַם, to fight, is the verb of war. This single clause points ahead to 2 Kings 14:8-14, where Joash of Israel defeats Amaziah of Judah at Beth Shemesh and breaks down part of Jerusalem's wall. The narrator gives that story its own space in the next chapter; here he only notes it in the closing formula. The brevity is deliberate. In Kings the stories of kings are measured by their relation to God: Joash gets one verse of regnal formula and then the writer moves to the story that really matters, the death of Elisha.",
+      "words": [
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "acts"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H1369",
+          "hebrew": "גְּבוּרָה",
+          "translit": "gᵉbûwrâh",
+          "english": "might"
+        },
+        {
+          "strongs": "H3898",
+          "hebrew": "לָחַם",
+          "translit": "lâcham",
+          "english": "fought"
+        },
+        {
+          "strongs": "H558",
+          "hebrew": "אֲמַצְיָה",
+          "translit": "ʼĂmatsyâh",
+          "english": "Amaziah"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3063",
+          "hebrew": "יְהוּדָה",
+          "translit": "Yᵉhûwdâh",
+          "english": "Judah"
+        },
+        {
+          "strongs": "H5612",
+          "hebrew": "סֵפֶר",
+          "translit": "çêpher",
+          "english": "book"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "Joash slept with his fathers; and Jeroboam sat on his throne. Joash was buried in Samaria with the kings of Israel.",
+      "understanding": "וַיִּשְׁכַּב יוֹאָשׁ עִם־אֲבֹתָיו וְיָרָבְעָם יָשַׁב עַל־כִּסְאוֹ — ‘and Joash lay down with his fathers, and Jeroboam sat on his throne’. This Jeroboam is Jeroboam II, who will reign forty-one years and bring the northern kingdom to its last height (2 Kings 14:23-29). The verb יָשַׁב, to sit, is the posture of kingship, and כִּסֵּא, throne, is the seat. The name Jeroboam is a darkly appropriate one: the original Jeroboam made the calves, and now a second Jeroboam will reign over the greatest prosperity and the deepest moral decay of the northern kingdom, the years in which Amos and Hosea prophesy. Joash is buried ‘in Samaria with the kings of Israel’. The brief note about burial after the death formula tells us he was given the usual honours, and that the long road of the kings of Israel is now running downhill toward Assyria.",
+      "words": [
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "slept"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H3379",
+          "hebrew": "יָרׇבְעָם",
+          "translit": "Yârobʻâm",
+          "english": "Jeroboam"
+        },
+        {
+          "strongs": "H3678",
+          "hebrew": "כִּסֵּא",
+          "translit": "kiççêʼ",
+          "english": "throne"
+        },
+        {
+          "strongs": "H6912",
+          "hebrew": "קָבַר",
+          "translit": "qâbar",
+          "english": "buried"
+        },
+        {
+          "strongs": "H8111",
+          "hebrew": "שֹׁמְרוֹן",
+          "translit": "Shômᵉrôwn",
+          "english": "Samaria"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "kings"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "Now Elisha became sick with the illness of which he died; and Joash the king of Israel came down to him, and wept over him, and said, “My father, my father, the chariots of Israel and its horsemen!”",
+      "understanding": "וֶאֱלִישָׁע חָלָה אֶת־חָלְיוֹ אֲשֶׁר יָמוּת בּוֹ — ‘and Elisha fell sick with his sickness of which he would die’. The Hebrew piles the root חָלָה twice: ‘he was sick with his sickness’, חֳלִי being the noun. The narrator tells us at once that this is the last illness. The great prophet who raised the Shunammite's son, healed Naaman and fed a hundred men dies in his bed of a disease, not in a whirlwind like Elijah. The king of Israel, Joash, goes down (יָרַד) to him and weeps (בָּכָה) over his face, and says: אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו, ‘my father, my father, the chariot of Israel and its horsemen!’ These are the exact words Elisha himself had cried when Elijah was taken up (2 Kings 2:12). The king's voice borrows the prophet's own cry for the master. He understands, in the moment when Elisha is dying, that the real chariots and horsemen of Israel were never in Samaria's arsenal; they were this one old man. Notice also that the king ‘came down’ (יָרַד) to Elisha. In chapter 1 that verb was an order the king gave to a prophet; in chapter 13 it is the king's own movement toward the prophet. The difference between Ahaziah's captains and Joash is the difference between a king who commands God's servant to come down and a king who comes down himself, with tears.",
+      "words": [
+        {
+          "strongs": "H2470",
+          "hebrew": "חָלָה",
+          "translit": "châlâh",
+          "english": "sick"
+        },
+        {
+          "strongs": "H2483",
+          "hebrew": "חֳלִי",
+          "translit": "chŏlîy",
+          "english": "illness"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "died"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "came down"
+        },
+        {
+          "strongs": "H1058",
+          "hebrew": "בָּכָה",
+          "translit": "bâkâh",
+          "english": "wept"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        },
+        {
+          "strongs": "H7393",
+          "hebrew": "רֶכֶב",
+          "translit": "rekeb",
+          "english": "chariots"
+        },
+        {
+          "strongs": "H6571",
+          "hebrew": "פָּרָשׁ",
+          "translit": "pârâsh",
+          "english": "horsemen"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "Elisha said to him, “Take bow and arrows”; and he took bow and arrows for himself.",
+      "understanding": "וַיֹּאמֶר לוֹ אֱלִישָׁע קַח קֶשֶׁת וְחִצִּים וַיִּקַּח אֵלָיו קֶשֶׁת וְחִצִּים — ‘Elisha said to him, Take a bow and arrows; and he took a bow and arrows’. קֶשֶׁת, a bow, and חֵץ, an arrow (literally ‘a piercer’), are the weapons of war. The prophet, dying, does not give a sermon but calls for a prop. This is the Old Testament's way of the ‘sign-act’: the prophet performs an action that carries a message. Elisha had sent a servant with his staff to the Shunammite's child, and had thrown flour into a poisonous stew (2 Kings 4). The two verbs in the verse, קַח (take) and וַיִּקַּח (he took), are the same verb: the command is followed by obedience, and the king does exactly what he was told. It is worth remembering this. Joash obeys every instruction in the scene; what he fails in is not obedience to the command but the zeal to do more than what was spelled out.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H7198",
+          "hebrew": "קֶשֶׁת",
+          "translit": "qesheth",
+          "english": "bow"
+        },
+        {
+          "strongs": "H2671",
+          "hebrew": "חֵץ",
+          "translit": "chêts",
+          "english": "arrows"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "He said to the king of Israel, “Put your hand on the bow”; and he put his hand on it. Elisha laid his hands on the king’s hands.",
+      "understanding": "הַרְכֵּב יָדְךָ עַל־הַקֶּשֶׁת וַיַּרְכֵּב יָדוֹ וַיָּשֶׂם אֱלִישָׁע יָדָיו עַל־יְדֵי הַמֶּלֶךְ — ‘make your hand ride upon the bow; and he made his hand ride, and Elisha put his hands upon the hands of the king’. The verb רָכַב, to ride, in its causative form is used for ‘put’ or ‘make ride’, an odd but vivid idiom: the king's hand is placed upon the bow as a rider is placed upon a horse. Then the old prophet, who is dying, lays his hands on the young king's hands. Whatever happens next is not the king's strength and not the prophet's strength, but both together, with God behind them. It is one of the most tender and powerful images in Kings: an old man too weak to rise from his bed puts his hands over a king's hands on a bow. The Hebrew shows that power for Israel is never self-generated; it comes through a man of God whose hands cover the king's hands.",
+      "words": [
+        {
+          "strongs": "H7392",
+          "hebrew": "רָכַב",
+          "translit": "râkab",
+          "english": "put"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H7198",
+          "hebrew": "קֶשֶׁת",
+          "translit": "qesheth",
+          "english": "bow"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "laid"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "He said, “Open the window eastward”; and he opened it. Then Elisha said, “Shoot!” and he shot. He said, “Yahweh’s arrow of victory, even the arrow of victory over Syria; for you will strike the Syrians in Aphek, until you have consumed them.”",
+      "understanding": "פְּתַח הַחַלּוֹן קֵדְמָה וַיִּפְתָּח וַיֹּאמֶר אֱלִישָׁע יְרֵה וַיּוֹר — ‘open the window eastward; and he opened it; and Elisha said, Shoot; and he shot’. חַלּוֹן, a window, and קֵדְמָה, toward the east (from קֶדֶם, ‘front’ or ‘the east’): the window faces Syria and the Transjordan, the land that Hazael had captured (2 Kings 10:32-33). The verb יָרָה, ‘to shoot’, is the same root as the verb for ‘instruct’ (the origin of תּוֹרָה), since both mean ‘to throw, to cast’ in a direction. The prophet then names the arrow: חֵץ־תְּשׁוּעָה לַיהוָה וְחֵץ תְּשׁוּעָה בַאֲרָם, ‘an arrow of salvation (or victory) of Yahweh, and an arrow of salvation over Aram’. תְּשׁוּעָה is the noun of יָשַׁע, the salvation word. The arrow is first Yahweh's arrow, then Israel's. The promise: ‘you will strike Aram in Aphek until you finish them’ (עַד־כַּלֵּה). Aphek, probably east of the Sea of Galilee, was the site of earlier victories over Syria (1 Kings 20:26-30). The window and the arrow together declare that the victory belongs to Yahweh before it belongs to the king.",
+      "words": [
+        {
+          "strongs": "H2474",
+          "hebrew": "חַלּוֹן",
+          "translit": "challôwn",
+          "english": "window"
+        },
+        {
+          "strongs": "H6924",
+          "hebrew": "קֶדֶם",
+          "translit": "qedem",
+          "english": "eastward"
+        },
+        {
+          "strongs": "H3384",
+          "hebrew": "יָרָה",
+          "translit": "yârâh",
+          "english": "Shoot"
+        },
+        {
+          "strongs": "H2671",
+          "hebrew": "חֵץ",
+          "translit": "chêts",
+          "english": "arrow"
+        },
+        {
+          "strongs": "H8668",
+          "hebrew": "תְּשׁוּעָה",
+          "translit": "tᵉshûwʻâh",
+          "english": "victory"
+        },
+        {
+          "strongs": "H758",
+          "hebrew": "אֲרָם",
+          "translit": "ʼĂrâm",
+          "english": "Syria"
+        },
+        {
+          "strongs": "H663",
+          "hebrew": "אֲפֵק",
+          "translit": "ʼĂphêq",
+          "english": "Aphek"
+        },
+        {
+          "strongs": "H3615",
+          "hebrew": "כָּלָה",
+          "translit": "kâlâh",
+          "english": "consumed"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "strike"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "He said, “Take the arrows”; and he took them. He said to the king of Israel, “Strike the ground”; and he struck three times, and stopped.",
+      "understanding": "קַח הַחִצִּים וַיִּקָּח וַיֹּאמֶר אֶל־מֶלֶךְ־יִשְׂרָאֵל הַךְ אַרְצָה וַיַּךְ שָׁלֹשׁ־פְּעָמִים וַיַּעֲמֹד — ‘take the arrows, and he took them; and he said to the king of Israel, Strike to the ground; and he struck three times, and stopped’. The command הַךְ, from נָכָה, to strike, has no number attached. The prophet does not say ‘strike five times’ or ‘strike until I say stop’. He says ‘strike’. The Hebrew phrase שָׁלֹשׁ־פְּעָמִים, three times, uses פַּעַם, a ‘beat’ or ‘step’, and the verb וַיַּעֲמֹד, ‘and he stood’, shows he simply halted, like a man who has done what was required and sees no reason to go on. This is a test of heart that does not look like a test. There was no wrong in what he did; the failing was in what he left undone. Three strikes is what a dutiful man would do. A man of full faith would have gone on until the prophet stopped him.",
+      "words": [
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "Take"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "Strike"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "ground"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "three"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "stopped"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "The man of God was angry with him, and said, “You should have struck five or six times. Then you would have struck Syria until you had consumed it; whereas now you will strike Syria just three times.”",
+      "understanding": "וַיִּקְצֹף עָלָיו אִישׁ הָאֱלֹהִים וַיֹּאמֶר לְהַכּוֹת חָמֵשׁ אוֹ שֵׁשׁ פְּעָמִים אָז הִכִּיתָ אֶת־אֲרָם עַד־כַּלֵּה — ‘and the man of God was angry with him, and said, You should have struck five or six times; then you would have struck Aram until you had finished them’. קָצַף, to be wrathful or to burst out in rage, is a strong verb; it is used for God's wrath on Israel in the wilderness. Elisha, the gentle healer, is furious. But the anger is the anger of grief, because the king's half-heartedness has cost Israel a total victory. The numbers חָמֵשׁ and שֵׁשׁ, five and six, are in the form of ‘five or six’, a Hebrew idiom for ‘a good many’. Instead of the complete defeat of Aram, Israel will have victory ‘just three times’, which exactly matches the three strikes: God's gift is proportioned to the faith of the receiver. The principle is stated elsewhere: ‘according to your faith let it be done to you’ (Matthew 9:29). The prophet's anger is not a loss of temper; it is the grief of a father at the wasted gift. Elisha, who had wept for Hazael's coming cruelty, knows what each unstruck arrow will cost in lives.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H7107",
+          "hebrew": "קָצַף",
+          "translit": "qâtsaph",
+          "english": "angry"
+        },
+        {
+          "strongs": "H2568",
+          "hebrew": "חָמֵשׁ",
+          "translit": "châmêsh",
+          "english": "five"
+        },
+        {
+          "strongs": "H8337",
+          "hebrew": "שֵׁשׁ",
+          "translit": "shêsh",
+          "english": "six"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        },
+        {
+          "strongs": "H758",
+          "hebrew": "אֲרָם",
+          "translit": "ʼĂrâm",
+          "english": "Syria"
+        },
+        {
+          "strongs": "H3615",
+          "hebrew": "כָּלָה",
+          "translit": "kâlâh",
+          "english": "consumed"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "three"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Elisha died, and they buried him. Now the bands of the Moabites invaded the land at the coming in of the year.",
+      "understanding": "וַיָּמָת אֱלִישָׁע וַיִּקְבְּרֻהוּ וּגְדוּדֵי מוֹאָב יָבֹאוּ בָאָרֶץ בָּא שָׁנָה — ‘and Elisha died, and they buried him; and bands of Moab came into the land at the coming of the year’. The narrator closes Elisha's life in four plain words: וַיָּמָת אֱלִישָׁע וַיִּקְבְּרֻהוּ, ‘and Elisha died and they buried him’. There is no pomp, no whirlwind. And at once the raiders arrive. גְּדוּד, a band or troop (the root of ‘gad’, to cut), is the word used for raiding parties. The spring, בָּא שָׁנָה, ‘the coming of the year’, was the usual season for campaigns, when the roads dried and the grain was ripe for plunder. The juxtaposition is striking: the man whose very presence had been Israel's chariots and horsemen is dead, and immediately the enemy sweeps in. But the story is not ending there. The next verse will show that Elisha's death is not the end of his power.",
+      "words": [
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "died"
+        },
+        {
+          "strongs": "H6912",
+          "hebrew": "קָבַר",
+          "translit": "qâbar",
+          "english": "buried"
+        },
+        {
+          "strongs": "H1416",
+          "hebrew": "גְּדוּד",
+          "translit": "gᵉdûwd",
+          "english": "bands"
+        },
+        {
+          "strongs": "H4124",
+          "hebrew": "מוֹאָב",
+          "translit": "Môwʼâb",
+          "english": "Moabites"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "invaded"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "year"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "As they were burying a man, behold, they saw a band of raiders; and they threw the man into Elisha’s tomb. As soon as the man touched Elisha’s bones, he revived, and stood up on his feet.",
+      "understanding": "וַיְהִי הֵמָּה קֹבְרִים אִישׁ וְהִנֵּה רָאוּ אֶת־הַגְּדוּד וַיַּשְׁלִיכוּ אֶת־הָאִישׁ בְּקֶבֶר אֱלִישָׁע וַיֵּלֶךְ וַיִּגַּע הָאִישׁ בְּעַצְמוֹת אֱלִישָׁע וַיְחִי וַיָּקָם עַל־רַגְלָיו — ‘as they were burying a man, behold, they saw the band, and they threw the man into the grave of Elisha; and he went and touched the bones of Elisha, and he lived and stood up on his feet’. The verse is one of the strangest in the Old Testament. הִנֵּה, ‘behold’, signals surprise. The mourners, in panic, drop the corpse into the nearest tomb, which happens to be Elisha's (קֶבֶר). The dead man נָגַע, touches, the עֲצָמוֹת, bones, of the prophet, and חָיָה, lives (the same verb as ‘Long live the king’ in 2 Kings 11), and קוּם, stands (the verb of resurrection) on his רַגְלַיִם, feet. Reading it honestly: the miracle is God's, and the text carefully says it happened by contact with the bones, not by anyone's prayer. The strongest reading is that this is a sign that the power of God which worked through Elisha did not stop at his death, a promise that Yahweh's word and Yahweh's life outlast every prophet. It is not an endorsement of relic-worship; no one in the Old Testament ever sought Elisha's bones, and the narrator does not recommend it. The Hebrew word for ‘revived’, וַיְחִי, is the same verb that appears when Elijah raised the widow's son (1 Kings 17:22), and the root חָיָה is the one used in 2 Kings 8:5 of Elisha having restored a dead child to life: the final sign of Elisha's ministry is of a piece with its great signs. The man who called a child back from death ends by lending the same life to a stranger in his tomb.",
+      "words": [
+        {
+          "strongs": "H6912",
+          "hebrew": "קָבַר",
+          "translit": "qâbar",
+          "english": "burying"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "saw"
+        },
+        {
+          "strongs": "H1416",
+          "hebrew": "גְּדוּד",
+          "translit": "gᵉdûwd",
+          "english": "raiders"
+        },
+        {
+          "strongs": "H7993",
+          "hebrew": "שָׁלַךְ",
+          "translit": "shâlak",
+          "english": "threw"
+        },
+        {
+          "strongs": "H6913",
+          "hebrew": "קֶבֶר",
+          "translit": "qeber",
+          "english": "tomb"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touched"
+        },
+        {
+          "strongs": "H6106",
+          "hebrew": "עֶצֶם",
+          "translit": "ʻetsem",
+          "english": "bones"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "revived"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "stood up"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "feet"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Hazael king of Syria oppressed Israel all the days of Jehoahaz.",
+      "understanding": "וַחֲזָאֵל מֶלֶךְ אֲרָם לָחַץ אֶת־יִשְׂרָאֵל כֹּל יְמֵי יְהוֹאָחָז — ‘and Hazael king of Aram oppressed Israel all the days of Jehoahaz’. The verb לָחַץ, to press or squeeze, is the verb of v. 4, now with the oppressor as its subject. The structure of the book is now clear: Jehoahaz begged for relief, and God gave a savior, but ‘all the days of Jehoahaz’ the pressure continued. The long arm of the chapter reaches back to Elisha's tears in 2 Kings 8: “Because I know the evil that you will do to the children of Israel. You will set their strongholds on fire, and you will kill their young men with the sword, and will dash their little ones in pieces, and rip up their pregnant women.” (2 Kings 8:12). The prophet saw what Hazael would do and wept; the oppression of Jehoahaz's days is the fulfilment of those tears.",
+      "words": [
+        {
+          "strongs": "H2371",
+          "hebrew": "חֲזָאֵל",
+          "translit": "Chăzâʼêl",
+          "english": "Hazael"
+        },
+        {
+          "strongs": "H758",
+          "hebrew": "אֲרָם",
+          "translit": "ʼĂrâm",
+          "english": "Syria"
+        },
+        {
+          "strongs": "H3905",
+          "hebrew": "לָחַץ",
+          "translit": "lâchats",
+          "english": "oppressed"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "days"
+        },
+        {
+          "strongs": "H3099",
+          "hebrew": "יוֹאָחָז",
+          "translit": "Yôwʼâchâz",
+          "english": "Jehoahaz"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H3605",
+          "hebrew": "כֹּל",
+          "translit": "kôl",
+          "english": "all"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "But Yahweh was gracious to them, and had compassion on them, and had respect for them, because of his covenant with Abraham, Isaac, and Jacob, and would not destroy them, and he didn’t cast them from his presence as yet.",
+      "understanding": "וַיָּחָן יְהוָה אֹתָם וַיְרַחֲמֵם וַיִּפֶן אֲלֵיהֶם לְמַעַן בְּרִיתוֹ אֶת־אַבְרָהָם יִצְחָק וְיַעֲקֹב — ‘and Yahweh was gracious to them, and had compassion on them, and turned toward them, because of His covenant with Abraham, Isaac and Jacob’. This verse is the theological heart of the chapter, and it is stacked with three verbs: חָנַן, to show favour or grace (the verb behind חַנּוּן, ‘gracious’, in Exodus 34:6); רָחַם, to have compassion (from רֶחֶם, womb, the word of a mother's love for her child); and פָּנָה, to turn the face toward, to look kindly on. The reason is not that they deserved it but לְמַעַן בְּרִיתוֹ, ‘for the sake of His covenant’. The three patriarchs are named as a chain, the same names God used at the burning bush (Exodus 3:6). And it ends with a statement of restraint: לֹא אָבָה הַשְׁחִיתָם, ‘He was not willing to destroy them’ (שָׁחַת, to ruin), ‘and did not cast them from His presence until now’ (עַד־עָתָּה). The ‘as yet’ matters: the mercy has a limit that is coming. But it is mercy, and it rests on a promise rather than on Israel's record. The verb for ‘would not destroy’ is a rare choice of phrase: God is described as unwilling (אָבָה), as though His own heart resisted what His justice would permit. It is one of the Old Testament's tender glimpses of the heart of God.",
+      "words": [
+        {
+          "strongs": "H2603",
+          "hebrew": "חָנַן",
+          "translit": "chânan",
+          "english": "gracious"
+        },
+        {
+          "strongs": "H7355",
+          "hebrew": "רָחַם",
+          "translit": "râcham",
+          "english": "compassion"
+        },
+        {
+          "strongs": "H6437",
+          "hebrew": "פָּנָה",
+          "translit": "pânâh",
+          "english": "respect"
+        },
+        {
+          "strongs": "H1285",
+          "hebrew": "בְּרִית",
+          "translit": "bᵉrîyth",
+          "english": "covenant"
+        },
+        {
+          "strongs": "H85",
+          "hebrew": "אַבְרָהָם",
+          "translit": "ʼAbrâhâm",
+          "english": "Abraham"
+        },
+        {
+          "strongs": "H3327",
+          "hebrew": "יִצְחָק",
+          "translit": "Yitschâq",
+          "english": "Isaac"
+        },
+        {
+          "strongs": "H3290",
+          "hebrew": "יַעֲקֹב",
+          "translit": "Yaʻăqôb",
+          "english": "Jacob"
+        },
+        {
+          "strongs": "H7843",
+          "hebrew": "שָׁחַת",
+          "translit": "shâchath",
+          "english": "destroy"
+        },
+        {
+          "strongs": "H7993",
+          "hebrew": "שָׁלַךְ",
+          "translit": "shâlak",
+          "english": "cast"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "presence"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "Hazael king of Syria died; and Benhadad his son reigned in his place.",
+      "understanding": "וַיָּמָת חֲזָאֵל מֶלֶךְ־אֲרָם וַיִּמְלֹךְ בֶּן־הֲדָד בְּנוֹ תַּחְתָּיו — ‘and Hazael king of Aram died, and Ben-hadad his son reigned in his place’. The man who had smothered his master Ben-hadad with a wet cloth (2 Kings 8:15) dies, apparently of natural causes, and his son takes the throne, named for the old king he killed. The name בֶּן־הֲדָד, ‘son of Hadad’, is a title of the Aramean royal line, named for Hadad, the storm god. The verse is a breath: the terror of Israel for forty years is gone in one sentence, and his oppressive reign comes to an end without Israel having done anything. The Bible keeps showing that God's timetable does not depend on human power: tyrants die. The story that follows will show that the turn is not left to chance.",
+      "words": [
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "died"
+        },
+        {
+          "strongs": "H2371",
+          "hebrew": "חֲזָאֵל",
+          "translit": "Chăzâʼêl",
+          "english": "Hazael"
+        },
+        {
+          "strongs": "H758",
+          "hebrew": "אֲרָם",
+          "translit": "ʼĂrâm",
+          "english": "Syria"
+        },
+        {
+          "strongs": "H1130",
+          "hebrew": "בֶּן־הֲדַד",
+          "translit": "Ben-Hădad",
+          "english": "Benhadad"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
+          "english": "reigned"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "Jehoash the son of Jehoahaz took again out of the hand of Benhadad the son of Hazael the cities which he had taken out of the hand of Jehoahaz his father by war. Joash struck him three times, and recovered the cities of Israel.",
+      "understanding": "וַיָּשָׁב יְהוֹאָשׁ בֶּן־יְהוֹאָחָז וַיִּקַּח אֶת־הֶעָרִים מִיַּד בֶּן־הֲדָד בֶּן־חֲזָאֵל — ‘and Jehoash son of Jehoahaz returned and took the cities from the hand of Ben-hadad son of Hazael’. The verb שׁוּב, to return, is double here: Jehoash ‘took again’ (שׁוּב) and ‘recovered’ (שׁוּב) what his father had lost, because the verb means to turn back. And the end of the verse delivers on Elisha's word: שָׁלֹשׁ פְּעָמִים הִכָּהוּ יוֹאָשׁ, ‘three times Joash struck him’, and recovered the cities of Israel. The prophet's promise was exactly kept, and so was his warning, to the number. Three victories, no more. A careful reader will notice that the chapter's final verses are the story of God keeping His word in both directions: the promise of deliverance and the limit set by the king's own half-hearted strikes. It is the same truth the whole book is teaching: God's word does not fall to the ground, and neither does ours.",
+      "words": [
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "took again"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "cities"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H1130",
+          "hebrew": "בֶּן־הֲדַד",
+          "translit": "Ben-Hădad",
+          "english": "Benhadad"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "struck"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "three"
+        },
+        {
+          "strongs": "H3478",
+          "hebrew": "יִשְׂרָאֵל",
+          "translit": "Yisrâʼêl",
+          "english": "Israel"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "father"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Fifty Horsemen and Ten Chariots",
+      "verseRef": "v. 7",
+      "image": "A dusty parade ground in Samaria. A small troop of horsemen sits in ragged lines, ten chariots with warped wheels behind them, and a few thousand footmen with mismatched spears. A visiting envoy looks at the ranks, then at the empty stable walls, then says nothing.",
+      "meaning": "“For he didn’t leave to Jehoahaz of the people any more than fifty horsemen, and ten chariots, and ten thousand footmen; for the king of Syria destroyed them, and made them like the dust in threshing.” (v. 7). The nation that once drove chariots in the thousands sits small and shabby. Sin makes a kingdom smaller than it was."
+    },
+    {
+      "title": "The Dying Prophet and the Weeping King",
+      "verseRef": "v. 14",
+      "image": "A narrow bed in a plain room. A thin old man with white hair is propped on a pillow, breathing shallowly. At the bedside a king in royal robes has come down on his knees, his crown on the floor beside him, his face wet with tears.",
+      "meaning": "“Now Elisha became sick with the illness of which he died; and Joash the king of Israel came down to him, and wept over him” (v. 14). The king's cry is the one Elisha himself had cried over Elijah: my father, my father, the chariots of Israel and its horsemen. Kings come to prophets only when they are about to lose them. The real defence of a nation is its praying people."
+    },
+    {
+      "title": "Two Hands on One Bow",
+      "verseRef": "v. 15-17",
+      "image": "An open window facing the rising sun. A young king holds a bow drawn back, an arrow notched. Over his hands lie the thin, spotted hands of the old prophet, trembling and firm. A single arrow flies out into the morning light and drops beyond the horizon.",
+      "meaning": "“Elisha laid his hands on the king’s hands.” (v. 16). The strength is not the king's and not the prophet's alone, but God's, through both. Faith is often a shared grip."
+    },
+    {
+      "title": "The Tomb that Gave Life",
+      "verseRef": "v. 20-21",
+      "image": "A rocky hillside at dawn. Raiders ride in the distance. Two burial parties drop a wrapped body into a rock-cut tomb that is already occupied. For a long moment, nothing. Then a hand moves, and a man in grave-clothes sits up among the bones of the prophet.",
+      "meaning": "“As soon as the man touched Elisha’s bones, he revived, and stood up on his feet.” (v. 21). The word of God does not die with the man who spoke it. Even a grave can become a place of life."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "Jehoahaz: Oppression, a Plea and a Savior (v. 1-9)",
+        "body": "Jehoahaz walks in Jeroboam's sin, Hazael and Ben-hadad oppress Israel, he begs Yahweh, Yahweh gives a savior, but the calves and the Asherah stay; his army is reduced to a handful."
+      },
+      {
+        "label": "Joash of Israel (v. 10-13)",
+        "body": "Joash walks in the same sins, fights Amaziah of Judah, and is succeeded by Jeroboam II."
+      },
+      {
+        "label": "Elisha's Last Sign (v. 14-19)",
+        "body": "The dying Elisha tells the king to shoot an arrow of victory and strike the ground; the king strikes three times and stops, and the prophet is angry."
+      },
+      {
+        "label": "Elisha's Death and the Dead Man Revived (v. 20-21)",
+        "body": "Elisha dies and is buried; Moabite raiders come; a dead man thrown into Elisha's tomb touches his bones and revives."
+      },
+      {
+        "label": "Covenant Mercy and the Three Victories (v. 22-25)",
+        "body": "Hazael oppresses Israel, but Yahweh shows grace for the sake of Abraham, Isaac and Jacob; Hazael dies, and Joash defeats Ben-hadad three times and recovers the cities."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Mercy That Does Not Change the Heart",
+        "paragraphs": [
+          "The first nine verses are a small version of the entire book of Judges. A king sins, the nation is oppressed, the king cries out, and Yahweh sends a savior. The narrator gives God's reason: “Jehoahaz begged Yahweh, and Yahweh listened to him; for he saw the oppression of Israel, how the king of Syria oppressed them.” (v. 4). God hears. The mercy does not wait for repentance. He saw the oppression and acted. In the language of Judges 2:18, “it grieved Yahweh because of their groaning by reason of those who oppressed them and troubled them.”",
+          "But the next verse is the sad twist: “Nevertheless they didn’t depart from the sins of the house of Jeroboam, with which he made Israel to sin, but walked in them; and the Asherah also remained in Samaria.” (v. 6). The relief did nothing to change the people. This is one of the saddest truths of the Old Testament: it is possible to be rescued repeatedly and still not be changed. Mercy opens a door, but it takes a decision to walk through it. The lesson for the reader is to treat every deliverance as a call to turn, not as permission to continue."
+        ]
+      },
+      {
+        "heading": "The Three Strikes",
+        "paragraphs": [
+          "The sign-act of the arrows is the most important scene in the chapter, and it is a story about measure. Elisha tells the king, “Strike the ground” (v. 18), and gives no number. The king strikes three times and stops. “The man of God was angry with him” (v. 19). He told the king he should have struck five or six times and then would have finished Syria, whereas now he would strike Syria just three times. (v. 19).",
+          "Why is that a failing? The strongest reading is that the king's response measured his faith. The first arrow had been given the name of Yahweh's victory (v. 17). He had heard the promise. To strike only three times was to take the promise at a small size, to ask for what felt safe rather than what was promised. The Bible repeatedly teaches that God's gifts are received in proportion to our expectation. Jesus told two blind men, “According to your faith be it done to you.” (Matthew 9:29). Joash did not disobey; he under-asked. And the result was exactly three victories (v. 25), neither more nor less.",
+          "There is a hard honesty in this that we should not water down. God's word was a promise with a door in it, and the door was held open by the king's zeal. A half-hearted response did not cancel the promise; it capped it. The deepest regret of the chapter is not that Joash was wicked but that he stopped."
+        ]
+      },
+      {
+        "heading": "The Bones of Elisha: What the Miracle Does and Does Not Say",
+        "paragraphs": [
+          "The revival of the dead man in v. 21 is the Old Testament's last recorded miracle of Elisha, and one of the oddest. Honest reading starts with what the text says and does not say. It says that a corpse was thrown into Elisha's tomb in an emergency, touched the bones, and came back to life. It does not say anyone prayed, anyone wanted a miracle, or anyone should seek one by that means. The narrator reports it without comment, as a sign.",
+          "The sign is what it points to. Elisha asked Elijah for “a double portion of your spirit” (2 Kings 2:9) and performed twice as many miracles. Here the double is complete: his ministry ends with a miracle after his death. The point is that the God who worked through the prophet is not bound by the prophet's life. It also answers the despair of the story: Elisha is dead, Moab is invading, and a nation might think that the chariots and horsemen of Israel have gone. The tomb says otherwise. God's life outlasts the death of His servants.",
+          "One honest sentence about the unusual detail: Scripture does not use this verse to teach that bones or relics carry power; Hebrews 11:35 later speaks of ‘women [who] received their dead by resurrection’, and the New Testament sets all hope for the dead on Christ's resurrection, not on a prophet's grave."
+        ]
+      },
+      {
+        "heading": "The Grace That Rests on a Promise",
+        "paragraphs": [
+          "The theological center of the chapter is v. 23: “But Yahweh was gracious to them, and had compassion on them, and had respect for them, because of his covenant with Abraham, Isaac, and Jacob, and would not destroy them, and he didn’t cast them from his presence as yet.” The three verbs, gracious, compassion, respect, describe God's attitude toward a people who had done nothing to deserve it. The reason is the covenant.",
+          "This is a thread that runs through the whole Bible. At the start of the exodus we read, “God heard their groaning, and God remembered his covenant with Abraham, with Isaac, and with Jacob.” (Exodus 2:24). In the New Testament, Zechariah's song says God showed mercy “to remember his holy covenant, the oath which he swore to Abraham, our father” (Luke 1:72-73). And Paul concludes his long argument about Israel's future with, “For the gifts and the calling of God are irrevocable.” (Romans 11:29). God's mercy to Israel in 2 Kings 13 is the same mercy that saves us: it does not rest on the quality of the people but on the promise of the One who made it."
+        ]
+      },
+      {
+        "heading": "Elisha at the End: What He Leaves Behind",
+        "paragraphs": [
+          "Elisha's last scene has the same pattern as his whole ministry: a small, odd, hands-on action that carries a big promise. Even dying, he is not passive. He gives the king arrows, positions his hands, and speaks God's word. His last words are the word of victory, and his last sign is an arrow. He has been Israel's ‘chariots and horsemen’ in every crisis from the Syrian siege of Samaria to the healing of a foreign general, and the king knows it.",
+          "The lesson is that the real strength of a people is the person who can say, ‘Thus says Yahweh.’ Governments change, armies shrink to fifty horsemen, and kings come and go, but the one who stands in God's counsel stands for the whole nation. And the last act of such a person is to put his hands over the hands of the next generation, as Elisha did. The weight that you carry for others is exactly what you are called to place over theirs."
+        ]
+      },
+      {
+        "heading": "Why Half-Hearted Obedience Costs So Much",
+        "paragraphs": [
+          "The story of the three strikes is not unique in the Bible. Saul was told to destroy Amalek and kept the best of the flock (1 Samuel 15). Naaman nearly walked away because the prophet's instruction seemed too simple (2 Kings 5). In each case the command was understood, and the failure was in the heart that carried it out. A half-hearted response is not neutral. It limits what God can do through us, and it tells the story of how much we believe.",
+          "Here is a way to hold this honestly. God's word to Joash had three parts: a sign (the arrow), an instruction (strike the ground) and a promise (victory over Syria). The king followed the first two exactly. What he did not do was let the promise set the size of his obedience. Faith is not only doing what we are told; it is letting the greatness of what we have been promised govern how much we do. A person who has heard ‘you will win’ and only strikes three times has heard the words and missed the meaning.",
+          "There is also grace in the story. The three strikes still bought three victories. God did not take back what He had promised; He gave exactly as much as the king asked for. That is the kindness behind the severity: God honours even a small faith, and the Bible does not say the three victories were worthless. They were what a limited faith could carry, and they brought back cities that Israel had lost. But the prophet's anger tells us how much more there could have been."
+        ]
+      },
+      {
+        "heading": "Between Two Deaths: Reading Verses 20-25 Together",
+        "paragraphs": [
+          "The final paragraph of the chapter is easy to read as a series of unrelated notes: Elisha's death, a raid, a revived corpse, a record of Hazael's oppression, a word of covenant, Hazael's death, and a victory. They belong together. The chapter is built so that every sign of strength is paired with a sign of weakness. The prophet dies; yet his bones give life. Hazael oppresses; yet God is gracious. Hazael dies; yet Joash recovers cities. The movement is between death and life, oppression and mercy, and in every case the second half is given by God.",
+          "Read this way, the three victories of v. 25 are not just the fulfilment of Elisha's arrow. They are the covenant mercy of v. 23 made visible in history. When the narrator says that Yahweh ‘would not destroy them, and he didn’t cast them from his presence as yet’ (v. 23), the cities recovered in v. 25 are the proof. And the little word ‘as yet’ keeps the chapter honest: the mercy is real, and the judgment is only delayed."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "The Prophet Who Rose, and the Life That Outlasts Death",
+      "paragraphs": [
+        "The story of the dead man in Elisha's tomb is one of several echoes that connect Elisha to Jesus. Jesus Himself pointed to Elisha as a pattern: “There were many lepers in Israel in the time of Elisha the prophet, yet not one of them was cleansed, except Naaman, the Syrian.” (Luke 4:27). And when Jesus raised the son of the widow at Nain, the crowd cried, “A great prophet has arisen among us!” (Luke 7:16), recalling Elijah and Elisha, who also raised the sons of widows. But where Elisha's bones brought a man back to life, Jesus spoke with His own authority: “Young man, I tell you, arise!” (Luke 7:14). One of them gave life through a dead man's touch; the other gave life by His word.",
+        "The ultimate answer to 2 Kings 13:21 is Jesus' own resurrection. At His death, “The tombs were opened, and many bodies of the saints who had fallen asleep were raised” (Matthew 27:52). He declared, “I am the resurrection and the life. He who believes in me will still live, even if he dies.” (John 11:25). Paul says that “Christ has been raised from the dead. He became the first fruits of those who are asleep.” (1 Corinthians 15:20). And the promise reaches ordinary believers: “if the Spirit of him who raised up Jesus from the dead dwells in you, he who raised up Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in you.” (Romans 8:11). What happened by a touch in a stranger's tomb becomes, in Christ, the settled hope of all who belong to Him.",
+        "And the lesson of the three strikes has its New Testament counterpart in the way Paul prays that believers may know the immeasurable greatness of God's power toward us who believe. We are not told to strike three times and stop. We are told to ask big, because the God who gives is large. Jesus said, “Most certainly I tell you, unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit.” (John 12:24). A life poured out completely, not rationed, is what He asks, and what He Himself gave."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "savior",
+      "hebrew": "יָשַׁע",
+      "translit": "yâshaʻ",
+      "strongs": "H3467 (salvation תְּשׁוּעָה, tᵉshûwʻâh, H8668)",
+      "verses": "v. 5, 17",
+      "insight": "יָשַׁע, ‘to be wide, spacious, free’, is the root of salvation in the Hebrew Bible: to save is to bring someone out of a tight place into an open space. מוֹשִׁיעַ, ‘savior’, is the participle, and תְּשׁוּעָה is the noun, in the phrase ‘arrow of victory’. The same root gives the names Joshua (‘Yahweh saves’), Hosea (‘salvation’) and Jesus (the Greek form of Joshua). The angel told Joseph to name the child Jesus ‘for he will save his people from their sins’ (Matthew 1:21). In 2 Kings 13 the savior has no name and the arrow of victory is only partly shot. The chapter shows a small, imperfect salvation that points beyond itself, to the fuller deliverer who would finally break the pressure of oppression off His people. Because the same root runs through the names Joshua and Jesus, the whole chapter reads as a small preview of the Gospel: a people under pressure, a cry, and a savior given. The savior of v. 5 is unnamed because the real Savior had not yet been born."
+    },
+    {
+      "english": "oppression",
+      "hebrew": "לַחַץ",
+      "translit": "lachats",
+      "strongs": "H3906 (oppress לָחַץ, lâchats, H3905)",
+      "verses": "v. 4, 22",
+      "insight": "לַחַץ, from לָחַץ, ‘to press or squeeze’, is the picture of being crushed in a narrow place. It is the noun of Exodus 3:9, when God said, ‘I have seen the oppression with which the Egyptians oppress them’, and of Judges 2:18 and 4:3. The word suggests a vise: from every side, with no room to move. And it is exactly what God sees in 2 Kings 13:4. The verb is paired with ‘saw’ (רָאָה): God sees the squeeze. The Bible's theology of mercy begins with this seeing. It is not that God is distant and has to be persuaded to look; it is that the cry of the oppressed reaches Him and He acts. In 2 Kings 13 it is God's seeing, not Israel's righteousness, that frees them."
+    },
+    {
+      "english": "gracious",
+      "hebrew": "חָנַן",
+      "translit": "chânan",
+      "strongs": "H2603 (have compassion רָחַם, râcham, H7355)",
+      "verses": "v. 23",
+      "insight": "חָנַן, ‘to show favour’, ‘to be gracious’, is the verb behind חַנּוּן, the adjective in God's self-description: ‘a merciful and gracious God’ (Exodus 34:6). It means unearned favour: kindness given without being earned. It is the first of three verbs in 2 Kings 13:23. The root is also in the names Hannah, John (‘Yahweh is gracious’) and Hananiah. Grace in the Old Testament is not a New Testament invention; here it is stated plainly as the reason Israel survives. The verb is joined to רָחַם, compassion from the womb, and פָּנָה, turning the face toward. The picture is of God turning His face toward a people who have turned their back on Him, and showing a mother's tenderness to those who had disowned the family. To a reader of the New Testament the word is the root of the Greek idea charis, grace, which Paul uses for God's undeserved gift in Christ (Ephesians 2:8). The grace of 2 Kings 13:23 and the grace of the Gospel are one: both rest on a covenant promise, not on human merit."
+    },
+    {
+      "english": "strike",
+      "hebrew": "נָכָה",
+      "translit": "nâkâh",
+      "strongs": "H5221 (kill הָרַג, hârag, H2026)",
+      "verses": "v. 17, 18, 19, 25",
+      "insight": "נָכָה, ‘to strike’, is the common verb of the chapter's climax: ‘you will strike the Syrians’ (v. 17), ‘strike the ground’ (v. 18), ‘you should have struck five or six times’ (v. 19), ‘Joash struck him three times’ (v. 25). It can mean a light slap or a deadly blow; the force depends on the context. In Elisha's sign-act the object is the ground, an act of prophetic symbolism: the blows on the earth stand for the blows on Aram. The word shows that biblical faith is not passive. The king is told to strike, with his hand over the bow, and the number of the strikes is the measure of his faith. The Hebrew expects a person who has been given a promise to act on it until the promise is finished."
+    },
+    {
+      "english": "bones",
+      "hebrew": "עֶצֶם",
+      "translit": "ʻetsem",
+      "strongs": "H6106 (bones גֶּרֶם, gerem, H1634)",
+      "verses": "v. 21",
+      "insight": "עֶצֶם means ‘bone’, and in Hebrew it also means ‘substance’ or ‘very self’: ‘on this very day’ is בְּעֶצֶם הַיּוֹם הַזֶּה. Bones are what remains of a person after everything else is gone, the framework of who he was. The Israelites carried Joseph's bones out of Egypt (Exodus 13:19) because he had made them swear to do so, and the vision of the dry bones in Ezekiel 37 pictures the nation's rebirth through the Spirit of God. In 2 Kings 13:21 the bones of Elisha are the small, hard remainder of a great life, and even that small remainder carries the force of God. The Bible does not say bones have power; it says God has power, and He can use anything He chooses, even a prophet's bones, to say that death is not the last word."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "Through a king who stopped at three, and a prophet whose bones gave life, the Spirit asks how much you are asking for.",
+    "items": [
+      {
+        "title": "Do Not Stop at Three",
+        "body": "“You should have struck five or six times.” (v. 19). The Spirit is not asking you to invent promises, but to take the ones God has given at full size. Where have you stopped short, in prayer, in obedience, in believing, because three seemed enough? Come back to the promise God has given you and ask how big it really is. Then ask how many arrows you have been willing to strike with."
+      },
+      {
+        "title": "Mercy Is for Turning, Not for Continuing",
+        "body": "“Nevertheless they didn’t depart from the sins of the house of Jeroboam” (v. 6). God rescued, and the people carried on. The Spirit asks what you have been rescued from more than once without changing the habit that got you there."
+      },
+      {
+        "title": "A Faithful Life Outlasts You",
+        "body": "Elisha's bones were still giving life long after his voice was silent. The Spirit asks what you are leaving behind: not monuments, but a life so full of God that even its remains point back to Him."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Three-Strike Check",
+        "body": "Is there a promise from God you have acted on only partway? What would it look like to go on striking until the prophet says stop?"
+      },
+      {
+        "title": "The Rescue Check",
+        "body": "Think of a time God delivered you from something painful. Did the deliverance change a habit, or only the circumstances? Be specific about the habit, not only the event."
+      },
+      {
+        "title": "The Legacy Check",
+        "body": "If your voice went silent tomorrow, what would the people closest to you still be able to take from your life that would point to God?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Strike Again",
+        "body": "Choose one prayer or step of obedience you have stopped doing because it seemed enough. Take it up again this week and continue it daily for thirty days, even if the answer is slow."
+      },
+      {
+        "title": "Put Your Hands on Someone",
+        "body": "Like Elisha laying his hands on the king's hands, spend one hour this week coming alongside a younger or weaker believer. Pray with them, share what you have learned, and put your experience under their effort."
+      }
+    ]
+  },
+  "prayerReflection": "“Yahweh, God of Abraham, Isaac and Jacob, thank You that You saw the oppression of Israel and heard Jehoahaz when he begged, and that You are gracious and compassionate for the sake of Your covenant and not for our record. Forgive me for the times You have rescued me and I went straight back to the same sin. Forgive me for striking three times and stopping, for asking small when You promised large. Give me the faith to strike the ground until You say enough. Lay Your hands over mine, as Elisha laid his over the king's, and be the strength in my grip. Let my life, even after I am gone, point back to You, as the bones of Elisha did. Thank You for Jesus, who is the resurrection and the life, in whom death itself is undone. In His name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "The Cycle of the Judges",
+      "ref": "Judges 2:11-19",
+      "relatedVerses": "v. 3-5",
+      "summary": "Israel sinned, God gave them to their enemies, they cried out, and He raised up a savior; the cycle repeated until the nation's heart was as hard as its fathers'. 2 Kings 13 shows the same pattern at the end of the northern kingdom."
+    },
+    {
+      "title": "Elijah's Last Day and the Chariots of Fire",
+      "ref": "2 Kings 2:1-14",
+      "relatedVerses": "v. 14",
+      "summary": "Elisha cried, ‘My father, my father, the chariots of Israel and its horsemen!’ as Elijah was taken up; here King Joash cries the same words over Elisha, recognising what a prophet is to a nation."
+    },
+    {
+      "title": "Jesus Raises the Widow's Son at Nain",
+      "ref": "Luke 7:11-17",
+      "relatedVerses": "v. 20-21",
+      "summary": "Jesus touched the coffin and told a dead young man to arise, and the crowd said that a great prophet had arisen among them, recalling Elijah and Elisha, and pointing to the one who would raise the dead by His word alone."
+    }
+  ]
+}
