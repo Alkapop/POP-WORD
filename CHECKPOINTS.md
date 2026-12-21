@@ -1070,18 +1070,19 @@ The twelfth Old Testament book at full MASTER-FORMAT depth, on branch `2kings-dr
 - **Verse notes (all 719):** each now opens with its Hebrew phrase and the WEB verse in “…”, then the Yahweh
   lead-in and one family clause per tagged member, composed by `composeNote()`.
   - 63 notes that began in English got their first Hebrew phrase as the lead.
-  - 171 opening ‘…’ renderings that only echoed the now-quoted WEB verse were dropped. Literal renderings that
-    differ from the WEB were kept.
+  - 171 opening ‘…’ renderings that repeated at least 80% of the now-quoted WEB verse's words were dropped. About
+    30 of them differed from the WEB by three or more words; each was re-read, and the note itself still gives
+    any literal wording it discusses.
   - Family asides already written by hand were not repeated.
 - **Lexicon (125 insights):** each opens with its Strong's definition and family clause (`composeInsight()`).
   The `"H1875 (ask שָׁאַל, …, H7592)"` sibling form stays, as in every other book.
 - **Tags:** four given English that is word for word in the verse: 23:18 ‘no one’, 23:34 ‘took’, 24:20 ‘cast’, 25:6 ‘carried’.
 - **Hard passages:** 26 shrugs replaced with the strongest reading and its evidence. Examples:
-  - 3:27, whose wrath: קֶצֶף is God's wrath, with v. 14;
+  - 3:27, whose wrath: קֶצֶף is most often God's, with v. 14 (offered as a reading);
   - 6:25, the dove's dung, read literally: the softened marginal reading, and vv. 28–29;
-  - 8:4, Gehazi before the king: 8:1's ‘had spoken’ steps back in time;
-  - 12:6–7, the priests' keep, and 12:18 with 2 Chronicles 24:17–24;
-  - 21:16, whose blood: v. 10;
+  - 8:4, Gehazi before the king: still ‘the servant of the man of God’, so before 5:27;
+  - 12:6–8, money and duty in the same hands, and 12:18 with 2 Chronicles 24:17–24;
+  - 21:16, whose blood: an inference from v. 10, and called one;
   - 21:23, the coup: v. 24;
   - 22:14, why Huldah: v. 14.
 - **Two notes reworded** so that a book reference no longer follows the verse quotation (21:11, 23:13); G2 had
