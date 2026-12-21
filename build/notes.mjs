@@ -51,9 +51,10 @@ export function simpleTr(x) {
     .toLowerCase();
 }
 
-/** “לֵבָב (levav) — the heart (fuller form): the same inner person; …” → “the heart (fuller form): the same inner person”. */
+/** “לֵבָב (levav) — the heart (fuller form): the same inner person; …” → “the heart (fuller form): the same inner person”.
+ *  “עֵצָה (etsah): counsel, advice, a plan” → “counsel, advice, a plan”. */
 export function gloss(sense) {
-  let s = String(sense || '').replace(/^[\u0590-\u05FF\s־]+\s*\([^)]*\)\s*—\s*/, '');
+  let s = String(sense || '').replace(/^[\u0590-\u05FF\s־]+\s*\([^)]*\)\s*[—:]\s*/, '');
   s = s.split(/ — |; |\. /)[0].replace(/[.;\s]+$/, '');
   if (/^[A-Z](?![A-Z])/.test(s)) s = s.charAt(0).toLowerCase() + s.slice(1);
   return s;
