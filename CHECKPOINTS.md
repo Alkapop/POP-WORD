@@ -1144,7 +1144,7 @@ The fourteenth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5
 - **Sources added:** WEB text of Ezra and Nehemiah in `sources/bible/`.
 - **New check, kept outside the repo:** every tag's Strong's id was compared with the numbered Hebrew text of its own
   verse (Open Scriptures Hebrew Bible). 2 Chronicles has 0 mismatches. The same check on 2 Kings and 1 Chronicles
-  found ids to correct; they are listed in `FIXES-TODO.md` and not yet fixed.
+  found ids to correct; they were fixed the same day (see the next entry).
 - **Hard passages** get the strongest reading with its evidence, and an inference is called one:
   - numbers that differ from Kings (2:2; 3:15; 4:5; 9:25) and the army lists (13:3, 17; 14:8–9);
   - the high places (14:5 with 15:17) and the years of Asa (15:19; 16:1);
@@ -1188,3 +1188,15 @@ tags kept on purpose are in `FIXES-TODO.md`.
   - `audit-book.mjs`: every check 0 in 2 Kings and 1 Chronicles (`kin` is advice only).
   - G3 ✅ 2 Kings, 1 Chronicles and the eight older books. G5 app test 104/104.
 - **Next in the queue:** Ezra (its WEB text is on disk).
+
+## 2026-12-22 — Corrections: word tags in all 45 books
+
+The same word check, now kept in the repo as `build/check-words.mjs`, run on every book. Details are in `FIXES-TODO.md`.
+
+- **Old Testament:** wrong Strong's ids corrected and tags removed where the Hebrew has no such word, from Genesis to
+  1 Kings and in Haggai and Malachi, with their notes, family clauses and lexicon entries; opening phrases follow the
+  verse; hedged passages give the strongest reading with its evidence.
+- **New Testament:** ids follow the Byzantine text and every tag's English is the verse's own words.
+- **Also:** a stray word in 107 notes of 1 Samuel; a wrong ‘army’ / Yahweh contrast; a typo in one Strong's definition.
+- **Still open, style only:** the older note layout of Genesis, Zephaniah, Haggai, Zechariah and Malachi.
+

@@ -214,11 +214,32 @@ Hebrew Bible (npm `morphhb` 2.0.2), and every mismatch was settled by reading th
 
 ---
 
+## Word tags in every book, against the Hebrew and Greek (done 2026-12-22)
+
+The check run on 2 Kings and 1 Chronicles had never been run on the other books. It is now `build/check-words.mjs`
+and runs on all 45: each tag against the words of its own verse (Open Scriptures Hebrew Bible, pointed text;
+Robinson-Pierpont Byzantine Greek), each tag's English against the WEB verse, and each opening Hebrew phrase.
+
+- [x] Old Testament, Genesis–1 Kings, Haggai and Malachi: wrong ids corrected, tags removed where the Hebrew has no
+  such word, and the notes, family clauses and lexicon entries that explained them rewritten. Opening phrases now
+  match their verses, and hedged sentences give the strongest reading with its evidence.
+- [x] New Testament: ids corrected to the Byzantine text, and every tag's English is now the verse's own words.
+- [x] Found on the way: 107 notes in 1 Samuel with a stray repeated יְהוָה; ‘army’ (צָבָא) contrasted with the name
+  Yahweh in 1 Kings and 2 Samuel; ‘aflag’ for ‘a flag’ in the Strong's definition of H226.
+- [x] Result: 0 unexplained flags. The accepted exceptions, each with its reason, are in `build/check-words-keep.json`.
+
+**Still open, style only:** Genesis, Zephaniah, Haggai, Zechariah and Malachi use the older note layout (no verse
+quoted in full after the Hebrew phrase; in the four prophets, lexicon entries without the Strong's definition).
+`audit-book.mjs` reports these as `shape` and `strongs`. Rewriting them is a project of its own.
+
+---
+
 ## Before publishing any book — the four checks
 
 ```
 node build/build-data.mjs                          # G1: sections, exact WEB verses, Strong's ids
 node build/verify-content.mjs <bookId> --strict    # G2: lemmas + quotations
+node build/check-words.mjs --texts <dir> <bookId>  # tags and openings against the Hebrew / Greek
 node build/render-check.cjs app <bookId>           # G3: optional, needs Playwright + Chromium
 ```
 

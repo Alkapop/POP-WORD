@@ -86,6 +86,9 @@ The list is `sources/word-families.json`.
    README.md, `.nojekyll` and CLAUDE.md may differ.
 5. **G5** `NODE_PATH=$(npm root -g) node build/app-test.cjs [shotDir]` — loading, search, filters, Go-to,
    lexicon, offline app, layout at 360–1280px, reduced motion. Speed: `node build/perf-check.cjs <old app> app`.
+Also run `node build/check-words.mjs --texts <dir> <bookId>` after G2: every tag against the Hebrew / Greek of
+its verse (the file header says how to fetch the texts). It exits 1 on any flag that is not in
+`build/check-words-keep.json` with its reason. Look a flag up before keeping it.
 Log each book in `CHECKPOINTS.md`. Known backlog in older books: `FIXES-TODO.md`.
 
 ## Git
