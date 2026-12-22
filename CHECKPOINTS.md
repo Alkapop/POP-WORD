@@ -1205,3 +1205,20 @@ The same word check, now kept in the repo as `build/check-words.mjs`, run on eve
 Details in `FIXES-TODO.md`. New: `build/check-quotes.mjs`, `build/check-refs.mjs`, `build/check-all.sh`, two more
 rules in `build/check-words.mjs`, and the lessons section in `CLAUDE.md`.
 
+
+## 2026-12-22 — Ezra, part one: Master Introduction and chapters 1–3 (book in progress)
+
+Ezra is **not finished and not in the app**: the build validates `content/ezra/` and does not compile it until the
+Master Introduction, all ten chapters and the Final Review are there.
+
+- **Written:** the Master Introduction and chapters 1–3 (94 verses, a note on each, all nine sections per chapter).
+- **Word families:** added captivity/exile (גּוֹלָה, שְׁבִי, שִׁבְיָה, שָׁבָה, שְׁבוּת) and foundation/base
+  (יָסַד, יְסוֹד, מָכוֹן, מְכוֹנָה), now 209 families. 86 notes in 12 older books gained the one family sentence.
+- **Composer:** a note ending on a question or exclamation no longer gains ‘?;’ or ‘?.’. Older published notes still
+  have it; they are unchanged.
+- **Gate results:** `check-all.sh` exit 0. `audit-book.mjs ezra`: every check 0 (`kin` is advice only).
+  `preview-check.sh ezra 3` G3 ✅ (intro and chapters 1–3, verse tap and word panel, no console errors).
+  G5 app test 104/104.
+- **Not checked by any tool:** the commentary's interpretation and history.
+- **Before chapter 4:** Ezra 4:8–6:18 and 7:12–26 are Aramaic. The app would label those words ‘Hebrew’ and there are
+  no Aramaic word families yet; the owner chooses how to handle it.
