@@ -636,7 +636,7 @@
     {
       "v": 17,
       "text": "Life shall be clearer than the noonday. Though there is darkness, it shall be as the morning.",
-      "understanding": "וּמִצָּהֳרַיִם יָקוּם חָלֶד, “Life shall be clearer than the noonday. Though there is darkness, it shall be as the morning.” — חֶלֶד is a man’s span of life, his brief stretch in the world, and Zophar says that it will rise brighter than noon. He is answering the last lines of chapter 10, where Job looked at the grave and called it a land where even the light is like midnight (10:22). Job said that light itself had gone dark; Zophar says that the dark itself will be like morning. As an image it is perfect, and God does give mornings of that kind. The end of this book will be one of them. But when it dawns it will not come by the road Zophar describes. It will not follow a confession of the sins he has imagined, and he will have to be prayed for in order to share in it.",
+      "understanding": "וּמִצָּהֳרַיִם יָקוּם חָלֶד, “Life shall be clearer than the noonday. Though there is darkness, it shall be as the morning.” — חֶלֶד is a man’s span of life, his brief stretch in the world, and Zophar says that it will rise brighter than noon. He is answering the last lines of chapter 10, where Job looked at the grave and called it a land where even the light is like midnight (10:22). Job said that light itself had gone dark; Zophar says that the dark itself will be like morning. As an image it is perfect, and God does give mornings of that kind. The end of this book will be one of them. But when it dawns it will not come by the road Zophar describes. It will not follow a confession of the sins he has imagined, and he will have to be prayed for in order to share in it; עוּף (uph), darkness: here in its other sense, gloom, darkness (spelled the same way), not the Hebrew weary family’s ‘to fly’.",
       "words": [
         {
           "strongs": "H6672",
@@ -661,6 +661,12 @@
           "hebrew": "בֹּקֶר",
           "translit": "bôqer",
           "english": "morning"
+        },
+        {
+          "strongs": "H5774",
+          "hebrew": "עוּף",
+          "translit": "ʻûwph",
+          "english": "darkness"
         }
       ]
     },
@@ -704,7 +710,7 @@
     {
       "v": 19,
       "text": "Also you shall lie down, and no one shall make you afraid. Yes, many shall court your favor.",
-      "understanding": "וְרָבַצְתָּ וְאֵין מַחֲרִיד, “Also you shall lie down, and no one shall make you afraid. Yes, many shall court your favor.” — רָבַץ is how a sheep lies down, legs folded, because nothing is prowling. ‘No one shall make you afraid’ belongs to God’s own promises of peace: He says it to Israel in Leviticus 26:6 and again to the remnant in Zephaniah 3:13. Then a curious line. ‘Many shall court your favor’ is in Hebrew ‘they will stroke your face’, the expression for coaxing a great man, or for pleading with God. It came true in a way that Zophar could not have dreamed. In the last chapter he himself must go to Job with a sacrifice and wait while Job prays for him (42:8-9). The first in the line of those who needed Job’s favour was the man who had told him how to deserve it; חָרַד (charad), from the Hebrew fear family: afraid; it differs from its sibling חָרֵד, trembling, fearful.",
+      "understanding": "וְרָבַצְתָּ וְאֵין מַחֲרִיד, “Also you shall lie down, and no one shall make you afraid. Yes, many shall court your favor.” — רָבַץ is how a sheep lies down, legs folded, because nothing is prowling. ‘No one shall make you afraid’ belongs to God’s own promises of peace: He says it to Israel in Leviticus 26:6 and again to the remnant in Zephaniah 3:13. Then a curious line. ‘Many shall court your favor’ is in Hebrew ‘they will stroke your face’, the expression for coaxing a great man, or for pleading with God. It came true in a way that Zophar could not have dreamed. In the last chapter he himself must go to Job with a sacrifice and wait while Job prays for him (42:8-9). The first in the line of those who needed Job’s favour was the man who had told him how to deserve it; חָרַד (charad), from the Hebrew fear family: afraid; it differs from its sibling חָרֵד, trembling, fearful; חָלָה (chalah), court: here in its other sense, to soften someone’s face, to plead for favour (the same letters), not the Hebrew sick family’s ‘to be sick, weak, worn’.",
       "words": [
         {
           "strongs": "H7257",
@@ -729,6 +735,12 @@
           "hebrew": "רַב",
           "translit": "rab",
           "english": "many"
+        },
+        {
+          "strongs": "H2470",
+          "hebrew": "חָלָה",
+          "translit": "châlâh",
+          "english": "court"
         }
       ]
     },

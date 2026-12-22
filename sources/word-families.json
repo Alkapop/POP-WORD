@@ -3490,12 +3490,20 @@
           "sense": "Power — personal strength, the ability to do.",
           "anchor": "Zechariah 4:6",
           "en": "power",
-          "other": {
-            "en": [
-              "monitor lizard"
-            ],
-            "gloss": "a kind of lizard (a word spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "fruit"
+              ],
+              "gloss": "the yield of the land, what its strength brings out"
+            },
+            {
+              "en": [
+                "monitor lizard"
+              ],
+              "gloss": "a kind of lizard (a word spelled the same way)"
+            }
+          ]
         },
         {
           "strongs": "H1368",
@@ -5171,7 +5179,7 @@
               "use",
               "lift up"
             ],
-            "gloss": "to swing or wield a tool"
+            "gloss": "to raise or swing over something, a hand or a tool"
           }
         },
         {
@@ -6231,7 +6239,13 @@
           "strongs": "H4127",
           "sense": "To melt, to lose courage.",
           "anchor": "Exodus 15:15",
-          "en": "melted away"
+          "en": "melted away",
+          "other": {
+            "en": [
+              "dissolve"
+            ],
+            "gloss": "to melt away, to come apart"
+          }
         },
         {
           "strongs": "H2865",
@@ -8849,7 +8863,8 @@
           "en": "teach",
           "other": {
             "en": [
-              "laid"
+              "laid",
+              "cast"
             ],
             "gloss": "to throw or set down, the verb’s first sense"
           }
@@ -11628,7 +11643,13 @@
           "strongs": "H7186",
           "sense": "Hard, severe, stubborn, cruel.",
           "anchor": "Exodus 6:9",
-          "en": "cruel"
+          "en": "cruel",
+          "other": {
+            "en": [
+              "trouble"
+            ],
+            "gloss": "hard, as a hard day is hard"
+          }
         },
         {
           "strongs": "H3515",
@@ -11963,7 +11984,13 @@
           "strongs": "H1065",
           "sense": "Weeping, tears — the noun of בָּכָה.",
           "anchor": "Genesis 45:2",
-          "en": "wept"
+          "en": "wept",
+          "other": {
+            "en": [
+              "trickl"
+            ],
+            "gloss": "water that seeps or trickles, as if the rock wept"
+          }
         },
         {
           "strongs": "H4553",
