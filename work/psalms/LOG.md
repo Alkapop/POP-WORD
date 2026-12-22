@@ -1,0 +1,19 @@
+# Psalms: working log
+**To continue:** run `node build/book-status.mjs psalms` and do what it prints. It reads the files, so it is right even if this log is behind.
+Writers and reviewers run on Opus (the owner's choice, 2026-12-22). Nothing goes live until all 150, the introduction and the review are done,
+and the owner says ‘merge’. In a fresh container first run `sh build/check-all.sh genesis` (it fetches the Hebrew and Greek texts).
+
+## Decisions
+- A psalm's title is verse 0 of its source file, draft and study. It is quoted as (Psalm 3, title).
+- Hebrew verses are matched by the text's own markers (`build/hebrew.mjs`), not by position.
+- Depth: at least 130 written words a note on average (Job's average was 132) and 3,500 words a study; `node build/depth.mjs psalms`.
+- `content/psalms` is always made from `work/psalms/drafts`: correct the draft, then `sh build/check-draft.sh psalms N`.
+- Psalm 119: before launching, make one outline of the 22 letters (what each stanza adds), save it here as `119-OUTLINE.md`. Writer A: verses
+  1-88 in `drafts/part-119a.json`; writer B: verses 89-176 and every other section in `drafts/part-119b.json`; the lead joins them.
+- Last: Master Introduction (bridge from Job), Final Review (Road Ahead: Proverbs, Ecclesiastes), one agent reading across all 150.
+
+## For the owner to judge
+(doubtful points go here)
+
+## Journal
+- 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
