@@ -1130,3 +1130,38 @@ The thirteenth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5
   - G5 app test 104/104.
   - `perf-check.cjs` against `main`: home 1.1 s and Genesis 1 1.6 s, unchanged.
 - **Next in the queue:** 2 Chronicles (its WEB text is on disk).
+
+## 2026-12-22 — 2 Chronicles
+
+The fourteenth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5575242-rt9hz3` (POP-WORD PR #32).
+
+| Document | Size | Notes |
+|---|---|---|
+| Master Introduction | 10KB | bridges from the 1 Chronicles Road Ahead: the plans and the house, the charge (1 Chronicles 28:9 with 15:2), the song and the cloud, the promise and the lamp (21:7) |
+| Chapters 1–36 | 3.7MB in all | 822 verses, each with a full note (chapter averages about 1,130–1,260 characters of original prose); 8,812 tags |
+| Final Masterclass Review | 14KB | Road Ahead → Ezra and Nehemiah, both quoted exactly |
+
+- **Sources added:** WEB text of Ezra and Nehemiah in `sources/bible/`.
+- **New check, kept outside the repo:** every tag's Strong's id was compared with the numbered Hebrew text of its own
+  verse (Open Scriptures Hebrew Bible). 2 Chronicles has 0 mismatches. The same check on 2 Kings and 1 Chronicles
+  found ids to correct; they are listed in `FIXES-TODO.md` and not yet fixed.
+- **Hard passages** get the strongest reading with its evidence, and an inference is called one:
+  - numbers that differ from Kings (2:2; 3:15; 4:5; 9:25) and the army lists (13:3, 17; 14:8–9);
+  - the high places (14:5 with 15:17) and the years of Asa (15:19; 16:1);
+  - the lying spirit (18:18–22); Elijah's letter (21:12);
+  - Ahaziah's age (22:2 with 2 Kings 8:26) and death (22:9);
+  - Zechariah stoned (24:20–22); the ten thousand (25:12); Uzziah's leprosy (26:19–21);
+  - Ahaz's age (28:1); Hezekiah's tribute (32:2) and test (32:31);
+  - Manasseh's prayer, which Kings does not tell (33:12–13 with 2 Kings 23:26; 24:3–4);
+  - Josiah's death (34:28; 35:20–24);
+  - Jehoiachin's age (36:9 with 2 Kings 24:8), Zedekiah ‘his brother’ (36:10), the seventy years (36:21).
+- **Word families:** unchanged, 207 families, 1319 words.
+- **Gate results:**
+  - G1 exit 0: 45 books, 776 documents.
+  - G2 `--strict` exits 0 on all content folders (297 referenced quotations in 2 Chronicles).
+  - `audit-book.mjs 2chronicles`: every check 0 (`kin` 195 is advice only).
+  - G3 ✅ all 38 documents, with verse tap and lexicon panel, and no console errors.
+  - G5 app test 104/104.
+  - Speed unchanged: the home page appears at about 1.09 s in both the old and the new build (8 interleaved runs each).
+    `perf-check.cjs` itself prints either 1.1 s or 1.5 s for both builds, because of how it polls the page.
+- **Next in the queue:** Ezra (its WEB text is on disk).
