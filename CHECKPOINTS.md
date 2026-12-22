@@ -1222,3 +1222,24 @@ Master Introduction, all ten chapters and the Final Review are there.
 - **Not checked by any tool:** the commentary's interpretation and history.
 - **Before chapter 4:** Ezra 4:8–6:18 and 7:12–26 are Aramaic. The app would label those words ‘Hebrew’ and there are
   no Aramaic word families yet; the owner chooses how to handle it.
+
+## 2026-12-22 — Ezra finished; Nehemiah and Esther written (48 books)
+
+- **Ezra:** chapters 4–10 and the Final Review. 280 verses, a note on each.
+- **Nehemiah:** Master Introduction, 13 chapters, Final Review. 406 verses, a note on each.
+- **Esther:** Master Introduction, 10 chapters, Final Review. 167 verses, a note on each.
+- **Aramaic:** its own word families, labelled Aramaic, with a Hebrew cousin line where a true cognate exists.
+- **Word families:** new crown family; sceptre, light, joy, authority and deliverance words added to theirs;
+  ‘other sense’ entries for H5800 ‘fortified’, H4427 ‘consulted’ and H219 ‘herbs’.
+- **Gate results:** `check-all.sh` exit 0 (48 books). `render-check.cjs` G3 ✅ ezra, nehemiah, esther, genesis,
+  2chronicles. G4 done. `app-test.cjs` 104/104. `perf-check.cjs`: no slowdown against the live site.
+  Aramaic and Hebrew word panels and the H4430 search checked at 360px and 1280px in both themes.
+- **Reading:** every Nehemiah and Esther note and section was read before merging.
+- **Not checked by any tool or against any outside source:** history, tradition and interpretation. Proofread these first:
+  - *Nehemiah:* 1:3 recent wall damage; 2:1 autumn reckoning; 2:10, 2:19 Sanballat and Geshem in non-biblical records;
+    3:8 the broad wall; 3:13–15 measures and Siloam; 5:11 the hundredth as monthly interest; 6:15 the date and Josephus;
+    7:70 weights; 8:8 oral Aramaic translation; 10:2, 16, 20 name identifications; 12:11, 16, 22 identifications and the
+    Elephantine letter; 13:4 which Eliashib; 13:25 the penalty.
+  - *Esther:* Xerxes identification and Herodotus (1:1–14, 3:9, 4:11, 6:3–8); Josephus on Haman (3:1); name origins
+    (2:5–7); Greek additions (chapters 3, 4, 6); Talmud and custom (1:1, 4:17, 8:16, 9:7–31, 10:3); 8:11 and 9:5–16.
+  - *Ezra:* the historical dates and Persian background come from general knowledge.

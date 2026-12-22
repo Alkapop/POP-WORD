@@ -281,3 +281,12 @@ All 14 are settled: where a New Testament book we hold quotes the same line, tha
 - [x] `zechariah/chapter-10.json` `.lexicon[2].insight`: Isaiah, “they will hang on him all the glory of his father’s house…”
 - [x] `zechariah/chapter-6.json` `.commentary.ntConnection.paragraphs[0]`: Psalm, “Yahweh says to my Lord, ‘Sit at my right hand’… Yahweh has s…”
 - [x] `zechariah/chapter-6.json` `.lexicon[3].insight`: Isaiah, “like a root out of dry ground…”
+
+---
+
+## 2026-12-22 — Punctuation, family sentences, one manuscript gap (done)
+
+- 715 notes repaired where a question met the family clause (‘?;’) or the end (‘?.’); 14 questions in Ezra 1–3 had
+  lost their mark. `audit-book.mjs` now fails on it (`mark`).
+- 545 older notes in 18 books gained the one family sentence for words that joined a family.
+- Nehemiah 7:68 is missing from the Hebrew manuscript we check against; `check-words.mjs` lines it up with Ezra 2:66.

@@ -1,0 +1,2664 @@
+{
+  "type": "chapterStudy",
+  "book": "Nehemiah",
+  "chapter": 9,
+  "chapterTitle": "The Great Confession: God’s Faithfulness and Our Fathers",
+  "themeTitle": "You Are Just, and We Have Done Wickedly",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Now in the twenty-fourth day of this month the children of Israel were assembled with fasting, with sackcloth, and dirt on them.",
+      "understanding": "וּבְיוֹם עֶשְׂרִים וְאַרְבָּעָה לַחֹדֶשׁ, “Now in the twenty-fourth day of this month the children of Israel were assembled with fasting, with sackcloth, and dirt on them.” — Two days after the feast and its solemn eighth day, וּבְיוֹם עֶשְׂרִים וְאַרְבָּעָה לַחֹדֶשׁ, on the twenty-fourth of the month, the people assemble again, this time בְּצוֹם, in fasting, וּבְשַׂקִּים, in sackcloth, and with וַאֲדָמָה, earth on their heads. The mourning that was held back on the first day now has its appointed time. They had not forgotten their tears; they had obeyed, rejoiced, and then returned to deal with what had caused them. Joy did not cancel repentance. It made them able to carry it all the way through; יוֹם (yom), day and חֹדֶשׁ (chodesh), month: two members of the Hebrew time family meet here; אָסַף (asaph), from the Hebrew gather family: assembled; it differs from its sibling אֲסְפְּסֻף, a rabble ‘gathered up together’; צוֹם (tsom), from the Hebrew fast family: fasting; it differs from its sibling צוּם, to fast; שַׂק (saq), from the Hebrew mourn family: sackcloth; it differs from its sibling סָפַד, to mourn, to lament aloud; אֲדָמָה (adamah), from the Hebrew earth family: dirt; it differs from its sibling אֶרֶץ, earth, land.",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H2320",
+          "hebrew": "חֹדֶשׁ",
+          "translit": "chôdesh",
+          "english": "month"
+        },
+        {
+          "strongs": "H622",
+          "hebrew": "אָסַף",
+          "translit": "ʼâçaph",
+          "english": "assembled"
+        },
+        {
+          "strongs": "H6685",
+          "hebrew": "צוֹם",
+          "translit": "tsôwm",
+          "english": "fasting"
+        },
+        {
+          "strongs": "H8242",
+          "hebrew": "שַׂק",
+          "translit": "saq",
+          "english": "sackcloth"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "dirt"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "The offspring of Israel separated themselves from all foreigners, and stood and confessed their sins, and the iniquities of their fathers.",
+      "understanding": "וַיִּבָּדְלוּ זֶרַע יִשְׂרָאֵל, “The offspring of Israel separated themselves from all foreigners, and stood and confessed their sins, and the iniquities of their fathers.” — וַיִּבָּדְלוּ זֶרַע יִשְׂרָאֵל, the seed of Israel separated themselves from all sons of foreignness, then stood and confessed. The separation here is for this act of covenant: a confession of Israel’s own history can only be made by those who share it. It was not hatred of strangers, for those who joined themselves to the law are counted in at 10:28. They confess חַטֹּאתֵיהֶם, their sins and וַעֲוֺנוֹת, the iniquities of their fathers. To confess a father’s sin is not to carry his guilt; it is to stop defending it and to see where you have copied it; בָּדַל (badal), from the Hebrew divide family: separated; it differs from its sibling פָּרַד, to spread apart, to branch off, to separate; נֵכָר (nekar), from the Hebrew sojourn family: foreigners; it differs from its sibling נׇכְרִי, foreign, a foreigner; יָדָה (yadah), from the Hebrew praise family: confessed; it differs from its sibling הָלַל, to praise, to boast of, to celebrate; חַטָּאָה (chattaah), sins and עָוֺן (avon), iniquities: two members of the Hebrew sin family meet here.",
+      "words": [
+        {
+          "strongs": "H914",
+          "hebrew": "בָּדַל",
+          "translit": "bâdal",
+          "english": "separated"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "offspring"
+        },
+        {
+          "strongs": "H5236",
+          "hebrew": "נֵכָר",
+          "translit": "nêkâr",
+          "english": "foreigners"
+        },
+        {
+          "strongs": "H5975",
+          "hebrew": "עָמַד",
+          "translit": "ʻâmad",
+          "english": "stood"
+        },
+        {
+          "strongs": "H3034",
+          "hebrew": "יָדָה",
+          "translit": "yâdâh",
+          "english": "confessed"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sins"
+        },
+        {
+          "strongs": "H5771",
+          "hebrew": "עָוֺן",
+          "translit": "ʻâvôn",
+          "english": "iniquities"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "They stood up in their place, and read in the book of the law of Yahweh their God a fourth part of the day; and a fourth part they confessed, and worshiped Yahweh their God.",
+      "understanding": "וַיָּקוּמוּ עַל־עָמְדָם … וַיִּקְרְאוּ בְּסֵפֶר תּוֹרַת יְהוָה אֱלֹהֵיהֶם, “They stood up in their place, and read in the book of the law of Yahweh their God a fourth part of the day; and a fourth part they confessed, and worshiped Yahweh their God.” — יְהֹוָה, from the god-names family: Yahweh; The day is divided with a kind of deliberate proportion: רְבִעִית הַיּוֹם, a fourth of the day they read in the book of the law of Yahweh their God, and וּרְבִעִית מִתְוַדִּים וּמִשְׁתַּחֲוִים לַיהוָה אֱלֹהֵיהֶם, a fourth they confessed and worshipped. About three hours of each. They stood. Hearing came first, so that confession was shaped by what God had actually said and not by vague unease; and confession ended in worship, not in self-loathing. Try that order in your own prayer: read, then confess what the reading uncovers, then bow; סֵפֶר (sepher), from the Hebrew book family: book; it differs from its sibling סָפַר, to count; תּוֹרָה (torah), from the Hebrew law family: law; it differs from its sibling מִצְוָה, a command, a commandment; יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, time, season; יָדָה (yadah), from the Hebrew praise family: confessed; it differs from its sibling הָלַל, to praise, to boast of, to celebrate; שָׁחָה (shachah), from the Hebrew bow family: worshiped; it differs from its sibling קָדַד, to bow the head in reverence.",
+      "words": [
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "stood up"
+        },
+        {
+          "strongs": "H5612",
+          "hebrew": "סֵפֶר",
+          "translit": "çêpher",
+          "english": "book"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H7243",
+          "hebrew": "רְבִיעִי",
+          "translit": "rᵉbîyʻîy",
+          "english": "fourth"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H3034",
+          "hebrew": "יָדָה",
+          "translit": "yâdâh",
+          "english": "confessed"
+        },
+        {
+          "strongs": "H7812",
+          "hebrew": "שָׁחָה",
+          "translit": "shâchâh",
+          "english": "worshiped"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "Then Jeshua, Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani of the Levites stood up on the stairs, and cried with a loud voice to Yahweh their God.",
+      "understanding": "וַיָּקָם עַל־מַעֲלֵה הַלְוִיִּם, “Then Jeshua, Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani of the Levites stood up on the stairs, and cried with a loud voice to Yahweh their God.” — יְהֹוָה, from the god-names family: Yahweh; Eight Levites stand on מַעֲלֵה, the steps, the raised place of the Levites, and וַיִּזְעֲקוּ בְּקוֹל גָּדוֹל, cry with a great voice to Yahweh their God. This is not polite recitation. זָעַק is the cry of people in distress, the cry Israel sent up from Egypt. Leaders do the crying first, aloud, where all can hear, and give the people both words and permission. Who in your fellowship needs to hear you pray honestly, so that they dare to? זָעַק (zaaq), from the Hebrew cry family: cried; it differs from its sibling זַעַק, an outcry, a cry for help.",
+      "words": [
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "stood up"
+        },
+        {
+          "strongs": "H4608",
+          "hebrew": "מַעֲלֶה",
+          "translit": "maʻăleh",
+          "english": "stairs"
+        },
+        {
+          "strongs": "H3881",
+          "hebrew": "לֵוִיִּי",
+          "translit": "Lêvîyîy",
+          "english": "Levites"
+        },
+        {
+          "strongs": "H3442",
+          "hebrew": "יֵשׁוּעַ",
+          "translit": "Yêshûwaʻ",
+          "english": "Jeshua"
+        },
+        {
+          "strongs": "H1137",
+          "hebrew": "בָּנִי",
+          "translit": "Bânîy",
+          "english": "Bani"
+        },
+        {
+          "strongs": "H6934",
+          "hebrew": "קַדְמִיאֵל",
+          "translit": "Qadmîyʼêl",
+          "english": "Kadmiel"
+        },
+        {
+          "strongs": "H7645",
+          "hebrew": "שְׁבַנְיָה",
+          "translit": "Shᵉbanyâh",
+          "english": "Shebaniah"
+        },
+        {
+          "strongs": "H1138",
+          "hebrew": "בֻּנִּי",
+          "translit": "Bunnîy",
+          "english": "Bunni"
+        },
+        {
+          "strongs": "H8274",
+          "hebrew": "שֵׁרֵבְיָה",
+          "translit": "Shêrêbᵉyâh",
+          "english": "Sherebiah"
+        },
+        {
+          "strongs": "H3662",
+          "hebrew": "כְּנָנִי",
+          "translit": "Kᵉnânîy",
+          "english": "Chenani"
+        },
+        {
+          "strongs": "H2199",
+          "hebrew": "זָעַק",
+          "translit": "zâʻaq",
+          "english": "cried"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "loud"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "Then the Levites, Jeshua, and Kadmiel, Bani, Hashabneiah, Sherebiah, Hodiah, Shebaniah, and Pethahiah, said, “Stand up and bless Yahweh your God from everlasting to everlasting! Blessed be your glorious name, which is exalted above all blessing and praise!",
+      "understanding": "וַיֹּאמְרוּ הַלְוִיִּם יֵשׁוּעַ וְקַדְמִיאֵל … קוּמוּ בָּרֲכוּ אֶת־יְהוָה אֱלֹהֵיכֶם, “Then the Levites, Jeshua, and Kadmiel, Bani, Hashabneiah, Sherebiah, Hodiah, Shebaniah, and Pethahiah, said, “Stand up and bless Yahweh your God from everlasting to everlasting! Blessed be your glorious name, which is exalted above all blessing and praise!” — יְהֹוָה, from the god-names family: Yahweh; The Levites summon: stand up, בָּרֲכוּ אֶת־יְהוָה אֱלֹהֵיכֶם, bless Yahweh your God, מִן־הָעוֹלָם עַד־הָעוֹלָם, from everlasting to everlasting. They go on: may Your glorious name be blessed, וּמְרוֹמַם עַל־כָּל־בְּרָכָה וּתְהִלָּה, lifted high above all blessing and praise. Before a single sin is named, God is exalted. And the best praise confesses its own shortfall: His name is above the best blessing we can offer. Begin your confession by looking at Him; it keeps you from making your failure the biggest thing in the room; בָרַךְ (barak), bless and בְּרָכָה (berakah), blessing: two members of the Hebrew bless family meet here; עוֹלָם (olam), from the Hebrew time family: everlasting; it differs from its sibling עֵת, time, season; כָּבוֹד (kabod), from the Hebrew glory family: glorious; it differs from its sibling כָּבַד, to be heavy; רוּם (rum), from the Hebrew exalt family: exalted; it differs from its sibling גָּבַהּ, to be high, to soar; תְּהִלָּה (tehillah), from the Hebrew praise family: praise; it differs from its sibling הָלַל, to praise, to boast of, to celebrate.",
+      "words": [
+        {
+          "strongs": "H3881",
+          "hebrew": "לֵוִיִּי",
+          "translit": "Lêvîyîy",
+          "english": "Levites"
+        },
+        {
+          "strongs": "H3442",
+          "hebrew": "יֵשׁוּעַ",
+          "translit": "Yêshûwaʻ",
+          "english": "Jeshua"
+        },
+        {
+          "strongs": "H6934",
+          "hebrew": "קַדְמִיאֵל",
+          "translit": "Qadmîyʼêl",
+          "english": "Kadmiel"
+        },
+        {
+          "strongs": "H1137",
+          "hebrew": "בָּנִי",
+          "translit": "Bânîy",
+          "english": "Bani"
+        },
+        {
+          "strongs": "H6611",
+          "hebrew": "פְּתַחְיָה",
+          "translit": "Pᵉthachyâh",
+          "english": "Pethahiah"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "Stand up"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "bless"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "everlasting"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kâbôwd",
+          "english": "glorious"
+        },
+        {
+          "strongs": "H7311",
+          "hebrew": "רוּם",
+          "translit": "rûwm",
+          "english": "exalted"
+        },
+        {
+          "strongs": "H1293",
+          "hebrew": "בְּרָכָה",
+          "translit": "Bᵉrâkâh",
+          "english": "blessing"
+        },
+        {
+          "strongs": "H8416",
+          "hebrew": "תְּהִלָּה",
+          "translit": "tᵉhillâh",
+          "english": "praise"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "You are Yahweh, even you alone. You have made heaven, the heaven of heavens, with all their army, the earth and all things that are on it, the seas and all that is in them, and you preserve them all. The army of heaven worships you.",
+      "understanding": "אַתָּה־הוּא יְהוָה לְבַדֶּךָ … אַתָּה עָשִׂיתָ אֶת, “You are Yahweh, even you alone. You have made heaven, the heaven of heavens, with all their army, the earth and all things that are on it, the seas and all that is in them, and you preserve them all. The army of heaven worships you.” — יְהֹוָה, from the god-names family: Yahweh; The prayer proper, one of the longest in Scripture, begins: אַתָּה־הוּא יְהוָה לְבַדֶּךָ, You are He, Yahweh, You alone. The Greek translation puts ‘and Ezra said’ before this verse; the Hebrew runs straight on from the Levites. You עָשִׂיתָ, made the heavens, their host, the earth, the seas, and מְחַיֶּה, You keep them all alive: creation is not a finished event but a constant giving of life. And the army of heaven מִשְׁתַּחֲוִים, bows to You. What the nations worshipped as gods are here God’s worshippers; עָשָׂה (asah), from the Hebrew create family: made; it differs from its sibling בָּרָא, to create; אֶרֶץ (erets), from the Hebrew earth family: earth; it differs from its sibling אֲדָמָה, ground, soil; חָיָה (chayah), from the Hebrew life family: preserve; it differs from its sibling נֶפֶשׁ, soul, living being; שָׁחָה (shachah), from the Hebrew bow family: worships; it differs from its sibling קָדַד, to bow the head in reverence.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "made"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "heaven"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "army"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H3220",
+          "hebrew": "יָם",
+          "translit": "yâm",
+          "english": "seas"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "preserve"
+        },
+        {
+          "strongs": "H7812",
+          "hebrew": "שָׁחָה",
+          "translit": "shâchâh",
+          "english": "worships"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "You are Yahweh, the God who chose Abram, brought him out of Ur of the Chaldees, gave him the name of Abraham,",
+      "understanding": "אַתָּה־הוּא יְהוָה הָאֱלֹהִים אֲשֶׁר בָּחַרְתָּ, “You are Yahweh, the God who chose Abram, brought him out of Ur of the Chaldees, gave him the name of Abraham,” — יְהֹוָה, from the god-names family: Yahweh; From creation to a single man. You are He who בָּחַרְתָּ, chose Abram, brought him out of Ur of the Chaldees, and gave him the name Abraham. Three verbs, all God’s. Abraham’s journey is told without mentioning his own decision to set out. The story of grace begins with choice before response. And the new name is a promise carried in every greeting thereafter, ‘father of many’. God chose you before you chose Him, and He calls you by what He means to make you; בָּחַר (bachar), from the Hebrew choose family: chose; it differs from its sibling מִבְחָר, the choice, the best: what has been picked out as finest.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H977",
+          "hebrew": "בָּחַר",
+          "translit": "bâchar",
+          "english": "chose"
+        },
+        {
+          "strongs": "H87",
+          "hebrew": "אַבְרָם",
+          "translit": "ʼAbrâm",
+          "english": "Abram"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "brought"
+        },
+        {
+          "strongs": "H218",
+          "hebrew": "אוּר",
+          "translit": "ʼÛwr",
+          "english": "Ur"
+        },
+        {
+          "strongs": "H3778",
+          "hebrew": "כַּשְׂדִּי",
+          "translit": "Kasdîy",
+          "english": "Chaldees"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "gave"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H85",
+          "hebrew": "אַבְרָהָם",
+          "translit": "ʼAbrâhâm",
+          "english": "Abraham"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "found his heart faithful before you, and made a covenant with him to give the land of the Canaanite, the Hittite, the Amorite, the Perizzite, the Jebusite, and the Girgashite, to give it to his offspring, and have performed your words; for you are righteous.",
+      "understanding": "וּמָצָאתָ אֶת־לְבָבוֹ נֶאֱמָן לְפָנֶיךָ, “found his heart faithful before you, and made a covenant with him to give the land of the Canaanite, the Hittite, the Amorite, the Perizzite, the Jebusite, and the Girgashite, to give it to his offspring, and have performed your words; for you are righteous.” — You וּמָצָאתָ, found his heart נֶאֱמָן, faithful before You, from the same root as Amen; Genesis says Abram believed Yahweh, and it was credited to him for righteousness (Genesis 15:6). So You וְכָרוֹת עִמּוֹ הַבְּרִית, cut a covenant with him to give the land. And then the sentence on which the whole prayer rests: וַתָּקֶם אֶת־דְּבָרֶיךָ, You have made Your words stand, כִּי צַדִּיק אָתָּה, for You are righteous. They are standing in the land, ruled by foreigners, and still they say: You kept Your word; לֵבָב (lebab), from the Hebrew heart family: heart; it differs from its sibling לֵב, the heart: the inner person, mind, will and memory; אָמַן (aman), from the Hebrew believe family: faithful; it differs from its sibling אֱמוּנָה, firmness, steadiness, faithfulness; בְּרִית (berith), from the Hebrew oath family: covenant; it differs from its sibling שָׁבַע, to swear, to bind oneself by an oath; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil; דָּבָר (dabar), from the Hebrew word family: words; it differs from its sibling אִמְרָה, a saying, an utterance, speech; צַדִּיק (tsaddiq), from the Hebrew righteous family: righteous; it differs from its sibling צְדָקָה, righteousness.",
+      "words": [
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H539",
+          "hebrew": "אָמַן",
+          "translit": "ʼâman",
+          "english": "faithful"
+        },
+        {
+          "strongs": "H1285",
+          "hebrew": "בְּרִית",
+          "translit": "bᵉrîyth",
+          "english": "covenant"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H2233",
+          "hebrew": "זֶרַע",
+          "translit": "zeraʻ",
+          "english": "offspring"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "performed"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "righteous"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "“You saw the affliction of our fathers in Egypt, and heard their cry by the Red Sea,",
+      "understanding": "וַתֵּרֶא אֶת־עֳנִי אֲבֹתֵינוּ בְּמִצְרָיִם, ““You saw the affliction of our fathers in Egypt, and heard their cry by the Red Sea,” — Now the exodus. You וַתֵּרֶא, saw the עֳנִי, affliction of our fathers in Egypt and שָׁמַעְתָּ, heard their cry by the Red Sea. God is a God who sees and hears. The affliction that seemed to go unnoticed for generations was in His eye all along. The sea where they cried in terror was a place He was listening. Tell Him what you fear He has not noticed; this prayer says He has; רָאָה (raah), from the Hebrew see family: saw; it differs from its sibling מַרְאֶה, sight, appearance, what is seen; עֳנִי (oni), from the Hebrew afflict family: affliction; it differs from its sibling עָנָה, to press down, to afflict, to humble; זַעַק (zaaq), from the Hebrew cry family: cry; it differs from its sibling זָעַק, to cry out, to call for help; שָׁמַע (shama), from the Hebrew hear family: heard; it differs from its sibling שְׁמוּעָה, something heard: a report, news, rumour.",
+      "words": [
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "saw"
+        },
+        {
+          "strongs": "H6040",
+          "hebrew": "עֳנִי",
+          "translit": "ʻŏnîy",
+          "english": "affliction"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H2201",
+          "hebrew": "זַעַק",
+          "translit": "zaʻaq",
+          "english": "cry"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "heard"
+        },
+        {
+          "strongs": "H3220",
+          "hebrew": "יָם",
+          "translit": "yâm",
+          "english": "Sea"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "and showed signs and wonders against Pharaoh, and against all his servants, and against all the people of his land; for you knew that they dealt proudly against them, and made a name for yourself, as it is today.",
+      "understanding": "וַתִּתֵּן אֹתֹת וּמֹפְתִים, “and showed signs and wonders against Pharaoh, and against all his servants, and against all the people of his land; for you knew that they dealt proudly against them, and made a name for yourself, as it is today.” — You gave אֹתֹת, signs and וּמֹפְתִים, wonders against Pharaoh, his servants and people, for You knew that they הֵזִידוּ, had acted arrogantly against them. זוּד is to seethe, to boil over with presumption. Keep the word in mind; it will come back, turned on Israel itself (v. 16, 29). And God made Himself a שֵׁם, name, as it is to this day. His judgements on pride are how the nations learned who He is; אוֹת (oth), signs and מוֹפֵת (mopheth), wonders: two members of the Hebrew sign family meet here; עֶבֶד (ebed), from the Hebrew servant family: servants; it differs from its sibling עֲבֻדָּה, service; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil; יָדַע (yada), from the Hebrew know family: knew; it differs from its sibling דַּעַת, knowledge; יוֹם (yom), from the Hebrew time family: today; it differs from its sibling עֵת, time, season; עָשָׂה (asah), from the Hebrew create family: made; it differs from its sibling בָּרָא, to create.",
+      "words": [
+        {
+          "strongs": "H226",
+          "hebrew": "אוֹת",
+          "translit": "ʼôwth",
+          "english": "signs"
+        },
+        {
+          "strongs": "H4159",
+          "hebrew": "מוֹפֵת",
+          "translit": "môwphêth",
+          "english": "wonders"
+        },
+        {
+          "strongs": "H6547",
+          "hebrew": "פַּרְעֹה",
+          "translit": "Parʻôh",
+          "english": "Pharaoh"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "knew"
+        },
+        {
+          "strongs": "H2102",
+          "hebrew": "זוּד",
+          "translit": "zûwd",
+          "english": "proudly"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "made"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "You divided the sea before them, so that they went through the middle of the sea on the dry land; and you cast their pursuers into the depths, as a stone into the mighty waters.",
+      "understanding": "וְהַיָּם בָּקַעְתָּ לִפְנֵיהֶם וַיַּעַבְרוּ בְתוֹךְ־הַיָּם, “You divided the sea before them, so that they went through the middle of the sea on the dry land; and you cast their pursuers into the depths, as a stone into the mighty waters.” — You בָּקַעְתָּ, split the sea before them, and they passed through on בַּיַּבָּשָׁה, dry land; their pursuers You threw בִמְצוֹלֹת, into the depths, אֶבֶן בְּמַיִם עַזִּים, like a stone into mighty waters. The language is borrowed from the song sung on the far shore (Exodus 15). Prayer that remembers salvation in concrete pictures has something to stand on. Which deliverance in your life can you describe so exactly that you could sing it? בָּקַע (baqa), from the Hebrew divide family: divided; it differs from its sibling בָּדַל, to separate, to set apart; יַבָּשָׁה (yabbashah), from the Hebrew earth family: dry land; it differs from its sibling אֶרֶץ, earth, land; מְצוֹלָה (metsolah), from the Hebrew deep family: depths; it differs from its sibling תְּהוֹם, the deep, the abyss, the great waters; עַז (az), from the Hebrew power family: mighty; it differs from its sibling עֹז, strength.",
+      "words": [
+        {
+          "strongs": "H3220",
+          "hebrew": "יָם",
+          "translit": "yâm",
+          "english": "sea"
+        },
+        {
+          "strongs": "H1234",
+          "hebrew": "בָּקַע",
+          "translit": "bâqaʻ",
+          "english": "divided"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "went"
+        },
+        {
+          "strongs": "H3004",
+          "hebrew": "יַבָּשָׁה",
+          "translit": "yabbâshâh",
+          "english": "dry land"
+        },
+        {
+          "strongs": "H7291",
+          "hebrew": "רָדַף",
+          "translit": "râdaph",
+          "english": "pursuers"
+        },
+        {
+          "strongs": "H7993",
+          "hebrew": "שָׁלַךְ",
+          "translit": "shâlak",
+          "english": "cast"
+        },
+        {
+          "strongs": "H4688",
+          "hebrew": "מְצוֹלָה",
+          "translit": "mᵉtsôwlâh",
+          "english": "depths"
+        },
+        {
+          "strongs": "H68",
+          "hebrew": "אֶבֶן",
+          "translit": "ʼeben",
+          "english": "stone"
+        },
+        {
+          "strongs": "H5794",
+          "hebrew": "עַז",
+          "translit": "ʻaz",
+          "english": "mighty"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Moreover, in a pillar of cloud you led them by day; and in a pillar of fire by night, to give them light in the way in which they should go.",
+      "understanding": "וּבְעַמּוּד עָנָן, “Moreover, in a pillar of cloud you led them by day; and in a pillar of fire by night, to give them light in the way in which they should go.” — By day a pillar of cloud led them, by night a pillar of fire לְהָאִיר, to give light on הַדֶּרֶךְ, the way. Guidance came in two forms fitted to two conditions: shade and sign in the glare, light in the dark. God adapts the manner of His leading to the hour you are in. Do not insist that He lead you at night the way He did by day; עָנָן (anan), from the Hebrew cloud family: cloud; it differs from its sibling עָב, a thick, dense cloud; אוֹר (or), from the Hebrew darkness family: light; it differs from its sibling אוּרִים, urim, ‘lights’: the oracle kept in the breastplate.",
+      "words": [
+        {
+          "strongs": "H5982",
+          "hebrew": "עַמּוּד",
+          "translit": "ʻammûwd",
+          "english": "pillar"
+        },
+        {
+          "strongs": "H6051",
+          "hebrew": "עָנָן",
+          "translit": "ʻânân",
+          "english": "cloud"
+        },
+        {
+          "strongs": "H5148",
+          "hebrew": "נָחָה",
+          "translit": "nâchâh",
+          "english": "led"
+        },
+        {
+          "strongs": "H784",
+          "hebrew": "אֵשׁ",
+          "translit": "ʼêsh",
+          "english": "fire"
+        },
+        {
+          "strongs": "H215",
+          "hebrew": "אוֹר",
+          "translit": "ʼôwr",
+          "english": "light"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "way"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "“You also came down on Mount Sinai, and spoke with them from heaven, and gave them right ordinances and true laws, good statutes and commandments,",
+      "understanding": "וְעַל הַר־סִינַי יָרַדְתָּ, ““You also came down on Mount Sinai, and spoke with them from heaven, and gave them right ordinances and true laws, good statutes and commandments,” — Sinai: יָרַדְתָּ, You came down, spoke from heaven, and gave right ordinances, true laws, good statutes and commandments. The adjectives matter: יְשָׁרִים, straight; אֱמֶת, of truth; טוֹבִים, good. The law is not presented as a burden God loaded on them but as one of His great gifts, between the sea and the manna. If His commands feel like a fence against your happiness, pray this verse until you can call them good; מִשְׁפָּט (mishpat), from the Hebrew judge family: ordinances; it differs from its sibling שָׁפַט, to judge, to govern, to put right; יָשָׁר (yashar), from the Hebrew righteous family: right; it differs from its sibling יֹשֶׁר, uprightness, straightness of heart; תּוֹרָה (torah), laws and חֹק (choq), statutes and מִצְוָה (mitsvah), commandments: three members of the Hebrew law family meet here; אֶמֶת (emeth), from the Hebrew believe family: true; it differs from its sibling אָמַן, to be firm, trustworthy; טוֹב (tob), from the Hebrew good family: good; it differs from its sibling טוּב, goodness.",
+      "words": [
+        {
+          "strongs": "H5514",
+          "hebrew": "סִינַי",
+          "translit": "Çîynay",
+          "english": "Sinai"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "came down"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "heaven"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "ordinances"
+        },
+        {
+          "strongs": "H3477",
+          "hebrew": "יָשָׁר",
+          "translit": "yâshâr",
+          "english": "right"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "laws"
+        },
+        {
+          "strongs": "H571",
+          "hebrew": "אֶמֶת",
+          "translit": "ʼemeth",
+          "english": "true"
+        },
+        {
+          "strongs": "H2706",
+          "hebrew": "חֹק",
+          "translit": "chôq",
+          "english": "statutes"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "and made known to them your holy Sabbath, and commanded them commandments, statutes, and a law, by Moses your servant,",
+      "understanding": "וְאֶת־שַׁבַּת קָדְשְׁךָ, “and made known to them your holy Sabbath, and commanded them commandments, statutes, and a law, by Moses your servant,” — Among the gifts, one is named on its own: שַׁבַּת קָדְשְׁךָ, the Sabbath of Your holiness You made known to them, with commandments, statutes and law through Moses Your servant. Rest is revealed, not invented. A people of slaves needed to be told that they might stop. It will be a point of the covenant they sign (10:31) and of the last chapter’s struggle. Is your week arranged as though God had made this known to you? שַׁבָּת (shabbath), from the Hebrew rest family: Sabbath; it differs from its sibling שָׁבַת, to cease, to stop working; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy; it differs from its sibling קָדַשׁ, to make holy, to set apart for God; יָדַע (yada), from the Hebrew know family: made known; it differs from its sibling דַּעַת, knowledge; מִצְוָה (mitsvah), commandments and חֹק (choq), statutes and תּוֹרָה (torah), law: three members of the Hebrew law family meet here; עֶבֶד (ebed), from the Hebrew servant family: servant; it differs from its sibling עֲבֻדָּה, service.",
+      "words": [
+        {
+          "strongs": "H7676",
+          "hebrew": "שַׁבָּת",
+          "translit": "shabbâth",
+          "english": "Sabbath"
+        },
+        {
+          "strongs": "H6944",
+          "hebrew": "קֹדֶשׁ",
+          "translit": "qôdesh",
+          "english": "holy"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "made known"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        },
+        {
+          "strongs": "H2706",
+          "hebrew": "חֹק",
+          "translit": "chôq",
+          "english": "statutes"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H4872",
+          "hebrew": "מֹשֶׁה",
+          "translit": "Môsheh",
+          "english": "Moses"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "and gave them bread from the sky for their hunger, and brought water out of the rock for them for their thirst, and commanded them that they should go in to possess the land which you had sworn to give them.",
+      "understanding": "וְלֶחֶם מִשָּׁמַיִם נָתַתָּה לָהֶם לִרְעָבָם וּמַיִם מִסֶּלַע, “and gave them bread from the sky for their hunger, and brought water out of the rock for them for their thirst, and commanded them that they should go in to possess the land which you had sworn to give them.” — Bread מִשָּׁמַיִם, from the sky for hunger, water מִסֶּלַע, out of the rock for thirst, and the command to go in and לָרֶשֶׁת, possess the land You נָשָׂאתָ אֶת־יָדְךָ, lifted Your hand to give, a picture of an oath. Every need was answered: food, drink, a future. The verb נָתַתָּה, gave, runs through this prayer like a heartbeat. Count how often God gives in the next twenty verses and how often the people take it for granted; סֶלַע (sela), from the Hebrew rock family: rock; it differs from its sibling צוּר, rock; יָרַשׁ (yarash), from the Hebrew inherit family: possess; it differs from its sibling מוֹרָשָׁה, a heritage, a possession to inherit; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil.",
+      "words": [
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "gave"
+        },
+        {
+          "strongs": "H7458",
+          "hebrew": "רָעָב",
+          "translit": "râʻâb",
+          "english": "hunger"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H5553",
+          "hebrew": "סֶלַע",
+          "translit": "çelaʻ",
+          "english": "rock"
+        },
+        {
+          "strongs": "H6772",
+          "hebrew": "צָמָא",
+          "translit": "tsâmâʼ",
+          "english": "thirst"
+        },
+        {
+          "strongs": "H3423",
+          "hebrew": "יָרַשׁ",
+          "translit": "yârash",
+          "english": "possess"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "sworn"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "sworn"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "“But they and our fathers behaved proudly, hardened their neck, didn’t listen to your commandments,",
+      "understanding": "וְהֵם וַאֲבֹתֵינוּ הֵזִידוּ וַיַּקְשׁוּ, ““But they and our fathers behaved proudly, hardened their neck, didn’t listen to your commandments,” — The turn: וְהֵם וַאֲבֹתֵינוּ, but they, our fathers, הֵזִידוּ, acted arrogantly. The very verb used of the Egyptians in verse 10. Israel became in its turn what it had been rescued from. They וַיַּקְשׁוּ אֶת־עָרְפָּם, hardened their neck, like a stubborn ox, and did not listen. There is no softening and no blaming of circumstances. The most honest sentence a redeemed person can say is that he has done to God what was once done to him; קָשָׁה (qashah), from the Hebrew harden family: hardened; it differs from its sibling קָשֶׁה, hard, severe, stubborn, cruel; שָׁמַע (shama), from the Hebrew hear family: listen; it differs from its sibling שְׁמוּעָה, something heard: a report, news, rumour; מִצְוָה (mitsvah), from the Hebrew law family: commandments; it differs from its sibling תּוֹרָה, instruction, teaching, law.",
+      "words": [
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H2102",
+          "hebrew": "זוּד",
+          "translit": "zûwd",
+          "english": "proudly"
+        },
+        {
+          "strongs": "H7185",
+          "hebrew": "קָשָׁה",
+          "translit": "qâshâh",
+          "english": "hardened"
+        },
+        {
+          "strongs": "H6203",
+          "hebrew": "עֹרֶף",
+          "translit": "ʻôreph",
+          "english": "neck"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "and refused to obey. They weren’t mindful of your wonders that you did among them, but hardened their neck, and in their rebellion appointed a captain to return to their bondage. But you are a God ready to pardon, gracious and merciful, slow to anger, and abundant in loving kindness, and didn’t forsake them.",
+      "understanding": "וַיְמָאֲנוּ לִשְׁמֹעַ וְלֹא־זָכְרוּ … וְאַתָּה אֱלוֹהַּ סְלִיחוֹת חַנּוּן וְרַחוּם, “and refused to obey. They weren’t mindful of your wonders that you did among them, but hardened their neck, and in their rebellion appointed a captain to return to their bondage. But you are a God ready to pardon, gracious and merciful, slow to anger, and abundant in loving kindness, and didn’t forsake them.” — They refused to hear, forgot the wonders, and even appointed a head to return to their slavery; so the wording of Numbers, “Let us make a captain, and let us return into Egypt.” (Numbers 14:4). The WEB’s ‘in their rebellion’ follows the Hebrew; other ancient copies read ‘in Egypt’, a difference of one letter. Then the great ‘but’: וְאַתָּה אֱלוֹהַּ סְלִיחוֹת, You are a God of pardons, חַנּוּן וְרַחוּם, gracious and merciful, slow to anger, abundant in loving kindness. This is the name Yahweh proclaimed to Moses (Exodus 34:6). Against their refusal stands His character; שָׁמַע (shama), from the Hebrew hear family: obey; it differs from its sibling שְׁמוּעָה, something heard: a report, news, rumour; זָכַר (zakar), from the Hebrew remember family: mindful; it differs from its sibling זֵכֶר, a remembrance, a memorial name; פָּלָא (pala), from the Hebrew sign family: wonders; it differs from its sibling פֶּלֶא, a wonder, a miracle; קָשָׁה (qashah), from the Hebrew harden family: hardened; it differs from its sibling קָשֶׁה, hard, severe, stubborn, cruel; שׁוּב (shub), from the Hebrew return family: return; it differs from its sibling תְּשׁוּבָה, a return, a coming back; מְרִי (meri), from the Hebrew rebel family: rebellion; it differs from its sibling מָרַד, to rebel; חַנּוּן (channun), gracious and רַחוּם (rachum), merciful and חֵסֵד (chesed), loving kindness: three members of the Hebrew love family meet here; אַף (aph), from the Hebrew anger family: anger; it differs from its sibling אָנַף, to be angry, to breathe hard through the nose (the root of אַף, nostril/anger); עָזַב (azab), from the Hebrew forsake family: forsake; it differs from its sibling נָטַשׁ, to let go, leave, cast off, abandon; עָשָׂה (asah), from the Hebrew create family: did; it differs from its sibling בָּרָא, to create.",
+      "words": [
+        {
+          "strongs": "H3985",
+          "hebrew": "מָאֵן",
+          "translit": "mâʼên",
+          "english": "refused"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "obey"
+        },
+        {
+          "strongs": "H2142",
+          "hebrew": "זָכַר",
+          "translit": "zâkar",
+          "english": "mindful"
+        },
+        {
+          "strongs": "H6381",
+          "hebrew": "פָּלָא",
+          "translit": "pâlâʼ",
+          "english": "wonders"
+        },
+        {
+          "strongs": "H7185",
+          "hebrew": "קָשָׁה",
+          "translit": "qâshâh",
+          "english": "hardened"
+        },
+        {
+          "strongs": "H6203",
+          "hebrew": "עֹרֶף",
+          "translit": "ʻôreph",
+          "english": "neck"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "return"
+        },
+        {
+          "strongs": "H5659",
+          "hebrew": "עַבְדוּת",
+          "translit": "ʻabdûwth",
+          "english": "bondage"
+        },
+        {
+          "strongs": "H4805",
+          "hebrew": "מְרִי",
+          "translit": "mᵉrîy",
+          "english": "rebellion"
+        },
+        {
+          "strongs": "H433",
+          "hebrew": "אֱלוֹהַּ",
+          "translit": "ʼĕlôwahh",
+          "english": "God"
+        },
+        {
+          "strongs": "H5547",
+          "hebrew": "סְלִיחָה",
+          "translit": "çᵉlîychâh",
+          "english": "pardon"
+        },
+        {
+          "strongs": "H2587",
+          "hebrew": "חַנּוּן",
+          "translit": "channûwn",
+          "english": "gracious"
+        },
+        {
+          "strongs": "H7349",
+          "hebrew": "רַחוּם",
+          "translit": "rachûwm",
+          "english": "merciful"
+        },
+        {
+          "strongs": "H639",
+          "hebrew": "אַף",
+          "translit": "ʼaph",
+          "english": "anger"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "loving kindness"
+        },
+        {
+          "strongs": "H5800",
+          "hebrew": "עָזַב",
+          "translit": "ʻâzab",
+          "english": "forsake"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "Yes, when they had made themselves a molten calf, and said, ‘This is your God who brought you up out of Egypt,’ and had committed awful blasphemies;",
+      "understanding": "אַף כִּי־עָשׂוּ לָהֶם עֵגֶל מַסֵּכָה, “Yes, when they had made themselves a molten calf, and said, ‘This is your God who brought you up out of Egypt,’ and had committed awful blasphemies;” — Even when they עָשׂוּ לָהֶם, made for themselves עֵגֶל מַסֵּכָה, a molten calf and said, This is your God who brought you up from Egypt, and committed great blasphemies. The prayer picks the worst moment, the betrayal at the foot of the mountain while the covenant was still fresh. It does not say ‘a mistake’. It names idolatry and blasphemy. Call your own golden calf by its real name before God; He has heard worse and forgiven it; עָשָׂה (asah), from the Hebrew create family: made; it differs from its sibling בָּרָא, to create; מַסֵּכָה (massekah), from the Hebrew idol family: molten; it differs from its sibling פֶּסֶל, a carved idol, cut from wood or stone.",
+      "words": [
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "made"
+        },
+        {
+          "strongs": "H5695",
+          "hebrew": "עֵגֶל",
+          "translit": "ʻêgel",
+          "english": "calf"
+        },
+        {
+          "strongs": "H4541",
+          "hebrew": "מַסֵּכָה",
+          "translit": "maççêkâh",
+          "english": "molten"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "brought"
+        },
+        {
+          "strongs": "H4714",
+          "hebrew": "מִצְרַיִם",
+          "translit": "Mitsrayim",
+          "english": "Egypt"
+        },
+        {
+          "strongs": "H5007",
+          "hebrew": "נְאָצָה",
+          "translit": "nᵉʼâtsâh",
+          "english": "blasphemies"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "yet you in your manifold mercies didn’t forsake them in the wilderness. The pillar of cloud didn’t depart from over them by day, to lead them in the way; neither did the pillar of fire by night, to show them light, and the way in which they should go.",
+      "understanding": "וְאַתָּה בְּרַחֲמֶיךָ הָרַבִּים לֹא עֲזַבְתָּם, “yet you in your manifold mercies didn’t forsake them in the wilderness. The pillar of cloud didn’t depart from over them by day, to lead them in the way; neither did the pillar of fire by night, to show them light, and the way in which they should go.” — Yet You, in Your בְּרַחֲמֶיךָ, many compassions, לֹא עֲזַבְתָּם בַּמִּדְבָּר, did not forsake them in the wilderness. The pillar did not סָר, turn away from them by day nor the fire by night. This is staggering: the morning after the calf, the cloud was still there. God’s faithfulness to guide did not wait for their faithfulness to follow. It is no licence to wander; it is the only reason wanderers come home; רַחַם (racham), from the Hebrew love family: mercies; it differs from its sibling רֶחֶם, the womb; עָזַב (azab), from the Hebrew forsake family: forsake; it differs from its sibling נָטַשׁ, to let go, leave, cast off, abandon; עָנָן (anan), from the Hebrew cloud family: cloud; it differs from its sibling עָב, a thick, dense cloud; סוּר (sur), from the Hebrew return family: depart; it differs from its sibling שׁוּב, to turn back, return, come home again; אוֹר (or), from the Hebrew darkness family: light; it differs from its sibling אוּרִים, urim, ‘lights’: the oracle kept in the breastplate.",
+      "words": [
+        {
+          "strongs": "H7356",
+          "hebrew": "רַחַם",
+          "translit": "racham",
+          "english": "mercies"
+        },
+        {
+          "strongs": "H5800",
+          "hebrew": "עָזַב",
+          "translit": "ʻâzab",
+          "english": "forsake"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H5982",
+          "hebrew": "עַמּוּד",
+          "translit": "ʻammûwd",
+          "english": "pillar"
+        },
+        {
+          "strongs": "H6051",
+          "hebrew": "עָנָן",
+          "translit": "ʻânân",
+          "english": "cloud"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "depart"
+        },
+        {
+          "strongs": "H784",
+          "hebrew": "אֵשׁ",
+          "translit": "ʼêsh",
+          "english": "fire"
+        },
+        {
+          "strongs": "H215",
+          "hebrew": "אוֹר",
+          "translit": "ʼôwr",
+          "english": "light"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "way"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "You gave also your good Spirit to instruct them, and didn’t withhold your manna from their mouth, and gave them water for their thirst.",
+      "understanding": "וְרוּחֲךָ הַטּוֹבָה נָתַתָּ לְהַשְׂכִּילָם, “You gave also your good Spirit to instruct them, and didn’t withhold your manna from their mouth, and gave them water for their thirst.” — And more: וְרוּחֲךָ הַטּוֹבָה, Your good Spirit You gave לְהַשְׂכִּילָם, to give them insight. Manna You did not withhold from their mouths, water You gave for thirst. To a people that had just rebelled, God kept giving teaching, food and drink. The Spirit is called good, the Instructor as much in the wilderness as later. If you fear that your failures have driven Him off, look at what He kept giving them; רוּחַ (ruach), from the Hebrew spirit family: Spirit; it differs from its sibling נְשָׁמָה, breath; טוֹב (tob), from the Hebrew good family: good; it differs from its sibling טוּב, goodness; שָׂכַל (sakal), from the Hebrew wisdom family: instruct; it differs from its sibling שֶׂכֶל, good sense, insight, understanding.",
+      "words": [
+        {
+          "strongs": "H7307",
+          "hebrew": "רוּחַ",
+          "translit": "rûwach",
+          "english": "Spirit"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "gave"
+        },
+        {
+          "strongs": "H7919",
+          "hebrew": "שָׂכַל",
+          "translit": "sâkal",
+          "english": "instruct"
+        },
+        {
+          "strongs": "H4478",
+          "hebrew": "מָן",
+          "translit": "mân",
+          "english": "manna"
+        },
+        {
+          "strongs": "H4513",
+          "hebrew": "מָנַע",
+          "translit": "mânaʻ",
+          "english": "withhold"
+        },
+        {
+          "strongs": "H6310",
+          "hebrew": "פֶּה",
+          "translit": "peh",
+          "english": "mouth"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H6772",
+          "hebrew": "צָמָא",
+          "translit": "tsâmâʼ",
+          "english": "thirst"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "“Yes, forty years you sustained them in the wilderness. They lacked nothing. Their clothes didn’t grow old, and their feet didn’t swell.",
+      "understanding": "וְאַרְבָּעִים שָׁנָה כִּלְכַּלְתָּם בַּמִּדְבָּר, ““Yes, forty years you sustained them in the wilderness. They lacked nothing. Their clothes didn’t grow old, and their feet didn’t swell.” — וְאַרְבָּעִים שָׁנָה, forty years You sustained them in the wilderness; they lacked nothing; their clothes did not wear out nor their feet swell. The words come from Moses, who said of the same years that God led them to humble them and to teach them that man lives by every word of His mouth (Deuteronomy 8:2–4). Even the discipline was full of provision. Look back over your own dry years. What did not wear out? שָׁנֶה (shaneh), from the Hebrew time family: years; it differs from its sibling עֵת, time, season; שַׂלְמָה (salmah), from the Hebrew garment family: clothes; it differs from its sibling שִׂמְלָה, an outer mantle, a cloak.",
+      "words": [
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H3557",
+          "hebrew": "כּוּל",
+          "translit": "kûwl",
+          "english": "sustained"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H2637",
+          "hebrew": "חָסֵר",
+          "translit": "châçêr",
+          "english": "lacked"
+        },
+        {
+          "strongs": "H8008",
+          "hebrew": "שַׂלְמָה",
+          "translit": "salmâh",
+          "english": "clothes"
+        },
+        {
+          "strongs": "H1086",
+          "hebrew": "בָּלָה",
+          "translit": "bâlâh",
+          "english": "grow old"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "feet"
+        },
+        {
+          "strongs": "H1216",
+          "hebrew": "בָּצֵק",
+          "translit": "bâtsêq",
+          "english": "swell"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Moreover you gave them kingdoms and peoples, which you allotted according to their portions. So they possessed the land of Sihon, even the land of the king of Heshbon, and the land of Og king of Bashan.",
+      "understanding": "וַתִּתֵּן לָהֶם מַמְלָכוֹת וַעֲמָמִים … אֶת־אֶרֶץ סִיחוֹן וְאֶת־אֶרֶץ, “Moreover you gave them kingdoms and peoples, which you allotted according to their portions. So they possessed the land of Sihon, even the land of the king of Heshbon, and the land of Og king of Bashan.” — The wilderness gives way to conquest: kingdoms and peoples, apportioned out; the land of Sihon king of Heshbon and of Og king of Bashan. These were the first victories, east of the Jordan, before Israel ever crossed. God gave earnest money, so to speak, before the full payment. The early answers He has given you are a pledge that He will finish what He promised; מַמְלָכָה (mamlakah), kingdoms and מֶלֶךְ (melek), king: two members of the Hebrew rule family meet here; עַם (am), from the Hebrew nation family: peoples; it differs from its sibling גּוֹי, nation; חָלַק (chalaq), from the Hebrew divide family: allotted; it differs from its sibling בָּדַל, to separate, to set apart; יָרַשׁ (yarash), from the Hebrew inherit family: possessed; it differs from its sibling מוֹרָשָׁה, a heritage, a possession to inherit; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil.",
+      "words": [
+        {
+          "strongs": "H4467",
+          "hebrew": "מַמְלָכָה",
+          "translit": "mamlâkâh",
+          "english": "kingdoms"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H2505",
+          "hebrew": "חָלַק",
+          "translit": "châlaq",
+          "english": "allotted"
+        },
+        {
+          "strongs": "H6285",
+          "hebrew": "פֵּאָה",
+          "translit": "pêʼâh",
+          "english": "portions"
+        },
+        {
+          "strongs": "H3423",
+          "hebrew": "יָרַשׁ",
+          "translit": "yârash",
+          "english": "possessed"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H5511",
+          "hebrew": "סִיחוֹן",
+          "translit": "Çîychôwn",
+          "english": "Sihon"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H2809",
+          "hebrew": "חֶשְׁבּוֹן",
+          "translit": "Cheshbôwn",
+          "english": "Heshbon"
+        },
+        {
+          "strongs": "H5747",
+          "hebrew": "עוֹג",
+          "translit": "ʻÔwg",
+          "english": "Og"
+        },
+        {
+          "strongs": "H1316",
+          "hebrew": "בָּשָׁן",
+          "translit": "Bâshân",
+          "english": "Bashan"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "You also multiplied their children as the stars of the sky, and brought them into the land concerning which you said to their fathers, that they should go in to possess it.",
+      "understanding": "וּבְנֵיהֶם הִרְבִּיתָ כְּכֹכְבֵי הַשָּׁמָיִם, “You also multiplied their children as the stars of the sky, and brought them into the land concerning which you said to their fathers, that they should go in to possess it.” — You הִרְבִּיתָ, multiplied their children like the stars of heaven, and brought them into the land of which You had told their fathers. The stars remember Abraham’s night (Genesis 15:5). The promise that looked impossible to an old childless man was counted out in grandchildren. God’s timescale is longer than one life, yet not one word of it falls; רָבָה (rabah), from the Hebrew multiply family: multiplied; it differs from its sibling רָבַב, to become many, to multiply; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil; יָרַשׁ (yarash), from the Hebrew inherit family: possess; it differs from its sibling מוֹרָשָׁה, a heritage, a possession to inherit.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "children"
+        },
+        {
+          "strongs": "H7235",
+          "hebrew": "רָבָה",
+          "translit": "râbâh",
+          "english": "multiplied"
+        },
+        {
+          "strongs": "H3556",
+          "hebrew": "כּוֹכָב",
+          "translit": "kôwkâb",
+          "english": "stars"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H3423",
+          "hebrew": "יָרַשׁ",
+          "translit": "yârash",
+          "english": "possess"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "“So the children went in and possessed the land, and you subdued before them the inhabitants of the land, the Canaanites, and gave them into their hands, with their kings and the peoples of the land, that they might do with them as they pleased.",
+      "understanding": "וַיָּבֹאוּ הַבָּנִים וַיִּירְשׁוּ, ““So the children went in and possessed the land, and you subdued before them the inhabitants of the land, the Canaanites, and gave them into their hands, with their kings and the peoples of the land, that they might do with them as they pleased.” — So the children went in; You וַתַּכְנַע, subdued the Canaanites before them and gave them into their hands, לַעֲשׂוֹת בָּהֶם כִּרְצוֹנָם, to do with them as they pleased. The verb for subduing is to bring low, to humble. The fathers who feared giants died in the desert; their sons received what was offered. Unbelief can cost a generation its inheritance, and God will still keep His word with the next; יָרַשׁ (yarash), from the Hebrew inherit family: possessed; it differs from its sibling מוֹרָשָׁה, a heritage, a possession to inherit; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil; כָּנַע (kana), from the Hebrew humble family: subdued; it differs from its sibling עָנָו, humble, meek; יָשַׁב (yashab), from the Hebrew dwell family: inhabitants; it differs from its sibling מוֹשָׁב, a seat, a dwelling; מֶלֶךְ (melek), from the Hebrew rule family: kings; it differs from its sibling מָלַךְ, to reign as king, to become king; עַם (am), from the Hebrew nation family: peoples; it differs from its sibling גּוֹי, nation; רָצוֹן (ratson), from the Hebrew accept family: pleased; it differs from its sibling רָצָה, to be pleased with, to accept favourably; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create.",
+      "words": [
+        {
+          "strongs": "H3423",
+          "hebrew": "יָרַשׁ",
+          "translit": "yârash",
+          "english": "possessed"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H3665",
+          "hebrew": "כָּנַע",
+          "translit": "kânaʻ",
+          "english": "subdued"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "inhabitants"
+        },
+        {
+          "strongs": "H3669",
+          "hebrew": "כְּנַעַנִי",
+          "translit": "Kᵉnaʻanîy",
+          "english": "Canaanites"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hands"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "kings"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H7522",
+          "hebrew": "רָצוֹן",
+          "translit": "râtsôwn",
+          "english": "pleased"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "They took fortified cities and a rich land, and possessed houses full of all good things, cisterns dug out, vineyards, and olive groves, and fruit trees in abundance. So they ate, were filled, became fat, and delighted themselves in your great goodness.",
+      "understanding": "וַיִּלְכְּדוּ עָרִים בְּצֻרוֹת וַאֲדָמָה … וַיֹּאכְלוּ וַיִּשְׂבְּעוּ וַיַּשְׁמִינוּ וַיִּתְעַדְּנוּ בְּטוּבְךָ הַגָּדוֹל, “They took fortified cities and a rich land, and possessed houses full of all good things, cisterns dug out, vineyards, and olive groves, and fruit trees in abundance. So they ate, were filled, became fat, and delighted themselves in your great goodness.” — Fortified cities, rich soil, houses full of good things, wells already dug, vineyards, olives, fruit trees. So וַיֹּאכְלוּ וַיִּשְׂבְּעוּ וַיַּשְׁמִינוּ, they ate, were full, grew fat, וַיִּתְעַדְּנוּ, and luxuriated in Your great goodness. The last verb has the sound of Eden. Moses had warned that Jeshurun would grow fat and kick (Deuteronomy 32:15). Prosperity is a harder test than hunger. What has your comfort done to your prayer life? אֲדָמָה (adamah), from the Hebrew earth family: land; it differs from its sibling אֶרֶץ, earth, land; יָרַשׁ (yarash), from the Hebrew inherit family: possessed; it differs from its sibling מוֹרָשָׁה, a heritage, a possession to inherit; טוּב (tub), from the Hebrew good family: good; it differs from its sibling טוֹב, good: pleasant, beautiful, useful, right.",
+      "words": [
+        {
+          "strongs": "H3920",
+          "hebrew": "לָכַד",
+          "translit": "lâkad",
+          "english": "took"
+        },
+        {
+          "strongs": "H5892",
+          "hebrew": "עִיר",
+          "translit": "ʻîyr",
+          "english": "cities"
+        },
+        {
+          "strongs": "H1219",
+          "hebrew": "בָּצַר",
+          "translit": "bâtsar",
+          "english": "fortified"
+        },
+        {
+          "strongs": "H127",
+          "hebrew": "אֲדָמָה",
+          "translit": "ʼădâmâh",
+          "english": "land"
+        },
+        {
+          "strongs": "H3423",
+          "hebrew": "יָרַשׁ",
+          "translit": "yârash",
+          "english": "possessed"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H2898",
+          "hebrew": "טוּב",
+          "translit": "ṭûwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H953",
+          "hebrew": "בּוֹר",
+          "translit": "bôwr",
+          "english": "cisterns"
+        },
+        {
+          "strongs": "H3754",
+          "hebrew": "כֶּרֶם",
+          "translit": "kerem",
+          "english": "vineyards"
+        },
+        {
+          "strongs": "H2132",
+          "hebrew": "זַיִת",
+          "translit": "zayith",
+          "english": "olive"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "ate"
+        },
+        {
+          "strongs": "H7646",
+          "hebrew": "שָׂבַע",
+          "translit": "sâbaʻ",
+          "english": "filled"
+        },
+        {
+          "strongs": "H8080",
+          "hebrew": "שָׁמַן",
+          "translit": "shâman",
+          "english": "fat"
+        },
+        {
+          "strongs": "H5727",
+          "hebrew": "עָדַן",
+          "translit": "ʻâdan",
+          "english": "delighted"
+        },
+        {
+          "strongs": "H2898",
+          "hebrew": "טוּב",
+          "translit": "ṭûwb",
+          "english": "goodness"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "“Nevertheless they were disobedient, and rebelled against you, cast your law behind their back, killed your prophets that testified against them to turn them again to you, and they committed awful blasphemies.",
+      "understanding": "וַיַּמְרוּ וַיִּמְרְדוּ בָּךְ, ““Nevertheless they were disobedient, and rebelled against you, cast your law behind their back, killed your prophets that testified against them to turn them again to you, and they committed awful blasphemies.” — And then, the next word: וַיַּמְרוּ וַיִּמְרְדוּ, they rebelled and revolted. They threw Your law אַחֲרֵי גַוָּם, behind their back, הָרָגוּ, killed Your prophets who הֵעִידוּ, testified against them לַהֲשִׁיבָם, to turn them back to You, and committed great blasphemies. The prophets were sent for return, not to destroy, and were destroyed. To throw God’s word behind your back is not to deny it; it is to arrange never to look at it; מָרָה (marah), disobedient and מָרַד (marad), rebelled: two members of the Hebrew rebel family meet here; תּוֹרָה (torah), from the Hebrew law family: law; it differs from its sibling מִצְוָה, a command, a commandment; נָבִיא (nabi), from the Hebrew prophet family: prophets; it differs from its sibling נָבָא, to prophesy; הָרַג (harag), from the Hebrew kill family: killed; it differs from its sibling נָכָה, to strike, to hit; עוּד (ud), from the Hebrew witness family: testified; it differs from its sibling עֵד, a witness; שׁוּב (shub), from the Hebrew return family: turn; it differs from its sibling תְּשׁוּבָה, a return, a coming back; עָשָׂה (asah), from the Hebrew create family: committed; it differs from its sibling בָּרָא, to create.",
+      "words": [
+        {
+          "strongs": "H4784",
+          "hebrew": "מָרָה",
+          "translit": "mârâh",
+          "english": "disobedient"
+        },
+        {
+          "strongs": "H4775",
+          "hebrew": "מָרַד",
+          "translit": "mârad",
+          "english": "rebelled"
+        },
+        {
+          "strongs": "H7993",
+          "hebrew": "שָׁלַךְ",
+          "translit": "shâlak",
+          "english": "cast"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H1458",
+          "hebrew": "גַּו",
+          "translit": "gav",
+          "english": "back"
+        },
+        {
+          "strongs": "H5030",
+          "hebrew": "נָבִיא",
+          "translit": "nâbîyʼ",
+          "english": "prophets"
+        },
+        {
+          "strongs": "H2026",
+          "hebrew": "הָרַג",
+          "translit": "hârag",
+          "english": "killed"
+        },
+        {
+          "strongs": "H5749",
+          "hebrew": "עוּד",
+          "translit": "ʻûwd",
+          "english": "testified"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "turn"
+        },
+        {
+          "strongs": "H5007",
+          "hebrew": "נְאָצָה",
+          "translit": "nᵉʼâtsâh",
+          "english": "blasphemies"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "committed"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "Therefore you delivered them into the hand of their adversaries, who distressed them. In the time of their trouble, when they cried to you, you heard from heaven; and according to your manifold mercies you gave them saviors who saved them out of the hands of their adversaries.",
+      "understanding": "וַתִּתְּנֵם בְּיַד … יִצְעֲקוּ אֵלֶיךָ וְאַתָּה, “Therefore you delivered them into the hand of their adversaries, who distressed them. In the time of their trouble, when they cried to you, you heard from heaven; and according to your manifold mercies you gave them saviors who saved them out of the hands of their adversaries.” — So You gave them into the hand of adversaries who וַיָּצֵרוּ, pressed them; in the time of their pressure they יִצְעֲקוּ, cried, and You heard from heaven and gave them מוֹשִׁיעִים, saviours who saved them. This is the book of Judges in one verse. The pressure and the adversary share one root: God used the squeeze to bring out the cry. Sometimes distress is His way of getting your voice back; צַר (tsar), from the Hebrew enemy family: adversaries; it differs from its sibling צָרַר, to bind tight, to hem in; יָצַר (yatsar), distressed and צָרָה (tsarah), trouble: two members of the Hebrew afflict family meet here; עֵת (eth), from the Hebrew time family: time; it differs from its sibling יוֹם, day; צָעַק (tsaaq), from the Hebrew cry family: cried; it differs from its sibling צַעֲקָה, an outcry, a cry of distress; שָׁמַע (shama), from the Hebrew hear family: heard; it differs from its sibling שְׁמוּעָה, something heard: a report, news, rumour; רַחַם (racham), from the Hebrew love family: mercies; it differs from its sibling רֶחֶם, the womb; יָשַׁע (yasha), from the Hebrew salvation family: saviors; it differs from its sibling יְשׁוּעָה, salvation, deliverance, victory.",
+      "words": [
+        {
+          "strongs": "H6862",
+          "hebrew": "צַר",
+          "translit": "tsar",
+          "english": "adversaries"
+        },
+        {
+          "strongs": "H3334",
+          "hebrew": "יָצַר",
+          "translit": "yâtsar",
+          "english": "distressed"
+        },
+        {
+          "strongs": "H6256",
+          "hebrew": "עֵת",
+          "translit": "ʻêth",
+          "english": "time"
+        },
+        {
+          "strongs": "H6869",
+          "hebrew": "צָרָה",
+          "translit": "tsârâh",
+          "english": "trouble"
+        },
+        {
+          "strongs": "H6817",
+          "hebrew": "צָעַק",
+          "translit": "tsâʻaq",
+          "english": "cried"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "heard"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "heaven"
+        },
+        {
+          "strongs": "H7356",
+          "hebrew": "רַחַם",
+          "translit": "racham",
+          "english": "mercies"
+        },
+        {
+          "strongs": "H3467",
+          "hebrew": "יָשַׁע",
+          "translit": "yâshaʻ",
+          "english": "saviors"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "But after they had rest, they did evil again before you; therefore left you them in the hands of their enemies, so that they had the dominion over them; yet when they returned, and cried to you, you heard from heaven; and many times you delivered them according to your mercies,",
+      "understanding": "וּכְנוֹחַ לָהֶם … יָשׁוּבוּ לַעֲשׂוֹת רַע לְפָנֶיךָ, “But after they had rest, they did evil again before you; therefore left you them in the hands of their enemies, so that they had the dominion over them; yet when they returned, and cried to you, you heard from heaven; and many times you delivered them according to your mercies,” — But when they וּכְנוֹחַ, had rest, יָשׁוּבוּ לַעֲשׂוֹת רַע, they turned back to do evil. So You left them to their enemies; they returned and cried; You heard; וְתַצִּילֵם, You delivered them, עִתִּים, many times. Rest was the dangerous season every time. The cycle is wearying to read, and the astonishing thing is not that the people kept falling but that God kept answering. Do not say, I have come back too many times. He delivered them many times; נוּחַ (nuach), from the Hebrew rest family: rest; it differs from its sibling מָנוֹחַ, a resting place, a place to settle; שׁוּב (shub), from the Hebrew return family: returned; it differs from its sibling תְּשׁוּבָה, a return, a coming back; עָשָׂה (asah), from the Hebrew create family: did; it differs from its sibling בָּרָא, to create; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling רָעַע, to be evil, to do harm, to treat badly; עָזַב (azab), from the Hebrew forsake family: left; it differs from its sibling נָטַשׁ, to let go, leave, cast off, abandon; אֹיֵב (oyeb), from the Hebrew enemy family: enemies; it differs from its sibling אָיַב, to be an enemy, to be hostile; רָדָה (radah), from the Hebrew rule family: dominion; it differs from its sibling מָשַׁל, to rule, to govern; זָעַק (zaaq), from the Hebrew cry family: cried; it differs from its sibling זַעַק, an outcry, a cry for help; שָׁמַע (shama), from the Hebrew hear family: heard; it differs from its sibling שְׁמוּעָה, something heard: a report, news, rumour; נָצַל (natsal), from the Hebrew salvation family: delivered; it differs from its sibling יְשׁוּעָה, salvation, deliverance, victory; רַחַם (racham), from the Hebrew love family: mercies; it differs from its sibling רֶחֶם, the womb; עֵת (eth), from the Hebrew time family: times; it differs from its sibling יוֹם, day.",
+      "words": [
+        {
+          "strongs": "H5117",
+          "hebrew": "נוּחַ",
+          "translit": "nûwach",
+          "english": "rest"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "returned"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "did"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H5800",
+          "hebrew": "עָזַב",
+          "translit": "ʻâzab",
+          "english": "left"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H7287",
+          "hebrew": "רָדָה",
+          "translit": "râdâh",
+          "english": "dominion"
+        },
+        {
+          "strongs": "H2199",
+          "hebrew": "זָעַק",
+          "translit": "zâʻaq",
+          "english": "cried"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "heard"
+        },
+        {
+          "strongs": "H5337",
+          "hebrew": "נָצַל",
+          "translit": "nâtsal",
+          "english": "delivered"
+        },
+        {
+          "strongs": "H7356",
+          "hebrew": "רַחַם",
+          "translit": "racham",
+          "english": "mercies"
+        },
+        {
+          "strongs": "H6256",
+          "hebrew": "עֵת",
+          "translit": "ʻêth",
+          "english": "times"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "and testified against them, that you might bring them again to your law. Yet they were arrogant, and didn’t listen to your commandments, but sinned against your ordinances (which if a man does, he shall live in them), turned their backs, stiffened their neck, and would not hear.",
+      "understanding": "וַתָּעַד בָּהֶם לַהֲשִׁיבָם אֶל־תּוֹרָתֶךָ, “and testified against them, that you might bring them again to your law. Yet they were arrogant, and didn’t listen to your commandments, but sinned against your ordinances (which if a man does, he shall live in them), turned their backs, stiffened their neck, and would not hear.” — You וַתָּעַד, testified against them to bring them back to Your law. Yet they were arrogant, sinned against Your ordinances, אֲשֶׁר־יַעֲשֶׂה אָדָם וְחָיָה בָהֶם, which if a man does, he shall live in them, and gave וַיִּתְּנוּ כָתֵף סוֹרֶרֶת, a stubborn shoulder, stiffened neck, and would not hear. The bracket quotes Leviticus 18:5, the offer of life. Paul later uses the same words to show that the law’s way of life requires doing (Romans 10:5; Galatians 3:12), and that our hope lies in the One who did it; עוּד (ud), from the Hebrew witness family: testified; it differs from its sibling עֵד, a witness; שׁוּב (shub), from the Hebrew return family: bring; it differs from its sibling תְּשׁוּבָה, a return, a coming back; תּוֹרָה (torah), law and מִצְוָה (mitsvah), commandments: two members of the Hebrew law family meet here; שָׁמַע (shama), from the Hebrew hear family: listen; it differs from its sibling שְׁמוּעָה, something heard: a report, news, rumour; חָטָא (chata), from the Hebrew sin family: sinned; it differs from its sibling חַטָּאָה, sin; מִשְׁפָּט (mishpat), from the Hebrew judge family: ordinances; it differs from its sibling שָׁפַט, to judge, to govern, to put right; אָדָם (adam), from the Hebrew man family: man; it differs from its sibling אִישׁ, man as an individual, a male, a husband; חָיָה (chayah), from the Hebrew life family: live; it differs from its sibling נֶפֶשׁ, soul, living being; סָרַר (sarar), from the Hebrew rebel family: turned; it differs from its sibling סָרָה, turning aside, apostasy; קָשָׁה (qashah), from the Hebrew harden family: stiffened; it differs from its sibling קָשֶׁה, hard, severe, stubborn, cruel; עָשָׂה (asah), from the Hebrew create family: does; it differs from its sibling בָּרָא, to create.",
+      "words": [
+        {
+          "strongs": "H5749",
+          "hebrew": "עוּד",
+          "translit": "ʻûwd",
+          "english": "testified"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "bring"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H2102",
+          "hebrew": "זוּד",
+          "translit": "zûwd",
+          "english": "arrogant"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        },
+        {
+          "strongs": "H2398",
+          "hebrew": "חָטָא",
+          "translit": "châṭâʼ",
+          "english": "sinned"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "ordinances"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "man"
+        },
+        {
+          "strongs": "H2421",
+          "hebrew": "חָיָה",
+          "translit": "châyâh",
+          "english": "live"
+        },
+        {
+          "strongs": "H3802",
+          "hebrew": "כָּתֵף",
+          "translit": "kâthêph",
+          "english": "backs"
+        },
+        {
+          "strongs": "H5637",
+          "hebrew": "סָרַר",
+          "translit": "çârar",
+          "english": "turned"
+        },
+        {
+          "strongs": "H7185",
+          "hebrew": "קָשָׁה",
+          "translit": "qâshâh",
+          "english": "stiffened"
+        },
+        {
+          "strongs": "H6203",
+          "hebrew": "עֹרֶף",
+          "translit": "ʻôreph",
+          "english": "neck"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "hear"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "does"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "Yet many years you put up with them, and testified against them by your Spirit through your prophets. Yet would they not give ear. Therefore you gave them into the hand of the peoples of the lands.",
+      "understanding": "וַתִּמְשֹׁךְ עֲלֵיהֶם שָׁנִים רַבּוֹת … וַתָּעַד בָּם בְּרוּחֲךָ בְּיַד, “Yet many years you put up with them, and testified against them by your Spirit through your prophets. Yet would they not give ear. Therefore you gave them into the hand of the peoples of the lands.” — וַתִּמְשֹׁךְ עֲלֵיהֶם שָׁנִים רַבּוֹת, You drew out over them many years, and testified against them בְּרוּחֲךָ בְּיַד־נְבִיאֶיךָ, by Your Spirit through Your prophets; they would not give ear; so You gave them to the peoples of the lands. The long patience was itself mercy. The exile did not come at the first offence but after centuries of warning. The Spirit spoke through the prophets; to refuse them was to resist Him, as Stephen would tell another generation (Acts 7:51–52); שָׁנֶה (shaneh), from the Hebrew time family: years; it differs from its sibling עֵת, time, season; עוּד (ud), from the Hebrew witness family: testified; it differs from its sibling עֵד, a witness; רוּחַ (ruach), from the Hebrew spirit family: Spirit; it differs from its sibling נְשָׁמָה, breath; נָבִיא (nabi), from the Hebrew prophet family: prophets; it differs from its sibling נָבָא, to prophesy; אָזַן (azan), from the Hebrew hear family: ear; it differs from its sibling אֹזֶן, the ear; עַם (am), from the Hebrew nation family: peoples; it differs from its sibling גּוֹי, nation; אֶרֶץ (erets), from the Hebrew earth family: lands; it differs from its sibling אֲדָמָה, ground, soil.",
+      "words": [
+        {
+          "strongs": "H4900",
+          "hebrew": "מָשַׁךְ",
+          "translit": "mâshak",
+          "english": "put up"
+        },
+        {
+          "strongs": "H8141",
+          "hebrew": "שָׁנֶה",
+          "translit": "shâneh",
+          "english": "years"
+        },
+        {
+          "strongs": "H5749",
+          "hebrew": "עוּד",
+          "translit": "ʻûwd",
+          "english": "testified"
+        },
+        {
+          "strongs": "H7307",
+          "hebrew": "רוּחַ",
+          "translit": "rûwach",
+          "english": "Spirit"
+        },
+        {
+          "strongs": "H5030",
+          "hebrew": "נָבִיא",
+          "translit": "nâbîyʼ",
+          "english": "prophets"
+        },
+        {
+          "strongs": "H238",
+          "hebrew": "אָזַן",
+          "translit": "ʼâzan",
+          "english": "ear"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "gave"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "lands"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "“Nevertheless in your manifold mercies you did not make a full end of them, nor forsake them; for you are a gracious and merciful God.",
+      "understanding": "וּבְרַחֲמֶיךָ הָרַבִּים לֹא־עֲשִׂיתָם כָּלָה, ““Nevertheless in your manifold mercies you did not make a full end of them, nor forsake them; for you are a gracious and merciful God.” — Nevertheless in Your many compassions You did not make עֲשִׂיתָם כָּלָה, a full end of them, nor forsake them, for You are אֵל, a God חַנּוּן וְרַחוּם, gracious and merciful. This is why there is anyone left to pray. The survival of a remnant is not Israel’s achievement; it is God’s restraint. If there is any life left in your faith after what you have done, it is not because it was strong; רַחַם (racham), mercies and חַנּוּן (channun), gracious and רַחוּם (rachum), merciful: three members of the Hebrew love family meet here; עָשָׂה (asah), from the Hebrew create family: make; it differs from its sibling בָּרָא, to create; עָזַב (azab), from the Hebrew forsake family: forsake; it differs from its sibling נָטַשׁ, to let go, leave, cast off, abandon.",
+      "words": [
+        {
+          "strongs": "H7356",
+          "hebrew": "רַחַם",
+          "translit": "racham",
+          "english": "mercies"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "make"
+        },
+        {
+          "strongs": "H3617",
+          "hebrew": "כָּלָה",
+          "translit": "kâlâh",
+          "english": "full end"
+        },
+        {
+          "strongs": "H5800",
+          "hebrew": "עָזַב",
+          "translit": "ʻâzab",
+          "english": "forsake"
+        },
+        {
+          "strongs": "H410",
+          "hebrew": "אֵל",
+          "translit": "ʼêl",
+          "english": "God"
+        },
+        {
+          "strongs": "H2587",
+          "hebrew": "חַנּוּן",
+          "translit": "channûwn",
+          "english": "gracious"
+        },
+        {
+          "strongs": "H7349",
+          "hebrew": "רַחוּם",
+          "translit": "rachûwm",
+          "english": "merciful"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "Now therefore, our God, the great, the mighty, and the awesome God, who keeps covenant and loving kindness, don’t let all the travail seem little before you, that has come on us, on our kings, on our princes, on our priests, on our prophets, on our fathers, and on all your people, since the time of the kings of Assyria to this day.",
+      "understanding": "וְעַתָּה אֱלֹהֵינוּ הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא שׁוֹמֵר הַבְּרִית וְהַחֶסֶד אַל־יִמְעַט לְפָנֶיךָ, “Now therefore, our God, the great, the mighty, and the awesome God, who keeps covenant and loving kindness, don’t let all the travail seem little before you, that has come on us, on our kings, on our princes, on our priests, on our prophets, on our fathers, and on all your people, since the time of the kings of Assyria to this day.” — Now at last the petition, and it is modest. Our God, הַגָּדוֹל, great, הַגִּבּוֹר, mighty, וְהַנּוֹרָא, awesome, שׁוֹמֵר הַבְּרִית וְהַחֶסֶד, keeping covenant and loving kindness: do not let all הַתְּלָאָה, the weariness that has found us seem small to You. Kings, princes, priests, prophets, fathers, people, since the kings of Assyria: everyone has been in it. They do not ask for a throne or for the empire to fall. They ask only that He look. Sometimes that is the whole of a prayer; גִּבּוֹר (gibbor), from the Hebrew power family: mighty; it differs from its sibling גָּבַר, to be strong, to prevail, to rise in strength; יָרֵא (yare), from the Hebrew fear family: awesome; it differs from its sibling מוֹרָא, fear, awe; שָׁמַר (shamar), from the Hebrew keep family: keeps; it differs from its sibling מִשְׁמָר, custody, a guard, a watch; בְּרִית (berith), from the Hebrew oath family: covenant; it differs from its sibling שָׁבַע, to swear, to bind oneself by an oath; חֵסֵד (chesed), from the Hebrew love family: loving kindness; it differs from its sibling חָסִיד, godly, faithful, a ‘covenant-love one’; מֶלֶךְ (melek), kings and שַׂר (sar), princes: two members of the Hebrew rule family meet here; כֹּהֵן (kohen), from the Hebrew priest family: priests; it differs from its sibling כָּהַן, to serve as a priest; נָבִיא (nabi), from the Hebrew prophet family: prophets; it differs from its sibling נָבָא, to prophesy; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; יוֹם (yom), from the Hebrew time family: time; it differs from its sibling עֵת, time, season.",
+      "words": [
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H410",
+          "hebrew": "אֵל",
+          "translit": "ʼêl",
+          "english": "God"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great"
+        },
+        {
+          "strongs": "H1368",
+          "hebrew": "גִּבּוֹר",
+          "translit": "gibbôwr",
+          "english": "mighty"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "awesome"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "keeps"
+        },
+        {
+          "strongs": "H1285",
+          "hebrew": "בְּרִית",
+          "translit": "bᵉrîyth",
+          "english": "covenant"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "loving kindness"
+        },
+        {
+          "strongs": "H4591",
+          "hebrew": "מָעַט",
+          "translit": "mâʻaṭ",
+          "english": "little"
+        },
+        {
+          "strongs": "H8513",
+          "hebrew": "תְּלָאָה",
+          "translit": "tᵉlâʼâh",
+          "english": "travail"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "kings"
+        },
+        {
+          "strongs": "H8269",
+          "hebrew": "שַׂר",
+          "translit": "sar",
+          "english": "princes"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priests"
+        },
+        {
+          "strongs": "H5030",
+          "hebrew": "נָבִיא",
+          "translit": "nâbîyʼ",
+          "english": "prophets"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "time"
+        },
+        {
+          "strongs": "H804",
+          "hebrew": "אַשּׁוּר",
+          "translit": "ʼAshshûwr",
+          "english": "Assyria"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "However you are just in all that has come on us; for you have dealt truly, but we have done wickedly.",
+      "understanding": "וְאַתָּה צַדִּיק עַל כָּל־הַבָּא, “However you are just in all that has come on us; for you have dealt truly, but we have done wickedly.” — Here is the hinge of true confession: וְאַתָּה צַדִּיק, and You are righteous in all that has come upon us, אֱמֶת עָשִׂיתָ, for truth You have done, וַאֲנַחְנוּ הִרְשָׁעְנוּ, and we, we have done wickedly. No ‘but’ after it, no comparison with the Assyrians who did worse. When you can say that God was right and you were wrong without adding anything, repentance has arrived. Say it now about the thing you have been explaining; צַדִּיק (tsaddiq), just and רָשַׁע (rasha), done wickedly: two members of the Hebrew righteous family meet here; אֶמֶת (emeth), from the Hebrew believe family: truly; it differs from its sibling אָמַן, to be firm, trustworthy; עָשָׂה (asah), from the Hebrew create family: dealt; it differs from its sibling בָּרָא, to create.",
+      "words": [
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "just"
+        },
+        {
+          "strongs": "H571",
+          "hebrew": "אֶמֶת",
+          "translit": "ʼemeth",
+          "english": "truly"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "dealt"
+        },
+        {
+          "strongs": "H7561",
+          "hebrew": "רָשַׁע",
+          "translit": "râshaʻ",
+          "english": "done wickedly"
+        }
+      ]
+    },
+    {
+      "v": 34,
+      "text": "Also our kings, our princes, our priests, and our fathers have not kept your law, nor listened to your commandments and your testimonies with which you testified against them.",
+      "understanding": "וְאֶת־מְלָכֵינוּ שָׂרֵינוּ כֹּהֲנֵינוּ וַאֲבֹתֵינוּ לֹא עָשׂוּ תּוֹרָתֶךָ וְלֹא הִקְשִׁיבוּ, “Also our kings, our princes, our priests, and our fathers have not kept your law, nor listened to your commandments and your testimonies with which you testified against them.” — Kings, princes, priests and fathers: the confession goes through every rank of leadership. They did not keep Your law, nor הִקְשִׁיבוּ, give heed to Your commandments and וּלְעֵדְוֺתֶיךָ, testimonies. Leaders are named first because their failure carried others. It is not a way of passing blame downward, since the whole prayer says ‘we’. But whoever leads should notice that his disobedience is counted in the history of those who followed; מֶלֶךְ (melek), kings and שַׂר (sar), princes: two members of the Hebrew rule family meet here; כֹּהֵן (kohen), from the Hebrew priest family: priests; it differs from its sibling כָּהַן, to serve as a priest; תּוֹרָה (torah), law and מִצְוָה (mitsvah), commandments: two members of the Hebrew law family meet here; קָשַׁב (qashab), from the Hebrew hear family: listened; it differs from its sibling שָׁמַע, to hear, listen, obey; עֵדוּת (eduth), testimonies and עוּד (ud), testified: two members of the Hebrew witness family meet here; עָשָׂה (asah), from the Hebrew create family: kept; it differs from its sibling בָּרָא, to create.",
+      "words": [
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "kings"
+        },
+        {
+          "strongs": "H8269",
+          "hebrew": "שַׂר",
+          "translit": "sar",
+          "english": "princes"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priests"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "law"
+        },
+        {
+          "strongs": "H7181",
+          "hebrew": "קָשַׁב",
+          "translit": "qâshab",
+          "english": "listened"
+        },
+        {
+          "strongs": "H4687",
+          "hebrew": "מִצְוָה",
+          "translit": "mitsvâh",
+          "english": "commandments"
+        },
+        {
+          "strongs": "H5715",
+          "hebrew": "עֵדוּת",
+          "translit": "ʻêdûwth",
+          "english": "testimonies"
+        },
+        {
+          "strongs": "H5749",
+          "hebrew": "עוּד",
+          "translit": "ʻûwd",
+          "english": "testified"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "kept"
+        }
+      ]
+    },
+    {
+      "v": 35,
+      "text": "For they have not served you in their kingdom, and in your great goodness that you gave them, and in the large and rich land which you gave before them. They did not turn from their wicked works.",
+      "understanding": "וְהֵם בְּמַלְכוּתָם וּבְטוּבְךָ הָרָב אֲשֶׁר־נָתַתָּ לָהֶם, “For they have not served you in their kingdom, and in your great goodness that you gave them, and in the large and rich land which you gave before them. They did not turn from their wicked works.” — In their own kingdom, in Your great goodness, in the large and rich land, they עֲבָדוּךָ, did not serve You, nor turn from their wicked deeds. They had everything that service needed and did not give it. The complaint of the next verse, that they now serve others, has its root here. We will serve someone; the question is only whether it will be the generous Master or the hard one; מַלְכוּת (malkuth), from the Hebrew rule family: kingdom; it differs from its sibling מָלַךְ, to reign as king, to become king; טוּב (tub), from the Hebrew good family: goodness; it differs from its sibling טוֹב, good: pleasant, beautiful, useful, right; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil; עָבַד (abad), from the Hebrew work family: served; it differs from its sibling עֲבֹדָה, work, service; שׁוּב (shub), from the Hebrew return family: turn; it differs from its sibling תְּשׁוּבָה, a return, a coming back; רַע (ra), from the Hebrew evil family: wicked; it differs from its sibling רָעַע, to be evil, to do harm, to treat badly.",
+      "words": [
+        {
+          "strongs": "H4438",
+          "hebrew": "מַלְכוּת",
+          "translit": "malkûwth",
+          "english": "kingdom"
+        },
+        {
+          "strongs": "H2898",
+          "hebrew": "טוּב",
+          "translit": "ṭûwb",
+          "english": "goodness"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H7342",
+          "hebrew": "רָחָב",
+          "translit": "râchâb",
+          "english": "large"
+        },
+        {
+          "strongs": "H8082",
+          "hebrew": "שָׁמֵן",
+          "translit": "shâmên",
+          "english": "rich"
+        },
+        {
+          "strongs": "H5647",
+          "hebrew": "עָבַד",
+          "translit": "ʻâbad",
+          "english": "served"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "turn"
+        },
+        {
+          "strongs": "H4611",
+          "hebrew": "מַעֲלָל",
+          "translit": "maʻălâl",
+          "english": "works"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "wicked"
+        }
+      ]
+    },
+    {
+      "v": 36,
+      "text": "“Behold, we are servants today, and as for the land that you gave to our fathers to eat its fruit and its good, behold, we are servants in it.",
+      "understanding": "הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים, ““Behold, we are servants today, and as for the land that you gave to our fathers to eat its fruit and its good, behold, we are servants in it.” — הִנֵּה אֲנַחְנוּ הַיּוֹם עֲבָדִים, Behold, we are servants today. In the very land given to their fathers to eat its fruit, they are slaves. Ezra had said the same, calling them bondservants to whom God had still shown loving kindness (Ezra 9:9). The wall is up, the law is read, the feast is kept, and they are not yet free. Honest faith can give thanks for what God has restored and still name what is not yet restored; עֶבֶד (ebed), from the Hebrew servant family: servants; it differs from its sibling עֲבֻדָּה, service; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil; טוּב (tub), from the Hebrew good family: good; it differs from its sibling טוֹב, good: pleasant, beautiful, useful, right; יוֹם (yom), from the Hebrew time family: today; it differs from its sibling עֵת, time, season.",
+      "words": [
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servants"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "gave"
+        },
+        {
+          "strongs": "H1",
+          "hebrew": "אָב",
+          "translit": "ʼâb",
+          "english": "fathers"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H6529",
+          "hebrew": "פְּרִי",
+          "translit": "pᵉrîy",
+          "english": "fruit"
+        },
+        {
+          "strongs": "H2898",
+          "hebrew": "טוּב",
+          "translit": "ṭûwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "today"
+        }
+      ]
+    },
+    {
+      "v": 37,
+      "text": "It yields much increase to the kings whom you have set over us because of our sins. Also they have power over our bodies and over our livestock, at their pleasure, and we are in great distress.",
+      "understanding": "וּתְבוּאָתָהּ מַרְבָּה לַמְּלָכִים, “It yields much increase to the kings whom you have set over us because of our sins. Also they have power over our bodies and over our livestock, at their pleasure, and we are in great distress.” — The land’s rich yield goes לַמְּלָכִים, to the kings You have set over us because of our sins; they rule our גְּוִיֹּתֵינוּ, bodies and our cattle as they please, and we are in וּבְצָרָה גְדוֹלָה, great distress. They had been taxed until they mortgaged their fields (5:4). Even the empire’s hand is ascribed to God’s, which means that God can also loosen it. The prayer does not rebel; it lays the distress before the higher King; רָבָה (rabah), from the Hebrew multiply family: much; it differs from its sibling רָבַב, to become many, to multiply; מֶלֶךְ (melek), kings and מָשַׁל (mashal), power: two members of the Hebrew rule family meet here; חַטָּאָה (chattaah), from the Hebrew sin family: sins; it differs from its sibling חַטָּא, sinner; רָצוֹן (ratson), from the Hebrew accept family: pleasure; it differs from its sibling רָצָה, to be pleased with, to accept favourably; צָרָה (tsarah), from the Hebrew afflict family: distress; it differs from its sibling יָצַר, to be narrow, hemmed in.",
+      "words": [
+        {
+          "strongs": "H8393",
+          "hebrew": "תְּבוּאָה",
+          "translit": "tᵉbûwʼâh",
+          "english": "increase"
+        },
+        {
+          "strongs": "H7235",
+          "hebrew": "רָבָה",
+          "translit": "râbâh",
+          "english": "much"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "kings"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sins"
+        },
+        {
+          "strongs": "H1472",
+          "hebrew": "גְּוִיָּה",
+          "translit": "gᵉvîyâh",
+          "english": "bodies"
+        },
+        {
+          "strongs": "H4910",
+          "hebrew": "מָשַׁל",
+          "translit": "mâshal",
+          "english": "power"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "livestock"
+        },
+        {
+          "strongs": "H7522",
+          "hebrew": "רָצוֹן",
+          "translit": "râtsôwn",
+          "english": "pleasure"
+        },
+        {
+          "strongs": "H6869",
+          "hebrew": "צָרָה",
+          "translit": "tsârâh",
+          "english": "distress"
+        }
+      ]
+    },
+    {
+      "v": 38,
+      "text": "Yet for all this, we make a sure covenant, and write it; and our princes, our Levites, and our priests, seal it.”",
+      "understanding": "וּבְכָל־זֹאת אֲנַחְנוּ כֹּרְתִים אֲמָנָה וְכֹתְבִים, “Yet for all this, we make a sure covenant, and write it; and our princes, our Levites, and our priests, seal it.”” — The Hebrew Bible numbers this verse 10:1, and it belongs to both chapters. וּבְכָל־זֹאת, because of all this, אֲנַחְנוּ כֹּרְתִים אֲמָנָה, we are cutting a firm agreement, writing it, and on the sealed document are our princes, Levites and priests. The word אֲמָנָה comes from the root of Amen and faithfulness. Confession moves to commitment with a signature. Feeling that does not become a resolve written down is soon gone. What will you put your name to today? כָּתַב (kathab), from the Hebrew book family: write; it differs from its sibling כָּתָב, something written, a script or register; חָתַם (chatham), from the Hebrew seal family: seal; it differs from its sibling חוֹתָם, a seal worn on the hand or on a cord; שַׂר (sar), from the Hebrew rule family: princes; it differs from its sibling מָשַׁל, to rule, to govern; כֹּהֵן (kohen), from the Hebrew priest family: priests; it differs from its sibling כָּהַן, to serve as a priest.",
+      "words": [
+        {
+          "strongs": "H3772",
+          "hebrew": "כָּרַת",
+          "translit": "kârath",
+          "english": "make"
+        },
+        {
+          "strongs": "H548",
+          "hebrew": "אֲמָנָה",
+          "translit": "ʼămânâh",
+          "english": "covenant"
+        },
+        {
+          "strongs": "H3789",
+          "hebrew": "כָּתַב",
+          "translit": "kâthab",
+          "english": "write"
+        },
+        {
+          "strongs": "H2856",
+          "hebrew": "חָתַם",
+          "translit": "châtham",
+          "english": "seal"
+        },
+        {
+          "strongs": "H8269",
+          "hebrew": "שַׂר",
+          "translit": "sar",
+          "english": "princes"
+        },
+        {
+          "strongs": "H3881",
+          "hebrew": "לֵוִיִּי",
+          "translit": "Lêvîyîy",
+          "english": "Levites"
+        },
+        {
+          "strongs": "H3548",
+          "hebrew": "כֹּהֵן",
+          "translit": "kôhên",
+          "english": "priests"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Dust on Their Heads",
+      "verseRef": "v. 1-3",
+      "image": "The same square that roared with feasting days ago is grey and still. Coarse sacking scratches necks, fingers lift earth to hair. For three hours a voice reads; for three more the crowd murmurs its own failures and then goes down on its face.",
+      "meaning": "Real repentance takes time, is embodied, and is led by the Word."
+    },
+    {
+      "title": "The Cloud That Did Not Leave",
+      "verseRef": "v. 18-19",
+      "image": "A camp the morning after: ash where the calf was burned, faces that cannot meet each other. Then someone looks up. Above the tents the pillar stands exactly where it stood before, and begins to move.",
+      "meaning": "God’s mercy goes on leading those who have just betrayed Him, so that they can turn and follow."
+    },
+    {
+      "title": "Slaves in the Promised Land",
+      "verseRef": "v. 36-37",
+      "image": "A farmer in his own vineyard loads the best jars onto a cart bearing a foreign seal. He watches it go down the road that his fathers walked in triumph.",
+      "meaning": "Restoration may be real and still incomplete. The ache is carried to God, who set the kings there and can remove them."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Solemn Assembly (v. 1-5)",
+        "body": "Fasting, separation, reading, confession; the Levites call the people to bless God."
+      },
+      {
+        "label": "Creation and Abraham (v. 6-8)",
+        "body": "God alone made and keeps all; He chose Abram and kept His word."
+      },
+      {
+        "label": "Exodus, Sinai and Wilderness (v. 9-21)",
+        "body": "Deliverance, law and provision; rebellion met by pardon."
+      },
+      {
+        "label": "Conquest, Cycles and Prophets (v. 22-31)",
+        "body": "The land given, goodness abused, deliverers sent, patience stretched, a remnant spared."
+      },
+      {
+        "label": "The Petition and Covenant (v. 32-38)",
+        "body": "God is just, we are servants in distress; we make a firm agreement."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "History as Confession",
+        "paragraphs": [
+          "This prayer is a whole Bible in miniature, from the making of the heavens to the day it is prayed. Yet it is not a history lesson. Every stage is told with God as the subject of gracious verbs, He chose, saw, heard, gave, led, bore with, and Israel as the subject of the others, hardened, refused, rebelled, cast behind. The contrast is the confession.",
+          "The pattern repeats so that no one can say it was one bad generation. Grace, forgetting, trouble, cry, rescue, rest, and again. The people praying locate themselves inside it: ‘we have done wickedly’."
+        ]
+      },
+      {
+        "heading": "What They Ask For",
+        "paragraphs": [
+          "After twenty-six verses of memory, the request is only that their hardship not seem small to God. They do not demand independence. They do not even spell out what they want done. They have said that He is righteous and they are not, and they leave the next move to Him.",
+          "That restraint is not resignation. The prayer has been building a case: a God who has pardoned this often, and who did not make a full end when He might have, can be trusted to look again."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: Just and Justifier",
+      "paragraphs": [
+        "The prayer holds together two truths that seem to pull apart: God is righteous in judging, and God is ready to pardon. The gospel shows how. God set Christ forward to demonstrate His righteousness, “that he might himself be just, and the justifier of him who has faith in Jesus.” (Romans 3:26).",
+        "So the Christian confession can be as unsparing as this one and end further on: “Christ redeemed us from the curse of the law, having become a curse for us.” (Galatians 3:13). And “where sin abounded, grace abounded more exceedingly” (Romans 5:20). The promise that the Levites could only hope for is given: “I will put my laws into their mind, I will also write them on their heart.” (Hebrews 8:10)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "mercies",
+      "hebrew": "רַחַם",
+      "translit": "racham",
+      "strongs": "H7356",
+      "verses": "v. 19, 27-28, 31",
+      "insight": "Strong's: “compassion (in the plural); by extension, the womb (as cherishing the fetus); by implication, a maiden” רַחַם (racham), from the Hebrew love family: mercies; it differs from its sibling רֶחֶם, the womb. Compassions, the plural of the word for the womb. The plural piles up: many, manifold. Whenever the prayer turns from Israel’s sin back to God, this is what it finds. There is more compassion in Him than sin in this long history. Set it over your own."
+    },
+    {
+      "english": "forsake",
+      "hebrew": "עָזַב",
+      "translit": "ʻâzab",
+      "strongs": "H5800",
+      "verses": "v. 17, 19, 28, 31",
+      "insight": "Strong's: “to loosen, i.e. relinquish, permit, etc” עָזַב (azab), from the Hebrew forsake family: forsake; it differs from its sibling נָטַשׁ, to let go, leave, cast off, abandon. To loosen, to let go, to leave behind. Three times God did not forsake them, and once He did leave them to their enemies for a season. Discipline is not abandonment. Where He has let you feel what you chose, He has not let go of you."
+    },
+    {
+      "english": "proudly",
+      "hebrew": "זוּד",
+      "translit": "zûwd",
+      "strongs": "H2102",
+      "verses": "v. 10, 16, 29",
+      "insight": "Strong's: “to seethe; figuratively, to be insolent” To seethe or boil, and so to act presumptuously, to overstep. The same verb describes Egypt’s treatment of Israel and Israel’s treatment of God. Pride is not only loud boasting; it is behaving as though the rule did not apply to you."
+    },
+    {
+      "english": "testified",
+      "hebrew": "עוּד",
+      "translit": "ʻûwd",
+      "strongs": "H5749",
+      "verses": "v. 26, 29-30, 34",
+      "insight": "Strong's: “to duplicate or repeat; by implication, to protest, testify (as by reiteration); intensively, to encompass, restore (as a sort of reduplication)” עוּד (ud), from the Hebrew witness family: testified; it differs from its sibling עֵד, a witness. To repeat, to bear witness, to warn solemnly. God did not judge without warning; He witnessed against them again and again to bring them back. Every honest rebuke you have received belongs to that mercy. Which one are you still refusing?"
+    },
+    {
+      "english": "just",
+      "hebrew": "צַדִּיק",
+      "translit": "tsaddîyq",
+      "strongs": "H6662",
+      "verses": "v. 8, 33",
+      "insight": "Strong's: “just” צַדִּיק (tsaddiq), from the Hebrew righteous family: just; it differs from its sibling צְדָקָה, righteousness. Righteous, in the right. It is said of God when He keeps His promise (v. 8) and when He brings judgement (v. 33). Both are the same faithfulness. To justify God in your own trouble is the beginning of being justified by Him."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The Spirit is dealing with the history you tell about yourself: whether God is the hero of it and whether you can say ‘we have done wickedly’ without a clause after it.",
+    "items": [
+      {
+        "title": "Tell It with God as Subject",
+        "body": "Retell your life for ten minutes starting each sentence with ‘You’: You chose, You brought me out, You fed me. Notice how long you can go before you want to defend yourself."
+      },
+      {
+        "title": "Drop the Defence",
+        "body": "Which sin are you still explaining by your circumstances? Say verse 33 over it, in your own words, and stop there."
+      },
+      {
+        "title": "Come Back Again",
+        "body": "Is there a cycle you are ashamed to bring to Him once more? Many times He delivered them. Bring it, and then ask for the means to break it: a confession to a friend, a boundary, a written resolve."
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Comfort Check",
+        "body": "Did you pray more when you had less? What have full cisterns and full houses done to your dependence?"
+      },
+      {
+        "title": "The Warning Check",
+        "body": "Who has testified to you lately, a preacher, a friend, your conscience, and what did you do with it?"
+      },
+      {
+        "title": "The Signature Check",
+        "body": "What resolve have you felt many times and never written?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "A Quarter and a Quarter",
+        "body": "Set aside one hour. Read Nehemiah 9 aloud for half; confess and worship for the other half. Kneel for the last five minutes."
+      },
+      {
+        "title": "Write and Sign",
+        "body": "Write three sentences of commitment that answer your confession. Sign and date them, and give a copy to someone who will ask you about it in a month."
+      }
+    ]
+  },
+  "prayerReflection": "“You are Yahweh, You alone. You made the heavens and You keep me alive. You chose, You saw, You heard, You gave. I have been proud and stiff-necked; I have filled myself on Your goodness and forgotten You. But You are a God of pardons, gracious and merciful, slow to anger, abundant in loving kindness, and You have not forsaken me. You are just in all that has come on me; I have done wickedly. Do not let my weariness seem small to You. Jesus, You bore the curse; write Your law on my heart, and make my word to You firm. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "The Refusal at Kadesh",
+      "ref": "Numbers 14:1-20",
+      "relatedVerses": "v. 16-17",
+      "summary": "Frightened by the spies’ report, the people proposed a captain to lead them back to Egypt. Moses pleaded the very name quoted here, and asked God to pardon according to the greatness of His loving kindness. He did pardon, though that generation did not enter."
+    },
+    {
+      "title": "The Cycle of the Judges",
+      "ref": "Judges 2:11-19",
+      "relatedVerses": "v. 27-28",
+      "summary": "Israel forsook Yahweh, was given to spoilers, groaned, and was saved by a judge, “for it grieved Yahweh because of their groaning” (Judges 2:18). When the judge died they turned back again. Verses 27 and 28 compress those centuries."
+    },
+    {
+      "title": "Stephen’s History",
+      "ref": "Acts 7:1-53",
+      "relatedVerses": "v. 7-30",
+      "summary": "Another long retelling from Abraham onward ends in a charge: “As your fathers did, so you do.” (Acts 7:51). The Levites turned that history on themselves and were heard; Stephen’s hearers turned on him."
+    }
+  ]
+}

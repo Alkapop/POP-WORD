@@ -3412,7 +3412,7 @@
         "prevailed",
         "victory"
       ],
-      "intro": "Zechariah 4:6 sets two Hebrew strength-words against the Spirit: ‘Not by might, nor by power’.",
+      "intro": "Zechariah 4:6 sets two Hebrew strength-words against the Spirit: ‘Not by might, nor by power’. תֹּקֶף (toqeph) is weight and authority, the force behind a royal or written word (Esther 9:29; 10:2).",
       "members": [
         {
           "strongs": "H2428",
@@ -3479,6 +3479,12 @@
           "sense": "חָזֵק (chazeq) — strong, growing strong; the adjective of חָזַק.",
           "anchor": "2 Samuel 3:1",
           "en": "stronger"
+        },
+        {
+          "strongs": "H8633",
+          "sense": "Might, force; the authority that makes a word stand.",
+          "anchor": "Esther 9:29",
+          "en": "authority"
         }
       ]
     },
@@ -3897,7 +3903,13 @@
           "strongs": "H4427",
           "sense": "To reign as king, to become king.",
           "anchor": "Genesis 36:31",
-          "en": "reigned"
+          "en": "reigned",
+          "other": {
+            "en": [
+              "consulted"
+            ],
+            "gloss": "to take counsel, to deliberate (a verb spelled the same way)"
+          }
         },
         {
           "strongs": "H7989",
@@ -8749,7 +8761,13 @@
           "strongs": "H5800",
           "sense": "עָזַב (azav) — to leave, forsake, abandon; also to let go, leave behind.",
           "anchor": "1 Samuel 8:8",
-          "en": "forsaken"
+          "en": "forsaken",
+          "other": {
+            "en": [
+              "fortified"
+            ],
+            "gloss": "to restore or pave a wall (a verb spelled the same way)"
+          }
         },
         {
           "strongs": "H5203",
@@ -9234,7 +9252,7 @@
         "dances",
         "rejoiced"
       ],
-      "intro": "Hebrew has a whole choir of joy words. שָׂמַח (samach) is to be glad, to brighten up — Aaron ‘will be glad in his heart’ (Exodus 4:14); its noun שִׂמְחָה (simchah) is gladness, festive joy, ‘mirth’ (Genesis 31:27). שׂוּשׂ (sus) is to be bright, cheerful, exultant. גִּיל (gil) is to spin round, to leap with joy. רָנַן (ranan) is to shout or sing aloud for joy, and רִנָּה (rinnah) is the ringing cry. Zephaniah gathers them as God Himself rejoices: ‘He will rejoice over you with joy… He will rejoice over you with singing’ (Zephaniah 3:17).",
+      "intro": "Hebrew has a whole choir of joy words. שָׂמַח (samach) is to be glad, to brighten up — Aaron ‘will be glad in his heart’ (Exodus 4:14); its noun שִׂמְחָה (simchah) is gladness, festive joy, ‘mirth’ (Genesis 31:27). שׂוּשׂ (sus) is to be bright, cheerful, exultant. גִּיל (gil) is to spin round, to leap with joy. רָנַן (ranan) is to shout or sing aloud for joy, and רִנָּה (rinnah) is the ringing cry. Zephaniah gathers them as God Himself rejoices: ‘He will rejoice over you with joy… He will rejoice over you with singing’ (Zephaniah 3:17). שָׂשׂוֹן (sason) is exultant joy, heard with gladness when a people is spared (Esther 8:16–17).",
       "members": [
         {
           "strongs": "H8055",
@@ -9307,6 +9325,12 @@
           "sense": "פָּזַז (pazaz) — to leap, to spring about for joy.",
           "anchor": "2 Samuel 6:16",
           "en": "leaping"
+        },
+        {
+          "strongs": "H8342",
+          "sense": "Joy, exultation.",
+          "anchor": "Esther 8:16",
+          "en": "joy"
         }
       ]
     },
@@ -10222,7 +10246,7 @@
         "delivered",
         "deliverance"
       ],
-      "intro": "יָשַׁע (yasha) is to save, to deliver into a wide, safe place: ‘Yahweh saved Israel that day out of the hand of the Egyptians’ (Exodus 14:30). יְשׁוּעָה (yeshuah) is salvation, deliverance, victory — the noun: ‘I have waited for your salvation, Yahweh’ (49:18); ‘He has become my salvation’ (Exodus 15:2). The name Joshua — and Jesus — comes from this root: ‘Yahweh saves’. נָצַל (natsal) is to snatch away, to rescue out of someone’s grasp: Moses ‘delivered’ Reuel’s daughters from the shepherds (Exodus 2:19), and God says ‘I have come down to deliver them out of the hand of the Egyptians’ (Exodus 3:8). Yasha opens a wide safe space; natsal pulls out of danger.",
+      "intro": "יָשַׁע (yasha) is to save, to deliver into a wide, safe place: ‘Yahweh saved Israel that day out of the hand of the Egyptians’ (Exodus 14:30). יְשׁוּעָה (yeshuah) is salvation, deliverance, victory — the noun: ‘I have waited for your salvation, Yahweh’ (49:18); ‘He has become my salvation’ (Exodus 15:2). The name Joshua — and Jesus — comes from this root: ‘Yahweh saves’. נָצַל (natsal) is to snatch away, to rescue out of someone’s grasp: Moses ‘delivered’ Reuel’s daughters from the shepherds (Exodus 2:19), and God says ‘I have come down to deliver them out of the hand of the Egyptians’ (Exodus 3:8). Yasha opens a wide safe space; natsal pulls out of danger. הַצָּלָה (hatsalah) is a snatching out of danger, the deliverance Mordecai was sure would come (Esther 4:14).",
       "members": [
         {
           "strongs": "H3444",
@@ -10271,6 +10295,12 @@
           "sense": "חָלַץ (chalats) — to draw out, pull off; to rescue, to deliver.",
           "anchor": "2 Samuel 22:20",
           "en": "delivered"
+        },
+        {
+          "strongs": "H2020",
+          "sense": "Rescue, deliverance.",
+          "anchor": "Esther 4:14",
+          "en": "deliverance"
         }
       ]
     },
@@ -10398,7 +10428,7 @@
         "light",
         "give light"
       ],
-      "intro": "Hebrew has a cluster of words for darkness, set against light. חֹשֶׁךְ (choshekh) is darkness — the darkness over the deep (Genesis 1:2) and the plague that ‘may be felt’ (Exodus 10:21); its verb חָשַׁךְ (chashakh) is to grow dark, to darken (10:15). חֲשֵׁכָה (chashekhah) is a great darkness, a horror of darkness (Genesis 15:12). אֲפֵלָה (aphelah) is deep gloom, ‘thick darkness’ (Exodus 10:22). עֲרָפֶל (araphel) is the dense cloud-darkness where God is (Exodus 20:21). Their opposite is אוֹר (or), light — God’s first creation (Genesis 1:3), and what Israel had ‘in their dwellings’ while Egypt sat in the dark (Exodus 10:23).",
+      "intro": "Hebrew has a cluster of words for darkness, set against light. חֹשֶׁךְ (choshekh) is darkness — the darkness over the deep (Genesis 1:2) and the plague that ‘may be felt’ (Exodus 10:21); its verb חָשַׁךְ (chashakh) is to grow dark, to darken (10:15). חֲשֵׁכָה (chashekhah) is a great darkness, a horror of darkness (Genesis 15:12). אֲפֵלָה (aphelah) is deep gloom, ‘thick darkness’ (Exodus 10:22). עֲרָפֶל (araphel) is the dense cloud-darkness where God is (Exodus 20:21). Their opposite is אוֹר (or), light — God’s first creation (Genesis 1:3), and what Israel had ‘in their dwellings’ while Egypt sat in the dark (Exodus 10:23). אוֹרָה (orah), a sister word of אוֹר, is the light of relief and gladness (Esther 8:16).",
       "members": [
         {
           "strongs": "H2822",
@@ -10459,6 +10489,18 @@
           "sense": "מַאֲפֵל (maaphel) — thick darkness, something opaque; the cloud-darkness God put between Israel and Egypt at the sea.",
           "anchor": "Joshua 24:7",
           "en": "darkness"
+        },
+        {
+          "strongs": "H219",
+          "sense": "Light, brightness; relief and joy after distress.",
+          "anchor": "Esther 8:16",
+          "en": "light",
+          "other": {
+            "en": [
+              "herbs"
+            ],
+            "gloss": "green plants gathered for food (the same letters, a plant)"
+          }
         }
       ]
     },
@@ -10838,7 +10880,7 @@
         "scepter",
         "staff"
       ],
-      "intro": "Hebrew uses the word for a rod or staff to mean a tribe — the branch of a family, marked by its leader’s staff. שֵׁבֶט (shevet) is a rod, a sceptre, and a tribe: ‘The scepter will not depart from Judah’ (49:10); ‘one of the tribes of Israel’ (49:16). מַטֶּה (matteh) is a staff — Judah’s staff left with Tamar (38:18) — and later also a tribe. The sceptre of rule and the staff of identity belong together.",
+      "intro": "Hebrew uses the word for a rod or staff to mean a tribe — the branch of a family, marked by its leader’s staff. שֵׁבֶט (shevet) is a rod, a sceptre, and a tribe: ‘The scepter will not depart from Judah’ (49:10); ‘one of the tribes of Israel’ (49:16). מַטֶּה (matteh) is a staff — Judah’s staff left with Tamar (38:18) — and later also a tribe. The sceptre of rule and the staff of identity belong together. In Esther, שַׁרְבִיט (sharvit) is the Persian king’s golden sceptre, held out to spare a life (Esther 4:11).",
       "members": [
         {
           "strongs": "H7626",
@@ -10851,6 +10893,12 @@
           "sense": "A staff, a rod; a branch; a tribe.",
           "anchor": "Genesis 38:18",
           "en": "staff"
+        },
+        {
+          "strongs": "H8275",
+          "sense": "A royal sceptre, the rod a king holds out.",
+          "anchor": "Esther 4:11",
+          "en": "scepter"
         }
       ]
     },
@@ -13477,6 +13525,30 @@
             "strongs": "H7679",
             "gloss": "to grow"
           }
+        }
+      ]
+    },
+    {
+      "id": "crown-hebrew",
+      "name": "Crown",
+      "lang": "Hebrew",
+      "english": [
+        "crown",
+        "crowned"
+      ],
+      "intro": "English ‘crown’ stands for more than one Hebrew word. כֶּתֶר (kether) is the Persian court’s royal crown, found in the Old Testament only in Esther (1:11; 2:17; 6:8). עֲטָרָה (atarah) is a crown or wreath, from a verb meaning to encircle: the crown taken in David’s day (2 Samuel 12:30) and Mordecai’s great crown of gold (Esther 8:15). A third word, נֵזֶר (nezer), the crown of one set apart, belongs with the Nazirite words.",
+      "members": [
+        {
+          "strongs": "H3804",
+          "sense": "A royal crown, the headdress of a Persian king or queen.",
+          "anchor": "Esther 2:17",
+          "en": "crown"
+        },
+        {
+          "strongs": "H5850",
+          "sense": "A crown or wreath that encircles the head.",
+          "anchor": "Esther 8:15",
+          "en": "crown"
         }
       ]
     }
