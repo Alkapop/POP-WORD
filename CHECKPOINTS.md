@@ -1292,8 +1292,8 @@ Master Introduction, all ten chapters and the Final Review are there.
 - **Written:** Master Introduction, every chapter with a note on each verse, Final Review. Road Ahead: Psalms and
   Proverbs, whose WEB text is now in `sources/bible/`.
 - **Read a second time:** all 42 chapters, by a reader other than the writer (chapters 1–2 by the session that ran
-  the writers). Every batch needed corrections. The Master Introduction was read once by that session. The Final
-  Review has had no second reader.
+  the writers). Every batch needed corrections. The Master Introduction and Final Review were then deepened (about
+  2,750 and 3,600 words) and read by a second reader, who corrected both.
 - **Passed:** `check-all.sh` on all 49 books.
 - **Also changed:** new families (death, grave, lion, gold, path, snare, worm) and many other-sense entries;
   `build/backfill-families.mjs` added a family sentence to older notes; five older quote references reworded;

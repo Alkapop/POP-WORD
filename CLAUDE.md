@@ -31,6 +31,15 @@ breakpoints, A−/A+ scaling, JS/CSS conventions, lexicon shape). Read it before
     evidence ('Ner named his son Kish…' with the verses), never 'the text does not settle it'.
 - Scripture is the exact WEB text from `sources/bible/<book>-<ch>.json`.
 
+## Depth from Job onward (the owner's standing instruction)
+These books are critical: depth and quality come before speed. Job is the yardstick, counted in English words:
+- **Chapter study:** about 7,000, with verse notes of about 180 (short chapters come out nearer 4,000).
+- **Master Introduction:** 2,500 or more. Besides the format's sections: the book's shape, its voices, how to read
+  it, and where a reader in trouble should turn.
+- **Final Review:** 3,500 or more, with the map walking through the argument, five themes and five steps.
+- **Every document gets a second reader** who did not write it, introductions and reviews included.
+Depth means more that is true and useful, never padding. Say what was measured and checked.
+
 ## Quotation rules (the verifier enforces them)
 - Double quotes “…” are only for **exact WEB text**, each followed by its own reference
   `(Book C:V)` or `(C:V)` / `(v. N)`. Split combined references (“Ephesians 2:1, 5” → two quotes).
