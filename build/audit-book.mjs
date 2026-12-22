@@ -76,7 +76,7 @@ for (const f of files) {
     const id = l.strongs.split(' ')[0];
     if (!id.startsWith('H')) continue;
     const def = String(DICT[id]?.strongs_def ?? '').trim().replace(/^\{|\}$/g, '').replace(/[.;]\s*$/, '');
-    if (!l.insight.startsWith(`Strong's: “${def}”`)) say('strongs', `${ch} lexicon ${id} ${l.hebrew}`);
+    if (!['', '.', ';'].some(end => l.insight.startsWith(`Strong's: “${def}${end}”`))) say('strongs', `${ch} lexicon ${id} ${l.hebrew}`);
   }
 }
 

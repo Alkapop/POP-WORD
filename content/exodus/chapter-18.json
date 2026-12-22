@@ -142,7 +142,7 @@
     {
       "v": 3,
       "text": "and her two sons. The name of one son was Gershom, for Moses said, “I have lived as a foreigner in a foreign land”.",
-      "understanding": "גֵּר הָיִיתִי בְּאֶרֶץ נָכְרִיָּה, “and her two sons. The name of one son was Gershom, for Moses said, “I have lived as a foreigner in a foreign land”.” — שְׁנַיִם, two; בֵּן, sons, son; שֵׁם, name; אֶחָד, one; גֵּרְשֹׁם, Gershom; מֹשֶׁה, Moses; two words from the Hebrew sojourn family: גֵּר (ger), from the Hebrew sojourn family: lived as a foreigner — a resident alien; נׇכְרִי (nokhri), from the Hebrew sojourn family: foreign; אֶרֶץ (erets), from the Hebrew earth family: land. The words of 2:22.",
+      "understanding": "גֵּר הָיִיתִי בְּאֶרֶץ נָכְרִיָּה, “and her two sons. The name of one son was Gershom, for Moses said, “I have lived as a foreigner in a foreign land”.” — שְׁנַיִם, two; בֵּן, sons, son; שֵׁם, name; אֶחָד, one; גֵּרְשֹׁם, Gershom; two words from the Hebrew sojourn family: גֵּר (ger), from the Hebrew sojourn family: lived as a foreigner — a resident alien; נׇכְרִי (nokhri), from the Hebrew sojourn family: foreign; אֶרֶץ (erets), from the Hebrew earth family: land. The words of 2:22.",
       "words": [
         {
           "strongs": "H8147",
@@ -173,12 +173,6 @@
           "hebrew": "גֵּרְשֹׁם",
           "translit": "Gêrᵉshôm",
           "english": "Gershom"
-        },
-        {
-          "strongs": "H4872",
-          "hebrew": "מֹשֶׁה",
-          "translit": "Môsheh",
-          "english": "Moses"
         },
         {
           "strongs": "H1616",
@@ -843,7 +837,7 @@
     {
       "v": 14,
       "text": "When Moses’ father-in-law saw all that he did to the people, he said, “What is this thing that you do for the people? Why do you sit alone, and all the people stand around you from morning to evening?”",
-      "understanding": "מַדּוּעַ אַתָּה יוֹשֵׁב לְבַדֶּךָ, “When Moses’ father-in-law saw all that he did to the people, he said, “What is this thing that you do for the people? Why do you sit alone, and all the people stand around you from morning to evening?”” — מֹשֶׁה, Moses’; חָתַן, father-in-law; רָאָה, saw; עָשָׂה (asah), from the Hebrew create family: did, do; עַם (am), from the Hebrew nation family: people — three times; דָּבָר (davar), from the Hebrew word family: thing; יָשַׁב, sit; בַּד, alone — the key word; עָמַד, stand; בֹּקֶר, morning; עֶרֶב, evening. רָאָה (raah) is from the Hebrew see family: to see, look, perceive, consider; also to see to, provide. יָשַׁב (yashav) is from the Hebrew dwell family: to sit, to stay, to live, to dwell; the everyday word for settling down in a place.",
+      "understanding": "מַדּוּעַ אַתָּה יוֹשֵׁב לְבַדֶּךָ, “When Moses’ father-in-law saw all that he did to the people, he said, “What is this thing that you do for the people? Why do you sit alone, and all the people stand around you from morning to evening?”” — מֹשֶׁה, Moses’; חָתַן, father-in-law; רָאָה, saw; עָשָׂה (asah), from the Hebrew create family: did, do; עַם (am), from the Hebrew nation family: people — three times; דָּבָר (davar), from the Hebrew word family: thing; יָשַׁב, sit; בַּד, alone — the key word; נָצַב (natsab), stand; בֹּקֶר, morning; עֶרֶב, evening. רָאָה (raah) is from the Hebrew see family: to see, look, perceive, consider; also to see to, provide. יָשַׁב (yashav) is from the Hebrew dwell family: to sit, to stay, to live, to dwell; the everyday word for settling down in a place.",
       "words": [
         {
           "strongs": "H4872",
@@ -894,9 +888,9 @@
           "english": "alone"
         },
         {
-          "strongs": "H5975",
-          "hebrew": "עָמַד",
-          "translit": "ʻâmad",
+          "strongs": "H5324",
+          "hebrew": "נָצַב",
+          "translit": "nâtsab",
           "english": "stand"
         },
         {

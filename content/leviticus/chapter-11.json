@@ -1642,7 +1642,7 @@
     {
       "v": 39,
       "text": "“‘If any animal, of which you may eat, dies; he who touches its carcass shall be unclean until the evening.",
-      "understanding": "וְכִי יָמוּת מִן־הַבְּהֵמָה, ““‘If any animal, of which you may eat, dies; he who touches its carcass shall be unclean until the evening.” — בְּהֵמָה, animal; אָכַל, eat; מוּת, dies — even a clean animal that dies naturally defiles; נָגַע, touches; נְבֵלָה, carcass; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; עֶרֶב, evening.",
+      "understanding": "וְכִי יָמוּת מִן־הַבְּהֵמָה, ““‘If any animal, of which you may eat, dies; he who touches its carcass shall be unclean until the evening.” — בְּהֵמָה, animal; אׇכְלָה (oklah), eat; מוּת, dies — even a clean animal that dies naturally defiles; נָגַע, touches; נְבֵלָה, carcass; טָמֵא (tame), from the Hebrew clean family: unclean — the verb; עֶרֶב, evening.",
       "words": [
         {
           "strongs": "H929",
@@ -1651,9 +1651,9 @@
           "english": "animal"
         },
         {
-          "strongs": "H398",
-          "hebrew": "אָכַל",
-          "translit": "ʼâkal",
+          "strongs": "H402",
+          "hebrew": "אׇכְלָה",
+          "translit": "ʼoklâh",
           "english": "eat"
         },
         {

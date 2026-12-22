@@ -252,7 +252,7 @@
     {
       "v": 5,
       "text": "He cast four rings for the four ends of brass grating, to be places for the poles.",
-      "understanding": "וַיִּצֹק אַרְבַּע טַבָּעֹת, “He cast four rings for the four ends of brass grating, to be places for the poles.” — יָצַק, cast; אַרְבַּע, four — twice; טַבַּעַת, rings; קָצָה, ends; מַכְבֵּר, grating; נְחֹשֶׁת, brass; בַּיִת, places; בַּד, poles.",
+      "understanding": "וַיִּצֹק אַרְבַּע טַבָּעֹת, “He cast four rings for the four ends of brass grating, to be places for the poles.” — יָצַק, cast; אַרְבַּע, four — twice; טַבַּעַת, rings; קְצָת (qetsath), ends; מַכְבֵּר, grating; נְחֹשֶׁת, brass; בַּיִת, places; בַּד, poles.",
       "words": [
         {
           "strongs": "H3332",
@@ -273,9 +273,9 @@
           "english": "rings"
         },
         {
-          "strongs": "H7098",
-          "hebrew": "קָצָה",
-          "translit": "qâtsâh",
+          "strongs": "H7117",
+          "hebrew": "קְצָת",
+          "translit": "qᵉtsâth",
           "english": "ends"
         },
         {

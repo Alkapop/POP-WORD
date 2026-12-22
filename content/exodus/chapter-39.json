@@ -258,7 +258,7 @@
     {
       "v": 5,
       "text": "The skillfully woven band that was on it, with which to fasten it on, was of the same piece, like its work; of gold, of blue, purple, scarlet, and fine twined linen; as Yahweh commanded Moses.",
-      "understanding": "וְחֵשֶׁב אֲפֻדָּתוֹ, “The skillfully woven band that was on it, with which to fasten it on, was of the same piece, like its work; of gold, of blue, purple, scarlet, and fine twined linen; as Yahweh commanded Moses.” — חֵשֶׁב, skillfully woven band; אָפַד, fasten; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; זָהָב, gold; תְּכֵלֶת, blue; אַרְגָּמָן, purple; שָׁנִי, scarlet; שֵׁשׁ, fine; שָׁזַר, twined; יְהֹוָה, from the god-names family: Yahweh; צָוָה, commanded; מֹשֶׁה, Moses — the second time.",
+      "understanding": "וְחֵשֶׁב אֲפֻדָּתוֹ, “The skillfully woven band that was on it, with which to fasten it on, was of the same piece, like its work; of gold, of blue, purple, scarlet, and fine twined linen; as Yahweh commanded Moses.” — חֵשֶׁב, skillfully woven band; אֵפֻדָּה (ephuddah), fasten; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; זָהָב, gold; תְּכֵלֶת, blue; אַרְגָּמָן, purple; שָׁנִי, scarlet; שֵׁשׁ, fine; שָׁזַר, twined; יְהֹוָה, from the god-names family: Yahweh; צָוָה, commanded; מֹשֶׁה, Moses — the second time.",
       "words": [
         {
           "strongs": "H2805",
@@ -267,9 +267,9 @@
           "english": "skillfully woven band"
         },
         {
-          "strongs": "H640",
-          "hebrew": "אָפַד",
-          "translit": "ʼâphad",
+          "strongs": "H642",
+          "hebrew": "אֵפֻדָּה",
+          "translit": "ʼêphuddâh",
           "english": "fasten"
         },
         {
@@ -605,7 +605,7 @@
     {
       "v": 10,
       "text": "They set in it four rows of stones. A row of ruby, topaz, and beryl was the first row;",
-      "understanding": "וַיְמַלְאוּ־בוֹ אַרְבָּעָה טוּרֵי אָבֶן, “They set in it four rows of stones. A row of ruby, topaz, and beryl was the first row;” — מָלֵא, set; אַרְבַּע, four; טוּר, rows, row — three times; אֶבֶן, stones; אֹדֶם, ruby; פִּטְדָה, topaz; בָּרֶקֶת, beryl; רִאשׁוֹן, first — as 28:17.",
+      "understanding": "וַיְמַלְאוּ־בוֹ אַרְבָּעָה טוּרֵי אָבֶן, “They set in it four rows of stones. A row of ruby, topaz, and beryl was the first row;” — מָלֵא, set; אַרְבַּע, four; טוּר, rows, row — three times; אֶבֶן, stones; אֹדֶם, ruby; פִּטְדָה, topaz; בָּרֶקֶת, beryl; אֶחָד, the ‘one’ row, the first — as 28:17.",
       "words": [
         {
           "strongs": "H4390",
@@ -650,9 +650,9 @@
           "english": "beryl"
         },
         {
-          "strongs": "H7223",
-          "hebrew": "רִאשׁוֹן",
-          "translit": "riʼshôwn",
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
           "english": "first"
         }
       ]
