@@ -315,12 +315,6 @@
           "english": "juniper"
         },
         {
-          "strongs": "H6086",
-          "hebrew": "עֵץ",
-          "translit": "ʻêts",
-          "english": "tree"
-        },
-        {
           "strongs": "H4397",
           "hebrew": "מֲלְאָךְ",
           "translit": "mălʼâk",
@@ -349,12 +343,12 @@
     {
       "v": 6,
       "text": "He looked, and behold, there was at his head a cake baked on the coals, and a jar of water. He ate and drank, and lay down again.",
-      "understanding": "עֻגַת רְצָפִים וְצַפַּחַת מָיִם, “He looked, and behold, there was at his head a cake baked on the coals, and a jar of water. He ate and drank, and lay down again.” — A cake (עֻגָה) baked on hot stones and a jar (צַפַּחַת) of water: the same cake and jar words as the widow of Zarephath (17:12-13). God feeds His tired prophet as he once fed him through her; רָאָה (raah), from the Hebrew see family: looked; it differs from its sibling נָבַט, to look intently, gaze at, regard; שָׁכַב (shakab), from the Hebrew sleep family: lay down; it differs from its sibling יָשֵׁן, to sleep; שׁוּב (shub), from the Hebrew return family: again; it differs from its sibling סוּר, to turn aside, turn off the way, depart from.",
+      "understanding": "עֻגַת רְצָפִים וְצַפַּחַת מָיִם, “He looked, and behold, there was at his head a cake baked on the coals, and a jar of water. He ate and drank, and lay down again.” — A cake (עֻגָה) baked on hot stones and a jar (צַפַּחַת) of water: the same cake and jar words as the widow of Zarephath (17:12-13). God feeds His tired prophet as he once fed him through her; it differs from its sibling נָבַט, to look intently, gaze at, regard; שָׁכַב (shakab), from the Hebrew sleep family: lay down; it differs from its sibling יָשֵׁן, to sleep; שׁוּב (shub), from the Hebrew return family: again; it differs from its sibling סוּר, to turn aside, turn off the way, depart from; נָבַט (nabat), from the Hebrew see family: looked; it differs from its sibling רָאָה, to see, look, perceive, consider.",
       "words": [
         {
-          "strongs": "H7200",
-          "hebrew": "רָאָה",
-          "translit": "râʼâh",
+          "strongs": "H5027",
+          "hebrew": "נָבַט",
+          "translit": "nâbaṭ",
           "english": "looked"
         },
         {
@@ -556,7 +550,7 @@
     {
       "v": 9,
       "text": "He came to a cave there, and camped there; and behold, Yahweh’s word came to him, and he said to him, “What are you doing here, Elijah?”",
-      "understanding": "וַיָּבֹא־שָׁם אֶל־הַמְּעָרָה, “He came to a cave there, and camped there; and behold, Yahweh’s word came to him, and he said to him, “What are you doing here, Elijah?”” — יְהֹוָה, from the god-names family: Yahweh; ‘The cave’, with the article: perhaps the very cleft where Moses was hidden while God’s glory passed by (Exodus 33:22). He לוּן, lodged, there. ‘What are you doing here, Elijah?’ God’s question invites him to speak, not to be accused; לוּן (lun), from the Hebrew grumble family: camped; it differs from its sibling תְּלוּנָה, a grumbling, murmuring complaint; דָּבָר (dabar), from the Hebrew word family: word; it differs from its sibling אִמְרָה, a saying, an utterance, speech.",
+      "understanding": "וַיָּבֹא־שָׁם אֶל־הַמְּעָרָה, “He came to a cave there, and camped there; and behold, Yahweh’s word came to him, and he said to him, “What are you doing here, Elijah?”” — יְהֹוָה, from the god-names family: Yahweh; ‘The cave’, with the article: perhaps the very cleft where Moses was hidden while God’s glory passed by (Exodus 33:22). He לוּן, lodged, there. ‘What are you doing here, Elijah?’ God’s question invites him to speak, not to be accused; לוּן (lun), camped: here in its other sense, to lodge, to stay the night, not the Hebrew grumble family’s ‘to grumble, murmur’; דָּבָר (dabar), from the Hebrew word family: word; it differs from its sibling אִמְרָה, a saying, an utterance, speech.",
       "words": [
         {
           "strongs": "H935",
@@ -1331,12 +1325,6 @@
       "text": "Elisha left the oxen, and ran after Elijah, and said, “Let me please kiss my father and my mother, and then I will follow you.” He said to him, “Go back again; for what have I done to you?”",
       "understanding": "אֶשְּׁקָה־נָּא לְאָבִי וּלְאִמִּי, “Elisha left the oxen, and ran after Elijah, and said, “Let me please kiss my father and my mother, and then I will follow you.”\nHe said to him, “Go back again; for what have I done to you?”” — Elisha runs after him: ‘Let me please kiss (נָשַׁק) my father and my mother’. Elijah’s reply, ‘Go back again; for what have I done to you?’, leaves the choice with him: the call is God’s, the answer must be his own; עָזַב (azab), from the Hebrew forsake family: left; it differs from its sibling נָטַשׁ, to let go, leave, cast off, abandon; שׁוּב (shub), from the Hebrew return family: Go back; it differs from its sibling סוּר, to turn aside, turn off the way, depart from; עָשָׂה (asah), from the Hebrew create family: done; it differs from its sibling בָּרָא, to create.",
       "words": [
-        {
-          "strongs": "H477",
-          "hebrew": "אֱלִישָׁע",
-          "translit": "ʼĔlîyshâʻ",
-          "english": "Elisha"
-        },
         {
           "strongs": "H5800",
           "hebrew": "עָזַב",

@@ -171,9 +171,9 @@
       "understanding": "רְבֻעִים שָׁקֶף, “All the doors and posts were made square with beams: and window was facing window in three ranks.” — The doors and posts were רָבַע, squared, with framed beams. The building speaks of order and symmetry, the outward form of wisdom.",
       "words": [
         {
-          "strongs": "H1817",
-          "hebrew": "דֶּלֶת",
-          "translit": "deleth",
+          "strongs": "H6607",
+          "hebrew": "פֶּתַח",
+          "translit": "pethach",
           "english": "doors"
         },
         {
@@ -279,7 +279,7 @@
     {
       "v": 8,
       "text": "His house where he was to dwell, the other court within the porch, was of the like work. He made also a house for Pharaoh’s daughter (whom Solomon had taken as wife), like this porch.",
-      "understanding": "וּבַיִת יַעֲשֶׂה לְבַת־פַּרְעֹה, “His house where he was to dwell, the other court within the porch, was of the like work. He made also a house for Pharaoh’s daughter (whom Solomon had taken as wife), like this porch.” — Behind the hall lay Solomon’s private house where he was to יָשַׁב, dwell, and a separate house for Pharaoh’s daughter. She is mentioned for the third time (3:1); 2 Chronicles 8:11 says Solomon moved her because the places of the ark were holy. The Egyptian alliance keeps its quiet place in the story. מַעֲשֶׂה, work; יָשַׁב (yashab), from the Hebrew dwell family: dwell; it differs from its sibling שָׁכַן, to settle, to dwell, to abide; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; it differs from its sibling מְלָאכָה, work, a task or craft; אִשָּׁה (ishshah), from the Hebrew man family: wife; it differs from its sibling אָדָם, man, humanity, a human being.",
+      "understanding": "וּבַיִת יַעֲשֶׂה לְבַת־פַּרְעֹה, “His house where he was to dwell, the other court within the porch, was of the like work. He made also a house for Pharaoh’s daughter (whom Solomon had taken as wife), like this porch.” — Behind the hall lay Solomon’s private house where he was to יָשַׁב, dwell, and a separate house for Pharaoh’s daughter. She is mentioned for the third time (3:1); 2 Chronicles 8:11 says Solomon moved her because the places of the ark were holy. The Egyptian alliance keeps its quiet place in the story. מַעֲשֶׂה, work; יָשַׁב (yashab), from the Hebrew dwell family: dwell; it differs from its sibling שָׁכַן, to settle, to dwell, to abide; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; it differs from its sibling מְלָאכָה, work, a task or craft; it differs from its sibling אָדָם, man, humanity, a human being.",
       "words": [
         {
           "strongs": "H1004",
@@ -334,12 +334,6 @@
           "hebrew": "לָקַח",
           "translit": "lâqach",
           "english": "taken"
-        },
-        {
-          "strongs": "H802",
-          "hebrew": "אִשָּׁה",
-          "translit": "ʼishshâh",
-          "english": "wife"
         }
       ]
     },
@@ -481,12 +475,6 @@
           "hebrew": "אֶרֶז",
           "translit": "ʼerez",
           "english": "cedar"
-        },
-        {
-          "strongs": "H6086",
-          "hebrew": "עֵץ",
-          "translit": "ʻêts",
-          "english": "wood"
         }
       ]
     },
@@ -618,9 +606,9 @@
           "english": "Naphtali"
         },
         {
-          "strongs": "H6865",
-          "hebrew": "צֹר",
-          "translit": "Tsôr",
+          "strongs": "H6876",
+          "hebrew": "צֹרִי",
+          "translit": "Tsôrîy",
           "english": "Tyre"
         },
         {
@@ -1017,9 +1005,9 @@
       "understanding": "אֶת־הַיָּם מוּצָק, “He made the molten sea of ten cubits from brim to brim, round in shape. Its height was five cubits; and a line of thirty cubits encircled it.” — ‘The molten sea’: a huge cast-bronze basin, יָם, sea, about 4.5 metres across. For priests to wash (2 Chronicles 4:6), it replaced the tabernacle’s basin (Exodus 30:18). Ten across and thirty round is a builder’s round figure (the true value of π gives about 31.4); likely the circumference was measured below the flared brim. The sea may also picture God’s rule over the waters of chaos. קַו, line; שָׂפָה (saphah), from the Hebrew language family: brim; it differs from its sibling לָשׁוֹן, tongue, language. סָבַב (sabab) is from the Hebrew return family: to turn around, go around, surround; to turn something back or about.",
       "words": [
         {
-          "strongs": "H3332",
-          "hebrew": "יָצַק",
-          "translit": "yâtsaq",
+          "strongs": "H4165",
+          "hebrew": "מוּצָק",
+          "translit": "mûwtsâq",
           "english": "molten"
         },
         {
@@ -1330,9 +1318,9 @@
           "english": "axles"
         },
         {
-          "strongs": "H7272",
-          "hebrew": "רֶגֶל",
-          "translit": "regel",
+          "strongs": "H6471",
+          "hebrew": "פַּעַם",
+          "translit": "paʻam",
           "english": "feet"
         },
         {
@@ -1441,9 +1429,9 @@
           "english": "chariot"
         },
         {
-          "strongs": "H5633",
-          "hebrew": "סֶרֶן",
-          "translit": "çeren",
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
           "english": "axles"
         },
         {
@@ -1472,9 +1460,9 @@
       "understanding": "אַרְבַּע כְּתֵפוֹת, “There were four supports at the four corners of each base. Its supports were of the base itself.” — Four supports at the corners, cast as part of the base itself.",
       "words": [
         {
-          "strongs": "H6285",
-          "hebrew": "פֵּאָה",
-          "translit": "pêʼâh",
+          "strongs": "H6438",
+          "hebrew": "פִּנָּה",
+          "translit": "pinnâh",
           "english": "corners"
         },
         {
