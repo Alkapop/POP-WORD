@@ -73,10 +73,21 @@
   "37:6 H2472": "the noun ‘dream’; the data files it under the verb’s number"
  },
  "deuteronomy": {
-  "33:2 opening": "the text writes one word and reads it as two"
+  "33:2 opening": "the text writes one word and reads it as two",
+  "33:7 H7378": "the WEB reads רָב as ‘contend’; the data files it under רַב",
+  "34:3 H5899": "Strong’s gives the whole name one number; the text writes its parts"
  },
  "judges": {
-  "18:30 opening": "the note quotes the WEB’s reading, which differs from the Masoretic words here (Moses)"
+  "18:30 opening": "the note quotes the WEB’s reading, which differs from the Masoretic words here (Moses)",
+  "1:16 H5899": "Strong’s gives the whole name one number; the text writes its parts",
+  "1:36 H4608": "Strong’s gives the whole name one number; the text writes its parts",
+  "3:13 H5899": "Strong’s gives the whole name one number; the text writes its parts",
+  "5:13 H3381": "יְרַד, ‘came down’; the data files it under רָדָה",
+  "9:6 H1037": "Strong’s gives the whole name one number; the text writes its parts",
+  "9:20 H1037": "Strong’s gives the whole name one number; the text writes its parts",
+  "13:25 H4265": "Strong’s gives the whole name one number; the text writes its parts",
+  "18:17 H6459": "פֶּסֶל; the data files it under פְּסִיל",
+  "18:30 H4872": "the WEB follows the reading ‘Moses’; the Hebrew letters read Manasseh"
  },
  "1samuel": {
   "6:4 opening": "the note quotes the written form (ketiv); the text reads another beside it"
@@ -103,5 +114,12 @@
   "22:41 H1116": "the data files the two words as the place name Bamoth Baal (H1120)",
   "22:41 H1168": "the data files the two words as the place name Bamoth Baal (H1120)",
   "34:10 H8376": "the form is listed under תָּאָה by some lexicons and under אָוָה by others"
+ },
+ "joshua": {
+  "3:11 H113": "אֲדוֹן, ‘lord of all the earth’; the data files it under אֲדֹנָי",
+  "3:13 H113": "אֲדוֹן, ‘lord of all the earth’; the data files it under אֲדֹנָי",
+  "5:14 H113": "‘my lord’; the data files it under אֲדֹנָי",
+  "13:30 H2334": "Strong’s gives the whole name one number; the text writes its parts",
+  "15:3 H4608": "Strong’s gives the whole name one number; the text writes its parts"
  }
 }

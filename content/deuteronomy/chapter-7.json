@@ -398,12 +398,12 @@
     {
       "v": 7,
       "text": "Yahweh didn’t set his love on you, nor choose you, because you were more in number than any people; for you were the fewest of all peoples:",
-      "understanding": "לֹא מֵרֻבְּכֶם … חָשַׁק יְהוָה בָּכֶם, “Yahweh didn’t set his love on you, nor choose you, because you were more in number than any people; for you were the fewest of all peoples:” — רָבַב (ravav), from the Hebrew multiply family: more — ‘were greater in number’; עַם (am), from the Hebrew nation family: people — and peoples; חָשַׁק, set his love — ‘was attached to’, the love that clings; יְהֹוָה, from the god-names family: Yahweh; בָּחַר (bachar), from the Hebrew choose family: choose; מְעַט, fewest. Grace is unexplained by its object: God did not choose the biggest, but the smallest. חָשַׁק (chashaq) is from the Hebrew desire family: to be attached to, to set one’s love or desire on; to long for.",
+      "understanding": "לֹא מֵרֻבְּכֶם … חָשַׁק יְהוָה בָּכֶם, “Yahweh didn’t set his love on you, nor choose you, because you were more in number than any people; for you were the fewest of all peoples:” — רֹב (rov), from the Hebrew multiply family: more — ‘because of your greater number’; עַם (am), from the Hebrew nation family: people — and peoples; חָשַׁק, set his love — ‘was attached to’, the love that clings; יְהֹוָה, from the god-names family: Yahweh; בָּחַר (bachar), from the Hebrew choose family: choose; מְעַט, fewest. Grace is unexplained by its object: God did not choose the biggest, but the smallest. חָשַׁק (chashaq) is from the Hebrew desire family: to be attached to, to set one’s love or desire on; to long for.",
       "words": [
         {
-          "strongs": "H7231",
-          "hebrew": "רָבַב",
-          "translit": "râbab",
+          "strongs": "H7230",
+          "hebrew": "רֹב",
+          "translit": "rôb",
           "english": "more"
         },
         {
@@ -776,7 +776,7 @@
     {
       "v": 13,
       "text": "He will love you, bless you, and multiply you. He will also bless the fruit of your body and the fruit of your ground, your grain and your new wine and your oil, the increase of your livestock and the young of your flock, in the land which he swore to your fathers to give you.",
-      "understanding": "וַאֲהֵבְךָ וּבֵרַכְךָ וְהִרְבֶּךָ, “He will love you, bless you, and multiply you. He will also bless the fruit of your body and the fruit of your ground, your grain and your new wine and your oil, the increase of your livestock and the young of your flock, in the land which he swore to your fathers to give you.” — אָהַב (ahav), from the Hebrew love family: love; בָּרַךְ (barakh), from the Hebrew bless family: bless — twice; רָבָה (ravah), from the Hebrew multiply family: multiply; פְּרִי, fruit — twice; בֶּטֶן, body — ‘womb’; אֲדָמָה (adamah), from the Hebrew earth family: ground — and אֶרֶץ (erets), from the Hebrew earth family: land; דָּגָן, grain; תִּירוֹשׁ (tirosh), from the Hebrew wine family: new wine; יִצְהָר, oil; שֶׁגֶר, increase — calves; עַשְׁתְּרָה, young — lambs: the very word for the goddess Astarte, now simply ‘offspring’: fertility belongs to Yahweh, not to Baal's consort; צֹאן, flock; בְּהֵמָה, livestock; שָׁבַע (shava), from the Hebrew oath family: swore; אָב, fathers; נָתַן, give.",
+      "understanding": "וַאֲהֵבְךָ וּבֵרַכְךָ וְהִרְבֶּךָ, “He will love you, bless you, and multiply you. He will also bless the fruit of your body and the fruit of your ground, your grain and your new wine and your oil, the increase of your livestock and the young of your flock, in the land which he swore to your fathers to give you.” — אָהַב (ahav), from the Hebrew love family: love; בָּרַךְ (barakh), from the Hebrew bless family: bless — twice; רָבָה (ravah), from the Hebrew multiply family: multiply; פְּרִי, fruit — twice; בֶּטֶן, body — ‘womb’; אֲדָמָה (adamah), from the Hebrew earth family: ground; דָּגָן, grain; תִּירוֹשׁ (tirosh), from the Hebrew wine family: new wine; יִצְהָר, oil; שֶׁגֶר, increase — calves; עַשְׁתְּרָה, young — lambs: the very word for the goddess Astarte, now simply ‘offspring’: fertility belongs to Yahweh, not to Baal's consort; צֹאן, flock; אֶלֶף (eleph), livestock; שָׁבַע (shava), from the Hebrew oath family: swore; אָב, fathers; נָתַן, give.",
       "words": [
         {
           "strongs": "H157",
@@ -839,9 +839,9 @@
           "english": "increase"
         },
         {
-          "strongs": "H929",
-          "hebrew": "בְּהֵמָה",
-          "translit": "bᵉhêmâh",
+          "strongs": "H504",
+          "hebrew": "אֶלֶף",
+          "translit": "ʼeleph",
           "english": "livestock"
         },
         {
@@ -855,12 +855,6 @@
           "hebrew": "צֹאן",
           "translit": "tsôʼn",
           "english": "flock"
-        },
-        {
-          "strongs": "H776",
-          "hebrew": "אֶרֶץ",
-          "translit": "ʼerets",
-          "english": "land"
         },
         {
           "strongs": "H7650",
@@ -885,7 +879,7 @@
     {
       "v": 14,
       "text": "You will be blessed above all peoples. There won’t be male or female barren among you, or among your livestock.",
-      "understanding": "בָּרוּךְ תִּהְיֶה מִכָּל־הָעַמִּים, “You will be blessed above all peoples. There won’t be male or female barren among you, or among your livestock.” — בָּרַךְ (barakh), from the Hebrew bless family: blessed; עַם (am), from the Hebrew nation family: peoples; זָכָר, male; עָקָר, barren — and female; בְּהֵמָה, livestock. Canaan sought fertility from Baal; God gives it to those who serve Him.",
+      "understanding": "בָּרוּךְ תִּהְיֶה מִכָּל־הָעַמִּים, “You will be blessed above all peoples. There won’t be male or female barren among you, or among your livestock.” — בָּרַךְ (barakh), from the Hebrew bless family: blessed; עַם (am), from the Hebrew nation family: peoples; עָקָר, barren — and female; בְּהֵמָה, livestock. Canaan sought fertility from Baal; God gives it to those who serve Him.",
       "words": [
         {
           "strongs": "H1288",
@@ -898,12 +892,6 @@
           "hebrew": "עַם",
           "translit": "ʻam",
           "english": "peoples"
-        },
-        {
-          "strongs": "H2145",
-          "hebrew": "זָכָר",
-          "translit": "zâkâr",
-          "english": "male"
         },
         {
           "strongs": "H6135",

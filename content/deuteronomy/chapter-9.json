@@ -986,19 +986,13 @@
     {
       "v": 13,
       "text": "Furthermore Yahweh spoke to me, saying, “I have seen this people, and behold, it is a stiff-necked people.",
-      "understanding": "עַם־קְשֵׁה־עֹרֶף הוּא, “Furthermore Yahweh spoke to me, saying, “I have seen this people, and behold, it is a stiff-necked people.” — יְהֹוָה, from the god-names family: Yahweh; דָּבַר, spoke; אָמַר, saying; רָאָה, seen; עַם (am), from the Hebrew nation family: people — twice; הִנֵּה, behold; קָשֶׁה (qasheh), from the Hebrew harden family: stiff; עֹרֶף, necked. רָאָה (raah) is from the Hebrew see family: to see, look, perceive, consider; also to see to, provide.",
+      "understanding": "עַם־קְשֵׁה־עֹרֶף הוּא, “Furthermore Yahweh spoke to me, saying, “I have seen this people, and behold, it is a stiff-necked people.” — יְהֹוָה, from the god-names family: Yahweh; אָמַר, saying; רָאָה, seen; עַם (am), from the Hebrew nation family: people — twice; הִנֵּה, behold; קָשֶׁה (qasheh), from the Hebrew harden family: stiff; עֹרֶף, necked. רָאָה (raah) is from the Hebrew see family: to see, look, perceive, consider; also to see to, provide.",
       "words": [
         {
           "strongs": "H3068",
           "hebrew": "יְהֹוָה",
           "translit": "Yᵉhôvâh",
           "english": "Yahweh"
-        },
-        {
-          "strongs": "H1696",
-          "hebrew": "דָבַר",
-          "translit": "dâbar",
-          "english": "spoke"
         },
         {
           "strongs": "H559",
@@ -1973,7 +1967,7 @@
     {
       "v": 28,
       "text": "lest the land you brought us out from say, ‘Because Yahweh was not able to bring them into the land which he promised to them, and because he hated them, he has brought them out to kill them in the wilderness.’",
-      "understanding": "מִבִּלְתִּי יְכֹלֶת יְהוָה, “lest the land you brought us out from say, ‘Because Yahweh was not able to bring them into the land which he promised to them, and because he hated them, he has brought them out to kill them in the wilderness.’” — אֶרֶץ (erets), from the Hebrew earth family: land — twice; יָצָא, brought … out — twice; אָמַר, say; בִּלְתִּי, not; יָכֹל, able; יְהֹוָה, from the god-names family: Yahweh; בּוֹא, bring; דָּבַר, promised; שָׂנֵא (sane), from the Hebrew hate family: hated; מוּת, kill; מִדְבָּר, wilderness. Moses appeals to God's reputation among the nations (Exodus 32:12).",
+      "understanding": "מִבְּלִי יְכֹלֶת יְהוָה, “lest the land you brought us out from say, ‘Because Yahweh was not able to bring them into the land which he promised to them, and because he hated them, he has brought them out to kill them in the wilderness.’” — אֶרֶץ (erets), from the Hebrew earth family: land — twice; יָצָא, brought … out — twice; אָמַר, say; בְּלִי (beli), not; יָכֹל, able; יְהֹוָה, from the god-names family: Yahweh; בּוֹא, bring; דָּבַר, promised; שִׂנְאָה (sinah), from the Hebrew hate family: hated; מוּת, kill; מִדְבָּר, wilderness. Moses appeals to God's reputation among the nations (Exodus 32:12).",
       "words": [
         {
           "strongs": "H776",
@@ -1994,9 +1988,9 @@
           "english": "say"
         },
         {
-          "strongs": "H1115",
-          "hebrew": "בִּלְתִּי",
-          "translit": "biltîy",
+          "strongs": "H1097",
+          "hebrew": "בְּלִי",
+          "translit": "bᵉlîy",
           "english": "not"
         },
         {
@@ -2024,9 +2018,9 @@
           "english": "promised"
         },
         {
-          "strongs": "H8130",
-          "hebrew": "שָׂנֵא",
-          "translit": "sânêʼ",
+          "strongs": "H8135",
+          "hebrew": "שִׂנְאָה",
+          "translit": "sinʼâh",
           "english": "hated"
         },
         {

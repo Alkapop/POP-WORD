@@ -99,12 +99,12 @@
     {
       "v": 2,
       "text": "It is eleven days’ journey from Horeb by the way of Mount Seir to Kadesh Barnea.",
-      "understanding": "אַחַד עָשָׂר יוֹם מֵחֹרֵב, “It is eleven days’ journey from Horeb by the way of Mount Seir to Kadesh Barnea.” — עַשְׁתֵּי, eleven; יוֹם (yom), from the Hebrew time family: days; חֹרֵב, Horeb — Deuteronomy's name for Sinai; דֶּרֶךְ, way; הַר, Mount; שֵׂעִיר, Seir; קָדֵשׁ בַּרְנֵעַ, Kadesh Barnea. The quiet sting: an eleven-day walk took forty years (v. 3). Unbelief turned a short road into a long one.",
+      "understanding": "אַחַד עָשָׂר יוֹם מֵחֹרֵב, “It is eleven days’ journey from Horeb by the way of Mount Seir to Kadesh Barnea.” — עָשָׂר (asar), eleven; יוֹם (yom), from the Hebrew time family: days; חֹרֵב, Horeb — Deuteronomy's name for Sinai; דֶּרֶךְ, way; הַר, Mount; שֵׂעִיר, Seir; קָדֵשׁ בַּרְנֵעַ, Kadesh Barnea. The quiet sting: an eleven-day walk took forty years (v. 3). Unbelief turned a short road into a long one.",
       "words": [
         {
-          "strongs": "H6249",
-          "hebrew": "עַשְׁתֵּי",
-          "translit": "ʻashtêy",
+          "strongs": "H6240",
+          "hebrew": "עָשָׂר",
+          "translit": "ʻâsâr",
           "english": "eleven"
         },
         {
@@ -1528,7 +1528,7 @@
     {
       "v": 27,
       "text": "You murmured in your tents, and said, “Because Yahweh hated us, he has brought us out of the land of Egypt, to deliver us into the hand of the Amorites, to destroy us.",
-      "understanding": "וַתֵּרָגְנוּ בְאָהֳלֵיכֶם, “You murmured in your tents, and said, “Because Yahweh hated us, he has brought us out of the land of Egypt, to deliver us into the hand of the Amorites, to destroy us.” — רָגַן (ragan), from the Hebrew grumble family: murmured — muttered complaint behind closed doors, unlike לוּן, the open grumbling of Numbers 14; אֹהֶל (ohel), from the Hebrew dwell family: tents; יְהֹוָה, from the god-names family: Yahweh; שָׂנֵא (sane), from the Hebrew hate family: hated — the lie at the root of unbelief; יָצָא, brought … out; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt; נָתַן, deliver; יָד, hand; אֱמֹרִי, Amorites; שָׁמַד (shamad), from the Hebrew destroy family: destroy. They turned the Exodus, God's great act of love, into a plot of hatred.",
+      "understanding": "וַתֵּרָגְנוּ בְאָהֳלֵיכֶם, “You murmured in your tents, and said, “Because Yahweh hated us, he has brought us out of the land of Egypt, to deliver us into the hand of the Amorites, to destroy us.” — רָגַן (ragan), from the Hebrew grumble family: murmured — muttered complaint behind closed doors, unlike לוּן, the open grumbling of Numbers 14; אֹהֶל (ohel), from the Hebrew dwell family: tents; יְהֹוָה, from the god-names family: Yahweh; שִׂנְאָה (sinah), from the Hebrew hate family: hated — the lie at the root of unbelief; יָצָא, brought … out; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt; נָתַן, deliver; יָד, hand; אֱמֹרִי, Amorites; שָׁמַד (shamad), from the Hebrew destroy family: destroy. They turned the Exodus, God's great act of love, into a plot of hatred.",
       "words": [
         {
           "strongs": "H7279",
@@ -1549,9 +1549,9 @@
           "english": "Yahweh"
         },
         {
-          "strongs": "H8130",
-          "hebrew": "שָׂנֵא",
-          "translit": "sânêʼ",
+          "strongs": "H8135",
+          "hebrew": "שִׂנְאָה",
+          "translit": "sinʼâh",
           "english": "hated"
         },
         {
