@@ -51,7 +51,7 @@
     {
       "v": 2,
       "text": "Now, behold, the king walks before you. I am old and gray-headed. Behold, my sons are with you. I have walked before you from my youth to this day.",
-      "understanding": "וַאֲנִי זָקַנְתִּי וָשַׂבְתִּי, “Now, behold, the king walks before you. I am old and gray-headed. Behold, my sons are with you. I have walked before you from my youth to this day.” — מֶלֶךְ (melekh), from the Hebrew rule family: king; הָלַךְ, walks — and ‘walked’: the king walks before them now, as Samuel has walked all his life; זָקֵן, old; שֵׂיבָה, gray-headed; בֵּן, sons — with you: Samuel no longer defends them; נַעַר (naar), from the Hebrew children family: youth — the boy of chapter 3; it differs from יֶלֶד, a child; יוֹם (yom), from the Hebrew time family: day.",
+      "understanding": "וַאֲנִי זָקַנְתִּי וָשַׂבְתִּי, “Now, behold, the king walks before you. I am old and gray-headed. Behold, my sons are with you. I have walked before you from my youth to this day.” — מֶלֶךְ (melekh), from the Hebrew rule family: king; הָלַךְ, walks — and ‘walked’: the king walks before them now, as Samuel has walked all his life; זָקֵן, old; שִׂיב (sib), gray-headed; בֵּן, sons — with you: Samuel no longer defends them; נַעַר (naar), from the Hebrew children family: youth — the boy of chapter 3; it differs from יֶלֶד, a child; יוֹם (yom), from the Hebrew time family: day.",
       "words": [
         {
           "strongs": "H4428",
@@ -72,9 +72,9 @@
           "english": "old"
         },
         {
-          "strongs": "H7872",
-          "hebrew": "שֵׂיבָה",
-          "translit": "sêybâh",
+          "strongs": "H7867",
+          "hebrew": "שִׂיב",
+          "translit": "sîyb",
           "english": "gray-headed"
         },
         {
@@ -1399,7 +1399,7 @@
     {
       "v": 24,
       "text": "Only fear Yahweh, and serve him in truth with all your heart; for consider what great things he has done for you.",
-      "understanding": "וַעֲבַדְתֶּם אֹתוֹ בֶּאֱמֶת, “Only fear Yahweh, and serve him in truth with all your heart; for consider what great things he has done for you.” — יְהֹוָה, from the god-names family: Yahweh; יָרֵא (yare), from the Hebrew fear family: fear; יְהוָה; עָבַד (avad), from the Hebrew work family: serve; אֱמֶת (emet), from the Hebrew believe family: truth — faithfulness, reliability; it differs from its sibling אָמַן, to believe; לֵבָב (levav), from the Hebrew heart family: heart; רָאָה, consider — ‘see’; גָּדַל, great things — ‘how He has done great things’; עָשָׂה (asah), from the Hebrew create family: done. רָאָה (raah) is from the Hebrew see family: to see, look, perceive, consider; also to see to, provide.",
+      "understanding": "וַעֲבַדְתֶּם אֹתוֹ בֶּאֱמֶת, “Only fear Yahweh, and serve him in truth with all your heart; for consider what great things he has done for you.” — יְהֹוָה, from the god-names family: Yahweh; יָרֵא (yare), from the Hebrew fear family: fear; יְהוָה; עָבַד (avad), from the Hebrew work family: serve; אֱמֶת (emet), from the Hebrew believe family: truth — faithfulness, reliability; it differs from its sibling אָמַן, to believe; לֵבָב (levav), from the Hebrew heart family: heart; רָאָה, consider — ‘see’; גָּדַל, great things — ‘how He has done great things’. רָאָה (raah) is from the Hebrew see family: to see, look, perceive, consider; also to see to, provide.",
       "words": [
         {
           "strongs": "H3372",
@@ -1442,12 +1442,6 @@
           "hebrew": "גָּדַל",
           "translit": "gâdal",
           "english": "great things"
-        },
-        {
-          "strongs": "H6213",
-          "hebrew": "עָשָׂה",
-          "translit": "ʻâsâh",
-          "english": "done"
         }
       ]
     },

@@ -90,7 +90,13 @@
   "18:30 H4872": "the WEB follows the reading ‘Moses’; the Hebrew letters read Manasseh"
  },
  "1samuel": {
-  "6:4 opening": "the note quotes the written form (ketiv); the text reads another beside it"
+  "6:4 opening": "the note quotes the written form (ketiv); the text reads another beside it",
+  "2:10 H2865": "יֵחַתּוּ, from חָתַת; the data files it under נָחַת",
+  "2:16 H183": "the verb תְּאַוֶּה; the data files it under the noun תַּאֲוָה",
+  "6:18 H68": "the Hebrew reads אָבֵל; the WEB follows the reading ‘stone’ (אֶבֶן)",
+  "15:5 H693": "וַיָּרֶב, a shortened form of אָרַב; the data files it under רִיב",
+  "30:6 H4843": "מָרָה, ‘was bitter’, from מָרַר; the data files it under מָרָה",
+  "30:27 H5045": "Strong’s gives the whole name one number; the text writes its parts"
  },
  "2kings": {
   "20:4 opening": "the note quotes the WEB’s reading, which differs from the Masoretic words here (city, ketiv)"
@@ -121,5 +127,14 @@
   "5:14 H113": "‘my lord’; the data files it under אֲדֹנָי",
   "13:30 H2334": "Strong’s gives the whole name one number; the text writes its parts",
   "15:3 H4608": "Strong’s gives the whole name one number; the text writes its parts"
+ },
+ "2samuel": {
+  "1:22 H5472": "spelled with שׂ here; the same verb as סוּג",
+  "10:11 H3444": "the noun יְשׁוּעָה; the data files it under the verb יָשַׁע",
+  "16:12 H6040": "the WEB follows the reading ‘my affliction’; the Hebrew text differs",
+  "18:4 H3318": "יָצְאוּ, ‘went out’; the data files it under יָרַד",
+  "22:39 H3615": "אֲכַלֵּם, from כָּלָה; the data files it under אָכַל",
+  "23:9 H1737": "the WEB follows the written Hebrew, Dodai; the data files the reading Dodo",
+  "23:11 H4392": "מְלֵאָה, ‘full’; the data files it under מְלֵאָה (H4395)"
  }
 }

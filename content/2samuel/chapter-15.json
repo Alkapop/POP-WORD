@@ -1026,7 +1026,7 @@
     {
       "v": 17,
       "text": "The king went out, and all the people after him; and they stayed in Beth Merhak.",
-      "understanding": "וַיַּעַמְדוּ בֵּית הַמֶּרְחָק, “The king went out, and all the people after him; and they stayed in Beth Merhak.” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; יָצָא, went out; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; עָמַד, stayed — ‘stood’; בַּיִת, Beth; מֶרְחָק, Merhak — ‘the far house’, the last house of the city.",
+      "understanding": "וַיַּעַמְדוּ בֵּית הַמֶּרְחָק, “The king went out, and all the people after him; and they stayed in Beth Merhak.” — מֶלֶךְ (melekh), from the Hebrew rule family: king; it differs from its sibling מָלַךְ, to reign; יָצָא, went out; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; עָמַד, stayed — ‘stood’; בֵּית הַמֶּרְחָק (beyth ham-merchaq), Beth Merhak — ‘the far house’, the last house of the city.",
       "words": [
         {
           "strongs": "H4428",
@@ -1053,16 +1053,10 @@
           "english": "stayed"
         },
         {
-          "strongs": "H1004",
-          "hebrew": "בַּיִת",
-          "translit": "bayith",
-          "english": "Beth"
-        },
-        {
-          "strongs": "H4801",
-          "hebrew": "מֶרְחָק",
-          "translit": "merchâq",
-          "english": "Merhak"
+          "strongs": "H1023",
+          "hebrew": "בֵּית הַמֶּרְחָק",
+          "translit": "Bêyth ham-Merchâq",
+          "english": "Beth Merhak"
         }
       ]
     },
@@ -1813,7 +1807,7 @@
     {
       "v": 30,
       "text": "David went up by the ascent of the Mount of Olives, and wept as he went up; and he had his head covered, and went barefoot: and all the people who were with him each covered his head, and they went up, weeping as they went up.",
-      "understanding": "עֹלֶה וּבוֹכֶה וְרֹאשׁ לוֹ חָפוּי, “David went up by the ascent of the Mount of Olives, and wept as he went up; and he had his head covered, and went barefoot: and all the people who were with him each covered his head, and they went up, weeping as they went up.” — דָּוִד, David; עָלָה, went up — three times; מַעֲלֶה, ascent; הַר, Mount; זַיִת, Olives — where the Son of David would later weep over Jerusalem (Luke 19:41); בָּכָה (bakhah), from the Hebrew mourn family: wept — and ‘weeping’; it differs from its sibling אָבַל, to mourn; רֹאשׁ, head — twice; חָפָה, covered — twice, a sign of grief and shame; יָחֵף, barefoot; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; אִישׁ (ish), from the Hebrew man family: each — ‘every man’; it differs from its sibling אָדָם, mankind.",
+      "understanding": "עֹלֶה וּבוֹכֶה וְרֹאשׁ לוֹ חָפוּי, “David went up by the ascent of the Mount of Olives, and wept as he went up; and he had his head covered, and went barefoot: and all the people who were with him each covered his head, and they went up, weeping as they went up.” — דָּוִד, David; עָלָה, went up — three times; מַעֲלֶה, ascent; זַיִת, Olives — where the Son of David would later weep over Jerusalem (Luke 19:41); בָּכָה (bakhah), from the Hebrew mourn family: wept — and ‘weeping’; it differs from its sibling אָבַל, to mourn; רֹאשׁ, head — twice; חָפָה, covered — twice, a sign of grief and shame; יָחֵף, barefoot; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, nation; אִישׁ (ish), from the Hebrew man family: each — ‘every man’; it differs from its sibling אָדָם, mankind.",
       "words": [
         {
           "strongs": "H1732",
@@ -1832,12 +1826,6 @@
           "hebrew": "מַעֲלֶה",
           "translit": "maʻăleh",
           "english": "ascent"
-        },
-        {
-          "strongs": "H2022",
-          "hebrew": "הַר",
-          "translit": "har",
-          "english": "Mount"
         },
         {
           "strongs": "H2132",

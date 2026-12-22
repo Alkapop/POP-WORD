@@ -41,7 +41,7 @@ const NT = { matthew: 'MAT', mark: 'MAR', luke: 'LUK', john: 'JOH', acts: 'ACT',
   '3john': '3JO', jude: 'JUD', revelation: 'REV' };
 
 /* One word carried under two numbers: the tagged id is accepted when the text has its partner. */
-const PAIRS = [['H1980', 'H3212'], ['H582', 'H376'], ['H2421', 'H2425'], ['H7462', 'H7473'],
+const PAIRS = [['H1980', 'H3212'], ['H7122', 'H7125'], ['H2671', 'H2678'], ['H3083', 'H3129'], ['H3082', 'H3122'], ['H4763', 'H7226'], ['H3415', 'H7489'], ['H582', 'H376'], ['H2421', 'H2425'], ['H7462', 'H7473'],
   // aorist, comparative and spelling forms that Strong's numbers apart from, or with, the main word
   ['G1492', 'G3708'], ['G3415', 'G3403'], ['G2036', 'G3004'], ['G4119', 'G4183'], ['G3187', 'G3173'],
   ['G3176', 'G3173'], ['G3186', 'G3173'], ['G2909', 'G2908'], ['G4055', 'G4053'], ['G5305', 'G5306'],

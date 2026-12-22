@@ -8,19 +8,13 @@
     {
       "v": 1,
       "text": "Saul was thirty years old when he became king, and he reigned over Israel forty-two years.",
-      "understanding": "בֶּן־שָׁנָה שָׁאוּל בְּמָלְכוֹ, “Saul was thirty years old when he became king, and he reigned over Israel forty-two years.” — שָׁאוּל, Saul; שְׁלוֹשִׁים, thirty; שָׁנֶה (shaneh), from the Hebrew time family: years — twice; it differs from its sibling יוֹם, a day; מָלַךְ (malakh), from the Hebrew rule family: became king — and ‘reigned’; it differs from its sibling מֶלֶךְ, a king; יִשְׂרָאֵל, Israel; אַרְבָּעִים, forty. An honest note: the Hebrew numbers here are damaged (literally ‘a son of a year … two years’); the WEB supplies thirty and forty-two, and Acts 13:21 gives forty years.",
+      "understanding": "בֶּן־שָׁנָה שָׁאוּל בְּמָלְכוֹ, “Saul was thirty years old when he became king, and he reigned over Israel forty-two years.” — שָׁאוּל, Saul; שָׁנֶה (shaneh), from the Hebrew time family: years — twice; it differs from its sibling יוֹם, a day; מָלַךְ (malakh), from the Hebrew rule family: became king — and ‘reigned’; it differs from its sibling מֶלֶךְ, a king; יִשְׂרָאֵל, Israel; שְׁנַיִם (shenayim), forty-two — the Hebrew has only the ‘two’. An honest note: the Hebrew numbers here are damaged (literally ‘a son of a year … two years’); the WEB supplies thirty and the forty of forty-two, and Acts 13:21 gives forty years.",
       "words": [
         {
           "strongs": "H7586",
           "hebrew": "שָׁאוּל",
           "translit": "Shâʼûwl",
           "english": "Saul"
-        },
-        {
-          "strongs": "H7970",
-          "hebrew": "שְׁלוֹשִׁים",
-          "translit": "shᵉlôwshîym",
-          "english": "thirty"
         },
         {
           "strongs": "H8141",
@@ -41,10 +35,10 @@
           "english": "Israel"
         },
         {
-          "strongs": "H705",
-          "hebrew": "אַרְבָּעִים",
-          "translit": "ʼarbâʻîym",
-          "english": "forty"
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "forty-two"
         }
       ]
     },
@@ -288,7 +282,7 @@
     {
       "v": 5,
       "text": "The Philistines assembled themselves together to fight with Israel, thirty thousand chariots, and six thousand horsemen, and people as the sand which is on the seashore in multitude. They came up and encamped in Michmash, eastward of Beth Aven.",
-      "understanding": "כַּחוֹל אֲשֶׁר עַל־שְׂפַת־הַיָּם לָרֹב, “The Philistines assembled themselves together to fight with Israel, thirty thousand chariots, and six thousand horsemen, and people as the sand which is on the seashore in multitude. They came up and encamped in Michmash, eastward of Beth Aven.” — פְּלִשְׁתִּי, Philistines; אָסַף (asaph), from the Hebrew gather family: assembled — to collect together; it differs from its sibling קָבַץ, to gather from scattered places; לָחַם, fight; יִשְׂרָאֵל, Israel; שְׁלוֹשִׁים, thirty; אֶלֶף, thousand; רֶכֶב, chariots — perhaps three thousand (some Greek copies); שֵׁשׁ, six; פָּרָשׁ, horsemen; עַם (am), from the Hebrew nation family: people; חוֹל, sand; יָם, sea; רֹב, multitude — the language of Joshua 11:4; עָלָה, came up; חָנָה (chanah), from the Hebrew camp family: encamped; it differs from its sibling מַחֲנֶה, a camp; מִכְמָס, Michmash; קֶדֶם, eastward; בֵּית אָוֶן, Beth Aven — ‘house of wickedness’, a mocking name for Bethel. לָחַם (lacham) is from the Hebrew war family: to fight, make war, do battle.",
+      "understanding": "כַּחוֹל אֲשֶׁר עַל־שְׂפַת־הַיָּם לָרֹב, “The Philistines assembled themselves together to fight with Israel, thirty thousand chariots, and six thousand horsemen, and people as the sand which is on the seashore in multitude. They came up and encamped in Michmash, eastward of Beth Aven.” — פְּלִשְׁתִּי, Philistines; אָסַף (asaph), from the Hebrew gather family: assembled — to collect together; it differs from its sibling קָבַץ, to gather from scattered places; לָחַם, fight; יִשְׂרָאֵל, Israel; שְׁלוֹשִׁים, thirty; אֶלֶף, thousand; רֶכֶב, chariots — perhaps three thousand (some Greek copies); שֵׁשׁ, six; פָּרָשׁ, horsemen; עַם (am), from the Hebrew nation family: people; חוֹל, sand; יָם, sea; רֹב, multitude — the language of Joshua 11:4; עָלָה, came up; חָנָה (chanah), from the Hebrew camp family: encamped; it differs from its sibling מַחֲנֶה, a camp; מִכְמָס, Michmash; קִדְמָה (qidmah), eastward; בֵּית אָוֶן, Beth Aven — ‘house of wickedness’, a mocking name for Bethel. לָחַם (lacham) is from the Hebrew war family: to fight, make war, do battle.",
       "words": [
         {
           "strongs": "H6430",
@@ -360,7 +354,7 @@
           "strongs": "H3220",
           "hebrew": "יָם",
           "translit": "yâm",
-          "english": "sea"
+          "english": "seashore"
         },
         {
           "strongs": "H7230",
@@ -387,9 +381,9 @@
           "english": "Michmash"
         },
         {
-          "strongs": "H6924",
-          "hebrew": "קֶדֶם",
-          "translit": "qedem",
+          "strongs": "H6926",
+          "hebrew": "קִדְמָה",
+          "translit": "qidmâh",
           "english": "eastward"
         },
         {
@@ -403,7 +397,7 @@
     {
       "v": 6,
       "text": "When the men of Israel saw that they were in trouble (for the people were distressed), then the people hid themselves in caves, in thickets, in rocks, in tombs, and in pits.",
-      "understanding": "כִּי צַר־לוֹ כִּי נִגַּשׂ הָעָם, “When the men of Israel saw that they were in trouble (for the people were distressed), then the people hid themselves in caves, in thickets, in rocks, in tombs, and in pits.” — אִישׁ (ish), from the Hebrew man family: men; יִשְׂרָאֵל, Israel; רָאָה, saw; צָרַר (tsarar), from the Hebrew enemy family: trouble — to be in a tight place; the same root gives צַר, an adversary; with נָגַשׂ (nagas), from the Hebrew afflict family: distressed — pressed hard, driven: צָרַר is being hemmed in, נָגַשׂ being driven by a taskmaster; עַם (am), from the Hebrew nation family: people — twice; חָבָא (chava), from the Hebrew hide family: hid — to hide in fear; it differs from its sibling סָתַר, to conceal; מְעָרָה, caves; חָוָח, thickets — or crevices; סֶלַע (sela), from the Hebrew rock family: rocks — cliffs; it differs from its sibling צוּר, a rock of refuge; צְרִיחַ, tombs — the word means a stronghold or vault; בּוֹר, pits — cisterns. רָאָה (raah) is from the Hebrew see family: to see, look, perceive, consider; also to see to, provide.",
+      "understanding": "כִּי צַר־לוֹ כִּי נִגַּשׂ הָעָם, “When the men of Israel saw that they were in trouble (for the people were distressed), then the people hid themselves in caves, in thickets, in rocks, in tombs, and in pits.” — אִישׁ (ish), from the Hebrew man family: men; יִשְׂרָאֵל, Israel; רָאָה, saw; צַר (tsar), from the Hebrew enemy family: trouble — a tight place; the same word names an adversary; with נָגַשׂ (nagas), from the Hebrew afflict family: distressed — pressed hard, driven: צַר is being hemmed in, נָגַשׂ being driven by a taskmaster; עַם (am), from the Hebrew nation family: people — twice; חָבָא (chava), from the Hebrew hide family: hid — to hide in fear; it differs from its sibling סָתַר, to conceal; מְעָרָה, caves; חָוָח, thickets — or crevices; סֶלַע (sela), from the Hebrew rock family: rocks — cliffs; it differs from its sibling צוּר, a rock of refuge; צְרִיחַ, tombs — the word means a stronghold or vault; בּוֹר, pits — cisterns. רָאָה (raah) is from the Hebrew see family: to see, look, perceive, consider; also to see to, provide.",
       "words": [
         {
           "strongs": "H376",
@@ -424,9 +418,9 @@
           "english": "saw"
         },
         {
-          "strongs": "H6887",
-          "hebrew": "צָרַר",
-          "translit": "tsârar",
+          "strongs": "H6862",
+          "hebrew": "צַר",
+          "translit": "tsar",
           "english": "trouble"
         },
         {

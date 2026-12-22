@@ -1241,7 +1241,7 @@
     {
       "v": 22,
       "text": "But if I say this to the boy, ‘Behold, the arrows are beyond you;’ then go your way; for Yahweh has sent you away.",
-      "understanding": "כִּי שִׁלַּחֲךָ יְהוָה, “But if I say this to the boy, ‘Behold, the arrows are beyond you;’ then go your way; for Yahweh has sent you away.” — יְהֹוָה, from the god-names family: Yahweh; אָמַר, say; עֶלֶם, boy — a youth; חֵץ, arrows; הָלְאָה, beyond; הָלַךְ, go; דֶּרֶךְ, way; שָׁלַח, sent you away — and if David must flee, it is Yahweh who sends him; יְהוָה.",
+      "understanding": "כִּי שִׁלַּחֲךָ יְהוָה, “But if I say this to the boy, ‘Behold, the arrows are beyond you;’ then go your way; for Yahweh has sent you away.” — יְהֹוָה, from the god-names family: Yahweh; אָמַר, say; עֶלֶם, boy — a youth; חֵץ, arrows; הָלְאָה, beyond; הָלַךְ, go; שָׁלַח, sent you away — and if David must flee, it is Yahweh who sends him; יְהוָה.",
       "words": [
         {
           "strongs": "H559",
@@ -1272,12 +1272,6 @@
           "hebrew": "הָלַךְ",
           "translit": "hâlak",
           "english": "go"
-        },
-        {
-          "strongs": "H1870",
-          "hebrew": "דֶּרֶךְ",
-          "translit": "derek",
-          "english": "way"
         },
         {
           "strongs": "H7971",
@@ -1820,7 +1814,7 @@
     {
       "v": 31,
       "text": "For as long as the son of Jesse lives on the earth, you will not be established, nor will your kingdom. Therefore now send and bring him to me, for he shall surely die!”",
-      "understanding": "כִּי בֶן־מָוֶת הוּא, “For as long as the son of Jesse lives on the earth, you will not be established, nor will your kingdom. Therefore now send and bring him to me, for he shall surely die!”” — יוֹם (yom), from the Hebrew time family: long — ‘all the days’; בֵּן, son — and ‘surely’: ‘he is a son of death’; יִשַׁי, Jesse; חַי (chai), from the Hebrew life family: lives; it differs from its sibling נֶפֶשׁ, soul; אֲדָמָה (adamah), from the Hebrew earth family: earth; כּוּן, established — made firm; מַלְכוּת (malkhut), from the Hebrew rule family: kingdom — royal rule; it differs from its sibling מְלוּכָה, the kingship (18:8): Saul admits his real fear; שָׁלַח, send; לָקַח, bring; מָוֶת, die.",
+      "understanding": "כִּי בֶן־מָוֶת הוּא, “For as long as the son of Jesse lives on the earth, you will not be established, nor will your kingdom. Therefore now send and bring him to me, for he shall surely die!”” — יוֹם (yom), from the Hebrew time family: long — ‘all the days’; בֵּן, son — and ‘surely’: ‘he is a son of death’; יִשַׁי, Jesse; חָיַי (chayay), from the Hebrew life family: lives; it differs from its sibling נֶפֶשׁ, soul; אֲדָמָה (adamah), from the Hebrew earth family: earth; כּוּן, established — made firm; מַלְכוּת (malkhut), from the Hebrew rule family: kingdom — royal rule; it differs from its sibling מְלוּכָה, the kingship (18:8): Saul admits his real fear; שָׁלַח, send; לָקַח, bring; מָוֶת, die.",
       "words": [
         {
           "strongs": "H3117",
@@ -1841,9 +1835,9 @@
           "english": "Jesse"
         },
         {
-          "strongs": "H2416",
-          "hebrew": "חַי",
-          "translit": "chay",
+          "strongs": "H2425",
+          "hebrew": "חָיַי",
+          "translit": "châyay",
           "english": "lives"
         },
         {
