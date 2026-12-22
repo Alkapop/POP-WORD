@@ -10,14 +10,8 @@
  *   lexicon  an entry's `english` and word are in the verses it cites
  *
  * Exits 1 on any flag not listed, with its reason, in build/check-words-keep.json.
- * The texts are not kept in the repo. Fetch them once into <dir>:
- *   mkdir -p <dir>/wlc <dir>/byz
- *   for b in Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Zeph Hag Zech Mal; do
- *     curl -sSf -o <dir>/wlc/$b.xml https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/$b.xml
- *   done
- *   for b in MAT MAR LUK JOH ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAM 1PE 2PE 1JO 2JO 3JO JUD REV; do
- *     curl -sSf -o <dir>/byz/$b.csv https://raw.githubusercontent.com/byztxt/byzantine-majority-text/master/editions/rp2018-2023/csv/strongs/with-parsing/$b.csv
- *   done
+ * The texts are not kept in the repo: <dir>/wlc/*.xml (morphhb) and <dir>/byz/*.csv (Robinson-Pierpont).
+ * `sh build/check-all.sh` fetches them and runs every content check.
  */
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -34,7 +28,10 @@ const books = args.filter(a => a !== '--show');
 
 const OT = { genesis: 'Gen', exodus: 'Exod', leviticus: 'Lev', numbers: 'Num', deuteronomy: 'Deut', joshua: 'Josh',
   judges: 'Judg', ruth: 'Ruth', '1samuel': '1Sam', '2samuel': '2Sam', '1kings': '1Kgs', '2kings': '2Kgs',
-  '1chronicles': '1Chr', '2chronicles': '2Chr', zephaniah: 'Zeph', haggai: 'Hag', zechariah: 'Zech', malachi: 'Mal' };
+  '1chronicles': '1Chr', '2chronicles': '2Chr', ezra: 'Ezra', nehemiah: 'Neh', esther: 'Esth', job: 'Job', psalms: 'Ps', psalm: 'Ps',
+  proverbs: 'Prov', ecclesiastes: 'Eccl', songofsolomon: 'Song', isaiah: 'Isa', jeremiah: 'Jer', lamentations: 'Lam', ezekiel: 'Ezek',
+  daniel: 'Dan', hosea: 'Hos', joel: 'Joel', amos: 'Amos', obadiah: 'Obad', jonah: 'Jonah', micah: 'Mic', nahum: 'Nah',
+  habakkuk: 'Hab', zephaniah: 'Zeph', haggai: 'Hag', zechariah: 'Zech', malachi: 'Mal' };
 const NT = { matthew: 'MAT', mark: 'MAR', luke: 'LUK', john: 'JOH', acts: 'ACT', romans: 'ROM', '1corinthians': '1CO',
   '2corinthians': '2CO', galatians: 'GAL', ephesians: 'EPH', philippians: 'PHP', colossians: 'COL',
   '1thessalonians': '1TH', '2thessalonians': '2TH', '1timothy': '1TI', '2timothy': '2TI', titus: 'TIT',
@@ -153,7 +150,8 @@ function greekStands(phrase, words) {
 }
 
 const total = { word: 0, english: 0, opening: 0, lexicon: 0, kept: 0 };
-for (const book of books.length ? books : [...Object.keys(OT), ...Object.keys(NT)]) {
+const written = readdirSync(join(ROOT, 'content')).filter(b => OT[b] || NT[b]);
+for (const book of books.length ? books : written) {
   const greek = !OT[book];
   const dir = join(ROOT, 'content', book);
   const chapters = readdirSync(dir).filter(f => /^chapter-\d+\.json$/.test(f))

@@ -1198,5 +1198,10 @@ The same word check, now kept in the repo as `build/check-words.mjs`, run on eve
   verse; hedged passages give the strongest reading with its evidence.
 - **New Testament:** ids follow the Byzantine text and every tag's English is the verse's own words.
 - **Also:** a stray word in 107 notes of 1 Samuel; a wrong ‘army’ / Yahweh contrast; a typo in one Strong's definition.
-- **Still open, style only:** the older note layout of Genesis, Zephaniah, Haggai, Zechariah and Malachi.
+- The older note layout was brought into line in the second sweep (next entry).
+
+## 2026-12-22 — Second sweep: quotations, Greek openings, word studies, older layout
+
+Details in `FIXES-TODO.md`. New: `build/check-quotes.mjs`, `build/check-refs.mjs`, `build/check-all.sh`, two more
+rules in `build/check-words.mjs`, and the lessons section in `CLAUDE.md`.
 

@@ -71,7 +71,27 @@ The list is `sources/word-families.json`.
 - Search (`app/js/search.js`), home filters / Go-to picker / offline save (`app/js/nav.js`) and the
   service worker (`build/sw-template.js`) read the catalog, so new books are searchable at once.
 
+## Lessons from the 2026-12-22 clean-up — follow these when writing a book
+Every one of these went wrong in published books. `sh build/check-all.sh` now catches them; run it after each
+batch of chapters, not only at the end.
+- **Tag only words that are in that verse.** Look at the Hebrew or Greek of the verse itself, not the English and
+  not memory. A word the WEB supplies (‘it is’, ‘thing’) gets no tag.
+- **New Testament Greek is the Byzantine text**, which the WEB follows. Opening phrases, tags and word studies
+  come from it; a reading from other manuscripts is mentioned as such (‘others read …’).
+- **“…” means exact WEB, nothing else.** Glosses, paraphrases, questions, fill-in-the-blank prompts and ‘what it
+  does not say’ phrases take ‘single quotes’. Never put a Greek or Hebrew insertion inside a “…” quote.
+- **A word study’s `english` is the verse’s own word** (a short gloss may follow in brackets), its word is the one
+  in the verses it lists, and a related form is said to be one: ‘v. 2 (the noun in v. 8)’.
+- **Every note opens with the original phrase copied from the source text**, then the WEB verse (whole, or in exact
+  pieces), then the commentary. Every Hebrew lexicon insight opens with the Strong’s definition.
+- **No shrugging** at a hard passage, and no claim without a verse.
+- **Exceptions are written down**, with the reason, in `build/check-words-keep.json`. Never silence a check.
+- **What no check can do:** judge the commentary’s interpretation and history. Read it as a teacher would, and
+  never say a book is ‘100% correct’; say what was checked.
+
 ## Verification gates — run all before publishing
+`sh build/check-all.sh` runs G1, G2, the quotation, reference, word and layout checks on every book (about a
+minute; it fetches the source texts into `.texts/` on first run). G3–G5 are still run by hand.
 1. **G1** `node build/build-data.mjs` — structure, exact WEB text, Strong's ids, word families; writes the app data.
 2. **G2** `node build/verify-content.mjs <bookId> --strict` — lemmas, every referenced quote
    against the WEB (NOT-IN-WEB, WRONG-REF, reference-before-quote, and quotes marked “(v. N)”).
@@ -86,9 +106,6 @@ The list is `sources/word-families.json`.
    README.md, `.nojekyll` and CLAUDE.md may differ.
 5. **G5** `NODE_PATH=$(npm root -g) node build/app-test.cjs [shotDir]` — loading, search, filters, Go-to,
    lexicon, offline app, layout at 360–1280px, reduced motion. Speed: `node build/perf-check.cjs <old app> app`.
-Also run `node build/check-words.mjs --texts <dir> <bookId>` after G2: every tag against the Hebrew / Greek of
-its verse (the file header says how to fetch the texts). It exits 1 on any flag that is not in
-`build/check-words-keep.json` with its reason. Look a flag up before keeping it.
 Log each book in `CHECKPOINTS.md`. Known backlog in older books: `FIXES-TODO.md`.
 
 ## Git

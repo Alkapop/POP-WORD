@@ -228,20 +228,31 @@ Robinson-Pierpont Byzantine Greek), each tag's English against the WEB verse, an
   Yahweh in 1 Kings and 2 Samuel; ‘aflag’ for ‘a flag’ in the Strong's definition of H226.
 - [x] Result: 0 unexplained flags. The accepted exceptions, each with its reason, are in `build/check-words-keep.json`.
 
-**Still open, style only:** Genesis, Zephaniah, Haggai, Zechariah and Malachi use the older note layout (no verse
-quoted in full after the Hebrew phrase; in the four prophets, lexicon entries without the Strong's definition).
-`audit-book.mjs` reports these as `shape` and `strongs`. Rewriting them is a project of its own.
+The older note layout of Genesis, Zephaniah, Haggai, Zechariah and Malachi, left open here at first, was
+brought into line the same day (next section).
 
 ---
 
-## Before publishing any book — the four checks
+## Second sweep: everything else (done 2026-12-22)
 
-```
-node build/build-data.mjs                          # G1: sections, exact WEB verses, Strong's ids
-node build/verify-content.mjs <bookId> --strict    # G2: lemmas + quotations
-node build/check-words.mjs --texts <dir> <bookId>  # tags and openings against the Hebrew / Greek
-node build/render-check.cjs app <bookId>           # G3: optional, needs Playwright + Chromium
-```
+- [x] About 1,300 phrases in “…” that were not WEB wording moved to ‘…’ (`build/check-quotes.mjs`, new).
+- [x] Zephaniah, Haggai, Zechariah and Malachi: every note now opens with its Hebrew phrase and the verse; Hebrew
+  lexicon insights in those four and Genesis open with the Strong's definition.
+- [x] New Testament: about 230 opening Greek phrases quoted another text; they now quote the Byzantine text.
+- [x] Word studies: about 160 headings now use the verse's own words; verse lists name only verses with the word;
+  four entries that named a word not in the text rewritten (Exodus 36, Leviticus 12, 2 John, Revelation 15).
+- [x] References and Strong's-number pairs checked (`build/check-refs.mjs`, new): no errors.
+- [x] A sibling description cut off inside brackets (fixed in `build/notes.mjs`); one Greek word missing from a
+  Strong's definition restored.
+
+**Not covered by any check:** whether each interpretation and historical statement in the commentary is right.
+**Depth, not error:** the four prophets and some New Testament books tag fewer words per verse than later books.
+
+---
+
+## Before publishing any book
+
+`sh build/check-all.sh`, then G3–G5 as listed in `CLAUDE.md`.
 
 G4: copy `app/css`, `app/data`, `app/js`, `app/index.html` into POP-WORD-PAGES and confirm
 they are identical before pushing.
