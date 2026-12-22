@@ -269,8 +269,9 @@ async function main() {
     ok(await p.evaluate(() => POPSearch.isOpen()), 'closing the lexicon leaves the search open');
 
     /* books, sealed books, bad refs */
-    await p.fill('#search-input', 'psalm 23'); await searchDone(p);
-    ok(/sealed/i.test(await p.textContent('.sr-ref')), 'sealed book reference says “coming soon”');
+    const sealed = await p.evaluate(() => (POP.books.filter(b => !POP.catalog.books[b.id])[0] || {}).name); // whichever book is not out yet
+    if (sealed) { await p.fill('#search-input', sealed + ' 1'); await searchDone(p); }
+    if (sealed) ok(/sealed/i.test(await p.textContent('.sr-ref')), 'sealed book reference says “coming soon”');
     await p.fill('#search-input', 'genesis 51'); await searchDone(p);
     ok(/50 chapters/.test(await p.textContent('.sr-ref')), 'bad chapter is explained');
     await p.fill('#search-input', 'phi'); await searchDone(p);
@@ -511,6 +512,30 @@ async function main() {
     await shot(p, 'music-360');
     await ctx.close();
   }
+
+  /* ── Psalms: titles, the five Books, Psalm 119's letters, ‘Psalm 23’ wording (once the book is published) ── */
+  if (fs.existsSync(path.join(APP, 'data', 'books', 'psalms', '119.js'))) await Promise.all([360, 1280].map(async w => {
+    const ctx = await browser.newContext({ viewport: { width: w, height: 800 } }), p = await ctx.newPage(), L = 'psalms ' + w + ': '; watch(p, 'psalms-' + w);
+    const go = async (r, sel) => { await p.goto(FILE + r); await ready(p, sel); };
+    const fits = () => p.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
+    await go('#/book/psalms', '[data-view="journey"]');
+    ok((await p.$$eval('.path-part', a => a.map(x => x.textContent).join('|'))) === 'Book I · Psalms 1–41|Book II · Psalms 42–72|Book III · Psalms 73–89|Book IV · Psalms 90–106|Book V · Psalms 107–150', L + 'the five Books head the list');
+    ok(await fits(), L + 'the list fits the screen');
+    await p.evaluate(() => { const s = [...document.querySelectorAll('.station')]; s[s.length - 2].scrollIntoView(); });
+    ok(await p.waitForFunction(() => { const s = [...document.querySelectorAll('.station')]; return +getComputedStyle(s[s.length - 2]).opacity > 0.95; }, null, { timeout: 3000 }).then(() => true, () => false), L + 'Psalm 150 does not wait to appear');
+    await go('#/read/psalms/3', '[data-doc="3"]');
+    ok(/^Psalm 3 — /.test(await p.textContent('.doc-title')) && !/Chapter/.test(await p.textContent('.doc-nav')), L + 'it says Psalm 3, not Chapter 3');
+    ok((await p.$eval('.verse', x => x.className + '|' + x.textContent)).startsWith('verse psalm-title|A Psalm by David, when he fled from Absalom'), L + 'the title stands above verse 1, without a number');
+    await go('#/read/psalms/51/0', '[data-doc="51"]');
+    ok(await until(p, () => document.querySelector('.verse[data-verse="0"]').classList.contains('open')), L + 'a link opens a title’s note');
+    await go('#/read/psalms/119', '[data-doc="119"]');
+    ok(await p.evaluate(() => document.querySelectorAll('.stanza-head').length === 22 && document.querySelectorAll('.verse').length === 176) && await fits(), L + 'Psalm 119 has 22 letters and 176 verses, and fits');
+    await p.click('#btn-search'); await p.fill('#search-input', 'Psalm 23:4');
+    ok(await until(p, () => /Open Psalm 23:4/.test(document.querySelector('#search-layer').textContent)), L + 'search opens Psalm 23:4');
+    await p.fill('#search-input', 'fled from Absalom');
+    ok(await until(p, () => /Psalm 3, title/.test(document.querySelector('#search-layer').textContent)), L + 'search finds the words of a title');
+    await ctx.close();
+  }));
 
   ok(errors.length === 0, 'no page or console errors', errors.slice(0, 8));
   await browser.close();

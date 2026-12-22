@@ -6,10 +6,14 @@ const fs = require('fs'), path = require('path');
 const [appDir, bookId, shotDir] = process.argv.slice(2);
 (async () => {
   const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 1200, height: 900 } });
   const errors = [];
-  page.on('pageerror', e => errors.push('pageerror: ' + e.message));
-  page.on('console', m => { if (m.type() === 'error') errors.push('console: ' + m.text()); });
+  const open = async () => {
+    const p = await browser.newPage({ viewport: { width: 1200, height: 900 } });
+    p.on('pageerror', e => errors.push('pageerror: ' + e.message));
+    p.on('console', m => { if (m.type() === 'error') errors.push('console: ' + m.text()); });
+    return p;
+  };
+  const page = await open();
   const url = 'file://' + path.resolve(appDir, 'index.html');
   await page.goto(url);
   await page.waitForSelector('#view[data-ready]');
@@ -20,7 +24,8 @@ const [appDir, bookId, shotDir] = process.argv.slice(2);
   const keys = ['intro', ...Array.from({ length: meta.chapters }, (_, i) => String(i + 1)), 'review'];
   const expectSecs = k => k === 'intro' ? 6 : k === 'review' ? 5 : 9;
   let fails = 0;
-  for (const k of keys) {
+  const lines = {}, queue = keys.slice();
+  const work = async page => { for (let k; (k = queue.shift());) {
     await page.goto(url + '#/read/' + bookId + '/' + k);
     await page.waitForSelector('#view[data-ready][data-doc="' + k + '"]', { timeout: 15000 }).catch(() => {});
     const r = await page.evaluate(([id, k]) => ({
@@ -35,8 +40,11 @@ const [appDir, bookId, shotDir] = process.argv.slice(2);
     let ok = r.secs === expectSecs(k) && r.title.length > 5;
     if (/^\d+$/.test(k)) ok = ok && r.verses > 0 && r.verses === r.expVerses && r.chips === r.expChips;
     if (!ok) fails++;
-    console.log(`${ok ? 'PASS' : 'FAIL'} ${k.padEnd(6)} secs=${r.secs}/${expectSecs(k)} verses=${r.verses} chips=${r.chips} chars=${r.textLen}  ${r.title.slice(0, 70)}`);
-  }
+    lines[k] = (`${ok ? 'PASS' : 'FAIL'} ${k.padEnd(6)} secs=${r.secs}/${expectSecs(k)} verses=${r.verses} chips=${r.chips} chars=${r.textLen}  ${r.title.slice(0, 70)}`);
+  } };
+  // Three tabs share the documents: Psalms alone has 152.
+  await Promise.all([page, ...await Promise.all([open(), open()])].map(async (p, i) => { if (i) await p.goto(url); await work(p); }));
+  for (const k of keys) console.log(lines[k]);
   // Interaction: open the first tagged verse of chapter 1, then its first word chip ->
   // the lexicon panel must show that word's Strong's entry.
   await page.goto(url + '#/read/' + bookId + '/1'); await page.waitForSelector('#view[data-ready][data-doc="1"]');

@@ -352,7 +352,7 @@ window.POPNav = (function () {
     var btn = document.createElement('button');
     btn.setAttribute('data-open-goto', b.id);
     btn.className = 'doc-nav-goto';
-    btn.innerHTML = '<span class="nav-ico">' + ico('grid') + '</span> ' + POP.unit(b.id) + 's';
+    btn.innerHTML = '<span class="nav-ico">' + ico('grid') + '</span> ' + (POP.unit(b.id) === 'Psalm' ? 'All ' + b.chapters : POP.unit(b.id) + 's');
     nav.insertBefore(btn, nav.lastChild);
   }
 
