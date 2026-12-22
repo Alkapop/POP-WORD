@@ -84,6 +84,10 @@ batch of chapters, not only at the end.
   in the verses it lists, and a related form is said to be one: ‘v. 2 (the noun in v. 8)’.
 - **Every note opens with the original phrase copied from the source text**, then the WEB verse (whole, or in exact
   pieces), then the commentary. Every Hebrew lexicon insight opens with the Strong’s definition.
+- **Copy, never retype, any Greek or Hebrew phrase** you go on to translate, anywhere in a note: word order, case
+  endings and small words differ from what memory gives.
+- **Look before saying something about the text** (‘the WEB breaks off here’, ‘the last word is …’, ‘plural’).
+  Both such claims found in Malachi were wrong.
 - **No shrugging** at a hard passage, and no claim without a verse.
 - **Exceptions are written down**, with the reason, in `build/check-words-keep.json`. Never silence a check.
 - **What no check can do:** judge the commentary’s interpretation and history. Read it as a teacher would, and

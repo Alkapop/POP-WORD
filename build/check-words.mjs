@@ -7,6 +7,7 @@
  *            (Greek: the Robinson-Pierpont Byzantine text, which the WEB New Testament follows)
  *   english  the tag's `english` appears word for word in the WEB verse
  *   opening  the Hebrew or Greek phrase a note opens with stands in the verse
+ *   quoted   a Greek or Hebrew phrase given inside a note with its translation stands in that verse or a neighbour
  *   lexicon  an entry's `english` and word are in the verses it cites
  *
  * Exits 1 on any flag not listed, with its reason, in build/check-words-keep.json.
@@ -149,7 +150,12 @@ function greekStands(phrase, words) {
   return parts.every(P => V.some((_, i) => P.every((w, k) => V[i + k] === w)));
 }
 
-const total = { word: 0, english: 0, opening: 0, lexicon: 0, kept: 0 };
+/** Phrases of two words or more that a note goes on to translate: ‘<original>, “…”’. */
+const GW = '[\\u0370-\\u03FF\\u1F00-\\u1FFF\\u0300-\\u036F᾽’\']+', HW = '[\\u0591-\\u05F4\\u034F]+';
+const QUOTED = { greek: new RegExp(`(?=[\\u0370-\\u03FF\\u1F00-\\u1FFF])${GW}(?:[,·;]? ${GW})+(?=\\s*[,:—]?\\s*“)`, 'g'),
+  hebrew: new RegExp(`(?=[\\u05D0-\\u05EA])${HW}(?:[ ־]${HW})+(?=\\s*[,:—]?\\s*“)`, 'g') };
+
+const total = { word: 0, english: 0, opening: 0, quoted: 0, lexicon: 0, kept: 0 };
 const written = readdirSync(join(ROOT, 'content')).filter(b => OT[b] || NT[b]);
 for (const book of books.length ? books : written) {
   const greek = !OT[book];
@@ -158,7 +164,7 @@ for (const book of books.length ? books : written) {
     .map(f => JSON.parse(readFileSync(join(dir, f), 'utf8'))).sort((a, b) => a.chapter - b.chapter);
   // The Hebrew text numbers some chapters differently, so its verses are matched by position in the book.
   const flat = greek ? null : hebrewBook(OT[book]);
-  const n = { word: 0, english: 0, opening: 0, lexicon: 0, kept: 0 };
+  const n = { word: 0, english: 0, opening: 0, quoted: 0, lexicon: 0, kept: 0 };
   let pos = 0, tags = 0;
   const flag = (kind, key, msg) => {
     if (KEEP[book]?.[key]) { n.kept++; return; }
@@ -188,6 +194,15 @@ for (const book of books.length ? books : written) {
     const gk = greek && /^[\u0370-\u03FF\u1F00-\u1FFF\u0300-\u036F][\u0370-\u03FF\u1F00-\u1FFF\u0300-\u036F\s,.;·…’'᾽]*/.exec(v.understanding || '');
     if (gk && !greekStands(gk[0], [-1, 0, 1].flatMap(k => greekVerse(NT[book], d.chapter, v.v + k) ?? [])))
       flag('opening', `${ref} opening`, `${ref} opening [${gk[0].trim()}] || ${(words ?? []).map(w => w.surface).join(' ')}`);
+    const note = v.understanding || '';
+    const near = greek ? [-1, 0, 1].flatMap(k => greekVerse(NT[book], d.chapter, v.v + k) ?? [])
+      : [pos - 2, pos - 1, pos].flatMap(i => flat[i] ?? []);
+    for (const m of note.matchAll(QUOTED[greek ? 'greek' : 'hebrew'])) {
+      if (!m.index) continue;                                              // the opening, checked above
+      if (greek && m[0].split(/\s+/).every(w => LEMMAS.has(bareGrk(w)))) continue;   // a list of dictionary forms
+      if (!(greek ? greekStands(m[0], near) : stands(m[0], near)))
+        flag('quoted', `${ref} quoted ${m[0]}`, `${ref} quoted [${m[0]}] || ${(words ?? []).map(w => w.surface).join(' ')}`);
+    }
   }
   for (const d of chapters) for (const l of d.lexicon ?? []) {
     const ids = l.strongs.split('(')[0].match(/[HG]\d+/g) ?? [];
@@ -203,7 +218,7 @@ for (const book of books.length ? books : written) {
     if (bad) flag('lexicon', `${d.chapter} lexicon ${ids[0]}`, `${d.chapter} lexicon ${ids.join('/')} ‘${l.english}’ ‘${l.verses}’: ${bad}`);
   }
   for (const k in n) total[k] += n[k];
-  console.log(`${book}: ${tags} tags — word ${n.word} · english ${n.english} · opening ${n.opening} · lexicon ${n.lexicon} · kept ${n.kept}`);
+  console.log(`${book}: ${tags} tags — word ${n.word} · english ${n.english} · opening ${n.opening} · quoted ${n.quoted} · lexicon ${n.lexicon} · kept ${n.kept}`);
 }
-console.log(`TOTAL word ${total.word} · english ${total.english} · opening ${total.opening} · lexicon ${total.lexicon} · kept ${total.kept}`);
-process.exit(total.word + total.english + total.opening + total.lexicon ? 1 : 0);
+console.log(`TOTAL word ${total.word} · english ${total.english} · opening ${total.opening} · quoted ${total.quoted} · lexicon ${total.lexicon} · kept ${total.kept}`);
+process.exit(total.word + total.english + total.opening + total.quoted + total.lexicon ? 1 : 0);

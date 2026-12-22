@@ -245,6 +245,11 @@ brought into line the same day (next section).
 - [x] A sibling description cut off inside brackets (fixed in `build/notes.mjs`); one Greek word missing from a
   Strong's definition restored.
 
+- [x] About 420 Greek phrases quoted inside notes now match the Byzantine text; where the WEB follows other
+  manuscripts the note says so (7 recorded exceptions). A few Hebrew phrases reordered or completed, and doubled
+  written/read forms removed from 2 Chronicles. `check-words.mjs` now checks these phrases too.
+- [x] Two wrong statements about how Malachi reads corrected (3:10 and the closing verse).
+
 **Not covered by any check:** whether each interpretation and historical statement in the commentary is right.
 **Depth, not error:** the four prophets and some New Testament books tag fewer words per verse than later books.
 
