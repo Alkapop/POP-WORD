@@ -2954,7 +2954,7 @@
           "strongs": "H6635",
           "sense": "Tsevaot — armies, hosts; ‘Yahweh of Armies’, commander of heaven's forces.",
           "anchor": "Haggai 1:2",
-          "en": "Armies"
+          "en": "Armies", "other": {"en": ["army", "host", "hosts", "war", "warfare", "service", "company", "divisions"], "gloss": "an army, a host, or service in war"}
         },
         {
           "strongs": "H7706",
@@ -5890,7 +5890,8 @@
           "strongs": "H2342",
           "sense": "חוּל (chul) — to writhe, to be in anguish; trembling that twists the body like labour pains.",
           "anchor": "Deuteronomy 2:25",
-          "en": "anguish"
+          "en": "anguish",
+          "other": { "en": ["waited", "wait"], "gloss": "to stay in suspense, to wait" }
         },
         {
           "strongs": "H2648",

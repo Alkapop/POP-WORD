@@ -99,11 +99,27 @@
   "30:27 H5045": "Strong’s gives the whole name one number; the text writes its parts"
  },
  "2kings": {
-  "20:4 opening": "the note quotes the WEB’s reading, which differs from the Masoretic words here (city, ketiv)"
+  "20:4 opening": "the note quotes the WEB’s reading, which differs from the Masoretic words here (city, ketiv)",
+  "12:16 H2403": "one word with two numbers; the data files it under the other",
+  "20:13 H4475": "one word with two numbers; the data files it under the other",
+  "25:12 H3009": "one word with two numbers; the data files it under the other"
  },
  "1kings": {
   "18:33 opening": "the words stand in the neighbouring verse of the Hebrew text (verse division)",
-  "20:2 opening": "the words stand in the neighbouring verse of the Hebrew text (verse division)"
+  "20:2 opening": "the words stand in the neighbouring verse of the Hebrew text (verse division)",
+  "1:5 H5375": "מִתְנַשֵּׂא, the reflexive of נָשָׂא; the data files it under its own number",
+  "3:16 H2181": "זֹנוֹת, from זָנָה; the data files it under its own number",
+  "22:38 H2181": "זֹנוֹת, from זָנָה; the data files it under its own number",
+  "7:23 H6957": "קָו as it is read; the data files both forms under קָוֶה",
+  "9:17 H776": "the WEB moves ‘in the land’ here from the end of v. 18",
+  "20:2 H1130": "the WEB places this sentence in this verse; the Hebrew numbers it in the next",
+  "22:22 H3068": "the WEB’s verse begins inside Hebrew v. 21",
+  "18:33 H4390": "the WEB places this sentence in this verse; the Hebrew numbers it in the next",
+  "18:33 H702": "the WEB places this sentence in this verse; the Hebrew numbers it in the next",
+  "18:33 H3537": "the WEB places this sentence in this verse; the Hebrew numbers it in the next",
+  "18:33 H4325": "the WEB places this sentence in this verse; the Hebrew numbers it in the next",
+  "18:33 H3332": "the WEB places this sentence in this verse; the Hebrew numbers it in the next",
+  "18:33 H5930": "the WEB places this sentence in this verse; the Hebrew numbers it in the next"
  },
  "exodus": {
   "16:8 H3885": "the verb ‘murmur’; the data files it under the noun’s number (H8519)",
@@ -136,5 +152,12 @@
   "22:39 H3615": "אֲכַלֵּם, from כָּלָה; the data files it under אָכַל",
   "23:9 H1737": "the WEB follows the written Hebrew, Dodai; the data files the reading Dodo",
   "23:11 H4392": "מְלֵאָה, ‘full’; the data files it under מְלֵאָה (H4395)"
+ },
+ "1chronicles": {
+  "12:38 H5737": "one word with two numbers; the data files it under the other",
+  "29:19 H2706": "one word with two numbers; the data files it under the other",
+  "27:30 H6629": "this word stands in v. 31 of the Hebrew",
+  "27:30 H3151": "this word stands in v. 31 of the Hebrew",
+  "27:30 H1905": "this word stands in v. 31 of the Hebrew"
  }
 }
