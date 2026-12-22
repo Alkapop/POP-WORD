@@ -645,6 +645,8 @@ window.POPSearch = (function () {
   });
   /* Opening is done inside the tap itself, so phones raise the keyboard at once. */
   function openFromUI(q) {
+    if (window.POPNav) POPNav.hideGoto();
+    if (window.POPSongs) POPSongs.hide();
     open(q ? 'q=' + encodeURIComponent(q) : '');
     if (window.POPOverlay) POPOverlay.pushed('#/search' + (q ? '?q=' + encodeURIComponent(q) : ''));
   }

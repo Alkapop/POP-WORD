@@ -35,6 +35,7 @@
   /* Every page first loads the one data file it needs (POPLoad), then renders exactly as
      before. A render token stops a slow load from painting over a newer page. */
   var renderToken = 0;
+  var lastBook = '';
   function parseHash() {
     var hash = location.hash.replace(/^#\/?/, '');
     var q = '';
@@ -48,20 +49,26 @@
     return Promise.resolve();
   }
 
-  /* ── Layers over the page: search (#/search?…) and the Go-to picker (#/goto[/book]) ──
+  /* ── Layers over the page: search (#/search?…), the Go-to picker (#/goto[/book]) and music (#/music) ──
      They open over whatever page is showing, without re-rendering it, and each has its own
      history entry so the phone's Back button closes it. */
   var pageHash = null;
   function bare(h) { return String(h || '').replace(/^#\/?/, '').replace(/\/$/, ''); }
-  function isLayer(parts) { return parts[0] === 'search' || parts[0] === 'goto'; }
-  function layerOpen() { return !!((window.POPSearch && POPSearch.isOpen()) || (window.POPNav && POPNav.gotoOpen())); }
+  function isLayer(parts) { return parts[0] === 'search' || parts[0] === 'goto' || parts[0] === 'music'; }
+  function layerOpen() { return !!((window.POPSearch && POPSearch.isOpen()) || (window.POPNav && POPNav.gotoOpen()) || (window.POPSongs && POPSongs.isOpen())); }
   function hideLayers() {
     if (window.POPSearch) POPSearch.hide();
     if (window.POPNav) POPNav.hideGoto();
+    if (window.POPSongs) POPSongs.hide();
   }
   function showLayer(parts, query) {
-    if (parts[0] === 'search') { if (window.POPNav) POPNav.hideGoto(); if (window.POPSearch) POPSearch.open(query); }
-    else { if (window.POPSearch) POPSearch.hide(); if (window.POPNav) POPNav.showGoto(parts[1] || ''); }
+    var which = parts[0];
+    if (which !== 'search' && window.POPSearch) POPSearch.hide();
+    if (which !== 'goto' && window.POPNav) POPNav.hideGoto();
+    if (which !== 'music' && window.POPSongs) POPSongs.hide();
+    if (which === 'search') { if (window.POPSearch) POPSearch.open(query); }
+    else if (which === 'music') { if (window.POPSongs) POPSongs.show(); }
+    else if (window.POPNav) POPNav.showGoto(parts[1] || '');
   }
   window.POPOverlay = {
     /* a layer opened by a tap: record it in history without re-rendering anything */
@@ -90,10 +97,14 @@
       if (bare(location.hash) === bare(pageHash)) return;  // Back from a layer: the page is already there
     }
     var token = ++renderToken;
+    /* an Old Testament page rolls shut before the next page is drawn */
+    var shut = view.getAttribute('data-testament') === 'OT' && view.getAttribute('data-view') === 'doc' ? POPScroll.closePage() : 0;
+    if (!shut) POPScroll.uncover();
+    veil.classList.remove('cut');
     veil.classList.add('on');
     var slow = setTimeout(function () { if (token === renderToken) veil.classList.add('loading'); }, 250);
     var settled = needFor(parts).then(function () { return null; }, function (e) { return e || new Error('load failed'); });
-    var turn = new Promise(function (r) { setTimeout(r, 180); });
+    var turn = new Promise(function (r) { setTimeout(r, Math.max(180, shut)); });
     Promise.all([settled, turn]).then(function (res) {
       if (token !== renderToken) return;
       clearTimeout(slow);
@@ -103,12 +114,22 @@
       else if (parts[0] === 'book' && parts[1]) renderJourney(parts[1]);
       else if (parts[0] === 'read' && parts[1] && parts[2]) renderDoc(parts[1], parts[2]);
       else renderHome();
+      var unroll = view.getAttribute('data-testament') === 'OT' && view.getAttribute('data-view') === 'doc';
+      if (unroll && !POPScroll.reduced) veil.classList.add('cut');   // the rolls hide the change themselves
       veil.classList.remove('on');
       if (!isLayer(parts)) view.focus({ preventScroll: true });
+      if (unroll) document.documentElement.style.scrollBehavior = 'auto';   // start at the top before unrolling
       window.scrollTo(0, 0);
+      document.documentElement.style.scrollBehavior = '';
       observeReveals();
       POPScroll.mount(view);
       if (parts[0] === 'read' && parts[3]) focusVerse(parts[3]);
+      /* and an Old Testament page opens like one: slower the first time into a book */
+      if (unroll) {
+        var bk = view.getAttribute('data-book');
+        POPScroll.openPage(bk === lastBook ? 600 : 900);
+        lastBook = bk;
+      } else POPScroll.uncover(true);
       view.setAttribute('data-ready', '1');
       pageHash = isLayer(parts) ? '#/' : (location.hash || '#/');
       if (isLayer(parts)) showLayer(parts, h.query);
@@ -232,7 +253,7 @@
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('seen'); observer.unobserve(en.target); }
       });
-    }, { threshold: 0.06 });
+    }, { rootMargin: '0px 0px 8% 0px', threshold: 0 });   // any sliver counts: a very long section never shows 6% of itself
     view.querySelectorAll('.reveal').forEach(function (el) { observer.observe(el); });
   }
 
@@ -378,19 +399,15 @@
   btnSound.addEventListener('click', function () { POPSound.toggle(); paintSound(); });
   paintSound();
 
-  var btnMusic = document.getElementById('btn-music');
-  function paintMusic() { btnMusic.classList.toggle('off', !POPMusic.isEnabled()); }
-  btnMusic.addEventListener('click', function () { POPMusic.toggle(); paintMusic(); });
-  paintMusic();
-  /* Browsers block audio until a user gesture — start the score (if the
-     user left it enabled) on the first interaction of the session. */
-  function primeAudio() {
-    if (window.POPMusic) POPMusic.resumeIfEnabled();
-    window.removeEventListener('pointerdown', primeAudio);
-    window.removeEventListener('keydown', primeAudio);
+  document.getElementById('btn-music').addEventListener('click', function () { POPSongs.open(); });
+  /* Browsers block audio until a user gesture — start the music (if the reader left it on) on
+     the first tap or key, and keep trying until it is really sounding. */
+  var GESTURES = ['pointerup', 'touchend', 'click', 'keydown'];
+  function primeAudio(e) {
+    if (e.target.closest && e.target.closest('#music-layer')) return;   // the panel's own buttons decide
+    if (POPSongs.prime()) GESTURES.forEach(function (e) { window.removeEventListener(e, primeAudio); });
   }
-  window.addEventListener('pointerdown', primeAudio);
-  window.addEventListener('keydown', primeAudio);
+  GESTURES.forEach(function (e) { window.addEventListener(e, primeAudio); });
 
   /* Touching or hovering a chapter on the journey page starts loading it before the tap lands. */
   function warm(e) {

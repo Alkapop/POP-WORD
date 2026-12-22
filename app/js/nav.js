@@ -184,18 +184,23 @@ window.POPNav = (function () {
       }
       if ((t = e.target.closest('[data-gt-journey]'))) { location.hash = '#/book/' + t.getAttribute('data-gt-journey'); }
     });
-    sheet.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') { e.preventDefault(); closeGoto(); }
+    sheetKeys(sheet, closeGoto);
+  }
+
+  /* What every bottom sheet does (the picker and the music panel): Escape closes it,
+     Tab stays inside it, and on phones a swipe down closes it. */
+  function sheetKeys(layer, close) {
+    layer.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { e.preventDefault(); close(); }
       if (e.key === 'Tab') {
-        var f = Array.prototype.filter.call(sheet.querySelectorAll('button:not([disabled])'), function (x) { return !x.hidden && x.offsetParent !== null; });
+        var f = Array.prototype.filter.call(layer.querySelectorAll('button:not([disabled]), input[type="range"]'), function (x) { return !x.hidden && x.offsetParent !== null; });
         if (!f.length) return;
         if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
         else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
       }
     });
-    /* swipe the sheet down to close it (phones) */
-    var y0 = null, panel = sheet.querySelector('.gt-sheet'), body = sheet.querySelector('.gt-body');
-    panel.addEventListener('touchstart', function (e) { y0 = body.scrollTop <= 0 ? e.touches[0].clientY : null; }, { passive: true });
+    var y0 = null, panel = layer.querySelector('.gt-sheet'), body = layer.querySelector('.gt-body');
+    panel.addEventListener('touchstart', function (e) { y0 = body.scrollTop <= 0 && !e.target.closest('input') ? e.touches[0].clientY : null; }, { passive: true });
     panel.addEventListener('touchmove', function (e) {
       if (y0 == null) return;
       var dy = e.touches[0].clientY - y0;
@@ -206,7 +211,7 @@ window.POPNav = (function () {
       var dy = (e.changedTouches[0] || {}).clientY - y0;
       panel.style.transform = '';
       y0 = null;
-      if (dy > 90) closeGoto();
+      if (dy > 90) close();
     });
   }
 
@@ -401,7 +406,7 @@ window.POPNav = (function () {
 
   return {
     mountHome: mountHome, mountJourney: mountJourney, mountDoc: mountDoc,
-    openGoto: openGoto, showGoto: showGoto, hideGoto: hideGoto, gotoOpen: gotoOpen,
+    openGoto: openGoto, showGoto: showGoto, hideGoto: hideGoto, gotoOpen: gotoOpen, sheetKeys: sheetKeys,
     filter: F, applyFilter: applyFilter
   };
 })();

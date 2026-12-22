@@ -361,23 +361,143 @@ async function main() {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
     const p = await ctx.newPage(); watch(p, 'reduced');
     await p.goto(FILE + '#/'); await ready(p);
-    ok(await p.evaluate(() => document.querySelector('.ot-scroll').classList.contains('unrolled')), 'reduced motion: the scroll is simply open');
+    ok(await p.evaluate(() => document.querySelector('.ot-scroll').classList.contains('unrolled') && getComputedStyle(document.querySelector('.scroll-roll')).position === 'relative'), 'reduced motion: the scroll is simply open');
+    await p.goto(FILE + '#/read/genesis/1'); await ready(p, '[data-book="genesis"][data-doc="1"]');
+    ok(await p.evaluate(() => !document.getElementById('unroll')), 'reduced motion: a chapter opens without the unrolling');
     await ctx.close();
   }
   {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
     const p = await ctx.newPage(); watch(p, 'motion');
     await p.goto(FILE + '#/'); await ready(p);
-    const r0 = await p.evaluate(() => getComputedStyle(document.querySelector('.ot-scroll')).getPropertyValue('--reveal'));
-    await p.evaluate(() => window.scrollBy(0, 900)); await p.waitForTimeout(400);
-    const r1 = await p.evaluate(() => getComputedStyle(document.querySelector('.ot-scroll')).getPropertyValue('--reveal'));
-    ok(r0 !== r1 && await p.evaluate(() => document.querySelector('.ot-scroll').classList.contains('rolling')), 'animation: the scroll unrolls as you scroll', [r0, r1]);
-    await p.goto(FILE + '#/read/leviticus/16'); await ready(p, '[data-book="leviticus"][data-doc="16"]');
+    /* the two rolls, after scrolling to a point measured from the top of the scroll */
+    const at = async (from, off) => {
+      await p.evaluate(([from, off]) => {
+        const r = document.querySelector('.ot-scroll').getBoundingClientRect();
+        window.scrollTo({ top: r.top + window.scrollY + (from === 'end' ? r.height : 0) + off, behavior: 'instant' });
+      }, [from, off]);
+      await p.waitForTimeout(500);
+      return p.evaluate(() => {
+        const box = s => document.querySelector(s).getBoundingClientRect();
+        const t = box('.scroll-roll.top .roll'), b = box('.scroll-roll.bottom .roll');
+        return { bar: box('#topbar').bottom, top: t.top, th: t.height, bot: b.top, bend: b.bottom, bh: b.height, vh: window.innerHeight,
+          blank: Array.from(document.querySelectorAll('.scroll-book')).filter(e => { const r = e.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight && +getComputedStyle(e).opacity < 0.19; }).length };
+      });
+    };
+    const arriving = await at('start', -760), early = await at('start', 700), late = await at('end', -1500), back = await at('start', 700), end = await at('end', -300);
+    ok(arriving.bot - (arriving.top + arriving.th) < early.bot - (early.top + early.th) - 200, 'animation: the rolls part as you reach the scroll', [arriving, early]);
+    ok(Math.abs(early.top - early.bar) < 2 && Math.abs(early.bend - early.vh) < 2 && Math.abs(late.top - late.bar) < 2 && Math.abs(late.bend - late.vh) < 2, 'animation: the rolls ride the screen edges while you read', [early, late]);
+    ok(late.th > early.th + 8 && late.bh < early.bh - 8, 'animation: one roll fattens as the other thins', [early, late]);
+    ok(Math.abs(back.th - early.th) < 1 && Math.abs(back.bh - early.bh) < 1, 'animation: scrolling back up rolls it back', [early, back]);
+    ok(end.bend < end.vh - 300, 'animation: the scroll closes before the New Testament', end);
+    ok(early.blank + late.blank + back.blank === 0, 'animation: no book is left blank on screen', [early.blank, late.blank, back.blank]);
+    await at('start', 700);
+    await p.click('.scroll-book.open[data-book="exodus"]'); await ready(p, '#view[data-view="journey"][data-book="exodus"]');
+    ok(true, 'animation: a book on the scroll still opens with a tap');
+    /* an Old Testament chapter unrolls, then leaves the whole screen to the text */
+    await p.evaluate(() => { location.hash = '#/read/leviticus/16'; }); await p.waitForSelector('#unroll.opened', { state: 'attached' });
+    const mid = await p.evaluate(() => ({ rolls: document.querySelectorAll('#unroll .roll').length, veil: getComputedStyle(document.getElementById('veil')).opacity,
+      text: getComputedStyle(document.querySelector('.scripture-frame').closest('.reveal')).opacity }));
+    ok(mid.rolls === 2 && mid.veil === '0' && mid.text === '1', 'animation: a chapter unrolls with its text already on it', mid);
+    await p.waitForTimeout(1200);
+    ok(await p.evaluate(() => !document.getElementById('unroll')), 'animation: the rolls leave the screen');
     ok(await p.evaluate(() => !!document.querySelector('#scroll-rod') && getComputedStyle(document.querySelector('.scripture-frame .verse')).getPropertyValue('--i') !== ''), 'animation: OT reading has the rod and ink-in verses');
+    await p.evaluate(() => { location.hash = '#/read/leviticus/17'; }); await p.waitForSelector('#unroll', { state: 'attached' });
+    ok(await p.evaluate(() => !!document.getElementById('unroll')), 'animation: the next chapter rolls shut and opens again');
+    await ready(p, '[data-book="leviticus"][data-doc="17"]'); await p.keyboard.press('Shift');
+    ok(await p.evaluate(() => !document.getElementById('unroll')), 'animation: a key or tap finishes the unrolling at once');
+    await p.evaluate(() => { location.hash = '#/'; }); await ready(p, '#view[data-view="home"]'); await p.waitForTimeout(500);
+    ok(await p.evaluate(() => !document.getElementById('unroll')), 'animation: leaving for home leaves no cover behind');
+    await p.evaluate(() => { location.hash = '#/read/genesis/3/15'; }); await ready(p, '[data-book="genesis"][data-doc="3"]'); await p.waitForTimeout(1300);
+    ok(await p.evaluate(() => { const r = document.querySelector('.verse[data-verse="15"]').getBoundingClientRect(); return r.top > 0 && r.top < window.innerHeight; }), 'animation: a link to a verse still lands on it');
+    await p.evaluate(() => { location.hash = '#/read/john/1'; }); await ready(p, '[data-book="john"][data-doc="1"]');
+    ok(await p.evaluate(() => !document.getElementById('unroll')), 'animation: New Testament pages are left as they are');
     await p.evaluate(() => localStorage.setItem('popword-theme', 'light')); await p.goto(FILE + '#/'); await p.reload(); await ready(p);
     await p.click('#btn-search'); await p.fill('#search-input', 'covenant'); await searchDone(p);
     await shot(p, 'search-light');
     await p.evaluate(() => localStorage.setItem('popword-theme', 'dark'));
+    await ctx.close();
+  }
+
+  /* ── The reader's own music ── */
+  const tone = (secs, hz) => {           // a small real .wav
+    const rate = 8000, n = Math.round(rate * secs), b = Buffer.alloc(44 + n * 2);
+    b.write('RIFF', 0); b.writeUInt32LE(36 + n * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22);
+    b.writeUInt32LE(rate, 24); b.writeUInt32LE(rate * 2, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(n * 2, 40);
+    for (let i = 0; i < n; i++) b.writeInt16LE(Math.round(3000 * Math.sin(2 * Math.PI * hz * i / rate)), 44 + i * 2);
+    return b;
+  };
+  const wav = (name, secs, hz) => ({ name, mimeType: 'audio/wav', buffer: tone(secs, hz) });
+  const state = p => p.evaluate(() => POPSongs.state());
+  const until = (p, fn, arg) => p.waitForFunction(fn, arg, { timeout: 8000 }).then(() => true, () => false);
+  for (const [base, label] of [[FILE, 'music'], [HTTP, 'music-http']]) {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const p = await ctx.newPage(); watch(p, label);
+    await p.goto(base + '#/'); await ready(p);
+    if (base === HTTP) await p.evaluate(() => navigator.serviceWorker.ready);
+    await p.click('#btn-music'); await p.waitForSelector('#music-layer.open');
+    ok(await p.evaluate(() => location.hash === '#/music'), label + ': the music button opens the panel');
+    await p.click('.mu-power');
+    ok(await until(p, () => POPSongs.state().on && POPMusic.sounding()), label + ': the built-in score still plays');
+    await p.click('.mu-sources [data-mu="songs"]');
+    ok(await p.evaluate(() => !POPMusic.sounding() && /No songs yet/.test(document.querySelector('.mu-now').textContent) && document.querySelector('#btn-music').classList.contains('off')),
+      label + ': choosing my songs stops the score and says there are none');
+    await p.setInputFiles('.mu-file', [wav('Morning psalm.wav', 2.5, 330), wav('Still waters.wav', 2.5, 440), { name: 'notes.txt', mimeType: 'text/plain', buffer: Buffer.from('no') }]);
+    ok(await until(p, () => POPSongs.state().playing && POPSongs.state().current === 'Morning psalm'), label + ': added songs start playing', await state(p));
+    ok(await p.evaluate(() => document.querySelectorAll('.mu-track').length === 2 && /notes\.txt/.test(document.querySelector('.mu-note').textContent) && !document.querySelector('#btn-music').classList.contains('off')),
+      label + ': a file that is not music is left out, and said so');
+    await p.click('[data-mu="next"]');
+    ok(await until(p, () => POPSongs.state().current === 'Still waters' && POPSongs.state().playing), label + ': next song');
+    await p.click('[data-mu="prev"]');
+    ok(await until(p, () => POPSongs.state().current === 'Morning psalm'), label + ': previous song');
+    await p.click('.mu-play');
+    ok(await until(p, () => !POPSongs.state().playing && !POPSongs.state().on), label + ': pause');
+    await p.click('.mu-play');
+    ok(await until(p, () => POPSongs.state().playing), label + ': play again');
+    ok(await until(p, () => POPSongs.state().current === 'Still waters'), label + ': the next song follows on its own');
+    await p.click('[data-mu="repeat"]');
+    await p.waitForTimeout(3200);
+    ok((await state(p)).current === 'Still waters' && (await state(p)).playing, label + ': repeat one keeps the same song', await state(p));
+    await p.click('[data-mu="repeat"]'); await p.click('[data-mu="shuffle"]');
+    ok(await p.evaluate(() => document.querySelector('[data-mu="shuffle"]').getAttribute('aria-pressed') === 'true'), label + ': shuffle is on');
+    await p.click('[data-mu="next"]');
+    ok(await until(p, () => POPSongs.state().current === 'Morning psalm'), label + ': shuffle picks another song');
+    await p.click('[data-mu="shuffle"]');
+    await shot(p, label + '-panel');
+    await p.goBack();
+    ok(await until(p, () => !POPSongs.isOpen()) && (await state(p)).playing, label + ': Back closes the panel and the song plays on');
+    await p.evaluate(() => { location.hash = '#/read/john/1'; }); await ready(p, '[data-book="john"][data-doc="1"]');
+    ok((await state(p)).playing, label + ': it plays on from page to page');
+    if (base === HTTP) await ctx.setOffline(true);
+    await p.reload(); await ready(p, '[data-book="john"][data-doc="1"]');
+    if (base === HTTP) ok(true, 'offline: the app opens again after a single visit');
+    ok(await until(p, () => POPSongs.state().count === 2), label + ': songs are still there next time' + (base === HTTP ? ', offline' : ''));
+    await p.click('footer');
+    ok(await until(p, () => POPSongs.state().playing), label + ': the music comes back on the first tap', await state(p));
+    await p.click('#btn-music'); await p.waitForSelector('#music-layer.open');
+    const cur = (await state(p)).current;
+    await p.click(`.mu-del[aria-label="Remove ${cur}"]`);
+    ok(await until(p, c => POPSongs.state().count === 1 && POPSongs.state().current !== c && POPSongs.state().playing, cur), label + ': removing the song that plays moves on', await state(p));
+    await p.click('.mu-del');
+    ok(await until(p, () => POPSongs.state().count === 0 && !POPSongs.state().playing), label + ': removing the last song stops');
+    await p.setInputFiles('.mu-file', [{ name: 'broken.mp3', mimeType: 'audio/mpeg', buffer: Buffer.from('this is not sound at all') }]);
+    ok(await until(p, () => /couldn’t be played/.test(document.querySelector('.mu-note').textContent)), label + ': a song that cannot be played is named');
+    await p.keyboard.press('Escape');
+    ok(await until(p, () => !POPSongs.isOpen() && !document.documentElement.classList.contains('music-open')), label + ': Escape closes the panel');
+    if (base === HTTP) await ctx.setOffline(false);
+    await ctx.close();
+  }
+  {
+    const ctx = await browser.newContext({ viewport: { width: 360, height: 740 } });
+    await ctx.addInitScript(() => { window.indexedDB.open = () => { throw new DOMException('blocked', 'SecurityError'); }; });
+    const p = await ctx.newPage(); watch(p, 'no-storage');
+    await p.goto(FILE + '#/music'); await ready(p); await p.waitForSelector('#music-layer.open');
+    await p.click('.mu-sources [data-mu="songs"]'); await p.click('.mu-power');
+    await p.setInputFiles('.mu-file', [wav('A very long name for an instrumental that must wrap on a narrow phone screen.wav', 3, 392)]);
+    ok(await until(p, () => POPSongs.state().playing), 'music: with storage blocked, songs still play for this visit', await state(p));
+    ok(await p.evaluate(() => /until you close the page/.test(document.querySelector('.mu-note').textContent)), 'music: and the reader is told they will not be kept');
+    ok(await p.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth && document.querySelector('#music-layer .gt-body').scrollWidth <= document.querySelector('#music-layer .gt-body').clientWidth), 'music: the panel fits a 360px phone');
+    await shot(p, 'music-360');
     await ctx.close();
   }
 

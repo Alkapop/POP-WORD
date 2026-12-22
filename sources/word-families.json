@@ -3081,13 +3081,27 @@
           "sense": "To sin, to miss the mark — the verb behind חַטָּאת.",
           "anchor": "Genesis 20:6",
           "en": "sinning",
-          "other": {
-            "en": [
-              "cleanse",
-              "purif"
-            ],
-            "gloss": "to ‘un-sin’, to purify with a sin offering"
-          }
+          "other": [
+            {
+              "en": [
+                "retreat"
+              ],
+              "gloss": "to be beside oneself, to give way in panic"
+            },
+            {
+              "en": [
+                "miss"
+              ],
+              "gloss": "to come up short, the verb’s root picture"
+            },
+            {
+              "en": [
+                "cleanse",
+                "purif"
+              ],
+              "gloss": "to ‘un-sin’, to purify with a sin offering"
+            }
+          ]
         },
         {
           "strongs": "H2401",
@@ -3179,9 +3193,10 @@
         "harm",
         "bad",
         "wickedness",
-        "iniquity"
+        "iniquity",
+        "godless"
       ],
-      "intro": "Hebrew has one wide root for everything bad. רַע (ra) is bad in every sense: moral evil (‘the knowledge of good and evil’, 2:9), wickedness, harm and disaster, even what is ugly, sad or displeasing. Its verb רָעַע (ra‘a) is to be evil, to do harm, to treat badly — or to be ‘evil in one’s eyes’, displeasing. English has to choose between evil, wicked, harm, bad, ugly, sad; Hebrew hears one word. Genesis ends with the great reversal: ‘you meant evil (ra‘ah) against me, but God meant it for good (tovah)’ (50:20).",
+      "intro": "Hebrew has one wide root for everything bad. רַע (ra) is bad in every sense: moral evil (‘the knowledge of good and evil’, 2:9), wickedness, harm and disaster, even what is ugly, sad or displeasing. Its verb רָעַע (ra‘a) is to be evil, to do harm, to treat badly — or to be ‘evil in one’s eyes’, displeasing. English has to choose between evil, wicked, harm, bad, ugly, sad; Hebrew hears one word. Genesis ends with the great reversal: ‘you meant evil (ra‘ah) against me, but God meant it for good (tovah)’ (50:20). חָנֵף (chaneph) is the godless man, polluted and estranged from God (Job 8:13).",
       "members": [
         {
           "strongs": "H7451",
@@ -3193,13 +3208,25 @@
           "strongs": "H7489",
           "sense": "To be evil, to do harm, to treat badly; to be displeasing.",
           "anchor": "Genesis 19:7",
-          "en": "act so wickedly"
+          "en": "act so wickedly",
+          "other": {
+            "en": [
+              "breaks"
+            ],
+            "gloss": "to break, to shatter (spelled the same way)"
+          }
         },
         {
           "strongs": "H2154",
           "sense": "Wickedness, lewdness — a wicked scheme, especially sexual depravity.",
           "anchor": "Leviticus 18:17",
-          "en": "wickedness"
+          "en": "wickedness",
+          "other": {
+            "en": [
+              "plans"
+            ],
+            "gloss": "a plan or purpose, with no wickedness in it"
+          }
         },
         {
           "strongs": "H205",
@@ -3218,6 +3245,12 @@
           "sense": "רֹעַ (roa) — badness, evil, wickedness of heart.",
           "anchor": "1 Samuel 17:28",
           "en": "naughtiness"
+        },
+        {
+          "strongs": "H2611",
+          "sense": "Godless, profane: one who has turned from God while still keeping company with His people.",
+          "anchor": "Job 8:13",
+          "en": "godless"
         }
       ]
     },
@@ -3296,7 +3329,13 @@
           "strongs": "H2603",
           "sense": "To be gracious, to show favour — to stoop in kindness to one who has no claim.",
           "anchor": "Genesis 33:5",
-          "en": "graciously given"
+          "en": "graciously given",
+          "other": {
+            "en": [
+              "loathsome"
+            ],
+            "gloss": "to be offensive, loathsome (a verb spelled the same way)"
+          }
         },
         {
           "strongs": "H2550",
@@ -3332,7 +3371,13 @@
           "strongs": "H2600",
           "sense": "For nothing, freely — ‘gratis’, from חֵן, grace.",
           "anchor": "Numbers 11:5",
-          "en": "for nothing"
+          "en": "for nothing",
+          "other": {
+            "en": [
+              "without cause"
+            ],
+            "gloss": "with no reason given, undeserved"
+          }
         },
         {
           "strongs": "H2623",
@@ -3445,12 +3490,20 @@
           "sense": "Power — personal strength, the ability to do.",
           "anchor": "Zechariah 4:6",
           "en": "power",
-          "other": {
-            "en": [
-              "monitor lizard"
-            ],
-            "gloss": "a kind of lizard (a word spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "fruit"
+              ],
+              "gloss": "the yield of the land, what its strength brings out"
+            },
+            {
+              "en": [
+                "monitor lizard"
+              ],
+              "gloss": "a kind of lizard (a word spelled the same way)"
+            }
+          ]
         },
         {
           "strongs": "H1368",
@@ -3753,9 +3806,10 @@
         "land",
         "dry ground",
         "dry land",
-        "world"
+        "world",
+        "clay"
       ],
-      "intro": "English ‘earth’ hides two Hebrew words. אֶרֶץ (erets) is the earth as a whole, or a land or country. אֲדָמָה (adamah) is the ground, the soil that is farmed — and it gives its name to אָדָם (adam), man, who was formed from it (Genesis 2:7).",
+      "intro": "English ‘earth’ hides two Hebrew words. אֶרֶץ (erets) is the earth as a whole, or a land or country. אֲדָמָה (adamah) is the ground, the soil that is farmed — and it gives its name to אָדָם (adam), man, who was formed from it (Genesis 2:7). חֹמֶר (chomer) is clay in the potter’s hand; Job sets it beside dust (Job 10:9).",
       "members": [
         {
           "strongs": "H776",
@@ -3792,6 +3846,27 @@
           "sense": "תֵּבֵל (tevel) — the world, the inhabited earth.",
           "anchor": "1 Samuel 2:8",
           "en": "world"
+        },
+        {
+          "strongs": "H2563",
+          "sense": "Clay, mire: the potter’s material.",
+          "anchor": "Job 10:9",
+          "en": "clay",
+          "other": [
+            {
+              "en": [
+                "mortar"
+              ],
+              "gloss": "clay used as mortar"
+            },
+            {
+              "en": [
+                "heap",
+                "homer"
+              ],
+              "gloss": "a heap, and the measure called a homer"
+            }
+          ]
         }
       ]
     },
@@ -4172,13 +4247,21 @@
           "sense": "To bless — to speak and give good, fruitfulness and life.",
           "anchor": "Genesis 1:22",
           "en": "blessed",
-          "other": {
-            "en": [
-              "kneel",
-              "knelt"
-            ],
-            "gloss": "to kneel, the verb’s bodily sense"
-          }
+          "other": [
+            {
+              "en": [
+                "kneel",
+                "knelt"
+              ],
+              "gloss": "to kneel, the verb’s bodily sense"
+            },
+            {
+              "en": [
+                "renounc"
+              ],
+              "gloss": "to bid farewell to God, to renounce Him: a reverent writer’s way of not saying ‘curse’"
+            }
+          ]
         },
         {
           "strongs": "H779",
@@ -4196,7 +4279,8 @@
               "swift",
               "abated",
               "eas",
-              "release"
+              "release",
+              "of small account"
             ],
             "gloss": "to be light: swift, small, easy or lifted"
           }
@@ -4375,17 +4459,25 @@
           "sense": "To profane — to treat a holy thing as common; also, from the sense ‘to open up’, to begin.",
           "anchor": "Exodus 31:14",
           "en": "profanes",
-          "other": {
-            "en": [
-              "began",
-              "begin",
-              "begun",
-              "beginning",
-              "first",
-              "piped"
-            ],
-            "gloss": "to begin, to open a thing up"
-          }
+          "other": [
+            {
+              "en": [
+                "pierced"
+              ],
+              "gloss": "to pierce (spelled the same way)"
+            },
+            {
+              "en": [
+                "began",
+                "begin",
+                "begun",
+                "beginning",
+                "first",
+                "piped"
+              ],
+              "gloss": "to begin, to open a thing up"
+            }
+          ]
         },
         {
           "strongs": "H2491",
@@ -4433,7 +4525,13 @@
           "strongs": "H3513",
           "sense": "To be heavy; to be honoured, glorified (or heavy, dull).",
           "anchor": "Exodus 14:4",
-          "en": "get honor"
+          "en": "get honor",
+          "other": {
+            "en": [
+              "heavier"
+            ],
+            "gloss": "to weigh heavy, in plain weight"
+          }
         },
         {
           "strongs": "H142",
@@ -4689,7 +4787,13 @@
           "strongs": "H2654",
           "sense": "חָפֵץ (chaphets) — to delight in, take pleasure in, desire, be pleased or willing.",
           "anchor": "1 Samuel 2:25",
-          "en": "intended"
+          "en": "intended",
+          "other": {
+            "en": [
+              "moves"
+            ],
+            "gloss": "to bend or stiffen (spelled the same way)"
+          }
         },
         {
           "strongs": "H2532",
@@ -4765,7 +4869,13 @@
           "strongs": "H6087",
           "sense": "To grieve, to hurt, to be pained — the verb behind עִצָּבוֹן.",
           "anchor": "Genesis 6:6",
-          "en": "grieved"
+          "en": "grieved",
+          "other": {
+            "en": [
+              "framed"
+            ],
+            "gloss": "to shape, to fashion (spelled the same way)"
+          }
         },
         {
           "strongs": "H5999",
@@ -4830,7 +4940,7 @@
         "counsel",
         "understanding"
       ],
-      "intro": "שָׂכַל (sakal) is to be prudent, to have insight, to act wisely — the fruit seemed ‘to be desired to make one wise’ (3:6). חָכָם (chakam) is wise, skilful; חׇכְמָה (chokmah) is wisdom, the skill of living well — and of craftsmanship, filled by God’s Spirit (Exodus 31:3). True wisdom begins with the fear of the LORD; the wisdom grasped in the garden was wisdom without Him.",
+      "intro": "שָׂכַל (sakal) is to be prudent, to have insight, to act wisely — the fruit seemed ‘to be desired to make one wise’ (3:6). חָכָם (chakam) is wise, skilful; חׇכְמָה (chokmah) is wisdom, the skill of living well — and of craftsmanship, filled by God’s Spirit (Exodus 31:3). True wisdom begins with the fear of the LORD; the wisdom grasped in the garden was wisdom without Him. תּוּשִׁיָּה (tushiyyah) is sound wisdom, insight that succeeds and holds up (Job 11:6).",
       "members": [
         {
           "strongs": "H7919",
@@ -4903,6 +5013,12 @@
           "sense": "שֶׂכֶל (sekel) — good sense, insight, understanding; prudence that sees what to do.",
           "anchor": "1 Samuel 25:3",
           "en": "intelligent"
+        },
+        {
+          "strongs": "H8454",
+          "sense": "Sound, effective wisdom: insight that works and holds up.",
+          "anchor": "Job 11:6",
+          "en": "wisdom"
         }
       ]
     },
@@ -5063,7 +5179,7 @@
               "use",
               "lift up"
             ],
-            "gloss": "to swing or wield a tool"
+            "gloss": "to raise or swing over something, a hand or a tool"
           }
         },
         {
@@ -5486,13 +5602,22 @@
           "sense": "Nose, nostrils; and so anger, from the flaring of the nostrils; also face.",
           "anchor": "Genesis 27:45",
           "en": "anger",
-          "other": {
-            "en": [
-              "double"
-            ],
-            "gloss": "a double share (literally ‘of two faces’)",
-            "not": "anger"
-          }
+          "other": [
+            {
+              "en": [
+                "nose"
+              ],
+              "gloss": "the nose itself, the word’s bodily sense",
+              "not": "anger"
+            },
+            {
+              "en": [
+                "double"
+              ],
+              "gloss": "a double share (literally ‘of two faces’)",
+              "not": "anger"
+            }
+          ]
         },
         {
           "strongs": "H2534",
@@ -5634,12 +5759,20 @@
           "sense": "To tend a flock, to shepherd, to feed.",
           "anchor": "Genesis 4:2",
           "en": "keeper",
-          "other": {
-            "en": [
-              "friend"
-            ],
-            "gloss": "to keep company with, to be a companion"
-          }
+          "other": [
+            {
+              "en": [
+                "devour"
+              ],
+              "gloss": "to feed upon, to graze bare"
+            },
+            {
+              "en": [
+                "friend"
+              ],
+              "gloss": "to keep company with, to be a companion"
+            }
+          ]
         },
         {
           "strongs": "H6822",
@@ -5747,7 +5880,13 @@
           "strongs": "H8074",
           "sense": "To be desolate — laid waste, stunned, appalled.",
           "anchor": "Leviticus 26:22",
-          "en": "desolate"
+          "en": "desolate",
+          "other": {
+            "en": [
+              "astonished"
+            ],
+            "gloss": "to be appalled, struck dumb"
+          }
         },
         {
           "strongs": "H8077",
@@ -5765,7 +5904,13 @@
           "strongs": "H1104",
           "sense": "בָּלַע (bala) — to swallow up, to engulf, to consume utterly.",
           "anchor": "2 Samuel 20:20",
-          "en": "swallow up"
+          "en": "swallow up",
+          "other": {
+            "en": [
+              "swallow down"
+            ],
+            "gloss": "to gulp down, as one swallows spittle"
+          }
         }
       ]
     },
@@ -5885,9 +6030,10 @@
         "wicked",
         "right",
         "condemn",
-        "injustice"
+        "injustice",
+        "innocent"
       ],
-      "intro": "צַדִּיק (tsaddiq) is righteous, just — someone who is in the right before God and lives rightly with others. צְדָקָה (tsedaqah) is righteousness, right standing and right living. Noah is the first person called tsaddiq (6:9); Abraham’s faith is ‘credited to him for righteousness’ (tsedaqah, 15:6) — the verse Paul builds on in Romans 4. Its opposite is רָשָׁע (rasha), the wicked, the one in the wrong before God or in a dispute: ‘Yahweh is righteous, and I and my people are wicked’ (Exodus 9:27).",
+      "intro": "צַדִּיק (tsaddiq) is righteous, just — someone who is in the right before God and lives rightly with others. צְדָקָה (tsedaqah) is righteousness, right standing and right living. Noah is the first person called tsaddiq (6:9); Abraham’s faith is ‘credited to him for righteousness’ (tsedaqah, 15:6) — the verse Paul builds on in Romans 4. Its opposite is רָשָׁע (rasha), the wicked, the one in the wrong before God or in a dispute: ‘Yahweh is righteous, and I and my people are wicked’ (Exodus 9:27). נָקִי (naqi) is innocent, clear of the charge (Job 4:7).",
       "members": [
         {
           "strongs": "H6662",
@@ -5966,7 +6112,19 @@
           "strongs": "H3474",
           "sense": "יָשַׁר (yashar) — to be straight, level, right; ‘right in one's eyes’ — the verb behind Judges' refrain, where the adjective is יָשָׁר.",
           "anchor": "Judges 14:3",
-          "en": "pleases"
+          "en": "pleases",
+          "other": {
+            "en": [
+              "sends"
+            ],
+            "gloss": "to send straight out"
+          }
+        },
+        {
+          "strongs": "H5355",
+          "sense": "Innocent, clear of guilt; free from an obligation.",
+          "anchor": "Job 4:7",
+          "en": "innocent"
         }
       ]
     },
@@ -5985,9 +6143,10 @@
         "pangs",
         "tremble",
         "melted",
-        "troubled"
+        "troubled",
+        "terrors"
       ],
-      "intro": "Hebrew has many words for fear. יָרֵא (yare) is the common verb: to be afraid — and also to revere, as in ‘the fear of the LORD’. מוֹרָא (mora) is fear, awe, the fear something inspires. חַת (chath) is dread, terror that shatters. פַּחַד (pachad) is sudden alarm, trembling — Jacob even calls God ‘the Fear of Isaac’ (31:42). אֵימָה (eymah) is terror, horror, like the darkness that fell on Abram (15:12).",
+      "intro": "Hebrew has many words for fear. יָרֵא (yare) is the common verb: to be afraid — and also to revere, as in ‘the fear of the LORD’. מוֹרָא (mora) is fear, awe, the fear something inspires. חַת (chath) is dread, terror that shatters. פַּחַד (pachad) is sudden alarm, trembling — Jacob even calls God ‘the Fear of Isaac’ (31:42). אֵימָה (eymah) is terror, horror, like the darkness that fell on Abram (15:12). בַּלָּהָה (ballahah) is the terror that comes suddenly and sweeps away (Job 18:11).",
       "members": [
         {
           "strongs": "H3372",
@@ -6080,7 +6239,13 @@
           "strongs": "H4127",
           "sense": "To melt, to lose courage.",
           "anchor": "Exodus 15:15",
-          "en": "melted away"
+          "en": "melted away",
+          "other": {
+            "en": [
+              "dissolve"
+            ],
+            "gloss": "to melt away, to come apart"
+          }
         },
         {
           "strongs": "H2865",
@@ -6100,6 +6265,18 @@
           "anchor": "Deuteronomy 2:25",
           "en": "anguish",
           "other": [
+            {
+              "en": [
+                "brought out"
+              ],
+              "gloss": "to be brought to birth"
+            },
+            {
+              "en": [
+                "endure"
+              ],
+              "gloss": "to stand firm, to last"
+            },
             {
               "en": [
                 "waited",
@@ -6174,6 +6351,12 @@
             ],
             "gloss": "what is wasting away, worthless"
           }
+        },
+        {
+          "strongs": "H1091",
+          "sense": "Terror, sudden dismay: the dread that ends a man.",
+          "anchor": "Job 18:11",
+          "en": "Terrors"
         }
       ]
     },
@@ -6290,7 +6473,7 @@
         "stayed",
         "hope"
       ],
-      "intro": "English ‘wait’ hides several Hebrew words. יָחַל (yachal) is to wait with patient hope, to hold out: Saul was told to ‘wait seven days’ (1 Samuel 10:8) and could not. קָוָה (qavah) is to wait eagerly, to look for with longing, from the idea of a stretched cord: ‘I have waited for your salvation, Yahweh’ (Genesis 49:18). חָכָה (chakhah) is to wait, to linger, to hold back. יָחַל stresses endurance, קָוָה expectant longing, חָכָה delay.",
+      "intro": "English ‘wait’ hides several Hebrew words. יָחַל (yachal) is to wait with patient hope, to hold out: Saul was told to ‘wait seven days’ (1 Samuel 10:8) and could not. קָוָה (qavah) is to wait eagerly, to look for with longing, from the idea of a stretched cord: ‘I have waited for your salvation, Yahweh’ (Genesis 49:18). חָכָה (chakhah) is to wait, to linger, to hold back. יָחַל stresses endurance, קָוָה expectant longing, חָכָה delay. Its noun תִּקְוָה (tiqvah) is hope itself, the thing looked for; the same word is a cord, Rahab’s scarlet ‘line’ (Joshua 2:18). Job uses it more than any other book: his days are spent ‘without hope’ (Job 7:6), yet there is ‘hope for a tree’ (14:7).",
       "members": [
         {
           "strongs": "H3176",
@@ -6309,6 +6492,18 @@
           "sense": "חָכָה (chakhah) — to wait, linger, hold back, long for.",
           "anchor": "2 Kings 7:9",
           "en": "wait"
+        },
+        {
+          "strongs": "H8615",
+          "sense": "תִּקְוָה (tiqvah) — hope, the thing looked for; also a cord, as in Rahab’s scarlet line.",
+          "anchor": "Job 14:7",
+          "en": "hope",
+          "other": {
+            "en": [
+              "line"
+            ],
+            "gloss": "a cord, the word’s bodily sense"
+          }
         }
       ]
     },
@@ -6933,7 +7128,10 @@
                 "camp",
                 "camped",
                 "remain",
-                "spent the night"
+                "spent the night",
+                "dwells",
+                "makes his home",
+                "lie all night"
               ],
               "gloss": "to lodge, to stay the night"
             },
@@ -7079,7 +7277,13 @@
           "strongs": "H5437",
           "sense": "סָבַב (sabab) — to turn around, go around, surround; to turn something back or about.",
           "anchor": "1 Kings 18:37",
-          "en": "turned"
+          "en": "turned",
+          "other": {
+            "en": [
+              "surround"
+            ],
+            "gloss": "to go round, to close in on every side"
+          }
         }
       ]
     },
@@ -7419,7 +7623,15 @@
           "strongs": "H3582",
           "sense": "כָּחַד (kachad) — to conceal, keep back; also to cut off, make disappear.",
           "anchor": "Genesis 47:18",
-          "en": "hide"
+          "en": "hide",
+          "other": {
+            "en": [
+              "cut off",
+              "desolate"
+            ],
+            "gloss": "to cut off, to make disappear",
+            "not": "hiding"
+          }
         },
         {
           "strongs": "H2244",
@@ -7500,7 +7712,13 @@
           "strongs": "H7901",
           "sense": "שָׁכַב (shakhav) — to lie down: for rest, for sleep, in death (‘sleep with your fathers’), or of a man and woman together.",
           "anchor": "2 Samuel 7:12",
-          "en": "sleep"
+          "en": "sleep",
+          "other": {
+            "en": [
+              "pour"
+            ],
+            "gloss": "to tip a jar over, to make it lie down"
+          }
         },
         {
           "strongs": "H4904",
@@ -8048,7 +8266,7 @@
         "rewarded",
         "spent"
       ],
-      "intro": "תָּמִים (tamim) is whole, complete, without blemish — used of sacrificial animals ‘without defect’, and of people who are wholehearted and blameless before God: Noah (6:9), and Abram, told ‘walk before me, and be blameless’ (17:1). It does not mean sinless, but undivided. תָּם (tam) is plain, simple, whole-hearted — Jacob was ‘a quiet man’ (25:27); Job was ‘blameless’. שָׁלֵם (shalem) is whole, complete, full, at peace — the root of shalom: the Amorites’ iniquity was ‘not yet full’ (15:16).",
+      "intro": "תָּמִים (tamim) is whole, complete, without blemish — used of sacrificial animals ‘without defect’, and of people who are wholehearted and blameless before God: Noah (6:9), and Abram, told ‘walk before me, and be blameless’ (17:1). It does not mean sinless, but undivided. תָּם (tam) is plain, simple, whole-hearted — Jacob was ‘a quiet man’ (25:27); Job was ‘blameless’. שָׁלֵם (shalem) is whole, complete, full, at peace — the root of shalom: the Amorites’ iniquity was ‘not yet full’ (15:16). תֻּמָּה (tummah), a sister of תָּם, is integrity, the wholeness Job will not let go of (Job 2:3).",
       "members": [
         {
           "strongs": "H8549",
@@ -8115,6 +8333,12 @@
           "sense": "גְּמוּלָה (gemulah) — a dealing, a recompense, a reward.",
           "anchor": "2 Samuel 19:36",
           "en": "reward"
+        },
+        {
+          "strongs": "H8538",
+          "sense": "Integrity: wholeness held on to.",
+          "anchor": "Job 2:3",
+          "en": "integrity"
         }
       ]
     },
@@ -8222,7 +8446,8 @@
               "fell",
               "came",
               "met",
-              "cut"
+              "cut",
+              "strike"
             ],
             "gloss": "to meet or light upon: to reach a place, or to fall on someone",
             "not": "interceding"
@@ -8357,7 +8582,13 @@
           "strongs": "H2492",
           "sense": "To dream.",
           "anchor": "Genesis 28:12",
-          "en": "dreamed"
+          "en": "dreamed",
+          "other": {
+            "en": [
+              "become strong"
+            ],
+            "gloss": "to grow healthy and strong (spelled the same way)"
+          }
         },
         {
           "strongs": "H4236",
@@ -8629,7 +8860,14 @@
           "strongs": "H3384",
           "sense": "To throw, to shoot, to point out; to teach, instruct — the root of תּוֹרָה (torah).",
           "anchor": "Exodus 24:12",
-          "en": "teach"
+          "en": "teach",
+          "other": {
+            "en": [
+              "laid",
+              "cast"
+            ],
+            "gloss": "to throw or set down, the verb’s first sense"
+          }
         },
         {
           "strongs": "H1881",
@@ -8933,7 +9171,13 @@
           "strongs": "H1602",
           "sense": "To abhor — to loathe, reject with disgust.",
           "anchor": "Leviticus 26:11",
-          "en": "abhor"
+          "en": "abhor",
+          "other": {
+            "en": [
+              "fail"
+            ],
+            "gloss": "to fail in breeding, to take no effect"
+          }
         },
         {
           "strongs": "H8135",
@@ -8973,7 +9217,13 @@
           "strongs": "H3988",
           "sense": "מָאַס (maas) — to reject, refuse, cast away; to loathe.",
           "anchor": "1 Samuel 8:7",
-          "en": "rejected"
+          "en": "rejected",
+          "other": {
+            "en": [
+              "breaks out"
+            ],
+            "gloss": "to run or ooze (spelled the same way)"
+          }
         },
         {
           "strongs": "H5240",
@@ -9064,6 +9314,12 @@
           "anchor": "1 Samuel 8:8",
           "en": "forsaken",
           "other": [
+            {
+              "en": [
+                "free course"
+              ],
+              "gloss": "to let loose, to give vent to"
+            },
             {
               "en": [
                 "fortified"
@@ -9168,13 +9424,35 @@
           "strongs": "H6887",
           "sense": "To bind tight, to hem in; to be an adversary.",
           "anchor": "Exodus 23:22",
-          "en": "adversary"
+          "en": "adversary",
+          "other": {
+            "en": [
+              "binds"
+            ],
+            "gloss": "to tie up, to wrap in a bundle"
+          }
         },
         {
           "strongs": "H6862",
           "sense": "A foe, an adversary; a narrow, pressing place.",
           "anchor": "Genesis 14:20",
-          "en": "enemies"
+          "en": "enemies",
+          "other": [
+            {
+              "en": [
+                "close"
+              ],
+              "gloss": "narrow, pressed tight",
+              "not": "an enemy"
+            },
+            {
+              "en": [
+                "anguish",
+                "distress"
+              ],
+              "gloss": "a narrow place, distress"
+            }
+          ]
         },
         {
           "strongs": "H7854",
@@ -9289,7 +9567,14 @@
           "strongs": "H4686",
           "sense": "מָצוּד (matsud) — a stronghold, fortress, also written מְצוּדָה; also a net, a place of capture.",
           "anchor": "1 Samuel 22:4",
-          "en": "stronghold"
+          "en": "stronghold",
+          "other": {
+            "en": [
+              "net"
+            ],
+            "gloss": "a hunting net, the word’s other use",
+            "not": "a stronghold"
+          }
         },
         {
           "strongs": "H4679",
@@ -9504,7 +9789,21 @@
           "strongs": "H1984",
           "sense": "To praise, to boast of, to celebrate — the root of hallelujah.",
           "anchor": "Genesis 12:15",
-          "en": "praised"
+          "en": "praised",
+          "other": [
+            {
+              "en": [
+                "flashes"
+              ],
+              "gloss": "to shine, to flash light"
+            },
+            {
+              "en": [
+                "fools"
+              ],
+              "gloss": "to act like a madman, to be made to look a fool (the same letters)"
+            }
+          ]
         },
         {
           "strongs": "H3034",
@@ -9795,15 +10094,24 @@
           "sense": "To strike, thrust — to blow a trumpet (one sharp blast); also to pitch a tent.",
           "anchor": "Numbers 10:3",
           "en": "blow",
-          "other": {
-            "en": [
-              "struck",
-              "fastened",
-              "drove"
-            ],
-            "gloss": "to strike or drive in",
-            "not": "blowing a trumpet"
-          }
+          "other": [
+            {
+              "en": [
+                "strike"
+              ],
+              "gloss": "to strike hands on a pledge",
+              "not": "blowing a trumpet"
+            },
+            {
+              "en": [
+                "struck",
+                "fastened",
+                "drove"
+              ],
+              "gloss": "to strike or drive in",
+              "not": "blowing a trumpet"
+            }
+          ]
         },
         {
           "strongs": "H7321",
@@ -10295,12 +10603,20 @@
           "sense": "יֶתֶר (yeter) — what is left over, the rest; also excess or pre-eminence, and a cord.",
           "anchor": "2 Samuel 10:10",
           "en": "rest",
-          "other": {
-            "en": [
-              "cords"
-            ],
-            "gloss": "a cord or bowstring (a word spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "cord"
+              ],
+              "gloss": "a cord or bowstring (spelled the same way)"
+            },
+            {
+              "en": [
+                "cords"
+              ],
+              "gloss": "a cord or bowstring (a word spelled the same way)"
+            }
+          ]
         }
       ]
     },
@@ -10328,7 +10644,8 @@
             "en": [
               "entreated",
               "intercede",
-              "begged"
+              "begged",
+              "court"
             ],
             "gloss": "to soften someone’s face, to plead for favour (the same letters)"
           }
@@ -10438,14 +10755,23 @@
           "sense": "עוּף (uph) — to fly; by implication, to faint, to grow weary.",
           "anchor": "2 Samuel 21:15",
           "en": "grew faint",
-          "other": {
-            "en": [
-              "fli",
-              "flew"
-            ],
-            "gloss": "to fly, the verb’s first sense",
-            "not": "growing faint"
-          }
+          "other": [
+            {
+              "en": [
+                "darkness"
+              ],
+              "gloss": "gloom, darkness (spelled the same way)"
+            },
+            {
+              "en": [
+                "fli",
+                "flew",
+                "fly"
+              ],
+              "gloss": "to fly, the verb’s first sense",
+              "not": "growing faint"
+            }
+          ]
         },
         {
           "strongs": "H7503",
@@ -10677,7 +11003,13 @@
           "strongs": "H4422",
           "sense": "מָלַט (malat) — to slip away, escape; to rescue, deliver, save a life.",
           "anchor": "1 Samuel 19:11",
-          "en": "save"
+          "en": "save",
+          "other": {
+            "en": [
+              "leap"
+            ],
+            "gloss": "to slip out, to break away"
+          }
         },
         {
           "strongs": "H3468",
@@ -10689,7 +11021,13 @@
           "strongs": "H6403",
           "sense": "פָּלַט (palat) — to slip out, escape; to bring to safety, to deliver.",
           "anchor": "2 Samuel 22:2",
-          "en": "deliverer"
+          "en": "deliverer",
+          "other": {
+            "en": [
+              "calve"
+            ],
+            "gloss": "to let the young slip from the womb"
+          }
         },
         {
           "strongs": "H2502",
@@ -10850,9 +11188,10 @@
         "darkened",
         "thick darkness",
         "light",
-        "give light"
+        "give light",
+        "shadow of death"
       ],
-      "intro": "Hebrew has a cluster of words for darkness, set against light. חֹשֶׁךְ (choshekh) is darkness — the darkness over the deep (Genesis 1:2) and the plague that ‘may be felt’ (Exodus 10:21); its verb חָשַׁךְ (chashakh) is to grow dark, to darken (10:15). חֲשֵׁכָה (chashekhah) is a great darkness, a horror of darkness (Genesis 15:12). אֲפֵלָה (aphelah) is deep gloom, ‘thick darkness’ (Exodus 10:22). עֲרָפֶל (araphel) is the dense cloud-darkness where God is (Exodus 20:21). Their opposite is אוֹר (or), light — God’s first creation (Genesis 1:3), and what Israel had ‘in their dwellings’ while Egypt sat in the dark (Exodus 10:23). אוֹרָה (orah), a sister word of אוֹר, is the light of relief and gladness (Esther 8:16).",
+      "intro": "Hebrew has a cluster of words for darkness, set against light. חֹשֶׁךְ (choshekh) is darkness — the darkness over the deep (Genesis 1:2) and the plague that ‘may be felt’ (Exodus 10:21); its verb חָשַׁךְ (chashakh) is to grow dark, to darken (10:15). חֲשֵׁכָה (chashekhah) is a great darkness, a horror of darkness (Genesis 15:12). אֲפֵלָה (aphelah) is deep gloom, ‘thick darkness’ (Exodus 10:22). עֲרָפֶל (araphel) is the dense cloud-darkness where God is (Exodus 20:21). Their opposite is אוֹר (or), light — God’s first creation (Genesis 1:3), and what Israel had ‘in their dwellings’ while Egypt sat in the dark (Exodus 10:23). אוֹרָה (orah), a sister word of אוֹר, is the light of relief and gladness (Esther 8:16). Job gathers more of them than any other book: אֹפֶל (ophel) is gloom, the thick darkness he calls down on his night (Job 3:6), and צַלְמָוֶת (tsalmaveth), ‘the shadow of death’, is the deepest dark of all (3:5).",
       "members": [
         {
           "strongs": "H2822",
@@ -10925,6 +11264,18 @@
             ],
             "gloss": "green plants gathered for food (the same letters, a plant)"
           }
+        },
+        {
+          "strongs": "H652",
+          "sense": "Gloom, thick darkness: the dark in which nothing can be made out.",
+          "anchor": "Job 3:6",
+          "en": "thick darkness"
+        },
+        {
+          "strongs": "H6757",
+          "sense": "Shadow of death, deathly dark: the deepest darkness there is.",
+          "anchor": "Job 3:5",
+          "en": "shadow of death"
         }
       ]
     },
@@ -11208,7 +11559,14 @@
           "strongs": "H178",
           "sense": "A medium — one who claims to call up the spirits of the dead.",
           "anchor": "Leviticus 19:31",
-          "en": "mediums"
+          "en": "mediums",
+          "other": {
+            "en": [
+              "wineskin"
+            ],
+            "gloss": "a skin bottle, the word’s plain sense",
+            "not": "a medium"
+          }
         },
         {
           "strongs": "H3049",
@@ -11285,7 +11643,13 @@
           "strongs": "H7186",
           "sense": "Hard, severe, stubborn, cruel.",
           "anchor": "Exodus 6:9",
-          "en": "cruel"
+          "en": "cruel",
+          "other": {
+            "en": [
+              "trouble"
+            ],
+            "gloss": "hard, as a hard day is hard"
+          }
         },
         {
           "strongs": "H3515",
@@ -11491,7 +11855,13 @@
           "strongs": "H4148",
           "sense": "Discipline, chastisement — correction and instruction.",
           "anchor": "Deuteronomy 11:2",
-          "en": "chastisement"
+          "en": "chastisement",
+          "other": {
+            "en": [
+              "bond"
+            ],
+            "gloss": "a bond that ties (the same letters as the word for correction)"
+          }
         },
         {
           "strongs": "H3198",
@@ -11614,7 +11984,13 @@
           "strongs": "H1065",
           "sense": "Weeping, tears — the noun of בָּכָה.",
           "anchor": "Genesis 45:2",
-          "en": "wept"
+          "en": "wept",
+          "other": {
+            "en": [
+              "trickl"
+            ],
+            "gloss": "water that seeps or trickles, as if the rock wept"
+          }
         },
         {
           "strongs": "H4553",
@@ -14023,6 +14399,366 @@
           "sense": "A crown or wreath that encircles the head.",
           "anchor": "Esther 8:15",
           "en": "crown"
+        }
+      ]
+    },
+    {
+      "id": "death-hebrew",
+      "name": "Death & Dying",
+      "lang": "Hebrew",
+      "english": [
+        "die",
+        "died",
+        "dies",
+        "dead",
+        "death",
+        "give up the spirit"
+      ],
+      "intro": "English ‘die’ and ‘death’ stand for more than one Hebrew word. מוּת (mut) is to die, and in its causative form to put to death: the warning in Eden (Genesis 2:17). מָוֶת (maveth) is its noun, death, which Job pictures with gates that only God has seen (Job 38:17). גָּוַע (gava) is to breathe out one’s last, ‘give up the spirit’: the failing breath, where מוּת names the death itself. Job 3:11 and 14:10 set the two verbs side by side.",
+      "members": [
+        {
+          "strongs": "H4191",
+          "sense": "To die; in its causative form, to put to death.",
+          "anchor": "Job 3:11",
+          "en": "die"
+        },
+        {
+          "strongs": "H4194",
+          "sense": "Death: the state, and the realm that holds the dead.",
+          "anchor": "Job 38:17",
+          "en": "death"
+        },
+        {
+          "strongs": "H1478",
+          "sense": "To breathe out one’s last, to expire.",
+          "anchor": "Job 3:11",
+          "en": "give up the spirit"
+        }
+      ]
+    },
+    {
+      "id": "grave-hebrew",
+      "name": "Sheol, Grave & Pit",
+      "lang": "Hebrew",
+      "english": [
+        "Sheol",
+        "grave",
+        "tomb",
+        "pit",
+        "corruption",
+        "Abaddon"
+      ],
+      "intro": "Hebrew has several words for where the dead go. שְׁאוֹל (sheol) is the realm of the dead, below and out of sight; the WEB keeps the name (Job 26:6). קֶבֶר (qever) is the grave or tomb a family can visit and point to (Job 10:19). שַׁחַת (shachath) is the pit, and the decay found there (Job 33:22; ‘corruption’ in 17:14). בּוֹר (bor) is a dug pit, a cistern or a dungeon, and so the pit of death. אֲבַדּוֹן (avaddon), Abaddon, is ‘destruction’, named beside Sheol as if it were a place (Job 26:6). Before God all of them lie open.",
+      "members": [
+        {
+          "strongs": "H7585",
+          "sense": "Sheol, the realm of the dead, unseen by the living.",
+          "anchor": "Job 26:6",
+          "en": "Sheol"
+        },
+        {
+          "strongs": "H7845",
+          "sense": "The pit, and the decay found there.",
+          "anchor": "Job 33:22",
+          "en": "pit"
+        },
+        {
+          "strongs": "H6913",
+          "sense": "A grave or tomb, a burial place that can be visited.",
+          "anchor": "Job 10:19",
+          "en": "grave"
+        },
+        {
+          "strongs": "H953",
+          "sense": "A dug pit: a cistern, a dungeon, and so the pit of death.",
+          "anchor": "Genesis 37:24",
+          "en": "pit",
+          "other": {
+            "en": [
+              "well",
+              "cistern",
+              "dungeon"
+            ],
+            "gloss": "a dug-out place for water, or for holding a prisoner",
+            "not": "the pit of death"
+          }
+        },
+        {
+          "strongs": "H11",
+          "sense": "Abaddon, ‘destruction’, the place of the lost.",
+          "anchor": "Job 26:6",
+          "en": "Abaddon"
+        }
+      ]
+    },
+    {
+      "id": "lion-hebrew",
+      "name": "Lion",
+      "lang": "Hebrew",
+      "english": [
+        "lion",
+        "lions",
+        "fierce lion",
+        "young lions",
+        "old lion",
+        "lioness"
+      ],
+      "intro": "English has ‘lion’ where Hebrew has at least five words, and Eliphaz uses all five in two verses (Job 4:10-11). אֲרִי (ari), also spelled אַרְיֵה (aryeh), is the ordinary word. שַׁחַל (shachal) is a poet’s word for the fierce lion. כְּפִיר (kephir) is the young lion, grown and hunting for itself. לַיִשׁ (layish) is a strong lion, ‘the old lion’ in the WEB. לָבִיא (lavi) is the lion or lioness with cubs.",
+      "members": [
+        {
+          "strongs": "H738",
+          "sense": "A lion, the ordinary word.",
+          "anchor": "Job 4:10",
+          "en": "lion"
+        },
+        {
+          "strongs": "H7826",
+          "sense": "A fierce lion, a word found only in poetry.",
+          "anchor": "Job 4:10",
+          "en": "fierce lion"
+        },
+        {
+          "strongs": "H3715",
+          "sense": "A young lion, grown and hunting for itself.",
+          "anchor": "Job 4:10",
+          "en": "young lions",
+          "other": {
+            "en": [
+              "village"
+            ],
+            "gloss": "a village"
+          }
+        },
+        {
+          "strongs": "H3918",
+          "sense": "A strong lion, full of years.",
+          "anchor": "Job 4:11",
+          "en": "old lion"
+        },
+        {
+          "strongs": "H3833",
+          "sense": "A lion or lioness with cubs to feed.",
+          "anchor": "Job 4:11",
+          "en": "lioness"
+        }
+      ]
+    },
+    {
+      "id": "gold-hebrew",
+      "name": "Gold",
+      "lang": "Hebrew",
+      "english": [
+        "gold",
+        "golden",
+        "fine gold",
+        "pure gold"
+      ],
+      "intro": "When Job 28 asks what wisdom is worth, it empties the treasury: four Hebrew words stand behind ‘gold’ in five verses (28:15-19). זָהָב (zahav) is the ordinary word (28:17). סְגוֹר (segor) is gold ‘shut up’, treasure kept under lock (28:15). כֶּתֶם (kethem) is a poet’s word for choice gold, the gold of Ophir (28:16, 19). פָּז (paz) is refined, fine gold (28:17). None of them can buy wisdom.",
+      "members": [
+        {
+          "strongs": "H2091",
+          "sense": "Gold, the ordinary word for the metal.",
+          "anchor": "Job 28:17",
+          "en": "Gold"
+        },
+        {
+          "strongs": "H5458",
+          "sense": "Gold ‘shut up’: treasure kept under lock.",
+          "anchor": "Job 28:15",
+          "en": "gold"
+        },
+        {
+          "strongs": "H3800",
+          "sense": "Choice gold, the gold of Ophir.",
+          "anchor": "Job 28:16",
+          "en": "gold"
+        },
+        {
+          "strongs": "H6337",
+          "sense": "Refined gold, fine gold.",
+          "anchor": "Job 28:17",
+          "en": "fine gold"
+        }
+      ]
+    },
+    {
+      "id": "path-hebrew",
+      "name": "Way & Path",
+      "lang": "Hebrew",
+      "english": [
+        "way",
+        "ways",
+        "path",
+        "paths",
+        "highway",
+        "road"
+      ],
+      "intro": "English ‘way’ and ‘path’ stand for several Hebrew words. דֶּרֶךְ (derekh) is the ordinary road, and so a journey and a whole manner of life. אֹרַח (orach) is the travelled track, the course a person follows; its plural can be the caravans that use it (Job 6:18-19). נָתִיב (nathiv) is a beaten footpath: the one hidden from the falcon’s eye (Job 28:7), and the path Job finds darkened before him (19:8). מְסִלָּה (mesillah) is a built-up highway.",
+      "members": [
+        {
+          "strongs": "H1870",
+          "sense": "A road; a journey; a person’s manner of life.",
+          "anchor": "Genesis 18:19",
+          "en": "way"
+        },
+        {
+          "strongs": "H734",
+          "sense": "A travelled track, the course a person follows.",
+          "anchor": "Job 19:8",
+          "en": "way",
+          "other": {
+            "en": [
+              "childbearing"
+            ],
+            "gloss": "the course of nature in a woman"
+          }
+        },
+        {
+          "strongs": "H5410",
+          "sense": "A beaten footpath.",
+          "anchor": "Job 19:8",
+          "en": "paths"
+        },
+        {
+          "strongs": "H4546",
+          "sense": "A built-up highway.",
+          "anchor": "Judges 20:31",
+          "en": "highways",
+          "other": {
+            "en": [
+              "terrace",
+              "course"
+            ],
+            "gloss": "a raised way or track"
+          }
+        }
+      ]
+    },
+    {
+      "id": "snare-hebrew",
+      "name": "Net & Snare",
+      "lang": "Hebrew",
+      "english": [
+        "net",
+        "mesh",
+        "snare",
+        "snares",
+        "trap",
+        "noose"
+      ],
+      "intro": "Bildad lays six different traps in three verses (Job 18:8-10), and English runs short of names. רֶשֶׁת (resheth) is the hunter’s net. שְׂבָכָה (sevakhah) is a lattice or mesh, here laid over a pit. פַּח (pach) is the fowler’s spring-trap. צַמִּים (tsammim) is a snare that closes tight. חֶבֶל (chevel) is a rope, tied as a noose. מַלְכֹּדֶת (malkodeth) is a catching-trap, from the verb to capture. מוֹקֵשׁ (moqesh), used elsewhere, is the baited snare, and so whatever lures a person to ruin.",
+      "members": [
+        {
+          "strongs": "H7568",
+          "sense": "A net for catching prey.",
+          "anchor": "Job 18:8",
+          "en": "net"
+        },
+        {
+          "strongs": "H7639",
+          "sense": "A mesh or lattice, laid over a pit to catch what steps on it.",
+          "anchor": "Job 18:8",
+          "en": "mesh",
+          "other": {
+            "en": [
+              "checker",
+              "network",
+              "lattice"
+            ],
+            "gloss": "lattice-work in a building"
+          }
+        },
+        {
+          "strongs": "H6341",
+          "sense": "A fowler’s spring-trap.",
+          "anchor": "Job 18:9",
+          "en": "snare",
+          "other": {
+            "en": [
+              "thin plates",
+              "plates"
+            ],
+            "gloss": "a thin plate of beaten metal"
+          }
+        },
+        {
+          "strongs": "H6782",
+          "sense": "A snare that closes tight.",
+          "anchor": "Job 18:9",
+          "en": "trap"
+        },
+        {
+          "strongs": "H2256",
+          "sense": "A rope tied as a noose.",
+          "anchor": "Job 18:10",
+          "en": "noose",
+          "other": [
+            {
+              "en": [
+                "sorrows",
+                "labor pain"
+              ],
+              "gloss": "pangs, above all of childbirth (spelled the same way)"
+            },
+            {
+              "en": [
+                "lot",
+                "rope",
+                "band",
+                "cord",
+                "line",
+                "region",
+                "part",
+                "union",
+                "measuring",
+                "pain",
+                "portion"
+              ],
+              "gloss": "a cord, and what a cord binds or measures out"
+            }
+          ]
+        },
+        {
+          "strongs": "H4434",
+          "sense": "A catching-trap, from the verb to capture.",
+          "anchor": "Job 18:10",
+          "en": "trap"
+        },
+        {
+          "strongs": "H4170",
+          "sense": "A baited snare; whatever lures a person to ruin.",
+          "anchor": "Exodus 23:33",
+          "en": "snare"
+        }
+      ]
+    },
+    {
+      "id": "worm-hebrew",
+      "name": "Worm",
+      "lang": "Hebrew",
+      "english": [
+        "worm",
+        "worms"
+      ],
+      "intro": "Two Hebrew words stand behind ‘worm’, and Bildad uses both of them for man in one verse (Job 25:6). רִמָּה (rimmah) is the maggot that breeds in what decays (Job 7:5; 17:14). תּוֹלָע (tola) is the grub, the word that also names the scarlet dye made from an insect.",
+      "members": [
+        {
+          "strongs": "H7415",
+          "sense": "A maggot, bred in what decays.",
+          "anchor": "Job 7:5",
+          "en": "worms"
+        },
+        {
+          "strongs": "H8438",
+          "sense": "A grub or worm; also scarlet, from the insect that gives the dye.",
+          "anchor": "Exodus 16:20",
+          "en": "worms",
+          "other": {
+            "en": [
+              "scarlet"
+            ],
+            "gloss": "scarlet, from the insect that gives the dye"
+          }
         }
       ]
     }

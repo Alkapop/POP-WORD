@@ -55,6 +55,13 @@ window.POPSound = (function () {
     });
   }
 
+  /* Parchment rustling as the scroll opens. Scrolling is not a gesture that may start audio,
+     so this stays silent until some earlier tap has already woken the sound engine. */
+  function rustle() {
+    if (!enabled || !ctx || ctx.state !== 'running') return;
+    pageTurn();
+  }
+
   /* Tiny tick for small interactions (verse open, chip) */
   function tick() {
     if (!enabled) return;
@@ -69,6 +76,7 @@ window.POPSound = (function () {
 
   return {
     pageTurn: pageTurn,
+    rustle: rustle,
     chime: chime,
     tick: tick,
     isEnabled: function () { return enabled; },

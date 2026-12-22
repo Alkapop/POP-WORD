@@ -85,8 +85,10 @@ self.addEventListener('fetch', function (e) {
   if (/\/data\//.test(path) && url.search.indexOf('v=') >= 0) {
     e.respondWith(caches.open(DATA_CACHE).then(function (c) {
       return c.match(req).then(function (hit) {
-        if (hit) return hit;
-        return fetch(req).then(function (r) { if (r.ok) c.put(req, r.clone()); return r; });
+        /* data/registry.js is saved with the shell, so look there too before going to the network */
+        return hit || caches.match(req).then(function (saved) {
+          return saved || fetch(req).then(function (r) { if (r.ok) c.put(req, r.clone()); return r; });
+        });
       });
     }));
     return;
