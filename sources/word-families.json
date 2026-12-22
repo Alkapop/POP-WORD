@@ -7263,7 +7263,13 @@
           "strongs": "H5437",
           "sense": "סָבַב (sabab) — to turn around, go around, surround; to turn something back or about.",
           "anchor": "1 Kings 18:37",
-          "en": "turned"
+          "en": "turned",
+          "other": {
+            "en": [
+              "surround"
+            ],
+            "gloss": "to go round, to close in on every side"
+          }
         }
       ]
     },
@@ -7606,7 +7612,8 @@
           "en": "hide",
           "other": {
             "en": [
-              "cut off"
+              "cut off",
+              "desolate"
             ],
             "gloss": "to cut off, to make disappear",
             "not": "hiding"
@@ -9425,7 +9432,8 @@
             },
             {
               "en": [
-                "anguish"
+                "anguish",
+                "distress"
               ],
               "gloss": "a narrow place, distress"
             }
@@ -10580,12 +10588,20 @@
           "sense": "יֶתֶר (yeter) — what is left over, the rest; also excess or pre-eminence, and a cord.",
           "anchor": "2 Samuel 10:10",
           "en": "rest",
-          "other": {
-            "en": [
-              "cords"
-            ],
-            "gloss": "a cord or bowstring (a word spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "cord"
+              ],
+              "gloss": "a cord or bowstring (spelled the same way)"
+            },
+            {
+              "en": [
+                "cords"
+              ],
+              "gloss": "a cord or bowstring (a word spelled the same way)"
+            }
+          ]
         }
       ]
     },
