@@ -1286,3 +1286,24 @@ Master Introduction, all ten chapters and the Final Review are there.
   can point either way. Nehemiah 2:1 stated that Judah reckoned regnal years from autumn; that is now a suggestion.
 - **Not checked, and kept as readings:** the Jonathan and Johanan identification (12:11), and whether Eliashib in 13:4
   is the high priest of 13:28.
+
+## 2026-12-22 — Job (42 chapters, 1,070 verses)
+
+- **Written:** Master Introduction, every chapter with a note on each verse, Final Review. Road Ahead: Psalms and
+  Proverbs, whose WEB text is now in `sources/bible/`.
+- **Read a second time:** all 42 chapters, by a reader other than the writer (chapters 1–2 by the session that ran
+  the writers). Every batch needed corrections. The Master Introduction was read once by that session. The Final
+  Review has had no second reader.
+- **Passed:** `check-all.sh` on all 49 books.
+- **Also changed:** new families (death, grave, lion, gold, path, snare, worm) and many other-sense entries;
+  `build/backfill-families.mjs` added a family sentence to older notes; five older quote references reworded;
+  Esther's Road Ahead now quotes Job and Psalms.
+- **No tool can check, for the owner to judge:**
+  - Readings where translators differ: 13:15, 19:25–27, 24:18–25, 26:12, 24:22, 27:13–23, 34:18, 40:19, 42:6.
+  - The notes argue that chapters 24 and 27 are Job's own words throughout.
+  - History and ancient translations resting on search results or memory, not the sources themselves: Philippians
+    1:19 matching the old Greek of 13:16; the scribal tradition at 7:20; the old Greek at 2:8 and 23:2, and ‘dragon’
+    at 41:1; the Daniel 3 idiom at 19:22; ostrich, ibex and raptor behaviour in chapter 39.
+  - Babylon's sea myth and the habits of deer: a web search returned nothing either way.
+- **Left as they are:** where a family's description has its own quote marks, an other-sense sentence nests them
+  (38:37), as in older books. H995 at 30:20 and 31:1, and H6213 ‘do’ at 31:14, sit loosely in their families.
