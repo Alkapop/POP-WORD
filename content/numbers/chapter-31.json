@@ -539,7 +539,7 @@
     {
       "v": 10,
       "text": "All their cities in the places in which they lived, and all their encampments, they burned with fire.",
-      "understanding": "שָׂרְפוּ בָּאֵשׁ, “All their cities in the places in which they lived, and all their encampments, they burned with fire.” — עִיר, cities; מוֹשָׁב, places — ‘dwellings’; יָשַׁב, lived; טִירָה, encampments — walled camps; שָׂרַף (saraph), from the Hebrew burn family: burned; אֵשׁ, fire. יָשַׁב (yashav) is from the Hebrew dwell family: to sit, to stay, to live, to dwell; the everyday word for settling down in a place.",
+      "understanding": "שָׂרְפוּ בָּאֵשׁ, “All their cities in the places in which they lived, and all their encampments, they burned with fire.” — עִיר, cities; מוֹשָׁב, places — ‘dwellings’; טִירָה, encampments — walled camps; שָׂרַף (saraph), from the Hebrew burn family: burned; אֵשׁ, fire. יָשַׁב (yashav) is from the Hebrew dwell family: to sit, to stay, to live, to dwell; the everyday word for settling down in a place.",
       "words": [
         {
           "strongs": "H5892",
@@ -552,12 +552,6 @@
           "hebrew": "מוֹשָׁב",
           "translit": "môwshâb",
           "english": "places"
-        },
-        {
-          "strongs": "H3427",
-          "hebrew": "יָשַׁב",
-          "translit": "yâshab",
-          "english": "lived"
         },
         {
           "strongs": "H2918",
@@ -1962,7 +1956,7 @@
     {
       "v": 35,
       "text": "and thirty-two thousand persons in all, of the women who had not known man by lying with him.",
-      "understanding": "וְנֶפֶשׁ אָדָם, “and thirty-two thousand persons in all, of the women who had not known man by lying with him.” — נֶפֶשׁ (nephesh), from the Hebrew life family: persons — ‘souls’; אֶלֶף, thousand; אִשָּׁה (ishah), from the Hebrew man family: women; יָדַע (yada), from the Hebrew know family: known; אִישׁ (ish), from the Hebrew man family: man; מִשְׁכָּב, lying. מִשְׁכָּב (mishkav) is from the Hebrew sleep family: a bed, a place of lying down; also the act of lying with someone.",
+      "understanding": "וְנֶפֶשׁ אָדָם, “and thirty-two thousand persons in all, of the women who had not known man by lying with him.” — נֶפֶשׁ (nephesh), from the Hebrew life family: persons — ‘souls’; אֶלֶף, thousand; אִשָּׁה (ishah), from the Hebrew man family: women; יָדַע (yada), from the Hebrew know family: known; מִשְׁכָּב, lying. מִשְׁכָּב (mishkav) is from the Hebrew sleep family: a bed, a place of lying down; also the act of lying with someone.",
       "words": [
         {
           "strongs": "H5315",
@@ -1987,12 +1981,6 @@
           "hebrew": "יָדַע",
           "translit": "yâdaʻ",
           "english": "known"
-        },
-        {
-          "strongs": "H376",
-          "hebrew": "אִישׁ",
-          "translit": "ʼîysh",
-          "english": "man"
         },
         {
           "strongs": "H4904",
@@ -2091,7 +2079,7 @@
     {
       "v": 38,
       "text": "The cattle were thirty-six thousand; of which Yahweh’s tribute was seventy-two.",
-      "understanding": "וַיְהִי הַמֶּכֶס לַיהוָה, “The cattle were thirty-six thousand; of which Yahweh’s tribute was seventy-two.” — בָּקָר, cattle; יְהֹוָה, from the god-names family: Yahweh’s; מֶכֶס, tribute — an assessed levy; אֶלֶף, thousand.",
+      "understanding": "וּמִכְסָם לַיהוָה, “The cattle were thirty-six thousand; of which Yahweh’s tribute was seventy-two.” — בָּקָר, cattle; יְהֹוָה, from the god-names family: Yahweh’s; מֶכֶס, tribute — an assessed levy; אֶלֶף, thousand.",
       "words": [
         {
           "strongs": "H1241",
@@ -2122,7 +2110,7 @@
     {
       "v": 39,
       "text": "The donkeys were thirty thousand five hundred; of which Yahweh’s tribute was sixty-one.",
-      "understanding": "וַיְהִי הַמֶּכֶס לַיהוָה, “The donkeys were thirty thousand five hundred; of which Yahweh’s tribute was sixty-one.” — חֲמוֹר, donkeys; יְהֹוָה, from the god-names family: Yahweh’s; מֶכֶס, tribute — an assessed levy; אֶלֶף, thousand.",
+      "understanding": "וּמִכְסָם לַיהוָה, “The donkeys were thirty thousand five hundred; of which Yahweh’s tribute was sixty-one.” — חֲמוֹר, donkeys; יְהֹוָה, from the god-names family: Yahweh’s; מֶכֶס, tribute — an assessed levy; אֶלֶף, thousand.",
       "words": [
         {
           "strongs": "H2543",
@@ -2153,7 +2141,7 @@
     {
       "v": 40,
       "text": "The persons were sixteen thousand; of whom Yahweh’s tribute was thirty-two persons.",
-      "understanding": "וַיְהִי הַמֶּכֶס לַיהוָה, “The persons were sixteen thousand; of whom Yahweh’s tribute was thirty-two persons.” — נֶפֶשׁ (nephesh), from the Hebrew life family: persons; יְהֹוָה, from the god-names family: Yahweh’s; מֶכֶס, tribute — an assessed levy; אֶלֶף, thousand.",
+      "understanding": "וּמִכְסָם לַיהוָה, “The persons were sixteen thousand; of whom Yahweh’s tribute was thirty-two persons.” — נֶפֶשׁ (nephesh), from the Hebrew life family: persons; יְהֹוָה, from the god-names family: Yahweh’s; מֶכֶס, tribute — an assessed levy; אֶלֶף, thousand.",
       "words": [
         {
           "strongs": "H5315",
@@ -2350,7 +2338,7 @@
     {
       "v": 45,
       "text": "and thirty thousand five hundred donkeys,",
-      "understanding": "וּבָקָר, “and thirty thousand five hundred donkeys,” — חֲמוֹר, donkeys; אֶלֶף, thousand.",
+      "understanding": "וַחֲמֹרִים, “and thirty thousand five hundred donkeys,” — חֲמוֹר, donkeys; אֶלֶף, thousand.",
       "words": [
         {
           "strongs": "H2543",
@@ -2388,7 +2376,7 @@
     {
       "v": 47,
       "text": "even of the children of Israel’s half, Moses took one drawn out of every fifty, both of man and of animal, and gave them to the Levites, who performed the duty of Yahweh’s tabernacle; as Yahweh commanded Moses.",
-      "understanding": "אֶחָד הָאָחֻז מִן־הַחֲמִשִּׁים, “even of the children of Israel’s half, Moses took one drawn out of every fifty, both of man and of animal, and gave them to the Levites, who performed the duty of Yahweh’s tabernacle; as Yahweh commanded Moses.” — בֵּן, children; יִשְׂרָאֵל, Israel’s; מַחֲצִית, half; מֹשֶׁה, Moses — twice; לָקַח, took; אֶחָד, one; אָחַז, drawn out; חֲמִשִּׁים, fifty; אָדָם (adam), from the Hebrew man family: man; בְּהֵמָה, animal; נָתַן, gave; לֵוִי, Levites; שָׁמַר (shamar), from the Hebrew keep family: performed; מִשְׁמֶרֶת (mishmeret), from the Hebrew law family: duty; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; יְהֹוָה, from the god-names family: Yahweh’s — and Yahweh; צָוָה, commanded.",
+      "understanding": "אֶת־הָאָחֻז אֶחָד מִן־הַחֲמִשִּׁים, “even of the children of Israel’s half, Moses took one drawn out of every fifty, both of man and of animal, and gave them to the Levites, who performed the duty of Yahweh’s tabernacle; as Yahweh commanded Moses.” — בֵּן, children; יִשְׂרָאֵל, Israel’s; מַחֲצִית, half; מֹשֶׁה, Moses — twice; לָקַח, took; אֶחָד, one; אָחַז, drawn out; חֲמִשִּׁים, fifty; אָדָם (adam), from the Hebrew man family: man; בְּהֵמָה, animal; נָתַן, gave; לֵוִי, Levites; שָׁמַר (shamar), from the Hebrew keep family: performed; מִשְׁמֶרֶת (mishmeret), from the Hebrew law family: duty; מִשְׁכָּן (mishkan), from the Hebrew dwell family: tabernacle; יְהֹוָה, from the god-names family: Yahweh’s — and Yahweh; צָוָה, commanded.",
       "words": [
         {
           "strongs": "H1121",

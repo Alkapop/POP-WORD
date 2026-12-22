@@ -39,7 +39,7 @@
     {
       "v": 2,
       "text": "“Speak to the children of Israel, and take rods from them, one for each fathers’ house, of all their princes according to their fathers’ houses, twelve rods. Write each man’s name on his rod.",
-      "understanding": "שְׁנֵים עָשָׂר מַטּוֹת, ““Speak to the children of Israel, and take rods from them, one for each fathers’ house, of all their princes according to their fathers’ houses, twelve rods. Write each man’s name on his rod.” — דָבַר, Speak; בֵּן, children; יִשְׂרָאֵל, Israel; לָקַח, take; מַטֶּה (matteh), from the Hebrew tribe family: rod — a staff, and also the word for ‘tribe’: each tribe's leader brings his tribe's staff — twice; אֶחָד, one; אָב, fathers’ — twice; בַּיִת, house — and houses; נָשִׂיא (nasi), from the Hebrew rule family: princes; שְׁנַיִם, twelve; כָּתַב, Write; אִישׁ (ish), from the Hebrew man family: man’s; שֵׁם, name. כָּתַב (katav) is from the Hebrew book family: to write, to engrave, to record in writing.",
+      "understanding": "שְׁנֵים עָשָׂר מַטּוֹת, ““Speak to the children of Israel, and take rods from them, one for each fathers’ house, of all their princes according to their fathers’ houses, twelve rods. Write each man’s name on his rod.” — דָבַר, Speak; בֵּן, children; יִשְׂרָאֵל, Israel; לָקַח, take; מַטֶּה (matteh), from the Hebrew tribe family: rod — a staff, and also the word for ‘tribe’: each tribe's leader brings his tribe's staff — twice; אָב, fathers’ — twice; בַּיִת, house — and houses; נָשִׂיא (nasi), from the Hebrew rule family: princes; שְׁנַיִם, twelve; כָּתַב, Write; אִישׁ (ish), from the Hebrew man family: man’s; שֵׁם, name. כָּתַב (katav) is from the Hebrew book family: to write, to engrave, to record in writing.",
       "words": [
         {
           "strongs": "H1696",
@@ -70,12 +70,6 @@
           "hebrew": "מַטֶּה",
           "translit": "maṭṭeh",
           "english": "rods"
-        },
-        {
-          "strongs": "H259",
-          "hebrew": "אֶחָד",
-          "translit": "ʼechâd",
-          "english": "one"
         },
         {
           "strongs": "H1",
@@ -185,12 +179,12 @@
     {
       "v": 4,
       "text": "You shall lay them up in the Tent of Meeting before the testimony, where I meet with you.",
-      "understanding": "אֲשֶׁר אִוָּעֵד לָכֶם שָׁמָּה, “You shall lay them up in the Tent of Meeting before the testimony, where I meet with you.” — נוּחַ (nuach), from the Hebrew rest family: lay … up — ‘cause to rest’; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting; פָּנִים, before; עֵדוּת (edut), from the Hebrew witness family: testimony — the tablets of the law in the ark; יָעַד (yaad), from the Hebrew assembly family: meet — ‘where I appoint to meet you’: the root of מוֹעֵד. The rods are left with God overnight.",
+      "understanding": "אֲשֶׁר אִוָּעֵד לָכֶם שָׁמָּה, “You shall lay them up in the Tent of Meeting before the testimony, where I meet with you.” — יָנַח (yanach), from the Hebrew rest family: lay … up — ‘cause to rest’; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting; פָּנִים, before; עֵדוּת (edut), from the Hebrew witness family: testimony — the tablets of the law in the ark; יָעַד (yaad), from the Hebrew assembly family: meet — ‘where I appoint to meet you’: the root of מוֹעֵד. The rods are left with God overnight.",
       "words": [
         {
-          "strongs": "H5117",
-          "hebrew": "נוּחַ",
-          "translit": "nûwach",
+          "strongs": "H3240",
+          "hebrew": "יָנַח",
+          "translit": "yânach",
           "english": "lay"
         },
         {
@@ -374,7 +368,7 @@
     {
       "v": 7,
       "text": "Moses laid up the rods before Yahweh in the Tent of the Testimony.",
-      "understanding": "וַיַּנַּח מֹשֶׁה אֶת־הַמַּטֹּת, “Moses laid up the rods before Yahweh in the Tent of the Testimony.” — מֹשֶׁה, Moses; נוּחַ (nuach), from the Hebrew rest family: laid up; מַטֶּה (matteh), from the Hebrew tribe family: rods; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; אֹהֶל (ohel), from the Hebrew dwell family: Tent; עֵדוּת (edut), from the Hebrew witness family: Testimony.",
+      "understanding": "וַיַּנַּח מֹשֶׁה אֶת־הַמַּטֹּת, “Moses laid up the rods before Yahweh in the Tent of the Testimony.” — מֹשֶׁה, Moses; יָנַח (yanach), from the Hebrew rest family: laid up; מַטֶּה (matteh), from the Hebrew tribe family: rods; פָּנִים, before; יְהֹוָה, from the god-names family: Yahweh; אֹהֶל (ohel), from the Hebrew dwell family: Tent; עֵדוּת (edut), from the Hebrew witness family: Testimony.",
       "words": [
         {
           "strongs": "H4872",
@@ -383,9 +377,9 @@
           "english": "Moses"
         },
         {
-          "strongs": "H5117",
-          "hebrew": "נוּחַ",
-          "translit": "nûwach",
+          "strongs": "H3240",
+          "hebrew": "יָנַח",
+          "translit": "yânach",
           "english": "laid up"
         },
         {

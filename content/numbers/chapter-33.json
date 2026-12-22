@@ -1227,7 +1227,7 @@
     {
       "v": 32,
       "text": "They traveled from Bene Jaakan, and encamped in Hor Haggidgad.",
-      "understanding": "וַיִּסְעוּ … וַיַּחֲנוּ, “They traveled from Bene Jaakan, and encamped in Hor Haggidgad.” — נָסַע (nasa), from the Hebrew camp family: traveled — pulled up the tent pegs; בְּנֵי יַעֲקָן, Bene Jaakan; חָנָה (chanah), from the Hebrew camp family: encamped; הֹר, Hor.",
+      "understanding": "וַיִּסְעוּ … וַיַּחֲנוּ, “They traveled from Bene Jaakan, and encamped in Hor Haggidgad.” — נָסַע (nasa), from the Hebrew camp family: traveled — pulled up the tent pegs; בְּנֵי יַעֲקָן, Bene Jaakan; חָנָה (chanah), from the Hebrew camp family: encamped; חֹר הַגִּדְגָּד (chor hag-gidgad), Hor Haggidgad.",
       "words": [
         {
           "strongs": "H5265",
@@ -1248,9 +1248,9 @@
           "english": "encamped"
         },
         {
-          "strongs": "H2023",
-          "hebrew": "הֹר",
-          "translit": "Hôr",
+          "strongs": "H2735",
+          "hebrew": "חֹר הַגִּדְגָּד",
+          "translit": "Chôr hag-Gidgâd",
           "english": "Hor"
         }
       ]
@@ -1258,7 +1258,7 @@
     {
       "v": 33,
       "text": "They traveled from Hor Haggidgad, and encamped in Jotbathah.",
-      "understanding": "וַיִּסְעוּ … וַיַּחֲנוּ, “They traveled from Hor Haggidgad, and encamped in Jotbathah.” — נָסַע (nasa), from the Hebrew camp family: traveled — pulled up the tent pegs; הֹר, Hor; חָנָה (chanah), from the Hebrew camp family: encamped; יׇטְבָתָה, Jotbathah.",
+      "understanding": "וַיִּסְעוּ … וַיַּחֲנוּ, “They traveled from Hor Haggidgad, and encamped in Jotbathah.” — נָסַע (nasa), from the Hebrew camp family: traveled — pulled up the tent pegs; חֹר הַגִּדְגָּד (chor hag-gidgad), Hor; חָנָה (chanah), from the Hebrew camp family: encamped; יׇטְבָתָה, Jotbathah.",
       "words": [
         {
           "strongs": "H5265",
@@ -1267,9 +1267,9 @@
           "english": "traveled"
         },
         {
-          "strongs": "H2023",
-          "hebrew": "הֹר",
-          "translit": "Hôr",
+          "strongs": "H2735",
+          "hebrew": "חֹר הַגִּדְגָּד",
+          "translit": "Chôr hag-Gidgâd",
           "english": "Hor"
         },
         {
@@ -1449,7 +1449,7 @@
     {
       "v": 38,
       "text": "Aaron the priest went up into Mount Hor at the commandment of Yahweh, and died there, in the fortieth year after the children of Israel had come out of the land of Egypt, in the fifth month, on the first day of the month.",
-      "understanding": "וַיַּעַל אַהֲרֹן הַכֹּהֵן אֶל־הֹר הָהָר, “Aaron the priest went up into Mount Hor at the commandment of Yahweh, and died there, in the fortieth year after the children of Israel had come out of the land of Egypt, in the fifth month, on the first day of the month.” — אַהֲרֹן, Aaron; כֹּהֵן (kohen), from the Hebrew priest family: priest; עָלָה, went up; הַר, Mount; הֹר, Hor; פֶּה, commandment; יְהֹוָה, from the god-names family: Yahweh; מוּת, died; אַרְבָּעִים, fortieth; שָׁנֶה (shanah), from the Hebrew time family: year; בֵּן, children; יִשְׂרָאֵל, Israel; יָצָא, come out; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt; חֲמִישִׁי, fifth; חֹדֶשׁ (chodesh), from the Hebrew time family: month — twice; אֶחָד, first; יוֹם (yom), from the Hebrew time family: day. The only exact death date of a person in the Torah.",
+      "understanding": "וַיַּעַל אַהֲרֹן הַכֹּהֵן אֶל־הֹר הָהָר, “Aaron the priest went up into Mount Hor at the commandment of Yahweh, and died there, in the fortieth year after the children of Israel had come out of the land of Egypt, in the fifth month, on the first day of the month.” — אַהֲרֹן, Aaron; כֹּהֵן (kohen), from the Hebrew priest family: priest; עָלָה, went up; הַר, Mount; הֹר, Hor; פֶּה, commandment; יְהֹוָה, from the god-names family: Yahweh; מוּת, died; אַרְבָּעִים, fortieth; שָׁנֶה (shanah), from the Hebrew time family: year; בֵּן, children; יִשְׂרָאֵל, Israel; יָצָא, come out; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt; חֲמִישִׁי, fifth; חֹדֶשׁ (chodesh), from the Hebrew time family: month — twice; אֶחָד, first. The only exact death date of a person in the Torah.",
       "words": [
         {
           "strongs": "H175",
@@ -1558,12 +1558,6 @@
           "hebrew": "אֶחָד",
           "translit": "ʼechâd",
           "english": "first"
-        },
-        {
-          "strongs": "H3117",
-          "hebrew": "יוֹם",
-          "translit": "yôwm",
-          "english": "day"
         }
       ]
     },

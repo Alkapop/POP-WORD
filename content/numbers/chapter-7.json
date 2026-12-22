@@ -203,19 +203,13 @@
     {
       "v": 4,
       "text": "Yahweh spoke to Moses, saying,",
-      "understanding": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה, “Yahweh spoke to Moses, saying,” — יְהֹוָה, from the god-names family: Yahweh; דָבַר, spoke; מֹשֶׁה, Moses; אָמַר, saying.",
+      "understanding": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה, “Yahweh spoke to Moses, saying,” — יְהֹוָה, from the god-names family: Yahweh; מֹשֶׁה, Moses; אָמַר, saying.",
       "words": [
         {
           "strongs": "H3068",
           "hebrew": "יְהֹוָה",
           "translit": "Yᵉhôvâh",
           "english": "Yahweh"
-        },
-        {
-          "strongs": "H1696",
-          "hebrew": "דָבַר",
-          "translit": "dâbar",
-          "english": "spoke"
         },
         {
           "strongs": "H4872",
@@ -741,7 +735,7 @@
     {
       "v": 14,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer.",
       "words": [
         {
           "strongs": "H3709",
@@ -760,12 +754,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -919,7 +907,7 @@
     {
       "v": 18,
       "text": "On the second day Nethanel the son of Zuar, prince of Issachar, gave his offering.",
-      "understanding": "בַּיּוֹם הַשֵּׁנִי … לִבְנֵי יִשָּׂשכָר, “On the second day Nethanel the son of Zuar, prince of Issachar, gave his offering.” — יוֹם (yom), from the Hebrew time family: day; הַשֵּׁנִי, second; Nethanel, the son of Zuar; נָשִׂיא (nasi), from the Hebrew rule family: prince; קׇרְבָּן (qorban), from the Hebrew near family: offering; Issachar. Issachar camps beside Judah on the east (2:5).",
+      "understanding": "בַּיּוֹם הַשֵּׁנִי … נְשִׂיא יִשָּׂשכָר, “On the second day Nethanel the son of Zuar, prince of Issachar, gave his offering.” — יוֹם (yom), from the Hebrew time family: day; הַשֵּׁנִי, second; Nethanel, the son of Zuar; נָשִׂיא (nasi), from the Hebrew rule family: prince; Issachar. Issachar camps beside Judah on the east (2:5); קָרַב (qarab), from the Hebrew near family: gave; it differs from its sibling קׇרְבָּן, an offering, a thing brought near.",
       "words": [
         {
           "strongs": "H8145",
@@ -964,10 +952,10 @@
           "english": "Issachar"
         },
         {
-          "strongs": "H7133",
-          "hebrew": "קׇרְבָּן",
-          "translit": "qorbân",
-          "english": "offering"
+          "strongs": "H7126",
+          "hebrew": "קָרַב",
+          "translit": "qârab",
+          "english": "gave"
         }
       ]
     },
@@ -1059,7 +1047,7 @@
     {
       "v": 20,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -1078,12 +1066,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -1371,7 +1353,7 @@
     {
       "v": 26,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -1390,12 +1372,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -1683,7 +1659,7 @@
     {
       "v": 32,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -1702,12 +1678,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -1995,7 +1965,7 @@
     {
       "v": 38,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -2014,12 +1984,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -2307,7 +2271,7 @@
     {
       "v": 44,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -2326,12 +2290,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -2619,7 +2577,7 @@
     {
       "v": 50,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -2638,12 +2596,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -2931,7 +2883,7 @@
     {
       "v": 56,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -2950,12 +2902,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -3243,7 +3189,7 @@
     {
       "v": 62,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -3262,12 +3208,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -3555,7 +3495,7 @@
     {
       "v": 68,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -3574,12 +3514,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -3867,7 +3801,7 @@
     {
       "v": 74,
       "text": "one golden ladle of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden ladle of ten shekels, full of incense;” — כַּף, ladle — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -3886,12 +3820,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -4179,7 +4107,7 @@
     {
       "v": 80,
       "text": "one golden spoon of ten shekels, full of incense;",
-      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden spoon of ten shekels, full of incense;” — כַּף, spoon — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; שֶׁקֶל, shekels; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
+      "understanding": "כַּף אַחַת עֲשָׂרָה זָהָב, “one golden spoon of ten shekels, full of incense;” — כַּף, spoon — ‘palm’, a hollow dish; זָהָב, golden; עֶשֶׂר, ten; מָלֵא, full; קְטֹרֶת (qetoret), from the Hebrew burn family: incense — the sweet smoke of prayer — as v. 14.",
       "words": [
         {
           "strongs": "H3709",
@@ -4198,12 +4126,6 @@
           "hebrew": "עֶשֶׂר",
           "translit": "ʻeser",
           "english": "ten"
-        },
-        {
-          "strongs": "H8255",
-          "hebrew": "שֶׁקֶל",
-          "translit": "sheqel",
-          "english": "shekels"
         },
         {
           "strongs": "H4392",
@@ -4656,7 +4578,7 @@
     {
       "v": 89,
       "text": "When Moses went into the Tent of Meeting to speak with Yahweh, he heard his voice speaking to him from above the mercy seat that was on the ark of the Testimony, from between the two cherubim: and he spoke to him.",
-      "understanding": "וַיִּשְׁמַע אֶת־הַקּוֹל מִדַּבֵּר אֵלָיו, “When Moses went into the Tent of Meeting to speak with Yahweh, he heard his voice speaking to him from above the mercy seat that was on the ark of the Testimony, from between the two cherubim: and he spoke to him.” — מֹשֶׁה, Moses; בּוֹא, went; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting; דָבַר, speak — and speaking, spoke: three times; יְהֹוָה, from the god-names family: Yahweh; שָׁמַע, from the Hebrew hear family: heard; קוֹל, voice; כַּפֹּרֶת (kapporet), from the Hebrew atone family: mercy seat — the ‘covering’ where blood was sprinkled; אָרוֹן (aron), from the Hebrew ark family: ark — the chest, as distinct from תֵּבָה (tevah), Noah's ark; עֵדוּת (edut), from the Hebrew witness family: Testimony — the tablets of the law inside; כְּרוּב, cherubim. The promise of Exodus 25:22 kept: the gifts are given, and God speaks.",
+      "understanding": "וַיִּשְׁמַע אֶת־הַקּוֹל מִדַּבֵּר אֵלָיו, “When Moses went into the Tent of Meeting to speak with Yahweh, he heard his voice speaking to him from above the mercy seat that was on the ark of the Testimony, from between the two cherubim: and he spoke to him.” — מֹשֶׁה, Moses; בּוֹא, went; אֹהֶל (ohel), from the Hebrew dwell family: Tent; מוֹעֵד (moed), from the Hebrew time family: Meeting; דָבַר, speak — and speaking, spoke: three times; שָׁמַע, from the Hebrew hear family: heard; קוֹל, voice; כַּפֹּרֶת (kapporet), from the Hebrew atone family: mercy seat — the ‘covering’ where blood was sprinkled; אָרוֹן (aron), from the Hebrew ark family: ark — the chest, as distinct from תֵּבָה (tevah), Noah's ark; עֵדוּת (edut), from the Hebrew witness family: Testimony — the tablets of the law inside; כְּרוּב, cherubim. The promise of Exodus 25:22 kept: the gifts are given, and God speaks.",
       "words": [
         {
           "strongs": "H4872",
@@ -4687,12 +4609,6 @@
           "hebrew": "דָבַר",
           "translit": "dâbar",
           "english": "speak"
-        },
-        {
-          "strongs": "H3068",
-          "hebrew": "יְהֹוָה",
-          "translit": "Yᵉhôvâh",
-          "english": "Yahweh"
         },
         {
           "strongs": "H8085",

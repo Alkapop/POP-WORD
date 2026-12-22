@@ -185,7 +185,7 @@
     {
       "v": 4,
       "text": "You shall offer the one lamb in the morning, and you shall offer the other lamb at evening;",
-      "understanding": "אֶת־הַכֶּבֶשׂ אֶחָד תַּעֲשֶׂה בַבֹּקֶר, “You shall offer the one lamb in the morning, and you shall offer the other lamb at evening;” — אֶחָד, one; שֵׁנִי, other; קָרַב (qarav), from the Hebrew near family: offer — ‘bring near’; כֶּבֶשׂ (kevess), from the Hebrew lamb family: lamb; בֹּקֶר, morning; עֶרֶב, evening. The day begins and ends at the altar (Exodus 29:38-42).",
+      "understanding": "אֶת־הַכֶּבֶשׂ אֶחָד תַּעֲשֶׂה בַבֹּקֶר, “You shall offer the one lamb in the morning, and you shall offer the other lamb at evening;” — אֶחָד, one; שֵׁנִי, other; עָשָׂה (asah), from the Hebrew create family: offer — literally ‘make’, prepare the sacrifice; כֶּבֶשׂ (kevess), from the Hebrew lamb family: lamb; בֹּקֶר, morning; עֶרֶב, evening. The day begins and ends at the altar (Exodus 29:38-42).",
       "words": [
         {
           "strongs": "H259",
@@ -200,9 +200,9 @@
           "english": "other"
         },
         {
-          "strongs": "H7126",
-          "hebrew": "קָרַב",
-          "translit": "qârab",
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
           "english": "offer"
         },
         {
@@ -228,7 +228,7 @@
     {
       "v": 5,
       "text": "with one tenth of an ephah of fine flour for a meal offering, mixed with the fourth part of a hin of beaten oil.",
-      "understanding": "וַעֲשִׂירִית הָאֵיפָה סֹלֶת, “with one tenth of an ephah of fine flour for a meal offering, mixed with the fourth part of a hin of beaten oil.” — רְבִיעִי, fourth; כָּתִית, beaten; עִשָּׂרוֹן, tenth; סֹלֶת, fine flour; מִנְחָה (minchah), from the Hebrew offering family: meal offering; בָּלַל, mixed; הִין, hin; שֶׁמֶן, oil. — oil from crushed olives, the purest grade.",
+      "understanding": "וַעֲשִׂירִית הָאֵיפָה סֹלֶת, “with one tenth of an ephah of fine flour for a meal offering, mixed with the fourth part of a hin of beaten oil.” — רְבִיעִי, fourth; כָּתִית, beaten; עֲשִׂירִי (asiri), tenth; סֹלֶת, fine flour; מִנְחָה (minchah), from the Hebrew offering family: meal offering; בָּלַל, mixed; הִין, hin; שֶׁמֶן, oil. — oil from crushed olives, the purest grade.",
       "words": [
         {
           "strongs": "H7243",
@@ -243,9 +243,9 @@
           "english": "beaten"
         },
         {
-          "strongs": "H6241",
-          "hebrew": "עִשָּׂרוֹן",
-          "translit": "ʻissârôwn",
+          "strongs": "H6224",
+          "hebrew": "עֲשִׂירִי",
+          "translit": "ʻăsîyrîy",
           "english": "tenth"
         },
         {
@@ -405,7 +405,7 @@
     {
       "v": 8,
       "text": "The other lamb you shall offer at evening. As the meal offering of the morning, and as its drink offering, you shall offer it, an offering made by fire, for a pleasant aroma to Yahweh.",
-      "understanding": "וְאֵת הַכֶּבֶשׂ הַשֵּׁנִי, “The other lamb you shall offer at evening. As the meal offering of the morning, and as its drink offering, you shall offer it, an offering made by fire, for a pleasant aroma to Yahweh.” — שֵׁנִי, other; כֶּבֶשׂ (kevess), from the Hebrew lamb family: lamb; קָרַב (qarav), from the Hebrew near family: offer — ‘bring near’; עֶרֶב, evening; מִנְחָה (minchah), from the Hebrew offering family: meal offering; בֹּקֶר, morning; נֶסֶךְ (nesekh), from the Hebrew offering family: drink offering — poured out; אִשֶּׁה (ishsheh), from the Hebrew offering family: offering made by fire; נִיחוֹחַ (nichoach), from the Hebrew rest family: pleasant — ‘soothing’; רֵיחַ, aroma; יְהֹוָה, from the god-names family: Yahweh.",
+      "understanding": "וְאֵת הַכֶּבֶשׂ הַשֵּׁנִי, “The other lamb you shall offer at evening. As the meal offering of the morning, and as its drink offering, you shall offer it, an offering made by fire, for a pleasant aroma to Yahweh.” — שֵׁנִי, other; כֶּבֶשׂ (kevess), from the Hebrew lamb family: lamb; עֶרֶב, evening; מִנְחָה (minchah), from the Hebrew offering family: meal offering; בֹּקֶר, morning; נֶסֶךְ (nesekh), from the Hebrew offering family: drink offering — poured out; אִשֶּׁה (ishsheh), from the Hebrew offering family: offering made by fire; נִיחוֹחַ (nichoach), from the Hebrew rest family: pleasant — ‘soothing’; רֵיחַ, aroma; יְהֹוָה, from the god-names family: Yahweh; עָשָׂה (asah), from the Hebrew create family: offer; it differs from its sibling בָּרָא, to create.",
       "words": [
         {
           "strongs": "H8145",
@@ -420,9 +420,9 @@
           "english": "lamb"
         },
         {
-          "strongs": "H7126",
-          "hebrew": "קָרַב",
-          "translit": "qârab",
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
           "english": "offer"
         },
         {
@@ -478,7 +478,7 @@
     {
       "v": 9,
       "text": "“‘On the Sabbath day, you shall offer two male lambs a year old without defect, and two tenths of an ephah of fine flour for a meal offering, mixed with oil, and its drink offering:",
-      "understanding": "וּבְיוֹם הַשַּׁבָּת, ““‘On the Sabbath day, you shall offer two male lambs a year old without defect, and two tenths of an ephah of fine flour for a meal offering, mixed with oil, and its drink offering:” — שַׁבָּת (shabbat), from the Hebrew rest family: Sabbath; יוֹם (yom), from the Hebrew time family: day; קָרַב (qarav), from the Hebrew near family: offer — ‘bring near’; כֶּבֶשׂ (kevess), from the Hebrew lamb family: male lambs; שָׁנֶה (shanah), from the Hebrew time family: year; תָּמִים (tamim), from the Hebrew whole family: without defect; עִשָּׂרוֹן, tenths; סֹלֶת, fine flour; מִנְחָה (minchah), from the Hebrew offering family: meal offering; בָּלַל, mixed; שֶׁמֶן, oil; נֶסֶךְ (nesekh), from the Hebrew offering family: drink offering — poured out. The Sabbath doubles the daily offering.",
+      "understanding": "וּבְיוֹם הַשַּׁבָּת, ““‘On the Sabbath day, you shall offer two male lambs a year old without defect, and two tenths of an ephah of fine flour for a meal offering, mixed with oil, and its drink offering:” — שַׁבָּת (shabbat), from the Hebrew rest family: Sabbath; יוֹם (yom), from the Hebrew time family: day; כֶּבֶשׂ (kevess), from the Hebrew lamb family: male lambs; שָׁנֶה (shanah), from the Hebrew time family: year; תָּמִים (tamim), from the Hebrew whole family: without defect; עִשָּׂרוֹן, tenths; סֹלֶת, fine flour; מִנְחָה (minchah), from the Hebrew offering family: meal offering; בָּלַל, mixed; שֶׁמֶן, oil; נֶסֶךְ (nesekh), from the Hebrew offering family: drink offering — poured out. The Sabbath doubles the daily offering.",
       "words": [
         {
           "strongs": "H7676",
@@ -491,12 +491,6 @@
           "hebrew": "יוֹם",
           "translit": "yôwm",
           "english": "day"
-        },
-        {
-          "strongs": "H7126",
-          "hebrew": "קָרַב",
-          "translit": "qârab",
-          "english": "offer"
         },
         {
           "strongs": "H3532",
@@ -1125,7 +1119,7 @@
     {
       "v": 20,
       "text": "and their meal offering, fine flour mixed with oil. You shall offer three tenths for a bull, and two tenths for the ram.",
-      "understanding": "וּמִנְחָתָם סֹלֶת בְּלוּלָה בַשָּׁמֶן, “and their meal offering, fine flour mixed with oil. You shall offer three tenths for a bull, and two tenths for the ram.” — שָׁלֹשׁ, three; מִנְחָה (minchah), from the Hebrew offering family: meal offering; סֹלֶת, fine flour; בָּלַל, mixed; שֶׁמֶן, oil; קָרַב (qarav), from the Hebrew near family: offer — ‘bring near’; עִשָּׂרוֹן, tenths; פַּר, bull; אַיִל, ram.",
+      "understanding": "וּמִנְחָתָם סֹלֶת בְּלוּלָה בַשָּׁמֶן, “and their meal offering, fine flour mixed with oil. You shall offer three tenths for a bull, and two tenths for the ram.” — שָׁלֹשׁ, three; מִנְחָה (minchah), from the Hebrew offering family: meal offering; סֹלֶת, fine flour; בָּלַל, mixed; שֶׁמֶן, oil; עִשָּׂרוֹן, tenths; פַּר, bull; אַיִל, ram; עָשָׂה (asah), from the Hebrew create family: offer; it differs from its sibling בָּרָא, to create.",
       "words": [
         {
           "strongs": "H7969",
@@ -1158,9 +1152,9 @@
           "english": "oil"
         },
         {
-          "strongs": "H7126",
-          "hebrew": "קָרַב",
-          "translit": "qârab",
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
           "english": "offer"
         },
         {
@@ -1186,12 +1180,12 @@
     {
       "v": 21,
       "text": "You shall offer one tenth for every lamb of the seven lambs;",
-      "understanding": "עִשָּׂרוֹן עִשָּׂרוֹן, “You shall offer one tenth for every lamb of the seven lambs;” — קָרַב (qarav), from the Hebrew near family: offer — ‘bring near’; עִשָּׂרוֹן, tenth; כֶּבֶשׂ (kevess), from the Hebrew lamb family: lamb; שֶׁבַע, seven; כֶּבֶשׂ (kevess), from the Hebrew lamb family: lambs.",
+      "understanding": "עִשָּׂרוֹן עִשָּׂרוֹן, “You shall offer one tenth for every lamb of the seven lambs;” — עִשָּׂרוֹן, tenth; כֶּבֶשׂ (kevess), from the Hebrew lamb family: lamb; שֶׁבַע, seven; כֶּבֶשׂ (kevess), from the Hebrew lamb family: lambs; עָשָׂה (asah), from the Hebrew create family: offer; it differs from its sibling בָּרָא, to create.",
       "words": [
         {
-          "strongs": "H7126",
-          "hebrew": "קָרַב",
-          "translit": "qârab",
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
           "english": "offer"
         },
         {
@@ -1248,12 +1242,12 @@
     {
       "v": 23,
       "text": "You shall offer these besides the burnt offering of the morning, which is for a continual burnt offering.",
-      "understanding": "מִלְּבַד עֹלַת הַבֹּקֶר, “You shall offer these besides the burnt offering of the morning, which is for a continual burnt offering.” — קָרַב (qarav), from the Hebrew near family: offer — ‘bring near’; בַּד, besides — in addition to; עֹלָה (olah), from the Hebrew offering family: burnt offering — wholly burned; בֹּקֶר, morning; תָּמִיד, continual — the regular, never-missed offering.",
+      "understanding": "מִלְּבַד עֹלַת הַבֹּקֶר, “You shall offer these besides the burnt offering of the morning, which is for a continual burnt offering.” — בַּד, besides — in addition to; עֹלָה (olah), from the Hebrew offering family: burnt offering — wholly burned; בֹּקֶר, morning; תָּמִיד, continual — the regular, never-missed offering; עָשָׂה (asah), from the Hebrew create family: offer; it differs from its sibling בָּרָא, to create.",
       "words": [
         {
-          "strongs": "H7126",
-          "hebrew": "קָרַב",
-          "translit": "qârab",
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
           "english": "offer"
         },
         {
@@ -1285,7 +1279,7 @@
     {
       "v": 24,
       "text": "In this way you shall offer daily, for seven days, the food of the offering made by fire, of a pleasant aroma to Yahweh. It shall be offered in addition to the continual burnt offering, and its drink offering.",
-      "understanding": "כָּאֵלֶּה תַּעֲשׂוּ לַיּוֹם, “In this way you shall offer daily, for seven days, the food of the offering made by fire, of a pleasant aroma to Yahweh. It shall be offered in addition to the continual burnt offering, and its drink offering.” — לֶחֶם, food; קָרַב (qarav), from the Hebrew near family: offer — ‘bring near’; שֶׁבַע, seven; יוֹם (yom), from the Hebrew time family: days; אִשֶּׁה (ishsheh), from the Hebrew offering family: offering made by fire; נִיחוֹחַ (nichoach), from the Hebrew rest family: pleasant — ‘soothing’; רֵיחַ, aroma; יְהֹוָה, from the god-names family: Yahweh; תָּמִיד, continual — the regular, never-missed offering; עֹלָה (olah), from the Hebrew offering family: burnt offering — wholly burned; נֶסֶךְ (nesekh), from the Hebrew offering family: drink offering — poured out. — ‘bread’ of the offering, as v. 2.",
+      "understanding": "כָּאֵלֶּה תַּעֲשׂוּ לַיּוֹם, “In this way you shall offer daily, for seven days, the food of the offering made by fire, of a pleasant aroma to Yahweh. It shall be offered in addition to the continual burnt offering, and its drink offering.” — לֶחֶם, food; שֶׁבַע, seven; יוֹם (yom), from the Hebrew time family: days; אִשֶּׁה (ishsheh), from the Hebrew offering family: offering made by fire; נִיחוֹחַ (nichoach), from the Hebrew rest family: pleasant — ‘soothing’; רֵיחַ, aroma; יְהֹוָה, from the god-names family: Yahweh; תָּמִיד, continual — the regular, never-missed offering; עֹלָה (olah), from the Hebrew offering family: burnt offering — wholly burned; נֶסֶךְ (nesekh), from the Hebrew offering family: drink offering — poured out. — ‘bread’ of the offering, as v. 2; עָשָׂה (asah), from the Hebrew create family: offer; it differs from its sibling בָּרָא, to create.",
       "words": [
         {
           "strongs": "H3899",
@@ -1294,9 +1288,9 @@
           "english": "food"
         },
         {
-          "strongs": "H7126",
-          "hebrew": "קָרַב",
-          "translit": "qârab",
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
           "english": "offer"
         },
         {
@@ -1401,7 +1395,7 @@
     {
       "v": 26,
       "text": "“‘Also in the day of the first fruits, when you offer a new meal offering to Yahweh in your feast of weeks, you shall have a holy convocation. You shall do no regular work;",
-      "understanding": "וּבְיוֹם הַבִּכּוּרִים, ““‘Also in the day of the first fruits, when you offer a new meal offering to Yahweh in your feast of weeks, you shall have a holy convocation. You shall do no regular work;” — בִּכּוּרִים (bikkurim), from the Hebrew firstborn family: first fruits — the first of the wheat harvest; חָדָשׁ, new; שָׁבוּעַ (shavua), from the Hebrew time family: weeks; יוֹם (yom), from the Hebrew time family: day; קָרַב (qarav), from the Hebrew near family: offer — ‘bring near’; מִנְחָה (minchah), from the Hebrew offering family: meal offering; יְהֹוָה, from the god-names family: Yahweh; חַג (chag), from the Hebrew feast family: feast — a pilgrimage festival; מִקְרָא (miqra), from the Hebrew assembly family: convocation — a sacred gathering, ‘called out’; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy; מְלָאכָה (melakhah), from the Hebrew work family: work — and עֲבֹדָה (avodah), from the Hebrew work family: regular — ‘work of labour’: daily trade, as distinct from festival preparation. The Feast of Weeks, later called Pentecost (‘fiftieth’), seven weeks after Passover.",
+      "understanding": "וּבְיוֹם הַבִּכּוּרִים, ““‘Also in the day of the first fruits, when you offer a new meal offering to Yahweh in your feast of weeks, you shall have a holy convocation. You shall do no regular work;” — בִּכּוּרִים (bikkurim), from the Hebrew firstborn family: first fruits — the first of the wheat harvest; חָדָשׁ, new; שָׁבוּעַ (shavua), from the Hebrew time family: weeks; יוֹם (yom), from the Hebrew time family: day; קָרַב (qarav), from the Hebrew near family: offer — ‘bring near’; מִנְחָה (minchah), from the Hebrew offering family: meal offering; יְהֹוָה, from the god-names family: Yahweh; מִקְרָא (miqra), from the Hebrew assembly family: convocation — a sacred gathering, ‘called out’; קֹדֶשׁ (qodesh), from the Hebrew holy family: holy; מְלָאכָה (melakhah), from the Hebrew work family: work — and עֲבֹדָה (avodah), from the Hebrew work family: regular — ‘work of labour’: daily trade, as distinct from festival preparation. The Feast of Weeks, later called Pentecost (‘fiftieth’), seven weeks after Passover.",
       "words": [
         {
           "strongs": "H1061",
@@ -1444,12 +1438,6 @@
           "hebrew": "יְהֹוָה",
           "translit": "Yᵉhôvâh",
           "english": "Yahweh"
-        },
-        {
-          "strongs": "H2282",
-          "hebrew": "חַג",
-          "translit": "chag",
-          "english": "feast"
         },
         {
           "strongs": "H4744",
@@ -1652,7 +1640,7 @@
     {
       "v": 31,
       "text": "Besides the continual burnt offering, and its meal offering, you shall offer them and their drink offerings. See that they are without defect.",
-      "understanding": "תְּמִימִם יִהְיוּ־לָכֶם, “Besides the continual burnt offering, and its meal offering, you shall offer them and their drink offerings. See that they are without defect.” — בַּד, Besides — in addition to; תָּמִיד, continual — the regular, never-missed offering; עֹלָה (olah), from the Hebrew offering family: burnt offering — wholly burned; מִנְחָה (minchah), from the Hebrew offering family: meal offering; קָרַב (qarav), from the Hebrew near family: offer — ‘bring near’; נֶסֶךְ (nesekh), from the Hebrew offering family: drink offerings; תָּמִים (tamim), from the Hebrew whole family: without defect. God receives only the best: the shadow of the perfect Lamb (1 Peter 1:19).",
+      "understanding": "תְּמִימִם יִהְיוּ־לָכֶם, “Besides the continual burnt offering, and its meal offering, you shall offer them and their drink offerings. See that they are without defect.” — בַּד, Besides — in addition to; תָּמִיד, continual — the regular, never-missed offering; עֹלָה (olah), from the Hebrew offering family: burnt offering — wholly burned; מִנְחָה (minchah), from the Hebrew offering family: meal offering; נֶסֶךְ (nesekh), from the Hebrew offering family: drink offerings; תָּמִים (tamim), from the Hebrew whole family: without defect. God receives only the best: the shadow of the perfect Lamb (1 Peter 1:19); עָשָׂה (asah), from the Hebrew create family: offer; it differs from its sibling בָּרָא, to create.",
       "words": [
         {
           "strongs": "H905",
@@ -1679,9 +1667,9 @@
           "english": "meal offering"
         },
         {
-          "strongs": "H7126",
-          "hebrew": "קָרַב",
-          "translit": "qârab",
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
           "english": "offer"
         },
         {
