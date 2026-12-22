@@ -183,12 +183,12 @@ for (const bookId of bookDirs) {
         }
         if (f.lang === 'Aramaic' && hebDict[m.strongs] && !isAramaic(m.strongs, hebDict[m.strongs]))
           errors.push(`${tag} ${m.strongs}: not an Aramaic word`);
-        if (m.other !== undefined) {
-          const o = m.other;
+        for (const o of [m.other ?? []].flat()) {
           if (!o || !Array.isArray(o.en) || !o.en.length || !o.en.every(e => typeof e === 'string' && e.trim()))
             errors.push(`${tag} ${m.strongs}: "other.en" must be a non-empty list of English words`);
           if (!o || typeof o.gloss !== 'string' || !o.gloss.trim())
             errors.push(`${tag} ${m.strongs}: "other.gloss" must be a string`);
+          if (o?.not !== undefined && typeof o.not !== 'string') errors.push(`${tag} ${m.strongs}: "other.not" must be a string`);
         }
         const r = String(m.anchor ?? '').match(/^(.+?)\s+(\d+):(\d+)$/);
         if (!r) { errors.push(`${tag} ${m.strongs}: anchor "${m.anchor}" is not "Book C:V"`); continue; }

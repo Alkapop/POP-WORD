@@ -3080,7 +3080,14 @@
           "strongs": "H2398",
           "sense": "To sin, to miss the mark — the verb behind חַטָּאת.",
           "anchor": "Genesis 20:6",
-          "en": "sinning"
+          "en": "sinning",
+          "other": {
+            "en": [
+              "cleanse",
+              "purif"
+            ],
+            "gloss": "to ‘un-sin’, to purify with a sin offering"
+          }
         },
         {
           "strongs": "H2401",
@@ -3252,13 +3259,26 @@
           "strongs": "H2617",
           "sense": "Chesed — steadfast, loyal covenant love; kindness that keeps its promises.",
           "anchor": "Zechariah 7:9",
-          "en": "kindness"
+          "en": "kindness",
+          "other": {
+            "en": [
+              "shameful thing"
+            ],
+            "gloss": "a disgrace (a word spelled the same way)",
+            "not": "loyal love"
+          }
         },
         {
           "strongs": "H7356",
           "sense": "Compassion — tender mercy; related to the word for womb.",
           "anchor": "Zechariah 7:9",
-          "en": "compassion"
+          "en": "compassion",
+          "other": {
+            "en": [
+              "lady"
+            ],
+            "gloss": "a womb, and so a girl"
+          }
         },
         {
           "strongs": "H2580",
@@ -3424,7 +3444,13 @@
           "strongs": "H3581",
           "sense": "Power — personal strength, the ability to do.",
           "anchor": "Zechariah 4:6",
-          "en": "power"
+          "en": "power",
+          "other": {
+            "en": [
+              "monitor lizard"
+            ],
+            "gloss": "a kind of lizard (a word spelled the same way)"
+          }
         },
         {
           "strongs": "H1368",
@@ -3595,7 +3621,14 @@
           "strongs": "H1254",
           "sense": "To create — used only of God: to bring into being what did not exist.",
           "anchor": "Genesis 1:1",
-          "en": "created"
+          "en": "created",
+          "other": {
+            "en": [
+              "clear",
+              "cut"
+            ],
+            "gloss": "to cut down, to clear (a rarer sense of the same letters)"
+          }
         },
         {
           "strongs": "H6213",
@@ -4138,7 +4171,14 @@
           "strongs": "H1288",
           "sense": "To bless — to speak and give good, fruitfulness and life.",
           "anchor": "Genesis 1:22",
-          "en": "blessed"
+          "en": "blessed",
+          "other": {
+            "en": [
+              "kneel",
+              "knelt"
+            ],
+            "gloss": "to kneel, the verb’s bodily sense"
+          }
         },
         {
           "strongs": "H779",
@@ -4150,7 +4190,16 @@
           "strongs": "H7043",
           "sense": "To treat lightly, to treat with contempt — to make light of someone.",
           "anchor": "Genesis 12:3",
-          "en": "contempt"
+          "en": "contempt",
+          "other": {
+            "en": [
+              "swift",
+              "abated",
+              "eas",
+              "release"
+            ],
+            "gloss": "to be light: swift, small, easy or lifted"
+          }
         },
         {
           "strongs": "H7045",
@@ -4289,7 +4338,13 @@
           "strongs": "H6942",
           "sense": "To make holy, to set apart for God.",
           "anchor": "Genesis 2:3",
-          "en": "holy"
+          "en": "holy",
+          "other": {
+            "en": [
+              "defiled"
+            ],
+            "gloss": "to become ‘holy’ in the sense of forfeit, taken out of ordinary use"
+          }
         },
         {
           "strongs": "H6944",
@@ -4652,7 +4707,14 @@
           "strongs": "H2836",
           "sense": "חָשַׁק (chashaq) — to be attached to, to set one’s love or desire on; to long for.",
           "anchor": "1 Kings 9:19",
-          "en": "desired"
+          "en": "desired",
+          "other": {
+            "en": [
+              "filleted",
+              "made fillets"
+            ],
+            "gloss": "to join with bands, to fit with fillets (the same letters)"
+          }
         },
         {
           "strongs": "H2837",
@@ -4934,7 +4996,13 @@
           "strongs": "H5930",
           "sense": "Burnt offering — ‘what goes up’, wholly given to God.",
           "anchor": "Genesis 22:2",
-          "en": "burnt offering"
+          "en": "burnt offering",
+          "other": {
+            "en": [
+              "ascent"
+            ],
+            "gloss": "a going up, a stairway"
+          }
         },
         {
           "strongs": "H2077",
@@ -4988,7 +5056,15 @@
           "strongs": "H5130",
           "sense": "To wave — to move an offering to and fro before Yahweh.",
           "anchor": "Leviticus 7:30",
-          "en": "waved"
+          "en": "waved",
+          "other": {
+            "en": [
+              "lifted up",
+              "use",
+              "lift up"
+            ],
+            "gloss": "to swing or wield a tool"
+          }
         },
         {
           "strongs": "H5258",
@@ -5269,7 +5345,13 @@
           "strongs": "H1197",
           "sense": "To kindle, to burn, to blaze; to consume.",
           "anchor": "Exodus 3:2",
-          "en": "burned"
+          "en": "burned",
+          "other": {
+            "en": [
+              "graze"
+            ],
+            "gloss": "to let cattle graze, to eat a field bare"
+          }
         },
         {
           "strongs": "H7004",
@@ -5325,7 +5407,14 @@
           "strongs": "H4394",
           "sense": "Consecration, ordination — the ‘filling’ of the priests' hands.",
           "anchor": "Leviticus 7:37",
-          "en": "consecration"
+          "en": "consecration",
+          "other": {
+            "en": [
+              "set",
+              "settings"
+            ],
+            "gloss": "the setting of a stone, its ‘filling’"
+          }
         }
       ]
     },
@@ -5384,19 +5473,39 @@
           "strongs": "H2734",
           "sense": "To burn, to blaze up in anger.",
           "anchor": "Genesis 4:5",
-          "en": "angry"
+          "en": "angry",
+          "other": {
+            "en": [
+              "earnestly"
+            ],
+            "gloss": "to glow with zeal, to work eagerly"
+          }
         },
         {
           "strongs": "H639",
           "sense": "Nose, nostrils; and so anger, from the flaring of the nostrils; also face.",
           "anchor": "Genesis 27:45",
-          "en": "anger"
+          "en": "anger",
+          "other": {
+            "en": [
+              "double"
+            ],
+            "gloss": "a double share (literally ‘of two faces’)",
+            "not": "anger"
+          }
         },
         {
           "strongs": "H2534",
           "sense": "Heat, fury, rage.",
           "anchor": "Genesis 27:44",
-          "en": "fury"
+          "en": "fury",
+          "other": {
+            "en": [
+              "venom",
+              "poison"
+            ],
+            "gloss": "venom, the poison that burns"
+          }
         },
         {
           "strongs": "H7107",
@@ -5524,7 +5633,13 @@
           "strongs": "H7462",
           "sense": "To tend a flock, to shepherd, to feed.",
           "anchor": "Genesis 4:2",
-          "en": "keeper"
+          "en": "keeper",
+          "other": {
+            "en": [
+              "friend"
+            ],
+            "gloss": "to keep company with, to be a companion"
+          }
         },
         {
           "strongs": "H6822",
@@ -5578,7 +5693,13 @@
           "strongs": "H4229",
           "sense": "To wipe out, to blot out — to erase completely.",
           "anchor": "Genesis 6:7",
-          "en": "destroy"
+          "en": "destroy",
+          "other": {
+            "en": [
+              "reach"
+            ],
+            "gloss": "to strike against, to reach (a verb spelled the same way)"
+          }
         },
         {
           "strongs": "H7843",
@@ -5608,7 +5729,13 @@
           "strongs": "H2763",
           "sense": "To devote to destruction, to put under the ban.",
           "anchor": "Exodus 22:20",
-          "en": "utterly destroyed"
+          "en": "utterly destroyed",
+          "other": {
+            "en": [
+              "flat nose"
+            ],
+            "gloss": "to be slit or flattened, said of the nose (the same letters)"
+          }
         },
         {
           "strongs": "H2764",
@@ -5666,7 +5793,15 @@
           "strongs": "H6555",
           "sense": "פָּרַץ (parats) — to break out, burst through, break down a wall; to spread out, increase.",
           "anchor": "2 Samuel 5:20",
-          "en": "broken"
+          "en": "broken",
+          "other": {
+            "en": [
+              "urged",
+              "pressed",
+              "constrained"
+            ],
+            "gloss": "to press someone, to urge hard"
+          }
         },
         {
           "strongs": "H6556",
@@ -5812,7 +5947,14 @@
           "strongs": "H7561",
           "sense": "רָשַׁע (rasha): the verb — to act wickedly, or in court to declare guilty, condemn; the opposite of צָדַק ‘declare righteous’",
           "anchor": "Deuteronomy 25:1",
-          "en": "condemn"
+          "en": "condemn",
+          "other": {
+            "en": [
+              "defeated"
+            ],
+            "gloss": "to deal with as guilty, here to rout",
+            "not": "to condemn"
+          }
         },
         {
           "strongs": "H5766",
@@ -5905,7 +6047,16 @@
           "strongs": "H926",
           "sense": "To be terrified, dismayed, suddenly alarmed.",
           "anchor": "Genesis 45:3",
-          "en": "terrified"
+          "en": "terrified",
+          "other": {
+            "en": [
+              "hasten",
+              "hurried",
+              "haste",
+              "thrust"
+            ],
+            "gloss": "to hurry, or to hustle someone out"
+          }
         },
         {
           "strongs": "H7461",
@@ -5948,13 +6099,33 @@
           "sense": "חוּל (chul) — to writhe, to be in anguish; trembling that twists the body like labour pains.",
           "anchor": "Deuteronomy 2:25",
           "en": "anguish",
-          "other": {
-            "en": [
-              "waited",
-              "wait"
-            ],
-            "gloss": "to stay in suspense, to wait"
-          }
+          "other": [
+            {
+              "en": [
+                "waited",
+                "wait"
+              ],
+              "gloss": "to stay in suspense, to wait"
+            },
+            {
+              "en": [
+                "dance"
+              ],
+              "gloss": "to whirl, to dance"
+            },
+            {
+              "en": [
+                "gave you birth"
+              ],
+              "gloss": "to writhe in labour, to give birth"
+            },
+            {
+              "en": [
+                "fall"
+              ],
+              "gloss": "to whirl down upon, to come to rest on"
+            }
+          ]
         },
         {
           "strongs": "H2648",
@@ -5996,7 +6167,13 @@
           "strongs": "H4549",
           "sense": "מָסַס (masas) — to melt, to dissolve; of the heart, to lose all courage.",
           "anchor": "2 Samuel 17:10",
-          "en": "melt"
+          "en": "melt",
+          "other": {
+            "en": [
+              "refuse"
+            ],
+            "gloss": "what is wasting away, worthless"
+          }
         }
       ]
     },
@@ -6016,7 +6193,14 @@
           "strongs": "H2790",
           "sense": "To be silent, to keep still; also to plough, engrave.",
           "anchor": "Exodus 14:14",
-          "en": "be still"
+          "en": "be still",
+          "other": {
+            "en": [
+              "plow",
+              "devising"
+            ],
+            "gloss": "to plough or engrave, and so to devise (the same letters)"
+          }
         },
         {
           "strongs": "H2013",
@@ -6067,7 +6251,14 @@
           "strongs": "H539",
           "sense": "To be firm, trustworthy; to believe, to trust.",
           "anchor": "Genesis 15:6",
-          "en": "believed"
+          "en": "believed",
+          "other": {
+            "en": [
+              "nurse",
+              "brought up"
+            ],
+            "gloss": "to nurse or bring up a child"
+          }
         },
         {
           "strongs": "H530",
@@ -6293,13 +6484,33 @@
           "strongs": "H3956",
           "sense": "Tongue, language — the speech of a people.",
           "anchor": "Genesis 10:5",
-          "en": "language"
+          "en": "language",
+          "other": {
+            "en": [
+              "wedge",
+              "bay"
+            ],
+            "gloss": "a tongue-shaped thing: a bar of gold, an inlet of the sea",
+            "not": "language, speech"
+          }
         },
         {
           "strongs": "H8193",
           "sense": "Lip, and so speech, language; also an edge or shore.",
           "anchor": "Genesis 11:1",
-          "en": "language"
+          "en": "language",
+          "other": {
+            "en": [
+              "seashore",
+              "border",
+              "brim",
+              "brink",
+              "bank",
+              "binding"
+            ],
+            "gloss": "a lip: the edge or shore of a thing",
+            "not": "speech, language"
+          }
         }
       ]
     },
@@ -6321,7 +6532,14 @@
           "strongs": "H1481",
           "sense": "To sojourn, to live as a foreigner — a guest in another land.",
           "anchor": "Genesis 12:10",
-          "en": "foreigner"
+          "en": "foreigner",
+          "other": {
+            "en": [
+              "afraid",
+              "feared"
+            ],
+            "gloss": "to be afraid (a verb spelled the same way)"
+          }
         },
         {
           "strongs": "H1616",
@@ -6421,7 +6639,14 @@
           "strongs": "H3427",
           "sense": "יָשַׁב (yashav) — to sit, to stay, to live, to dwell; the everyday word for settling down in a place.",
           "anchor": "2 Samuel 2:3",
-          "en": "lived"
+          "en": "lived",
+          "other": {
+            "en": [
+              "married",
+              "marrying"
+            ],
+            "gloss": "to settle a wife in one’s home, to marry"
+          }
         },
         {
           "strongs": "H4186",
@@ -6698,19 +6923,30 @@
           "sense": "To grumble, murmur; also to lodge, stay overnight.",
           "anchor": "Exodus 15:24",
           "en": "murmured",
-          "other": {
-            "en": [
-              "stay",
-              "stayed",
-              "lodge",
-              "lodged",
-              "camp",
-              "camped",
-              "remain",
-              "spent the night"
-            ],
-            "gloss": "to lodge, to stay the night"
-          }
+          "other": [
+            {
+              "en": [
+                "stay",
+                "stayed",
+                "lodge",
+                "lodged",
+                "camp",
+                "camped",
+                "remain",
+                "spent the night"
+              ],
+              "gloss": "to lodge, to stay the night"
+            },
+            {
+              "en": [
+                "sleep",
+                "spend",
+                "lay all",
+                "left"
+              ],
+              "gloss": "to lodge, to stay the night"
+            }
+          ]
         },
         {
           "strongs": "H8519",
@@ -6818,7 +7054,14 @@
           "strongs": "H6437",
           "sense": "פָּנָה (panah) — to turn the face toward, look, set off in a direction.",
           "anchor": "Numbers 21:33",
-          "en": "turned"
+          "en": "turned",
+          "other": {
+            "en": [
+              "empty",
+              "prepared"
+            ],
+            "gloss": "to clear away, to make a house ready"
+          }
         },
         {
           "strongs": "H2015",
@@ -7209,7 +7452,13 @@
           "strongs": "H3462",
           "sense": "יָשֵׁן (yashen) — to sleep; by extension to be slack, to grow old or stale (‘long kept’ grain, an ‘old’ disease).",
           "anchor": "Genesis 41:5",
-          "en": "slept"
+          "en": "slept",
+          "other": {
+            "en": [
+              "chronic"
+            ],
+            "gloss": "to grow old, to be long-standing"
+          }
         },
         {
           "strongs": "H8142",
@@ -7571,7 +7820,13 @@
           "strongs": "H6869",
           "sense": "Distress, trouble — tightness, a narrow place.",
           "anchor": "Genesis 35:3",
-          "en": "distress"
+          "en": "distress",
+          "other": {
+            "en": [
+              "rival"
+            ],
+            "gloss": "a rival wife, the other wife who vexes"
+          }
         },
         {
           "strongs": "H3905",
@@ -7939,7 +8194,13 @@
           "strongs": "H6419",
           "sense": "To pray, to intercede — to plead a case before God for someone.",
           "anchor": "Genesis 20:7",
-          "en": "pray"
+          "en": "pray",
+          "other": {
+            "en": [
+              "think"
+            ],
+            "gloss": "to judge or expect, a rare sense of the verb"
+          }
         },
         {
           "strongs": "H6279",
@@ -7951,7 +8212,21 @@
           "strongs": "H6293",
           "sense": "To meet; to intercede, to press a request on someone’s behalf.",
           "anchor": "Genesis 23:8",
-          "en": "entreat"
+          "en": "entreat",
+          "other": {
+            "en": [
+              "reached",
+              "find",
+              "fall",
+              "attack",
+              "fell",
+              "came",
+              "met",
+              "cut"
+            ],
+            "gloss": "to meet or light upon: to reach a place, or to fall on someone",
+            "not": "interceding"
+          }
         },
         {
           "strongs": "H1875",
@@ -8448,7 +8723,13 @@
           "strongs": "H7411",
           "sense": "To deceive, to betray, to cheat.",
           "anchor": "Genesis 29:25",
-          "en": "deceived"
+          "en": "deceived",
+          "other": {
+            "en": [
+              "thrown"
+            ],
+            "gloss": "to hurl, to throw (a verb spelled the same way)"
+          }
         },
         {
           "strongs": "H2048",
@@ -8502,7 +8783,14 @@
           "strongs": "H6601",
           "sense": "פָּתָה (patah) — to open, make room; hence to entice, persuade, deceive: a heart left open to seduction.",
           "anchor": "Deuteronomy 11:16",
-          "en": "deceived"
+          "en": "deceived",
+          "other": {
+            "en": [
+              "enlarge"
+            ],
+            "gloss": "to open wide, to make room",
+            "not": "to entice"
+          }
         },
         {
           "strongs": "H5496",
@@ -8721,13 +9009,26 @@
           "strongs": "H2778",
           "sense": "חָרַף (charaph) — to reproach, taunt, defy, scorn.",
           "anchor": "1 Samuel 17:10",
-          "en": "defy"
+          "en": "defy",
+          "other": {
+            "en": [
+              "pledged"
+            ],
+            "gloss": "to be promised to a man (a verb spelled the same way)"
+          }
         },
         {
           "strongs": "H954",
           "sense": "בּוֹשׁ (bosh) — to be ashamed, put to shame, disappointed.",
           "anchor": "Genesis 2:25",
-          "en": "ashamed"
+          "en": "ashamed",
+          "other": {
+            "en": [
+              "long",
+              "delayed"
+            ],
+            "gloss": "to delay, to be long in coming"
+          }
         },
         {
           "strongs": "H3637",
@@ -8762,12 +9063,26 @@
           "sense": "עָזַב (azav) — to leave, forsake, abandon; also to let go, leave behind.",
           "anchor": "1 Samuel 8:8",
           "en": "forsaken",
-          "other": {
-            "en": [
-              "fortified"
-            ],
-            "gloss": "to restore or pave a wall (a verb spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "fortified"
+              ],
+              "gloss": "to restore or pave a wall (a verb spelled the same way)"
+            },
+            {
+              "en": [
+                "fortify"
+              ],
+              "gloss": "to restore or pave a wall (a verb spelled the same way)"
+            },
+            {
+              "en": [
+                "help"
+              ],
+              "gloss": "to restore, to lend a hand (a verb spelled the same way)"
+            }
+          ]
         },
         {
           "strongs": "H5203",
@@ -9082,7 +9397,13 @@
           "strongs": "H4744",
           "sense": "A convocation, a sacred assembly called together.",
           "anchor": "Exodus 12:16",
-          "en": "convocation"
+          "en": "convocation",
+          "other": {
+            "en": [
+              "reading"
+            ],
+            "gloss": "a reading aloud, the text read out"
+          }
         },
         {
           "strongs": "H6950",
@@ -9100,7 +9421,14 @@
           "strongs": "H3259",
           "sense": "To meet by appointment, gather at a set place — the root of מוֹעֵד and עֵדָה.",
           "anchor": "Numbers 10:3",
-          "en": "gather themselves"
+          "en": "gather themselves",
+          "other": {
+            "en": [
+              "married",
+              "marries"
+            ],
+            "gloss": "to designate, to appoint a woman as a wife"
+          }
         },
         {
           "strongs": "H6952",
@@ -9126,7 +9454,13 @@
           "strongs": "H622",
           "sense": "To gather in, collect, take to oneself; to be gathered to one’s people in death.",
           "anchor": "Genesis 25:8",
-          "en": "gathered"
+          "en": "gathered",
+          "other": {
+            "en": [
+              "heal"
+            ],
+            "gloss": "to gather back in, to restore a leper to the camp"
+          }
         },
         {
           "strongs": "H6908",
@@ -9460,7 +9794,16 @@
           "strongs": "H8628",
           "sense": "To strike, thrust — to blow a trumpet (one sharp blast); also to pitch a tent.",
           "anchor": "Numbers 10:3",
-          "en": "blow"
+          "en": "blow",
+          "other": {
+            "en": [
+              "struck",
+              "fastened",
+              "drove"
+            ],
+            "gloss": "to strike or drive in",
+            "not": "blowing a trumpet"
+          }
         },
         {
           "strongs": "H7321",
@@ -9514,7 +9857,15 @@
           "strongs": "H6452",
           "sense": "To pass over, to spare; to hover over protectively.",
           "anchor": "Exodus 12:13",
-          "en": "pass over"
+          "en": "pass over",
+          "other": {
+            "en": [
+              "waver",
+              "leaped",
+              "became lame"
+            ],
+            "gloss": "to limp, to hop from one leg to the other"
+          }
         },
         {
           "strongs": "H6453",
@@ -9614,7 +9965,14 @@
           "strongs": "H6617",
           "sense": "To twist, to struggle — to wrestle in rivalry.",
           "anchor": "Genesis 30:8",
-          "en": "wrestled"
+          "en": "wrestled",
+          "other": {
+            "en": [
+              "show yourself shrewd"
+            ],
+            "gloss": "to twist, to show oneself crafty",
+            "not": "to wrestle"
+          }
         },
         {
           "strongs": "H79",
@@ -9936,7 +10294,13 @@
           "strongs": "H3499",
           "sense": "יֶתֶר (yeter) — what is left over, the rest; also excess or pre-eminence, and a cord.",
           "anchor": "2 Samuel 10:10",
-          "en": "rest"
+          "en": "rest",
+          "other": {
+            "en": [
+              "cords"
+            ],
+            "gloss": "a cord or bowstring (a word spelled the same way)"
+          }
         }
       ]
     },
@@ -9959,7 +10323,15 @@
           "strongs": "H2470",
           "sense": "To be sick, weak, worn.",
           "anchor": "Genesis 48:1",
-          "en": "sick"
+          "en": "sick",
+          "other": {
+            "en": [
+              "entreated",
+              "intercede",
+              "begged"
+            ],
+            "gloss": "to soften someone’s face, to plead for favour (the same letters)"
+          }
         },
         {
           "strongs": "H4245",
@@ -9983,7 +10355,15 @@
           "strongs": "H6883",
           "sense": "Skin disease (traditionally ‘leprosy’) — a range of visible skin conditions, and mould on cloth or walls, that made a person or thing ritually unclean.",
           "anchor": "Leviticus 13:2",
-          "en": "leprosy"
+          "en": "leprosy",
+          "other": {
+            "en": [
+              "mildew",
+              "destructive mildew"
+            ],
+            "gloss": "an outbreak in cloth or a house, mould or mildew",
+            "not": "skin disease"
+          }
         },
         {
           "strongs": "H7822",
@@ -10057,7 +10437,15 @@
           "strongs": "H5774",
           "sense": "עוּף (uph) — to fly; by implication, to faint, to grow weary.",
           "anchor": "2 Samuel 21:15",
-          "en": "grew faint"
+          "en": "grew faint",
+          "other": {
+            "en": [
+              "fli",
+              "flew"
+            ],
+            "gloss": "to fly, the verb’s first sense",
+            "not": "growing faint"
+          }
         },
         {
           "strongs": "H7503",
@@ -10156,7 +10544,13 @@
           "strongs": "H1865",
           "sense": "Liberty, release — a free flowing; the Jubilee proclamation of freedom.",
           "anchor": "Leviticus 25:10",
-          "en": "liberty"
+          "en": "liberty",
+          "other": {
+            "en": [
+              "liquid"
+            ],
+            "gloss": "free-flowing, said of myrrh that drips of itself"
+          }
         },
         {
           "strongs": "H2670",
@@ -10208,7 +10602,14 @@
           "strongs": "H3722",
           "sense": "To cover; to make atonement, to appease.",
           "anchor": "Exodus 30:10",
-          "en": "make atonement"
+          "en": "make atonement",
+          "other": {
+            "en": [
+              "seal"
+            ],
+            "gloss": "to coat, to cover with pitch",
+            "not": "to atone"
+          }
         },
         {
           "strongs": "H3724",
@@ -10294,7 +10695,16 @@
           "strongs": "H2502",
           "sense": "חָלַץ (chalats) — to draw out, pull off; to rescue, to deliver.",
           "anchor": "2 Samuel 22:20",
-          "en": "delivered"
+          "en": "delivered",
+          "other": {
+            "en": [
+              "armed",
+              "ready",
+              "army",
+              "arm"
+            ],
+            "gloss": "to be girded and equipped for war"
+          }
         },
         {
           "strongs": "H2020",
@@ -10356,7 +10766,13 @@
           "strongs": "H1272",
           "sense": "To bolt, to flee suddenly.",
           "anchor": "Exodus 2:15",
-          "en": "fled"
+          "en": "fled",
+          "other": {
+            "en": [
+              "pass"
+            ],
+            "gloss": "to run through from end to end"
+          }
         },
         {
           "strongs": "H5127",
@@ -10395,7 +10811,15 @@
           "strongs": "H6381",
           "sense": "To be extraordinary, wonderful, too hard; as a noun, wonders.",
           "anchor": "Exodus 3:20",
-          "en": "wonders"
+          "en": "wonders",
+          "other": {
+            "en": [
+              "consecrates",
+              "accomplish",
+              "special"
+            ],
+            "gloss": "to make a vow a special one, to set it apart"
+          }
         },
         {
           "strongs": "H6382",
@@ -10524,7 +10948,13 @@
           "strongs": "H5645",
           "sense": "A thick, dense cloud.",
           "anchor": "Exodus 19:9",
-          "en": "thick cloud"
+          "en": "thick cloud",
+          "other": {
+            "en": [
+              "clay"
+            ],
+            "gloss": "thick, heavy clay soil"
+          }
         }
       ]
     },
@@ -10593,13 +11023,25 @@
           "strongs": "H8446",
           "sense": "To explore, scout out, spy out; to go about seeking.",
           "anchor": "Numbers 13:2",
-          "en": "spy out"
+          "en": "spy out",
+          "other": {
+            "en": [
+              "traders"
+            ],
+            "gloss": "those who go about, merchants"
+          }
         },
         {
           "strongs": "H7270",
           "sense": "To go on foot as a spy; a spy.",
           "anchor": "Genesis 42:9",
-          "en": "spies"
+          "en": "spies",
+          "other": {
+            "en": [
+              "slandered"
+            ],
+            "gloss": "to go about with tales, to slander"
+          }
         }
       ]
     },
@@ -10886,7 +11328,14 @@
           "strongs": "H7626",
           "sense": "A rod, a sceptre; a tribe.",
           "anchor": "Genesis 49:16",
-          "en": "tribes"
+          "en": "tribes",
+          "other": {
+            "en": [
+              "darts"
+            ],
+            "gloss": "rods or javelins, from its first sense, a rod",
+            "not": "a tribe"
+          }
         },
         {
           "strongs": "H4294",
@@ -11048,7 +11497,13 @@
           "strongs": "H3198",
           "sense": "יָכַח (yakhach) — to correct, to reprove, to set right; to argue a case.",
           "anchor": "2 Samuel 7:14",
-          "en": "chasten"
+          "en": "chasten",
+          "other": {
+            "en": [
+              "appoint"
+            ],
+            "gloss": "to decide on, to mark out as the chosen one"
+          }
         }
       ]
     },
@@ -11098,7 +11553,13 @@
           "strongs": "H3733",
           "sense": "כַּר (kar) — a young ram, a fat lamb.",
           "anchor": "1 Samuel 15:9",
-          "en": "lambs"
+          "en": "lambs",
+          "other": {
+            "en": [
+              "saddle"
+            ],
+            "gloss": "a camel’s basket-saddle (a word spelled the same way)"
+          }
         }
       ]
     },
@@ -11401,7 +11862,14 @@
           "strongs": "H4026",
           "sense": "A tower, from the root for ‘great’.",
           "anchor": "Nehemiah 3:1",
-          "en": "tower"
+          "en": "tower",
+          "other": {
+            "en": [
+              "pulpit"
+            ],
+            "gloss": "a raised platform, a little tower",
+            "not": "a tower"
+          }
         }
       ]
     },
@@ -12731,6 +13199,12 @@
           "cousin": {
             "strongs": "H5375",
             "gloss": "to lift"
+          },
+          "other": {
+            "en": [
+              "take"
+            ],
+            "gloss": "to lift and carry"
           }
         }
       ]

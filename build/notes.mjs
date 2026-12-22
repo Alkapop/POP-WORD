@@ -95,13 +95,13 @@ export function famOf(id, fams) {
 /** The member record of a tagged id inside its family. */
 function memberOf(id, f) { return f.members.find(m => m.strongs === id); }
 
-/** The family member's second sense, when the tagged English is that sense (else null). */
+/** The family member's other sense, when the tagged English is that sense (else null).
+ *  A member's "other" is one {en, gloss} or a list of them; "not" names the contrast when the sense's gloss would repeat it. */
 export function otherSense(id, english, fams) {
   const f = famOf(id, fams);
-  const o = f && memberOf(id, f)?.other;
-  if (!o) return null;
   const en = String(english || '').toLowerCase();
-  return o.en.some(x => en.startsWith(x.toLowerCase())) ? { f, other: o } : null;
+  const o = f && [memberOf(id, f)?.other ?? []].flat().find(s => s.en.some(x => en.startsWith(x.toLowerCase())));
+  return o ? { f, other: o } : null;
 }
 
 /** Root-ish skeleton of a pointed lemma: no points, final forms normalised, no vowel letters ו/י, and
@@ -167,7 +167,7 @@ export function familyClause(id, english, dict, fams, vs) {
   const head = `${e.lemma} (${simpleTr(e.xlit ?? e.translit)})`;
   const os = otherSense(id, english, fams);
   if (os) return `${head}, ${english}: here in its other sense, ${os.other.gloss}, ` +
-    `not the ${f.lang} ${famLabel(f)} family’s ‘${gloss(memberOf(id, f).sense)}’`;
+    `not the ${f.lang} ${famLabel(f)} family’s ‘${os.other.not ?? gloss(memberOf(id, f).sense)}’`;
   const sib = pickSibling(id, f, dict, vs);
   const c = memberOf(id, f).cousin;
   const kin = c ? `; its Hebrew cousin is ${dict[c.strongs].lemma}, ${c.gloss}` : '';
