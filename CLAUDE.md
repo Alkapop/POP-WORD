@@ -91,6 +91,8 @@ The list is `sources/word-families.json`.
   `index.html` directly; the page fetches what it needs through `app/js/loader.js`.
 - Search (`app/js/search.js`), home filters / Go-to picker / offline save (`app/js/nav.js`) and the
   service worker (`build/sw-template.js`) read the catalog, so new books are searchable at once.
+- Music: `app/js/music.js` is the built-in score; `app/js/songs.js` decides what plays and holds the panel for the
+  reader's own song files (IndexedDB, never uploaded). The Old Testament scroll is `app/js/scroll.js`.
 
 ## Lessons from the 2026-12-22 clean-up — follow these when writing a book
 Every one of these went wrong in published books. `sh build/check-all.sh` now catches them; run it after each

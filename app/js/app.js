@@ -118,7 +118,9 @@
       if (unroll && !POPScroll.reduced) veil.classList.add('cut');   // the rolls hide the change themselves
       veil.classList.remove('on');
       if (!isLayer(parts)) view.focus({ preventScroll: true });
+      if (unroll) document.documentElement.style.scrollBehavior = 'auto';   // start at the top before unrolling
       window.scrollTo(0, 0);
+      document.documentElement.style.scrollBehavior = '';
       observeReveals();
       POPScroll.mount(view);
       if (parts[0] === 'read' && parts[3]) focusVerse(parts[3]);
@@ -401,7 +403,8 @@
   /* Browsers block audio until a user gesture — start the music (if the reader left it on) on
      the first tap or key, and keep trying until it is really sounding. */
   var GESTURES = ['pointerup', 'touchend', 'click', 'keydown'];
-  function primeAudio() {
+  function primeAudio(e) {
+    if (e.target.closest && e.target.closest('#music-layer')) return;   // the panel's own buttons decide
     if (POPSongs.prime()) GESTURES.forEach(function (e) { window.removeEventListener(e, primeAudio); });
   }
   GESTURES.forEach(function (e) { window.addEventListener(e, primeAudio); });
