@@ -290,3 +290,11 @@ All 14 are settled: where a New Testament book we hold quotes the same line, tha
   lost their mark. `audit-book.mjs` now fails on it (`mark`).
 - 545 older notes in 18 books gained the one family sentence for words that joined a family.
 - Nehemiah 7:68 is missing from the Hebrew manuscript we check against; `check-words.mjs` lines it up with Ezra 2:66.
+
+---
+
+## Fixed 2026-12-22
+
+- Doubled and unmatched quote marks in verse notes (guarded by `check-quotes.mjs`).
+- Family contrasts given to words used in another sense (guarded by `audit-book.mjs` `homonym` for listed senses).
+- Seven history statements in Ezra, Nehemiah and Esther tightened after a web check (see `CHECKPOINTS.md`).

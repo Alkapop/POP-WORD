@@ -1243,3 +1243,25 @@ Master Introduction, all ten chapters and the Final Review are there.
   - *Esther:* Xerxes identification and Herodotus (1:1–14, 3:9, 4:11, 6:3–8); Josephus on Haman (3:1); name origins
     (2:5–7); Greek additions (chapters 3, 4, 6); Talmud and custom (1:1, 4:17, 8:16, 9:7–31, 10:3); 8:11 and 9:5–16.
   - *Ezra:* the historical dates and Persian background come from general knowledge.
+
+## 2026-12-22 — Quote marks, word senses and history check
+
+- **Quote marks:** verses with speech inside them showed ““ and ””, often unmatched. About 4,100 verse notes now nest
+  the inner marks. `check-quotes.mjs` fails if this returns.
+- **Word senses:** about 200 tags explained with a family meaning the word does not have there now have their own
+  ‘other sense’ sentence.
+- **History (Ezra, Nehemiah, Esther), checked by web search.** These are search results and their summaries, not a
+  reading of the primary texts or specialist literature.
+  - **Supported, left as written:** the Elephantine letter of 407 BC (Sanballat, Johanan); Josephus on the wall and on
+    Haman; Herodotus on the Persian court, the benefactors, the assembly before the Greek war, the yearly tribute and
+    the refusal to bow; the Cyrus Cylinder and Marduk; the Xerxes and Darius II reign dates; Darius’s revolts; India
+    and Cush in Xerxes’ inscription; the Greek additions and readings (Esther, Ezra 8, Nehemiah 9:6); Talmud and custom
+    (Megillah 2a, 3a, 10b, 12b, 15a, 15b, 16b, Chullin 139b, Havdalah, the fast of Esther); the daric and talent; the
+    origins of the names Esther and Mordecai; Nehemiah 5:11 as monthly interest (most common reading, some dissent).
+    Esther 8:9 as the longest verse and 8:16 as six words were counted in the Hebrew text here.
+  - **Changed:** Ezra 1 (what the Cylinder does and does not say); Ezra 6:15 and 7:1 (515 BC, and the two notes now
+    agree); Nehemiah 2:19 (the bowl names Geshem as father of the king of Qedar); 3:15 (the Siloam identification is
+    disputed); 7:71 (weight of a mina); Esther 1:1 (‘best taken as’); 1:14 (what Herodotus says about access).
+  - **Not checked against an outside source:** cubit conversions; the other regnal years worked out from the reign
+    dates; name identifications in Nehemiah 10 and 12:16; which Eliashib in 13:4; the readings of Nehemiah 1:3, 2:1,
+    3:8, 13:25 and Esther 8:11, 9:5–16, which are interpretation and are for the owner to judge.

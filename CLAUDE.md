@@ -23,7 +23,9 @@ breakpoints, A−/A+ scaling, JS/CSS conventions, lexicon shape). Read it before
     or a lexicon entry `"vs": "H1755"`.
   - A member whose id also carries an unrelated sense (חָלַל ‘began’ vs ‘profane’) has
     `"other": {"en": [...], "gloss": "..."}` in `word-families.json`; a tag whose English starts with one of
-    those words gets an "other sense" clause instead of a false family contrast. G1 validates the field.
+    those words gets an "other sense" clause instead of a false family contrast. A member with several such senses
+    takes a list; `"not"` words the family meaning to set aside when the member's own gloss would not read well.
+    G1 validates the field.
   - The audit also fails `selfsib` (a word contrasted with itself) and `homonym` (an other-sense tag given
     the family contrast), and advises on `hedge`: a hard passage gets the strongest textual reading with its
     evidence ('Ner named his son Kish…' with the verses), never 'the text does not settle it'.
@@ -33,6 +35,8 @@ breakpoints, A−/A+ scaling, JS/CSS conventions, lexicon shape). Read it before
 - Double quotes “…” are only for **exact WEB text**, each followed by its own reference
   `(Book C:V)` or `(C:V)` / `(v. N)`. Split combined references (“Ephesians 2:1, 5” → two quotes).
 - Paraphrases, glosses and prompts use single quotes ‘…’. No Greek or Hebrew inside “…”.
+- A quote inside a “…” quote takes ‘single marks’, never ““ or ””. `embedVerse` in `build/notes.mjs` does this for
+  a verse, and `check-quotes.mjs` fails on a doubled or unmatched mark.
 - Only quote books that exist in `sources/bible/`; otherwise paraphrase in single quotes.
 
 ## Word families — always say WHICH original word
