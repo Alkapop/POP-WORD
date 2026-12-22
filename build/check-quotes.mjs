@@ -7,6 +7,9 @@
  * Allowed in “…” without being WEB text: a Strong's definition ("Strong's: “…”"),
  * a whole-field prayer or declaration, and themeTitle (the app adds those marks itself).
  * Fix a flag with the exact WEB wording and its reference, or use ‘single quotes’.
+ *
+ * It also flags ““ or ”” and a “ or ” with no partner: a quote inside a quote takes ‘single marks’
+ * (embedVerse in notes.mjs does this for a verse).
  */
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -51,6 +54,9 @@ for (const book of books) for (const file of readdirSync(join(ROOT, 'content', b
   const d = read(join(ROOT, 'content', book, file));
   for (let [path, s] of strings(d)) {
     if (/^\.scripture\[\d+\]\.text$/.test(path) || path === '.themeTitle') continue;
+    let open = 0;
+    for (const c of s) if (c === '“') open++; else if (c === '”' && --open < 0) break;
+    if (open || /““|””/.test(s)) { flags++; console.log(`${book}/${file} ${path}  doubled or unmatched quotation mark`); }
     const note = path.match(/^\.scripture\[(\d+)\]\.understanding$/);
     let verse = '';
     if (note) {                             // set aside quotes of the verse itself (WEB speech marks may not pair up)

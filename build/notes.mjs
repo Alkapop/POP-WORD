@@ -185,6 +185,40 @@ export function hasClause(note, id, dict, fams) {
   return note.includes(`${f.lang} ${famLabel(f)} family`);
 }
 
+/** A verse, or an exact piece of one, as it sits inside a note's own “…”. The excerpt is made to stand on
+ *  its own: marks nest ‘ “ ‘ by depth, a speech that began before it is opened at the front and one that
+ *  runs on is closed at the end, so a note never shows ““, ”” or a mark with no partner. No words change.
+ *  A ’ closes a quote only after punctuation or another mark, or when a quote is open and the letter before
+ *  it is not the s of a possessive (fathers’). */
+export function embedVerse(text) {
+  const chars = [...String(text)];
+  const marks = new Map();                        // index → opens?
+  let singles = 0;
+  chars.forEach((c, i) => {
+    if (c === '“' || c === '‘') { marks.set(i, true); if (c === '‘') singles++; return; }
+    if (c === '”') { marks.set(i, false); return; }
+    if (c !== '’' || /\p{L}/u.test(chars[i + 1] ?? '')) return;
+    const before = chars[i - 1] ?? '', after = chars[i + 1] ?? '';
+    const oneWord = !/\s/u.test(chars.slice(chars.lastIndexOf('‘', i) + 1, i).join(''));      // ‘Yes’
+    if (!/[.,!?;:—’”…)]/u.test(before) && !(singles > 0 && (before !== 's' || !/\s/u.test(after) || oneWord))) return;
+    marks.set(i, false); singles--;
+  });
+  const stack = [], again = new Set();            // again: a paragraph re-opening the speech it is in
+  let earlier = 0;                                // speeches already open when the excerpt starts
+  for (const [i, opens] of marks) {
+    if (!opens) { if (stack.length) stack.pop(); else earlier++; }
+    else if (stack.at(-1) === chars[i]) again.add(i);
+    else stack.push(chars[i]);
+  }
+  const open = d => (d % 2 ? '‘' : '“'), close = d => (d % 2 ? '’' : '”');
+  let level = earlier, out = '';
+  for (let d = 1; d <= earlier; d++) out += open(d);
+  chars.forEach((c, i) => { out += !marks.has(i) ? c : again.has(i) ? open(level) : marks.get(i) ? open(++level) : close(level--); });
+  let tail = '';
+  for (; level > 0; level--) tail += close(level);
+  return out.replace(/\s*$/, m => tail + m);
+}
+
 /** Compose a draft note “<Hebrew phrase> | <note>” into the house style. */
 export function composeNote(raw, verseText, words, dict, fams) {
   const m = /^([\u0590-\u05FF][^|]*?)\s*\|\s*([\s\S]+)$/.exec(raw);
@@ -195,7 +229,7 @@ export function composeNote(raw, verseText, words, dict, fams) {
   const body = body0.trim().replace(/[.;]\s*$/, '');
   const asks = /[?!][’”']?$/.test(body);          // a note ending on a question or a cry keeps its own mark
   const tail = clauses.length ? `${asks ? ' ' : '; '}${clauses.join('; ')}.` : asks ? '' : '.';
-  return `${heb.trim()}, “${verseText}” — ${yah ? 'יְהֹוָה, from the god-names family: Yahweh; ' : ''}${body}${tail}`;
+  return `${heb.trim()}, “${embedVerse(verseText)}” — ${yah ? 'יְהֹוָה, from the god-names family: Yahweh; ' : ''}${body}${tail}`;
 }
 
 /** Prefix a lexicon insight with its Strong's definition (and family clause), unless already done. */
