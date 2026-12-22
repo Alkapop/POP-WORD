@@ -1,0 +1,23 @@
+{
+  "reference": "Psalms 117",
+  "verses": [
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 117,
+      "verse": 1,
+      "text": "Praise Yahweh, all you nations!\nExtol him, all you peoples!"
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 117,
+      "verse": 2,
+      "text": "For his loving kindness is great toward us.\nYahweh’s faithfulness endures forever.\nPraise Yah!"
+    }
+  ],
+  "text": "Praise Yahweh, all you nations!\nExtol him, all you peoples! For his loving kindness is great toward us.\nYahweh’s faithfulness endures forever.\nPraise Yah!",
+  "translation_id": "web",
+  "translation_name": "World English Bible",
+  "translation_note": "Public Domain"
+}
