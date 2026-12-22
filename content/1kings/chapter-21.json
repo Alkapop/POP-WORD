@@ -376,9 +376,9 @@
           "english": "pleases"
         },
         {
-          "strongs": "H6030",
-          "hebrew": "עָנָה",
-          "translit": "ʻânâh",
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
           "english": "answered"
         }
       ]
@@ -1230,9 +1230,9 @@
           "english": "enemy"
         },
         {
-          "strongs": "H6030",
-          "hebrew": "עָנָה",
-          "translit": "ʻânâh",
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
           "english": "answered"
         },
         {
@@ -1508,7 +1508,7 @@
     {
       "v": 25,
       "text": "But there was no one like Ahab, who sold himself to do that which was evil in Yahweh’s sight, whom Jezebel his wife stirred up.",
-      "understanding": "אֲשֶׁר הֵסַתָּה אֹתוֹ אִיזֶבֶל, “But there was no one like Ahab, who sold himself to do that which was evil in Yahweh’s sight, whom Jezebel his wife stirred up.” — יְהֹוָה, from the god-names family: Yahweh; The narrator’s verdict: no one like Ahab, ‘whom Jezebel his wife stirred up’ (סוּת, incited, enticed, the Hebrew deceive family’s word, used in Deuteronomy 13:6 of one who entices to other gods). Jezebel incited, but Ahab ‘sold himself’ (מָכַר): he is responsible; נֶפֶשׁ (nephesh), from the Hebrew life family: himself; it differs from its sibling חַי, living, alive; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling רָעַע, to be evil, to do harm, to treat badly; אִשָּׁה (ishshah), from the Hebrew man family: wife; it differs from its sibling אָדָם, man, humanity, a human being.",
+      "understanding": "אֲשֶׁר הֵסַתָּה אֹתוֹ אִיזֶבֶל, “But there was no one like Ahab, who sold himself to do that which was evil in Yahweh’s sight, whom Jezebel his wife stirred up.” — יְהֹוָה, from the god-names family: Yahweh; The narrator’s verdict: no one like Ahab, ‘whom Jezebel his wife stirred up’ (סוּת, incited, enticed, the Hebrew deceive family’s word, used in Deuteronomy 13:6 of one who entices to other gods). Jezebel incited, but Ahab ‘sold himself’ (מָכַר): he is responsible; it differs from its sibling חַי, living, alive; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling רָעַע, to be evil, to do harm, to treat badly; אִשָּׁה (ishshah), from the Hebrew man family: wife; it differs from its sibling אָדָם, man, humanity, a human being.",
       "words": [
         {
           "strongs": "H256",
@@ -1521,12 +1521,6 @@
           "hebrew": "מָכַר",
           "translit": "mâkar",
           "english": "sold"
-        },
-        {
-          "strongs": "H5315",
-          "hebrew": "נֶפֶשׁ",
-          "translit": "nephesh",
-          "english": "himself"
         },
         {
           "strongs": "H6213",

@@ -476,7 +476,7 @@
     {
       "v": 7,
       "text": "Now, Yahweh my God, you have made your servant king instead of David my father. I am just a little child. I don’t know how to go out or come in.",
-      "understanding": "וְאָנֹכִי נַעַר קָטֹן לֹא אֵדַע צֵאת וָבֹא, “Now, Yahweh my God, you have made your servant king instead of David my father. I am just a little child. I don’t know how to go out or come in.” — יְהֹוָה, from the god-names family: Yahweh; ‘I am just a little child’ — נַעַר קָטֹן, a small boy. Solomon was likely about twenty, but he speaks with humility. ‘I don’t know how to go out or come in’ — the Hebrew idiom for leading, used of Moses and Joshua (Numbers 27:17). יָדַע, know; יָצָא, go out; בּוֹא, come in. The first step to wisdom is knowing you lack it; עָשָׂה (asah), from the Hebrew create family: made; it differs from its sibling בָּרָא, to create; עֶבֶד (ebed), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a female servant of the household, a maid; מֶלֶךְ (melek), from the Hebrew rule family: king; it differs from its sibling מָשַׁל, to rule, to govern; נַעַר (naar), from the Hebrew children family: child; it differs from its sibling יֶלֶד, a child, one born; קָטָן (qatan), from the Hebrew small family: little; it differs from its sibling קָטֹן, to be small, insignificant, unworthy; יָדַע (yada), from the Hebrew know family: know; it differs from its sibling דַּעַת, knowledge.",
+      "understanding": "וְאָנֹכִי נַעַר קָטֹן לֹא אֵדַע צֵאת וָבֹא, “Now, Yahweh my God, you have made your servant king instead of David my father. I am just a little child. I don’t know how to go out or come in.” — יְהֹוָה, from the god-names family: Yahweh; ‘I am just a little child’ — נַעַר קָטֹן, a small boy. Solomon was likely about twenty, but he speaks with humility. ‘I don’t know how to go out or come in’ — the Hebrew idiom for leading, used of Moses and Joshua (Numbers 27:17). יָדַע, know; יָצָא, go out; בּוֹא, come in. The first step to wisdom is knowing you lack it; עֶבֶד (ebed), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a female servant of the household, a maid; מֶלֶךְ (melek), from the Hebrew rule family: king; it differs from its sibling מָשַׁל, to rule, to govern; נַעַר (naar), from the Hebrew children family: child; it differs from its sibling יֶלֶד, a child, one born; קָטָן (qatan), from the Hebrew small family: little; it differs from its sibling קָטֹן, to be small, insignificant, unworthy; יָדַע (yada), from the Hebrew know family: know; it differs from its sibling דַּעַת, knowledge; מָלַךְ (malak), from the Hebrew rule family: made; it differs from its sibling מַמְלָכָה, a kingdom, a dominion.",
       "words": [
         {
           "strongs": "H3068",
@@ -491,9 +491,9 @@
           "english": "God"
         },
         {
-          "strongs": "H6213",
-          "hebrew": "עָשָׂה",
-          "translit": "ʻâsâh",
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
           "english": "made"
         },
         {
@@ -879,7 +879,7 @@
     {
       "v": 14,
       "text": "If you will walk in my ways, to keep my statutes and my commandments, as your father David walked, then I will lengthen your days.”",
-      "understanding": "וְאִם תֵּלֵךְ בִּדְרָכַי, “If you will walk in my ways, to keep my statutes and my commandments, as your father David walked, then I will lengthen your days.”” — The fourth gift has a condition: if you walk in my ways — הָלַךְ, דֶּרֶךְ; keep (שָׁמַר) my statutes (חֻקָּה) and commandments (מִצְוָה) — ‘then I will lengthen your days’: אָרַךְ. Wisdom, wealth and honour were given; long life depended on obedience. Solomon would reign forty years, but would not finish as he began; שָׁמַר (shamar), from the Hebrew keep family: keep; it differs from its sibling רָעָה, to tend a flock, to shepherd, to feed; חֻקָּה (chuqqah), statutes and מִצְוָה (mitsvah), commandments: two members of the Hebrew law family meet here; יוֹם (yom), from the Hebrew time family: days; it differs from its sibling עֵת, time, season.",
+      "understanding": "וְאִם תֵּלֵךְ בִּדְרָכַי, “If you will walk in my ways, to keep my statutes and my commandments, as your father David walked, then I will lengthen your days.”” — The fourth gift has a condition: if you walk in my ways — הָלַךְ, דֶּרֶךְ; keep (שָׁמַר) my statutes (חֹק) and commandments (מִצְוָה) — ‘then I will lengthen your days’: אָרַךְ. Wisdom, wealth and honour were given; long life depended on obedience. Solomon would reign forty years, but would not finish as he began; שָׁמַר (shamar), from the Hebrew keep family: keep; it differs from its sibling רָעָה, to tend a flock, to shepherd, to feed; חֹק (choq), statutes and מִצְוָה (mitsvah), commandments: two members of the Hebrew law family meet here; יוֹם (yom), from the Hebrew time family: days; it differs from its sibling עֵת, time, season.",
       "words": [
         {
           "strongs": "H1980",
@@ -900,9 +900,9 @@
           "english": "keep"
         },
         {
-          "strongs": "H2708",
-          "hebrew": "חֻקָּה",
-          "translit": "chuqqâh",
+          "strongs": "H2706",
+          "hebrew": "חֹק",
+          "translit": "chôq",
           "english": "statutes"
         },
         {
@@ -940,7 +940,7 @@
     {
       "v": 15,
       "text": "Solomon awoke; and behold, it was a dream. Then he came to Jerusalem, and stood before the ark of Yahweh’s covenant, and offered up burnt offerings, offered peace offerings, and made a feast for all his servants.",
-      "understanding": "וַיִּקַץ שְׁלֹמֹה וְהִנֵּה חֲלוֹם, “Solomon awoke; and behold, it was a dream. Then he came to Jerusalem, and stood before the ark of Yahweh’s covenant, and offered up burnt offerings, offered peace offerings, and made a feast for all his servants.” — יְהֹוָה, from the god-names family: Yahweh; יָקַץ, awoke; חֲלוֹם, dream. Solomon's first act is worship in Jerusalem before the אֲרוֹן בְּרִית, ‘ark of Yahweh’s covenant’: עֹלוֹת, burnt offerings, and שְׁלָמִים, peace offerings — the fellowship meal shared with God and people — and a מִשְׁתֶּה, feast, for all his servants. A gift from God turns into thanksgiving and generosity; יָקַץ (yaqats), from the Hebrew sleep family: awoke; it differs from its sibling יָשֵׁן, to sleep; חֲלוֹם (chalom), from the Hebrew vision family: dream; it differs from its sibling מַרְאָה, a vision; אָרוֹן (aron), from the Hebrew ark family: ark; it differs from its sibling תֵּבָה, a floating box: Noah's ark (the WEB ‘ship’); בְּרִית (berith), from the Hebrew oath family: covenant; it differs from its sibling שָׁבַע, to swear, to bind oneself by an oath; עֹלָה (olah), burnt offerings and שֶׁלֶם (shelem), peace offerings: two members of the Hebrew offering family meet here; עָשָׂה (asah), from the Hebrew create family: made; it differs from its sibling בָּרָא, to create; מִשְׁתֶּה (mishteh), from the Hebrew feast family: feast; it differs from its sibling חָגַג, to keep a pilgrim feast, to celebrate in procession; עֶבֶד (ebed), from the Hebrew servant family: servants; it differs from its sibling שִׁפְחָה, a female servant of the household, a maid.",
+      "understanding": "וַיִּקַץ שְׁלֹמֹה וְהִנֵּה חֲלוֹם, “Solomon awoke; and behold, it was a dream. Then he came to Jerusalem, and stood before the ark of Yahweh’s covenant, and offered up burnt offerings, offered peace offerings, and made a feast for all his servants.” — אֲדֹנָי, from the god-names family: the WEB’s ‘Yahweh’s’ is here ‘the Lord’s’ in Hebrew; יָקַץ, awoke; חֲלוֹם, dream. Solomon's first act is worship in Jerusalem before the אֲרוֹן בְּרִית, ‘ark of Yahweh’s covenant’: עֹלוֹת, burnt offerings, and שְׁלָמִים, peace offerings — the fellowship meal shared with God and people — and a מִשְׁתֶּה, feast, for all his servants. A gift from God turns into thanksgiving and generosity; יָקַץ (yaqats), from the Hebrew sleep family: awoke; it differs from its sibling יָשֵׁן, to sleep; חֲלוֹם (chalom), from the Hebrew vision family: dream; it differs from its sibling מַרְאָה, a vision; אָרוֹן (aron), from the Hebrew ark family: ark; it differs from its sibling תֵּבָה, a floating box: Noah's ark (the WEB ‘ship’); בְּרִית (berith), from the Hebrew oath family: covenant; it differs from its sibling שָׁבַע, to swear, to bind oneself by an oath; עֹלָה (olah), burnt offerings and שֶׁלֶם (shelem), peace offerings: two members of the Hebrew offering family meet here; עָשָׂה (asah), from the Hebrew create family: made; it differs from its sibling בָּרָא, to create; מִשְׁתֶּה (mishteh), from the Hebrew feast family: feast; it differs from its sibling חָגַג, to keep a pilgrim feast, to celebrate in procession; עֶבֶד (ebed), from the Hebrew servant family: servants; it differs from its sibling שִׁפְחָה, a female servant of the household, a maid.",
       "words": [
         {
           "strongs": "H8010",
@@ -991,9 +991,9 @@
           "english": "ark"
         },
         {
-          "strongs": "H3068",
-          "hebrew": "יְהֹוָה",
-          "translit": "Yᵉhôvâh",
+          "strongs": "H136",
+          "hebrew": "אֲדֹנָי",
+          "translit": "ʼĂdônây",
           "english": "Yahweh’s"
         },
         {
@@ -1221,7 +1221,7 @@
     {
       "v": 20,
       "text": "She arose at midnight, and took my son from beside me, while your servant slept, and laid it in her bosom, and laid her dead child in my bosom.",
-      "understanding": "וַאֲמָתְךָ יְשֵׁנָה, “She arose at midnight, and took my son from beside me, while your servant slept, and laid it in her bosom, and laid her dead child in my bosom.” — יָשֵׁן, slept — sleeping; she took the living child and שָׁכַב, laid, him in her own חֵיק, bosom, and laid the dead one in the other's. Grief turned into theft; עֶבֶד (ebed), from the Hebrew servant family: servant; it differs from its sibling שִׁפְחָה, a female servant of the household, a maid; יָשֵׁן (yashen), slept and שָׁכַב (shakab), laid: two members of the Hebrew sleep family meet here.",
+      "understanding": "וַאֲמָתְךָ יְשֵׁנָה, “She arose at midnight, and took my son from beside me, while your servant slept, and laid it in her bosom, and laid her dead child in my bosom.” — יָשֵׁן, slept — sleeping; she took the living child and שָׁכַב, laid, him in her own חֵיק, bosom, and laid the dead one in the other's. Grief turned into theft; it differs from its sibling שִׁפְחָה, a female servant of the household, a maid; יָשֵׁן (yashen), slept and שָׁכַב (shakab), laid: two members of the Hebrew sleep family meet here; אָמָה (amah), from the Hebrew servant family: servant; it differs from its sibling עֶבֶד, servant, slave.",
       "words": [
         {
           "strongs": "H6965",
@@ -1254,9 +1254,9 @@
           "english": "beside"
         },
         {
-          "strongs": "H5650",
-          "hebrew": "עֶבֶד",
-          "translit": "ʻebed",
+          "strongs": "H519",
+          "hebrew": "אָמָה",
+          "translit": "ʼâmâh",
           "english": "servant"
         },
         {
@@ -1374,12 +1374,6 @@
           "hebrew": "מוּת",
           "translit": "mûwth",
           "english": "dead"
-        },
-        {
-          "strongs": "H7223",
-          "hebrew": "רִאשׁוֹן",
-          "translit": "riʼshôwn",
-          "english": "first"
         },
         {
           "strongs": "H1696",
@@ -1530,9 +1524,9 @@
           "english": "child"
         },
         {
-          "strongs": "H1696",
-          "hebrew": "דָבַר",
-          "translit": "dâbar",
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
           "english": "spoke"
         },
         {
@@ -1576,12 +1570,6 @@
           "hebrew": "מוּת",
           "translit": "mûwth",
           "english": "kill"
-        },
-        {
-          "strongs": "H312",
-          "hebrew": "אַחֵר",
-          "translit": "ʼachêr",
-          "english": "other"
         },
         {
           "strongs": "H1504",

@@ -264,7 +264,7 @@
     {
       "v": 5,
       "text": "“You shall take fine flour, and bake twelve cakes of it: two tenths of an ephah shall be in one cake.",
-      "understanding": "שְׁתֵּים עֶשְׂרֵה חַלּוֹת, ““You shall take fine flour, and bake twelve cakes of it: two tenths of an ephah shall be in one cake.” — לָקַח, take; סֹלֶת, fine flour; אָפָה, bake; שְׁנַיִם, twelve — with עָשָׂר, ‘two-ten’: one for each tribe; חַלָּה, cakes, cake; עִשָּׂרוֹן, tenths; אֵיפָה, ephah; אֶחָד, one. Large loaves — about four litres of flour each.",
+      "understanding": "שְׁתֵּים עֶשְׂרֵה חַלּוֹת, ““You shall take fine flour, and bake twelve cakes of it: two tenths of an ephah shall be in one cake.” — לָקַח, take; סֹלֶת, fine flour; אָפָה, bake; שְׁנַיִם, twelve — with עָשָׂר, ‘two-ten’: one for each tribe; חַלָּה, cakes, cake; עִשָּׂרוֹן, tenths; אֶחָד, one. Large loaves — about four litres of flour each.",
       "words": [
         {
           "strongs": "H3947",
@@ -301,12 +301,6 @@
           "hebrew": "עִשָּׂרוֹן",
           "translit": "ʻissârôwn",
           "english": "tenths"
-        },
-        {
-          "strongs": "H374",
-          "hebrew": "אֵיפָה",
-          "translit": "ʼêyphâh",
-          "english": "ephah"
         },
         {
           "strongs": "H259",
@@ -374,7 +368,7 @@
     {
       "v": 7,
       "text": "You shall put pure frankincense on each row, that it may be to the bread for a memorial, even an offering made by fire to Yahweh.",
-      "understanding": "וְהָיְתָה לַלֶּחֶם לְאַזְכָּרָה, “You shall put pure frankincense on each row, that it may be to the bread for a memorial, even an offering made by fire to Yahweh.” — נָתַן, put; זַךְ (zakh), from the Hebrew clean family: pure; לְבוֹנָה, frankincense; מַעֲרָכָה, row; לֶחֶם, bread; אַזְכָּרָה (azkarah), from the Hebrew remember family: memorial — the portion burned to ‘remind’, as distinct from זִכָּרוֹן (zikkaron), a memorial object; אִשֶּׁה (isheh), from the Hebrew offering family: offering made by fire; יְהֹוָה, from the god-names family: Yahweh. The frankincense is burned; the bread is eaten. מַעֲרָכָה (maarakhah) is from the Hebrew war family: an arrangement in rows; a battle line, an army drawn up.",
+      "understanding": "וְהָיְתָה לַלֶּחֶם לְאַזְכָּרָה, “You shall put pure frankincense on each row, that it may be to the bread for a memorial, even an offering made by fire to Yahweh.” — נָתַן, put; זַךְ (zakh), from the Hebrew clean family: pure; לְבוֹנָה, frankincense; מַעֲרֶכֶת (maareketh), row; לֶחֶם, bread; אַזְכָּרָה (azkarah), from the Hebrew remember family: memorial — the portion burned to ‘remind’, as distinct from זִכָּרוֹן (zikkaron), a memorial object; אִשֶּׁה (isheh), from the Hebrew offering family: offering made by fire; יְהֹוָה, from the god-names family: Yahweh. The frankincense is burned; the bread is eaten. מַעֲרָכָה (maarakhah) is from the Hebrew war family: an arrangement in rows; a battle line, an army drawn up.",
       "words": [
         {
           "strongs": "H5414",
@@ -395,9 +389,9 @@
           "english": "frankincense"
         },
         {
-          "strongs": "H4634",
-          "hebrew": "מַעֲרָכָה",
-          "translit": "maʻărâkâh",
+          "strongs": "H4635",
+          "hebrew": "מַעֲרֶכֶת",
+          "translit": "maʻăreketh",
           "english": "row"
         },
         {
@@ -721,12 +715,12 @@
     {
       "v": 12,
       "text": "They put him in custody, until Yahweh’s will should be declared to them.",
-      "understanding": "וַיַּנִּיחֻהוּ בַּמִּשְׁמָר, “They put him in custody, until Yahweh’s will should be declared to them.” — נוּחַ (nuach), from the Hebrew rest family: put — ‘made to rest’, set down; מִשְׁמָר (mishmar), from the Hebrew keep family: custody — a guard, as distinct from שָׁמַר (shamar), to keep; פָּרַשׁ, declared — ‘made distinct’; פֶּה, will — ‘mouth’; יְהֹוָה, from the god-names family: Yahweh. Moses does not decide alone; he waits for God.",
+      "understanding": "וַיַּנִּיחֻהוּ בַּמִּשְׁמָר, “They put him in custody, until Yahweh’s will should be declared to them.” — יָנַח (yanach), from the Hebrew rest family: put — ‘made to rest’, set down; מִשְׁמָר (mishmar), from the Hebrew keep family: custody — a guard, as distinct from שָׁמַר (shamar), to keep; פָּרַשׁ, declared — ‘made distinct’; פֶּה, will — ‘mouth’; יְהֹוָה, from the god-names family: Yahweh. Moses does not decide alone; he waits for God.",
       "words": [
         {
-          "strongs": "H5117",
-          "hebrew": "נוּחַ",
-          "translit": "nûwach",
+          "strongs": "H3240",
+          "hebrew": "יָנַח",
+          "translit": "yânach",
           "english": "put"
         },
         {

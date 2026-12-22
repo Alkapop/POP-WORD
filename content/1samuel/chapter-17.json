@@ -1240,7 +1240,7 @@
     {
       "v": 21,
       "text": "Israel and the Philistines put the battle in array, army against army.",
-      "understanding": "מַעֲרָכָה לִקְרַאת מַעֲרָכָה, “Israel and the Philistines put the battle in array, army against army.” — יִשְׂרָאֵל, Israel; פְּלִשְׁתִּי, Philistines; עָרַךְ, array; מִלְחָמָה (milchamah), from the Hebrew war family: battle; with מַעֲרָכָה (maarakhah), from the same war family: army — ‘battle line against battle line’; the verb עָרַךְ and the noun מַעֲרָכָה share a root.",
+      "understanding": "מַעֲרָכָה לִקְרַאת מַעֲרָכָה, “Israel and the Philistines put the battle in array, army against army.” — יִשְׂרָאֵל, Israel; פְּלִשְׁתִּי, Philistines; עָרַךְ, array; מַעֲרָכָה (maarakhah), from the Hebrew war family: army — ‘battle line against battle line’; the verb עָרַךְ and the noun מַעֲרָכָה share a root.",
       "words": [
         {
           "strongs": "H3478",
@@ -1259,12 +1259,6 @@
           "hebrew": "עָרַךְ",
           "translit": "ʻârak",
           "english": "array"
-        },
-        {
-          "strongs": "H4421",
-          "hebrew": "מִלְחָמָה",
-          "translit": "milchâmâh",
-          "english": "battle"
         },
         {
           "strongs": "H4634",
@@ -2283,7 +2277,7 @@
     {
       "v": 38,
       "text": "Saul dressed David with his clothing. He put a helmet of brass on his head, and he clad him with a coat of mail.",
-      "understanding": "וַיַּלְבֵּשׁ שָׁאוּל אֶת־דָּוִד מַדָּיו, “Saul dressed David with his clothing. He put a helmet of brass on his head, and he clad him with a coat of mail.” — שָׁאוּל, Saul; לָבַשׁ (lavash), from the Hebrew garment family: dressed — and ‘clad’; it differs from its sibling בֶּגֶד, a garment; דָּוִד, David; מַד, clothing — his military tunic; נָתַן, put; כּוֹבַע, helmet; נְחֹשֶׁת, brass — Saul tries to make David a smaller copy of Goliath; רֹאשׁ, head; שִׁרְיוֹן, coat of mail.",
+      "understanding": "וַיַּלְבֵּשׁ שָׁאוּל אֶת־דָּוִד מַדָּיו, “Saul dressed David with his clothing. He put a helmet of brass on his head, and he clad him with a coat of mail.” — שָׁאוּל, Saul; לָבַשׁ (lavash), from the Hebrew garment family: dressed — and ‘clad’; it differs from its sibling בֶּגֶד, a garment; דָּוִד, David; מַד, clothing — his military tunic; נָתַן, put; קוֹבַע (qoba), helmet; נְחֹשֶׁת, brass — Saul tries to make David a smaller copy of Goliath; רֹאשׁ, head; שִׁרְיוֹן, coat of mail.",
       "words": [
         {
           "strongs": "H7586",
@@ -2316,9 +2310,9 @@
           "english": "put"
         },
         {
-          "strongs": "H3553",
-          "hebrew": "כּוֹבַע",
-          "translit": "kôwbaʻ",
+          "strongs": "H6959",
+          "hebrew": "קוֹבַע",
+          "translit": "qôwbaʻ",
           "english": "helmet"
         },
         {
@@ -2704,7 +2698,7 @@
     {
       "v": 45,
       "text": "Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of Yahweh of Armies, the God of the armies of Israel, whom you have defied.",
-      "understanding": "וְאָנֹכִי בָא־אֵלֶיךָ בְּשֵׁם יְהוָה צְבָאוֹת, “Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of Yahweh of Armies, the God of the armies of Israel, whom you have defied.” — דָּוִד, David; פְּלִשְׁתִּי, Philistine; בּוֹא, come — twice; חֶרֶב, sword; חֲנִית, spear; כִּידוֹן, javelin — the giant's three weapons; שֵׁם, name — David's one weapon; יְהוָה; צָבָא (tsava), from the god-names family: Armies — ‘Yahweh of Hosts’, Lord of every heavenly and earthly army; it differs from מַעֲרָכָה; אֱלֹהִים (Elohim), from the god-names family: God; with מַעֲרָכָה (maarakhah), from the Hebrew war family: armies — ‘the God of the battle lines of Israel’: the Lord of the hosts of heaven is the God of these frightened ranks; יִשְׂרָאֵל, Israel; חָרַף (charaf), from the Hebrew reproach family: defied.",
+      "understanding": "וְאָנֹכִי בָא־אֵלֶיךָ בְּשֵׁם יְהוָה צְבָאוֹת, “Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of Yahweh of Armies, the God of the armies of Israel, whom you have defied.” — דָּוִד, David; פְּלִשְׁתִּי, Philistine; בּוֹא, come — twice; חֶרֶב, sword; חֲנִית, spear; כִּידוֹן, javelin — the giant's three weapons; שֵׁם, name — David's one weapon; צָבָא (tsava), from the god-names family: Armies — ‘Yahweh of Hosts’, Lord of every heavenly and earthly army; it differs from מַעֲרָכָה; אֱלֹהִים (Elohim), from the god-names family: God; with מַעֲרָכָה (maarakhah), from the Hebrew war family: armies — ‘the God of the battle lines of Israel’: the Lord of the hosts of heaven is the God of these frightened ranks; יִשְׂרָאֵל, Israel; חָרַף (charaf), from the Hebrew reproach family: defied.",
       "words": [
         {
           "strongs": "H1732",
@@ -2789,7 +2783,7 @@
     {
       "v": 46,
       "text": "Today, Yahweh will deliver you into my hand. I will strike you, and take your head from off you. I will give the dead bodies of the army of the Philistines today to the birds of the sky, and to the wild animals of the earth; that all the earth may know that there is a God in Israel,",
-      "understanding": "וְיֵדְעוּ כָּל־הָאָרֶץ כִּי יֵשׁ אֱלֹהִים לְיִשְׂרָאֵל, “Today, Yahweh will deliver you into my hand. I will strike you, and take your head from off you. I will give the dead bodies of the army of the Philistines today to the birds of the sky, and to the wild animals of the earth; that all the earth may know that there is a God in Israel,” — יוֹם (yom), from the Hebrew time family: Today — twice; יְהוָה; סָגַר, deliver — ‘shut you up’, hand you over; it differs from נָצַל, to rescue (v. 37): the same English, two Hebrew words; יָד, hand; נָכָה (nakah), from the Hebrew kill family: strike; רֹאשׁ, head; נָתַן, give; פֶּגֶר, dead bodies; מַחֲנֶה (machaneh), from the Hebrew camp family: army — the Philistine camp; פְּלִשְׁתִּי, Philistines; עוֹף, birds; שָׁמַיִם, sky; חַי (chai), from the Hebrew life family: wild animals — ‘the living creatures’; אֶרֶץ (erets), from the Hebrew earth family: earth — twice; it differs from its sibling אֲדָמָה, the ground; יָדַע (yada), from the Hebrew know family: know — the goal is not David's fame but that the whole world should know God; אֱלֹהִים (Elohim), from the god-names family: God; יִשְׂרָאֵל, Israel.",
+      "understanding": "וְיֵדְעוּ כָּל־הָאָרֶץ כִּי יֵשׁ אֱלֹהִים לְיִשְׂרָאֵל, “Today, Yahweh will deliver you into my hand. I will strike you, and take your head from off you. I will give the dead bodies of the army of the Philistines today to the birds of the sky, and to the wild animals of the earth; that all the earth may know that there is a God in Israel,” — יוֹם (yom), from the Hebrew time family: Today — twice; סָגַר, deliver — ‘shut you up’, hand you over; it differs from נָצַל, to rescue (v. 37): the same English, two Hebrew words; יָד, hand; נָכָה (nakah), from the Hebrew kill family: strike; רֹאשׁ, head; נָתַן, give; פֶּגֶר, dead bodies; מַחֲנֶה (machaneh), from the Hebrew camp family: army — the Philistine camp; פְּלִשְׁתִּי, Philistines; עוֹף, birds; שָׁמַיִם, sky; חַי (chai), from the Hebrew life family: wild animals — ‘the living creatures’; אֶרֶץ (erets), from the Hebrew earth family: earth — twice; it differs from its sibling אֲדָמָה, the ground; יָדַע (yada), from the Hebrew know family: know — the goal is not David's fame but that the whole world should know God; אֱלֹהִים (Elohim), from the god-names family: God; יִשְׂרָאֵל, Israel.",
       "words": [
         {
           "strongs": "H3117",

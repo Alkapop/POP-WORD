@@ -550,7 +550,7 @@
     {
       "v": 15,
       "text": "The king of Egypt spoke to the Hebrew midwives, of whom the name of the one was Shiphrah, and the name of the other Puah,",
-      "understanding": "לַמְיַלְּדֹת הָעִבְרִיֹּת, “The king of Egypt spoke to the Hebrew midwives, of whom the name of the one was Shiphrah, and the name of the other Puah,” — מֶלֶךְ, king — he is not named; the midwives are; דָבַר, spoke; עִבְרִי, Hebrew — perhaps ‘one from beyond’, the outsider; יָלַד, midwives — ‘women who help to bear’; שִׁפְרָה, Shiphrah — ‘beauty’; פּוּעָה, Puah — perhaps ‘splendour’. History remembers the names of two brave women and forgets the name of the king. מֶלֶךְ (melekh) is from the Hebrew rule family: a king, the one who reigns (from מָלַךְ, to reign).",
+      "understanding": "לַמְיַלְּדֹת הָעִבְרִיֹּת, “The king of Egypt spoke to the Hebrew midwives, of whom the name of the one was Shiphrah, and the name of the other Puah,” — מֶלֶךְ, king — he is not named; the midwives are; אָמַר (amar), spoke; עִבְרִי, Hebrew — perhaps ‘one from beyond’, the outsider; יָלַד, midwives — ‘women who help to bear’; שִׁפְרָה, Shiphrah — ‘beauty’; פּוּעָה, Puah — perhaps ‘splendour’. History remembers the names of two brave women and forgets the name of the king. מֶלֶךְ (melekh) is from the Hebrew rule family: a king, the one who reigns (from מָלַךְ, to reign).",
       "words": [
         {
           "strongs": "H4428",
@@ -559,9 +559,9 @@
           "english": "king"
         },
         {
-          "strongs": "H1696",
-          "hebrew": "דָבַר",
-          "translit": "dâbar",
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
           "english": "spoke"
         },
         {
@@ -636,7 +636,7 @@
     {
       "v": 17,
       "text": "But the midwives feared God, and didn’t do what the king of Egypt commanded them, but saved the baby boys alive.",
-      "understanding": "וַתִּירֶאןָ הַמְיַלְּדֹת אֶת־הָאֱלֹהִים, “But the midwives feared God, and didn’t do what the king of Egypt commanded them, but saved the baby boys alive.” — יָרֵא (yare), from the Hebrew fear family: feared — reverent awe that obeys; its siblings פַּחַד (pachad) and חַת (chat) are terror and dismay. Fear of God drove out fear of Pharaoh; אֱלֹהִים, from the god-names family: God; צָוָה, commanded; חָיָה (chayah), from the Hebrew life family: alive — ‘let live’. The first recorded act of civil disobedience in Scripture, and it saves life.",
+      "understanding": "וַתִּירֶאןָ הַמְיַלְּדֹת אֶת־הָאֱלֹהִים, “But the midwives feared God, and didn’t do what the king of Egypt commanded them, but saved the baby boys alive.” — יָרֵא (yare), from the Hebrew fear family: feared — reverent awe that obeys; its siblings פַּחַד (pachad) and חַת (chat) are terror and dismay. Fear of God drove out fear of Pharaoh; אֱלֹהִים, from the god-names family: God; דָבַר (dabar), commanded; חָיָה (chayah), from the Hebrew life family: alive — ‘let live’. The first recorded act of civil disobedience in Scripture, and it saves life.",
       "words": [
         {
           "strongs": "H3372",
@@ -651,9 +651,9 @@
           "english": "God"
         },
         {
-          "strongs": "H6680",
-          "hebrew": "צָוָה",
-          "translit": "tsâvâh",
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
           "english": "commanded"
         },
         {
@@ -785,7 +785,7 @@
     {
       "v": 22,
       "text": "Pharaoh commanded all his people, saying, “You shall cast every son who is born into the river, and every daughter you shall save alive.”",
-      "understanding": "כָּל־הַבֵּן הַיִּלּוֹד הַיְאֹרָה תַּשְׁלִיכֻהוּ, “Pharaoh commanded all his people, saying, “You shall cast every son who is born into the river, and every daughter you shall save alive.”” — צָוָה, commanded; עַם (am), from the Hebrew nation family: people — now the whole nation is enlisted in genocide; בֵּן, son; יָלַד, born; יְאֹר, river — the Nile, Egypt's god of life, made a grave; שָׁלַךְ, cast; בַּת, daughter; חָיָה (chayah), from the Hebrew life family: alive. The river will become Moses' cradle (2:3), and in the first plague it will turn to blood (7:20).",
+      "understanding": "כָּל־הַבֵּן הַיִּלּוֹד הַיְאֹרָה תַּשְׁלִיכֻהוּ, “Pharaoh commanded all his people, saying, “You shall cast every son who is born into the river, and every daughter you shall save alive.”” — צָוָה, commanded; עַם (am), from the Hebrew nation family: people — now the whole nation is enlisted in genocide; בֵּן, son; יִלּוֹד (yillod), born; יְאֹר, river — the Nile, Egypt's god of life, made a grave; שָׁלַךְ, cast; בַּת, daughter; חָיָה (chayah), from the Hebrew life family: alive. The river will become Moses' cradle (2:3), and in the first plague it will turn to blood (7:20).",
       "words": [
         {
           "strongs": "H6680",
@@ -806,9 +806,9 @@
           "english": "son"
         },
         {
-          "strongs": "H3205",
-          "hebrew": "יָלַד",
-          "translit": "yâlad",
+          "strongs": "H3209",
+          "hebrew": "יִלּוֹד",
+          "translit": "yillôwd",
           "english": "born"
         },
         {

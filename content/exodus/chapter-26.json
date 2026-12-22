@@ -503,7 +503,7 @@
     {
       "v": 10,
       "text": "You shall make fifty loops on the edge of the one curtain that is outermost in the coupling, and fifty loops on the edge of the curtain which is outermost in the second coupling.",
-      "understanding": "חֲמִשִּׁים לֻלָאֹת עַל שְׂפַת הַיְרִיעָה, “You shall make fifty loops on the edge of the one curtain that is outermost in the coupling, and fifty loops on the edge of the curtain which is outermost in the second coupling.” — עָשָׂה (asah), from the Hebrew create family: make; חֲמִשִּׁים, fifty — twice; לֻלָאָה, loops — twice; שָׂפָה (saphah), from the Hebrew language family: edge — twice: ‘lip’; יְרִיעָה, curtain — twice; קִיצוֹן, outermost — twice; מַחְבֶּרֶת, coupling; שֵׁנִי, second.",
+      "understanding": "חֲמִשִּׁים לֻלָאֹת עַל שְׂפַת הַיְרִיעָה, “You shall make fifty loops on the edge of the one curtain that is outermost in the coupling, and fifty loops on the edge of the curtain which is outermost in the second coupling.” — עָשָׂה (asah), from the Hebrew create family: make; חֲמִשִּׁים, fifty — twice; לֻלָאָה, loops — twice; שָׂפָה (saphah), from the Hebrew language family: edge — twice: ‘lip’; יְרִיעָה, curtain — twice; קִיצוֹן, outermost — twice; חֹבֶרֶת (chobereth), coupling; שֵׁנִי, second.",
       "words": [
         {
           "strongs": "H6213",
@@ -542,9 +542,9 @@
           "english": "outermost"
         },
         {
-          "strongs": "H4225",
-          "hebrew": "מַחְבֶּרֶת",
-          "translit": "machbereth",
+          "strongs": "H2279",
+          "hebrew": "חֹבֶרֶת",
+          "translit": "chôbereth",
           "english": "coupling"
         },
         {
@@ -1213,7 +1213,7 @@
     {
       "v": 24,
       "text": "They shall be double beneath, and in the same way they shall be whole to its top to one ring: thus shall it be for them both; they shall be for the two corners.",
-      "understanding": "וְיַחְדָּו יִהְיוּ תַמִּים עַל־רֹאשׁוֹ, “They shall be double beneath, and in the same way they shall be whole to its top to one ring: thus shall it be for them both; they shall be for the two corners.” — תָּאַם, double — ‘twinned’, the word for twins (Genesis 25:24); מַטָּה, beneath; תָּמִים (tamim), from the Hebrew whole family: whole — complete, entire, the word for Noah's and Abraham's blamelessness (Genesis 6:9; 17:1), as distinct from שָׁלֵם (shalem), at peace; רֹאשׁ, top; טַבַּעַת, ring; אֶחָד, one; שְׁנַיִם, both, two; מְקֻצְעָה, corners.",
+      "understanding": "וְיַחְדָּו יִהְיוּ תַמִּים עַל־רֹאשׁוֹ, “They shall be double beneath, and in the same way they shall be whole to its top to one ring: thus shall it be for them both; they shall be for the two corners.” — תָּאַם, double — ‘twinned’, the word for twins (Genesis 25:24); מַטָּה, beneath; תָּם (tam), from the Hebrew whole family: whole — complete, a sister of תָּמִים, the word for Noah's blamelessness (Genesis 6:9); רֹאשׁ, top; טַבַּעַת, ring; אֶחָד, one; שְׁנַיִם, both, two; מַקְצוֹעַ (maqtsoa), corners.",
       "words": [
         {
           "strongs": "H8382",
@@ -1228,9 +1228,9 @@
           "english": "beneath"
         },
         {
-          "strongs": "H8549",
-          "hebrew": "תָּמִים",
-          "translit": "tâmîym",
+          "strongs": "H8535",
+          "hebrew": "תָּם",
+          "translit": "tâm",
           "english": "whole"
         },
         {
@@ -1258,9 +1258,9 @@
           "english": "both"
         },
         {
-          "strongs": "H4742",
-          "hebrew": "מְקֻצְעָה",
-          "translit": "mᵉqutsʻâh",
+          "strongs": "H4740",
+          "hebrew": "מַקְצוֹעַ",
+          "translit": "maqtsôwaʻ",
           "english": "corners"
         }
       ]

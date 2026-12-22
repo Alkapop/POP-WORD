@@ -93,19 +93,13 @@
     {
       "v": 2,
       "text": "Yahweh spoke to me, saying,",
-      "understanding": "וַיֹּאמֶר יְהוָה אֵלַי, “Yahweh spoke to me, saying,” — יְהֹוָה, from the god-names family: Yahweh; דָּבַר, spoke; אָמַר, saying. After thirty-eight years of silence in the record, God speaks again.",
+      "understanding": "וַיֹּאמֶר יְהוָה אֵלַי, “Yahweh spoke to me, saying,” — יְהֹוָה, from the god-names family: Yahweh; אָמַר, saying. After thirty-eight years of silence in the record, God speaks again.",
       "words": [
         {
           "strongs": "H3068",
           "hebrew": "יְהֹוָה",
           "translit": "Yᵉhôvâh",
           "english": "Yahweh"
-        },
-        {
-          "strongs": "H1696",
-          "hebrew": "דָבַר",
-          "translit": "dâbar",
-          "english": "spoke"
         },
         {
           "strongs": "H559",
@@ -228,7 +222,7 @@
     {
       "v": 5,
       "text": "Don’t contend with them; for I will not give you any of their land, no, not so much as for the sole of the foot to tread on; because I have given Mount Seir to Esau for a possession.",
-      "understanding": "כִּי־יְרֻשָּׁה לְעֵשָׂו נָתַתִּי, “Don’t contend with them; for I will not give you any of their land, no, not so much as for the sole of the foot to tread on; because I have given Mount Seir to Esau for a possession.” — גָּרָה, contend — ‘stir up strife’; נָתַן, give — and given; אֶרֶץ (erets), from the Hebrew earth family: land; כַּף, sole; רֶגֶל, foot; דָּרַךְ, tread; הַר, Mount; שֵׂעִיר, Seir; עֵשָׂו, Esau; יְרֻשָּׁה (yerushah), from the Hebrew inherit family: possession — land taken over as one's own. God gives land to other nations too: Israel's inheritance is a gift, not a licence to take everything.",
+      "understanding": "כִּי־יְרֻשָּׁה לְעֵשָׂו נָתַתִּי, “Don’t contend with them; for I will not give you any of their land, no, not so much as for the sole of the foot to tread on; because I have given Mount Seir to Esau for a possession.” — גָּרָה, contend — ‘stir up strife’; נָתַן, give — and given; אֶרֶץ (erets), from the Hebrew earth family: land; כַּף, sole; רֶגֶל, foot; מִדְרָךְ (midrak), tread; הַר, Mount; שֵׂעִיר, Seir; עֵשָׂו, Esau; יְרֻשָּׁה (yerushah), from the Hebrew inherit family: possession — land taken over as one's own. God gives land to other nations too: Israel's inheritance is a gift, not a licence to take everything.",
       "words": [
         {
           "strongs": "H1624",
@@ -261,9 +255,9 @@
           "english": "foot"
         },
         {
-          "strongs": "H1869",
-          "hebrew": "דָּרַךְ",
-          "translit": "dârak",
+          "strongs": "H4096",
+          "hebrew": "מִדְרָךְ",
+          "translit": "midrâk",
           "english": "tread"
         },
         {
@@ -1278,7 +1272,7 @@
     {
       "v": 23,
       "text": "and the Avvim, who lived in villages as far as Gaza, the Caphtorim, who came out of Caphtor, destroyed them, and lived in their place.)",
-      "understanding": "וְהָעַוִּים הַיֹּשְׁבִים בַּחֲצֵרִים, “and the Avvim, who lived in villages as far as Gaza, the Caphtorim, who came out of Caphtor, destroyed them, and lived in their place.)” — עַוִּים, Avvim; יָשַׁב, lived — twice; חָצֵר, villages; עַזָּה, Gaza; כַּפְתֹּרִי, Caphtorim; יָצָא, came out; כַּפְתֹּר, Caphtor — probably Crete; שָׁמַד (shamad), from the Hebrew destroy family: destroyed. History is full of peoples displaced; Israel's conquest is set in that real world. יָשַׁב (yashav) is from the Hebrew dwell family: to sit, to stay, to live, to dwell; the everyday word for settling down in a place.",
+      "understanding": "וְהָעַוִּים הַיֹּשְׁבִים בַּחֲצֵרִים, “and the Avvim, who lived in villages as far as Gaza, the Caphtorim, who came out of Caphtor, destroyed them, and lived in their place.)” — עַוִּים, Avvim; יָשַׁב, lived — twice; חֲצֵרִים (chatserim), villages; עַזָּה, Gaza; כַּפְתֹּרִי, Caphtorim; יָצָא, came out; כַּפְתֹּר, Caphtor — probably Crete; שָׁמַד (shamad), from the Hebrew destroy family: destroyed. History is full of peoples displaced; Israel's conquest is set in that real world. יָשַׁב (yashav) is from the Hebrew dwell family: to sit, to stay, to live, to dwell; the everyday word for settling down in a place.",
       "words": [
         {
           "strongs": "H5761",
@@ -1293,9 +1287,9 @@
           "english": "lived"
         },
         {
-          "strongs": "H2691",
-          "hebrew": "חָצֵר",
-          "translit": "châtsêr",
+          "strongs": "H2699",
+          "hebrew": "חֲצֵרִים",
+          "translit": "Chătsêrîym",
           "english": "villages"
         },
         {

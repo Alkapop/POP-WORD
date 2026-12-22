@@ -783,7 +783,7 @@
     {
       "v": 14,
       "text": "and two chains of pure gold; you shall make them like cords of braided work: and you shall put the braided chains on the settings.",
-      "understanding": "וּשְׁתֵּי שַׁרְשְׁרֹת זָהָב טָהוֹר, “and two chains of pure gold; you shall make them like cords of braided work: and you shall put the braided chains on the settings.” — שְׁנַיִם, two; שַׁרְשְׁרָה, chains — twice; זָהָב, gold; טָהוֹר (tahor), from the Hebrew clean family: pure — refined; עָשָׂה (asah), from the Hebrew create family: make; גַּבְלֻת, cords; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; עֲבֹת, braided; נָתַן, put; מִשְׁבְּצָה, settings.",
+      "understanding": "וּשְׁתֵּי שַׁרְשְׁרֹת זָהָב טָהוֹר, “and two chains of pure gold; you shall make them like cords of braided work: and you shall put the braided chains on the settings.” — שְׁנַיִם, two; שַׁרְשְׁרָה, chains — twice; זָהָב, gold; טָהוֹר (tahor), from the Hebrew clean family: pure — refined; עָשָׂה (asah), from the Hebrew create family: make; מִגְבָּלָה (migbalah), cords; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; עֲבֹת, braided; נָתַן, put; מִשְׁבְּצָה, settings.",
       "words": [
         {
           "strongs": "H8147",
@@ -816,9 +816,9 @@
           "english": "make"
         },
         {
-          "strongs": "H1383",
-          "hebrew": "גַּבְלֻת",
-          "translit": "gabluth",
+          "strongs": "H4020",
+          "hebrew": "מִגְבָּלָה",
+          "translit": "migbâlâh",
           "english": "cords"
         },
         {
@@ -966,7 +966,7 @@
     {
       "v": 17,
       "text": "You shall set in it settings of stones, four rows of stones: a row of ruby, topaz, and beryl shall be the first row;",
-      "understanding": "אַרְבָּעָה טוּרִים אָבֶן, “You shall set in it settings of stones, four rows of stones: a row of ruby, topaz, and beryl shall be the first row;” — מָלֵא, set — ‘fill’; מִלֻּא (millu), from the Hebrew priest family: settings — the same word as the priests' ‘consecration’, a ‘filling’; אֶבֶן, stones — twice; אַרְבַּע, four; טוּר, rows, row — three times; אֹדֶם, ruby — ‘red’, a carnelian; פִּטְדָה, topaz; בָּרֶקֶת, beryl — ‘flashing’; רִאשׁוֹן, first. The identification of the gems is uncertain; translations vary.",
+      "understanding": "אַרְבָּעָה טוּרִים אָבֶן, “You shall set in it settings of stones, four rows of stones: a row of ruby, topaz, and beryl shall be the first row;” — מָלֵא, set — ‘fill’; מִלֻּא (millu), from the Hebrew priest family: settings — the same word as the priests' ‘consecration’, a ‘filling’; אֶבֶן, stones — twice; אַרְבַּע, four; טוּר, rows, row — three times; אֹדֶם, ruby — ‘red’, a carnelian; פִּטְדָה, topaz; בָּרֶקֶת, beryl — ‘flashing’; אֶחָד (echad), first. The identification of the gems is uncertain; translations vary.",
       "words": [
         {
           "strongs": "H4390",
@@ -1017,9 +1017,9 @@
           "english": "beryl"
         },
         {
-          "strongs": "H7223",
-          "hebrew": "רִאשׁוֹן",
-          "translit": "riʼshôwn",
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
           "english": "first"
         }
       ]
@@ -1101,7 +1101,7 @@
     {
       "v": 20,
       "text": "and the fourth row a chrysolite, an onyx, and a jasper: they shall be enclosed in gold in their settings.",
-      "understanding": "וְהַטּוּר הָרְבִיעִי תַּרְשִׁישׁ וְשֹׁהַם וְיָשְׁפֵה, “and the fourth row a chrysolite, an onyx, and a jasper: they shall be enclosed in gold in their settings.” — טוּר, row; רְבִיעִי, fourth; תַּרְשִׁישׁ, chrysolite — named after Tarshish; שֹׁהַם, onyx; יָשְׁפֵה, jasper — the first foundation of the new Jerusalem (Revelation 21:19); מוּסַבָּה, enclosed — set; זָהָב, gold; מִלֻּא (millu), from the Hebrew priest family: settings — the same word as the priests' ‘consecration’, a ‘filling’.",
+      "understanding": "וְהַטּוּר הָרְבִיעִי תַּרְשִׁישׁ וְשֹׁהַם וְיָשְׁפֵה, “and the fourth row a chrysolite, an onyx, and a jasper: they shall be enclosed in gold in their settings.” — טוּר, row; רְבִיעִי, fourth; תַּרְשִׁישׁ, chrysolite — named after Tarshish; שֹׁהַם, onyx; יָשְׁפֵה, jasper — the first foundation of the new Jerusalem (Revelation 21:19); שָׁבַץ (shavats), enclosed, set in a mount; זָהָב, gold; מִלֻּאָה (milluah), settings — ‘fillings’, from the same root as the priests’ ‘consecration’.",
       "words": [
         {
           "strongs": "H2905",
@@ -1134,9 +1134,9 @@
           "english": "jasper"
         },
         {
-          "strongs": "H4142",
-          "hebrew": "מוּסַבָּה",
-          "translit": "mûwçabbâh",
+          "strongs": "H7660",
+          "hebrew": "שָׁבַץ",
+          "translit": "shâbats",
           "english": "enclosed"
         },
         {
@@ -1146,9 +1146,9 @@
           "english": "gold"
         },
         {
-          "strongs": "H4394",
-          "hebrew": "מִלֻּא",
-          "translit": "milluʼ",
+          "strongs": "H4396",
+          "hebrew": "מִלֻּאָה",
+          "translit": "milluʼâh",
           "english": "settings"
         }
       ]
@@ -1156,7 +1156,7 @@
     {
       "v": 21,
       "text": "The stones shall be according to the names of the children of Israel, twelve, according to their names; like the engravings of a signet, everyone according to his name, they shall be for the twelve tribes.",
-      "understanding": "לִשְׁנֵים עָשָׂר שָׁבֶט, “The stones shall be according to the names of the children of Israel, twelve, according to their names; like the engravings of a signet, everyone according to his name, they shall be for the twelve tribes.” — אֶבֶן, stones; שֵׁם, names — three times; בֵּן, children; יִשְׂרָאֵל, Israel; שְׁנַיִם, twelve — ‘two ten’, twice; פִּתּוּחַ, engravings; חוֹתָם, signet; אִישׁ (ish), from the Hebrew man family: everyone; שֵׁבֶט (shevet), from the Hebrew tribe family: tribes — as distinct from מַטֶּה (matteh), another word for tribe. Each tribe a precious stone, each name engraved for ever.",
+      "understanding": "לִשְׁנֵי עָשָׂר שָׁבֶט, “The stones shall be according to the names of the children of Israel, twelve, according to their names; like the engravings of a signet, everyone according to his name, they shall be for the twelve tribes.” — אֶבֶן, stones; שֵׁם, names — three times; בֵּן, children; יִשְׂרָאֵל, Israel; שְׁנַיִם, twelve — ‘two ten’, twice; פִּתּוּחַ, engravings; חוֹתָם, signet; אִישׁ (ish), from the Hebrew man family: everyone; שֵׁבֶט (shevet), from the Hebrew tribe family: tribes — as distinct from מַטֶּה (matteh), another word for tribe. Each tribe a precious stone, each name engraved for ever.",
       "words": [
         {
           "strongs": "H68",
@@ -1217,7 +1217,7 @@
     {
       "v": 22,
       "text": "You shall make on the breastplate chains like cords, of braided work of pure gold.",
-      "understanding": "שַׁרְשֹׁת גַּבְלֻת מַעֲשֵׂה עֲבֹת, “You shall make on the breastplate chains like cords, of braided work of pure gold.” — עָשָׂה (asah), from the Hebrew create family: make; חֹשֶׁן, breastplate; שַׁרְשְׁרָה, chains; גַּבְלֻת, cords; עֲבֹת, braided; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; זָהָב, gold; טָהוֹר (tahor), from the Hebrew clean family: pure.",
+      "understanding": "שַׁרְשֹׁת גַּבְלֻת מַעֲשֵׂה עֲבֹת, “You shall make on the breastplate chains like cords, of braided work of pure gold.” — עָשָׂה (asah), from the Hebrew create family: make; חֹשֶׁן, breastplate; שַׁרְשָׁה (sharshah), chains; גַּבְלֻת, cords; עֲבֹת, braided; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; זָהָב, gold; טָהוֹר (tahor), from the Hebrew clean family: pure.",
       "words": [
         {
           "strongs": "H6213",
@@ -1232,9 +1232,9 @@
           "english": "breastplate"
         },
         {
-          "strongs": "H8333",
-          "hebrew": "שַׁרְשְׁרָה",
-          "translit": "sharshᵉrâh",
+          "strongs": "H8331",
+          "hebrew": "שַׁרְשָׁה",
+          "translit": "sharshâh",
           "english": "chains"
         },
         {

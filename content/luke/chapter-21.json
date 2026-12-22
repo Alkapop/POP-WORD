@@ -24,23 +24,31 @@
       "understanding": "A widow — the most economically defenseless person in that society — drops in two lepta, the smallest coins in circulation, together worth a fraction of a penny. Luke, the Gospel of the outsider, freezes the frame on her.",
       "words": [
         {
-          "strongs": "G4434",
-          "hebrew": "πτωχός",
-          "translit": "ptochos",
+          "strongs": "G3998",
+          "hebrew": "πενιχρός",
+          "translit": "penichrós",
           "english": "poor"
         },
         {
           "strongs": "G3016",
           "hebrew": "λεπτόν",
           "translit": "lepton",
-          "english": "small brass coin"
+          "english": "coins"
         }
       ]
     },
     {
       "v": 3,
       "text": "He said, “Truly I tell you, this poor widow put in more than all of them,",
-      "understanding": "Jesus overturns the whole accounting system of heaven: this destitute widow gave more than every rich donor combined. God does not weigh the size of the gift; He weighs the size of the sacrifice behind it."
+      "understanding": "Jesus overturns the whole accounting system of heaven: this destitute widow gave more than every rich donor combined. God does not weigh the size of the gift; He weighs the size of the sacrifice behind it.",
+      "words": [
+        {
+          "strongs": "G4434",
+          "hebrew": "πτωχός",
+          "translit": "ptōchós",
+          "english": "poor"
+        }
+      ]
     },
     {
       "v": 4,
@@ -51,7 +59,7 @@
           "strongs": "G979",
           "hebrew": "βίος",
           "translit": "bios",
-          "english": "livelihood (that she had to live on)"
+          "english": "that she had to live on"
         }
       ]
     },
@@ -144,7 +152,7 @@
     {
       "v": 19,
       "text": "“By your endurance you will win your lives.",
-      "understanding": "The command that holds it all together: by endurance you will win your souls. Salvation is not a sprint of enthusiasm but a marathon of holding fast to the end. ὑπομονή is from the endurance family — endurance — remaining under a load without giving way. ψυχή is from the life family — soul — the individual self, the person's own life (laid down by the Good Shepherd).",
+      "understanding": "The command that holds it all together: by endurance you will win your souls. Salvation is not a sprint of enthusiasm but a marathon of holding fast to the end. ὑπομονή is from the endurance family — endurance — remaining under a load without giving way. ψυχή is from the life family — soul — the individual self, the person's own life (laid down by the Good Shepherd). κτάομαι carries the sense ‘gain possession of’.",
       "words": [
         {
           "strongs": "G5281",
@@ -156,13 +164,13 @@
           "strongs": "G2932",
           "hebrew": "κτάομαι",
           "translit": "ktaomai",
-          "english": "win / gain possession of"
+          "english": "win"
         },
         {
           "strongs": "G5590",
           "hebrew": "ψυχή",
           "translit": "psyche",
-          "english": "lives / souls"
+          "english": "lives"
         }
       ]
     },
@@ -187,13 +195,13 @@
     {
       "v": 22,
       "text": "For these are days of vengeance, that all things which are written may be fulfilled.",
-      "understanding": "These are \"days of vengeance\" — divine justice carrying out everything the prophets wrote about Jerusalem's judgment. God's patience is real, but it has a terminus.",
+      "understanding": "These are \"days of vengeance\" — divine justice carrying out everything the prophets wrote about Jerusalem's judgment. God's patience is real, but it has a terminus. ἐκδίκησις carries the sense ‘vindication’.",
       "words": [
         {
           "strongs": "G1557",
           "hebrew": "ἐκδίκησις",
           "translit": "ekdikesis",
-          "english": "vengeance / vindication"
+          "english": "vengeance"
         }
       ]
     },
@@ -293,13 +301,13 @@
     {
       "v": 34,
       "text": "“So be careful, or your hearts will be loaded down with carousing, drunkenness, and cares of this life, and that day will come on you suddenly.",
-      "understanding": "The pastoral turn — guard your heart. Do not let it grow heavy and numb with partying, drunkenness, and the anxieties of daily life, or that day will ambush you unprepared.",
+      "understanding": "The pastoral turn — guard your heart. Do not let it grow heavy and numb with partying, drunkenness, and the anxieties of daily life, or that day will ambush you unprepared. προσέχω carries the sense ‘take heed’.",
       "words": [
         {
           "strongs": "G4337",
           "hebrew": "προσέχω",
           "translit": "prosecho",
-          "english": "be careful / take heed"
+          "english": "be careful"
         }
       ]
     },
@@ -325,7 +333,7 @@
           "strongs": "G69",
           "hebrew": "ἀγρυπνέω",
           "translit": "agrypneo",
-          "english": "be watchful / sleepless"
+          "english": "be watchful"
         },
         {
           "strongs": "G2476",
@@ -439,8 +447,8 @@
       "hebrew": "πτωχός",
       "translit": "ptochos",
       "strongs": "G4434",
-      "verses": "v. 2, 3",
-      "insight": "This is not the word for someone in merely tight circumstances (that is penes) — ptochos means one crouched down in absolute, public destitution, a beggar with nothing. Luke deliberately chooses the strongest word for poverty. The widow is not simply low-income; she is at the very bottom, and it is precisely there that Jesus finds the greatest offering in the temple. In the Gospel of the outsider, God's eye goes straight to the person the crowd overlooks."
+      "verses": "v. 3",
+      "insight": "This is not the word for someone in merely tight circumstances (that is penes) — ptochos means one crouched down in absolute, public destitution, a beggar with nothing. In verse 2 Luke introduces her with a milder word, πενιχρά, needy; in verse 3 Jesus calls her πτωχή, the strongest word for poverty. She is not simply low-income; she is at the very bottom, and it is precisely there that Jesus finds the greatest offering in the temple. In the Gospel of the outsider, God's eye goes straight to the person the crowd overlooks."
     },
     {
       "english": "Livelihood / Life",

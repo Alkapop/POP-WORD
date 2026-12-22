@@ -8,7 +8,7 @@
     {
       "v": 1,
       "text": "Now David was old and full of days; and he made Solomon his son king over Israel.",
-      "understanding": "וְדָוִיד זָקֵן וְשָׂבַע יָמִים, “Now David was old and full of days; and he made Solomon his son king over Israel.” — ‘Old and full of days’: שָׂבַע is to be satisfied, filled up. David's life was complete. His last great work was not a battle but a handover: he ‘made Solomon his son king’, and then spent his final days ordering the worship of God; יוֹם (yom), from the Hebrew time family: days; it differs from its sibling עֵת, time, season; מָלַךְ (malak), made and מֶלֶךְ (melek), king: two members of the Hebrew rule family meet here.",
+      "understanding": "וְדָוִיד זָקֵן וְשָׂבַע יָמִים, “Now David was old and full of days; and he made Solomon his son king over Israel.” — ‘Old and full of days’: שָׂבַע is to be satisfied, filled up. David's life was complete. His last great work was not a battle but a handover: he ‘made Solomon his son king’, and then spent his final days ordering the worship of God; יוֹם (yom), from the Hebrew time family: days; it differs from its sibling עֵת, time, season; מָלַךְ (malak), from the Hebrew rule family: made; it differs from its sibling מַמְלָכָה, a kingdom, a dominion.",
       "words": [
         {
           "strongs": "H1732",
@@ -53,9 +53,9 @@
           "english": "son"
         },
         {
-          "strongs": "H4428",
-          "hebrew": "מֶלֶךְ",
-          "translit": "melek",
+          "strongs": "H4427",
+          "hebrew": "מָלַךְ",
+          "translit": "mâlak",
           "english": "king"
         },
         {
@@ -151,12 +151,6 @@
       "text": "David said, “Of these, twenty-four thousand were to oversee the work of Yahweh’s house, six thousand were officers and judges,",
       "understanding": "לְנַצֵּחַ עַל־מְלֶאכֶת בֵּית־יְהוָה, “David said, “Of these, twenty-four thousand were to oversee the work of Yahweh’s house, six thousand were officers and judges,” — יְהֹוָה, from the god-names family: Yahweh; Twenty-four thousand ‘to oversee’ (נָצַח, to lead, to direct; the word in many psalm titles, ‘for the chief musician’) the work of the house, and six thousand ‘officers and judges’ through the land. Worship and justice were both Levite work; מְלָאכָה (melakah), from the Hebrew work family: work; it differs from its sibling עָבַד, to work, to serve; שָׁפַט (shaphat), from the Hebrew judge family: judges; it differs from its sibling מִשְׁפָּט, justice, judgement.",
       "words": [
-        {
-          "strongs": "H1732",
-          "hebrew": "דָּוִד",
-          "translit": "Dâvid",
-          "english": "David"
-        },
         {
           "strongs": "H5329",
           "hebrew": "נָצַח",
@@ -268,9 +262,9 @@
           "english": "Levi"
         },
         {
-          "strongs": "H1648",
-          "hebrew": "גֵּרְשׁוֹן",
-          "translit": "Gêrᵉshôwn",
+          "strongs": "H1647",
+          "hebrew": "גֵּרְשֹׁם",
+          "translit": "Gêrᵉshôm",
           "english": "Gershon"
         },
         {
@@ -694,7 +688,7 @@
     {
       "v": 15,
       "text": "The sons of Moses: Gershom and Eliezer.",
-      "understanding": "בְּנֵי מֹשֶׁה גֵּרְשׁוֹם וֶאֱלִיעֶזֶר, “The sons of Moses: Gershom and Eliezer.” — Moses named his sons from his own life: Gershom, because he had been ‘a foreigner in a foreign land’ (Exodus 2:22); Eliezer, ‘God of help’, because God had delivered him from Pharaoh's sword (Exodus 18:4). Our children's names can tell our testimony.",
+      "understanding": "בְּנֵי מֹשֶׁה גֵּרְשֹׁם וֶאֱלִיעֶזֶר, “The sons of Moses: Gershom and Eliezer.” — Moses named his sons from his own life: Gershom, because he had been ‘a foreigner in a foreign land’ (Exodus 2:22); Eliezer, ‘God of help’, because God had delivered him from Pharaoh's sword (Exodus 18:4). Our children's names can tell our testimony.",
       "words": [
         {
           "strongs": "H1121",
@@ -953,7 +947,7 @@
     {
       "v": 22,
       "text": "Eleazar died, and had no sons, but daughters only: and their brothers the sons of Kish took them as wives.",
-      "understanding": "וַיָּמָת אֶלְעָזָר וְלֹא־הָיוּ לוֹ בָּנִים כִּי אִם־בָּנוֹת, “Eleazar died, and had no sons, but daughters only: and their brothers the sons of Kish took them as wives.” — Eleazar ‘had no sons, but daughters only’, and his nephews, the sons of Kish, married them. This follows the rule for the daughters of Zelophehad: they “shall marry into the family of the tribe of their father.” (Numbers 36:6). Eleazar's line and inheritance were kept within his house; אִשָּׁה (ishshah), from the Hebrew man family: wives; it differs from its sibling אִישׁ, man as an individual, a male, a husband.",
+      "understanding": "וַיָּמָת אֶלְעָזָר וְלֹא־הָיוּ לוֹ בָּנִים כִּי אִם־בָּנוֹת, “Eleazar died, and had no sons, but daughters only: and their brothers the sons of Kish took them as wives.” — Eleazar ‘had no sons, but daughters only’, and his nephews, the sons of Kish, married them. This follows the rule for the daughters of Zelophehad: they “shall marry into the family of the tribe of their father.” (Numbers 36:6). Eleazar's line and inheritance were kept within his house.",
       "words": [
         {
           "strongs": "H499",
@@ -996,12 +990,6 @@
           "hebrew": "נָשָׂא",
           "translit": "nâsâʼ",
           "english": "took"
-        },
-        {
-          "strongs": "H802",
-          "hebrew": "אִשָּׁה",
-          "translit": "ʼishshâh",
-          "english": "wives"
         }
       ]
     },
@@ -1261,9 +1249,9 @@
           "english": "sons"
         },
         {
-          "strongs": "H3878",
-          "hebrew": "לֵוִי",
-          "translit": "Lêvîy",
+          "strongs": "H3881",
+          "hebrew": "לֵוִיִּי",
+          "translit": "Lêvîyîy",
           "english": "Levi"
         },
         {

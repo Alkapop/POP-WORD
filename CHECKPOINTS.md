@@ -1144,7 +1144,7 @@ The fourteenth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5
 - **Sources added:** WEB text of Ezra and Nehemiah in `sources/bible/`.
 - **New check, kept outside the repo:** every tag's Strong's id was compared with the numbered Hebrew text of its own
   verse (Open Scriptures Hebrew Bible). 2 Chronicles has 0 mismatches. The same check on 2 Kings and 1 Chronicles
-  found ids to correct; they are listed in `FIXES-TODO.md` and not yet fixed.
+  found ids to correct; they were fixed the same day (see the next entry).
 - **Hard passages** get the strongest reading with its evidence, and an inference is called one:
   - numbers that differ from Kings (2:2; 3:15; 4:5; 9:25) and the army lists (13:3, 17; 14:8–9);
   - the high places (14:5 with 15:17) and the years of Asa (15:19; 16:1);
@@ -1165,3 +1165,38 @@ The fourteenth Old Testament book at full MASTER-FORMAT depth, on branch `ccr-e5
   - Speed unchanged: the home page appears at about 1.09 s in both the old and the new build (8 interleaved runs each).
     `perf-check.cjs` itself prints either 1.1 s or 1.5 s for both builds, because of how it polls the page.
 - **Next in the queue:** Ezra (its WEB text is on disk).
+
+## 2026-12-22 — Corrections: 2 Kings, 1 Chronicles and 14 quotations
+
+The errors logged while writing 2 Chronicles, corrected on branch `ccr-e5575242-rt9hz3`. Details and the short list of
+tags kept on purpose are in `FIXES-TODO.md`.
+
+| Work | 2 Kings | 1 Chronicles |
+|---|---|---|
+| Tags corrected | 206 | 72 |
+| Tags removed (no Hebrew word behind the English, or already tagged) | 50 | 31 |
+| Opening Hebrew phrases corrected | 184 | 69 |
+| Tags still flagged, each explained in `FIXES-TODO.md` | 3 | 5 |
+
+- **Notes rewritten where they explained the wrong word**, among them 2 Kings 5 (‘heal’ is אָסַף, to take away), 5:21
+  (Naaman ‘fell’ from his chariot), 9:24 (Jehu ‘filled his hand with the bow’), 10:30, 12:21 (Jozacar and Jozabad),
+  16:5 and 20:4 (which reading says ‘city’ and which says ‘court’; the note had them reversed).
+- **Quotations:** the 14 “…” quotes from books we do not hold, in 1 Corinthians, Acts, Colossians, Deuteronomy, John,
+  Luke, Romans and Zechariah, now quote a New Testament verse we hold or are paraphrases.
+- **Gate results:**
+  - G1 exit 0: 45 books, 776 documents. G2 `--strict` exits 0 on all content folders.
+  - `audit-book.mjs`: every check 0 in 2 Kings and 1 Chronicles (`kin` is advice only).
+  - G3 ✅ 2 Kings, 1 Chronicles and the eight older books. G5 app test 104/104.
+- **Next in the queue:** Ezra (its WEB text is on disk).
+
+## 2026-12-22 — Corrections: word tags in all 45 books
+
+The same word check, now kept in the repo as `build/check-words.mjs`, run on every book. Details are in `FIXES-TODO.md`.
+
+- **Old Testament:** wrong Strong's ids corrected and tags removed where the Hebrew has no such word, from Genesis to
+  1 Kings and in Haggai and Malachi, with their notes, family clauses and lexicon entries; opening phrases follow the
+  verse; hedged passages give the strongest reading with its evidence.
+- **New Testament:** ids follow the Byzantine text and every tag's English is the verse's own words.
+- **Also:** a stray word in 107 notes of 1 Samuel; a wrong ‘army’ / Yahweh contrast; a typo in one Strong's definition.
+- **Still open, style only:** the older note layout of Genesis, Zephaniah, Haggai, Zechariah and Malachi.
+

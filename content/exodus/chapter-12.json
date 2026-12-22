@@ -8,7 +8,7 @@
     {
       "v": 1,
       "text": "Yahweh spoke to Moses and Aaron in the land of Egypt, saying,",
-      "understanding": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן בְּאֶרֶץ מִצְרַיִם, “Yahweh spoke to Moses and Aaron in the land of Egypt, saying,” — יְהֹוָה, from the god-names family: Yahweh; דָבַר, spoke; מֹשֶׁה, Moses; אַהֲרוֹן, Aaron; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt. The first law of Israel is given in Egypt, before the exodus: the Passover is commanded while they are still slaves.",
+      "understanding": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן בְּאֶרֶץ מִצְרַיִם, “Yahweh spoke to Moses and Aaron in the land of Egypt, saying,” — יְהֹוָה, from the god-names family: Yahweh; אָמַר (amar), spoke; מֹשֶׁה, Moses; אַהֲרוֹן, Aaron; אֶרֶץ (erets), from the Hebrew earth family: land; מִצְרַיִם, Egypt. The first law of Israel is given in Egypt, before the exodus: the Passover is commanded while they are still slaves.",
       "words": [
         {
           "strongs": "H3068",
@@ -17,9 +17,9 @@
           "english": "Yahweh"
         },
         {
-          "strongs": "H1696",
-          "hebrew": "דָבַר",
-          "translit": "dâbar",
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
           "english": "spoke"
         },
         {
@@ -82,7 +82,7 @@
     {
       "v": 3,
       "text": "Speak to all the congregation of Israel, saying, ‘On the tenth day of this month, they shall take to them every man a lamb, according to their fathers’ houses, a lamb for a household;",
-      "understanding": "וְיִקְחוּ לָהֶם אִישׁ שֶׂה לְבֵית־אָבֹת, “Speak to all the congregation of Israel, saying, ‘On the tenth day of this month, they shall take to them every man a lamb, according to their fathers’ houses, a lamb for a household;” — דָבַר, Speak; עֵדָה (edah), from the Hebrew assembly family: congregation — the whole community, gathered by appointment, as distinct from קָהָל (qahal, v. 6), the assembly called together; יִשְׂרָאֵל, Israel; עָשׂוֹר, tenth; יוֹם (yom), from the Hebrew time family: day; חֹדֶשׁ (chodesh), month; לָקַח, take; אִישׁ (ish), from the Hebrew man family: man; שֶׂה (seh), from the Hebrew lamb family: lamb — a young sheep or goat, as distinct from כֶּבֶשׂ (kevesh), a young ram (v. 5); אָב, fathers’; בַּיִת, houses, household. Salvation is personal and by households: one lamb per home.",
+      "understanding": "וְיִקְחוּ לָהֶם אִישׁ שֶׂה לְבֵית־אָבֹת, “Speak to all the congregation of Israel, saying, ‘On the tenth day of this month, they shall take to them every man a lamb, according to their fathers’ houses, a lamb for a household;” — דָבַר, Speak; עֵדָה (edah), from the Hebrew assembly family: congregation — the whole community, gathered by appointment, as distinct from קָהָל (qahal, v. 6), the assembly called together; יִשְׂרָאֵל, Israel; עָשׂוֹר, tenth; חֹדֶשׁ (chodesh), from the Hebrew time family: month; לָקַח, take; אִישׁ (ish), from the Hebrew man family: man; שֶׂה (seh), from the Hebrew lamb family: lamb — a young sheep or goat, as distinct from כֶּבֶשׂ (kevesh), a young ram (v. 5); אָב, fathers’; בַּיִת, houses, household. Salvation is personal and by households: one lamb per home.",
       "words": [
         {
           "strongs": "H1696",
@@ -107,12 +107,6 @@
           "hebrew": "עָשׂוֹר",
           "translit": "ʻâsôwr",
           "english": "tenth"
-        },
-        {
-          "strongs": "H3117",
-          "hebrew": "יוֹם",
-          "translit": "yôwm",
-          "english": "day"
         },
         {
           "strongs": "H2320",
@@ -1326,7 +1320,7 @@
     {
       "v": 23,
       "text": "For Yahweh will pass through to strike the Egyptians; and when he sees the blood on the lintel, and on the two door posts, Yahweh will pass over the door, and will not allow the destroyer to come in to your houses to strike you.",
-      "understanding": "וּפָסַח יְהוָה עַל־הַפֶּתַח, “For Yahweh will pass through to strike the Egyptians; and when he sees the blood on the lintel, and on the two door posts, Yahweh will pass over the door, and will not allow the destroyer to come in to your houses to strike you.” — עָבַר, pass through; יְהֹוָה, from the god-names family: Yahweh — twice; נָגַף (nagaph), from the Hebrew plague family: strike — twice; מִצְרַיִם, Egyptians; רָאָה, sees; דָּם, blood; מַשְׁקוֹף, lintel; מְזוּזָה, door posts; פָּסַח (pasach), from the Hebrew passover family: pass over; פֶּתַח, door; נָתַן, allow; מַשְׁחִית (mashchit), from the Hebrew destroy family: destroyer — the agent of judgment, as distinct from שָׁחַת (shachat), to ruin; בּוֹא, come in; בַּיִת, houses. The same Lord who passes through in judgment passes over in mercy. רָאָה (raah) is from the Hebrew see family: to see, look, perceive, consider; also to see to, provide.",
+      "understanding": "וּפָסַח יְהוָה עַל־הַפֶּתַח, “For Yahweh will pass through to strike the Egyptians; and when he sees the blood on the lintel, and on the two door posts, Yahweh will pass over the door, and will not allow the destroyer to come in to your houses to strike you.” — עָבַר, pass through; יְהֹוָה, from the god-names family: Yahweh — twice; נָגַף (nagaph), from the Hebrew plague family: strike — twice; מִצְרַיִם, Egyptians; רָאָה, sees; דָּם, blood; מַשְׁקוֹף, lintel; מְזוּזָה, door posts; פָּסַח (pasach), from the Hebrew passover family: pass over; פֶּתַח, door; נָתַן, allow; שָׁחַת (shachath), from the Hebrew destroy family: destroyer — ‘the one who destroys’, the agent of judgment; בּוֹא, come in; בַּיִת, houses. The same Lord who passes through in judgment passes over in mercy. רָאָה (raah) is from the Hebrew see family: to see, look, perceive, consider; also to see to, provide.",
       "words": [
         {
           "strongs": "H5674",
@@ -1395,9 +1389,9 @@
           "english": "allow"
         },
         {
-          "strongs": "H4889",
-          "hebrew": "מַשְׁחִית",
-          "translit": "mashchîyth",
+          "strongs": "H7843",
+          "hebrew": "שָׁחַת",
+          "translit": "shâchath",
           "english": "destroyer"
         },
         {
