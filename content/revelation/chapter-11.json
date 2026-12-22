@@ -632,9 +632,9 @@
           "english": "gifts"
         },
         {
-          "strongs": "G3992",
-          "hebrew": "πέμπω",
-          "translit": "pémpō",
+          "strongs": "G1325",
+          "hebrew": "δίδωμι",
+          "translit": "dídōmi",
           "english": "give"
         },
         {
@@ -729,9 +729,9 @@
           "english": "Great"
         },
         {
-          "strongs": "G1968",
-          "hebrew": "ἐπιπίπτω",
-          "translit": "epipíptō",
+          "strongs": "G4098",
+          "hebrew": "πίπτω",
+          "translit": "píptō",
           "english": "fell"
         },
         {
@@ -800,12 +800,12 @@
     {
       "v": 13,
       "text": "In that day there was a great earthquake, and a tenth of the city fell. Seven thousand people were killed in the earthquake, and the rest were terrified, and gave glory to the God of heaven.",
-      "understanding": "Καὶ ἐν ἐκείνῃ τῇ ὥρᾳ ἐγένετο σεισμὸς μέγας, “In that day there was a great earthquake” — ὥρα, from the time family: literally ‘in that hour’, though the WEB renders it ‘day’. καὶ τὸ δέκατον τῆς πόλεως ἔπεσεν, καὶ ἀπεκτάνθησαν ἐν τῷ σεισμῷ ὀνόματα ἀνθρώπων χιλιάδες ἑπτά, “and a tenth of the city fell. Seven thousand people were killed in the earthquake” — a tenth and seven thousand: limited judgement. καὶ οἱ λοιποὶ ἔμφοβοι ἐγένοντο καὶ ἔδωκαν δόξαν τῷ θεῷ τοῦ οὐρανοῦ, “and the rest were terrified, and gave glory to the God of heaven” — the reverse of 9:20: the plagues brought no repentance, but the witness, death and resurrection of the prophets does. In Elijah's day God kept seven thousand faithful; here nine-tenths turn to give God glory.",
+      "understanding": "Καὶ ἐν ἐκείνῃ τῇ ἡμέρᾳ ἐγένετο σεισμὸς μέγας, “In that day there was a great earthquake” — ἡμέρα, from the time family: day (some manuscripts read ὥρα, ‘hour’). καὶ τὸ δέκατον τῆς πόλεως ἔπεσεν, καὶ ἀπεκτάνθησαν ἐν τῷ σεισμῷ ὀνόματα ἀνθρώπων χιλιάδες ἑπτά, “and a tenth of the city fell. Seven thousand people were killed in the earthquake” — a tenth and seven thousand: limited judgement. καὶ οἱ λοιποὶ ἔμφοβοι ἐγένοντο καὶ ἔδωκαν δόξαν τῷ θεῷ τοῦ οὐρανοῦ, “and the rest were terrified, and gave glory to the God of heaven” — the reverse of 9:20: the plagues brought no repentance, but the witness, death and resurrection of the prophets does. In Elijah's day God kept seven thousand faithful; here nine-tenths turn to give God glory. ἡμέρα is from the time family — day.",
       "words": [
         {
-          "strongs": "G5610",
-          "hebrew": "ὥρα",
-          "translit": "hṓra",
+          "strongs": "G2250",
+          "hebrew": "ἡμέρα",
+          "translit": "hēméra",
           "english": "day"
         },
         {
@@ -1074,7 +1074,7 @@
           "strongs": "G2168",
           "hebrew": "εὐχαριστέω",
           "translit": "eucharistéō",
-          "english": "give thanks"
+          "english": "thanks"
         },
         {
           "strongs": "G2962",

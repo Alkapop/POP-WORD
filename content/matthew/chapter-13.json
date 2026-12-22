@@ -117,12 +117,12 @@
     {
       "v": 14,
       "text": "In them the prophecy of Isaiah is fulfilled, which says, ‘By hearing you will hear, and will in no way understand; Seeing you will see, and will in no way perceive:",
-      "understanding": "Jesus reaches back seven centuries to Isaiah 6:9-10, the commission God gave Isaiah to preach to a nation that would not listen. The word plēroō means the prophecy is now brought to full measure — the hardening Isaiah described is happening in the flesh, in front of these very crowds. πληρόω is from the perfect family — to fill full — to fulfil a word or promise by filling up its meaning.",
+      "understanding": "Jesus reaches back seven centuries to Isaiah 6:9-10, the commission God gave Isaiah to preach to a nation that would not listen. The word plēroō means the prophecy is now brought to full measure — the hardening Isaiah described is happening in the flesh, in front of these very crowds.",
       "words": [
         {
-          "strongs": "G4137",
-          "hebrew": "πληρόω",
-          "translit": "plēroō",
+          "strongs": "G378",
+          "hebrew": "ἀναπληρόω",
+          "translit": "anaplēróō",
           "english": "is fulfilled"
         }
       ]
@@ -195,9 +195,9 @@
           "english": "understands"
         },
         {
-          "strongs": "G2590",
-          "hebrew": "καρπός",
-          "translit": "karpos",
+          "strongs": "G2592",
+          "hebrew": "καρποφορέω",
+          "translit": "karpophoréō",
           "english": "bears fruit"
         }
       ]
@@ -330,7 +330,7 @@
           "strongs": "G4930",
           "hebrew": "συντέλεια",
           "translit": "synteleia",
-          "english": "end (consummation)"
+          "english": "end"
         },
         {
           "strongs": "G165",
@@ -469,10 +469,10 @@
           "english": "were offended"
         },
         {
-          "strongs": "G5092",
-          "hebrew": "τιμή",
-          "translit": "timē",
-          "english": "honor"
+          "strongs": "G820",
+          "hebrew": "ἄτιμος",
+          "translit": "átimos",
+          "english": "without honor"
         }
       ]
     },

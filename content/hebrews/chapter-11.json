@@ -683,9 +683,9 @@
           "english": "promises"
         },
         {
-          "strongs": "G4206",
-          "hebrew": "πόῤῥω",
-          "translit": "pórrhō",
+          "strongs": "G4207",
+          "hebrew": "πόῤῥωθεν",
+          "translit": "pórrhōthen",
           "english": "afar"
         },
         {
@@ -1470,7 +1470,7 @@
     {
       "v": 29,
       "text": "By faith, they passed through the Red Sea as on dry land. When the Egyptians tried to do so, they were swallowed up.",
-      "understanding": "πίστει διέβησαν τὴν ἐρυθρὰν θάλασσαν ὡς διὰ ξηρᾶς γῆς, “By faith, they passed through the Red Sea as on dry land.” ἧς πεῖραν λαβόντες οἱ Αἰγύπτιοι κατεπόθησαν, “When the Egyptians tried to do so, they were swallowed up.” The same sea was a road for faith and a grave for unbelief. γῆ is from the world family — earth, land, ground — the physical earth or a territory.",
+      "understanding": "πίστει διέβησαν τὴν ἐρυθρὰν θάλασσαν ὡς διὰ ξηρᾶς, “By faith, they passed through the Red Sea as on dry land.” ἧς πεῖραν λαβόντες οἱ Αἰγύπτιοι κατεπόθησαν, “When the Egyptians tried to do so, they were swallowed up.” The same sea was a road for faith and a grave for unbelief.",
       "words": [
         {
           "strongs": "G4102",
@@ -1500,13 +1500,7 @@
           "strongs": "G3584",
           "hebrew": "ξηρός",
           "translit": "xērós",
-          "english": "dry"
-        },
-        {
-          "strongs": "G1093",
-          "hebrew": "γῆ",
-          "translit": "gē",
-          "english": "land"
+          "english": "dry land"
         },
         {
           "strongs": "G124",
@@ -1775,7 +1769,7 @@
     {
       "v": 34,
       "text": "quenched the power of fire, escaped the edge of the sword, from weakness were made strong, grew mighty in war, and caused foreign armies to flee.",
-      "understanding": "ἔσβεσαν δύναμιν πυρός, “quenched the power of fire” — Daniel's three friends in the furnace; ἔφυγον στόματα μαχαίρης, “escaped the edge of the sword” — Elijah, David. Then three power-family words in a row: ἐδυναμώθησαν ἀπὸ ἀσθενείας, “from weakness were made strong” — δυναμόω, added to the family: given δύναμις (Samson, Gideon); ἐγενήθησαν ἰσχυροὶ ἐν πολέμῳ, “grew mighty in war” — ἰσχυρός, also added: strength in action; παρεμβολὰς ἔκλιναν ἀλλοτρίων, “and caused foreign armies to flee.” δύναμις, δυναμόω, ἰσχυρός: God's power given to weak people through faith. Three words from the power family meet here: δύναμις, inherent ability — the capacity to act and to accomplish. Also used for miracles (‘mighty works’), because a miracle is power on display; δυναμόω, to be made strong, empowered — from δύναμις: the heroes of faith ‘from weakness were made strong’ (Hebrews 11:34); ἰσχυρός, strong, mighty — the adjective of ἰσχύς: physical or moral strength (Hebrews 11:34 ‘mighty in war’). μάχαιρα is from the sword family — a short sword or dagger — a picture of war and of judicial punishment.",
+      "understanding": "ἔσβεσαν δύναμιν πυρός, “quenched the power of fire” — Daniel's three friends in the furnace; ἔφυγον στόματα μαχαίρης, “escaped the edge of the sword” — Elijah, David. Then three power-family words in a row: ἐνεδυναμώθησαν ἀπὸ ἀσθενείας, “from weakness were made strong” — ἐνδυναμόω, to empower: given δύναμις (Samson, Gideon); ἐγενήθησαν ἰσχυροὶ ἐν πολέμῳ, “grew mighty in war” — ἰσχυρός, also added: strength in action; παρεμβολὰς ἔκλιναν ἀλλοτρίων, “and caused foreign armies to flee.” δύναμις, ἐνδυναμόω, ἰσχυρός: God's power given to weak people through faith. Three words from the power family meet here: δύναμις, inherent ability — the capacity to act and to accomplish. Also used for miracles (‘mighty works’), because a miracle is power on display; ἐνδυναμόω, to empower — from δύναμις: the heroes of faith ‘from weakness were made strong’ (Hebrews 11:34); ἰσχυρός, strong, mighty — the adjective of ἰσχύς: physical or moral strength (Hebrews 11:34 ‘mighty in war’). μάχαιρα is from the sword family — a short sword or dagger — a picture of war and of judicial punishment.",
       "words": [
         {
           "strongs": "G4570",
@@ -1814,9 +1808,9 @@
           "english": "sword"
         },
         {
-          "strongs": "G1412",
-          "hebrew": "δυναμόω",
-          "translit": "dynamóō",
+          "strongs": "G1743",
+          "hebrew": "ἐνδυναμόω",
+          "translit": "endynamóō",
           "english": "made strong"
         },
         {

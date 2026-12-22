@@ -11,9 +11,9 @@
       "understanding": "A second, distinct wilderness crowd is starving, and once again the Servant will not send hunger away untended. This is not the feeding of the five thousand replayed — it is a fresh crisis on the far side of the lake, and Jesus takes the initiative before anyone asks.",
       "words": [
         {
-          "strongs": "G4128",
-          "hebrew": "πλῆθος",
-          "translit": "plēthos",
+          "strongs": "G3793",
+          "hebrew": "ὄχλος",
+          "translit": "óchlos",
           "english": "multitude"
         }
       ]
@@ -49,12 +49,12 @@
     {
       "v": 6,
       "text": "He commanded the multitude to sit down on the ground, and he took the seven loaves. Having given thanks, he broke them, and gave them to his disciples to serve, and they served the multitude.",
-      "understanding": "The fourfold pattern returns — He took, gave thanks, broke, gave — the same motions He will make at the Last Supper. And notice the flow of the miracle: the bread multiplies as it passes through the disciples' serving hands, making them the channel, not the source. διακονέω is from the servant family — to serve, wait on, minister to — the verb of διάκονος: practical service of others.",
+      "understanding": "The fourfold pattern returns — He took, gave thanks, broke, gave — the same motions He will make at the Last Supper. And notice the flow of the miracle: the bread multiplies as it passes through the disciples' serving hands, making them the channel, not the source.",
       "words": [
         {
-          "strongs": "G1247",
-          "hebrew": "διακονέω",
-          "translit": "diakoneō",
+          "strongs": "G3908",
+          "hebrew": "παρατίθημι",
+          "translit": "paratíthēmi",
           "english": "to serve"
         }
       ]
@@ -80,10 +80,10 @@
       "understanding": "Mark's signature word strikes again — immediately. The Servant never lingers in the afterglow of a miracle; He is at once back in the boat and on the move to the next place and the next need.",
       "words": [
         {
-          "strongs": "G2117",
-          "hebrew": "εὐθύς",
-          "translit": "euthys",
-          "english": "immediately"
+          "strongs": "G2112",
+          "hebrew": "εὐθέως",
+          "translit": "euthéōs",
+          "english": "Immediately"
         }
       ]
     },
@@ -109,7 +109,7 @@
           "strongs": "G389",
           "hebrew": "ἀναστενάζω",
           "translit": "anastenazō",
-          "english": "he sighed deeply"
+          "english": "He sighed deeply"
         }
       ]
     },
@@ -132,7 +132,7 @@
           "strongs": "G2219",
           "hebrew": "ζύμη",
           "translit": "zymē",
-          "english": "yeast / leaven"
+          "english": "yeast"
         }
       ]
     },
@@ -218,7 +218,7 @@
           "strongs": "G5547",
           "hebrew": "Χριστός",
           "translit": "Christos",
-          "english": "Christ / Anointed One"
+          "english": "Christ"
         }
       ]
     },
@@ -230,13 +230,13 @@
     {
       "v": 31,
       "text": "He began to teach them that the Son of Man must suffer many things, and be rejected by the elders, the chief priests, and the scribes, and be killed, and after three days rise again.",
-      "understanding": "The instant they confess Him, He redefines what they have confessed. The Son of Man 'must' suffer — it is a divine necessity, not an accident. Here the second half of Mark begins its hard turn toward Jerusalem, and for the first time the cross and the resurrection are laid on the table together.",
+      "understanding": "The instant they confess Him, He redefines what they have confessed. The Son of Man 'must' suffer — it is a divine necessity, not an accident. Here the second half of Mark begins its hard turn toward Jerusalem, and for the first time the cross and the resurrection are laid on the table together. δεῖ carries the sense ‘it is necessary’.",
       "words": [
         {
           "strongs": "G1163",
           "hebrew": "δεῖ",
           "translit": "dei",
-          "english": "must / it is necessary"
+          "english": "must"
         }
       ]
     },
@@ -248,26 +248,26 @@
     {
       "v": 33,
       "text": "But he, turning around, and seeing his disciples, rebuked Peter, and said, “Get behind me, Satan! For you have in mind not the things of God, but the things of men.”",
-      "understanding": "Jesus turns, sees the watching disciples, and names the true source: Satan, speaking through a friend's well-meant love. A cross-less gospel is not a lesser gospel — it is the enemy's gospel. To set your mind on the things of men instead of God is to hand the tempter your mouth.",
+      "understanding": "Jesus turns, sees the watching disciples, and names the true source: Satan, speaking through a friend's well-meant love. A cross-less gospel is not a lesser gospel — it is the enemy's gospel. To set your mind on the things of men instead of God is to hand the tempter your mouth. Σατανᾶς carries the sense ‘the accuser’.",
       "words": [
         {
           "strongs": "G4567",
           "hebrew": "Σατανᾶς",
           "translit": "Satanas",
-          "english": "Satan / the accuser"
+          "english": "Satan"
         }
       ]
     },
     {
       "v": 34,
       "text": "He called the multitude to himself with his disciples, and said to them, “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me.",
-      "understanding": "Now He calls the crowd in too — this is for everyone, not an inner circle. The terms are three and brutal: deny yourself, pick up your own cross, follow. To first-century ears, 'take up your cross' meant one thing — the walk of a condemned man to his execution.",
+      "understanding": "Now He calls the crowd in too — this is for everyone, not an inner circle. The terms are three and brutal: deny yourself, pick up your own cross, follow. To first-century ears, 'take up your cross' meant one thing — the walk of a condemned man to his execution. ἀπαρνέομαι carries the sense ‘utterly’.",
       "words": [
         {
           "strongs": "G533",
           "hebrew": "ἀπαρνέομαι",
           "translit": "aparneomai",
-          "english": "deny (utterly)"
+          "english": "deny"
         },
         {
           "strongs": "G4716",
@@ -286,13 +286,13 @@
           "strongs": "G5590",
           "hebrew": "ψυχή",
           "translit": "psychē",
-          "english": "life / soul"
+          "english": "life"
         },
         {
           "strongs": "G2098",
           "hebrew": "εὐαγγέλιον",
           "translit": "euangelion",
-          "english": "Good News / gospel"
+          "english": "Good News"
         }
       ]
     },
