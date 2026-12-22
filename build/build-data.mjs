@@ -12,6 +12,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 import { emitApp } from './emit-app.mjs';
+import { isAramaic } from './notes.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const errors = [];
@@ -172,6 +173,16 @@ for (const bookId of bookDirs) {
         members++;
         checkStrongs(m.strongs, `${tag} ${m.strongs}`);
         if (!m.sense) errors.push(`${tag} ${m.strongs}: missing "sense"`);
+        if (m.cousin !== undefined) {   // an Aramaic word's Hebrew cousin; the app shows its lemma
+          const c = m.cousin;
+          if (f.lang !== 'Aramaic') errors.push(`${tag} ${m.strongs}: "cousin" belongs only in an Aramaic family`);
+          if (!c || !/^H\d+$/.test(c.strongs) || !hebDict[c.strongs] || isAramaic(c.strongs, hebDict[c.strongs]))
+            errors.push(`${tag} ${m.strongs}: "cousin.strongs" must be a Hebrew id in the dictionary`);
+          else c.lemma = hebDict[c.strongs].lemma;
+          if (!c || typeof c.gloss !== 'string' || !c.gloss.trim()) errors.push(`${tag} ${m.strongs}: "cousin.gloss" is missing`);
+        }
+        if (f.lang === 'Aramaic' && hebDict[m.strongs] && !isAramaic(m.strongs, hebDict[m.strongs]))
+          errors.push(`${tag} ${m.strongs}: not an Aramaic word`);
         if (m.other !== undefined) {
           const o = m.other;
           if (!o || !Array.isArray(o.en) || !o.en.length || !o.en.every(e => typeof e === 'string' && e.trim()))

@@ -13,6 +13,9 @@
  *     of the family contrast: <lemma> (<tr>), <english>: here in its other sense, <gloss>, not the Hebrew
  *     <fam> family’s ‘<member gloss>’.
  *
+ * Aramaic words (parts of Ezra and Daniel) sit in families of their own (`lang: "Aramaic"`), are always called
+ * Aramaic, and a member with a true Hebrew cousin adds: ‘; its Hebrew cousin is <lemma>, <gloss>’.
+ *
  * House style of a lexicon insight:
  *   Strong's: “<strongs_def>” [<family clause>.] <insight body>
  */
@@ -36,12 +39,18 @@ export function loadDict(root) {
   };
 }
 
-/** Strong's id → { fam, members } for every Hebrew family (first family wins). */
+/** Words the dictionary does not mark ‘(Aramaic)’ although they are (names are left alone). */
+const ALSO_ARAMAIC = new Set(['H2819', 'H2869', 'H3679']);
+export function isAramaic(id, entry) {
+  return ALSO_ARAMAIC.has(id) || /^\s*\(Aramaic\)/.test(String(entry?.derivation || ''));
+}
+
+/** Strong's id → { fam, members } for every Hebrew and Aramaic family (first family wins). */
 export function loadFamilies(root) {
   const fam = JSON.parse(readFileSync(join(root, 'sources', 'word-families.json'), 'utf8'));
   const byId = new Map();
   for (const f of fam.families) {
-    if (f.lang !== 'Hebrew') continue;
+    if (f.lang !== 'Hebrew' && f.lang !== 'Aramaic') continue;
     for (const m of f.members) if (!byId.has(m.strongs)) byId.set(m.strongs, f);
   }
   return byId;
@@ -68,11 +77,11 @@ export function gloss(sense) {
     else if (!depth && /^( — |; |\. )/.test(s.slice(i, i + 3))) end = i;
   }
   s = s.slice(0, end).replace(/[.;\s]+$/, '');
-  if (/^[A-Z](?![A-Z])/.test(s)) s = s.charAt(0).toLowerCase() + s.slice(1);
+  if (/^[A-Z](?![A-Z])/.test(s) && !/^(God|Lord|Levite)\b/.test(s)) s = s.charAt(0).toLowerCase() + s.slice(1);
   return s;
 }
 
-export function famLabel(f) { return f.id.replace(/-hebrew$/, ''); }
+export function famLabel(f) { return f.id.replace(/-(hebrew|aramaic)$/, ''); }
 
 const tr = (dict, id) => simpleTr(dict[id].xlit ?? dict[id].translit);
 const COUNT = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven'];
@@ -146,7 +155,7 @@ export function familyClauses(words, dict, fams) {
     const { f, ws } = groups.get(c.group);
     if (ws.length === 1) return familyClause(ws[0].strongs, ws[0].english, dict, fams, ws[0].vs);
     const parts = ws.map(w => `${dict[w.strongs].lemma} (${tr(dict, w.strongs)}), ${w.english}`);
-    return `${parts.join(' and ')}: ${COUNT[ws.length] || ws.length} members of the Hebrew ${famLabel(f)} family meet here`;
+    return `${parts.join(' and ')}: ${COUNT[ws.length] || ws.length} members of the ${f.lang} ${famLabel(f)} family meet here`;
   });
 }
 
@@ -158,11 +167,13 @@ export function familyClause(id, english, dict, fams, vs) {
   const head = `${e.lemma} (${simpleTr(e.xlit ?? e.translit)})`;
   const os = otherSense(id, english, fams);
   if (os) return `${head}, ${english}: here in its other sense, ${os.other.gloss}, ` +
-    `not the Hebrew ${famLabel(f)} family’s ‘${gloss(memberOf(id, f).sense)}’`;
+    `not the ${f.lang} ${famLabel(f)} family’s ‘${gloss(memberOf(id, f).sense)}’`;
   const sib = pickSibling(id, f, dict, vs);
-  if (!sib) return `${head}, from the Hebrew ${famLabel(f)} family: ${english}`;
-  return `${head}, from the Hebrew ${famLabel(f)} family: ${english}; ` +
-    `it differs from its sibling ${dict[sib.strongs].lemma}, ${gloss(sib.sense)}`;
+  const c = memberOf(id, f).cousin;
+  const kin = c ? `; its Hebrew cousin is ${dict[c.strongs].lemma}, ${c.gloss}` : '';
+  if (!sib) return `${head}, from the ${f.lang} ${famLabel(f)} family: ${english}${kin}`;
+  return `${head}, from the ${f.lang} ${famLabel(f)} family: ${english}; ` +
+    `it differs from its sibling ${dict[sib.strongs].lemma}, ${gloss(sib.sense)}${kin}`;
 }
 
 /** Already named? (the lemma followed by its family phrase, or the god-names lead-in) */
@@ -171,7 +182,7 @@ export function hasClause(note, id, dict, fams) {
   const f = famOf(id, fams);
   if (!f) return true;
   // Generated clause, “meet here” clause, or a hand-written “(…: the Hebrew X family)” aside.
-  return note.includes(`Hebrew ${famLabel(f)} family`);
+  return note.includes(`${f.lang} ${famLabel(f)} family`);
 }
 
 /** Compose a draft note “<Hebrew phrase> | <note>” into the house style. */

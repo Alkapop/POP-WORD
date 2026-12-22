@@ -1,5 +1,5 @@
 {
-  "about": "Word families: one English word, several original words. Each member's anchor verse is checked by build/build-data.mjs (the WEB text must contain the member's English word), and every Strong's id must exist in the offline dictionary. Add a family here whenever a chapter meets an English word that hides more than one Greek or Hebrew word.",
+  "about": "Word families: one English word, several original words. Each member's anchor verse is checked by build/build-data.mjs (the WEB text must contain the member's English word), and every Strong's id must exist in the offline dictionary. Add a family here whenever a chapter meets an English word that hides more than one Greek or Hebrew word. Aramaic words (parts of Ezra and Daniel) have their own families; a member may name its Hebrew cousin.",
   "families": [
     {
       "id": "power",
@@ -2954,7 +2954,20 @@
           "strongs": "H6635",
           "sense": "Tsevaot — armies, hosts; ‘Yahweh of Armies’, commander of heaven's forces.",
           "anchor": "Haggai 1:2",
-          "en": "Armies", "other": {"en": ["army", "host", "hosts", "war", "warfare", "service", "company", "divisions"], "gloss": "an army, a host, or service in war"}
+          "en": "Armies",
+          "other": {
+            "en": [
+              "army",
+              "host",
+              "hosts",
+              "war",
+              "warfare",
+              "service",
+              "company",
+              "divisions"
+            ],
+            "gloss": "an army, a host, or service in war"
+          }
         },
         {
           "strongs": "H7706",
@@ -4295,14 +4308,33 @@
           "sense": "To profane — to treat a holy thing as common; also, from the sense ‘to open up’, to begin.",
           "anchor": "Exodus 31:14",
           "en": "profanes",
-          "other": { "en": ["began", "begin", "begun", "beginning", "first", "piped"], "gloss": "to begin, to open a thing up" }
+          "other": {
+            "en": [
+              "began",
+              "begin",
+              "begun",
+              "beginning",
+              "first",
+              "piped"
+            ],
+            "gloss": "to begin, to open a thing up"
+          }
         },
         {
           "strongs": "H2491",
           "sense": "Profaned, defiled — literally ‘pierced’, the slain; figuratively, a woman made common, unfit for a priest.",
           "anchor": "Leviticus 21:7",
           "en": "profane",
-          "other": { "en": ["slain", "wounded", "kill", "killed", "dead"], "gloss": "literally pierced: the slain, the fatally wounded" }
+          "other": {
+            "en": [
+              "slain",
+              "wounded",
+              "kill",
+              "killed",
+              "dead"
+            ],
+            "gloss": "literally pierced: the slain, the fatally wounded"
+          }
         },
         {
           "strongs": "H2486",
@@ -5891,7 +5923,13 @@
           "sense": "חוּל (chul) — to writhe, to be in anguish; trembling that twists the body like labour pains.",
           "anchor": "Deuteronomy 2:25",
           "en": "anguish",
-          "other": { "en": ["waited", "wait"], "gloss": "to stay in suspense, to wait" }
+          "other": {
+            "en": [
+              "waited",
+              "wait"
+            ],
+            "gloss": "to stay in suspense, to wait"
+          }
         },
         {
           "strongs": "H2648",
@@ -6523,7 +6561,16 @@
           "sense": "To uncover — to lay bare; also to reveal, and to go into exile.",
           "anchor": "Leviticus 18:6",
           "en": "uncover",
-          "other": { "en": ["carried", "captiv", "depart", "exile", "went into captivity"], "gloss": "to go into exile, to be carried away" }
+          "other": {
+            "en": [
+              "carried",
+              "captiv",
+              "depart",
+              "exile",
+              "went into captivity"
+            ],
+            "gloss": "to go into exile, to be carried away"
+          }
         },
         {
           "strongs": "H6168",
@@ -6626,7 +6673,19 @@
           "sense": "To grumble, murmur; also to lodge, stay overnight.",
           "anchor": "Exodus 15:24",
           "en": "murmured",
-          "other": { "en": ["stay", "stayed", "lodge", "lodged", "camp", "camped", "remain", "spent the night"], "gloss": "to lodge, to stay the night" }
+          "other": {
+            "en": [
+              "stay",
+              "stayed",
+              "lodge",
+              "lodged",
+              "camp",
+              "camped",
+              "remain",
+              "spent the night"
+            ],
+            "gloss": "to lodge, to stay the night"
+          }
         },
         {
           "strongs": "H8519",
@@ -11145,6 +11204,1930 @@
           "sense": "מְכוֹנָה (mekonah) — a base, a stand that carries something.",
           "anchor": "1 Kings 7:27",
           "en": "bases"
+        }
+      ]
+    },
+    {
+      "id": "god-aramaic",
+      "name": "God (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "God",
+        "Most High",
+        "Lord"
+      ],
+      "intro": "Ezra’s Aramaic passages are letters and court records, so God is spoken of in the empire’s language: אֱלָהּ (elahh), ‘God’, often ‘the God of heaven’ or ‘the God of Israel’.",
+      "members": [
+        {
+          "strongs": "H426",
+          "sense": "God. The everyday Aramaic word, used for the God of Israel and for gods generally.",
+          "anchor": "Ezra 4:24",
+          "en": "God",
+          "cousin": {
+            "strongs": "H433",
+            "gloss": "God"
+          }
+        },
+        {
+          "strongs": "H5943",
+          "sense": "The Most High. The one above all.",
+          "anchor": "Daniel 4:17",
+          "en": "Most High",
+          "cousin": {
+            "strongs": "H5945",
+            "gloss": "the Most High"
+          }
+        },
+        {
+          "strongs": "H4756",
+          "sense": "Lord, master.",
+          "anchor": "Daniel 5:23",
+          "en": "Lord"
+        }
+      ]
+    },
+    {
+      "id": "rule-aramaic",
+      "name": "Rule & Kingship (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "king",
+        "reign",
+        "ruled",
+        "governor"
+      ],
+      "intro": "The letters in Ezra are full of thrones. These words separate the king, his reign, those who hold power and the governor of a province.",
+      "members": [
+        {
+          "strongs": "H4430",
+          "sense": "A king.",
+          "anchor": "Ezra 4:8",
+          "en": "king",
+          "cousin": {
+            "strongs": "H4428",
+            "gloss": "a king"
+          }
+        },
+        {
+          "strongs": "H4437",
+          "sense": "Kingship: a reign or a kingdom.",
+          "anchor": "Ezra 4:24",
+          "en": "reign",
+          "cousin": {
+            "strongs": "H4438",
+            "gloss": "reign, kingdom"
+          }
+        },
+        {
+          "strongs": "H7990",
+          "sense": "Having power: one who rules or has authority.",
+          "anchor": "Ezra 4:20",
+          "en": "ruled",
+          "cousin": {
+            "strongs": "H7989",
+            "gloss": "a ruler"
+          }
+        },
+        {
+          "strongs": "H6347",
+          "sense": "A governor, the head of a province.",
+          "anchor": "Ezra 5:3",
+          "en": "governor",
+          "cousin": {
+            "strongs": "H6346",
+            "gloss": "a governor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "decree-aramaic",
+      "name": "Decree, Law & Command (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "decree",
+        "commandment",
+        "law",
+        "answer",
+        "word",
+        "make"
+      ],
+      "intro": "A decree, a law, an answer and a command are different things in the Persian court, and the Aramaic keeps them apart.",
+      "members": [
+        {
+          "strongs": "H2942",
+          "sense": "A decree or order: a decision that has been issued.",
+          "anchor": "Ezra 5:3",
+          "en": "decree",
+          "cousin": {
+            "strongs": "H2940",
+            "gloss": "taste, judgement"
+          }
+        },
+        {
+          "strongs": "H2941",
+          "sense": "A command, a judicial sentence.",
+          "anchor": "Ezra 6:14",
+          "en": "commandment",
+          "cousin": {
+            "strongs": "H2940",
+            "gloss": "taste, judgement"
+          }
+        },
+        {
+          "strongs": "H1882",
+          "sense": "A law or royal edict.",
+          "anchor": "Ezra 7:12",
+          "en": "law",
+          "cousin": {
+            "strongs": "H1881",
+            "gloss": "a royal edict"
+          }
+        },
+        {
+          "strongs": "H6600",
+          "sense": "A reply or official word.",
+          "anchor": "Ezra 4:17",
+          "en": "answer",
+          "cousin": {
+            "strongs": "H6599",
+            "gloss": "a sentence, an edict"
+          }
+        },
+        {
+          "strongs": "H3983",
+          "sense": "A spoken order: what someone has said with authority.",
+          "anchor": "Ezra 6:9",
+          "en": "word",
+          "cousin": {
+            "strongs": "H3982",
+            "gloss": "a word of command"
+          }
+        },
+        {
+          "strongs": "H7761",
+          "sense": "To put or set: with ‘decree’ it means to issue one.",
+          "anchor": "Ezra 4:21",
+          "en": "make",
+          "cousin": {
+            "strongs": "H7760",
+            "gloss": "to put, set"
+          }
+        }
+      ]
+    },
+    {
+      "id": "letter-aramaic",
+      "name": "Letters, Scrolls & Writing (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "letter",
+        "copy",
+        "write",
+        "written",
+        "book",
+        "scroll",
+        "record",
+        "scribe"
+      ],
+      "intro": "The building stopped and started again on paper. These words name the letter, the copy, the writing, the book, the scroll, the record and the scribe.",
+      "members": [
+        {
+          "strongs": "H104",
+          "sense": "A letter sent by courier.",
+          "anchor": "Ezra 4:8",
+          "en": "letter",
+          "cousin": {
+            "strongs": "H107",
+            "gloss": "a letter"
+          }
+        },
+        {
+          "strongs": "H5407",
+          "sense": "A written dispatch.",
+          "anchor": "Ezra 4:18",
+          "en": "letter",
+          "cousin": {
+            "strongs": "H5406",
+            "gloss": "a letter"
+          }
+        },
+        {
+          "strongs": "H6573",
+          "sense": "A copy of a document.",
+          "anchor": "Ezra 4:11",
+          "en": "copy",
+          "cousin": {
+            "strongs": "H6572",
+            "gloss": "a copy"
+          }
+        },
+        {
+          "strongs": "H3790",
+          "sense": "To write.",
+          "anchor": "Ezra 5:10",
+          "en": "write",
+          "cousin": {
+            "strongs": "H3789",
+            "gloss": "to write"
+          }
+        },
+        {
+          "strongs": "H3792",
+          "sense": "What is written: a writing or prescription.",
+          "anchor": "Ezra 6:18",
+          "en": "written",
+          "cousin": {
+            "strongs": "H3791",
+            "gloss": "a writing"
+          }
+        },
+        {
+          "strongs": "H5609",
+          "sense": "A book or written roll of records.",
+          "anchor": "Ezra 4:15",
+          "en": "book",
+          "cousin": {
+            "strongs": "H5612",
+            "gloss": "a book"
+          }
+        },
+        {
+          "strongs": "H4040",
+          "sense": "A scroll.",
+          "anchor": "Ezra 6:2",
+          "en": "scroll",
+          "cousin": {
+            "strongs": "H4039",
+            "gloss": "a scroll"
+          }
+        },
+        {
+          "strongs": "H1799",
+          "sense": "A memorandum, something written so that it is remembered.",
+          "anchor": "Ezra 6:2",
+          "en": "record",
+          "cousin": {
+            "strongs": "H2146",
+            "gloss": "a memorial"
+          }
+        },
+        {
+          "strongs": "H5613",
+          "sense": "A scribe or secretary.",
+          "anchor": "Ezra 4:8",
+          "en": "scribe",
+          "cousin": {
+            "strongs": "H5608",
+            "gloss": "to count, to recount"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build-aramaic",
+      "name": "Building, Walls & Foundations (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "build",
+        "building",
+        "finish",
+        "foundations",
+        "walls",
+        "wall",
+        "stones",
+        "timber",
+        "course"
+      ],
+      "intro": "The quarrel in Ezra 4–6 is about a building. The Aramaic has separate words for building, finishing, foundations, two kinds of wall, stone and timber.",
+      "members": [
+        {
+          "strongs": "H1124",
+          "sense": "To build.",
+          "anchor": "Ezra 5:2",
+          "en": "build",
+          "cousin": {
+            "strongs": "H1129",
+            "gloss": "to build"
+          }
+        },
+        {
+          "strongs": "H1147",
+          "sense": "A building, the structure itself.",
+          "anchor": "Ezra 5:4",
+          "en": "building",
+          "cousin": {
+            "strongs": "H1146",
+            "gloss": "a structure"
+          }
+        },
+        {
+          "strongs": "H3635",
+          "sense": "To complete.",
+          "anchor": "Ezra 5:3",
+          "en": "finish",
+          "cousin": {
+            "strongs": "H3634",
+            "gloss": "to make complete"
+          }
+        },
+        {
+          "strongs": "H787",
+          "sense": "A foundation.",
+          "anchor": "Ezra 4:12",
+          "en": "foundations"
+        },
+        {
+          "strongs": "H7792",
+          "sense": "A city wall.",
+          "anchor": "Ezra 4:12",
+          "en": "walls",
+          "cousin": {
+            "strongs": "H7791",
+            "gloss": "a wall"
+          }
+        },
+        {
+          "strongs": "H846",
+          "sense": "The structure or wall being raised; its exact sense is debated.",
+          "anchor": "Ezra 5:3",
+          "en": "wall"
+        },
+        {
+          "strongs": "H3797",
+          "sense": "A wall of a house.",
+          "anchor": "Ezra 5:8",
+          "en": "walls",
+          "cousin": {
+            "strongs": "H3796",
+            "gloss": "a wall"
+          }
+        },
+        {
+          "strongs": "H69",
+          "sense": "A stone.",
+          "anchor": "Ezra 5:8",
+          "en": "stones",
+          "cousin": {
+            "strongs": "H68",
+            "gloss": "a stone"
+          }
+        },
+        {
+          "strongs": "H636",
+          "sense": "Wood, timber.",
+          "anchor": "Ezra 5:8",
+          "en": "timber",
+          "cousin": {
+            "strongs": "H6086",
+            "gloss": "a tree, wood"
+          }
+        },
+        {
+          "strongs": "H5073",
+          "sense": "A layer or course of building material.",
+          "anchor": "Ezra 6:4",
+          "en": "course"
+        }
+      ]
+    },
+    {
+      "id": "house-aramaic",
+      "name": "House, Temple & Dwelling (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "house",
+        "temple",
+        "palace",
+        "habitation",
+        "dwell",
+        "live"
+      ],
+      "intro": "‘God’s house’ and ‘the temple’ are two words here, and there are others for a palace and for the place where God dwells.",
+      "members": [
+        {
+          "strongs": "H1005",
+          "sense": "A house; God’s house, or a household.",
+          "anchor": "Ezra 4:24",
+          "en": "house",
+          "cousin": {
+            "strongs": "H1004",
+            "gloss": "a house"
+          }
+        },
+        {
+          "strongs": "H1965",
+          "sense": "A palace or temple, a great building.",
+          "anchor": "Ezra 5:14",
+          "en": "temple",
+          "cousin": {
+            "strongs": "H1964",
+            "gloss": "a palace, temple"
+          }
+        },
+        {
+          "strongs": "H1001",
+          "sense": "A fortress or palace.",
+          "anchor": "Ezra 6:2",
+          "en": "palace",
+          "cousin": {
+            "strongs": "H1002",
+            "gloss": "a fortress, palace"
+          }
+        },
+        {
+          "strongs": "H4907",
+          "sense": "A dwelling place.",
+          "anchor": "Ezra 7:15",
+          "en": "habitation",
+          "cousin": {
+            "strongs": "H4908",
+            "gloss": "a dwelling, tabernacle"
+          }
+        },
+        {
+          "strongs": "H7932",
+          "sense": "To cause to dwell, to settle.",
+          "anchor": "Ezra 6:12",
+          "en": "dwell",
+          "cousin": {
+            "strongs": "H7931",
+            "gloss": "to dwell"
+          }
+        },
+        {
+          "strongs": "H3488",
+          "sense": "To sit or to live somewhere.",
+          "anchor": "Ezra 4:17",
+          "en": "live",
+          "cousin": {
+            "strongs": "H3427",
+            "gloss": "to sit, to live"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work-aramaic",
+      "name": "Work & Service (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "done",
+        "work",
+        "servants",
+        "service",
+        "laborers"
+      ],
+      "intro": "Work, servants and the service of God are named with these words.",
+      "members": [
+        {
+          "strongs": "H5648",
+          "sense": "To do, to make.",
+          "anchor": "Ezra 6:12",
+          "en": "done",
+          "cousin": {
+            "strongs": "H5647",
+            "gloss": "to work, to serve"
+          }
+        },
+        {
+          "strongs": "H5673",
+          "sense": "Work, a task.",
+          "anchor": "Ezra 4:24",
+          "en": "work",
+          "cousin": {
+            "strongs": "H5656",
+            "gloss": "labour, service"
+          }
+        },
+        {
+          "strongs": "H5649",
+          "sense": "A servant.",
+          "anchor": "Ezra 4:11",
+          "en": "servants",
+          "cousin": {
+            "strongs": "H5650",
+            "gloss": "a servant"
+          }
+        },
+        {
+          "strongs": "H6402",
+          "sense": "Worship, religious service.",
+          "anchor": "Ezra 7:19",
+          "en": "service"
+        },
+        {
+          "strongs": "H6399",
+          "sense": "One who serves or worships, here a worker attached to God’s house.",
+          "anchor": "Ezra 7:24",
+          "en": "laborers"
+        }
+      ]
+    },
+    {
+      "id": "prophet-aramaic",
+      "name": "Prophets & Prophesying (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "prophet",
+        "prophesied",
+        "prophesying"
+      ],
+      "intro": "Two prophets get the building going again. Aramaic names the man, the act and the message.",
+      "members": [
+        {
+          "strongs": "H5029",
+          "sense": "A prophet.",
+          "anchor": "Ezra 5:1",
+          "en": "prophet",
+          "cousin": {
+            "strongs": "H5030",
+            "gloss": "a prophet"
+          }
+        },
+        {
+          "strongs": "H5013",
+          "sense": "To prophesy.",
+          "anchor": "Ezra 5:1",
+          "en": "prophesied",
+          "cousin": {
+            "strongs": "H5012",
+            "gloss": "to prophesy"
+          }
+        },
+        {
+          "strongs": "H5017",
+          "sense": "A prophesying, the inspired message.",
+          "anchor": "Ezra 6:14",
+          "en": "prophesying",
+          "cousin": {
+            "strongs": "H5016",
+            "gloss": "a prophecy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people-aramaic",
+      "name": "People, Nations & Men (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "people",
+        "nations",
+        "men",
+        "children",
+        "son"
+      ],
+      "intro": "A people, a nation, a man and a son are separate words.",
+      "members": [
+        {
+          "strongs": "H5972",
+          "sense": "A people.",
+          "anchor": "Ezra 5:12",
+          "en": "people",
+          "cousin": {
+            "strongs": "H5971",
+            "gloss": "a people"
+          }
+        },
+        {
+          "strongs": "H524",
+          "sense": "A nation or community.",
+          "anchor": "Ezra 4:10",
+          "en": "nations",
+          "cousin": {
+            "strongs": "H523",
+            "gloss": "a tribe, people"
+          }
+        },
+        {
+          "strongs": "H606",
+          "sense": "A man, a human being.",
+          "anchor": "Ezra 4:11",
+          "en": "men",
+          "cousin": {
+            "strongs": "H582",
+            "gloss": "a mortal man"
+          }
+        },
+        {
+          "strongs": "H1400",
+          "sense": "A man as an individual, often a strong man.",
+          "anchor": "Ezra 4:21",
+          "en": "men",
+          "cousin": {
+            "strongs": "H1399",
+            "gloss": "a man"
+          }
+        },
+        {
+          "strongs": "H1123",
+          "sense": "Sons, children.",
+          "anchor": "Ezra 6:16",
+          "en": "children",
+          "cousin": {
+            "strongs": "H1121",
+            "gloss": "a son"
+          }
+        },
+        {
+          "strongs": "H1247",
+          "sense": "A son or descendant.",
+          "anchor": "Ezra 5:1",
+          "en": "son",
+          "cousin": {
+            "strongs": "H1248",
+            "gloss": "a son"
+          }
+        }
+      ]
+    },
+    {
+      "id": "offering-aramaic",
+      "name": "Offerings & the Altar (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "sacrifices",
+        "offer",
+        "burnt offerings",
+        "meal offerings",
+        "drink offerings",
+        "altar",
+        "sin offering",
+        "pleasant"
+      ],
+      "intro": "The offerings of the rebuilt house are written in the king’s Aramaic, and match the Hebrew of Leviticus word for word.",
+      "members": [
+        {
+          "strongs": "H1685",
+          "sense": "A sacrifice.",
+          "anchor": "Ezra 6:3",
+          "en": "sacrifices",
+          "cousin": {
+            "strongs": "H2077",
+            "gloss": "a sacrifice"
+          }
+        },
+        {
+          "strongs": "H1684",
+          "sense": "To sacrifice.",
+          "anchor": "Ezra 6:3",
+          "en": "offer",
+          "cousin": {
+            "strongs": "H2076",
+            "gloss": "to sacrifice"
+          }
+        },
+        {
+          "strongs": "H5928",
+          "sense": "A burnt offering, that which goes up.",
+          "anchor": "Ezra 6:9",
+          "en": "burnt offerings",
+          "cousin": {
+            "strongs": "H5930",
+            "gloss": "a burnt offering"
+          }
+        },
+        {
+          "strongs": "H4504",
+          "sense": "A grain offering, a gift.",
+          "anchor": "Ezra 7:17",
+          "en": "meal offerings",
+          "cousin": {
+            "strongs": "H4503",
+            "gloss": "a gift, meal offering"
+          }
+        },
+        {
+          "strongs": "H5261",
+          "sense": "A drink offering, poured out.",
+          "anchor": "Ezra 7:17",
+          "en": "drink offerings",
+          "cousin": {
+            "strongs": "H5262",
+            "gloss": "a drink offering"
+          }
+        },
+        {
+          "strongs": "H4056",
+          "sense": "An altar.",
+          "anchor": "Ezra 7:17",
+          "en": "altar",
+          "cousin": {
+            "strongs": "H4196",
+            "gloss": "an altar"
+          }
+        },
+        {
+          "strongs": "H2409",
+          "sense": "An offering for sin.",
+          "anchor": "Ezra 6:17",
+          "en": "sin offering",
+          "cousin": {
+            "strongs": "H2403",
+            "gloss": "sin, sin offering"
+          }
+        },
+        {
+          "strongs": "H7127",
+          "sense": "To bring near, to present.",
+          "anchor": "Ezra 7:17",
+          "en": "offer",
+          "cousin": {
+            "strongs": "H7126",
+            "gloss": "to bring near"
+          }
+        },
+        {
+          "strongs": "H5208",
+          "sense": "Soothing, pleasing: said of the smoke that goes up to God.",
+          "anchor": "Ezra 6:10",
+          "en": "pleasant",
+          "cousin": {
+            "strongs": "H5207",
+            "gloss": "a pleasing aroma"
+          }
+        }
+      ]
+    },
+    {
+      "id": "animal-aramaic",
+      "name": "Animals for the Altar (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "bulls",
+        "rams",
+        "lambs",
+        "male goats",
+        "goats"
+      ],
+      "intro": "The animals are listed one by one.",
+      "members": [
+        {
+          "strongs": "H8450",
+          "sense": "A bull.",
+          "anchor": "Ezra 6:9",
+          "en": "bulls",
+          "cousin": {
+            "strongs": "H7794",
+            "gloss": "an ox, a bull"
+          }
+        },
+        {
+          "strongs": "H1798",
+          "sense": "A male sheep.",
+          "anchor": "Ezra 6:9",
+          "en": "rams",
+          "cousin": {
+            "strongs": "H2145",
+            "gloss": "a male"
+          }
+        },
+        {
+          "strongs": "H563",
+          "sense": "A lamb.",
+          "anchor": "Ezra 6:9",
+          "en": "lambs"
+        },
+        {
+          "strongs": "H6841",
+          "sense": "A male goat.",
+          "anchor": "Ezra 6:17",
+          "en": "male goats",
+          "cousin": {
+            "strongs": "H6842",
+            "gloss": "a male goat"
+          }
+        },
+        {
+          "strongs": "H5796",
+          "sense": "A goat.",
+          "anchor": "Ezra 6:17",
+          "en": "goats",
+          "cousin": {
+            "strongs": "H5795",
+            "gloss": "a goat"
+          }
+        }
+      ]
+    },
+    {
+      "id": "priest-aramaic",
+      "name": "Priests, Levites & Temple Staff (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "priests",
+        "Levites",
+        "divisions",
+        "courses",
+        "singers",
+        "gatekeepers",
+        "temple servants"
+      ],
+      "intro": "Who serves in God’s house, by name and by order.",
+      "members": [
+        {
+          "strongs": "H3549",
+          "sense": "A priest.",
+          "anchor": "Ezra 6:9",
+          "en": "priests",
+          "cousin": {
+            "strongs": "H3548",
+            "gloss": "a priest"
+          }
+        },
+        {
+          "strongs": "H3879",
+          "sense": "A Levite.",
+          "anchor": "Ezra 6:16",
+          "en": "Levites",
+          "cousin": {
+            "strongs": "H3881",
+            "gloss": "a Levite"
+          }
+        },
+        {
+          "strongs": "H6392",
+          "sense": "A division, the priests’ groups.",
+          "anchor": "Ezra 6:18",
+          "en": "divisions",
+          "cousin": {
+            "strongs": "H6391",
+            "gloss": "a division"
+          }
+        },
+        {
+          "strongs": "H4255",
+          "sense": "A course or rota of the Levites.",
+          "anchor": "Ezra 6:18",
+          "en": "courses",
+          "cousin": {
+            "strongs": "H4256",
+            "gloss": "a division, course"
+          }
+        },
+        {
+          "strongs": "H2171",
+          "sense": "A musician who sings or plays.",
+          "anchor": "Ezra 7:24",
+          "en": "singers",
+          "cousin": {
+            "strongs": "H2167",
+            "gloss": "to make music"
+          }
+        },
+        {
+          "strongs": "H8652",
+          "sense": "A doorkeeper.",
+          "anchor": "Ezra 7:24",
+          "en": "gatekeepers"
+        },
+        {
+          "strongs": "H5412",
+          "sense": "The Nethinim, those ‘given’ to serve the house.",
+          "anchor": "Ezra 7:24",
+          "en": "temple servants",
+          "cousin": {
+            "strongs": "H5411",
+            "gloss": "the temple servants"
+          }
+        }
+      ]
+    },
+    {
+      "id": "treasure-aramaic",
+      "name": "Silver, Gold & Treasure (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "silver",
+        "gold",
+        "treasure",
+        "goods",
+        "expenses"
+      ],
+      "intro": "What is carried, stored and spent for God’s house.",
+      "members": [
+        {
+          "strongs": "H3702",
+          "sense": "Silver; money.",
+          "anchor": "Ezra 5:14",
+          "en": "silver",
+          "cousin": {
+            "strongs": "H3701",
+            "gloss": "silver, money"
+          }
+        },
+        {
+          "strongs": "H1722",
+          "sense": "Gold.",
+          "anchor": "Ezra 5:14",
+          "en": "gold",
+          "cousin": {
+            "strongs": "H2091",
+            "gloss": "gold"
+          }
+        },
+        {
+          "strongs": "H1596",
+          "sense": "A treasury, what is stored up.",
+          "anchor": "Ezra 5:17",
+          "en": "treasure",
+          "cousin": {
+            "strongs": "H1595",
+            "gloss": "treasure"
+          }
+        },
+        {
+          "strongs": "H5232",
+          "sense": "Wealth, property.",
+          "anchor": "Ezra 6:8",
+          "en": "goods",
+          "cousin": {
+            "strongs": "H5233",
+            "gloss": "riches"
+          }
+        },
+        {
+          "strongs": "H5313",
+          "sense": "The outlay, what goes out to pay for something.",
+          "anchor": "Ezra 6:4",
+          "en": "expenses"
+        }
+      ]
+    },
+    {
+      "id": "tax-aramaic",
+      "name": "Tribute, Custom & Toll (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "tribute",
+        "custom",
+        "toll"
+      ],
+      "intro": "Three kinds of revenue the enemies say the king will lose.",
+      "members": [
+        {
+          "strongs": "H4061",
+          "sense": "A fixed tax or tribute.",
+          "anchor": "Ezra 4:13",
+          "en": "tribute",
+          "cousin": {
+            "strongs": "H4060",
+            "gloss": "a measure, a tax"
+          }
+        },
+        {
+          "strongs": "H1093",
+          "sense": "A duty on goods that are consumed.",
+          "anchor": "Ezra 4:13",
+          "en": "custom"
+        },
+        {
+          "strongs": "H1983",
+          "sense": "A toll paid on the road.",
+          "anchor": "Ezra 4:13",
+          "en": "toll"
+        }
+      ]
+    },
+    {
+      "id": "judge-aramaic",
+      "name": "Judges, Judgement & Penalties (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "magistrates",
+        "judges",
+        "judge",
+        "judgment",
+        "death",
+        "banishment",
+        "confiscation",
+        "imprisonment"
+      ],
+      "intro": "Ezra is given courts, and the penalties are named one by one.",
+      "members": [
+        {
+          "strongs": "H8200",
+          "sense": "A magistrate, one who decides cases.",
+          "anchor": "Ezra 7:25",
+          "en": "magistrates",
+          "cousin": {
+            "strongs": "H8199",
+            "gloss": "to judge"
+          }
+        },
+        {
+          "strongs": "H1782",
+          "sense": "A judge.",
+          "anchor": "Ezra 7:25",
+          "en": "judges",
+          "cousin": {
+            "strongs": "H1781",
+            "gloss": "a judge"
+          }
+        },
+        {
+          "strongs": "H1778",
+          "sense": "To judge.",
+          "anchor": "Ezra 7:25",
+          "en": "judge",
+          "cousin": {
+            "strongs": "H1777",
+            "gloss": "to judge, to plead a cause"
+          }
+        },
+        {
+          "strongs": "H1780",
+          "sense": "A judgement or sentence.",
+          "anchor": "Ezra 7:26",
+          "en": "judgment",
+          "cousin": {
+            "strongs": "H1779",
+            "gloss": "judgement"
+          }
+        },
+        {
+          "strongs": "H4193",
+          "sense": "Death.",
+          "anchor": "Ezra 7:26",
+          "en": "death",
+          "cousin": {
+            "strongs": "H4194",
+            "gloss": "death"
+          }
+        },
+        {
+          "strongs": "H8332",
+          "sense": "Uprooting: banishment.",
+          "anchor": "Ezra 7:26",
+          "en": "banishment",
+          "cousin": {
+            "strongs": "H8327",
+            "gloss": "to root out"
+          }
+        },
+        {
+          "strongs": "H6065",
+          "sense": "A fine or seizure of property.",
+          "anchor": "Ezra 7:26",
+          "en": "confiscation",
+          "cousin": {
+            "strongs": "H6066",
+            "gloss": "a fine"
+          }
+        },
+        {
+          "strongs": "H613",
+          "sense": "Bonds, imprisonment.",
+          "anchor": "Ezra 7:26",
+          "en": "imprisonment",
+          "cousin": {
+            "strongs": "H612",
+            "gloss": "a bond"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rebel-aramaic",
+      "name": "Rebellion & Revolt (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "rebellious",
+        "rebellion",
+        "revolts",
+        "insurrection"
+      ],
+      "intro": "The charge against Jerusalem uses several words, and the charge is what the king acts on.",
+      "members": [
+        {
+          "strongs": "H4779",
+          "sense": "Rebellious.",
+          "anchor": "Ezra 4:12",
+          "en": "rebellious",
+          "cousin": {
+            "strongs": "H4780",
+            "gloss": "rebelliousness"
+          }
+        },
+        {
+          "strongs": "H4776",
+          "sense": "A rebellion.",
+          "anchor": "Ezra 4:19",
+          "en": "rebellion",
+          "cousin": {
+            "strongs": "H4777",
+            "gloss": "rebellion"
+          }
+        },
+        {
+          "strongs": "H849",
+          "sense": "Sedition, stirring up revolt.",
+          "anchor": "Ezra 4:19",
+          "en": "revolts"
+        },
+        {
+          "strongs": "H5376",
+          "sense": "To lift oneself up, to rise against.",
+          "anchor": "Ezra 4:19",
+          "en": "insurrection",
+          "cousin": {
+            "strongs": "H5375",
+            "gloss": "to lift"
+          }
+        }
+      ]
+    },
+    {
+      "id": "anger-aramaic",
+      "name": "Provoking & Wrath (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "provoked",
+        "wrath"
+      ],
+      "intro": "Why the first house fell, and what the king wishes to avoid.",
+      "members": [
+        {
+          "strongs": "H7265",
+          "sense": "To provoke to anger.",
+          "anchor": "Ezra 5:12",
+          "en": "provoked",
+          "cousin": {
+            "strongs": "H7264",
+            "gloss": "to tremble, to rage"
+          }
+        },
+        {
+          "strongs": "H7109",
+          "sense": "Wrath.",
+          "anchor": "Ezra 7:23",
+          "en": "wrath",
+          "cousin": {
+            "strongs": "H7110",
+            "gloss": "wrath"
+          }
+        }
+      ]
+    },
+    {
+      "id": "know-aramaic",
+      "name": "Knowing, Searching & Finding (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "known",
+        "search",
+        "found",
+        "asked",
+        "careful"
+      ],
+      "intro": "Kings are told things, archives are searched and documents are found.",
+      "members": [
+        {
+          "strongs": "H3046",
+          "sense": "To know; ‘be it known’.",
+          "anchor": "Ezra 4:12",
+          "en": "known",
+          "cousin": {
+            "strongs": "H3045",
+            "gloss": "to know"
+          }
+        },
+        {
+          "strongs": "H1240",
+          "sense": "To search, to investigate.",
+          "anchor": "Ezra 4:15",
+          "en": "search",
+          "cousin": {
+            "strongs": "H1239",
+            "gloss": "to seek out, to inspect"
+          }
+        },
+        {
+          "strongs": "H7912",
+          "sense": "To find. It looks like the Hebrew שָׁכַח, ‘to forget’, but in Aramaic it means ‘to find’.",
+          "anchor": "Ezra 6:2",
+          "en": "found"
+        },
+        {
+          "strongs": "H7593",
+          "sense": "To ask.",
+          "anchor": "Ezra 5:9",
+          "en": "asked",
+          "cousin": {
+            "strongs": "H7592",
+            "gloss": "to ask"
+          }
+        },
+        {
+          "strongs": "H2095",
+          "sense": "Warned, on one’s guard.",
+          "anchor": "Ezra 4:22",
+          "en": "careful",
+          "cousin": {
+            "strongs": "H2094",
+            "gloss": "to warn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exile-aramaic",
+      "name": "Carried Away & Captivity (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "carried",
+        "captivity"
+      ],
+      "intro": "The word for what Babylon did, and the word for those it was done to.",
+      "members": [
+        {
+          "strongs": "H1541",
+          "sense": "To uncover, and so to strip a land and carry its people away.",
+          "anchor": "Ezra 5:12",
+          "en": "carried",
+          "cousin": {
+            "strongs": "H1540",
+            "gloss": "to uncover, to go into exile"
+          }
+        },
+        {
+          "strongs": "H1547",
+          "sense": "Exile, the exiles.",
+          "anchor": "Ezra 6:16",
+          "en": "captivity",
+          "cousin": {
+            "strongs": "H1546",
+            "gloss": "exile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "time-aramaic",
+      "name": "Days, Months, Years & Ages (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "day",
+        "month",
+        "year",
+        "time",
+        "past"
+      ],
+      "intro": "The dates in these chapters are exact.",
+      "members": [
+        {
+          "strongs": "H3118",
+          "sense": "A day.",
+          "anchor": "Ezra 6:9",
+          "en": "day",
+          "cousin": {
+            "strongs": "H3117",
+            "gloss": "a day"
+          }
+        },
+        {
+          "strongs": "H3393",
+          "sense": "A month.",
+          "anchor": "Ezra 6:15",
+          "en": "month",
+          "cousin": {
+            "strongs": "H3391",
+            "gloss": "a month"
+          }
+        },
+        {
+          "strongs": "H8140",
+          "sense": "A year.",
+          "anchor": "Ezra 4:24",
+          "en": "year",
+          "cousin": {
+            "strongs": "H8141",
+            "gloss": "a year"
+          }
+        },
+        {
+          "strongs": "H2166",
+          "sense": "A set time.",
+          "anchor": "Ezra 5:3",
+          "en": "time",
+          "cousin": {
+            "strongs": "H2165",
+            "gloss": "an appointed time"
+          }
+        },
+        {
+          "strongs": "H5957",
+          "sense": "A remote age, past or future: ‘of old’ or ‘for ever’.",
+          "anchor": "Ezra 4:15",
+          "en": "past",
+          "cousin": {
+            "strongs": "H5769",
+            "gloss": "long ages, for ever"
+          }
+        }
+      ]
+    },
+    {
+      "id": "come-aramaic",
+      "name": "Coming, Going & Bringing (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "came",
+        "went",
+        "go",
+        "brought",
+        "took",
+        "laid",
+        "returned",
+        "rose"
+      ],
+      "intro": "Movement words: who comes, who goes, what is carried and put down.",
+      "members": [
+        {
+          "strongs": "H858",
+          "sense": "To come.",
+          "anchor": "Ezra 5:3",
+          "en": "came",
+          "cousin": {
+            "strongs": "H857",
+            "gloss": "to come"
+          }
+        },
+        {
+          "strongs": "H236",
+          "sense": "To go.",
+          "anchor": "Ezra 4:23",
+          "en": "went",
+          "cousin": {
+            "strongs": "H235",
+            "gloss": "to go away"
+          }
+        },
+        {
+          "strongs": "H1946",
+          "sense": "To go, to proceed.",
+          "anchor": "Ezra 7:13",
+          "en": "go",
+          "cousin": {
+            "strongs": "H1980",
+            "gloss": "to walk, to go"
+          }
+        },
+        {
+          "strongs": "H2987",
+          "sense": "To bring, to carry.",
+          "anchor": "Ezra 5:14",
+          "en": "brought",
+          "cousin": {
+            "strongs": "H2986",
+            "gloss": "to bring"
+          }
+        },
+        {
+          "strongs": "H5312",
+          "sense": "To go out; to take out.",
+          "anchor": "Ezra 5:14",
+          "en": "took"
+        },
+        {
+          "strongs": "H5182",
+          "sense": "To come down; to deposit.",
+          "anchor": "Ezra 6:1",
+          "en": "laid",
+          "cousin": {
+            "strongs": "H5181",
+            "gloss": "to go down"
+          }
+        },
+        {
+          "strongs": "H8421",
+          "sense": "To return; to give back an answer.",
+          "anchor": "Ezra 5:11",
+          "en": "returned",
+          "cousin": {
+            "strongs": "H7725",
+            "gloss": "to turn back"
+          }
+        },
+        {
+          "strongs": "H6966",
+          "sense": "To rise, to set up.",
+          "anchor": "Ezra 5:2",
+          "en": "rose",
+          "cousin": {
+            "strongs": "H6965",
+            "gloss": "to rise"
+          }
+        }
+      ]
+    },
+    {
+      "id": "say-aramaic",
+      "name": "Saying & Reading (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "said",
+        "read"
+      ],
+      "intro": "Speech and reading aloud.",
+      "members": [
+        {
+          "strongs": "H560",
+          "sense": "To say.",
+          "anchor": "Ezra 5:9",
+          "en": "said",
+          "cousin": {
+            "strongs": "H559",
+            "gloss": "to say"
+          }
+        },
+        {
+          "strongs": "H7123",
+          "sense": "To call out, to read aloud.",
+          "anchor": "Ezra 4:18",
+          "en": "read",
+          "cousin": {
+            "strongs": "H7121",
+            "gloss": "to call, to read"
+          }
+        }
+      ]
+    },
+    {
+      "id": "earth-aramaic",
+      "name": "Heaven & Earth (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "heaven",
+        "earth"
+      ],
+      "intro": "‘The God of heaven and earth’.",
+      "members": [
+        {
+          "strongs": "H8065",
+          "sense": "Heaven, the sky.",
+          "anchor": "Ezra 5:11",
+          "en": "heaven",
+          "cousin": {
+            "strongs": "H8064",
+            "gloss": "heaven"
+          }
+        },
+        {
+          "strongs": "H772",
+          "sense": "The earth; low.",
+          "anchor": "Ezra 5:11",
+          "en": "earth",
+          "cousin": {
+            "strongs": "H776",
+            "gloss": "earth, land"
+          }
+        }
+      ]
+    },
+    {
+      "id": "provision-aramaic",
+      "name": "Wheat, Salt, Wine & Oil (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "wheat",
+        "salt",
+        "eat",
+        "wine",
+        "oil"
+      ],
+      "intro": "The daily supplies of the altar.",
+      "members": [
+        {
+          "strongs": "H2591",
+          "sense": "Wheat.",
+          "anchor": "Ezra 6:9",
+          "en": "wheat",
+          "cousin": {
+            "strongs": "H2406",
+            "gloss": "wheat"
+          }
+        },
+        {
+          "strongs": "H4416",
+          "sense": "Salt.",
+          "anchor": "Ezra 6:9",
+          "en": "salt",
+          "cousin": {
+            "strongs": "H4417",
+            "gloss": "salt"
+          }
+        },
+        {
+          "strongs": "H4415",
+          "sense": "To eat salt: to live at someone’s expense and owe him loyalty.",
+          "anchor": "Ezra 4:14",
+          "en": "eat",
+          "cousin": {
+            "strongs": "H4414",
+            "gloss": "to salt"
+          }
+        },
+        {
+          "strongs": "H2562",
+          "sense": "Wine.",
+          "anchor": "Ezra 6:9",
+          "en": "wine",
+          "cousin": {
+            "strongs": "H2561",
+            "gloss": "wine"
+          }
+        },
+        {
+          "strongs": "H4887",
+          "sense": "Oil.",
+          "anchor": "Ezra 6:9",
+          "en": "oil",
+          "cousin": {
+            "strongs": "H4886",
+            "gloss": "to anoint"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wisdom-aramaic",
+      "name": "Wisdom & Counsel (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "wisdom",
+        "counselors"
+      ],
+      "intro": "The wisdom in Ezra’s hand and the counsellors at the king’s.",
+      "members": [
+        {
+          "strongs": "H2452",
+          "sense": "Wisdom.",
+          "anchor": "Ezra 7:25",
+          "en": "wisdom",
+          "cousin": {
+            "strongs": "H2451",
+            "gloss": "wisdom"
+          }
+        },
+        {
+          "strongs": "H3272",
+          "sense": "To give counsel; a counsellor.",
+          "anchor": "Ezra 7:14",
+          "en": "counselors",
+          "cousin": {
+            "strongs": "H3289",
+            "gloss": "to counsel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "whole-aramaic",
+      "name": "Peace & Completion (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "peace",
+        "completed",
+        "perfect"
+      ],
+      "intro": "Peace, completing and perfecting.",
+      "members": [
+        {
+          "strongs": "H8001",
+          "sense": "Peace, well-being.",
+          "anchor": "Ezra 4:17",
+          "en": "peace",
+          "cousin": {
+            "strongs": "H7965",
+            "gloss": "peace"
+          }
+        },
+        {
+          "strongs": "H8000",
+          "sense": "To complete; to deliver in full.",
+          "anchor": "Ezra 5:16",
+          "en": "completed",
+          "cousin": {
+            "strongs": "H7999",
+            "gloss": "to be complete, to repay"
+          }
+        },
+        {
+          "strongs": "H1585",
+          "sense": "To complete; perfect, thoroughly learned.",
+          "anchor": "Ezra 7:12",
+          "en": "perfect",
+          "cousin": {
+            "strongs": "H1584",
+            "gloss": "to come to an end"
+          }
+        }
+      ]
+    },
+    {
+      "id": "joy-aramaic",
+      "name": "Dedication & Joy (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "dedication",
+        "joy"
+      ],
+      "intro": "The day the house is finished.",
+      "members": [
+        {
+          "strongs": "H2597",
+          "sense": "Dedication.",
+          "anchor": "Ezra 6:16",
+          "en": "dedication",
+          "cousin": {
+            "strongs": "H2598",
+            "gloss": "dedication"
+          }
+        },
+        {
+          "strongs": "H2305",
+          "sense": "Gladness.",
+          "anchor": "Ezra 6:16",
+          "en": "joy",
+          "cousin": {
+            "strongs": "H2304",
+            "gloss": "joy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "power-aramaic",
+      "name": "Force & Might (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "force",
+        "arms",
+        "mighty"
+      ],
+      "intro": "Strength of arm and of kings.",
+      "members": [
+        {
+          "strongs": "H2429",
+          "sense": "Force, strength.",
+          "anchor": "Ezra 4:23",
+          "en": "force",
+          "cousin": {
+            "strongs": "H2428",
+            "gloss": "strength, an army"
+          }
+        },
+        {
+          "strongs": "H153",
+          "sense": "An arm, and so armed power.",
+          "anchor": "Ezra 4:23",
+          "en": "arms",
+          "cousin": {
+            "strongs": "H248",
+            "gloss": "an arm"
+          }
+        },
+        {
+          "strongs": "H8624",
+          "sense": "Strong, mighty.",
+          "anchor": "Ezra 4:20",
+          "en": "mighty",
+          "cousin": {
+            "strongs": "H8623",
+            "gloss": "strong"
+          }
+        }
+      ]
+    },
+    {
+      "id": "willing-aramaic",
+      "name": "Giving Freely & God’s Pleasure (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "freely",
+        "pleasure"
+      ],
+      "intro": "Willing gifts, and the will of those who give orders.",
+      "members": [
+        {
+          "strongs": "H5069",
+          "sense": "To give freely, to volunteer.",
+          "anchor": "Ezra 7:15",
+          "en": "freely",
+          "cousin": {
+            "strongs": "H5068",
+            "gloss": "to offer willingly"
+          }
+        },
+        {
+          "strongs": "H7470",
+          "sense": "What someone wishes: will, pleasure.",
+          "anchor": "Ezra 5:17",
+          "en": "pleasure"
+        }
+      ]
+    },
+    {
+      "id": "river-aramaic",
+      "name": "Beyond the River (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "beyond",
+        "River"
+      ],
+      "intro": "The Persian name for the province west of the Euphrates, Judah included.",
+      "members": [
+        {
+          "strongs": "H5675",
+          "sense": "The region across.",
+          "anchor": "Ezra 4:10",
+          "en": "beyond",
+          "cousin": {
+            "strongs": "H5676",
+            "gloss": "the other side"
+          }
+        },
+        {
+          "strongs": "H5103",
+          "sense": "A river, here the Euphrates.",
+          "anchor": "Ezra 4:10",
+          "en": "River",
+          "cousin": {
+            "strongs": "H5104",
+            "gloss": "a river"
+          }
+        }
+      ]
+    },
+    {
+      "id": "destroy-aramaic",
+      "name": "Destroying & Harm (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "destroyed",
+        "destroy",
+        "overthrow",
+        "hurtful",
+        "damage"
+      ],
+      "intro": "Words for pulling down and doing damage.",
+      "members": [
+        {
+          "strongs": "H2718",
+          "sense": "To lay waste.",
+          "anchor": "Ezra 4:15",
+          "en": "destroyed",
+          "cousin": {
+            "strongs": "H2717",
+            "gloss": "to be waste, to dry up"
+          }
+        },
+        {
+          "strongs": "H5642",
+          "sense": "To demolish. The Hebrew cousin סָתַר means ‘to hide’.",
+          "anchor": "Ezra 5:12",
+          "en": "destroyed"
+        },
+        {
+          "strongs": "H2255",
+          "sense": "To ruin, to destroy.",
+          "anchor": "Ezra 6:12",
+          "en": "destroy",
+          "cousin": {
+            "strongs": "H2254",
+            "gloss": "to ruin"
+          }
+        },
+        {
+          "strongs": "H4049",
+          "sense": "To throw down.",
+          "anchor": "Ezra 6:12",
+          "en": "overthrow",
+          "cousin": {
+            "strongs": "H4048",
+            "gloss": "to throw down"
+          }
+        },
+        {
+          "strongs": "H5142",
+          "sense": "To suffer or cause loss.",
+          "anchor": "Ezra 4:13",
+          "en": "hurtful",
+          "cousin": {
+            "strongs": "H5143",
+            "gloss": "injury"
+          }
+        },
+        {
+          "strongs": "H2257",
+          "sense": "Harm, damage.",
+          "anchor": "Ezra 4:22",
+          "en": "damage"
+        }
+      ]
+    },
+    {
+      "id": "stop-aramaic",
+      "name": "Ceasing & Leaving Alone (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "cease",
+        "Leave"
+      ],
+      "intro": "The work is made to stop, and then the governor is told to leave it alone.",
+      "members": [
+        {
+          "strongs": "H989",
+          "sense": "To stop.",
+          "anchor": "Ezra 4:21",
+          "en": "cease",
+          "cousin": {
+            "strongs": "H988",
+            "gloss": "to stop working"
+          }
+        },
+        {
+          "strongs": "H7662",
+          "sense": "To leave, to let be.",
+          "anchor": "Ezra 6:7",
+          "en": "Leave"
+        }
+      ]
+    },
+    {
+      "id": "send-aramaic",
+      "name": "Sending, Giving & Paying (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "sent",
+        "gave",
+        "pay"
+      ],
+      "intro": "What passes from hand to hand.",
+      "members": [
+        {
+          "strongs": "H7972",
+          "sense": "To send.",
+          "anchor": "Ezra 4:11",
+          "en": "sent",
+          "cousin": {
+            "strongs": "H7971",
+            "gloss": "to send"
+          }
+        },
+        {
+          "strongs": "H3052",
+          "sense": "To give.",
+          "anchor": "Ezra 5:12",
+          "en": "gave",
+          "cousin": {
+            "strongs": "H3051",
+            "gloss": "to give"
+          }
+        },
+        {
+          "strongs": "H5415",
+          "sense": "To give, to pay.",
+          "anchor": "Ezra 4:13",
+          "en": "pay",
+          "cousin": {
+            "strongs": "H5414",
+            "gloss": "to give"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prosper-aramaic",
+      "name": "Prospering & Growing (Aramaic)",
+      "lang": "Aramaic",
+      "english": [
+        "prospers",
+        "grow"
+      ],
+      "intro": "Things that get on well, or get worse.",
+      "members": [
+        {
+          "strongs": "H6744",
+          "sense": "To go forward, to prosper.",
+          "anchor": "Ezra 5:8",
+          "en": "prospers",
+          "cousin": {
+            "strongs": "H6743",
+            "gloss": "to prosper"
+          }
+        },
+        {
+          "strongs": "H7680",
+          "sense": "To grow great.",
+          "anchor": "Ezra 4:22",
+          "en": "grow",
+          "cousin": {
+            "strongs": "H7679",
+            "gloss": "to grow"
+          }
         }
       ]
     }

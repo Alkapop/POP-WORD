@@ -58,7 +58,7 @@ const files = readdirSync(dir).filter(f => /^chapter-\d+\.json$/.test(f))
 const n = { english: 0, family: 0, kin: 0, shape: 0, strongs: 0, cyrillic: 0, selfsib: 0, homonym: 0, hedge: 0, mark: 0 };
 const ADVICE = new Set(['kin', 'hedge']);
 const HEDGE = /[^.;:]*\b(text (?:does not|doesn['’]t) (?:say|settle|explain)|does not settle|gives no reason|some think|better not to invent|leaves? the gap|no more detail)\b[^.;:]*/gi;
-const SELFSIB = /([\u0590-\u05FF][\u0590-\u05FF־]*) \([^)]*\), from the Hebrew [\w ]+? family: [^;]+; it differs from its sibling ([\u0590-\u05FF][\u0590-\u05FF־]*),/g;
+const SELFSIB = /([\u0590-\u05FF][\u0590-\u05FF־]*) \([^)]*\), from the (?:Hebrew|Aramaic) [\w -]+? family: [^;]+; it differs from its sibling ([\u0590-\u05FF][\u0590-\u05FF־]*),/g;
 const strings = o => typeof o === 'string' ? [o] : Array.isArray(o) ? o.flatMap(strings)
   : o && typeof o === 'object' ? Object.values(o).flatMap(strings) : [];
 const say = (k, msg) => { n[k]++; if (n[k] <= 25) console.log(`  ${k.padEnd(8)} ${msg}`); };
