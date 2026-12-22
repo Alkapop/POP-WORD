@@ -1276,3 +1276,13 @@ Master Introduction, all ten chapters and the Final Review are there.
 - **Still interpretation, for the owner to judge:** Nehemiah 1:3 (fresh damage), 2:1 (autumn reckoning), 12:11
   (Jonathan as Johanan), 13:4 (a second Eliashib), 13:25 (the curse and penalty), Esther 8:11 (whose ‘little ones and
   women’). Each is already worded as a reading, except 13:25, which states it directly.
+
+## 2026-12-22 — Second proofread
+
+- **Checked against the WEB text:** Esther 8:11–13, 9:1–16; Nehemiah 2:1, 12:11, 12:22, 13:4, 13:25, 13:28; the
+  cross-references (Deuteronomy 23:5, 25:2–3, 25:19, 32:35, 21:22–23; Nehemiah 13:2; Galatians 6:1; Romans 12:19;
+  Matthew 5:44; Genesis 14:23; 1 Samuel 15:19; Joshua 21:44; Ezra 9:3; 2 Chronicles 36:19). All match.
+- **Corrected:** Esther 8:11 said the WEB reads ‘little ones and women’ as the attackers’ families. The WEB’s ‘their’
+  can point either way. Nehemiah 2:1 stated that Judah reckoned regnal years from autumn; that is now a suggestion.
+- **Not checked, and kept as readings:** the Jonathan and Johanan identification (12:11), and whether Eliashib in 13:4
+  is the high priest of 13:28.
