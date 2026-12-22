@@ -177,7 +177,8 @@ export function composeNote(raw, verseText, words, dict, fams) {
   const yah = words.some(w => w.strongs === 'H3068');
   const clauses = familyClauses(words.filter(w => !body0.includes(`${dict[w.strongs].lemma} (`)), dict, fams);
   const body = body0.trim().replace(/[.;]\s*$/, '');
-  const tail = clauses.length ? `; ${clauses.join('; ')}.` : '.';
+  const asks = /[?!][’”']?$/.test(body);          // a note ending on a question or a cry keeps its own mark
+  const tail = clauses.length ? `${asks ? ' ' : '; '}${clauses.join('; ')}.` : asks ? '' : '.';
   return `${heb.trim()}, “${verseText}” — ${yah ? 'יְהֹוָה, from the god-names family: Yahweh; ' : ''}${body}${tail}`;
 }
 
