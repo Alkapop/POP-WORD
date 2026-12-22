@@ -361,19 +361,57 @@ async function main() {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
     const p = await ctx.newPage(); watch(p, 'reduced');
     await p.goto(FILE + '#/'); await ready(p);
-    ok(await p.evaluate(() => document.querySelector('.ot-scroll').classList.contains('unrolled')), 'reduced motion: the scroll is simply open');
+    ok(await p.evaluate(() => document.querySelector('.ot-scroll').classList.contains('unrolled') && getComputedStyle(document.querySelector('.scroll-roll')).position === 'relative'), 'reduced motion: the scroll is simply open');
+    await p.goto(FILE + '#/read/genesis/1'); await ready(p, '[data-book="genesis"][data-doc="1"]');
+    ok(await p.evaluate(() => !document.getElementById('unroll')), 'reduced motion: a chapter opens without the unrolling');
     await ctx.close();
   }
   {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
     const p = await ctx.newPage(); watch(p, 'motion');
     await p.goto(FILE + '#/'); await ready(p);
-    const r0 = await p.evaluate(() => getComputedStyle(document.querySelector('.ot-scroll')).getPropertyValue('--reveal'));
-    await p.evaluate(() => window.scrollBy(0, 900)); await p.waitForTimeout(400);
-    const r1 = await p.evaluate(() => getComputedStyle(document.querySelector('.ot-scroll')).getPropertyValue('--reveal'));
-    ok(r0 !== r1 && await p.evaluate(() => document.querySelector('.ot-scroll').classList.contains('rolling')), 'animation: the scroll unrolls as you scroll', [r0, r1]);
-    await p.goto(FILE + '#/read/leviticus/16'); await ready(p, '[data-book="leviticus"][data-doc="16"]');
+    /* the two rolls, after scrolling to a point measured from the top of the scroll */
+    const at = async (from, off) => {
+      await p.evaluate(([from, off]) => {
+        const r = document.querySelector('.ot-scroll').getBoundingClientRect();
+        window.scrollTo({ top: r.top + window.scrollY + (from === 'end' ? r.height : 0) + off, behavior: 'instant' });
+      }, [from, off]);
+      await p.waitForTimeout(500);
+      return p.evaluate(() => {
+        const box = s => document.querySelector(s).getBoundingClientRect();
+        const t = box('.scroll-roll.top .roll'), b = box('.scroll-roll.bottom .roll');
+        return { bar: box('#topbar').bottom, top: t.top, th: t.height, bot: b.top, bend: b.bottom, bh: b.height, vh: window.innerHeight,
+          blank: Array.from(document.querySelectorAll('.scroll-book')).filter(e => { const r = e.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight && +getComputedStyle(e).opacity < 0.19; }).length };
+      });
+    };
+    const arriving = await at('start', -760), early = await at('start', 700), late = await at('end', -1500), back = await at('start', 700), end = await at('end', -300);
+    ok(arriving.bot - (arriving.top + arriving.th) < early.bot - (early.top + early.th) - 200, 'animation: the rolls part as you reach the scroll', [arriving, early]);
+    ok(Math.abs(early.top - early.bar) < 2 && Math.abs(early.bend - early.vh) < 2 && Math.abs(late.top - late.bar) < 2 && Math.abs(late.bend - late.vh) < 2, 'animation: the rolls ride the screen edges while you read', [early, late]);
+    ok(late.th > early.th + 8 && late.bh < early.bh - 8, 'animation: one roll fattens as the other thins', [early, late]);
+    ok(Math.abs(back.th - early.th) < 1 && Math.abs(back.bh - early.bh) < 1, 'animation: scrolling back up rolls it back', [early, back]);
+    ok(end.bend < end.vh - 300, 'animation: the scroll closes before the New Testament', end);
+    ok(early.blank + late.blank + back.blank === 0, 'animation: no book is left blank on screen', [early.blank, late.blank, back.blank]);
+    await at('start', 700);
+    await p.click('.scroll-book.open[data-book="exodus"]'); await ready(p, '#view[data-view="journey"][data-book="exodus"]');
+    ok(true, 'animation: a book on the scroll still opens with a tap');
+    /* an Old Testament chapter unrolls, then leaves the whole screen to the text */
+    await p.evaluate(() => { location.hash = '#/read/leviticus/16'; }); await p.waitForSelector('#unroll.opened', { state: 'attached' });
+    const mid = await p.evaluate(() => ({ rolls: document.querySelectorAll('#unroll .roll').length, veil: getComputedStyle(document.getElementById('veil')).opacity,
+      text: getComputedStyle(document.querySelector('.scripture-frame').closest('.reveal')).opacity }));
+    ok(mid.rolls === 2 && mid.veil === '0' && mid.text === '1', 'animation: a chapter unrolls with its text already on it', mid);
+    await p.waitForTimeout(1200);
+    ok(await p.evaluate(() => !document.getElementById('unroll')), 'animation: the rolls leave the screen');
     ok(await p.evaluate(() => !!document.querySelector('#scroll-rod') && getComputedStyle(document.querySelector('.scripture-frame .verse')).getPropertyValue('--i') !== ''), 'animation: OT reading has the rod and ink-in verses');
+    await p.evaluate(() => { location.hash = '#/read/leviticus/17'; }); await p.waitForSelector('#unroll', { state: 'attached' });
+    ok(await p.evaluate(() => !!document.getElementById('unroll')), 'animation: the next chapter rolls shut and opens again');
+    await ready(p, '[data-book="leviticus"][data-doc="17"]'); await p.keyboard.press('Shift');
+    ok(await p.evaluate(() => !document.getElementById('unroll')), 'animation: a key or tap finishes the unrolling at once');
+    await p.evaluate(() => { location.hash = '#/'; }); await ready(p, '#view[data-view="home"]'); await p.waitForTimeout(500);
+    ok(await p.evaluate(() => !document.getElementById('unroll')), 'animation: leaving for home leaves no cover behind');
+    await p.evaluate(() => { location.hash = '#/read/genesis/3/15'; }); await ready(p, '[data-book="genesis"][data-doc="3"]'); await p.waitForTimeout(1300);
+    ok(await p.evaluate(() => { const r = document.querySelector('.verse[data-verse="15"]').getBoundingClientRect(); return r.top > 0 && r.top < window.innerHeight; }), 'animation: a link to a verse still lands on it');
+    await p.evaluate(() => { location.hash = '#/read/john/1'; }); await ready(p, '[data-book="john"][data-doc="1"]');
+    ok(await p.evaluate(() => !document.getElementById('unroll')), 'animation: New Testament pages are left as they are');
     await p.evaluate(() => localStorage.setItem('popword-theme', 'light')); await p.goto(FILE + '#/'); await p.reload(); await ready(p);
     await p.click('#btn-search'); await p.fill('#search-input', 'covenant'); await searchDone(p);
     await shot(p, 'search-light');

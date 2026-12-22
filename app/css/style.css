@@ -104,6 +104,7 @@ body {
   min-height: 100vh;
   transition: background 0.6s var(--ease-lux), color 0.6s var(--ease-lux);
   overflow-x: hidden;
+  overflow-x: clip;   /* unlike hidden, clip never makes the body a scroller, so the scroll's rolls stay put */
 }
 
 /* Candlelight atmosphere: vignette + grain */
@@ -133,6 +134,7 @@ body::after {
   transition: opacity 0.34s var(--ease-lux);
 }
 #veil.on { opacity: 1; }
+#veil.cut { transition: none; }
 
 /* ── Top bar ─────────────────────────────────────────────────── */
 #topbar {
@@ -659,44 +661,65 @@ body::after {
 }
 
 /* ═══ The Old Testament scroll (home) ═══════════════════════════════
-   Parchment between two wooden rods. The sheet is clipped to --reveal
-   (set by js/scroll.js as the page scrolls) and the lower rod rides on
-   the edge of what is unrolled. Without JS or with reduced motion the
-   scroll is simply open. */
+   Parchment between two rolls. The rolls are sticky: they part as the reader
+   reaches the scroll, ride the top and bottom of the screen, and meet at its
+   end. js/scroll.js turns them (--d is how fat each one is). With reduced
+   motion the scroll is simply open. */
 body[data-theme="dark"] {
   --parch: #2b2318; --parch-2: #241d14; --parch-edge: rgba(0,0,0,0.55);
   --parch-ink: #eadfc7; --parch-soft: #bfae8c; --parch-line: rgba(201,164,92,0.22);
   --wood: #5a3d22; --wood-2: #2e1e10; --wood-hi: #8a6239;
   --wax: #8e2a1f; --wax-2: #5e150f; --wax-hi: #c4553f;
+  --roll: #3d3120; --roll-hi: rgba(255,232,186,0.20); --roll-lo: rgba(0,0,0,0.66);
+  --script: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='18'%3E%3Cpath d='M4 5h9M17 5h5M27 5h13M46 5h4M55 5h10M72 5h7M84 5h12M102 5h8M9 14h6M20 14h11M37 14h5M47 14h14M67 14h4M76 14h9M91 14h6M102 14h13' stroke='%23eadfc7' stroke-opacity='.2' stroke-width='1.6'/%3E%3C/svg%3E");
 }
 body[data-theme="light"] {
   --parch: #efe1bf; --parch-2: #e4d1a6; --parch-edge: rgba(110,80,30,0.38);
   --parch-ink: #3a2c17; --parch-soft: #6f5a36; --parch-line: rgba(120,90,35,0.28);
   --wood: #7a5230; --wood-2: #4a2f17; --wood-hi: #b08455;
   --wax: #a3301f; --wax-2: #6e1a10; --wax-hi: #d8644a;
+  --roll: #ecdcb4; --roll-hi: rgba(255,252,238,0.75); --roll-lo: rgba(92,60,20,0.50);
+  --script: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='18'%3E%3Cpath d='M4 5h9M17 5h5M27 5h13M46 5h4M55 5h10M72 5h7M84 5h12M102 5h8M9 14h6M20 14h11M37 14h5M47 14h14M67 14h4M76 14h9M91 14h6M102 14h13' stroke='%233a2c17' stroke-opacity='.28' stroke-width='1.6'/%3E%3C/svg%3E");
 }
 
-.ot-scroll { --reveal: 100%; position: relative; margin: 3.2rem auto 2.4rem; max-width: 60rem; padding: 0 0.6rem; }
-.scroll-rod {
-  position: relative; z-index: 3; height: 1.35rem; margin: 0 -0.6rem;
-  border-radius: 0.7rem;
-  background: linear-gradient(180deg, var(--wood-hi) 0%, var(--wood) 38%, var(--wood-2) 100%);
-  box-shadow: 0 6px 14px -6px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.12);
-  display: flex; justify-content: space-between; align-items: center;
+.ot-scroll, #unroll { --dmin: 26px; --dmax: 52px; }
+@media (min-width: 760px) { .ot-scroll, #unroll { --dmin: 30px; --dmax: 64px; } }
+.ot-scroll { --bar: 3.6rem; position: relative; margin: 2.4rem auto; max-width: 60rem; padding: 0 0.6rem; }
+
+/* A roll's place in the page never changes size (--dmax); only the drawn roll grows and thins,
+   hugging the sheet. The margins keep the two rolls from riding over each other. */
+.scroll-roll { position: sticky; z-index: 3; height: var(--dmax); margin: 0 -0.6rem; --d: calc((var(--dmin) + var(--dmax)) / 2); }
+.scroll-roll.top { top: calc(var(--bar) - var(--dmax) + var(--d)); margin-bottom: var(--dmax); }
+.scroll-roll.bottom { bottom: calc(var(--d) - var(--dmax)); margin-top: var(--dmax); }
+.scroll-roll .roll { position: absolute; left: 0; right: 0; height: var(--d); }
+.scroll-roll.top .roll { bottom: 0; }
+.scroll-roll.bottom .roll { top: 0; }
+.roll-rod { position: absolute; left: 0.5rem; right: 0.5rem; top: 50%; height: 0.8rem; margin-top: -0.4rem; border-radius: 0.4rem;
+  background: linear-gradient(180deg, var(--wood-hi), var(--wood) 45%, var(--wood-2)); }
+.roll-paper {
+  position: absolute; left: 1.15rem; right: 1.15rem; top: 0; bottom: 0; border-radius: 0.5rem / 45%;
+  background:
+    linear-gradient(180deg, var(--roll-lo) 0%, transparent 24%, var(--roll-hi) 40%, transparent 58%, var(--roll-lo) 100%),
+    var(--script) 0 var(--turn, 0px),
+    var(--roll);
+  box-shadow: 0 0 0 1px var(--parch-line);
 }
-.scroll-rod .knob {
-  width: 1.9rem; height: 1.9rem; margin: 0 -0.95rem; border-radius: 50%;
+.scroll-roll.top .roll-paper { box-shadow: 0 0 0 1px var(--parch-line), 0 12px 16px -6px rgba(0,0,0,0.55); }
+.scroll-roll.bottom .roll-paper { box-shadow: 0 0 0 1px var(--parch-line), 0 -12px 16px -6px rgba(0,0,0,0.55); }
+.roll .knob {
+  position: absolute; top: 50%; width: 1.7rem; height: 1.7rem; margin-top: -0.85rem; border-radius: 50%;
   background: radial-gradient(circle at 35% 30%, var(--gold-bright), var(--gold) 45%, var(--wood-2) 100%);
   box-shadow: 0 3px 8px rgba(0,0,0,0.55);
 }
-.scroll-rod.bottom { position: absolute; left: 0.6rem; right: 0.6rem; margin: 0 -0.6rem; bottom: -0.85rem; }
-/* while js/scroll.js drives the unroll, the lower rod rides on the unrolled edge */
-.ot-scroll.rolling .scroll-rod.bottom { bottom: auto; top: calc(0.8rem + var(--reveal) - 0.55rem); }
-.ot-scroll.rolling.unrolled .scroll-rod.bottom { top: auto; bottom: -0.85rem; }
+.roll .knob::after { content: ""; position: absolute; inset: 0.36rem; border-radius: 50%; border: 1px solid var(--wood-2); opacity: 0.6;
+  background: linear-gradient(var(--wood-2), var(--wood-2)) center top / 1px 50% no-repeat;
+  transform: rotate(var(--angle, 0deg)); }
+.roll .knob:nth-of-type(3) { left: 0; }
+.roll .knob:nth-of-type(4) { right: 0; }
 
 .scroll-sheet {
   position: relative; z-index: 1;
-  margin-top: -0.55rem;
+  margin: calc(-1 * var(--dmax)) 0;
   color: var(--parch-ink);
   background:
     radial-gradient(120% 60% at 0% 0%, rgba(0,0,0,0.10), transparent 55%),
@@ -705,7 +728,6 @@ body[data-theme="light"] {
     repeating-linear-gradient(0deg, transparent 0 3px, rgba(0,0,0,0.018) 3px 4px),
     linear-gradient(90deg, var(--parch-2), var(--parch) 12%, var(--parch) 88%, var(--parch-2));
   box-shadow: inset 0 0 40px var(--parch-edge), var(--card-shadow);
-  clip-path: inset(0 0 calc(100% - var(--reveal)) 0);
 }
 .scroll-inner { padding: clamp(1.6rem, 4vw, 2.8rem) clamp(1.1rem, 4vw, 3rem) 2.6rem; }
 
@@ -722,6 +744,7 @@ body[data-theme="light"] {
 
 .scroll-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.7rem 1rem; }
 .scroll-book {
+  scroll-margin: 8rem 0 5rem;
   display: flex; gap: 0.85rem; align-items: flex-start; text-align: left;
   font-family: var(--font-body); color: inherit; background: transparent;
   border: 0; border-bottom: 1px dashed var(--parch-line); padding: 0.55rem 0.2rem 0.75rem;
@@ -749,7 +772,8 @@ body[data-theme="light"] {
 .scroll-sec.seen .seal.broken svg:last-child { animation: seal-r 0.9s var(--ease-lux) calc(var(--i, 0) * 80ms + 0.25s) both; }
 @keyframes seal-l { from { transform: none; } to { transform: translate(-3px, 2px) rotate(-14deg); } }
 @keyframes seal-r { from { transform: none; } to { transform: translate(3px, -1px) rotate(11deg); } }
-.scroll-sec.seen .scroll-book { animation: ink-in 0.8s var(--ease-lux) calc(var(--i, 0) * 60ms) both; }
+.scroll-sec.seen .scroll-book { animation: book-in 0.6s var(--ease-lux) calc(min(var(--i, 0), 6) * 40ms) both; }
+@keyframes book-in { from { opacity: 0.2; } }
 
 /* ═══ Old Testament reading — parchment, ink and the progress rod ═══ */
 #view[data-testament="OT"] .doc,
@@ -763,18 +787,17 @@ body[data-theme="light"] {
   box-shadow: inset 0 0 60px var(--parch-edge);
   opacity: 0.38;
 }
-/* sections unroll downward instead of sliding up. The clip sits on the
-   section's contents, not on the observed .reveal itself: an element clipped
-   to nothing never counts as intersecting, so it would never unroll. */
-#view[data-testament="OT"] .reveal { transform: none; opacity: 0; transition: opacity 0.6s ease; }
-#view[data-testament="OT"] .reveal > * { clip-path: inset(0 0 100% 0); transition: clip-path 1.15s var(--ease-lux); }
+/* the unrolling is the entrance: nothing else rises or slides in under it */
+#view[data-testament="OT"][data-view="doc"] .rise { animation: none; opacity: 1; transform: none; }
+#view[data-testament="OT"] .reveal.now { transition: none; }
+/* sections fade in where they lie: the page itself has already unrolled */
+#view[data-testament="OT"] .reveal { transform: none; opacity: 0; transition: opacity 0.5s ease; }
 #view[data-testament="OT"] .reveal.seen { opacity: 1; }
-#view[data-testament="OT"] .reveal.seen > * { clip-path: inset(-3rem -3rem -3rem -3rem); }
 /* verses ink in, a wave at a time */
-#view[data-testament="OT"] .reveal.seen .scripture-frame .verse { animation: ink-in 0.9s var(--ease-lux) calc(var(--i, 0) * 70ms) both; }
+#view[data-testament="OT"] .reveal.seen .scripture-frame .verse { animation: ink-in 0.6s var(--ease-lux) calc(var(--i, 0) * 35ms) both; }
 @keyframes ink-in {
-  from { opacity: 0; filter: blur(3px); letter-spacing: 0.02em; }
-  to { opacity: 1; filter: none; letter-spacing: normal; }
+  from { opacity: 0.15; }
+  to { opacity: 1; }
 }
 /* the title drifts and fades as you scroll (parallax) */
 #view[data-testament="OT"] .doc-title,
@@ -793,14 +816,25 @@ body[data-theme="light"] {
 }
 @media (max-width: 640px) { #scroll-rod { left: 0.15rem; width: 0.6rem; } #scroll-rod .rod-knob { width: 0.6rem; height: 1.2rem; top: calc(var(--p) * (100% - 1.2rem)); } }
 
+/* a page unrolling from the middle, and rolling shut again */
+#unroll { position: fixed; inset: 0; z-index: 61; pointer-events: none; overflow: hidden; --t: 900ms; }
+#unroll .half { position: absolute; left: 0; right: 0; height: 50.2%; background: var(--bg); transition: transform var(--t) cubic-bezier(0.45, 0.05, 0.25, 1); }
+#unroll .half.top { top: 0; }
+#unroll .half.bot { bottom: 0; }
+#unroll .roll { position: absolute; left: 0.3rem; right: 0.3rem; height: var(--dmax); }
+#unroll .top .roll { bottom: 0; }
+#unroll .bot .roll { top: 0; }
+#unroll.opened .half.top { transform: translateY(calc(-100% - 1rem)); }
+#unroll.opened .half.bot { transform: translateY(calc(100% + 1rem)); }
+#unroll.gone { opacity: 0; transition: opacity 0.25s; }
+
 @media (prefers-reduced-motion: reduce) {
-  .scroll-sheet { clip-path: none; }
+  .scroll-roll { position: relative; top: auto; bottom: auto; --d: 30px; }
   .scroll-sec.seen .seal.broken svg, .scroll-sec.seen .scroll-book,
   #view[data-testament="OT"] .reveal.seen .scripture-frame .verse { animation: none; }
   .scroll-sec.seen .seal.broken svg:first-child { transform: translate(-3px, 2px) rotate(-14deg); }
   .scroll-sec.seen .seal.broken svg:last-child { transform: translate(3px, -1px) rotate(11deg); }
   #view[data-testament="OT"] .reveal { opacity: 1; transition: none; }
-  #view[data-testament="OT"] .reveal > * { clip-path: none; transition: none; }
   #view[data-testament="OT"] .doc-title, #view[data-testament="OT"] .journey-head { transform: none; opacity: 1; }
 }
 @media (max-width: 640px) { #view[data-testament="OT"] .doc::before { inset: -0.6rem -0.5rem; } }

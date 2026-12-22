@@ -35,6 +35,7 @@
   /* Every page first loads the one data file it needs (POPLoad), then renders exactly as
      before. A render token stops a slow load from painting over a newer page. */
   var renderToken = 0;
+  var lastBook = '';
   function parseHash() {
     var hash = location.hash.replace(/^#\/?/, '');
     var q = '';
@@ -90,10 +91,14 @@
       if (bare(location.hash) === bare(pageHash)) return;  // Back from a layer: the page is already there
     }
     var token = ++renderToken;
+    /* an Old Testament page rolls shut before the next page is drawn */
+    var shut = view.getAttribute('data-testament') === 'OT' && view.getAttribute('data-view') === 'doc' ? POPScroll.closePage() : 0;
+    if (!shut) POPScroll.uncover();
+    veil.classList.remove('cut');
     veil.classList.add('on');
     var slow = setTimeout(function () { if (token === renderToken) veil.classList.add('loading'); }, 250);
     var settled = needFor(parts).then(function () { return null; }, function (e) { return e || new Error('load failed'); });
-    var turn = new Promise(function (r) { setTimeout(r, 180); });
+    var turn = new Promise(function (r) { setTimeout(r, Math.max(180, shut)); });
     Promise.all([settled, turn]).then(function (res) {
       if (token !== renderToken) return;
       clearTimeout(slow);
@@ -103,12 +108,20 @@
       else if (parts[0] === 'book' && parts[1]) renderJourney(parts[1]);
       else if (parts[0] === 'read' && parts[1] && parts[2]) renderDoc(parts[1], parts[2]);
       else renderHome();
+      var unroll = view.getAttribute('data-testament') === 'OT' && view.getAttribute('data-view') === 'doc';
+      if (unroll && !POPScroll.reduced) veil.classList.add('cut');   // the rolls hide the change themselves
       veil.classList.remove('on');
       if (!isLayer(parts)) view.focus({ preventScroll: true });
       window.scrollTo(0, 0);
       observeReveals();
       POPScroll.mount(view);
       if (parts[0] === 'read' && parts[3]) focusVerse(parts[3]);
+      /* and an Old Testament page opens like one: slower the first time into a book */
+      if (unroll) {
+        var bk = view.getAttribute('data-book');
+        POPScroll.openPage(bk === lastBook ? 600 : 900);
+        lastBook = bk;
+      } else POPScroll.uncover(true);
       view.setAttribute('data-ready', '1');
       pageHash = isLayer(parts) ? '#/' : (location.hash || '#/');
       if (isLayer(parts)) showLayer(parts, h.query);
@@ -232,7 +245,7 @@
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('seen'); observer.unobserve(en.target); }
       });
-    }, { threshold: 0.06 });
+    }, { rootMargin: '0px 0px 8% 0px', threshold: 0 });   // any sliver counts: a very long section never shows 6% of itself
     view.querySelectorAll('.reveal').forEach(function (el) { observer.observe(el); });
   }
 
