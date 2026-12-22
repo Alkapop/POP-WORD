@@ -3,7 +3,9 @@
   "1:23 G2112": "the WEB follows a different reading from the Byzantine text here"
  },
  "acts": {
-  "9:29 G3955": "the word stands in the neighbouring verse of the Greek text (verse division)"
+  "9:29 G3955": "the word stands in the neighbouring verse of the Greek text (verse division)",
+  "9 lexicon G3686": "WEB 9:29 is verse 28 in the Byzantine numbering",
+  "9 lexicon G3955": "WEB 9:29 is verse 28 in the Byzantine numbering"
  },
  "romans": {
   "3:25 G463": "the word stands in the neighbouring verse of the Greek text (verse division)"
@@ -20,7 +22,8 @@
  },
  "colossians": {
   "1:22 G3568": "the word stands in the neighbouring verse of the Greek text (verse division)",
-  "1:22 G604": "the word stands in the neighbouring verse of the Greek text (verse division)"
+  "1:22 G604": "the word stands in the neighbouring verse of the Greek text (verse division)",
+  "1 lexicon G604": "WEB 1:22 opens with the verb the Byzantine text numbers in verse 21"
  },
  "1thessalonians": {
   "2:11 G3143": "the word stands in the neighbouring verse of the Greek text (verse division)"
@@ -70,7 +73,11 @@
   "35:7 H416": "Strong’s gives the whole name one number; the text writes its parts",
   "27:3 H6718": "the form that is read is צַיִד; the data files it under צֵידָה",
   "29:20 H160": "the form is the noun אַהֲבָה used as a verbal noun; the data files it under the verb",
-  "37:6 H2472": "the noun ‘dream’; the data files it under the verb’s number"
+  "37:6 H2472": "the noun ‘dream’; the data files it under the verb’s number",
+  "22 lexicon H3070": "the name is two words in the text, Yahweh and Yireh",
+  "29 lexicon H160": "Strong's files this infinitive of אָהַב under the noun אַהֲבָה",
+  "33 lexicon H415": "a three-word name, tagged word by word in the Hebrew text",
+  "35 lexicon H416": "a name, tagged word by word in the Hebrew text"
  },
  "deuteronomy": {
   "33:2 opening": "the text writes one word and reads it as two",
@@ -96,7 +103,8 @@
   "6:18 H68": "the Hebrew reads אָבֵל; the WEB follows the reading ‘stone’ (אֶבֶן)",
   "15:5 H693": "וַיָּרֶב, a shortened form of אָרַב; the data files it under רִיב",
   "30:6 H4843": "מָרָה, ‘was bitter’, from מָרַר; the data files it under מָרָה",
-  "30:27 H5045": "Strong’s gives the whole name one number; the text writes its parts"
+  "30:27 H5045": "Strong’s gives the whole name one number; the text writes its parts",
+  "30 lexicon H4843": "Strong's reads מָרָה here from מָרַר; this text files it under מָרָה"
  },
  "2kings": {
   "20:4 opening": "the note quotes the WEB’s reading, which differs from the Masoretic words here (city, ketiv)",
@@ -119,12 +127,14 @@
   "18:33 H3537": "the WEB places this sentence in this verse; the Hebrew numbers it in the next",
   "18:33 H4325": "the WEB places this sentence in this verse; the Hebrew numbers it in the next",
   "18:33 H3332": "the WEB places this sentence in this verse; the Hebrew numbers it in the next",
-  "18:33 H5930": "the WEB places this sentence in this verse; the Hebrew numbers it in the next"
+  "18:33 H5930": "the WEB places this sentence in this verse; the Hebrew numbers it in the next",
+  "1 lexicon H5375": "Strong's numbers the reflexive מִתְנַשֵּׂא apart; it is the verb נָשָׂא"
  },
  "exodus": {
   "16:8 H3885": "the verb ‘murmur’; the data files it under the noun’s number (H8519)",
   "23:29 H7231": "a form of the verb רָבַב; the data files it under רַב",
-  "36:29 H8549": "תָּמִים here; the data files it under ‘twin’ (H8382)"
+  "36:29 H8549": "תָּמִים here; the data files it under ‘twin’ (H8382)",
+  "17 lexicon H5251": "nes stands inside the name Yahweh Nissi"
  },
  "leviticus": {
   "11:43 H2933": "the form Strong’s files under טָמָה; the data files it under טָמֵא"
@@ -151,7 +161,8 @@
   "18:4 H3318": "יָצְאוּ, ‘went out’; the data files it under יָרַד",
   "22:39 H3615": "אֲכַלֵּם, from כָּלָה; the data files it under אָכַל",
   "23:9 H1737": "the WEB follows the written Hebrew, Dodai; the data files the reading Dodo",
-  "23:11 H4392": "מְלֵאָה, ‘full’; the data files it under מְלֵאָה (H4395)"
+  "23:11 H4392": "מְלֵאָה, ‘full’; the data files it under מְלֵאָה (H4395)",
+  "10 lexicon H3444": "the noun לִישׁוּעָה, which this text files under the verb"
  },
  "1chronicles": {
   "12:38 H5737": "one word with two numbers; the data files it under the other",

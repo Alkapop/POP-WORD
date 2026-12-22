@@ -7,6 +7,7 @@
  *            (Greek: the Robinson-Pierpont Byzantine text, which the WEB New Testament follows)
  *   english  the tag's `english` appears word for word in the WEB verse
  *   opening  the Hebrew phrase a note opens with stands in the verse
+ *   lexicon  an entry's `english` and word are in the verses it cites
  *
  * Exits 1 on any flag not listed, with its reason, in build/check-words-keep.json.
  * The texts are not kept in the repo. Fetch them once into <dir>:
@@ -131,7 +132,16 @@ function stands(phrase, words) {
   });
 }
 
-const total = { word: 0, english: 0, opening: 0, kept: 0 };
+/** The verses a lexicon entry claims for its own word: notes in brackets, other chapters and anything after ‘;’
+ *  are annotations. A range (v. 2-6) needs the word somewhere in it; a list needs it in every verse. */
+function cited(field) {
+  const own = String(field ?? '').replace(/\([^)]*\)/g, '').split(/(?:[1-3] )?(?:[A-Z][a-z]+ )?\d+:\d+|;|—/)[0];
+  const list = [...own.matchAll(/(\d+)(?:\s*[-–]\s*(\d+))?/g)]
+    .flatMap(m => Array.from({ length: +(m[2] ?? m[1]) - +m[1] + 1 }, (_, i) => +m[1] + i));
+  return { list, range: /\d\s*[-–]\s*\d/.test(own) };
+}
+
+const total = { word: 0, english: 0, opening: 0, lexicon: 0, kept: 0 };
 for (const book of books.length ? books : [...Object.keys(OT), ...Object.keys(NT)]) {
   const greek = !OT[book];
   const dir = join(ROOT, 'content', book);
@@ -139,16 +149,18 @@ for (const book of books.length ? books : [...Object.keys(OT), ...Object.keys(NT
     .map(f => JSON.parse(readFileSync(join(dir, f), 'utf8'))).sort((a, b) => a.chapter - b.chapter);
   // The Hebrew text numbers some chapters differently, so its verses are matched by position in the book.
   const flat = greek ? null : hebrewBook(OT[book]);
-  const n = { word: 0, english: 0, opening: 0, kept: 0 };
+  const n = { word: 0, english: 0, opening: 0, lexicon: 0, kept: 0 };
   let pos = 0, tags = 0;
   const flag = (kind, key, msg) => {
     if (KEEP[book]?.[key]) { n.kept++; return; }
     n[kind]++;
     if (show) console.log(`${book} ${msg}`.replace(/\s*\n\s*/g, ' '));
   };
+  const at = new Map();                     // ‘ch:v’ → { words, text }, for the lexicon check
   for (const d of chapters) for (const v of d.scripture) {
     const ref = `${d.chapter}:${v.v}`;
     const words = greek ? greekVerse(NT[book], d.chapter, v.v) : flat[pos++];
+    at.set(ref, { words, text: v.text.replace(/’/g, "'").toLowerCase() });
     const tagged = new Set((v.words ?? []).flatMap(w => w.strongs.match(/[HG]\d+/g) || []));
     for (const w of v.words ?? []) {
       tags++;
@@ -165,8 +177,21 @@ for (const book of books.length ? books : [...Object.keys(OT), ...Object.keys(NT
     if (open && words && !stands(open[0], words))
       flag('opening', `${ref} opening`, `${ref} opening [${open[0].trim()}] || ${words.map(w => w.surface).join(' ')}`);
   }
+  for (const d of chapters) for (const l of d.lexicon ?? []) {
+    const ids = l.strongs.split('(')[0].match(/[HG]\d+/g) ?? [];
+    const { list, range } = cited(l.verses);
+    if (!ids.length || !list.length) continue;
+    const verses = list.map(v => at.get(`${d.chapter}:${v}`));
+    const has = verses.map(x => !!x?.words && ids.some(id => inText(id, x.words, greek)));
+    // a gloss in brackets may follow the verse’s own word: ‘Rich (heavy)’
+    const heads = l.english.replace(/\([^)]*\)/g, '').split(/\s*[/,]\s*/).map(h => h.trim().replace(/’/g, "'").toLowerCase()).filter(Boolean);
+    const bad = verses.some(x => !x) ? 'cites a verse the chapter does not have'
+      : !(range ? has.some(Boolean) : has.every(Boolean)) ? `the word is not in v. ${list.filter((_, i) => !has[i]).join(', ')}`
+        : !heads.some(h => verses.some(x => x.text.includes(h))) ? 'its english is not in those verses' : '';
+    if (bad) flag('lexicon', `${d.chapter} lexicon ${ids[0]}`, `${d.chapter} lexicon ${ids.join('/')} ‘${l.english}’ ‘${l.verses}’: ${bad}`);
+  }
   for (const k in n) total[k] += n[k];
-  console.log(`${book}: ${tags} tags — word ${n.word} · english ${n.english} · opening ${n.opening} · kept ${n.kept}`);
+  console.log(`${book}: ${tags} tags — word ${n.word} · english ${n.english} · opening ${n.opening} · lexicon ${n.lexicon} · kept ${n.kept}`);
 }
-console.log(`TOTAL word ${total.word} · english ${total.english} · opening ${total.opening} · kept ${total.kept}`);
-process.exit(total.word + total.english + total.opening ? 1 : 0);
+console.log(`TOTAL word ${total.word} · english ${total.english} · opening ${total.opening} · lexicon ${total.lexicon} · kept ${total.kept}`);
+process.exit(total.word + total.english + total.opening + total.lexicon ? 1 : 0);
