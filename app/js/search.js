@@ -262,7 +262,7 @@ window.POPSearch = (function () {
     el.querySelector('#search-scope-desc').innerHTML = S.notes
       ? 'Searching the Bible text, words <i>and</i> every verse note, commentary, prayer and life application. ' +
         (notesReady() ? '<span class="ok">' + ico('check') + ' Study notes ready</span>' : 'First use downloads about <b>' + mb(z.notes) + '</b> (saved for next time).')
-      : 'Searching references, books, chapter titles, the Bible text and Hebrew &amp; Greek words · about <b>' + mb(z.quick) + '</b> the first time. Turn on to also search the study notes (about ' + mb(z.notes) + ').';
+      : 'Searching references, books, chapter titles, the Bible text and Hebrew, Aramaic &amp; Greek words · about <b>' + mb(z.quick) + '</b> the first time. Turn on to also search the study notes (about ' + mb(z.notes) + ').';
     el.classList.toggle('with-notes', S.notes);
   }
   function paintFilters() {
@@ -475,7 +475,7 @@ window.POPSearch = (function () {
     h += '<div class="sr-group"><div class="sr-head"><span>' + ico('spark') + ' Try</span></div><div class="sr-picks">' +
       picks.map(function (r) { return '<button class="sr-pick" data-q="' + esc(r) + '">' + esc(r) + '</button>'; }).join('') + '</div></div>';
     h += '<div class="sr-help"><p><b>Find anything.</b> Type a book (<i>gen</i>, <i>1 cor</i>, <i>song</i>), a reference (<i>jn 3:16</i>, <i>Num 6:24-26</i>), ' +
-      'a word or phrase from the Bible (<i>“living water”</i> in quotes for an exact phrase), or a Hebrew / Greek word — by Strong’s number (<i>H430</i>), ' +
+      'a word or phrase from the Bible (<i>“living water”</i> in quotes for an exact phrase), or a Hebrew, Aramaic or Greek word — by Strong’s number (<i>H430</i>), ' +
       'the original (<i>ἀγάπη</i>), its transliteration (<i>chesed</i>) or its English (<i>mercy</i>).</p>' +
       '<p>Use the filters to narrow to books, chapters, verses or words, to one testament, or to one book.</p>' +
       '<button class="btn-ghost sr-goto" data-open-goto="1">' + ico('grid') + ' Browse all books &amp; chapters</button></div>';
@@ -533,7 +533,7 @@ window.POPSearch = (function () {
       }));
     }
     if (want('words') && res.words.length) {
-      h += group('Hebrew &amp; Greek words', res.words.length, 'words', res.words.map(function (x) {
+      h += group('Hebrew, Aramaic &amp; Greek words', res.words.length, 'words', res.words.map(function (x) {
         var r = x.r;
         return '<button class="sr-item sr-word" data-strongs="' + r[0] + '" data-remember="1"><span class="sr-lemma heb">' + esc(r[1]) + '</span><span class="sr-main"><b>' + esc(r[2]) + ' <span class="strong-id">' + r[0] + '</span></b><small>' +
           (r[3].length ? 'Translated ' + r[3].slice(0, 4).map(function (e) { return '‘' + hi(e, toks) + '’'; }).join(', ') + ' · tagged ' + r[4] + '×' : hi(r[5], toks)) +

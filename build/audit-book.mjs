@@ -15,11 +15,12 @@
  *             as that sense, not given the family contrast
  *   hedge     (advice, not a failure) a shrug at a hard passage ('the text does not settle it');
  *             give the strongest reading with its evidence instead
+ *   mark      no ‘?;’ or ‘?.’ where a question or cry meets the composer's family clause or the end
  */
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadDict, loadFamilies, hasClause, otherSense } from './notes.mjs';
+import { loadDict, loadFamilies, hasClause, otherSense, STRAY_MARK } from './notes.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const [bookId, ...only] = process.argv.slice(2);
@@ -54,10 +55,10 @@ const files = readdirSync(dir).filter(f => /^chapter-\d+\.json$/.test(f))
   .filter(f => !only.length || only.includes(f.match(/\d+/)[0]))
   .sort((a, b) => parseInt(a.match(/\d+/)) - parseInt(b.match(/\d+/)));
 
-const n = { english: 0, family: 0, kin: 0, shape: 0, strongs: 0, cyrillic: 0, selfsib: 0, homonym: 0, hedge: 0 };
+const n = { english: 0, family: 0, kin: 0, shape: 0, strongs: 0, cyrillic: 0, selfsib: 0, homonym: 0, hedge: 0, mark: 0 };
 const ADVICE = new Set(['kin', 'hedge']);
 const HEDGE = /[^.;:]*\b(text (?:does not|doesn['’]t) (?:say|settle|explain)|does not settle|gives no reason|some think|better not to invent|leaves? the gap|no more detail)\b[^.;:]*/gi;
-const SELFSIB = /([\u0590-\u05FF][\u0590-\u05FF־]*) \([^)]*\), from the Hebrew [\w ]+? family: [^;]+; it differs from its sibling ([\u0590-\u05FF][\u0590-\u05FF־]*),/g;
+const SELFSIB = /([\u0590-\u05FF][\u0590-\u05FF־]*) \([^)]*\), from the (?:Hebrew|Aramaic) [\w -]+? family: [^;]+; it differs from its sibling ([\u0590-\u05FF][\u0590-\u05FF־]*),/g;
 const strings = o => typeof o === 'string' ? [o] : Array.isArray(o) ? o.flatMap(strings)
   : o && typeof o === 'object' ? Object.values(o).flatMap(strings) : [];
 const say = (k, msg) => { n[k]++; if (n[k] <= 25) console.log(`  ${k.padEnd(8)} ${msg}`); };
@@ -73,6 +74,7 @@ for (const f of files) {
   for (const v of d.scripture) {
     const u = v.understanding;
     if (!/^[\u0590-\u05FF]/.test(u) || !quotesVerse(u, v.text)) say('shape', `${ch}:${v.v}`);
+    if (STRAY_MARK.test(u)) say('mark', `${ch}:${v.v}`);
     for (const w of v.words ?? []) {
       tags++;
       if (!inVerse(w.english, v.text)) say('english', `${ch}:${v.v} ${w.strongs} ‘${w.english}’`);

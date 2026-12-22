@@ -13,11 +13,19 @@
  *     of the family contrast: <lemma> (<tr>), <english>: here in its other sense, <gloss>, not the Hebrew
  *     <fam> family’s ‘<member gloss>’.
  *
+ * Aramaic words (parts of Ezra and Daniel) sit in families of their own (`lang: "Aramaic"`), are always called
+ * Aramaic, and a member with a true Hebrew cousin adds: ‘; its Hebrew cousin is <lemma>, <gloss>’.
+ *
  * House style of a lexicon insight:
  *   Strong's: “<strongs_def>” [<family clause>.] <insight body>
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+
+const HEB = '[\\u0590-\\u05FF][\\u0590-\\u05FF־ ]*';
+/** A question or cry followed by the composer's own ‘;’ or ‘.’ (‘…this week?; עָשָׂה (asah), from …’ or ‘…?.’). */
+export const STRAY_MARK = new RegExp(`[?!][’”']?(?:[;.] (?=${HEB} \\([^()]*\\)(?:, from the |, [^;:]*?: here in its other sense|` +
+  `(?:, [^;:]*?)? and ${HEB} \\([^()]*\\)[^:]*?: \\w+ members of the ))|\\.$)`);
 
 export function loadDict(root) {
   const load = (file, varName) => {
@@ -31,12 +39,18 @@ export function loadDict(root) {
   };
 }
 
-/** Strong's id → { fam, members } for every Hebrew family (first family wins). */
+/** Words the dictionary does not mark ‘(Aramaic)’ although they are (names are left alone). */
+const ALSO_ARAMAIC = new Set(['H2819', 'H2869', 'H3679']);
+export function isAramaic(id, entry) {
+  return ALSO_ARAMAIC.has(id) || /^\s*\(Aramaic\)/.test(String(entry?.derivation || ''));
+}
+
+/** Strong's id → { fam, members } for every Hebrew and Aramaic family (first family wins). */
 export function loadFamilies(root) {
   const fam = JSON.parse(readFileSync(join(root, 'sources', 'word-families.json'), 'utf8'));
   const byId = new Map();
   for (const f of fam.families) {
-    if (f.lang !== 'Hebrew') continue;
+    if (f.lang !== 'Hebrew' && f.lang !== 'Aramaic') continue;
     for (const m of f.members) if (!byId.has(m.strongs)) byId.set(m.strongs, f);
   }
   return byId;
@@ -63,11 +77,11 @@ export function gloss(sense) {
     else if (!depth && /^( — |; |\. )/.test(s.slice(i, i + 3))) end = i;
   }
   s = s.slice(0, end).replace(/[.;\s]+$/, '');
-  if (/^[A-Z](?![A-Z])/.test(s)) s = s.charAt(0).toLowerCase() + s.slice(1);
+  if (/^[A-Z](?![A-Z])/.test(s) && !/^(God|Lord|Levite)\b/.test(s)) s = s.charAt(0).toLowerCase() + s.slice(1);
   return s;
 }
 
-export function famLabel(f) { return f.id.replace(/-hebrew$/, ''); }
+export function famLabel(f) { return f.id.replace(/-(hebrew|aramaic)$/, ''); }
 
 const tr = (dict, id) => simpleTr(dict[id].xlit ?? dict[id].translit);
 const COUNT = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven'];
@@ -81,13 +95,13 @@ export function famOf(id, fams) {
 /** The member record of a tagged id inside its family. */
 function memberOf(id, f) { return f.members.find(m => m.strongs === id); }
 
-/** The family member's second sense, when the tagged English is that sense (else null). */
+/** The family member's other sense, when the tagged English is that sense (else null).
+ *  A member's "other" is one {en, gloss} or a list of them; "not" names the contrast when the sense's gloss would repeat it. */
 export function otherSense(id, english, fams) {
   const f = famOf(id, fams);
-  const o = f && memberOf(id, f)?.other;
-  if (!o) return null;
   const en = String(english || '').toLowerCase();
-  return o.en.some(x => en.startsWith(x.toLowerCase())) ? { f, other: o } : null;
+  const o = f && [memberOf(id, f)?.other ?? []].flat().find(s => s.en.some(x => en.startsWith(x.toLowerCase())));
+  return o ? { f, other: o } : null;
 }
 
 /** Root-ish skeleton of a pointed lemma: no points, final forms normalised, no vowel letters ו/י, and
@@ -141,7 +155,7 @@ export function familyClauses(words, dict, fams) {
     const { f, ws } = groups.get(c.group);
     if (ws.length === 1) return familyClause(ws[0].strongs, ws[0].english, dict, fams, ws[0].vs);
     const parts = ws.map(w => `${dict[w.strongs].lemma} (${tr(dict, w.strongs)}), ${w.english}`);
-    return `${parts.join(' and ')}: ${COUNT[ws.length] || ws.length} members of the Hebrew ${famLabel(f)} family meet here`;
+    return `${parts.join(' and ')}: ${COUNT[ws.length] || ws.length} members of the ${f.lang} ${famLabel(f)} family meet here`;
   });
 }
 
@@ -153,11 +167,13 @@ export function familyClause(id, english, dict, fams, vs) {
   const head = `${e.lemma} (${simpleTr(e.xlit ?? e.translit)})`;
   const os = otherSense(id, english, fams);
   if (os) return `${head}, ${english}: here in its other sense, ${os.other.gloss}, ` +
-    `not the Hebrew ${famLabel(f)} family’s ‘${gloss(memberOf(id, f).sense)}’`;
+    `not the ${f.lang} ${famLabel(f)} family’s ‘${os.other.not ?? gloss(memberOf(id, f).sense)}’`;
   const sib = pickSibling(id, f, dict, vs);
-  if (!sib) return `${head}, from the Hebrew ${famLabel(f)} family: ${english}`;
-  return `${head}, from the Hebrew ${famLabel(f)} family: ${english}; ` +
-    `it differs from its sibling ${dict[sib.strongs].lemma}, ${gloss(sib.sense)}`;
+  const c = memberOf(id, f).cousin;
+  const kin = c ? `; its Hebrew cousin is ${dict[c.strongs].lemma}, ${c.gloss}` : '';
+  if (!sib) return `${head}, from the ${f.lang} ${famLabel(f)} family: ${english}${kin}`;
+  return `${head}, from the ${f.lang} ${famLabel(f)} family: ${english}; ` +
+    `it differs from its sibling ${dict[sib.strongs].lemma}, ${gloss(sib.sense)}${kin}`;
 }
 
 /** Already named? (the lemma followed by its family phrase, or the god-names lead-in) */
@@ -166,7 +182,41 @@ export function hasClause(note, id, dict, fams) {
   const f = famOf(id, fams);
   if (!f) return true;
   // Generated clause, “meet here” clause, or a hand-written “(…: the Hebrew X family)” aside.
-  return note.includes(`Hebrew ${famLabel(f)} family`);
+  return note.includes(`${f.lang} ${famLabel(f)} family`);
+}
+
+/** A verse, or an exact piece of one, as it sits inside a note's own “…”. The excerpt is made to stand on
+ *  its own: marks nest ‘ “ ‘ by depth, a speech that began before it is opened at the front and one that
+ *  runs on is closed at the end, so a note never shows ““, ”” or a mark with no partner. No words change.
+ *  A ’ closes a quote only after punctuation or another mark, or when a quote is open and the letter before
+ *  it is not the s of a possessive (fathers’). */
+export function embedVerse(text) {
+  const chars = [...String(text)];
+  const marks = new Map();                        // index → opens?
+  let singles = 0;
+  chars.forEach((c, i) => {
+    if (c === '“' || c === '‘') { marks.set(i, true); if (c === '‘') singles++; return; }
+    if (c === '”') { marks.set(i, false); return; }
+    if (c !== '’' || /\p{L}/u.test(chars[i + 1] ?? '')) return;
+    const before = chars[i - 1] ?? '', after = chars[i + 1] ?? '';
+    const oneWord = !/\s/u.test(chars.slice(chars.lastIndexOf('‘', i) + 1, i).join(''));      // ‘Yes’
+    if (!/[.,!?;:—’”…)]/u.test(before) && !(singles > 0 && (before !== 's' || !/\s/u.test(after) || oneWord))) return;
+    marks.set(i, false); singles--;
+  });
+  const stack = [], again = new Set();            // again: a paragraph re-opening the speech it is in
+  let earlier = 0;                                // speeches already open when the excerpt starts
+  for (const [i, opens] of marks) {
+    if (!opens) { if (stack.length) stack.pop(); else earlier++; }
+    else if (stack.at(-1) === chars[i]) again.add(i);
+    else stack.push(chars[i]);
+  }
+  const open = d => (d % 2 ? '‘' : '“'), close = d => (d % 2 ? '’' : '”');
+  let level = earlier, out = '';
+  for (let d = 1; d <= earlier; d++) out += open(d);
+  chars.forEach((c, i) => { out += !marks.has(i) ? c : again.has(i) ? open(level) : marks.get(i) ? open(++level) : close(level--); });
+  let tail = '';
+  for (; level > 0; level--) tail += close(level);
+  return out.replace(/\s*$/, m => tail + m);
 }
 
 /** Compose a draft note “<Hebrew phrase> | <note>” into the house style. */
@@ -177,8 +227,9 @@ export function composeNote(raw, verseText, words, dict, fams) {
   const yah = words.some(w => w.strongs === 'H3068');
   const clauses = familyClauses(words.filter(w => !body0.includes(`${dict[w.strongs].lemma} (`)), dict, fams);
   const body = body0.trim().replace(/[.;]\s*$/, '');
-  const tail = clauses.length ? `; ${clauses.join('; ')}.` : '.';
-  return `${heb.trim()}, “${verseText}” — ${yah ? 'יְהֹוָה, from the god-names family: Yahweh; ' : ''}${body}${tail}`;
+  const asks = /[?!][’”']?$/.test(body);          // a note ending on a question or a cry keeps its own mark
+  const tail = clauses.length ? `${asks ? ' ' : '; '}${clauses.join('; ')}.` : asks ? '' : '.';
+  return `${heb.trim()}, “${embedVerse(verseText)}” — ${yah ? 'יְהֹוָה, from the god-names family: Yahweh; ' : ''}${body}${tail}`;
 }
 
 /** Prefix a lexicon insight with its Strong's definition (and family clause), unless already done. */

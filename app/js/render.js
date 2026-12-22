@@ -20,10 +20,14 @@ window.POPRender = (function () {
   function rev(cls, i) { return '<div class="reveal" style="transition-delay:' + Math.min(i * 60, 300) + 'ms">'; }
 
   function ico(name) { return window.POPIcons ? POPIcons.get(name) : ''; }
-  /* "Hebrew" for OT documents, "Greek" for NT — detected from the Strong's prefix */
+  /* "Hebrew" for OT documents, "Greek" for NT (from the Strong's prefix); "Aramaic" where the entries say so. */
   function lexTitle(d) {
-    var first = (d.lexicon && d.lexicon[0] && d.lexicon[0].strongs) || '';
-    return first.charAt(0).toUpperCase() === 'G' ? 'Greek' : 'Hebrew';
+    var list = d.lexicon || [];
+    var first = (list[0] && list[0].strongs) || '';
+    if (first.charAt(0).toUpperCase() === 'G') return 'Greek';
+    var arc = list.filter(function (w) { return w.lang === 'Aramaic'; }).length;
+    if (!arc) return 'Hebrew';
+    return arc === list.length ? 'Aramaic' : 'Hebrew & Aramaic';
   }
   /* a section header with a leading icon badge */
   /* Theme titles are written with or without their own quotation marks; the app adds them, so strip any. */
@@ -260,7 +264,7 @@ window.POPRender = (function () {
       }
       sv += '</div></div>';
     });
-    sv += '</div><p class="lex-note" style="text-align:center;margin-top:0.7rem;font-style:italic;color:var(--ink-faint);font-size:0.82rem">Tap any verse to open its understanding. Tap a Greek or Hebrew word to see its meaning, its word family, and everywhere it is used.</p>';
+    sv += '</div><p class="lex-note" style="text-align:center;margin-top:0.7rem;font-style:italic;color:var(--ink-faint);font-size:0.82rem">Tap any verse to open its understanding. Tap a Greek, Hebrew or Aramaic word to see its meaning, its word family, and everywhere it is used.</p>';
     h += section(++i, hd('scroll', 'Full Scripture — ' + esc(d.book) + ' ' + d.chapter + ' (Focus Study Translation)'), sv);
 
     h += section(++i, hd('eye', 'Visual Meditations (Clarifying the Imagery)'),
@@ -441,6 +445,7 @@ window.POPRender = (function () {
           '<span class="ws-m-tr">' + esc(e ? (e.xlit || e.translit || '') : '') + '</span>' +
           '<span class="strong-id">' + esc(m.strongs) + '</span>' + (me ? '<span class="ws-here">this word</span>' : '') + '</span>' +
           '<span class="ws-m-sense">' + esc(m.sense) + '</span>' +
+          (m.cousin ? '<span class="ws-m-cousin">Hebrew cousin: <span class="heb">' + esc(m.cousin.lemma) + '</span> ‘' + esc(m.cousin.gloss) + '’</span>' : '') +
           '<span class="ws-m-anchor"><b>' + esc(m.anchor) + '</b>' + (m.text ? ' — ' + markText(m.text, m.en) : '') + '</span></button>';
       }).join('');
       return h + '</div>';
@@ -494,7 +499,7 @@ window.POPRender = (function () {
       } else {
         h += '<div class="lex-lemma">' + esc(e.lemma) + '</div>';
         h += '<div class="lex-translit">' + esc(e.xlit || e.translit || '') + (e.pron ? ' · ' + esc(e.pron) : '') + '</div>';
-        h += '<div class="lex-strongno">Strong&#39;s ' + esc(key) + ' · ' + (isHeb ? 'Hebrew' : 'Greek') + '</div>';
+        h += '<div class="lex-strongno">Strong&#39;s ' + esc(key) + ' · ' + (isHeb ? e.lang || 'Hebrew' : 'Greek') + '</div>';
         if (ctx && i === 0) h += verseBlock(key, ctx);
         if (e.strongs_def) h += '<div class="lex-field"><span class="fl">Strong&#39;s Definition</span><span class="fv">' + esc(e.strongs_def) + '</span></div>';
         if (e.derivation) h += '<div class="lex-field"><span class="fl">Derivation</span><span class="fv">' + esc(e.derivation) + '</span></div>';

@@ -23,7 +23,9 @@ breakpoints, A−/A+ scaling, JS/CSS conventions, lexicon shape). Read it before
     or a lexicon entry `"vs": "H1755"`.
   - A member whose id also carries an unrelated sense (חָלַל ‘began’ vs ‘profane’) has
     `"other": {"en": [...], "gloss": "..."}` in `word-families.json`; a tag whose English starts with one of
-    those words gets an "other sense" clause instead of a false family contrast. G1 validates the field.
+    those words gets an "other sense" clause instead of a false family contrast. A member with several such senses
+    takes a list; `"not"` words the family meaning to set aside when the member's own gloss would not read well.
+    G1 validates the field.
   - The audit also fails `selfsib` (a word contrasted with itself) and `homonym` (an other-sense tag given
     the family contrast), and advises on `hedge`: a hard passage gets the strongest textual reading with its
     evidence ('Ner named his son Kish…' with the verses), never 'the text does not settle it'.
@@ -33,6 +35,8 @@ breakpoints, A−/A+ scaling, JS/CSS conventions, lexicon shape). Read it before
 - Double quotes “…” are only for **exact WEB text**, each followed by its own reference
   `(Book C:V)` or `(C:V)` / `(v. N)`. Split combined references (“Ephesians 2:1, 5” → two quotes).
 - Paraphrases, glosses and prompts use single quotes ‘…’. No Greek or Hebrew inside “…”.
+- A quote inside a “…” quote takes ‘single marks’, never ““ or ””. `embedVerse` in `build/notes.mjs` does this for
+  a verse, and `check-quotes.mjs` fails on a doubled or unmatched mark.
 - Only quote books that exist in `sources/bible/`; otherwise paraphrase in single quotes.
 
 ## Word families — always say WHICH original word
@@ -60,6 +64,14 @@ The list is `sources/word-families.json`.
   `sources/word-families.json` (the build validates ids and anchor verses).
 - In the app, tapping a word shows the verse with the word highlighted, its family (with
   anchor verses), and every place it is tagged across the site, with how it was translated.
+
+## Aramaic (Ezra 4:8–6:18, 7:12–26; parts of Daniel)
+- An Aramaic word is always called Aramaic. It belongs to an **Aramaic family** (`lang: "Aramaic"`,
+  ids `…-aramaic`), never a Hebrew one. A member with a true Hebrew cousin names it:
+  `"cousin": {"strongs": "H4428", "gloss": "a king"}`. Read both entries before adding one; a same-looking
+  root with another meaning (שְׁכַח ‘find’ / שָׁכַח ‘forget’) is no cousin, so say that in the sense.
+- The composer writes ‘…, from the Aramaic rule family: king; …; its Hebrew cousin is מֶלֶךְ, a king’. The app
+  labels the word, the lexicon heading and the family from the dictionary (`isAramaic` in `build/notes.mjs`).
 
 ## How the app loads (keep it fast)
 - `node build/build-data.mjs` validates the content, then `build/emit-app.mjs` writes small on-demand files:
@@ -94,8 +106,9 @@ batch of chapters, not only at the end.
   never say a book is ‘100% correct’; say what was checked.
 
 ## Verification gates — run all before publishing
-`sh build/check-all.sh` runs G1, G2, the quotation, reference, word and layout checks on every book (about a
-minute; it fetches the source texts into `.texts/` on first run). G3–G5 are still run by hand.
+`sh build/check-all.sh` runs G1, G2, the quotation, reference, word and layout checks on every book (under half
+a minute on four cores; it fetches the source texts into `.texts/` on first run). Name books to check only
+those: `sh build/check-all.sh ezra`. G3–G5 are still run by hand.
 1. **G1** `node build/build-data.mjs` — structure, exact WEB text, Strong's ids, word families; writes the app data.
 2. **G2** `node build/verify-content.mjs <bookId> --strict` — lemmas, every referenced quote
    against the WEB (NOT-IN-WEB, WRONG-REF, reference-before-quote, and quotes marked “(v. N)”).

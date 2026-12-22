@@ -12,6 +12,7 @@
  * Every file name in the catalog carries a short content hash (?v=…), so browsers and the
  * offline cache can keep a file forever and still pick up a changed one at once.
  */
+import { isAramaic } from './notes.mjs';
 import { writeFileSync, readFileSync, readdirSync, mkdirSync, rmSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -23,6 +24,9 @@ export const shardOf = id => id[0] + Math.floor(parseInt(id.slice(1), 10) / SHAR
 const gz = s => gzipSync(s).length;
 const hash = s => createHash('sha1').update(s).digest('hex').slice(0, 10);
 const idsOf = s => String(s || '').toUpperCase().match(/[HG]\d+/g) || [];
+
+/* Aramaic words say so: in their dictionary entry and on a chapter's lexicon entries. */
+const langOf = (id, dict) => isAramaic(id, dict[id]) ? { lang: 'Aramaic' } : {};
 
 export function emitApp({ ROOT, books, hebDict, grkDict, families }) {
   const DATA = join(ROOT, 'app', 'data');
@@ -59,7 +63,8 @@ export function emitApp({ ROOT, books, hebDict, grkDict, families }) {
     };
     put('intro', bk.intro);
     bk.chapters.forEach((ch, i) => {
-      put(String(i + 1), ch, [ch.chapterTitle, ch.themeTitle, (ch.scripture || []).length]);
+      const lexicon = (ch.lexicon || []).map(w => ({ ...w, ...langOf(idsOf(w.strongs)[0], hebDict) }));
+      put(String(i + 1), { ...ch, lexicon }, [ch.chapterTitle, ch.themeTitle, (ch.scripture || []).length]);
       (ch.scripture || []).forEach(v => (v.words || []).forEach(w => idsOf(w.strongs).forEach(id => {
         (conc[id] = conc[id] || []).push([bk.id, i + 1, v.v, w.english || '']);
       })));
@@ -116,7 +121,7 @@ export function emitApp({ ROOT, books, hebDict, grkDict, families }) {
   /* ── Lexicon shards ── */
   const lexShards = {};
   for (const dict of [hebDict, grkDict]) {
-    for (const id of Object.keys(dict)) (lexShards[shardOf(id)] = lexShards[shardOf(id)] || {})[id] = dict[id];
+    for (const id of Object.keys(dict)) (lexShards[shardOf(id)] = lexShards[shardOf(id)] || {})[id] = { ...dict[id], ...langOf(id, dict) };
   }
   for (const s of Object.keys(lexShards).sort()) catalog.lex[s] = out(`lexicon/${s}.js`, head + `POP_REGISTER_LEX(${J(lexShards[s])});\n`);
 

@@ -1205,3 +1205,63 @@ The same word check, now kept in the repo as `build/check-words.mjs`, run on eve
 Details in `FIXES-TODO.md`. New: `build/check-quotes.mjs`, `build/check-refs.mjs`, `build/check-all.sh`, two more
 rules in `build/check-words.mjs`, and the lessons section in `CLAUDE.md`.
 
+
+## 2026-12-22 — Ezra, part one: Master Introduction and chapters 1–3 (book in progress)
+
+Ezra is **not finished and not in the app**: the build validates `content/ezra/` and does not compile it until the
+Master Introduction, all ten chapters and the Final Review are there.
+
+- **Written:** the Master Introduction and chapters 1–3 (94 verses, a note on each, all nine sections per chapter).
+- **Word families:** added captivity/exile (גּוֹלָה, שְׁבִי, שִׁבְיָה, שָׁבָה, שְׁבוּת) and foundation/base
+  (יָסַד, יְסוֹד, מָכוֹן, מְכוֹנָה), now 209 families. 86 notes in 12 older books gained the one family sentence.
+- **Composer:** a note ending on a question or exclamation no longer gains ‘?;’ or ‘?.’. Older published notes still
+  have it; they are unchanged.
+- **Gate results:** `check-all.sh` exit 0. `audit-book.mjs ezra`: every check 0 (`kin` is advice only).
+  `preview-check.sh ezra 3` G3 ✅ (intro and chapters 1–3, verse tap and word panel, no console errors).
+  G5 app test 104/104.
+- **Not checked by any tool:** the commentary's interpretation and history.
+- **Before chapter 4:** Ezra 4:8–6:18 and 7:12–26 are Aramaic. The app would label those words ‘Hebrew’ and there are
+  no Aramaic word families yet; the owner chooses how to handle it.
+
+## 2026-12-22 — Ezra finished; Nehemiah and Esther written (48 books)
+
+- **Ezra:** chapters 4–10 and the Final Review. 280 verses, a note on each.
+- **Nehemiah:** Master Introduction, 13 chapters, Final Review. 406 verses, a note on each.
+- **Esther:** Master Introduction, 10 chapters, Final Review. 167 verses, a note on each.
+- **Aramaic:** its own word families, labelled Aramaic, with a Hebrew cousin line where a true cognate exists.
+- **Word families:** new crown family; sceptre, light, joy, authority and deliverance words added to theirs;
+  ‘other sense’ entries for H5800 ‘fortified’, H4427 ‘consulted’ and H219 ‘herbs’.
+- **Gate results:** `check-all.sh` exit 0 (48 books). `render-check.cjs` G3 ✅ ezra, nehemiah, esther, genesis,
+  2chronicles. G4 done. `app-test.cjs` 104/104. `perf-check.cjs`: no slowdown against the live site.
+  Aramaic and Hebrew word panels and the H4430 search checked at 360px and 1280px in both themes.
+- **Reading:** every Nehemiah and Esther note and section was read before merging.
+- **Not checked by any tool or against any outside source:** history, tradition and interpretation. Proofread these first:
+  - *Nehemiah:* 1:3 recent wall damage; 2:1 autumn reckoning; 2:10, 2:19 Sanballat and Geshem in non-biblical records;
+    3:8 the broad wall; 3:13–15 measures and Siloam; 5:11 the hundredth as monthly interest; 6:15 the date and Josephus;
+    7:70 weights; 8:8 oral Aramaic translation; 10:2, 16, 20 name identifications; 12:11, 16, 22 identifications and the
+    Elephantine letter; 13:4 which Eliashib; 13:25 the penalty.
+  - *Esther:* Xerxes identification and Herodotus (1:1–14, 3:9, 4:11, 6:3–8); Josephus on Haman (3:1); name origins
+    (2:5–7); Greek additions (chapters 3, 4, 6); Talmud and custom (1:1, 4:17, 8:16, 9:7–31, 10:3); 8:11 and 9:5–16.
+  - *Ezra:* the historical dates and Persian background come from general knowledge.
+
+## 2026-12-22 — Quote marks, word senses and history check
+
+- **Quote marks:** verses with speech inside them showed ““ and ””, often unmatched. About 4,100 verse notes now nest
+  the inner marks. `check-quotes.mjs` fails if this returns.
+- **Word senses:** about 200 tags explained with a family meaning the word does not have there now have their own
+  ‘other sense’ sentence.
+- **History (Ezra, Nehemiah, Esther), checked by web search.** These are search results and their summaries, not a
+  reading of the primary texts or specialist literature.
+  - **Supported, left as written:** the Elephantine letter of 407 BC (Sanballat, Johanan); Josephus on the wall and on
+    Haman; Herodotus on the Persian court, the benefactors, the assembly before the Greek war, the yearly tribute and
+    the refusal to bow; the Cyrus Cylinder and Marduk; the Xerxes and Darius II reign dates; Darius’s revolts; India
+    and Cush in Xerxes’ inscription; the Greek additions and readings (Esther, Ezra 8, Nehemiah 9:6); Talmud and custom
+    (Megillah 2a, 3a, 10b, 12b, 15a, 15b, 16b, Chullin 139b, Havdalah, the fast of Esther); the daric and talent; the
+    origins of the names Esther and Mordecai; Nehemiah 5:11 as monthly interest (most common reading, some dissent).
+    Esther 8:9 as the longest verse and 8:16 as six words were counted in the Hebrew text here.
+  - **Changed:** Ezra 1 (what the Cylinder does and does not say); Ezra 6:15 and 7:1 (515 BC, and the two notes now
+    agree); Nehemiah 2:19 (the bowl names Geshem as father of the king of Qedar); 3:15 (the Siloam identification is
+    disputed); 7:71 (weight of a mina); Esther 1:1 (‘best taken as’); 1:14 (what Herodotus says about access).
+  - **Not checked against an outside source:** cubit conversions; the other regnal years worked out from the reign
+    dates; name identifications in Nehemiah 10 and 12:16; which Eliashib in 13:4; the readings of Nehemiah 1:3, 2:1,
+    3:8, 13:25 and Esther 8:11, 9:5–16, which are interpretation and are for the owner to judge.

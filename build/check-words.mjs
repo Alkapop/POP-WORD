@@ -62,13 +62,22 @@ const inVerse = (en, text) => new RegExp(`(^|[^\\p{L}])${esc(en)}($|[^\\p{L}])`,
  *  followed by the form that is read (qere). */
 /* Hebrew verses that the WEB counts as part of the verse before. */
 const JOINED = new Set(['Num.26.1', '1Sam.21.1', '1Kgs.22.44', '1Chr.12.5']);
+/* A verse the WEB has and this manuscript lacks, taken from its parallel: Nehemiah 7:68 (the horses and mules)
+ * stands in other Hebrew copies and in Ezra 2:66, but not in the Leningrad text we check against. */
+const MISSING = { 'Neh.7.67': ['Ezra', 'Ezra.2.66'] };
+const verseXml = book => [...readFileSync(join(TEXTS, 'wlc', `${book}.xml`), 'utf8')
+  .matchAll(/<verse osisID="([^"]*)">([\s\S]*?)<\/verse>/g)];
+const wordsOf = xml => [...xml.matchAll(/<w ([^>]*)>([\s\S]*?)<\/w>/g)].map(w => ({ surface: w[2].replace(/<[^>]*>|\//g, ''),
+  ids: (/lemma="([^"]*)"/.exec(w[1])?.[1].match(/\d+/g) || []).map(n => 'H' + n) }));
 function hebrewBook(book) {
-  const xml = readFileSync(join(TEXTS, 'wlc', `${book}.xml`), 'utf8');
   const out = [];
-  for (const v of xml.matchAll(/<verse osisID="([^"]*)">([\s\S]*?)<\/verse>/g)) {
-    const words = [...v[2].matchAll(/<w ([^>]*)>([\s\S]*?)<\/w>/g)].map(w => ({ surface: w[2].replace(/<[^>]*>|\//g, ''),
-      ids: (/lemma="([^"]*)"/.exec(w[1])?.[1].match(/\d+/g) || []).map(n => 'H' + n) }));
+  for (const v of verseXml(book)) {
+    const words = wordsOf(v[2]);
     if (JOINED.has(v[1])) out.at(-1).push(...words); else out.push(words);
+    if (MISSING[v[1]]) {
+      const [from, id] = MISSING[v[1]];
+      out.push(wordsOf(verseXml(from).find(x => x[1] === id)[2]));
+    }
   }
   return out;
 }
