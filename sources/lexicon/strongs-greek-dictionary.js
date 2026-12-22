@@ -4848,7 +4848,7 @@ var strongsGreekDictionary = {"G1615":{"strongs_def":" to complete fully","deriv
 "G3184":{"derivation":"from another form of G3178 (μέθη);","strongs_def":" to drink to intoxication, i.e. get drunk","kjv_def":"drink well, make (be) drunk(-en)","lemma":"μεθύω","translit":"methýō"},
 "G5260":{"kjv_def":"suborn","translit":"hypobállō","lemma":"ὑποβάλλω","derivation":"from G5259 (ὑπό) and G906 (βάλλω);","strongs_def":" to throw in stealthily, i.e. introduce by collusion"},
 "G2920":{"strongs_def":"decision (subjectively or objectively, for or against); by extension, a tribunal; by implication, justice (especially, divine law)","translit":"krísis","lemma":"κρίσις","kjv_def":"accusation, condemnation, damnation, judgment"},
-"G2479":{"strongs_def":" compare , a form of G2192 (ἔχω)); forcefulness (literally or figuratively)","derivation":"from a derivative of (force;","lemma":"ἰσχύς","translit":"ischýs","kjv_def":"ability, might(-ily), power, strength"},
+"G2479":{"strongs_def":" compare ἔσχον, a form of G2192 (ἔχω)); forcefulness (literally or figuratively)","derivation":"from a derivative of (force;","lemma":"ἰσχύς","translit":"ischýs","kjv_def":"ability, might(-ily), power, strength"},
 "G301":{"lemma":"Ἀμώς","translit":"Amṓs","kjv_def":"Amos","strongs_def":" Amos, an Israelite","derivation":"of Hebrew origin (H0531);"},
 "G2847":{"derivation":"from G2848 (κόκκος) (from the kernel-shape of the insect);","strongs_def":" crimson-colored","kjv_def":"scarlet (colour, coloured)","lemma":"κόκκινος","translit":"kókkinos"},
 "G1395":{"kjv_def":"giver","lemma":"δότης","translit":"dótēs","derivation":"from the base of G1325 (δίδωμι);","strongs_def":" a giver"},

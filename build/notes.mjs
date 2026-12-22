@@ -55,7 +55,14 @@ export function simpleTr(x) {
  *  “עֵצָה (etsah): counsel, advice, a plan” → “counsel, advice, a plan”. */
 export function gloss(sense) {
   let s = String(sense || '').replace(/^[\u0590-\u05FF\s־]+\s*\([^)]*\)\s*[—:]\s*/, '');
-  s = s.split(/ — |; |\. /)[0].replace(/[.;\s]+$/, '');
+  // cut at the first ‘ — ’, ‘; ’ or ‘. ’ that is not inside brackets, so ‘(v. 7)’ stays whole
+  let depth = 0, end = s.length;
+  for (let i = 0; i < s.length && end === s.length; i++) {
+    if (s[i] === '(') depth++;
+    else if (s[i] === ')') depth--;
+    else if (!depth && /^( — |; |\. )/.test(s.slice(i, i + 3))) end = i;
+  }
+  s = s.slice(0, end).replace(/[.;\s]+$/, '');
   if (/^[A-Z](?![A-Z])/.test(s)) s = s.charAt(0).toLowerCase() + s.slice(1);
   return s;
 }

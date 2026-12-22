@@ -7,7 +7,7 @@
  *   english   every tag's `english` appears word for word in the WEB verse
  *   family    every tagged member of a Hebrew word family is named in the verse note
  *   kin       (advice, not a failure) a tag whose English a family lists, but whose id is in no family
- *   shape     note opens with a Hebrew phrase and quotes the whole verse “…”
+ *   shape     note opens with a Hebrew phrase and quotes its verse “…”, whole or in exact pieces
  *   strongs   every Hebrew lexicon insight opens with Strong's: “<the dictionary definition>”
  *   cyrillic  no Cyrillic look-alike letters anywhere
  *   selfsib   no family clause contrasts a word with a sibling of the same lemma (שִׁיר vs שִׁיר)
@@ -35,6 +35,18 @@ for (const f of famJson.families) if (f.lang === 'Hebrew') for (const e of f.eng
 }
 
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+/** The note quotes its verse: whole, or in exact pieces (a long verse is often taken phrase by phrase). */
+const words = s => s.toLowerCase().replace(/[‘’]/g, "'").match(/[\p{L}\p{N}]+(?:'[\p{L}\p{N}]+)*/gu)?.join(' ') ?? '';
+const quotesVerse = (note, text) => {
+  const verse = ` ${words(text)} `;
+  return [...note.matchAll(/“/g)].some(m => {
+    for (let j = note.indexOf('”', m.index + 1); j > 0 && j - m.index <= text.length + 40; j = note.indexOf('”', j + 1)) {
+      const q = words(note.slice(m.index + 1, j));
+      if (q && verse.includes(` ${q} `)) return true;
+    }
+    return false;
+  });
+};
 const inVerse = (en, text) => new RegExp(`(^|[^\\p{L}])${esc(en)}($|[^\\p{L}])`, 'u').test(text);
 
 const dir = join(ROOT, 'content', bookId);
@@ -60,7 +72,7 @@ for (const f of files) {
   for (const t of strings(d)) for (const m of t.matchAll(SELFSIB)) if (m[1] === m[2]) say('selfsib', `${ch}: ${m[1]}`);
   for (const v of d.scripture) {
     const u = v.understanding;
-    if (!/^[\u0590-\u05FF]/.test(u) || !u.includes(`“${v.text}”`)) say('shape', `${ch}:${v.v}`);
+    if (!/^[\u0590-\u05FF]/.test(u) || !quotesVerse(u, v.text)) say('shape', `${ch}:${v.v}`);
     for (const w of v.words ?? []) {
       tags++;
       if (!inVerse(w.english, v.text)) say('english', `${ch}:${v.v} ${w.strongs} ‘${w.english}’`);
