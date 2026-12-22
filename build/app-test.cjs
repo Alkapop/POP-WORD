@@ -173,6 +173,17 @@ async function main() {
     await shot(p, 'lexicon');
     await p.keyboard.press('Escape');
 
+    /* an opened note shows all of itself, however long: phone and desktop */
+    for (const w of [360, 1280]) {
+      await p.setViewportSize({ width: w, height: 800 });
+      await p.goto(FILE + '#/read/job/19'); await ready(p, '[data-book="job"][data-doc="19"]');
+      await p.evaluate(() => document.querySelectorAll('.verse-x').forEach(x => x.classList.add('open')));
+      await p.waitForTimeout(800);
+      const cut = await p.evaluate(() => [...document.querySelectorAll('.verse-x')].filter(x =>
+        x.scrollHeight - x.clientHeight > 2 || x.firstElementChild.scrollHeight - x.firstElementChild.clientHeight > 2).length);
+      ok(cut === 0, 'notes: no opened note is cut off at ' + w + 'px', cut);
+    }
+
     /* deep link to a verse */
     await p.goto(FILE + '#/read/ephesians/1/19'); await ready(p, '[data-book="ephesians"][data-doc="1"]');
     ok(await p.evaluate(() => document.querySelector('.verse[data-verse="19"]').classList.contains('open')), 'deep link opens Ephesians 1:19 unfolded');

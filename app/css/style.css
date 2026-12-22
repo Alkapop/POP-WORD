@@ -419,20 +419,24 @@ body::after {
   font-family: var(--font-ui); font-size: 0.66em; font-weight: 700;
   color: var(--gold); vertical-align: super; margin-right: 0.42em; letter-spacing: 0.05em;
 }
+/* a grid row that grows from 0fr to 1fr opens to the note's own height: never a fixed limit, which would cut long notes */
 .verse-x {
-  overflow: hidden; max-height: 0;
-  transition: max-height 0.45s var(--ease-lux), opacity 0.4s;
+  display: grid; grid-template-rows: 0fr; grid-template-columns: minmax(0, 1fr); overflow: hidden;
+  transition: grid-template-rows 0.45s var(--ease-lux), opacity 0.4s;
   opacity: 0;
 }
-.verse-x.open { max-height: 30rem; opacity: 1; }
+.verse-x.open { grid-template-rows: 1fr; opacity: 1; }
 .verse-x-inner {
-  margin: 0.25rem 0.55rem 0.8rem;
-  padding: 0.85rem 1rem;
+  min-height: 0; overflow: hidden;
+  margin: 0 0.55rem;
+  padding: 0 1rem;
+  transition: margin 0.45s var(--ease-lux), padding 0.45s var(--ease-lux);
   border-left: 2px solid var(--gold);
   background: var(--bg-inset);
   border-radius: 0 4px 4px 0;
   font-size: 0.94em;
 }
+.verse-x.open .verse-x-inner { margin: 0.25rem 0.55rem 0.8rem; padding: 0.85rem 1rem; }
 .verse-x-inner .u-label {
   font-family: var(--font-ui); font-size: 0.64rem; letter-spacing: 0.3em;
   text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 0.3rem;
