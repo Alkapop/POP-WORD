@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 32,
+      "verse": 0,
+      "text": "By David. A contemplative psalm."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 32,
       "verse": 1,
       "text": "Blessed is he whose disobedience is forgiven,\nwhose sin is covered."
     },

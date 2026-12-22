@@ -96,6 +96,7 @@ function quoteFrags(q) {
   return ok(dropped) ? dropped : ok(kept) ? kept : dropped;
 }
 function checkQuotes(text, defaultBook, where, out) {
+  text = text.replace(/(Psalm \d{1,3}), title/g, '$1:0');       // a psalm's title is verse 0 of its source file
   const re = /“([^“”]{14,}?)”([^“]{0,40})/g;
   let m;
   while ((m = re.exec(text))) {

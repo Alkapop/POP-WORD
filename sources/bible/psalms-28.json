@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 28,
+      "verse": 0,
+      "text": "By David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 28,
       "verse": 1,
       "text": "To you, Yahweh, I call.\nMy rock, don’t be deaf to me;\nlest, if you are silent to me,\nI would become like those who go down into the pit."
     },

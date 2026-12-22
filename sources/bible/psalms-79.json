@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 79,
+      "verse": 0,
+      "text": "A Psalm by Asaph."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 79,
       "verse": 1,
       "text": "God, the nations have come into your inheritance.\nThey have defiled your holy temple.\nThey have laid Jerusalem in heaps."
     },

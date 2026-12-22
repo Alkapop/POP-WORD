@@ -31,6 +31,15 @@ window.POP_REGISTER_DOC = function (bookId, key, data) {
   else c.chapters[parseInt(key, 10) - 1] = data;
 };
 
+/* How a place is named. The Psalms are psalms, not chapters: ‘Psalm 23’, ‘Psalm 23:4’, and verse 0 is the
+   psalm's own title: ‘Psalm 23, title’. */
+window.POP.unit = function (bookId) { return bookId === 'psalms' ? 'Psalm' : 'Chapter'; };
+window.POP.place = function (bookId, ch, v) {
+  var b = popBook(bookId);
+  var s = (bookId === 'psalms' ? 'Psalm' : b ? b.name : bookId) + ' ' + ch;
+  return v === undefined || v === null || v === '' ? s : String(v) === '0' ? s + ', title' : s + ':' + v;
+};
+
 /* Whole-book registration (kept for older data files and tools). */
 window.POP_REGISTER_CONTENT = function (bookId, content) {
   window.POP.content[bookId] = content;
@@ -97,6 +106,10 @@ window.POP_REGISTER_SEARCH = function (name, rows) {
     section: b[4], tagline: b[5], available: false
   });
 });
+
+/* The Psalms are five books in one. */
+popBook('psalms').parts = [[1, 'Book I · Psalms 1–41'], [42, 'Book II · Psalms 42–72'], [73, 'Book III · Psalms 73–89'],
+  [90, 'Book IV · Psalms 90–106'], [107, 'Book V · Psalms 107–150']];
 
 /* The five sections of the Old Testament scroll, in canonical order. */
 window.POP.otSections = [

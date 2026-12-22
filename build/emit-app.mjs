@@ -55,7 +55,7 @@ export function emitApp({ ROOT, books, hebDict, grkDict, families }) {
   /* ── Documents ── */
   const conc = {};
   for (const bk of books) {
-    const name = meta.get(bk.id)?.name || bk.id;
+    const bookName = meta.get(bk.id)?.name || bk.id;
     const docs = [];
     const put = (key, data, extra) => {
       const v = out(`books/${bk.id}/${key}.js`, head + `POP_REGISTER_DOC(${J(bk.id)},${J(key)},${J(data)});\n`);
@@ -64,7 +64,7 @@ export function emitApp({ ROOT, books, hebDict, grkDict, families }) {
     put('intro', bk.intro);
     bk.chapters.forEach((ch, i) => {
       const lexicon = (ch.lexicon || []).map(w => ({ ...w, ...langOf(idsOf(w.strongs)[0], hebDict) }));
-      put(String(i + 1), { ...ch, lexicon }, [ch.chapterTitle, ch.themeTitle, (ch.scripture || []).length]);
+      put(String(i + 1), { ...ch, lexicon }, [ch.chapterTitle, ch.themeTitle, (ch.scripture || []).filter(v => v.v).length]);
       (ch.scripture || []).forEach(v => (v.words || []).forEach(w => idsOf(w.strongs).forEach(id => {
         (conc[id] = conc[id] || []).push([bk.id, i + 1, v.v, w.english || '']);
       })));
@@ -89,8 +89,8 @@ export function emitApp({ ROOT, books, hebDict, grkDict, families }) {
     blocks('intro', 'Introduction · Preparation', i0.preparation?.items);
     add('intro', 'Introduction · Prayer of Activation', i0.prayerOfActivation);
     bk.chapters.forEach((ch, i) => {
-      const k = String(i + 1);
-      (ch.scripture || []).forEach(v => add(k, `${name} ${k}:${v.v} · Understanding`, v.understanding, v.v));
+      const k = String(i + 1), name = bk.id === 'psalms' ? 'Psalm' : bookName;
+      (ch.scripture || []).forEach(v => add(k, `${name} ${k}${v.v ? ':' + v.v : ', title'} · Understanding`, v.understanding, v.v));
       (ch.visualMeditations || []).forEach(m => add(k, `${name} ${k} · Visual Meditation · ${m.title}`, m.image + ' ' + m.meaning));
       (ch.commentary?.structure || []).forEach(s => add(k, `${name} ${k} · Outline · ${s.label}`, s.body));
       (ch.commentary?.sections || []).forEach(s => add(k, `${name} ${k} · Commentary · ${s.heading}`, (s.paragraphs || []).join(' ')));

@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 29,
+      "verse": 0,
+      "text": "A Psalm by David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 29,
       "verse": 1,
       "text": "Ascribe to Yahweh, you sons of the mighty,\nascribe to Yahweh glory and strength."
     },

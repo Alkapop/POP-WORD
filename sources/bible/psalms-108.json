@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 108,
+      "verse": 0,
+      "text": "A Song. A Psalm by David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 108,
       "verse": 1,
       "text": "My heart is steadfast, God.\nI will sing and I will make music with my soul."
     },

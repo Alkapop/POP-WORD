@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 100,
+      "verse": 0,
+      "text": "A Psalm of thanksgiving."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 100,
       "verse": 1,
       "text": "Shout for joy to Yahweh, all you lands!"
     },

@@ -330,6 +330,7 @@ body::after {
 .station.done .station-node { background: var(--gold); color: var(--bg); border-color: var(--gold); }
 .station-body h3 { font-family: var(--font-display); font-size: 1.18rem; letter-spacing: 0.03em; }
 .station-body p { color: var(--ink-soft); font-size: 0.92rem; font-style: italic; }
+.path-part { font-family: var(--font-ui); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); text-align: center; margin: 2rem 0 0.9rem; }
 .station-kind { font-family: var(--font-ui); font-size: 0.66rem; letter-spacing: 0.32em; text-transform: uppercase; color: var(--gold); }
 
 /* ── Document reader ─────────────────────────────────────────── */
@@ -415,6 +416,11 @@ body::after {
 }
 .verse:hover { background: color-mix(in srgb, var(--gold) 8%, transparent); }
 .verse.open { background: color-mix(in srgb, var(--gold) 10%, transparent); }
+.verse.psalm-title { font-style: italic; color: var(--ink-soft); text-align: center; margin-bottom: 0.6rem; }
+.stanza-head {
+  font-family: var(--font-hebrew); font-size: 1.12em; font-weight: 400; color: var(--gold-bright);
+  text-align: center; margin: 1.2rem 0 0.4rem; letter-spacing: 0.06em;
+}
 .vnum {
   font-family: var(--font-ui); font-size: 0.66em; font-weight: 700;
   color: var(--gold); vertical-align: super; margin-right: 0.42em; letter-spacing: 0.05em;
@@ -1061,6 +1067,7 @@ html.search-open, html.goto-open, html.music-open { overflow: hidden; }
 .gt-cell.wide { grid-column: span 2; }
 .gt-done { position: absolute; top: 2px; right: 4px; color: var(--leaf); font-size: 0.6rem; }
 .gt-done .pw-ico { width: 0.75rem; height: 0.75rem; }
+.gt-part { grid-column: 1 / -1; font-family: var(--font-ui); font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); padding-top: 0.6rem; }
 .gt-journey { margin-top: 1rem; }
 
 /* ── Music panel (shares the sheet above) ── */

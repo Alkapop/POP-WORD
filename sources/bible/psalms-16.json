@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 16,
+      "verse": 0,
+      "text": "A Poem by David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 16,
       "verse": 1,
       "text": "Preserve me, God, for in you do I take refuge."
     },

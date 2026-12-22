@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 24,
+      "verse": 0,
+      "text": "A Psalm by David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 24,
       "verse": 1,
       "text": "The earth is Yahweh’s, with its fullness;\nthe world, and those who dwell therein."
     },

@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 27,
+      "verse": 0,
+      "text": "By David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 27,
       "verse": 1,
       "text": "Yahweh is my light and my salvation.\nWhom shall I fear?\nYahweh is the strength of my life.\nOf whom shall I be afraid?"
     },

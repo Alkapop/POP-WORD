@@ -160,7 +160,7 @@ for (const bookId of bookDirs) {
   try { fam = JSON.parse(readFileSync(famPath, 'utf8')); }
   catch (e) { errors.push(`${where}: ${existsSync(famPath) ? 'INVALID JSON — ' + e.message : 'missing'}`); }
   if (fam) {
-    const slug = name => name.toLowerCase().replace(/\s+/g, '');
+    const slug = name => name.toLowerCase().replace(/\s+/g, '').replace(/^psalm$/, 'psalms');
     const ids = new Set();
     let members = 0, withText = 0;
     for (const f of fam.families ?? []) {
