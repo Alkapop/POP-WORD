@@ -4415,6 +4415,12 @@
           "sense": "אִי־כָבוֹד (Ikhavod) — Ichabod, ‘no glory’ or ‘where is the glory?’, the name given at the loss of the ark.",
           "anchor": "1 Samuel 4:21",
           "en": "Ichabod"
+        },
+        {
+          "strongs": "H3366",
+          "sense": "יְקָר (yeqar): honour, what is precious.",
+          "anchor": "Esther 1:4",
+          "en": "honor"
         }
       ]
     },
@@ -5121,7 +5127,8 @@
       "lang": "Hebrew",
       "english": [
         "gift",
-        "gifts"
+        "gifts",
+        "portions"
       ],
       "intro": "מַתָּנָה (mattanah) and its short form מַתָּן (mattan) come from נָתַן (natan), ‘to give’: a present freely given. God gives the Levites to Aaron as a ‘gift’ and gives the priesthood itself as a ‘gift’ (Numbers 18:6-7). Compare מִנְחָה (offering family), a tribute brought to a superior, and קׇרְבָּן (near family), what is brought near to God: מַתָּנָה stresses the giver's generosity.",
       "members": [
@@ -5148,6 +5155,12 @@
           "sense": "שֹׁחַד (shochad) — a gift given to sway someone: a bribe, a payment for favour.",
           "anchor": "1 Kings 15:19",
           "en": "present"
+        },
+        {
+          "strongs": "H4490",
+          "sense": "מָנָה (manah): a portion, a share of food sent or given.",
+          "anchor": "Nehemiah 8:10",
+          "en": "portions"
         }
       ]
     },
@@ -7353,7 +7366,10 @@
         "book",
         "scroll",
         "tell",
-        "declared"
+        "declared",
+        "letters",
+        "writing",
+        "copy"
       ],
       "intro": "סָפַר (saphar) is to count, to number, and so to recount, to tell in order — ‘count the stars’ (Genesis 15:5), ‘that you may tell in the hearing of your son’ (Exodus 10:2), ‘that my name may be declared’ (9:16). Its noun סֵפֶר (sepher) is a writing, a document, a book — ‘the book of the generations of Adam’ (Genesis 5:1); God commands ‘Write this for a memorial in a book’ (Exodus 17:14). מְגִלָּה (megillah) is a roll, a scroll — the flying scroll of Zechariah 5:1. Saphar counts and tells; sepher writes it down; megillah is the roll it is written on.",
       "members": [
@@ -7380,6 +7396,24 @@
           "sense": "כָּתַב (katav) — to write, to engrave, to record in writing.",
           "anchor": "2 Samuel 11:14",
           "en": "wrote"
+        },
+        {
+          "strongs": "H107",
+          "sense": "אִגֶּרֶת (iggereth): a letter sent with authority.",
+          "anchor": "Nehemiah 2:7",
+          "en": "letters"
+        },
+        {
+          "strongs": "H3791",
+          "sense": "כָּתָב (kethab): something written, a script or register.",
+          "anchor": "Esther 1:22",
+          "en": "writing"
+        },
+        {
+          "strongs": "H6572",
+          "sense": "פַּרְשֶׁגֶן (parshegen): a copy of a document.",
+          "anchor": "Esther 3:14",
+          "en": "copy"
         }
       ]
     },
@@ -7952,6 +7986,12 @@
           "sense": "שְׁאֵלָה (sheelah) — a petition, the thing requested; also a loan.",
           "anchor": "1 Samuel 1:27",
           "en": "petition"
+        },
+        {
+          "strongs": "H1246",
+          "sense": "בַּקָּשָׁה (baqqashah): a request, what one seeks.",
+          "anchor": "Esther 5:3",
+          "en": "request"
         }
       ]
     },
@@ -8257,7 +8297,8 @@
         "requirements",
         "statute",
         "ruler’s staff",
-        "teach"
+        "teach",
+        "law"
       ],
       "intro": "Genesis 26:5 lists four words for God’s will that Abraham kept. תּוֹרָה (torah) is instruction, teaching — a father’s direction, later the Law of Moses: ‘my laws’. מִצְוָה (mitsvah) is a command, a specific order: ‘my commandments’. חֻקָּה (chuqqah) and חֹק (choq) are statutes, fixed decrees engraved and settled (Exodus 15:25). מִשְׁמֶרֶת (mishmeret) is a charge to be guarded, an obligation: ‘my requirements’. Together they describe a life shaped by God’s word — centuries before Sinai.",
       "members": [
@@ -8302,6 +8343,12 @@
           "sense": "To throw, to shoot, to point out; to teach, instruct — the root of תּוֹרָה (torah).",
           "anchor": "Exodus 24:12",
           "en": "teach"
+        },
+        {
+          "strongs": "H1881",
+          "sense": "דָּת (dath): a royal law or edict, a Persian word.",
+          "anchor": "Esther 1:8",
+          "en": "law"
         }
       ]
     },
@@ -8548,6 +8595,12 @@
           "sense": "בַּז (baz) — plunder, prey; what is seized.",
           "anchor": "Numbers 14:3",
           "en": "captured"
+        },
+        {
+          "strongs": "H961",
+          "sense": "בִּזָּה (bizzah): booty, plunder.",
+          "anchor": "Esther 9:10",
+          "en": "plunder"
         }
       ]
     },
@@ -9269,7 +9322,8 @@
         "mock",
         "mocking",
         "caressing",
-        "entertain"
+        "entertain",
+        "mocked"
       ],
       "intro": "צָחַק (tsachaq) is to laugh — Abraham ‘fell on his face, and laughed’ (Genesis 17:17), and Sarah laughed in the tent (18:12). The same verb names Isaac, יִצְחָק (Yitschaq), ‘he laughs’. But laughter can turn: Ishmael was ‘mocking’ (21:9), Isaac was ‘caressing’ Rebekah (26:8), Potiphar's wife said the Hebrew came ‘to mock us’ (39:14), and at the golden calf the people ‘rose up to play’ (Exodus 32:6). צְחֹק (tsechoq) is laughter itself: ‘God has made me laugh’ (Genesis 21:6). שָׂחַק (sachaq) is a later spelling of the same idea, to laugh, play or make sport. Laughter in Scripture can be joyful faith, unbelief, mockery or idolatrous revelry.",
       "members": [
@@ -9290,6 +9344,12 @@
           "sense": "שָׂחַק (sachaq) — to laugh, to play, to make sport; a later spelling of צָחַק: the Philistines make Samson their ‘entertainment’.",
           "anchor": "Judges 16:25",
           "en": "entertain"
+        },
+        {
+          "strongs": "H3932",
+          "sense": "לָעַג (laag): to mock, to jeer at.",
+          "anchor": "Nehemiah 4:1",
+          "en": "mocked"
         }
       ]
     },
@@ -11005,7 +11065,9 @@
         "wept",
         "mourning",
         "lamentation",
-        "weeping"
+        "weeping",
+        "sackcloth",
+        "ashes"
       ],
       "intro": "סָפַד (saphad) is to mourn aloud, to lament — the public rites of grief, beating the breast: Abraham came ‘to mourn for Sarah’ (23:2). בָּכָה (bakah) is to weep, the tears themselves: ‘and to weep for her’ (23:2). אָבַל (abal) is to mourn as a state, a period of grief lived through: Jacob ‘mourned for his son many days’ (37:34). Genesis gives grief all three — the cry, the tears and the long sorrow.",
       "members": [
@@ -11074,6 +11136,18 @@
           "sense": "קִינָה (qinah) — a lament, a dirge sung for the dead.",
           "anchor": "2 Samuel 1:17",
           "en": "lamentation"
+        },
+        {
+          "strongs": "H8242",
+          "sense": "שַׂק (saq): sackcloth, the coarse cloth of grief.",
+          "anchor": "Nehemiah 9:1",
+          "en": "sackcloth"
+        },
+        {
+          "strongs": "H665",
+          "sense": "אֵפֶר (epher): ashes, sat in or thrown on the head in grief.",
+          "anchor": "Esther 4:1",
+          "en": "ashes"
         }
       ]
     },
@@ -11204,6 +11278,281 @@
           "sense": "מְכוֹנָה (mekonah) — a base, a stand that carries something.",
           "anchor": "1 Kings 7:27",
           "en": "bases"
+        }
+      ]
+    },
+    {
+      "id": "gate-hebrew",
+      "name": "Gate, Door & Bar",
+      "lang": "Hebrew",
+      "english": [
+        "gate",
+        "door",
+        "doors",
+        "bolts",
+        "bars"
+      ],
+      "intro": "‘Gate’ and ‘door’ are not one thing in Hebrew: the city gateway where people meet and judge, the swinging leaf, the opening you pass through, and the bolts and bars that hold it shut.",
+      "members": [
+        {
+          "strongs": "H8179",
+          "sense": "The gate: the whole gateway of a city or court, where business and judgement are done.",
+          "anchor": "Nehemiah 2:13",
+          "en": "gate"
+        },
+        {
+          "strongs": "H1817",
+          "sense": "A door leaf, the part that swings.",
+          "anchor": "Nehemiah 3:1",
+          "en": "doors"
+        },
+        {
+          "strongs": "H6607",
+          "sense": "An opening, a doorway.",
+          "anchor": "Nehemiah 3:20",
+          "en": "door"
+        },
+        {
+          "strongs": "H4514",
+          "sense": "A bolt that fastens a door.",
+          "anchor": "Nehemiah 3:3",
+          "en": "bolts"
+        },
+        {
+          "strongs": "H1280",
+          "sense": "A bar laid across to hold a gate shut.",
+          "anchor": "Nehemiah 3:3",
+          "en": "bars"
+        }
+      ]
+    },
+    {
+      "id": "wall-hebrew",
+      "name": "Wall & Tower",
+      "lang": "Hebrew",
+      "english": [
+        "wall",
+        "tower",
+        "walls"
+      ],
+      "intro": "Nehemiah’s wall, a fence around a vineyard, the wall of a room and a tower are different words.",
+      "members": [
+        {
+          "strongs": "H2346",
+          "sense": "A city wall, built for defence.",
+          "anchor": "Nehemiah 1:3",
+          "en": "wall"
+        },
+        {
+          "strongs": "H1447",
+          "sense": "A fence or enclosing wall, a place of protection.",
+          "anchor": "Ezra 9:9",
+          "en": "wall"
+        },
+        {
+          "strongs": "H4026",
+          "sense": "A tower, from the root for ‘great’.",
+          "anchor": "Nehemiah 3:1",
+          "en": "tower"
+        }
+      ]
+    },
+    {
+      "id": "treasure-hebrew",
+      "name": "Treasury & Goods",
+      "lang": "Hebrew",
+      "english": [
+        "treasury",
+        "treasuries",
+        "treasures",
+        "goods"
+      ],
+      "intro": "Where wealth is stored, and what a person has gathered.",
+      "members": [
+        {
+          "strongs": "H214",
+          "sense": "A storehouse or treasury.",
+          "anchor": "Nehemiah 7:70",
+          "en": "treasury"
+        },
+        {
+          "strongs": "H1595",
+          "sense": "Treasuries: a Persian word for the king’s chests.",
+          "anchor": "Esther 3:9",
+          "en": "treasuries"
+        },
+        {
+          "strongs": "H7399",
+          "sense": "Property, the goods a person has gathered.",
+          "anchor": "Ezra 1:4",
+          "en": "goods"
+        }
+      ]
+    },
+    {
+      "id": "seal-hebrew",
+      "name": "Seal & Signet",
+      "lang": "Hebrew",
+      "english": [
+        "sealed",
+        "seal",
+        "ring"
+      ],
+      "intro": "A seal makes a word binding: the act, the ring and the signet.",
+      "members": [
+        {
+          "strongs": "H2856",
+          "sense": "To seal, to close up and authenticate.",
+          "anchor": "Nehemiah 10:1",
+          "en": "sealed"
+        },
+        {
+          "strongs": "H2885",
+          "sense": "A signet ring, pressed into clay or wax.",
+          "anchor": "Esther 3:10",
+          "en": "ring"
+        },
+        {
+          "strongs": "H2368",
+          "sense": "A seal worn on the hand or on a cord.",
+          "anchor": "Haggai 2:23",
+          "en": "signet"
+        }
+      ]
+    },
+    {
+      "id": "official-hebrew",
+      "name": "Governors & Officials",
+      "lang": "Hebrew",
+      "english": [
+        "governor",
+        "governors",
+        "rulers",
+        "overseer",
+        "eunuchs",
+        "local governors"
+      ],
+      "intro": "The Persian empire had many grades of officials, and the books of the return and of Esther name them exactly.",
+      "members": [
+        {
+          "strongs": "H6346",
+          "sense": "A governor of a province (a word borrowed from Assyria).",
+          "anchor": "Nehemiah 2:7",
+          "en": "governors"
+        },
+        {
+          "strongs": "H5461",
+          "sense": "A deputy or ruler under a higher power.",
+          "anchor": "Nehemiah 2:16",
+          "en": "rulers"
+        },
+        {
+          "strongs": "H6496",
+          "sense": "One appointed to oversee.",
+          "anchor": "Nehemiah 11:9",
+          "en": "overseer"
+        },
+        {
+          "strongs": "H5631",
+          "sense": "A court officer, often a eunuch.",
+          "anchor": "Esther 1:12",
+          "en": "eunuchs"
+        },
+        {
+          "strongs": "H323",
+          "sense": "A satrap, the king’s governor over a great province.",
+          "anchor": "Esther 3:12",
+          "en": "governors"
+        }
+      ]
+    },
+    {
+      "id": "fast-hebrew",
+      "name": "Fasting",
+      "lang": "Hebrew",
+      "english": [
+        "fast",
+        "fasting",
+        "fasted"
+      ],
+      "intro": "The act of going without food and the appointed fast.",
+      "members": [
+        {
+          "strongs": "H6684",
+          "sense": "To fast.",
+          "anchor": "Nehemiah 1:4",
+          "en": "fasted"
+        },
+        {
+          "strongs": "H6685",
+          "sense": "A fast.",
+          "anchor": "Nehemiah 9:1",
+          "en": "fasting"
+        }
+      ]
+    },
+    {
+      "id": "debt-hebrew",
+      "name": "Lending, Usury & Pledge",
+      "lang": "Hebrew",
+      "english": [
+        "lend",
+        "usury",
+        "mortgaging",
+        "collateral"
+      ],
+      "intro": "Nehemiah 5 turns on several words for debt: lending, the burden exacted, and what is handed over as security.",
+      "members": [
+        {
+          "strongs": "H5383",
+          "sense": "To lend, to be a creditor.",
+          "anchor": "Nehemiah 5:10",
+          "en": "lend"
+        },
+        {
+          "strongs": "H4855",
+          "sense": "A loan and the burden laid with it.",
+          "anchor": "Nehemiah 5:7",
+          "en": "usury"
+        },
+        {
+          "strongs": "H6148",
+          "sense": "To give as a pledge; also to mix or share.",
+          "anchor": "Nehemiah 5:3",
+          "en": "mortgaging"
+        }
+      ]
+    },
+    {
+      "id": "court-hebrew",
+      "name": "Court & Square",
+      "lang": "Hebrew",
+      "english": [
+        "court",
+        "courts",
+        "wide place"
+      ],
+      "intro": "An enclosed court and an open square.",
+      "members": [
+        {
+          "strongs": "H2691",
+          "sense": "An enclosed yard or court.",
+          "anchor": "Nehemiah 8:16",
+          "en": "courts",
+          "other": {
+            "en": [
+              "village",
+              "villages",
+              "towns"
+            ],
+            "gloss": "a settlement without walls, a village"
+          }
+        },
+        {
+          "strongs": "H7339",
+          "sense": "A broad open place, a city square.",
+          "anchor": "Nehemiah 8:1",
+          "en": "wide place"
         }
       ]
     },
