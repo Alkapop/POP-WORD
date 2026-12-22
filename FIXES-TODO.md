@@ -191,67 +191,26 @@ Zephaniah 3, Malachi 2, Haggai 1. A few claim a family with no tagged member (2 
 
 ---
 
-## Strong's ids to correct in 2 Kings and 1 Chronicles (found 2026-12-21)
+## Strong's ids and Hebrew wording in 2 Kings and 1 Chronicles (found 2026-12-21, done 2026-12-22)
 
 Each tag was compared with the Strong's numbers on the Hebrew words of its own verse, in the Open Scriptures
-Hebrew Bible (npm `morphhb` 2.0.2). In these the tagged id is not on any word there. Some are only
-numbering differences (a compound such as ‘princes of’, a name spelt two ways); others are wrong words, for example
-2 Kings 5:3 ‘heal’, tagged H7495 רָפָא where the Hebrew has H622 אָסַף. Check each against the verse, then correct
-the tag and any sentence that explains it.
+Hebrew Bible (npm `morphhb` 2.0.2), and every mismatch was settled by reading the verse.
 
-### 2 Kings (236)
+- [x] 2 Kings: 206 tags corrected, 50 removed (the WEB supplies the English, or the right word was already tagged).
+- [x] 1 Chronicles: 72 corrected, 31 removed.
+- [x] The sentences, family clauses and lexicon entries that explained a wrong word, for example 2 Kings 5:3, 6, 7, 11
+  ‘heal’ (אָסַף, not רָפָא) with the ‘clean’ entry of that chapter, 5:21, 9:24, 16:5 and 20:4.
+- [x] Hebrew wording: 184 opening phrases in 2 Kings and 69 in 1 Chronicles now follow the verse, and so do the misquoted
+  phrases inside the notes. Dictionary forms (שָׂרִים, הֵסִיר) and shortenings with … are deliberate and stay.
 
-- [ ] 2:1 H3947 ‘take’ · 2:5 H6030 ‘answered’ · 2:13 H5375 ‘took up’ · 2:20 H935 ‘brought’ · 2:24 H5288 ‘youths’
-- [ ] 3:8 H6030 ‘answered’ · 3:16 H4390 ‘full’ · 3:19 H977 ‘choice’ · 3:24 H1980 ‘went forward’
-- [ ] 4:2 H5650 ‘servant’ · 4:5 H3627 ‘containers’ · 4:5 H8081 ‘oil’ · 4:8 H1980 ‘went’ · 4:9 H7200 ‘See’ · 4:10 H3427 ‘stay’ · 4:11 H1980 ‘went’ · 4:14 H6030 ‘answered’ · 4:20 H3947 ‘taken’ · 4:26 H7592 ‘ask’ · 4:27 H4751 ‘troubled’ · 4:30 H3206 ‘child’ · 4:31 H3206 ‘child’ · 4:32 H3206 ‘child’ · 4:34 H3027 ‘hands’ · 4:35 H3206 ‘child’
-- [ ] 5:2 H8334 ‘waited on’ · 5:3 H7495 ‘heal’ · 5:3 H4994 ‘wish’ · 5:6 H7495 ‘heal’ · 5:7 H1245 ‘seeks’ · 5:7 H7495 ‘heal’ · 5:11 H7495 ‘heal’ · 5:15 H7200 ‘See’ · 5:20 H5650 ‘servant’ · 5:21 H3381 ‘came down’ · 5:23 H6696 ‘bound’ · 5:23 H5650 ‘servants’ · 5:23 H7760 ‘laid’ · 5:23 H6484 ‘urged’ · 5:25 H6440 ‘before’
-- [ ] 6:1 H7200 ‘See’ · 6:2 H6030 ‘answered’ · 6:3 H6030 ‘answered’ · 6:5 H6086 ‘tree’ · 6:14 H5437 ‘surrounded’ · 6:16 H5973 ‘with’ · 6:16 H6030 ‘answered’ · 6:18 H5971 ‘people’ · 6:20 H376 ‘men’ · 6:22 H6030 ‘answered’ · 6:25 H4376 ‘sold’ · 6:28 H6030 ‘answered’ · 6:32 H4428 ‘king’ · 6:32 H2009 ‘Behold’
-- [ ] 7:15 H8071 ‘garments’
-- [ ] 8:5 H776 ‘land’ · 8:12 H6030 ‘answered’ · 8:13 H6030 ‘answered’ · 8:14 H5046 ‘told’ · 8:15 H3117 ‘day’
-- [ ] 9:1 H247 ‘belt’ · 9:2 H3947 ‘take’ · 9:15 H6405 ‘escape’ · 9:16 H4818 ‘chariot’ · 9:17 H6571 ‘horseman’ · 9:17 H3141 ‘Joram’ · 9:19 H6030 ‘answered’ · 9:21 H4818 ‘chariot’ · 9:21 H3141 ‘Joram’ · 9:22 H3141 ‘Joram’ · 9:22 H6030 ‘answered’ · 9:23 H3141 ‘Joram’ · 9:24 H3581 ‘strength’ · 9:24 H3141 ‘Joram’ · 9:24 H2671 ‘arrow’ · 9:24 H4818 ‘chariot’ · 9:25 H8269 ‘captain’ · 9:25 H3058 ‘Jehu’ · 9:28 H4818 ‘chariot’ · 9:29 H6249 ‘eleventh’ · 9:37 H1366 ‘land’
-- [ ] 10:7 H1736 ‘baskets’ · 10:7 H5971 ‘people’ · 10:9 H1980 ‘went’ · 10:11 H4828 ‘familiar friends’ · 10:11 H376 ‘men’ · 10:12 H1004 ‘house’ · 10:14 H1004 ‘house’ · 10:16 H4818 ‘chariot’ · 10:23 H1980 ‘went’ · 10:24 H1980 ‘went’ · 10:25 H2026 ‘kill’ · 10:29 H2403 ‘sins’ · 10:30 H3190 ‘done well’ · 10:33 H4519 ‘Manassites’ · 10:35 H3099 ‘Jehoahaz’
-- [ ] 11:16 H1980 ‘went’ · 11:18 H1980 ‘went’
-- [ ] 12:4 H5971 ‘people’ · 12:10 H935 ‘came’ · 12:16 H2403 ‘sin offerings’ · 12:17 H1980 ‘went’ · 12:18 H1980 ‘went’ · 12:20 H1870 ‘way’
-- [ ] 13:1 H3099 ‘Jehoahaz’ · 13:5 H1980 ‘went’ · 13:10 H3099 ‘Jehoahaz’ · 13:14 H935 ‘came’ · 13:22 H3099 ‘Jehoahaz’
-- [ ] 14:1 H3060 ‘Joash’ · 14:3 H3060 ‘Joash’ · 14:5 H2026 ‘killed’ · 14:7 H3920 ‘took’ · 14:8 H3099 ‘Jehoahaz’ · 14:11 H1980 ‘went’ · 14:23 H3060 ‘Joash’ · 14:26 H3605 ‘all’ · 14:27 H3060 ‘Joash’
-- [ ] 15:10 H6440 ‘before’ · 15:12 H935 ‘came’ · 15:13 H2320 ‘month’ · 15:14 H1980 ‘went’ · 15:16 H1817 ‘gates’ · 15:16 H802 ‘women’ · 15:16 H8179 ‘gates’ · 15:36 H3605 ‘all’
-- [ ] 16:5 H6887 ‘besieged’ · 16:7 H3027 ‘hand’ · 16:9 H2026 ‘killed’ · 16:9 H5971 ‘people’ · 16:9 H3947 ‘took’ · 16:17 H3772 ‘cut off’ · 16:18 H5493 ‘removed’
-- [ ] 17:3 H935 ‘came’ · 17:4 H6213 ‘done’ · 17:5 H935 ‘came’ · 17:5 H1980 ‘went’ · 17:6 H3947 ‘took’ · 17:8 H2706 ‘statutes’ · 17:9 H6213 ‘did’ · 17:9 H3477 ‘right’ · 17:11 H639 ‘anger’ · 17:13 H2706 ‘statutes’ · 17:17 H639 ‘anger’ · 17:19 H2706 ‘statutes’ · 17:23 H559 ‘said’ · 17:23 H776 ‘land’ · 17:26 H8451 ‘law’ · 17:26 H1696 ‘spoke’ · 17:27 H8451 ‘law’ · 17:29 H3605 ‘every’ · 17:31 H5755 ‘Avvites’ · 17:32 H2076 ‘sacrificed’ · 17:33 H1870 ‘ways’ · 17:34 H2706 ‘statutes’ · 17:34 H6440 ‘before’ · 17:40 H6440 ‘before’
-- [ ] 18:7 H1980 ‘went’ · 18:9 H935 ‘came’ · 18:10 H3947 ‘took’ · 18:13 H935 ‘came’ · 18:13 H3947 ‘took’ · 18:16 H2091 ‘gold’ · 18:16 H4676 ‘pillars’ · 18:17 H1419 ‘great’ · 18:17 H1980 ‘went’ · 18:18 H935 ‘came’ · 18:20 H6213 ‘do’ · 18:21 H3027 ‘hand’ · 18:24 H8269 ‘captain’ · 18:25 H935 ‘come’ · 18:26 H3045 ‘understand’ · 18:28 H6817 ‘cried’ · 18:31 H7965 ‘peace’ · 18:31 H935 ‘come’ · 18:31 H6086 ‘tree’
-- [ ] 19:1 H1980 ‘went’ · 19:3 H5337 ‘deliver’ · 19:6 H5650 ‘servants’ · 19:8 H3920 ‘warring’ · 19:9 H935 ‘come’ · 19:13 H346 ‘Where’ · 19:14 H1980 ‘went’ · 19:18 H7843 ‘destroyed’ · 19:23 H7704 ‘field’ · 19:24 H2658 ‘dug’ · 19:24 H3001 ‘dry up’ · 19:24 H7272 ‘feet’ · 19:24 H4714 ‘Egypt’ · 19:25 H4801 ‘long ago’ · 19:25 H4013 ‘fortified’ · 19:26 H7710 ‘blasted’ · 19:28 H8663 ‘arrogance’ · 19:29 H5527 ‘springs’ · 19:32 H6440 ‘before’ · 19:35 H1980 ‘went’ · 19:35 H6965 ‘arose’
-- [ ] 20:4 H8432 ‘middle’ · 20:5 H2009 ‘Behold’ · 20:6 H3027 ‘hand’ · 20:10 H1980 ‘go forward’ · 20:10 H268 ‘backward’ · 20:11 H268 ‘backward’ · 20:13 H4475 ‘dominion’
-- [ ] 21:6 H639 ‘anger’ · 21:12 H2009 ‘Behold’ · 21:13 H376 ‘man’ · 21:15 H639 ‘anger’
-- [ ] 22:16 H2009 ‘Behold’
-- [ ] 23:3 H2706 ‘statutes’ · 23:5 H5439 ‘around’ · 23:11 H3996 ‘entrance’ · 23:18 H5117 ‘Let him be’ · 23:19 H3068 ‘Yahweh’ · 23:26 H1197 ‘burned’ · 23:29 H6547 ‘Pharaoh’ · 23:29 H5224 ‘Necoh’ · 23:30 H3099 ‘Jehoahaz’ · 23:33 H6547 ‘Pharaoh’ · 23:33 H5224 ‘Necoh’ · 23:34 H3099 ‘Jehoahaz’ · 23:36 H6249 ‘eleven’
-- [ ] 24:12 H8066 ‘eighth’ · 24:16 H1540 ‘brought captive’ · 24:18 H6249 ‘eleven’
-- [ ] 25:1 H3117 ‘day’ · 25:3 H7243 ‘fourth’ · 25:4 H1272 ‘fled’ · 25:4 H8147 ‘two’ · 25:8 H7637 ‘seventh’ · 25:11 H1473 ‘captive’ · 25:12 H3009 ‘fields’ · 25:19 H6485 ‘set over’ · 25:21 H1473 ‘captive’ · 25:29 H8138 ‘changed’ · 25:29 H3078 ‘Jehoiachin’
+**Kept on purpose** (the check still flags them; do not ‘fix’):
 
-### 1 Chronicles (93)
-
-- [ ] 1:38 H5827 ‘Ezer’ · 1:42 H5827 ‘Ezer’
-- [ ] 2:46 H2039 ‘Haran’
-- [ ] 4:3 H1121 ‘sons’ · 4:17 H3205 ‘bore’ · 4:43 H6003 ‘Amalekites’
-- [ ] 6:1 H1649 ‘Gershon’ · 6:9 H3076 ‘Johanan’ · 6:10 H3076 ‘Johanan’ · 6:28 H3100 ‘Joel’ · 6:65 H8099 ‘Simeon’ · 6:77 H3881 ‘Levites’
-- [ ] 7:6 H1121 ‘sons’ · 7:8 H3101 ‘Joash’ · 7:13 H3183 ‘Jahziel’ · 7:35 H3232 ‘Imna’
-- [ ] 8:8 H1121 ‘children’
-- [ ] 9:31 H4227 ‘pans’
-- [ ] 10:2 H3083 ‘Jonathan’
-- [ ] 11:5 H657 ‘Nevertheless’ · 11:34 H3083 ‘Jonathan’
-- [ ] 12:4 H3110 ‘Johanan’ · 12:12 H3110 ‘Johanan’ · 12:14 H8269 ‘captains’ · 12:15 H5158 ‘valleys’ · 12:15 H6924 ‘east’ · 12:15 H3220 ‘west’ · 12:18 H8269 ‘captains’ · 12:20 H8269 ‘captains’ · 12:22 H582 ‘men’ · 12:24 H4421 ‘war’ · 12:25 H4421 ‘war’ · 12:27 H1004 ‘household’ · 12:31 H7626 ‘half-tribe’ · 12:32 H582 ‘men’ · 12:38 H5737 ‘order’
-- [ ] 13:5 H5158 ‘brook’ · 13:7 H3318 ‘brought it out’
-- [ ] 14:4 H1121 ‘children’ · 14:12 H6680 ‘gave a command’ · 14:13 H6213 ‘made’
-- [ ] 15:5 H7218 ‘chief’ · 15:6 H7218 ‘chief’ · 15:7 H1647 ‘Gershom’ · 15:7 H7218 ‘chief’ · 15:8 H7218 ‘chief’ · 15:9 H7218 ‘chief’ · 15:10 H7218 ‘chief’ · 15:12 H1004 ‘households’ · 15:12 H935 ‘bring’ · 15:12 H4725 ‘place’ · 15:16 H7218 ‘chief’ · 15:18 H8145 ‘second’ · 15:19 H5414 ‘given’ · 15:22 H7218 ‘chief’
-- [ ] 16:16 H1285 ‘covenant’ · 16:21 H5117 ‘allowed’
-- [ ] 18:12 H130 ‘Edomites’ · 18:13 H130 ‘Edomites’
-- [ ] 19:10 H970 ‘choice men’
-- [ ] 20:4 H1121 ‘sons’
-- [ ] 21:6 H3881 ‘Levi’ · 21:7 H3415 ‘displeased’ · 21:13 H6887 ‘distress’
-- [ ] 23:4 H1732 ‘David’ · 23:6 H1648 ‘Gershon’ · 23:22 H802 ‘wives’ · 23:27 H3878 ‘Levi’
-- [ ] 25:3 H8096 ‘Shimei’
-- [ ] 26:21 H1004 ‘households’ · 26:28 H8013 ‘Shelomoth’ · 26:31 H1755 ‘generations’ · 26:31 H1004 ‘households’ · 26:32 H1004 ‘households’
-- [ ] 27:7 H8269 ‘captain’ · 27:9 H8269 ‘captain’ · 27:10 H8269 ‘captain’ · 27:11 H8269 ‘captain’ · 27:12 H8269 ‘captain’ · 27:13 H8269 ‘captain’ · 27:14 H8269 ‘captain’ · 27:15 H8269 ‘captain’ · 27:17 H3878 ‘Levi’ · 27:21 H7626 ‘half-tribe’ · 27:21 H5714 ‘Iddo’ · 27:28 H3101 ‘Joash’ · 27:30 H6629 ‘flocks’ · 27:30 H3151 ‘Jaziz’ · 27:30 H1905 ‘Hagrite’
-- [ ] 28:19 H1732 ‘David’
-- [ ] 29:6 H1004 ‘households’ · 29:11 H5375 ‘exalted’ · 29:19 H2706 ‘statutes’
+- Numbering only: 2 Kings 12:16 H2403 · 20:13 H4475 · 25:12 H3009 · 1 Chronicles 12:38 H5737 · 29:19 H2706.
+- 1 Chronicles 27:30 H6629, H3151, H1905: these words stand in verse 31 of the Hebrew.
+- H1980 הָלַךְ where the Hebrew text is numbered H3212 (the same verb), and similar pairs of one word with two numbers.
+- 1 Chronicles 3:17 H616 ‘captive’: the WEB translates the word; H617 is the same word read as a name.
+- Openings that follow the reading the WEB translates: 2 Kings 5:12 ‘Abanah’, 20:4 ‘the city’, 23:10;
+  1 Chronicles 14:1 ‘Hiram’.
 
 ---
 
@@ -266,21 +225,22 @@ node build/render-check.cjs app <bookId>           # G3: optional, needs Playwri
 G4: copy `app/css`, `app/data`, `app/js`, `app/index.html` into POP-WORD-PAGES and confirm
 they are identical before pushing.
 
-## Exact quotes from books we do not hold
+## Exact quotes from books we do not hold (done 2026-12-22)
 These “…” quotes cite a book that is not in `sources/bible/`, so no gate can check them against the WEB.
-Either fetch that chapter and verify the quote, or turn it into a ‘paraphrase’.
+All 14 are settled: where a New Testament book we hold quotes the same line, that is quoted and cited
+(1 Corinthians 15:54; John 15:25; 1 Peter 2:7; Hebrews 1:13 and 7:17); the rest are paraphrases with their reference.
 
-- `1corinthians/chapter-15.json` `.scripture[53].understanding`: Isaiah, “Death is καταπίνω — swallowed up, gulped down — εἰς νῖκος, i…”
-- `acts/master-introduction.json` `.coreTheme.paragraphs[1]`: Isaiah, “‘You are my witnesses,' says Yahweh, ‘with my servant whom I…”
-- `colossians/chapter-1.json` `.commentary.sections[1].paragraphs[1]`: Psalm, “I will also appoint him my firstborn, the highest of the kin…”
-- `colossians/chapter-1.json` `.lexicon[1].insight`: Psalm, “I will also appoint him my firstborn, the highest of the kin…”
-- `deuteronomy/chapter-11.json` `.commentary.ntConnection.paragraphs[0]`: Joel, “Be glad then, you children of Zion, and rejoice in Yahweh yo…”
-- `john/chapter-15.json` `.scripture[24].understanding`: Psalm, “They hated me without a cause…”
-- `luke/chapter-19.json` `.commentary.ntConnection.paragraphs[0]`: Ezekiel, “I myself will search for my sheep, and will seek them out… I…”
-- `romans/chapter-3.json` `.commentary.sections[1].paragraphs[1]`: Habakkuk, “Your eyes are too pure to look on evil; you cannot tolerate …”
-- `romans/chapter-3.json` `.commentary.ntConnection.paragraphs[0]`: Habakkuk, “will certainly come and will not delay…”
-- `zechariah/chapter-10.json` `.commentary.ntConnection.paragraphs[0]`: Psalm, “the stone which the builders rejected has become the corners…”
-- `zechariah/chapter-10.json` `.commentary.ntConnection.paragraphs[0]`: Isaiah, “hang all the glory of his father’s house…”
-- `zechariah/chapter-10.json` `.lexicon[2].insight`: Isaiah, “they will hang on him all the glory of his father’s house…”
-- `zechariah/chapter-6.json` `.commentary.ntConnection.paragraphs[0]`: Psalm, “Yahweh says to my Lord, ‘Sit at my right hand’… Yahweh has s…”
-- `zechariah/chapter-6.json` `.lexicon[3].insight`: Isaiah, “like a root out of dry ground…”
+- [x] `1corinthians/chapter-15.json` `.scripture[53].understanding`: Isaiah, “Death is καταπίνω — swallowed up, gulped down — εἰς νῖκος, i…”
+- [x] `acts/master-introduction.json` `.coreTheme.paragraphs[1]`: Isaiah, “‘You are my witnesses,' says Yahweh, ‘with my servant whom I…”
+- [x] `colossians/chapter-1.json` `.commentary.sections[1].paragraphs[1]`: Psalm, “I will also appoint him my firstborn, the highest of the kin…”
+- [x] `colossians/chapter-1.json` `.lexicon[1].insight`: Psalm, “I will also appoint him my firstborn, the highest of the kin…”
+- [x] `deuteronomy/chapter-11.json` `.commentary.ntConnection.paragraphs[0]`: Joel, “Be glad then, you children of Zion, and rejoice in Yahweh yo…”
+- [x] `john/chapter-15.json` `.scripture[24].understanding`: Psalm, “They hated me without a cause…”
+- [x] `luke/chapter-19.json` `.commentary.ntConnection.paragraphs[0]`: Ezekiel, “I myself will search for my sheep, and will seek them out… I…”
+- [x] `romans/chapter-3.json` `.commentary.sections[1].paragraphs[1]`: Habakkuk, “Your eyes are too pure to look on evil; you cannot tolerate …”
+- [x] `romans/chapter-3.json` `.commentary.ntConnection.paragraphs[0]`: Habakkuk, “will certainly come and will not delay…”
+- [x] `zechariah/chapter-10.json` `.commentary.ntConnection.paragraphs[0]`: Psalm, “the stone which the builders rejected has become the corners…”
+- [x] `zechariah/chapter-10.json` `.commentary.ntConnection.paragraphs[0]`: Isaiah, “hang all the glory of his father’s house…”
+- [x] `zechariah/chapter-10.json` `.lexicon[2].insight`: Isaiah, “they will hang on him all the glory of his father’s house…”
+- [x] `zechariah/chapter-6.json` `.commentary.ntConnection.paragraphs[0]`: Psalm, “Yahweh says to my Lord, ‘Sit at my right hand’… Yahweh has s…”
+- [x] `zechariah/chapter-6.json` `.lexicon[3].insight`: Isaiah, “like a root out of dry ground…”
