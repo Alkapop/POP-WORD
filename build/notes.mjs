@@ -19,6 +19,11 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+const HEB = '[\\u0590-\\u05FF][\\u0590-\\u05FF־ ]*';
+/** A question or cry followed by the composer's own ‘;’ or ‘.’ (‘…this week?; עָשָׂה (asah), from …’ or ‘…?.’). */
+export const STRAY_MARK = new RegExp(`[?!][’”']?(?:[;.] (?=${HEB} \\([^()]*\\)(?:, from the |, [^;:]*?: here in its other sense|` +
+  `(?:, [^;:]*?)? and ${HEB} \\([^()]*\\)[^:]*?: \\w+ members of the ))|\\.$)`);
+
 export function loadDict(root) {
   const load = (file, varName) => {
     const src = readFileSync(join(root, 'sources', 'lexicon', file), 'utf8')
