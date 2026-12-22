@@ -5872,7 +5872,13 @@
           "strongs": "H8074",
           "sense": "To be desolate — laid waste, stunned, appalled.",
           "anchor": "Leviticus 26:22",
-          "en": "desolate"
+          "en": "desolate",
+          "other": {
+            "en": [
+              "astonished"
+            ],
+            "gloss": "to be appalled, struck dumb"
+          }
         },
         {
           "strongs": "H8077",
@@ -9409,12 +9415,21 @@
           "sense": "A foe, an adversary; a narrow, pressing place.",
           "anchor": "Genesis 14:20",
           "en": "enemies",
-          "other": {
-            "en": [
-              "anguish"
-            ],
-            "gloss": "a narrow place, distress"
-          }
+          "other": [
+            {
+              "en": [
+                "close"
+              ],
+              "gloss": "narrow, pressed tight",
+              "not": "an enemy"
+            },
+            {
+              "en": [
+                "anguish"
+              ],
+              "gloss": "a narrow place, distress"
+            }
+          ]
         },
         {
           "strongs": "H7854",
