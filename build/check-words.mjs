@@ -6,7 +6,7 @@
  *   word     the tag's Strong's id (or its dictionary form) is in the Hebrew / Greek of the verse
  *            (Greek: the Robinson-Pierpont Byzantine text, which the WEB New Testament follows)
  *   english  the tag's `english` appears word for word in the WEB verse
- *   opening  the Hebrew phrase a note opens with stands in the verse
+ *   opening  the Hebrew or Greek phrase a note opens with stands in the verse
  *   lexicon  an entry's `english` and word are in the verses it cites
  *
  * Exits 1 on any flag not listed, with its reason, in build/check-words-keep.json.
@@ -141,6 +141,17 @@ function cited(field) {
   return { list, range: /\d\s*[-–]\s*\d/.test(own) };
 }
 
+/** Does a note's opening Greek stand in its verse (or across into the next or last)? One word alone may be
+ *  the dictionary form. */
+const LEMMAS = new Set(Object.entries(DICT).filter(([id]) => id[0] === 'G').map(([, e]) => bareGrk(e.lemma)));
+function greekStands(phrase, words) {
+  const bare = w => bareGrk(w).replace(/[^\p{L}]/gu, '');                    // drops the elision mark of δι᾽
+  const V = words.map(w => bare(w.surface));
+  const parts = phrase.split(/…|[,.;·]/).map(p => p.split(/\s+/).map(bare).filter(Boolean)).filter(p => p.length);
+  if (parts.length === 1 && parts[0].length === 1 && LEMMAS.has(parts[0][0])) return true;
+  return parts.every(P => V.some((_, i) => P.every((w, k) => V[i + k] === w)));
+}
+
 const total = { word: 0, english: 0, opening: 0, lexicon: 0, kept: 0 };
 for (const book of books.length ? books : [...Object.keys(OT), ...Object.keys(NT)]) {
   const greek = !OT[book];
@@ -176,6 +187,9 @@ for (const book of books.length ? books : [...Object.keys(OT), ...Object.keys(NT
     const open = !greek && /^[\u0590-\u05FF][\u0590-\u05FF\u034F\u200C-\u200F\s…,;.?!־]*/.exec(v.understanding || '');
     if (open && words && !stands(open[0], words))
       flag('opening', `${ref} opening`, `${ref} opening [${open[0].trim()}] || ${words.map(w => w.surface).join(' ')}`);
+    const gk = greek && /^[\u0370-\u03FF\u1F00-\u1FFF\u0300-\u036F][\u0370-\u03FF\u1F00-\u1FFF\u0300-\u036F\s,.;·…’'᾽]*/.exec(v.understanding || '');
+    if (gk && !greekStands(gk[0], [-1, 0, 1].flatMap(k => greekVerse(NT[book], d.chapter, v.v + k) ?? [])))
+      flag('opening', `${ref} opening`, `${ref} opening [${gk[0].trim()}] || ${(words ?? []).map(w => w.surface).join(' ')}`);
   }
   for (const d of chapters) for (const l of d.lexicon ?? []) {
     const ids = l.strongs.split('(')[0].match(/[HG]\d+/g) ?? [];
