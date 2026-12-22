@@ -11062,6 +11062,91 @@
           "en": "Mara"
         }
       ]
+    },
+    {
+      "id": "exile-hebrew",
+      "name": "Captivity & Exile",
+      "lang": "Hebrew",
+      "english": [
+        "captivity",
+        "captives",
+        "captive",
+        "exile",
+        "taken captive",
+        "carried captive"
+      ],
+      "intro": "Ezra is the book of people coming home, and English calls what they came home from by one or two words. Hebrew has several. שָׁבָה (shabah) is the verb, to take away captive: something an enemy does to you. שְׁבִי (shebi) is captivity, and also the captives, the state of being held; שִׁבְיָה (shibyah) is a sister noun, often the prisoners brought in from a battle. גּוֹלָה (golah) is the exiles as a body, the community living far from home: Ezra’s returning people are ‘the children of the golah’. שְׁבוּת (shebuth) is the captivity or lost fortune that God promises to turn back: “Yahweh your God will release you from captivity” (Deuteronomy 30:3). The word for being removed from the land, גָּלָה (galah), also means to uncover, and is listed with that family.",
+      "members": [
+        {
+          "strongs": "H1473",
+          "sense": "גּוֹלָה (golah) — the exiles as a community; exile, the carrying away.",
+          "anchor": "Ezra 1:11",
+          "en": "captives"
+        },
+        {
+          "strongs": "H7628",
+          "sense": "שְׁבִי (shebi) — captivity, or the captives: the state of being held by an enemy.",
+          "anchor": "Ezra 2:1",
+          "en": "captivity"
+        },
+        {
+          "strongs": "H7633",
+          "sense": "שִׁבְיָה (shibyah) — captives, prisoners taken in war.",
+          "anchor": "Deuteronomy 21:11",
+          "en": "captives"
+        },
+        {
+          "strongs": "H7617",
+          "sense": "שָׁבָה (shabah) — to take captive, to carry off.",
+          "anchor": "1 Kings 8:46",
+          "en": "captive"
+        },
+        {
+          "strongs": "H7622",
+          "sense": "שְׁבוּת (shebuth) — captivity, the lost condition that God turns back.",
+          "anchor": "Deuteronomy 30:3",
+          "en": "captivity"
+        }
+      ]
+    },
+    {
+      "id": "foundation-hebrew",
+      "name": "Foundation & Base",
+      "lang": "Hebrew",
+      "english": [
+        "foundation",
+        "foundations",
+        "founded",
+        "base",
+        "bases"
+      ],
+      "intro": "The house in Ezra 3 is begun from underneath. יָסַד (yasad) is the verb, to lay a foundation, and Scripture uses it of this temple and of the earth itself. יְסוֹד (yesod) is the noun from it: a foundation, or the foot of the altar where the blood was poured out. מָכוֹן (makon) is a fixed place, something made firm so that it can be lived in: God’s own dwelling is called by it. מְכוֹנָה (mekonah) is a base or stand, as under the ten basins of Solomon, and under the altar in Ezra 3:3. The first two speak of what a building rests on; the other two of the settled place where a thing is set.",
+      "members": [
+        {
+          "strongs": "H3245",
+          "sense": "יָסַד (yasad) — to lay a foundation, to found.",
+          "anchor": "Ezra 3:10",
+          "en": "foundation"
+        },
+        {
+          "strongs": "H3247",
+          "sense": "יְסוֹד (yesod) — a foundation; the base of the altar.",
+          "anchor": "Leviticus 4:7",
+          "en": "base"
+        },
+        {
+          "strongs": "H4349",
+          "sense": "מָכוֹן (makon) — a fixed place, a settled site or dwelling.",
+          "anchor": "1 Kings 8:13",
+          "en": "place"
+        },
+        {
+          "strongs": "H4350",
+          "sense": "מְכוֹנָה (mekonah) — a base, a stand that carries something.",
+          "anchor": "1 Kings 7:27",
+          "en": "bases"
+        }
+      ]
     }
   ]
 }
