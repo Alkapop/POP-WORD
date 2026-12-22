@@ -212,9 +212,9 @@
           "english": "names"
         },
         {
-          "strongs": "H1121",
-          "hebrew": "בֵּן",
-          "translit": "bên",
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
           "english": "children"
         },
         {
@@ -580,9 +580,9 @@
           "english": "David"
         },
         {
-          "strongs": "H6680",
-          "hebrew": "צָוָה",
-          "translit": "tsâvâh",
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
           "english": "gave a command"
         },
         {
@@ -602,7 +602,7 @@
     {
       "v": 13,
       "text": "The Philistines made a another raid in the valley.",
-      "understanding": "וַיֹּסִיפוּ עוֹד פְּלִשְׁתִּים, “The Philistines made a another raid in the valley.” — The enemy came back. One victory does not end a war, and the same valley saw a second raid; עָשָׂה (asah), from the Hebrew create family: made; it differs from its sibling בָּרָא, to create.",
+      "understanding": "וַיֹּסִיפוּ עוֹד פְּלִשְׁתִּים, “The Philistines made a another raid in the valley.” — The enemy came back. One victory does not end a war, and the same valley saw a second raid.",
       "words": [
         {
           "strongs": "H6430",
@@ -611,9 +611,9 @@
           "english": "Philistines"
         },
         {
-          "strongs": "H6213",
-          "hebrew": "עָשָׂה",
-          "translit": "ʻâsâh",
+          "strongs": "H3254",
+          "hebrew": "יָסַף",
+          "translit": "yâçaph",
           "english": "made"
         },
         {
