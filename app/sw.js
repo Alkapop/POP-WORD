@@ -4,8 +4,8 @@
    - Data files carry a content hash (?v=…), so once cached they never change: cache-first.
    - The page and the catalog are network-first, so a new deploy shows up on the next visit.
    Only runs on http(s); opening index.html from disk (file://) never uses it. */
-var VERSION = '797aa24408';
-var SHELL = ["./","index.html","css/style.css?v=10afe505cb","js/app.js?v=2dceb6fb8d","js/icons.js?v=2a76b7e4a0","js/loader.js?v=72289e0303","js/music.js?v=7846706518","js/nav.js?v=095a26d43f","js/render.js?v=f5fd19c2b7","js/scroll.js?v=a4a7ea3a54","js/search.js?v=4d3c23c650","js/sound.js?v=9fca8a5d57","data/registry.js?v=be3f001f6e","manifest.webmanifest?v=42becaf3ca","data/catalog.js?v=17903a3f84","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png"];
+var VERSION = 'b7a91af316';
+var SHELL = ["./","index.html","css/style.css?v=0c338dc542","js/app.js?v=4e9d92547f","js/icons.js?v=46cfd6c15c","js/loader.js?v=72289e0303","js/music.js?v=61488692e9","js/nav.js?v=4c6b781862","js/render.js?v=f5fd19c2b7","js/scroll.js?v=a4a7ea3a54","js/search.js?v=51f1e1372c","js/songs.js?v=677842c477","js/sound.js?v=9fca8a5d57","data/registry.js?v=be3f001f6e","manifest.webmanifest?v=42becaf3ca","data/catalog.js?v=17903a3f84","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png"];
 var SHELL_CACHE = 'popword-shell-' + VERSION;
 var DATA_CACHE = 'popword-data-v1';
 
@@ -85,8 +85,10 @@ self.addEventListener('fetch', function (e) {
   if (/\/data\//.test(path) && url.search.indexOf('v=') >= 0) {
     e.respondWith(caches.open(DATA_CACHE).then(function (c) {
       return c.match(req).then(function (hit) {
-        if (hit) return hit;
-        return fetch(req).then(function (r) { if (r.ok) c.put(req, r.clone()); return r; });
+        /* data/registry.js is saved with the shell, so look there too before going to the network */
+        return hit || caches.match(req).then(function (saved) {
+          return saved || fetch(req).then(function (r) { if (r.ok) c.put(req, r.clone()); return r; });
+        });
       });
     }));
     return;

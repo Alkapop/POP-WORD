@@ -7,11 +7,7 @@
    bathed in synthesized reverb. Low volume by design, meant to sit under
    reading, not over it. */
 window.POPMusic = (function () {
-  function lsGet(k, d) { try { var v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }
-  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
-
   var ctx = null, master = null, verb = null, running = false;
-  var enabled = lsGet('popword-music', 'off') === 'on';
   var timers = [];
   var step = 0;
 
@@ -130,8 +126,9 @@ window.POPMusic = (function () {
   }
 
   function start() {
-    if (running || !ensure()) return;
-    if (ctx.state === 'suspended') ctx.resume();
+    if (!ensure()) return;
+    if (ctx.state === 'suspended') ctx.resume();   // also on a later tap, if the first did not count
+    if (running) return;
     running = true;
     master.gain.cancelScheduledValues(ctx.currentTime);
     master.gain.setValueAtTime(Math.max(master.gain.value, 0.0001), ctx.currentTime);
@@ -140,6 +137,7 @@ window.POPMusic = (function () {
   }
 
   function stop() {
+    if (!running) return;
     running = false;
     timers.forEach(clearTimeout); timers = [];
     if (master && ctx) {
@@ -149,15 +147,10 @@ window.POPMusic = (function () {
     }
   }
 
+  /* whether it is on or off is the reader's choice, kept by js/songs.js */
   return {
-    isEnabled: function () { return enabled; },
-    // Called once on the first user gesture; starts only if the user left it on.
-    resumeIfEnabled: function () { if (enabled) start(); },
-    toggle: function () {
-      enabled = !enabled;
-      lsSet('popword-music', enabled ? 'on' : 'off');
-      if (enabled) start(); else stop();
-      return enabled;
-    }
+    play: start,
+    stop: stop,
+    sounding: function () { return !!(running && ctx && ctx.state === 'running'); }
   };
 })();

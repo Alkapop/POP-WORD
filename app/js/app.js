@@ -49,20 +49,26 @@
     return Promise.resolve();
   }
 
-  /* ── Layers over the page: search (#/search?…) and the Go-to picker (#/goto[/book]) ──
+  /* ── Layers over the page: search (#/search?…), the Go-to picker (#/goto[/book]) and music (#/music) ──
      They open over whatever page is showing, without re-rendering it, and each has its own
      history entry so the phone's Back button closes it. */
   var pageHash = null;
   function bare(h) { return String(h || '').replace(/^#\/?/, '').replace(/\/$/, ''); }
-  function isLayer(parts) { return parts[0] === 'search' || parts[0] === 'goto'; }
-  function layerOpen() { return !!((window.POPSearch && POPSearch.isOpen()) || (window.POPNav && POPNav.gotoOpen())); }
+  function isLayer(parts) { return parts[0] === 'search' || parts[0] === 'goto' || parts[0] === 'music'; }
+  function layerOpen() { return !!((window.POPSearch && POPSearch.isOpen()) || (window.POPNav && POPNav.gotoOpen()) || (window.POPSongs && POPSongs.isOpen())); }
   function hideLayers() {
     if (window.POPSearch) POPSearch.hide();
     if (window.POPNav) POPNav.hideGoto();
+    if (window.POPSongs) POPSongs.hide();
   }
   function showLayer(parts, query) {
-    if (parts[0] === 'search') { if (window.POPNav) POPNav.hideGoto(); if (window.POPSearch) POPSearch.open(query); }
-    else { if (window.POPSearch) POPSearch.hide(); if (window.POPNav) POPNav.showGoto(parts[1] || ''); }
+    var which = parts[0];
+    if (which !== 'search' && window.POPSearch) POPSearch.hide();
+    if (which !== 'goto' && window.POPNav) POPNav.hideGoto();
+    if (which !== 'music' && window.POPSongs) POPSongs.hide();
+    if (which === 'search') { if (window.POPSearch) POPSearch.open(query); }
+    else if (which === 'music') { if (window.POPSongs) POPSongs.show(); }
+    else if (window.POPNav) POPNav.showGoto(parts[1] || '');
   }
   window.POPOverlay = {
     /* a layer opened by a tap: record it in history without re-rendering anything */
@@ -391,19 +397,14 @@
   btnSound.addEventListener('click', function () { POPSound.toggle(); paintSound(); });
   paintSound();
 
-  var btnMusic = document.getElementById('btn-music');
-  function paintMusic() { btnMusic.classList.toggle('off', !POPMusic.isEnabled()); }
-  btnMusic.addEventListener('click', function () { POPMusic.toggle(); paintMusic(); });
-  paintMusic();
-  /* Browsers block audio until a user gesture — start the score (if the
-     user left it enabled) on the first interaction of the session. */
+  document.getElementById('btn-music').addEventListener('click', function () { POPSongs.open(); });
+  /* Browsers block audio until a user gesture — start the music (if the reader left it on) on
+     the first tap or key, and keep trying until it is really sounding. */
+  var GESTURES = ['pointerup', 'touchend', 'click', 'keydown'];
   function primeAudio() {
-    if (window.POPMusic) POPMusic.resumeIfEnabled();
-    window.removeEventListener('pointerdown', primeAudio);
-    window.removeEventListener('keydown', primeAudio);
+    if (POPSongs.prime()) GESTURES.forEach(function (e) { window.removeEventListener(e, primeAudio); });
   }
-  window.addEventListener('pointerdown', primeAudio);
-  window.addEventListener('keydown', primeAudio);
+  GESTURES.forEach(function (e) { window.addEventListener(e, primeAudio); });
 
   /* Touching or hovering a chapter on the journey page starts loading it before the tap lands. */
   function warm(e) {
