@@ -1265,3 +1265,14 @@ Master Introduction, all ten chapters and the Final Review are there.
   - **Not checked against an outside source:** cubit conversions; the other regnal years worked out from the reign
     dates; name identifications in Nehemiah 10 and 12:16; which Eliashib in 13:4; the readings of Nehemiah 1:3, 2:1,
     3:8, 13:25 and Esther 8:11, 9:5–16, which are interpretation and are for the owner to judge.
+
+## 2026-12-22 — Proofread of the unchecked items
+
+- **Read against the WEB text:** the notes on Nehemiah 1:1, 1:3, 2:1, 3:1, 3:8, 3:13–15, 10:1–29, 12:10–23, 13:4,
+  13:25, 13:28 and Esther 8:11–13, 9:1–16; the dates and intervals in the three books.
+- **Checked by web search:** the cubit (about 44.5 cm) and the broad wall on the western hill.
+- **Corrected:** Nehemiah 3:13 (a thousand cubits is the only length chapter 3 gives, not the longest of several);
+  Esther 8:11 (chapter 9 does not say the 75,000 were all men).
+- **Still interpretation, for the owner to judge:** Nehemiah 1:3 (fresh damage), 2:1 (autumn reckoning), 12:11
+  (Jonathan as Johanan), 13:4 (a second Eliashib), 13:25 (the curse and penalty), Esther 8:11 (whose ‘little ones and
+  women’). Each is already worded as a reading, except 13:25, which states it directly.
