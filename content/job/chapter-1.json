@@ -1,0 +1,1371 @@
+{
+  "type": "chapterStudy",
+  "book": "Job",
+  "chapter": 1,
+  "chapterTitle": "The Man, the Accuser and the Four Messengers",
+  "themeTitle": "Does Anyone Love God for Nothing?",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "There was a man in the land of Uz, whose name was Job. That man was blameless and upright, and one who feared God, and turned away from evil.",
+      "understanding": "אִישׁ הָיָה בְאֶרֶץ־עוּץ, “There was a man in the land of Uz, whose name was Job. That man was blameless and upright, and one who feared God, and turned away from evil.” — The book opens with a man and four plain words about him: תָּם, whole; יָשָׁר, straight; fearing God; turning from evil. This is the narrator speaking, and in verse 8 God Himself will repeat it word for word. Hold on to that, because for thirty-five chapters other voices will tell you that Job must have done something. He had not. Uz lies outside Israel; Genesis ties the name both to Aram’s line (Genesis 22:21) and to the hill country of Edom (Genesis 36:28), so the land is best looked for east or south-east of Canaan. No king, no tribe, no date. Job is not said to be sinless, and he will speak of his own sins later (13:26). He is said to be whole: one man all the way through; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling אִשָּׁה, woman, wife; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil; תָּם (tam), from the Hebrew whole family: blameless; it differs from its sibling תָּמִים, whole, complete, without blemish; יָשָׁר (yashar), from the Hebrew righteous family: upright; it differs from its sibling יֹשֶׁר, uprightness, straightness of heart; יָרֵא (yare), from the Hebrew fear family: feared; it differs from its sibling מוֹרָא, fear, awe; סוּר (sur), from the Hebrew return family: turned away; it differs from its sibling שׁוּב, to turn back, return, come home again; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling רָעַע, to be evil, to do harm, to treat badly.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H5780",
+          "hebrew": "עוּץ",
+          "translit": "ʻÛwts",
+          "english": "Uz"
+        },
+        {
+          "strongs": "H347",
+          "hebrew": "אִיּוֹב",
+          "translit": "ʼÎyôwb",
+          "english": "Job"
+        },
+        {
+          "strongs": "H8535",
+          "hebrew": "תָּם",
+          "translit": "tâm",
+          "english": "blameless"
+        },
+        {
+          "strongs": "H3477",
+          "hebrew": "יָשָׁר",
+          "translit": "yâshâr",
+          "english": "upright"
+        },
+        {
+          "strongs": "H3373",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "feared"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "turned away"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "There were born to him seven sons and three daughters.",
+      "understanding": "וַיִּוָּלְדוּ לוֹ שִׁבְעָה בָנִים, “There were born to him seven sons and three daughters.” — Seven and three: a full house. The children are named before the cattle, because that is how a father counts. Notice the small word לוֹ, ‘to him’. They are his, and yet they were born, given, before he had done anything to earn them. The book will end with seven sons and three daughters again (42:13), and it will not pretend that the second ten replace the first. For now, let the picture stand in its warmth. The losses of this chapter only weigh what they should if you have first seen the table full.",
+      "words": [
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "born"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H7969",
+          "hebrew": "שָׁלוֹשׁ",
+          "translit": "shâlôwsh",
+          "english": "three"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "His possessions also were seven thousand sheep, three thousand camels, five hundred yoke of oxen, five hundred female donkeys, and a very great household; so that this man was the greatest of all the children of the east.",
+      "understanding": "וַיְהִי מִקְנֵהוּ שִׁבְעַת אַלְפֵי־צֹאן, “His possessions also were seven thousand sheep, three thousand camels, five hundred yoke of oxen, five hundred female donkeys, and a very great household; so that this man was the greatest of all the children of the east.” — The numbers fall in tens like the children: seven thousand and three thousand, five hundred and five hundred. Wealth is counted in animals and servants, not in coin, as it was for Abraham. The WEB’s ‘household’ is עֲבֻדָּה, a body of servants, the workforce such herds would need. He is ‘the greatest of all the children of the east’, a region known for its wise men as well as its flocks (1 Kings 4:30). So Job has what everyone thinks will keep trouble away: character, family, property, reputation. Keep the figures in mind. Every one of them comes back doubled in 42:12; עֲבֻדָּה (abuddah), from the Hebrew servant family: household; it differs from its sibling עֶבֶד, servant, slave.",
+      "words": [
+        {
+          "strongs": "H4735",
+          "hebrew": "מִקְנֶה",
+          "translit": "miqneh",
+          "english": "possessions"
+        },
+        {
+          "strongs": "H6629",
+          "hebrew": "צֹאן",
+          "translit": "tsôʼn",
+          "english": "sheep"
+        },
+        {
+          "strongs": "H1581",
+          "hebrew": "גָּמָל",
+          "translit": "gâmâl",
+          "english": "camels"
+        },
+        {
+          "strongs": "H1241",
+          "hebrew": "בָּקָר",
+          "translit": "bâqâr",
+          "english": "oxen"
+        },
+        {
+          "strongs": "H860",
+          "hebrew": "אָתוֹן",
+          "translit": "ʼâthôwn",
+          "english": "female donkeys"
+        },
+        {
+          "strongs": "H5657",
+          "hebrew": "עֲבֻדָּה",
+          "translit": "ʻăbuddâh",
+          "english": "household"
+        },
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "greatest"
+        },
+        {
+          "strongs": "H6924",
+          "hebrew": "קֶדֶם",
+          "translit": "qedem",
+          "english": "east"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "His sons went and held a feast in the house of each one on his birthday; and they sent and called for their three sisters to eat and to drink with them.",
+      "understanding": "וְהָלְכוּ בָנָיו וְעָשׂוּ מִשְׁתֶּה, “His sons went and held a feast in the house of each one on his birthday; and they sent and called for their three sisters to eat and to drink with them.” — The brothers hold a מִשְׁתֶּה, a feast with wine, each in his own house and each on יוֹמוֹ, ‘his day’. The WEB takes that as his birthday, and 3:1 supports it: there Job curses ‘his day’, and it means the day he was born. They send for their three sisters, which a proud household need not have done. Nothing here is condemned. These are grown children who like one another’s company. The writer wants you to see an unbroken family at an ordinary table, since that is precisely where the blow will fall; עָשָׂה (asah), from the Hebrew create family: held; it differs from its sibling בָּרָא, to create; מִשְׁתֶּה (mishteh), from the Hebrew feast family: feast; it differs from its sibling חָגַג, to keep a pilgrim feast, to celebrate in procession; יוֹם (yom), from the Hebrew time family: birthday; it differs from its sibling עֵת, time, season.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "held"
+        },
+        {
+          "strongs": "H4960",
+          "hebrew": "מִשְׁתֶּה",
+          "translit": "mishteh",
+          "english": "feast"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "birthday"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H269",
+          "hebrew": "אָחוֹת",
+          "translit": "ʼâchôwth",
+          "english": "sisters"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H8354",
+          "hebrew": "שָׁתָה",
+          "translit": "shâthâh",
+          "english": "drink"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "It was so, when the days of their feasting had run their course, that Job sent and sanctified them, and rose up early in the morning, and offered burnt offerings according to the number of them all. For Job said, “It may be that my sons have sinned, and renounced God in their hearts.” Job did so continually.",
+      "understanding": "וַיְהִי כִּי הִקִּיפוּ יְמֵי הַמִּשְׁתֶּה, “It was so, when the days of their feasting had run their course, that Job sent and sanctified them, and rose up early in the morning, and offered burnt offerings according to the number of them all. For Job said, ‘It may be that my sons have sinned, and renounced God in their hearts.’ Job did so continually.” — When the round of feasting is finished Job sets his children apart, rises early and offers a burnt offering for each one. There is no priest and no tabernacle: the father stands before God for his house, as Noah and Abraham did. What troubles him is not what his children did but what they may have said ‘in their hearts’. The word behind ‘renounced’ is בָּרַךְ, literally ‘blessed’. The writer will not set ‘curse’ beside ‘God’, so he says the opposite and trusts you to hear it. That one verb will carry the whole test: whom will Job bless when everything is gone? ‘Job did so continually.’ His godliness was a habit before it was a headline; מִשְׁתֶּה (mishteh), from the Hebrew feast family: feasting; it differs from its sibling חָגַג, to keep a pilgrim feast, to celebrate in procession; קָדַשׁ (qadash), from the Hebrew holy family: sanctified; it differs from its sibling קֹדֶשׁ, holiness; עֹלָה (olah), from the Hebrew offering family: burnt offerings; it differs from its sibling מִנְחָה, a gift, a tribute; מִסְפָּר (mispar), from the Hebrew count family: number; it differs from its sibling פָּקַד, to count, visit, appoint; חָטָא (chata), from the Hebrew sin family: sinned; it differs from its sibling חַטָּאָה, sin; בָרַךְ (barak), renounced: here in its other sense, to bid farewell to God, to renounce Him: a reverent writer’s way of not saying ‘curse’, not the Hebrew bless family’s ‘to bless’; לֵבָב (lebab), from the Hebrew heart family: hearts; it differs from its sibling לֵב, the heart: the inner person, mind, will and memory.",
+      "words": [
+        {
+          "strongs": "H4960",
+          "hebrew": "מִשְׁתֶּה",
+          "translit": "mishteh",
+          "english": "feasting"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H6942",
+          "hebrew": "קָדַשׁ",
+          "translit": "qâdash",
+          "english": "sanctified"
+        },
+        {
+          "strongs": "H7925",
+          "hebrew": "שָׁכַם",
+          "translit": "shâkam",
+          "english": "rose up early"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "offered"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offerings"
+        },
+        {
+          "strongs": "H4557",
+          "hebrew": "מִסְפָּר",
+          "translit": "miçpâr",
+          "english": "number"
+        },
+        {
+          "strongs": "H2398",
+          "hebrew": "חָטָא",
+          "translit": "châṭâʼ",
+          "english": "sinned"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "renounced"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "hearts"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Now on the day when God’s sons came to present themselves before Yahweh, Satan also came among them.",
+      "understanding": "וַיְהִי הַיּוֹם וַיָּבֹאוּ בְּנֵי הָאֱלֹהִים, “Now on the day when God’s sons came to present themselves before Yahweh, Satan also came among them.” — יְהֹוָה, from the god-names family: Yahweh; The scene shifts to a place Job never sees. ‘God’s sons’ are the heavenly beings who stand at His court, the same ones who ‘shouted for joy’ when the earth was founded (38:7). Among them comes הַשָּׂטָן, with the article: ‘the adversary’, the accuser. In Hebrew it describes what he does, the one who stands against you in court, and Zechariah sees him at the same work (Zechariah 3:1). The New Testament will name him fully. But look at the grammar of the scene. He too must present himself before Yahweh. He is not a rival god; he is a creature who reports; יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, time, season; שָׂטָן (satan), from the Hebrew enemy family: Satan; it differs from its sibling אֹיֵב, an enemy, a hostile person.",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H3320",
+          "hebrew": "יָצַב",
+          "translit": "yâtsab",
+          "english": "present"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7854",
+          "hebrew": "שָׂטָן",
+          "translit": "sâṭân",
+          "english": "Satan"
+        },
+        {
+          "strongs": "H8432",
+          "hebrew": "תָּוֶךְ",
+          "translit": "tâvek",
+          "english": "among"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Yahweh said to Satan, “Where have you come from?” Then Satan answered Yahweh, and said, “From going back and forth in the earth, and from walking up and down in it.”",
+      "understanding": "וַיֹּאמֶר יְהוָה אֶל־הַשָּׂטָן, “Yahweh said to Satan, ‘Where have you come from?’ Then Satan answered Yahweh, and said, ‘From going back and forth in the earth, and from walking up and down in it.’” — יְהֹוָה, from the god-names family: Yahweh; Yahweh speaks first. The question is not for information; it calls the accuser to give an account, as ‘Where are you?’ once did in the garden (Genesis 3:9). The answer is evasive. שׁוּט is to rove about, to go to and fro, and he will not say what he has been looking for. Peter tells you: “Your adversary, the devil, walks around like a roaring lion, seeking whom he may devour.” (1 Peter 5:8). He walks the earth, but he does not own it and he does not fill it. The eyes that truly range over all the earth are Yahweh’s, and they look for someone to strengthen (2 Chronicles 16:9); שָׂטָן (satan), from the Hebrew enemy family: Satan; it differs from its sibling אֹיֵב, an enemy, a hostile person; אֶרֶץ (erets), from the Hebrew earth family: earth; it differs from its sibling אֲדָמָה, ground, soil.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7854",
+          "hebrew": "שָׂטָן",
+          "translit": "sâṭân",
+          "english": "Satan"
+        },
+        {
+          "strongs": "H7751",
+          "hebrew": "שׁוּט",
+          "translit": "shûwṭ",
+          "english": "going back and forth"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walking up and down"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Yahweh said to Satan, “Have you considered my servant, Job? For there is no one like him in the earth, a blameless and an upright man, one who fears God, and turns away from evil.”",
+      "understanding": "הֲשַׂמְתָּ לִבְּךָ עַל־עַבְדִּי אִיּוֹב, “Yahweh said to Satan, ‘Have you considered my servant, Job? For there is no one like him in the earth, a blameless and an upright man, one who fears God, and turns away from evil.’” — יְהֹוָה, from the god-names family: Yahweh; It is God who brings up Job’s name. You will want to look away from that, but do not. Job’s trouble does not begin with a sin God found; it begins with a faithfulness God was pleased to speak of. He calls him עַבְדִּי, ‘my servant’, a title He gives to Abraham, to Moses and to David. Then He repeats verse 1 exactly and adds that there is no one like him on the earth. Here is the verdict of the only Judge whose opinion decides anything, and it is given before a single argument has been made. When the friends begin to diagnose Job, remember what was already said in this room; שָׂטָן (satan), from the Hebrew enemy family: Satan; it differs from its sibling אֹיֵב, an enemy, a hostile person; לֵב (leb), from the Hebrew heart family: considered; it differs from its sibling לֵבָב, the heart (fuller form): the same inner person; עֶבֶד (ebed), from the Hebrew servant family: servant; it differs from its sibling עֲבֻדָּה, service; תָּם (tam), from the Hebrew whole family: blameless; it differs from its sibling תָּמִים, whole, complete, without blemish; יָשָׁר (yashar), from the Hebrew righteous family: upright; it differs from its sibling יֹשֶׁר, uprightness, straightness of heart; יָרֵא (yare), from the Hebrew fear family: fears; it differs from its sibling מוֹרָא, fear, awe; סוּר (sur), from the Hebrew return family: turns away; it differs from its sibling שׁוּב, to turn back, return, come home again; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling רָעַע, to be evil, to do harm, to treat badly.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7854",
+          "hebrew": "שָׂטָן",
+          "translit": "sâṭân",
+          "english": "Satan"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "considered"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "considered"
+        },
+        {
+          "strongs": "H5650",
+          "hebrew": "עֶבֶד",
+          "translit": "ʻebed",
+          "english": "servant"
+        },
+        {
+          "strongs": "H8535",
+          "hebrew": "תָּם",
+          "translit": "tâm",
+          "english": "blameless"
+        },
+        {
+          "strongs": "H3477",
+          "hebrew": "יָשָׁר",
+          "translit": "yâshâr",
+          "english": "upright"
+        },
+        {
+          "strongs": "H3373",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "fears"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "turns away"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Then Satan answered Yahweh, and said, “Does Job fear God for nothing?",
+      "understanding": "הַחִנָּם יָרֵא אִיּוֹב אֱלֹהִים, “Then Satan answered Yahweh, and said, ‘Does Job fear God for nothing?’” — יְהֹוָה, from the god-names family: Yahweh; One word carries the charge, and it stands first in the Hebrew: חִנָּם, ‘for nothing?’ The accuser cannot deny Job’s conduct, so he attacks his motive. Job is religious because religion pays. But the charge reaches higher than Job. If it is true, then no one has ever loved God; He has only been hired, and His worshippers are staff. The whole book is the answer to this question. The accuser also gives the game away about himself: he cannot imagine a love that is not a transaction. Can you? If every benefit stopped, what would be left of your fear of God? שָׂטָן (satan), from the Hebrew enemy family: Satan; it differs from its sibling אֹיֵב, an enemy, a hostile person; חִנָּם (chinnam), from the Hebrew love family: for nothing; it differs from its sibling רַחַם, compassion; יָרֵא (yare), from the Hebrew fear family: fear; it differs from its sibling מוֹרָא, fear, awe.",
+      "words": [
+        {
+          "strongs": "H7854",
+          "hebrew": "שָׂטָן",
+          "translit": "sâṭân",
+          "english": "Satan"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H2600",
+          "hebrew": "חִנָּם",
+          "translit": "chinnâm",
+          "english": "for nothing"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "fear"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Haven’t you made a hedge around him, and around his house, and around all that he has, on every side? You have blessed the work of his hands, and his substance is increased in the land.",
+      "understanding": "הֲלֹא־אַתְּ שַׂכְתָּ בַעֲדוֹ, “Haven’t you made a hedge around him, and around his house, and around all that he has, on every side? You have blessed the work of his hands, and his substance is increased in the land.” — He complains of a hedge. שׂוּךְ is to fence in with thorns, as a farmer guards a vineyard, and he has clearly been round it more than once looking for a gap. Without meaning to, he bears witness to something true: Job was protected, his house was protected, and all he had. So were you, on a thousand days when you noticed nothing. בָּרַךְ here has its proper meaning, ‘you have blessed’, five verses after it was used to avoid saying ‘curse’. The accuser’s facts are correct. It is his conclusion that lies: he reasons that what God has given explains everything Job feels toward the Giver; בָרַךְ (barak), from the Hebrew bless family: blessed; it differs from its sibling בְּרָכָה, a blessing; מַעֲשֶׂה (maaseh), from the Hebrew work family: work; it differs from its sibling מְלָאכָה, work, a task or craft; פָּרַץ (parats), from the Hebrew break family: increased; it differs from its sibling פֶּרֶץ, a breach, a break in a wall; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil.",
+      "words": [
+        {
+          "strongs": "H7753",
+          "hebrew": "שׂוּךְ",
+          "translit": "sûwk",
+          "english": "made a hedge"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H5439",
+          "hebrew": "סָבִיב",
+          "translit": "çâbîyb",
+          "english": "on every side"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "blessed"
+        },
+        {
+          "strongs": "H4639",
+          "hebrew": "מַעֲשֶׂה",
+          "translit": "maʻăseh",
+          "english": "work"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hands"
+        },
+        {
+          "strongs": "H4735",
+          "hebrew": "מִקְנֶה",
+          "translit": "miqneh",
+          "english": "substance"
+        },
+        {
+          "strongs": "H6555",
+          "hebrew": "פָּרַץ",
+          "translit": "pârats",
+          "english": "increased"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "But stretch out your hand now, and touch all that he has, and he will renounce you to your face.”",
+      "understanding": "וְאוּלָם שְׁלַח־נָא יָדְךָ, “‘But stretch out your hand now, and touch all that he has, and he will renounce you to your face.’” — ‘Stretch out your hand now, and touch all that he has.’ He asks God to do it, because he knows whose hand holds it. נָגַע, to touch, is such a light word for what is coming. Then the prediction, staked as a certainty: he will renounce You to Your face. Again the verb is בָּרַךְ, and again it means its opposite. This is what is being tested, not whether Job will weep, question, or complain; the accuser never says he will do those things. The claim is that he will say goodbye to God. Read everything Job says from chapter 3 onward with that line in view. He will say terrible things to God. He will never once walk away from Him; בָרַךְ (barak), renounce: here in its other sense, to bid farewell to God, to renounce Him: a reverent writer’s way of not saying ‘curse’, not the Hebrew bless family’s ‘to bless’.",
+      "words": [
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "stretch out"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hand"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "touch"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "renounce"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "face"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Yahweh said to Satan, “Behold, all that he has is in your power. Only on himself don’t stretch out your hand.” So Satan went out from the presence of Yahweh.",
+      "understanding": "הִנֵּה כָל־אֲשֶׁר־לוֹ בְּיָדֶךָ, “Yahweh said to Satan, ‘Behold, all that he has is in your power. Only on himself don’t stretch out your hand.’ So Satan went out from the presence of Yahweh.” — יְהֹוָה, from the god-names family: Yahweh; Permission is given, and in the same breath a limit: his goods, not himself. The book does not soften this, and neither should you. The accuser is the one who strikes, but he can go no further than God allows, and in 2:3 God will not disown His part in it. The Lord Jesus described the same arrangement to Peter: “Satan asked to have all of you, that he might sift you as wheat” (Luke 22:31). Asked. That will not answer every question, but it takes one terror away. There is no blow in your life that slipped past God while He was busy elsewhere. The boundary was His word; שָׂטָן (satan), from the Hebrew enemy family: Satan; it differs from its sibling אֹיֵב, an enemy, a hostile person.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7854",
+          "hebrew": "שָׂטָן",
+          "translit": "sâṭân",
+          "english": "Satan"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "power"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "stretch out"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "went out"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "presence"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "It fell on a day when his sons and his daughters were eating and drinking wine in their oldest brother’s house,",
+      "understanding": "וַיְהִי הַיּוֹם וּבָנָיו וּבְנֹתָיו אֹכְלִים, “It fell on a day when his sons and his daughters were eating and drinking wine in their oldest brother’s house,” — ‘It fell on a day’: the same words that opened the scene in heaven (verse 6) now open the scene on earth, הַיּוֹם, ‘the day’. It is the eldest son’s feast, so the round has only just begun, and Job’s sacrifice for his children would normally come at its close. The writer does not explain. He lets you see the wine poured and the brothers and sisters laughing, and he lets you know what they do not. The worst days of a life usually start as ordinary ones. Is there someone at your own table you have not blessed out loud for a while? יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, time, season; יַיִן (yayin), from the Hebrew wine family: wine; it differs from its sibling תִּירוֹשׁ, new wine, fresh grape juice; בְּכוֹר (bekor), from the Hebrew firstborn family: oldest; it differs from its sibling בְּכוֹרָה, the birthright, the firstborn's right.",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eating"
+        },
+        {
+          "strongs": "H8354",
+          "hebrew": "שָׁתָה",
+          "translit": "shâthâh",
+          "english": "drinking"
+        },
+        {
+          "strongs": "H3196",
+          "hebrew": "יַיִן",
+          "translit": "yayin",
+          "english": "wine"
+        },
+        {
+          "strongs": "H1060",
+          "hebrew": "בְּכוֹר",
+          "translit": "bᵉkôwr",
+          "english": "oldest"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "that there came a messenger to Job, and said, “The oxen were plowing, and the donkeys feeding beside them,",
+      "understanding": "וּמַלְאָךְ בָּא אֶל־אִיּוֹב, “that there came a messenger to Job, and said, ‘The oxen were plowing, and the donkeys feeding beside them,’” — The first messenger begins with peace: the oxen were ploughing and the donkeys grazing at their side. Nobody was idle and nobody was careless. מַלְאָךְ is a messenger, human here, though the same word names an angel; Job’s news from the unseen world comes to him only in this form, a gasping servant at the door. Ploughing also tells you the season, the early months of the rains when a farmer looks forward to a harvest. Job is losing not only what he owns but next year as well; חָרַשׁ (charash), plowing: here in its other sense, to plough or engrave, and so to devise (the same letters), not the Hebrew silence family’s ‘to be silent, to keep still’; רָעָה (raah), from the Hebrew keep family: feeding; it differs from its sibling שָׁמַר, to keep, to guard, to watch over.",
+      "words": [
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "messenger"
+        },
+        {
+          "strongs": "H1241",
+          "hebrew": "בָּקָר",
+          "translit": "bâqâr",
+          "english": "oxen"
+        },
+        {
+          "strongs": "H2790",
+          "hebrew": "חָרַשׁ",
+          "translit": "chârash",
+          "english": "plowing"
+        },
+        {
+          "strongs": "H860",
+          "hebrew": "אָתוֹן",
+          "translit": "ʼâthôwn",
+          "english": "donkeys"
+        },
+        {
+          "strongs": "H7462",
+          "hebrew": "רָעָה",
+          "translit": "râʻâh",
+          "english": "feeding"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "and the Sabeans attacked, and took them away. Yes, they have killed the servants with the edge of the sword, and I alone have escaped to tell you.”",
+      "understanding": "וַתִּפֹּל שְׁבָא וַתִּקָּחֵם, “‘and the Sabeans attacked, and took them away. Yes, they have killed the servants with the edge of the sword, and I alone have escaped to tell you.’” — שְׁבָא, Sheba, is a name linked with Arabia and its traders; here it stands for a raiding party that ‘fell upon’ the herds. The first blow comes by human greed. The servants are put to the sword, literally ‘the mouth of the sword’, and one man is left to say so. ‘I alone have escaped to tell you’: the line will be repeated four times, and each time you hear how much was lost in the word ‘alone’. These servants have no names in the story. Job will later say that the One who made him in the womb made them too (31:15). Their deaths are part of the grief, not part of the scenery; נָכָה (nakah), from the Hebrew kill family: killed; it differs from its sibling הָרַג, to kill, to slay; נַעַר (naar), from the Hebrew children family: servants; it differs from its sibling נָעוּר, youth; מָלַט (malat), from the Hebrew salvation family: escaped; it differs from its sibling פָּלַט, to slip out, escape.",
+      "words": [
+        {
+          "strongs": "H7614",
+          "hebrew": "שְׁבָא",
+          "translit": "Shᵉbâʼ",
+          "english": "Sabeans"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "attacked"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "took"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "killed"
+        },
+        {
+          "strongs": "H5288",
+          "hebrew": "נַעַר",
+          "translit": "naʻar",
+          "english": "servants"
+        },
+        {
+          "strongs": "H6310",
+          "hebrew": "פֶּה",
+          "translit": "peh",
+          "english": "edge"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        },
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "escaped"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "tell"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "While he was still speaking, there also came another, and said, “The fire of God has fallen from the sky, and has burned up the sheep and the servants, and consumed them, and I alone have escaped to tell you.”",
+      "understanding": "אֵשׁ אֱלֹהִים נָפְלָה מִן־הַשָּׁמַיִם, “While he was still speaking, there also came another, and said, ‘The fire of God has fallen from the sky, and has burned up the sheep and the servants, and consumed them, and I alone have escaped to tell you.’” — The second blow falls before the first has been taken in. Fire from the sky, most likely lightning, consumes the flock and the shepherds with it. The messenger calls it ‘the fire of God’. He is doing what frightened people do, naming the cause from what he can see. You have been told what he has not: whose hand was given leave. These were the sheep from which the burnt offerings came. Imagine Job hearing that God’s own fire had taken the very animals he used to bring to God. This is how suffering gets its sharpest edge. It is not only that it hurts, but that it seems to be signed by the One you love; בָּעַר (baar), from the Hebrew burn family: burned up; it differs from its sibling קָטַר, to burn as an offering; נַעַר (naar), from the Hebrew children family: servants; it differs from its sibling נָעוּר, youth; מָלַט (malat), from the Hebrew salvation family: escaped; it differs from its sibling פָּלַט, to slip out, escape.",
+      "words": [
+        {
+          "strongs": "H784",
+          "hebrew": "אֵשׁ",
+          "translit": "ʼêsh",
+          "english": "fire"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fallen"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        },
+        {
+          "strongs": "H1197",
+          "hebrew": "בָּעַר",
+          "translit": "bâʻar",
+          "english": "burned up"
+        },
+        {
+          "strongs": "H6629",
+          "hebrew": "צֹאן",
+          "translit": "tsôʼn",
+          "english": "sheep"
+        },
+        {
+          "strongs": "H5288",
+          "hebrew": "נַעַר",
+          "translit": "naʻar",
+          "english": "servants"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "consumed"
+        },
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "escaped"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "tell"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "While he was still speaking, there came also another, and said, “The Chaldeans made three bands, and swept down on the camels, and have taken them away, yes, and killed the servants with the edge of the sword; and I alone have escaped to tell you.”",
+      "understanding": "כַּשְׂדִּים שָׂמוּ שְׁלֹשָׁה רָאשִׁים, “While he was still speaking, there came also another, and said, ‘The Chaldeans made three bands, and swept down on the camels, and have taken them away, yes, and killed the servants with the edge of the sword; and I alone have escaped to tell you.’” — Sabeans, fire, Chaldeans, wind: the blows alternate between people and sky, as though every direction had turned hostile. The Chaldeans appear here as raiders in three companies, literally ‘three heads’, a tactic that leaves the camels no way out. These are roving bands, not yet the empire that would burn Jerusalem. Now all the livestock is gone and the trade that camels made possible. Each messenger arrives ‘while he was still speaking’, so Job is never given one minute to grieve the last thing before the next. If trouble has come at you in that rhythm, this page knows it; נָכָה (nakah), from the Hebrew kill family: killed; it differs from its sibling הָרַג, to kill, to slay; נַעַר (naar), from the Hebrew children family: servants; it differs from its sibling נָעוּר, youth; מָלַט (malat), from the Hebrew salvation family: escaped; it differs from its sibling פָּלַט, to slip out, escape.",
+      "words": [
+        {
+          "strongs": "H3778",
+          "hebrew": "כַּשְׂדִּי",
+          "translit": "Kasdîy",
+          "english": "Chaldeans"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "bands"
+        },
+        {
+          "strongs": "H6584",
+          "hebrew": "פָּשַׁט",
+          "translit": "pâshaṭ",
+          "english": "swept down"
+        },
+        {
+          "strongs": "H1581",
+          "hebrew": "גָּמָל",
+          "translit": "gâmâl",
+          "english": "camels"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "taken"
+        },
+        {
+          "strongs": "H5221",
+          "hebrew": "נָכָה",
+          "translit": "nâkâh",
+          "english": "killed"
+        },
+        {
+          "strongs": "H5288",
+          "hebrew": "נַעַר",
+          "translit": "naʻar",
+          "english": "servants"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        },
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "escaped"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "tell"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "While he was still speaking, there came also another, and said, “Your sons and your daughters were eating and drinking wine in their oldest brother’s house,",
+      "understanding": "בָּנֶיךָ וּבְנוֹתֶיךָ אֹכְלִים וְשֹׁתִים יַיִן, “While he was still speaking, there came also another, and said, ‘Your sons and your daughters were eating and drinking wine in their oldest brother’s house,’” — The fourth man uses the narrator’s own words from verse 13, almost to the letter, and the reader’s stomach drops. ‘Your sons and your daughters.’ Until now the list has been property. The accuser had said ‘all that he has’, and he has counted the children in it. The messenger cannot bring himself to say it at once; he begins with the wine and the house and the eldest brother, the last good thing there was to tell. Some of you have received a call that began like that. Scripture does not hurry past the sentence before the sentence; יַיִן (yayin), from the Hebrew wine family: wine; it differs from its sibling תִּירוֹשׁ, new wine, fresh grape juice; בְּכוֹר (bekor), from the Hebrew firstborn family: oldest; it differs from its sibling בְּכוֹרָה, the birthright, the firstborn's right.",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "sons"
+        },
+        {
+          "strongs": "H1323",
+          "hebrew": "בַּת",
+          "translit": "bath",
+          "english": "daughters"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eating"
+        },
+        {
+          "strongs": "H8354",
+          "hebrew": "שָׁתָה",
+          "translit": "shâthâh",
+          "english": "drinking"
+        },
+        {
+          "strongs": "H3196",
+          "hebrew": "יַיִן",
+          "translit": "yayin",
+          "english": "wine"
+        },
+        {
+          "strongs": "H1060",
+          "hebrew": "בְּכוֹר",
+          "translit": "bᵉkôwr",
+          "english": "oldest"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "and behold, there came a great wind from the wilderness, and struck the four corners of the house, and it fell on the young men, and they are dead. I alone have escaped to tell you.”",
+      "understanding": "וְהִנֵּה רוּחַ גְּדוֹלָה בָּאָה, “‘and behold, there came a great wind from the wilderness, and struck the four corners of the house, and it fell on the young men, and they are dead. I alone have escaped to tell you.’” — רוּחַ is wind, breath, spirit; here it is a desert storm, and it strikes all four corners at once, as no ordinary wind does. The house falls on הַנְּעָרִים, ‘the young people’, a word that takes in the daughters with the sons. Then one word in Hebrew: וַיָּמוּתוּ, ‘and they died’. Do not let anyone use this verse to say those ten were judged. Bildad will say it (8:4), and God will tell Bildad’s party that they have not spoken rightly. Jesus said the same of those on whom a tower fell: they were not worse than others (Luke 13:4). The text gives you a father, a ruined house, and no reason that he can see; רוּחַ (ruach), from the Hebrew spirit family: wind; it differs from its sibling נְשָׁמָה, breath; נַעַר (naar), from the Hebrew children family: young men; it differs from its sibling נָעוּר, youth; מוּת (muth), from the Hebrew death family: dead; it differs from its sibling מָוֶת, death: the state, and the realm that holds the dead; מָלַט (malat), from the Hebrew salvation family: escaped; it differs from its sibling פָּלַט, to slip out, escape.",
+      "words": [
+        {
+          "strongs": "H7307",
+          "hebrew": "רוּחַ",
+          "translit": "rûwach",
+          "english": "wind"
+        },
+        {
+          "strongs": "H4057",
+          "hebrew": "מִדְבָּר",
+          "translit": "midbâr",
+          "english": "wilderness"
+        },
+        {
+          "strongs": "H5060",
+          "hebrew": "נָגַע",
+          "translit": "nâgaʻ",
+          "english": "struck"
+        },
+        {
+          "strongs": "H6438",
+          "hebrew": "פִּנָּה",
+          "translit": "pinnâh",
+          "english": "corners"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fell"
+        },
+        {
+          "strongs": "H5288",
+          "hebrew": "נַעַר",
+          "translit": "naʻar",
+          "english": "young men"
+        },
+        {
+          "strongs": "H4191",
+          "hebrew": "מוּת",
+          "translit": "mûwth",
+          "english": "dead"
+        },
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "escaped"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "tell"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Then Job arose, and tore his robe, and shaved his head, and fell down on the ground, and worshiped.",
+      "understanding": "וַיָּקָם אִיּוֹב וַיִּקְרַע אֶת־מְעִלוֹ, “Then Job arose, and tore his robe, and shaved his head, and fell down on the ground, and worshiped.” — ‘Then Job arose’: he seems to have heard all four sitting down. Five verbs follow in quick order: he rose, he tore, he shaved, he fell, he worshipped. The first three are grief, done fully and in public, with nothing held back. The last two are for God. שָׁחָה is to bow low, and there is no ‘but’ between the mourning and the worship; they are one movement of one body. This is the answer to anyone who has told you that faith does not cry. Job did not worship instead of grieving. He took the torn robe and the shaved head down to the ground with him, and that was his worship; קָרַע (qara), from the Hebrew tear family: tore; it differs from its sibling קֶרַע, a torn piece, a rag; מְעִיל (meil), from the Hebrew garment family: robe; it differs from its sibling שִׂמְלָה, an outer mantle, a cloak; אֶרֶץ (erets), from the Hebrew earth family: ground; it differs from its sibling אֲדָמָה, ground, soil; שָׁחָה (shachah), from the Hebrew bow family: worshiped; it differs from its sibling קָדַד, to bow the head in reverence.",
+      "words": [
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "arose"
+        },
+        {
+          "strongs": "H7167",
+          "hebrew": "קָרַע",
+          "translit": "qâraʻ",
+          "english": "tore"
+        },
+        {
+          "strongs": "H4598",
+          "hebrew": "מְעִיל",
+          "translit": "mᵉʻîyl",
+          "english": "robe"
+        },
+        {
+          "strongs": "H1494",
+          "hebrew": "גַּזָז",
+          "translit": "gazâz",
+          "english": "shaved"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fell down"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "ground"
+        },
+        {
+          "strongs": "H7812",
+          "hebrew": "שָׁחָה",
+          "translit": "shâchâh",
+          "english": "worshiped"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "He said, “Naked I came out of my mother’s womb, and naked shall I return there. Yahweh gave, and Yahweh has taken away. Blessed be Yahweh’s name.”",
+      "understanding": "עָרֹם יָצָאתִי מִבֶּטֶן אִמִּי, “He said, ‘Naked I came out of my mother’s womb, and naked shall I return there. Yahweh gave, and Yahweh has taken away. Blessed be Yahweh’s name.’” — יְהֹוָה, from the god-names family: Yahweh; Job says three things. I began with nothing. I will end with nothing. Everything between was gift. Then he uses the covenant name, יְהוָה, three times in one line. Yahweh gave; Yahweh took. He does not mention Sabeans, Chaldeans, lightning or storm, and he knows nothing of the accuser. He goes straight to the One whose hands are over all other hands. And the verb he ends with is מְבֹרָךְ, ‘blessed’, the word the accuser had wagered on. Satan said ‘he will “bless” You to Your face’ and meant ‘curse’. Job blesses, and means it. In heaven the question of verse 9 has just been answered by a man on the ground with nothing left to be paid; עָרוֹם (arom), from the Hebrew naked family: naked; it differs from its sibling עֵירֹם, naked, nakedness; שׁוּב (shub), from the Hebrew return family: return; it differs from its sibling תְּשׁוּבָה, a return, a coming back; בָרַךְ (barak), from the Hebrew bless family: Blessed; it differs from its sibling בְּרָכָה, a blessing.",
+      "words": [
+        {
+          "strongs": "H6174",
+          "hebrew": "עָרוֹם",
+          "translit": "ʻârôwm",
+          "english": "naked"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "came out"
+        },
+        {
+          "strongs": "H990",
+          "hebrew": "בֶּטֶן",
+          "translit": "beṭen",
+          "english": "womb"
+        },
+        {
+          "strongs": "H517",
+          "hebrew": "אֵם",
+          "translit": "ʼêm",
+          "english": "mother"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "return"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "gave"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "taken"
+        },
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "Blessed"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "In all this, Job did not sin, nor charge God with wrongdoing.",
+      "understanding": "בְּכָל־זֹאת לֹא־חָטָא אִיּוֹב, “In all this, Job did not sin, nor charge God with wrongdoing.” — The narrator gives his verdict so that no reader will supply another. ‘In all this’: in the weeping, the torn cloth and the plain statement that Yahweh had taken. None of it was sin. תִּפְלָה, ‘wrongdoing’, is something without savour, unfit, unworthy; Job did not lay any such thing at God’s door. It is possible to say ‘Yahweh took’ and not say ‘Yahweh did wrong’. The gap between those two sentences is where Job is going to live for most of this book, and it is a hard place to stay. The first round is over. The accuser has lost it; חָטָא (chata), from the Hebrew sin family: sin; it differs from its sibling חַטָּאָה, sin.",
+      "words": [
+        {
+          "strongs": "H2398",
+          "hebrew": "חָטָא",
+          "translit": "châṭâʼ",
+          "english": "sin"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "charge"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H8604",
+          "hebrew": "תִּפְלָה",
+          "translit": "tiphlâh",
+          "english": "wrongdoing"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Smoke at First Light",
+      "verseRef": "v. 5",
+      "image": "A man stands at a rough altar before the sun is up. Ten times the knife, ten times the fire, ten names said under his breath. His children are asleep, sleeping off the wine, and will never know which morning it was.",
+      "meaning": "This is what faithfulness looked like while nothing was wrong. Job prayed for what he could not see in his children’s hearts. The altar he built in peace is the reason he knew which way to fall when the storm came."
+    },
+    {
+      "title": "The Hedge",
+      "verseRef": "v. 10",
+      "image": "Thorn branches piled thick around a sheepfold at night. On the outside, tracks in the dust: something has walked the whole way round, stopped, and walked round again.",
+      "meaning": "The only one in the story who has studied the hedge is the enemy who could not get through it. Much of God’s protection is known only to those it has kept out."
+    },
+    {
+      "title": "Four Runners on One Road",
+      "verseRef": "v. 14-19",
+      "image": "A doorway in the afternoon. One man bent double, talking between breaths; behind him a second, already opening his mouth; dust on the road behind them both, where a third is running.",
+      "meaning": "Trouble does not wait its turn. The story gives you the rhythm of it, blow on blow, so that when Job falls to the ground you know what is on top of him, and what it means that he worships there."
+    },
+    {
+      "title": "Bare Hands on Bare Ground",
+      "verseRef": "v. 20-21",
+      "image": "A torn robe, cut hair in the dust, a big man face down with his palms open. There is nothing in them.",
+      "meaning": "He came with empty hands and he will leave with empty hands, and for one moment you see a man worship with nothing in between. This is the sight the accuser said did not exist."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Man (v. 1-3)",
+        "body": "Job’s character first, then his children, then his wealth."
+      },
+      {
+        "label": "The Father (v. 4-5)",
+        "body": "Feasts in his children’s houses, and sacrifices for what might be in their hearts."
+      },
+      {
+        "label": "The Court of Heaven (v. 6-12)",
+        "body": "God praises His servant; the accuser says it is all for pay; the hedge is opened as far as Job’s goods."
+      },
+      {
+        "label": "The Day (v. 13-19)",
+        "body": "Four messengers: raiders, fire, raiders, wind. Oxen, sheep, camels, children."
+      },
+      {
+        "label": "The Answer (v. 20-22)",
+        "body": "Job mourns, worships and blesses the Name, and the narrator clears him of sin."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What You Know and Job Does Not",
+        "paragraphs": [
+          "Everything in this book turns on the difference between the reader and the sufferer. You have been taken into the court of heaven. You know that Job is blameless because God said so twice, that his losses are not a punishment, and that something of great weight depends on what he does next. Job knows none of it. He will never be told. When God finally speaks out of the storm He does not say one word about the accuser or the wager.",
+          "That gap is the writer’s gift to you, and it should make you careful. Through the long middle of the book three intelligent men will explain Job’s suffering to him, in fine poetry, with many true sentences, and they will be wrong. They are not wrong because they are stupid. They are wrong because they have not seen chapter 1 and do not suspect that there might be a chapter 1. Before you explain someone’s trouble to them, ask what you have not been shown."
+        ]
+      },
+      {
+        "heading": "Is God the Author of This?",
+        "paragraphs": [
+          "The chapter holds three statements together and does not let you drop any of them. The accuser does the harm, and means it. The raiders are guilty of what raiders do. And not one of them moves beyond the line God drew. Job will say “Yahweh has taken away” (v. 21), and the next verse says that he did not sin in saying it.",
+          "The Bible never explains how those three fit inside one another, but it shows you where the same knot was tied most tightly. At the cross there were wicked hands, there was a betrayer whom Satan had entered, and there was the settled purpose of God, and Peter named two of them in one sentence (Acts 2:23). If the worst thing ever done was also the thing God was doing for our salvation, then ‘God allowed this’ and ‘God is good’ can both be true on a day when you cannot see how."
+        ]
+      },
+      {
+        "heading": "The Question of Verse 9",
+        "paragraphs": [
+          "‘Does Job fear God for nothing?’ is the most searching question anyone asks in this book, and it is asked by the enemy. Note that God does not say the question is unfair. He lets it be answered in the only way it can be: with the benefits removed.",
+          "Abraham faced a test of the same kind on Moriah, when he was asked for the very gift in which all the promises lay, and he heard, “For now I know that you fear God” (Genesis 22:12). A faith that has never been separated from its rewards does not know what it is made of. That is not a reason to seek suffering. It is a reason not to assume, when loss comes, that something has gone wrong with your walk."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: The Accuser Thrown Down",
+      "paragraphs": [
+        "Revelation picks up this very scene and tells you how it ends. A voice in heaven cries, “the accuser of our brothers has been thrown down, who accuses them before our God day and night.” (Revelation 12:10). The one who stood up in Job 1 to say ‘it is only for pay’ has been making that speech ever since, about every believer, and he has now lost his place in court. How was he beaten? “They overcame him because of the Lamb’s blood, and because of the word of their testimony.” (Revelation 12:11). The verse goes on to say that they did not love their life, even to death. That is Job’s answer in the mouths of a multitude.",
+        "Job had no one that he knew of to speak for him in that room, and he will spend chapters longing for one. You have One. When Jesus told Peter that Satan had asked for him, He added, “but I prayed for you, that your faith wouldn’t fail.” (Luke 22:32). And Paul throws the question open to the whole court: “Who could bring a charge against God’s chosen ones? It is God who justifies.” (Romans 8:33). The accuser may still speak. The seat beside the Judge is taken."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "blameless",
+      "hebrew": "תָּם",
+      "translit": "tâm",
+      "strongs": "H8535",
+      "verses": "v. 1, 8",
+      "insight": "Strong's: “complete; usually (morally) pious; specifically, gentle, dear” תָּם (tam), from the Hebrew whole family: blameless; it differs from its sibling תָּמִים, whole, complete, without blemish. Complete, whole, with nothing missing at the centre. It does not mean sinless; it means that Job is the same man at the altar, at the city gate and in the dark. Jacob is called by this word in Genesis 25:27, where the WEB has ‘quiet’. It heads the list of what is said about Job, and the word group will return whenever his character is on trial: he will hold on to his תֻּמָּה, his integrity, in 2:3, 27:5 and 31:6. The accuser’s whole case is that no such person exists."
+    },
+    {
+      "english": "Satan",
+      "hebrew": "שָׂטָן",
+      "translit": "sâṭân",
+      "strongs": "H7854",
+      "verses": "v. 6-9, 12",
+      "insight": "Strong's: “an opponent; especially (with the article prefixed) Satan, the arch-enemy of good” שָׂטָן (satan), from the Hebrew enemy family: Satan; it differs from its sibling אֹיֵב, an enemy, a hostile person. In Hebrew the word is common before it is a name. It is used of a human opponent and even of the angel of Yahweh who blocked Balaam’s road (Numbers 22:22). Here and in Zechariah 3 it carries the article, הַשָּׂטָן, the Adversary: one who has made opposing his office. He watches, he accuses, he asks for leave to strike. He does not create, he does not know the future, and his one prediction in this chapter is false."
+    },
+    {
+      "english": "for nothing",
+      "hebrew": "חִנָּם",
+      "translit": "chinnâm",
+      "strongs": "H2600",
+      "verses": "v. 9",
+      "insight": "Strong's: “gratis, i.e. devoid of cost, reason or advantage” חִנָּם (chinnam), from the Hebrew love family: for nothing; it differs from its sibling רַחַם, compassion. From חֵן, grace: freely, without payment, and so also ‘without cause’. The accuser asks whether Job fears God חִנָּם. In 2:3 God will take up his word and turn it on him: you moved me to ruin him חִנָּם, ‘without cause’. The one word holds the entire book. Job is struck for no reason in himself, and he serves for no wage outside God. Grace is the only economy in which either could make sense, and the accuser does not know that coin."
+    },
+    {
+      "english": "made a hedge",
+      "hebrew": "שׂוּךְ",
+      "translit": "sûwk",
+      "strongs": "H7753",
+      "verses": "v. 10",
+      "insight": "Strong's: “to entwine, i.e. shut in (for formation, protection or restraint)” To shut in with a hedge of thorns, whether to protect or to block. The accuser says it with resentment, as of an unfair advantage. In 3:23 Job, in his misery, will use a close cousin of this verb to complain that God has ‘hedged in’ a man whose way is hidden. The same fence feels like shelter in one season and like prison in another. The Builder of it has not changed."
+    },
+    {
+      "english": "Blessed",
+      "hebrew": "בָרַךְ",
+      "translit": "bârak",
+      "strongs": "H1288",
+      "verses": "v. 5, 10-11, 21",
+      "insight": "Strong's: “to kneel; by implication to bless God (as an act of adoration), and (vice-versa) man (as a benefit); also (by euphemism) to curse (God or the king, as treason)” בָרַךְ (barak), from the Hebrew bless family: Blessed; it differs from its sibling אֶשֶׁר, ‘how happy!’, ‘blessed is…’. To bless, to speak good over. The verb appears four times in this chapter and changes sides. In verses 5 and 11 it stands in for ‘curse’, since the writer will not put that word next to God; the WEB gives ‘renounced’ and ‘renounce’. In verse 10 God has blessed Job’s work. In verse 21 Job blesses God’s name. Read the four in order and you have the whole plot of the prologue: a father’s fear, an enemy’s complaint, an enemy’s wager, and a worshipper’s reply."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The Spirit is dealing with the reason you serve God, with what you assume when others suffer, and with what your hands will do on the day they are empty.",
+    "items": [
+      {
+        "title": "The Wage You Never Mentioned",
+        "body": "Most of us have an unspoken contract. I will be faithful, and You will keep these particular things safe. You may not know the terms until one of them is broken. What is the clause in yours? If God allowed that one thing to go, would you feel grieved, or would you feel cheated? The second word tells you where the contract is."
+      },
+      {
+        "title": "Spoken of in Heaven",
+        "body": "While Job was mending fences and counting sheep, God was speaking his name with pleasure. He had no idea. You measure how God regards you by how your week is going, and this chapter says you are reading the wrong instrument. What would change in you today if you believed that God’s delight in His servant came before the storm, and was not withdrawn during it?"
+      },
+      {
+        "title": "Down, and Then What?",
+        "body": "Everyone falls to the ground in the end. Loss sees to that. What Job shows you is that you may choose what to do while you are there. He did not have an explanation, and he did not wait for one. Have you a grief that you have carried to friends, to work, to sleep, to anything but God Himself? Will you take it down to the ground before Him tonight, torn robe and all?"
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The ‘For Nothing’ Check",
+        "body": "Name the three gifts you would least like to lose. Beside each, answer honestly: do I thank God for this, or do I hold Him to it?"
+      },
+      {
+        "title": "The Early Altar Check",
+        "body": "Job’s prayers for his children were regular, early and by name. Whose heart are you responsible to pray for, and when did you last do it before anything had gone wrong?"
+      },
+      {
+        "title": "The Quick Verdict Check",
+        "body": "Think of the last person whose trouble you explained, aloud or in your head. What did you not know about them when you decided why it had happened?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "The Open-Hands Inventory",
+        "body": "Tonight, take ten minutes and a sheet of paper. List what you have: people, health, work, home, skills. Read the list aloud with your palms turned up, and after each line say, ‘Yahweh gave.’ Finish with the last sentence of verse 21, whether you feel it or not."
+      },
+      {
+        "title": "One Name Before Sunrise",
+        "body": "On one morning this week, get up earlier than you need to and pray for one member of your family by name, asking God for what is in the heart and not only for what shows. Put the day in your calendar now."
+      }
+    ]
+  },
+  "prayerReflection": "“Yahweh, You gave, and everything I call mine was Yours before I held it. I confess the contract I have kept in the back of my mind, the things I thought my obedience had bought. I tear it up. Thank You for every hedge I never noticed and for every blow that was turned aside while I slept. When the day comes that a messenger stands at my door, hold me. Let me grieve without shame and fall in the right direction. Guard my mouth from charging You with wrong, and guard me from explaining other people’s sorrow to them. Lord Jesus, the accuser asks for me as he asked for Peter; pray for me, that my faith may not fail. I do not want to love You for wages. Naked I came, naked I shall return, and between the two let me be found saying it: blessed be Your name. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Abraham on Moriah",
+      "ref": "Genesis 22:1-14",
+      "relatedVerses": "v. 9, 21",
+      "summary": "God asked Abraham for Isaac, the son in whom every promise was wrapped. He rose early, walked three days and built the altar without an explanation. The question underneath was the one the accuser asks of Job: is it the gift you love, or Me? Abraham was given his son back at the last moment. Job’s ten were not spared, and yet he too was found to fear God for God’s own sake."
+    },
+    {
+      "title": "Joshua the High Priest Accused",
+      "ref": "Zechariah 3:1-7",
+      "relatedVerses": "v. 6-11",
+      "summary": "Zechariah saw the same courtroom centuries later. The high priest stood in filthy clothes with Satan at his right hand to accuse him, and this time the charge had some truth in it. Yahweh rebuked the accuser, called Joshua a stick pulled from the fire, and ordered clean garments for him. The court that praised a blameless man also clothes a guilty one."
+    }
+  ]
+}

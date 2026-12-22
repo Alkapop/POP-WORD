@@ -1,0 +1,1355 @@
+{
+  "type": "chapterStudy",
+  "book": "Job",
+  "chapter": 22,
+  "chapterTitle": "Crimes That Never Happened, and a Door Left Open",
+  "themeTitle": "Slandered, and Invited Home",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Then Eliphaz the Temanite answered,",
+      "understanding": "וַיַּעַן אֱלִיפַז הַתֵּמָנִי, “Then Eliphaz the Temanite answered,” — For the third time Eliphaz opens a round. In his first speech he asked whether Job could bear a word, and he remembered the good that Job had done (4:2-4). In his second he called him a windbag. Now he comes with a charge sheet. Job has just spent a whole chapter showing that wicked men often die old, rich and honoured (21:7-13), and Eliphaz could have weighed that. The verb here, עָנָה, to answer, means at root to pay heed. He replies without having heeded. When an argument is slipping away from us there is a strong pull to stop discussing the question and start discussing the man.",
+      "words": [
+        {
+          "strongs": "H6030",
+          "hebrew": "עָנָה",
+          "translit": "ʻânâh",
+          "english": "answered"
+        },
+        {
+          "strongs": "H464",
+          "hebrew": "אֱלִיפַז",
+          "translit": "ʼĔlîyphaz",
+          "english": "Eliphaz"
+        },
+        {
+          "strongs": "H8489",
+          "hebrew": "תֵּימָנִי",
+          "translit": "Têymânîy",
+          "english": "Temanite"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "“Can a man be profitable to God? Surely he who is wise is profitable to himself.",
+      "understanding": "הַלְאֵל יִסְכָּן גָּבֶר, “‘Can a man be profitable to God? Surely he who is wise is profitable to himself.’” — He begins on high ground. Can a man be of use to God? The verb is סָכַן, to be of service, and he uses it twice: a wise man is useful, but only to himself. The first half is sound. Jesus taught His disciples to say, “We are unworthy servants. We have done our duty.” (Luke 17:10). God is not kept going by our goodness. The trouble is what Eliphaz will build on it. If God gains nothing from Job’s goodness, he reasons, then God has no stake in this affair and is simply passing sentence. The one possibility he shuts out is that God might love a man who is no use to Him. He will need this same verb again in verse 21, and there it will mean something far warmer; גֶּבֶר (geber), from the Hebrew man family: man; it differs from its sibling אִישׁ, man as an individual, a male, a husband; שָׂכַל (sakal), from the Hebrew wisdom family: wise; it differs from its sibling שֶׂכֶל, good sense, insight, understanding.",
+      "words": [
+        {
+          "strongs": "H410",
+          "hebrew": "אֵל",
+          "translit": "ʼêl",
+          "english": "God"
+        },
+        {
+          "strongs": "H5532",
+          "hebrew": "סָכַן",
+          "translit": "çâkan",
+          "english": "profitable"
+        },
+        {
+          "strongs": "H1397",
+          "hebrew": "גֶּבֶר",
+          "translit": "geber",
+          "english": "man"
+        },
+        {
+          "strongs": "H7919",
+          "hebrew": "שָׂכַל",
+          "translit": "sâkal",
+          "english": "wise"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Is it any pleasure to the Almighty, that you are righteous? Or does it benefit him, that you make your ways perfect?",
+      "understanding": "הַחֵפֶץ לְשַׁדַּי כִּי תִצְדָּק, “Is it any pleasure to the Almighty, that you are righteous? Or does it benefit him, that you make your ways perfect?” — Two words from the market and the heart. חֵפֶץ is delight, and בֶּצַע is a cut of the profits, often a dishonest one. Is Shaddai pleased when you are righteous? Does He take a percentage? Eliphaz expects ‘no’ to both. To the second, yes, he is right. To the first he could not be more mistaken. You were in the court when God pointed Job out as a man points out what he is proud of (1:8). A psalm says it outright: “Yahweh takes pleasure in those who fear him” (Psalm 147:11). Early on Eliphaz told Job that the integrity of his ways was his hope (4:6). Now he brings the two ideas together again, wholeness and ways, and tells him that perfect ways are of no interest to heaven. A God who needs nothing can still be delighted. If you have pictured Him unmoved by your small obediences, that picture comes from Eliphaz; חֵפֶץ (chephets), from the Hebrew desire family: pleasure; it differs from its sibling חָפֵץ, to delight in, take pleasure in, desire, be pleased or willing; צָדַק (tsadaq), from the Hebrew righteous family: righteous; it differs from its sibling צַדִּיק, righteous, just; דֶּרֶךְ (derek), from the Hebrew path family: ways; it differs from its sibling אֹרַח, a travelled track, the course a person follows; תָּמַם (tamam), from the Hebrew whole family: perfect; it differs from its sibling תָּמִים, whole, complete, without blemish.",
+      "words": [
+        {
+          "strongs": "H2656",
+          "hebrew": "חֵפֶץ",
+          "translit": "chêphets",
+          "english": "pleasure"
+        },
+        {
+          "strongs": "H7706",
+          "hebrew": "שַׁדַּי",
+          "translit": "Shadday",
+          "english": "Almighty"
+        },
+        {
+          "strongs": "H6663",
+          "hebrew": "צָדַק",
+          "translit": "tsâdaq",
+          "english": "righteous"
+        },
+        {
+          "strongs": "H1215",
+          "hebrew": "בֶּצַע",
+          "translit": "betsaʻ",
+          "english": "benefit"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "ways"
+        },
+        {
+          "strongs": "H8552",
+          "hebrew": "תָּמַם",
+          "translit": "tâmam",
+          "english": "perfect"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "Is it for your piety that he reproves you, that he enters with you into judgment?",
+      "understanding": "הֲמִיִּרְאָתְךָ יֹכִיחֶךָ, “Is it for your piety that he reproves you, that he enters with you into judgment?” — ‘Is it for your piety that he reproves you?’ It is meant as sarcasm, a question so absurd that it answers itself. And it is very nearly the truth. Job’s יִרְאָה, his fear of God, is exactly what started the conversation in chapter 1. He is not being corrected for it, but he is suffering because of it. Eliphaz has said the right thing in the wrong tone and laughed at it. He had also praised this same piety to Job’s face in his first speech (4:6). To the friends the courtroom can mean one thing only: if God has come into judgement with you, there must be a crime. So he goes looking for one. Watch what a tidy theory needs when the facts will not supply it; יִרְאָה (yirah), from the Hebrew fear family: piety; it differs from its sibling פַּחַד, sudden alarm, trembling; יָכַח (yakach), from the Hebrew discipline family: reproves; it differs from its sibling יָסַר, to discipline, chastise; מִשְׁפָּט (mishpat), from the Hebrew judge family: judgment; it differs from its sibling שָׁפַט, to judge, to govern, to put right.",
+      "words": [
+        {
+          "strongs": "H3374",
+          "hebrew": "יִרְאָה",
+          "translit": "yirʼâh",
+          "english": "piety"
+        },
+        {
+          "strongs": "H3198",
+          "hebrew": "יָכַח",
+          "translit": "yâkach",
+          "english": "reproves"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "enters"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "judgment"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "Isn’t your wickedness great? Neither is there any end to your iniquities.",
+      "understanding": "הֲלֹא רָעָתְךָ רַבָּה, “Isn’t your wickedness great? Neither is there any end to your iniquities.” — The gentlest of the three now says it: your evil is great, your iniquities have no קֵץ, no end. Up to now he has hinted, warned and drawn portraits of unnamed sinners. Here he says ‘your’. He gives no witness and no date. He has worked it out. Great suffering means great sin; Job’s suffering is great; the rest is arithmetic. Job once asked whether windy words would have an end (16:3), and Eliphaz borrows the word to say that it is Job’s guilt that has none. God’s own count was different. He had said that there was no one like Job on the earth. When you hear a sentence like this spoken over a sufferer, or over yourself, ask one plain question: how does the speaker know? רַע (ra), from the Hebrew evil family: wickedness; it differs from its sibling אָוֶן, iniquity, trouble; עָוֺן (avon), from the Hebrew sin family: iniquities; it differs from its sibling חַטָּאָה, sin.",
+      "words": [
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "wickedness"
+        },
+        {
+          "strongs": "H7227",
+          "hebrew": "רַב",
+          "translit": "rab",
+          "english": "great"
+        },
+        {
+          "strongs": "H369",
+          "hebrew": "אַיִן",
+          "translit": "ʼayin",
+          "english": "Neither"
+        },
+        {
+          "strongs": "H7093",
+          "hebrew": "קֵץ",
+          "translit": "qêts",
+          "english": "end"
+        },
+        {
+          "strongs": "H5771",
+          "hebrew": "עָוֺן",
+          "translit": "ʻâvôn",
+          "english": "iniquities"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "For you have taken pledges from your brother for nothing, and stripped the naked of their clothing.",
+      "understanding": "כִּי תַחְבֹּל אַחֶיךָ חִנָּם, “For you have taken pledges from your brother for nothing, and stripped the naked of their clothing.” — Now the particulars, and every one of them is made up. The verbs are in the form for a settled habit: this is what you used to do. To take a poor man’s cloak as security and keep it overnight was forbidden, “for that is his only covering” (Exodus 22:27). Eliphaz says that Job did it to his own kin, and חִנָּם, for nothing, with no real debt behind it. That small word has a history in this book. The accuser asked whether Job feared God for nothing, and God said that Job had been ruined for nothing (2:3). Something was indeed taken from a brother without cause, and it was taken from Job. He will answer the charge on oath: he could not see anyone perish for want of clothing, and his own sheep’s fleece had warmed them (31:19-20); חִנָּם (chinnam), from the Hebrew love family: for nothing; it differs from its sibling חֵן, grace, favour; עָרוֹם (arom), from the Hebrew naked family: naked; it differs from its sibling עֵירֹם, naked, nakedness; בֶּגֶד (beged), from the Hebrew garment family: clothing; it differs from its sibling שִׂמְלָה, an outer mantle, a cloak.",
+      "words": [
+        {
+          "strongs": "H2254",
+          "hebrew": "חָבַל",
+          "translit": "châbal",
+          "english": "taken pledges"
+        },
+        {
+          "strongs": "H251",
+          "hebrew": "אָח",
+          "translit": "ʼâch",
+          "english": "brother"
+        },
+        {
+          "strongs": "H2600",
+          "hebrew": "חִנָּם",
+          "translit": "chinnâm",
+          "english": "for nothing"
+        },
+        {
+          "strongs": "H6584",
+          "hebrew": "פָּשַׁט",
+          "translit": "pâshaṭ",
+          "english": "stripped"
+        },
+        {
+          "strongs": "H6174",
+          "hebrew": "עָרוֹם",
+          "translit": "ʻârôwm",
+          "english": "naked"
+        },
+        {
+          "strongs": "H899",
+          "hebrew": "בֶּגֶד",
+          "translit": "beged",
+          "english": "clothing"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "You haven’t given water to the weary to drink, and you have withheld bread from the hungry.",
+      "understanding": "לֹא מַיִם עָיֵף תַּשְׁקֶה, “You haven’t given water to the weary to drink, and you have withheld bread from the hungry.” — Water and bread, the two things that cost a rich man least. In a dry country to refuse a cup to someone worn out on the road is close to murder, and Eliphaz lays it on a man whose own workers used to say that nobody ever left his table hungry (31:31). The Hebrew sets the needs before the refusals, water, the weary, the hungry, bread, so that the thirsty man stands in front of you before you hear that he was sent away. It is skilfully done. False accusation often is; it borrows the pity that belongs to real victims and spends it on destroying someone innocent. Jesus will one day ask about this very cup and this very bread (Matthew 25:35). On that day the question will be put by One who was there; עָיֵף (ayeph), from the Hebrew weary family: weary; it differs from its sibling יָעֵף, tired, faint from a long journey.",
+      "words": [
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H5889",
+          "hebrew": "עָיֵף",
+          "translit": "ʻâyêph",
+          "english": "weary"
+        },
+        {
+          "strongs": "H8248",
+          "hebrew": "שָׁקָה",
+          "translit": "shâqâh",
+          "english": "drink"
+        },
+        {
+          "strongs": "H4513",
+          "hebrew": "מָנַע",
+          "translit": "mânaʻ",
+          "english": "withheld"
+        },
+        {
+          "strongs": "H7457",
+          "hebrew": "רָעֵב",
+          "translit": "râʻêb",
+          "english": "hungry"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "But as for the mighty man, he had the earth. The honorable man, he lived in it.",
+      "understanding": "וְאִישׁ זְרוֹעַ לוֹ הָאָרֶץ, “But as for the mighty man, he had the earth. The honorable man, he lived in it.” — Literally ‘the man of arm, his is the land; and the one with lifted face sits in it’. Job is not named, but he is meant. The arm stands for muscle and money, and the lifted face for the man everybody honours. Eliphaz paints a district where one strong landowner has swallowed the farms while the small people are pushed off the edge. Such men exist. Job will describe them himself in chapter 24, with far more feeling. The sin of this verse lies in the address on the envelope. Job sat in the gate, yes, and when he sat there he “delivered the poor who cried” (Job 29:12). Influence is not proof of oppression. It is a fair question to ask of anyone who has it, and it has to be asked, not assumed; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling אִשָּׁה, woman, wife; אֶרֶץ (erets), from the Hebrew earth family: earth; it differs from its sibling אֲדָמָה, ground, soil; יָשַׁב (yashab), from the Hebrew dwell family: lived; it differs from its sibling מוֹשָׁב, a seat, a dwelling.",
+      "words": [
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H2220",
+          "hebrew": "זְרוֹעַ",
+          "translit": "zᵉrôwaʻ",
+          "english": "mighty"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "honorable"
+        },
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "lived"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "You have sent widows away empty, and the arms of the fatherless have been broken.",
+      "understanding": "אַלְמָנוֹת שִׁלַּחְתָּ רֵיקָם, “You have sent widows away empty, and the arms of the fatherless have been broken.” — This is the cruellest line in the list. Widows came to your door and you sent them off רֵיקָם, with empty hands; the arms of orphans were crushed. God had warned that He would hear those cries Himself and that His anger would burn (Exodus 22:22-24). So if the charge were true, Job’s children would be dead for a reason, and that is what Eliphaz wants him to conclude. Set beside it what Job remembers: “I caused the widow’s heart to sing for joy” (Job 29:13). An orphan grew up with him as with a father (31:18). The word ‘arms’ comes back in his oath, where he asks that his own arm be broken from its socket if he ever raised a hand against the fatherless (31:21-22). He had heard this verse, and it went in deep.",
+      "words": [
+        {
+          "strongs": "H490",
+          "hebrew": "אַלְמָנָה",
+          "translit": "ʼalmânâh",
+          "english": "widows"
+        },
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sent"
+        },
+        {
+          "strongs": "H7387",
+          "hebrew": "רֵיקָם",
+          "translit": "rêyqâm",
+          "english": "empty"
+        },
+        {
+          "strongs": "H2220",
+          "hebrew": "זְרוֹעַ",
+          "translit": "zᵉrôwaʻ",
+          "english": "arms"
+        },
+        {
+          "strongs": "H3490",
+          "hebrew": "יָתוֹם",
+          "translit": "yâthôwm",
+          "english": "fatherless"
+        },
+        {
+          "strongs": "H1792",
+          "hebrew": "דָּכָא",
+          "translit": "dâkâʼ",
+          "english": "broken"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "Therefore snares are around you. Sudden fear troubles you,",
+      "understanding": "עַל כֵּן סְבִיבוֹתֶיךָ פַחִים, “Therefore snares are around you. Sudden fear troubles you,” — ‘Therefore’ is the hinge of the friends’ whole theology. Here are your sins, therefore here are your snares. But follow how he got there. He could see the snares; nobody could miss them. He then invented the sins to stand behind them, and now he presents the snares as the result. The proof runs in a circle. פַּח is the fowler’s trap, one of the six that Bildad laid out in his second speech (18:9). And the ‘sudden fear’ is real. Messengers did come without warning, and Job does wake in terror. Eliphaz is describing the symptoms well. It is the word ‘therefore’ that he had no right to. How often have you put that word between someone’s trouble and a guess of your own? פַּח (pach), from the Hebrew snare family: snares; it differs from its sibling רֶשֶׁת, a net for catching prey; פַּחַד (pachad), fear and בָּהַל (bahal), troubles: two members of the Hebrew fear family meet here.",
+      "words": [
+        {
+          "strongs": "H6341",
+          "hebrew": "פַּח",
+          "translit": "pach",
+          "english": "snares"
+        },
+        {
+          "strongs": "H5439",
+          "hebrew": "סָבִיב",
+          "translit": "çâbîyb",
+          "english": "around"
+        },
+        {
+          "strongs": "H6597",
+          "hebrew": "פִּתְאוֹם",
+          "translit": "pithʼôwm",
+          "english": "Sudden"
+        },
+        {
+          "strongs": "H6343",
+          "hebrew": "פַּחַד",
+          "translit": "pachad",
+          "english": "fear"
+        },
+        {
+          "strongs": "H926",
+          "hebrew": "בָּהַל",
+          "translit": "bâhal",
+          "english": "troubles"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "or darkness, so that you can not see, and floods of waters cover you.",
+      "understanding": "אוֹ חֹשֶׁךְ לֹא תִרְאֶה, “or darkness, so that you can not see, and floods of waters cover you.” — Darkness and deep water, two pictures a sufferer knows from the inside. ‘You cannot see’ is true of Job, who will say in the next chapter that he has looked in all four directions for God and found none of them lit. The last words of the verse are worth keeping in your ear, for God will use them. ‘Floods of waters cover you’ is, in Hebrew, the very phrase Yahweh speaks from the storm when He asks whether Job can call down rain on himself: “That abundance of waters may cover you?” (Job 38:34). In Eliphaz’s mouth the flood is a punishment. In God’s mouth it is weather, one more thing that He rules and gives. The same water means something else when it is God who is telling you about it; חֹשֶׁךְ (choshek), from the Hebrew darkness family: darkness; it differs from its sibling חָשַׁךְ, to be dark, to grow dark; רָאָה (raah), from the Hebrew see family: see; it differs from its sibling מַרְאֶה, sight, appearance, what is seen.",
+      "words": [
+        {
+          "strongs": "H2822",
+          "hebrew": "חֹשֶׁךְ",
+          "translit": "chôshek",
+          "english": "darkness"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H8229",
+          "hebrew": "שִׁפְעָה",
+          "translit": "shiphʻâh",
+          "english": "floods"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "waters"
+        },
+        {
+          "strongs": "H3680",
+          "hebrew": "כָּסָה",
+          "translit": "kâçâh",
+          "english": "cover"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "“Isn’t God in the heights of heaven? See the height of the stars, how high they are!",
+      "understanding": "הֲלֹא אֱלוֹהַּ גֹּבַהּ שָׁמָיִם, “‘Isn’t God in the heights of heaven? See the height of the stars, how high they are!’” — Look up, he says. God is as high as heaven; look at the רֹאשׁ, the head, the topmost of the stars. It is a good thing to tell a person. Job himself has said that God alone stretches out the heavens and made the Bear and Orion (9:8-9), and God will later take Job outside and show him the same sky. But great truths can be used as furniture to stand on. Eliphaz mentions the height of God in order to accuse Job of thinking that God is too far off to notice. The stars are quoted against a man who has complained of the opposite, that God watches him so closely he cannot swallow his spittle (7:19). Truth about God’s greatness ought to make us slower to speak for Him; גֹּבַהּ (gobahh), heights and רוּם (rum), high: two members of the Hebrew exalt family meet here; רָאָה (raah), from the Hebrew see family: See; it differs from its sibling מַרְאֶה, sight, appearance, what is seen.",
+      "words": [
+        {
+          "strongs": "H433",
+          "hebrew": "אֱלוֹהַּ",
+          "translit": "ʼĕlôwahh",
+          "english": "God"
+        },
+        {
+          "strongs": "H1363",
+          "hebrew": "גֹּבַהּ",
+          "translit": "gôbahh",
+          "english": "heights"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "heaven"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "See"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "height"
+        },
+        {
+          "strongs": "H3556",
+          "hebrew": "כּוֹכָב",
+          "translit": "kôwkâb",
+          "english": "stars"
+        },
+        {
+          "strongs": "H7311",
+          "hebrew": "רוּם",
+          "translit": "rûwm",
+          "english": "high"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "You say, ‘What does God know? Can he judge through the thick darkness?",
+      "understanding": "וְאָמַרְתָּ מַה יָּדַע אֵל, “You say, ‘What does God know? Can he judge through the thick darkness?’” — ‘You say …’ and what follows is something Job has never said. Go back over his speeches and you will not find it. He has said that God marks him if he sins (10:14), that He counts his steps (14:16), that nobody can teach Him knowledge (21:22). It is the wicked in the psalm who ask, “How does God know?” (Psalm 73:11). Eliphaz takes what Job reported about such men in chapter 21 and hands it back as Job’s own creed. עֲרָפֶל, thick darkness, is the cloud in which God comes down at Sinai. Job’s complaint was that he could not see in through it, never that God could not see out. Misquoting is a quiet form of false witness. Before you answer a person, can you say what they said in words they would sign? יָדַע (yada), from the Hebrew know family: know; it differs from its sibling דַּעַת, knowledge; שָׁפַט (shaphat), from the Hebrew judge family: judge; it differs from its sibling מִשְׁפָּט, justice, judgement; עֲרָפֶל (araphel), from the Hebrew darkness family: thick darkness; it differs from its sibling חֹשֶׁךְ, darkness.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "say"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H410",
+          "hebrew": "אֵל",
+          "translit": "ʼêl",
+          "english": "God"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judge"
+        },
+        {
+          "strongs": "H6205",
+          "hebrew": "עֲרָפֶל",
+          "translit": "ʻărâphel",
+          "english": "thick darkness"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "Thick clouds are a covering to him, so that he doesn’t see. He walks on the vault of the sky.’",
+      "understanding": "עָבִים סֵתֶר לוֹ וְלֹא יִרְאֶה, “‘Thick clouds are a covering to him, so that he doesn’t see. He walks on the vault of the sky.’” — The invented speech goes on, and it is vivid: clouds for a curtain, and God strolling round the חוּג, the circle of the sky, on His evening walk, with no view of the ground. It is a clever portrait of practical atheism. Plenty of people live by it without ever putting it into words. God exists, up there, and has no idea what I did yesterday. The psalms know this man too: “He hides his face. He will never see it.” (Psalm 10:11). As a warning to such a person the verse is worth having. Job is not that person. He is lying awake because he is certain that he is seen, and cannot understand what is being looked at; עָב (ab), from the Hebrew cloud family: Thick clouds; it differs from its sibling עָנָן, a cloud; סֵתֶר (sether), from the Hebrew hide family: covering; it differs from its sibling סָתַר, to hide, cover from view; רָאָה (raah), from the Hebrew see family: see; it differs from its sibling מַרְאֶה, sight, appearance, what is seen.",
+      "words": [
+        {
+          "strongs": "H5645",
+          "hebrew": "עָב",
+          "translit": "ʻâb",
+          "english": "Thick clouds"
+        },
+        {
+          "strongs": "H5643",
+          "hebrew": "סֵתֶר",
+          "translit": "çêther",
+          "english": "covering"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walks"
+        },
+        {
+          "strongs": "H2329",
+          "hebrew": "חוּג",
+          "translit": "chûwg",
+          "english": "vault"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "sky"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "Will you keep the old way, which wicked men have trodden,",
+      "understanding": "הַאֹרַח עוֹלָם תִּשְׁמֹר, “Will you keep the old way, which wicked men have trodden,” — Eliphaz sets Job’s feet on a road. אֹרַח is a beaten track, and עוֹלָם pushes it back into the oldest days, a path worn down by ‘men of אָוֶן’, of trouble and emptiness. Will you ‘keep’ it, he asks, with the verb שָׁמַר, which is what one does with a commandment. The charge is that Job has a tradition after all, and that it goes back to the worst people who ever lived. In the next chapter Job will take up the same verb and answer the question without naming the questioner. He has kept a way, and it is God’s: ‘I have kept his way, and not turned away’ (23:11). Two men look at the same set of footprints and disagree about whose they are; שָׁמַר (shamar), from the Hebrew keep family: keep; it differs from its sibling מִשְׁמָר, custody, a guard, a watch; עוֹלָם (olam), from the Hebrew time family: old; it differs from its sibling עֵת, time, season; אֹרַח (orach), from the Hebrew path family: way; it differs from its sibling דֶּרֶךְ, a road; אָוֶן (aven), from the Hebrew evil family: wicked; it differs from its sibling רַע, bad, evil.",
+      "words": [
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "keep"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "old"
+        },
+        {
+          "strongs": "H734",
+          "hebrew": "אֹרַח",
+          "translit": "ʼôrach",
+          "english": "way"
+        },
+        {
+          "strongs": "H205",
+          "hebrew": "אָוֶן",
+          "translit": "ʼâven",
+          "english": "wicked"
+        },
+        {
+          "strongs": "H4962",
+          "hebrew": "מַת",
+          "translit": "math",
+          "english": "men"
+        },
+        {
+          "strongs": "H1869",
+          "hebrew": "דָּרַךְ",
+          "translit": "dârak",
+          "english": "trodden"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "who were snatched away before their time, whose foundation was poured out as a stream,",
+      "understanding": "נָהָר יוּצַק יְסוֹדָם, “who were snatched away before their time, whose foundation was poured out as a stream,” — Who were they? Seized before their time, with a river poured out where their foundations had been. The clearest match in Scripture is the generation of the flood, when “the earth is filled with violence” (Genesis 6:13) and the waters came. The picture is exact: a foundation is the one part of a house that is supposed to stay put, and here it turns to liquid under them. God did judge that world, and Peter says that He “preserved Noah with seven others” out of it (2 Peter 2:5). Eliphaz leaves Noah out. In his telling there are no righteous people caught in the rain, because in his system there cannot be. The flood story itself has a blameless man in it, afloat on the same water; עֵת (eth), from the Hebrew time family: time; it differs from its sibling מוֹעֵד, appointed time; יְסוֹד (yesod), from the Hebrew foundation family: foundation; it differs from its sibling יָסַד, to lay a foundation, to found.",
+      "words": [
+        {
+          "strongs": "H7059",
+          "hebrew": "קָמַט",
+          "translit": "qâmaṭ",
+          "english": "snatched away"
+        },
+        {
+          "strongs": "H6256",
+          "hebrew": "עֵת",
+          "translit": "ʻêth",
+          "english": "time"
+        },
+        {
+          "strongs": "H5104",
+          "hebrew": "נָהָר",
+          "translit": "nâhâr",
+          "english": "stream"
+        },
+        {
+          "strongs": "H3332",
+          "hebrew": "יָצַק",
+          "translit": "yâtsaq",
+          "english": "poured out"
+        },
+        {
+          "strongs": "H3247",
+          "hebrew": "יְסוֹד",
+          "translit": "yᵉçôwd",
+          "english": "foundation"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "who said to God, ‘Depart from us;’ and, ‘What can the Almighty do for us?’",
+      "understanding": "הָאֹמְרִים לָאֵל סוּר מִמֶּנּוּ, “who said to God, ‘Depart from us;’ and, ‘What can the Almighty do for us?’” — He is quoting Job without saying so. In 21:14-15 Job told how the prosperous wicked say to God, ‘Depart from us’, and ask what the Almighty is that they should serve Him. His point was that they say it and then live comfortably to old age. Eliphaz lifts the line, fixes it to the men who drowned, and so makes it prove the opposite. The question he adds is worth hearing for itself: what can Shaddai do for us? It is the language of people who measure God by results. And there is an irony in it, because Eliphaz has spent three speeches measuring God by results as well. He only reads the figures from the other side of the page; סוּר (sur), from the Hebrew return family: Depart; it differs from its sibling שׁוּב, to turn back, return, come home again.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H410",
+          "hebrew": "אֵל",
+          "translit": "ʼêl",
+          "english": "God"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "Depart"
+        },
+        {
+          "strongs": "H6466",
+          "hebrew": "פָּעַל",
+          "translit": "pâʻal",
+          "english": "do"
+        },
+        {
+          "strongs": "H7706",
+          "hebrew": "שַׁדַּי",
+          "translit": "Shadday",
+          "english": "Almighty"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "Yet he filled their houses with good things, but the counsel of the wicked is far from me.",
+      "understanding": "וַעֲצַת רְשָׁעִים רָחֲקָה מֶנִּי, “Yet he filled their houses with good things, but the counsel of the wicked is far from me.” — Two things in one verse. First an honest admission: God filled their houses with good. Eliphaz has just granted Job’s whole complaint from chapter 21 and does not seem to feel the weight of it. Jesus will say the same as a reason to love our enemies, for the Father “makes his sun to rise on the evil and the good” (Matthew 5:45). Then he repeats, word for word in Hebrew, a sentence of Job’s: ‘the counsel of the wicked is far from me’ (21:16). When Job said it he was making clear that he did not envy them. Eliphaz says it to draw a line between himself and Job. It is possible to use a man’s own confession of faith to put him outside the door; טוֹב (tob), from the Hebrew good family: good things; it differs from its sibling טוּב, goodness; עֵצָה (etsah), from the Hebrew wisdom family: counsel; it differs from its sibling יָעַץ, to counsel, to advise; רָשָׁע (rasha), from the Hebrew righteous family: wicked; it differs from its sibling רִשְׁעָה, wickedness, guilt.",
+      "words": [
+        {
+          "strongs": "H4390",
+          "hebrew": "מָלֵא",
+          "translit": "mâlêʼ",
+          "english": "filled"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "houses"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good things"
+        },
+        {
+          "strongs": "H6098",
+          "hebrew": "עֵצָה",
+          "translit": "ʻêtsâh",
+          "english": "counsel"
+        },
+        {
+          "strongs": "H7563",
+          "hebrew": "רָשָׁע",
+          "translit": "râshâʻ",
+          "english": "wicked"
+        },
+        {
+          "strongs": "H7368",
+          "hebrew": "רָחַק",
+          "translit": "râchaq",
+          "english": "far"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "The righteous see it, and are glad. The innocent ridicule them,",
+      "understanding": "יִרְאוּ צַדִּיקִים וְיִשְׂמָחוּ, “The righteous see it, and are glad. The innocent ridicule them,” — The righteous watch the ruin of the wicked and are glad, and the innocent jeer. There are psalms that speak of the upright seeing God’s justice and rejoicing (107:42). There is a right gladness when cruelty is stopped. But לָעַג, to mock, is an ugly verb to put into the mouth of the innocent, and uglier to say on an ash heap to a man who has buried his children. Who is watching, and who is the ruined one, in this scene? Scripture gives another rule for the heart: “Don’t rejoice when your enemy falls.” (Proverbs 24:17). Job kept it. He will swear that he was never glad at the destruction of someone who hated him (31:29). The accused man turns out to have the kinder religion; רָאָה (raah), from the Hebrew see family: see; it differs from its sibling מַרְאֶה, sight, appearance, what is seen; צַדִּיק (tsaddiq), righteous and נָקִי (naqi), innocent: two members of the Hebrew righteous family meet here; שָׂמַח (samach), from the Hebrew joy family: glad; it differs from its sibling שִׂמְחָה, gladness, joy, mirth, festivity; לָעַג (laag), from the Hebrew laugh family: ridicule; it differs from its sibling צָחַק, to laugh.",
+      "words": [
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "righteous"
+        },
+        {
+          "strongs": "H8055",
+          "hebrew": "שָׂמַח",
+          "translit": "sâmach",
+          "english": "glad"
+        },
+        {
+          "strongs": "H5355",
+          "hebrew": "נָקִי",
+          "translit": "nâqîy",
+          "english": "innocent"
+        },
+        {
+          "strongs": "H3932",
+          "hebrew": "לָעַג",
+          "translit": "lâʻag",
+          "english": "ridicule"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "saying, ‘Surely those who rose up against us are cut off. The fire has consumed their remnant.’",
+      "understanding": "וְיִתְרָם אָכְלָה אֵשׁ, “saying, ‘Surely those who rose up against us are cut off. The fire has consumed their remnant.’” — He writes the song for the innocent to sing: our enemies are cut off, and fire has eaten what they had left. יֶתֶר is what remains over, the surplus, the last of the store. Say this line aloud and remember where he is standing. The second messenger of chapter 1 came running to say that fire had fallen from the sky and burned up the sheep and the servants (1:16). Whether Eliphaz chose the picture on purpose or simply did not think, Job will have heard it. Words that are fine in a poem can be savage in a sickroom. Before you speak to someone in grief, go through what you are about to say and look for the fire in it; כָּחַד (kachad), from the Hebrew hide family: cut off; it differs from its sibling סָתַר, to hide, cover from view; יֶתֶר (yether), from the Hebrew remnant family: remnant; it differs from its sibling יָתַר, to be left over, remain.",
+      "words": [
+        {
+          "strongs": "H3582",
+          "hebrew": "כָּחַד",
+          "translit": "kâchad",
+          "english": "cut off"
+        },
+        {
+          "strongs": "H7009",
+          "hebrew": "קִים",
+          "translit": "qîym",
+          "english": "those who rose up against us"
+        },
+        {
+          "strongs": "H3499",
+          "hebrew": "יֶתֶר",
+          "translit": "yether",
+          "english": "remnant"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "consumed"
+        },
+        {
+          "strongs": "H784",
+          "hebrew": "אֵשׁ",
+          "translit": "ʼêsh",
+          "english": "fire"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "“Acquaint yourself with him, now, and be at peace. Thereby good shall come to you.",
+      "understanding": "הַסְכֶּן נָא עִמּוֹ וּשְׁלם, “‘Acquaint yourself with him, now, and be at peace. Thereby good shall come to you.’” — And then, out of the same mouth, one of the loveliest invitations in the Old Testament. הַסְכֶּן is the verb of verse 2, now turned toward a person: grow used to Him, be at home with Him. The donkey that Balaam rode uses this verb of her long habit of carrying him (Numbers 22:30). It is the word for the familiarity that comes of years. ‘And be at peace’ follows, from שָׁלַם, to be whole. If you do not know God, take the verse just as it stands and go. As a word to Job it misfires, since he is the one man present who talks to God and will not stop. Eliphaz tells a man who is hammering on the door that he ought to get to know the owner; שָׁלַם (shalam), from the Hebrew whole family: be at peace; it differs from its sibling שָׁלוֹם, peace, wholeness, well-being; טוֹב (tob), from the Hebrew good family: good; it differs from its sibling טוּב, goodness.",
+      "words": [
+        {
+          "strongs": "H5532",
+          "hebrew": "סָכַן",
+          "translit": "çâkan",
+          "english": "Acquaint yourself"
+        },
+        {
+          "strongs": "H4994",
+          "hebrew": "נָא",
+          "translit": "nâʼ",
+          "english": "now"
+        },
+        {
+          "strongs": "H7999",
+          "hebrew": "שָׁלַם",
+          "translit": "shâlam",
+          "english": "be at peace"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "Please receive instruction from his mouth, and lay up his words in your heart.",
+      "understanding": "קַח נָא מִפִּיו תּוֹרָה, “Please receive instruction from his mouth, and lay up his words in your heart.” — תּוֹרָה, instruction, stands only here in the whole book of Job. It is the great word for God’s teaching, and Eliphaz says to receive it from His mouth and lay it up in the heart, the place where a psalmist also stored it: “I have hidden your word in my heart” (Psalm 119:11). Keep the advice and practise it. Yet hear what lies under it. ‘From his mouth’, says a man who has let it be understood since his night vision in chapter 4 that God’s mouth has lately been speaking through his. In the next chapter Job will answer almost in these words, that he has treasured the words of God’s mouth more than his food (23:12). He had been doing this for years before Eliphaz recommended it; תּוֹרָה (torah), from the Hebrew law family: instruction; it differs from its sibling מִצְוָה, a command, a commandment; לֵבָב (lebab), from the Hebrew heart family: heart; it differs from its sibling לֵב, the heart: the inner person, mind, will and memory.",
+      "words": [
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "receive"
+        },
+        {
+          "strongs": "H8451",
+          "hebrew": "תּוֹרָה",
+          "translit": "tôwrâh",
+          "english": "instruction"
+        },
+        {
+          "strongs": "H6310",
+          "hebrew": "פֶּה",
+          "translit": "peh",
+          "english": "mouth"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "lay up"
+        },
+        {
+          "strongs": "H561",
+          "hebrew": "אֵמֶר",
+          "translit": "ʼêmer",
+          "english": "words"
+        },
+        {
+          "strongs": "H3824",
+          "hebrew": "לֵבָב",
+          "translit": "lêbâb",
+          "english": "heart"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "If you return to the Almighty, you shall be built up, if you put away unrighteousness far from your tents.",
+      "understanding": "אִם תָּשׁוּב עַד שַׁדַּי תִּבָּנֶה, “If you return to the Almighty, you shall be built up, if you put away unrighteousness far from your tents.” — ‘If you return’ is the prophets’ word, שׁוּב, to turn round and come home, and what they said to a wandering nation was true. ‘You shall be built up’ is a fine promise to someone who has been pulled down. The verse goes wrong in its ‘if’. It assumes that Job has left. It tells him to clear the עַוְלָה, the crookedness, out of tents that the raiders and the wind have already emptied. There is also a bargain being offered: come back, and the household will be restored. If Job accepts, he will be confessing to things he did not do in order to get his life back. That is the very trade the accuser said any man would make. He will not make it, and the reason is that he still cares what is true in front of God; שׁוּב (shub), from the Hebrew return family: return; it differs from its sibling סוּר, to turn aside, turn off the way, depart from; עֶוֶל (evel), from the Hebrew righteous family: unrighteousness; it differs from its sibling צַדִּיק, righteous, just; אֹהֶל (ohel), from the Hebrew dwell family: tents; it differs from its sibling שָׁכַן, to settle, to dwell, to abide.",
+      "words": [
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "return"
+        },
+        {
+          "strongs": "H7706",
+          "hebrew": "שַׁדַּי",
+          "translit": "Shadday",
+          "english": "Almighty"
+        },
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "built up"
+        },
+        {
+          "strongs": "H7368",
+          "hebrew": "רָחַק",
+          "translit": "râchaq",
+          "english": "far"
+        },
+        {
+          "strongs": "H5766",
+          "hebrew": "עֶוֶל",
+          "translit": "ʻevel",
+          "english": "unrighteousness"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "tents"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "Lay your treasure in the dust, the gold of Ophir among the stones of the brooks.",
+      "understanding": "וְשִׁית עַל עָפָר בָּצֶר, “Lay your treasure in the dust, the gold of Ophir among the stones of the brooks.” — The poet in Eliphaz plays with sounds. בָּצֶר is gold as it comes from the ground, and beside it stands בְּצוּר, among the stones. Put your gold down in the dust; let the gold of Ophir go back among the pebbles of the wadi. Ophir was the fabled source; Solomon’s ships would fetch hundreds of talents from it (1 Kings 9:28). It is a picture you can use. Take the most valuable thing you own and set it down where it came from. But it is an odd sermon for a man who has just lost everything he had. The dust is where Job’s treasure already is. And he had never needed to be told, for he will swear that he did not make gold his hope or call it his confidence (31:24); עָפָר (aphar), from the Hebrew earth family: dust; it differs from its sibling אֲדָמָה, ground, soil; צוּר (tsur), from the Hebrew rock family: stones; it differs from its sibling סֶלַע, crag, rocky cliff.",
+      "words": [
+        {
+          "strongs": "H7896",
+          "hebrew": "שִׁית",
+          "translit": "shîyth",
+          "english": "Lay"
+        },
+        {
+          "strongs": "H1220",
+          "hebrew": "בֶּצֶר",
+          "translit": "betser",
+          "english": "treasure"
+        },
+        {
+          "strongs": "H6083",
+          "hebrew": "עָפָר",
+          "translit": "ʻâphâr",
+          "english": "dust"
+        },
+        {
+          "strongs": "H211",
+          "hebrew": "אוֹפִיר",
+          "translit": "ʼÔwphîyr",
+          "english": "Ophir"
+        },
+        {
+          "strongs": "H6697",
+          "hebrew": "צוּר",
+          "translit": "tsûwr",
+          "english": "stones"
+        },
+        {
+          "strongs": "H5158",
+          "hebrew": "נַחַל",
+          "translit": "nachal",
+          "english": "brooks"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "The Almighty will be your treasure, and precious silver to you.",
+      "understanding": "וְהָיָה שַׁדַּי בְּצָרֶיךָ, “The Almighty will be your treasure, and precious silver to you.” — He takes the word for raw gold from the last verse and makes God its meaning. Shaddai Himself will be your gold. Lift the sentence out of the argument and it is as rich as anything in the Psalms. Abram, who had just turned down the goods of Sodom, was told, “I am your shield, your exceedingly great reward.” (Genesis 15:1). Asaph came through his envy of the rich and said that there was nothing on earth he desired besides God (Psalm 73:25). So keep it. It is also, though Eliphaz has no idea of it, an account of what is being tested in this book. The goods have been taken away, and heaven is watching to see whether God alone is treasure enough. What would be left of your faith if He were the only thing in the box?",
+      "words": [
+        {
+          "strongs": "H1961",
+          "hebrew": "הָיָה",
+          "translit": "hâyâh",
+          "english": "will be"
+        },
+        {
+          "strongs": "H7706",
+          "hebrew": "שַׁדַּי",
+          "translit": "Shadday",
+          "english": "Almighty"
+        },
+        {
+          "strongs": "H1220",
+          "hebrew": "בֶּצֶר",
+          "translit": "betser",
+          "english": "treasure"
+        },
+        {
+          "strongs": "H8443",
+          "hebrew": "תּוֹעָפָה",
+          "translit": "tôwʻâphâh",
+          "english": "precious"
+        },
+        {
+          "strongs": "H3701",
+          "hebrew": "כֶּסֶף",
+          "translit": "keçeph",
+          "english": "silver"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "For then you will delight yourself in the Almighty, and shall lift up your face to God.",
+      "understanding": "כִּי אָז עַל שַׁדַּי תִּתְעַנָּג, “For then you will delight yourself in the Almighty, and shall lift up your face to God.” — תִּתְעַנָּג is a soft, luxurious verb, to take exquisite pleasure, the one behind “Also delight yourself in Yahweh” (Psalm 37:4). And you will lift up your face, says Eliphaz, as a person does who has nothing to hide. The face that fell in Genesis 4 was Cain’s, and God asked him whether it would not be lifted up if he did well (Genesis 4:6-7). In verse 8 a ‘lifted face’ was the mark of the arrogant man of rank. Here it is the mark of a child. Eliphaz is offering Job as a future reward the thing Job most wants now. He wants to stand before God face to face, and the whole of chapter 23 is about it. A promise can be beautiful and still be used as a lever.",
+      "words": [
+        {
+          "strongs": "H227",
+          "hebrew": "אָז",
+          "translit": "ʼâz",
+          "english": "then"
+        },
+        {
+          "strongs": "H6026",
+          "hebrew": "עָנַג",
+          "translit": "ʻânag",
+          "english": "delight yourself"
+        },
+        {
+          "strongs": "H7706",
+          "hebrew": "שַׁדַּי",
+          "translit": "Shadday",
+          "english": "Almighty"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "lift up"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "face"
+        },
+        {
+          "strongs": "H433",
+          "hebrew": "אֱלוֹהַּ",
+          "translit": "ʼĕlôwahh",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "You shall make your prayer to him, and he will hear you. You shall pay your vows.",
+      "understanding": "תַּעְתִּיר אֵלָיו וְיִשְׁמָעֶךָּ, “You shall make your prayer to him, and he will hear you. You shall pay your vows.” — עָתַר is to plead, to entreat, the verb used when Isaac prayed for his childless wife (Genesis 25:21). You will plead and He will hear, and then you will pay your vows, as people did when the thing they had asked for had been given. Any sufferer would love to believe it. Job has been praying since chapter 7, and the sky has not opened. To tell him ‘if you were right with God, He would answer’ takes the hardest part of his pain and turns it into evidence for the prosecution. God’s silence was not a verdict on Job. He was going to be answered, at length, out of a storm. If your prayers seem to stop at the ceiling, do not let anyone tell you that the ceiling proves your guilt; עָתַר (athar), from the Hebrew pray family: make your prayer; it differs from its sibling פָּלַל, to pray, to intercede; שָׁמַע (shama), from the Hebrew hear family: hear; it differs from its sibling שְׁמוּעָה, something heard: a report, news, rumour; שָׁלַם (shalam), from the Hebrew whole family: pay; it differs from its sibling שָׁלוֹם, peace, wholeness, well-being; נֶדֶר (neder), from the Hebrew vow family: vows; it differs from its sibling נָדַר, to vow.",
+      "words": [
+        {
+          "strongs": "H6279",
+          "hebrew": "עָתַר",
+          "translit": "ʻâthar",
+          "english": "make your prayer"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "hear"
+        },
+        {
+          "strongs": "H7999",
+          "hebrew": "שָׁלַם",
+          "translit": "shâlam",
+          "english": "pay"
+        },
+        {
+          "strongs": "H5088",
+          "hebrew": "נֶדֶר",
+          "translit": "neder",
+          "english": "vows"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "You shall also decree a thing, and it shall be established to you. Light shall shine on your ways.",
+      "understanding": "וְתִגְזַר אוֹמֶר וְיָקָם לָךְ, “You shall also decree a thing, and it shall be established to you. Light shall shine on your ways.” — גָּזַר is to cut, and so to settle a matter: you will decide a thing and it will stand, and there will be light on all your roads. Take care with this one. It has been lifted out and used to teach that a believer can declare what he wants and oblige God to supply it. The speaker is Eliphaz, making a promise to Job on conditions he had no authority to set, and God said that this man had not spoken rightly of Him. Prayer in the New Testament has a gate in it: “if we ask anything according to his will, he listens to us.” (1 John 5:14). As for light on his ways, Job has said where the darkness on his paths came from (19:8). He will not switch the light on by saying so, and he does not pretend to; אוֹר (or), from the Hebrew darkness family: Light; it differs from its sibling חֹשֶׁךְ, darkness; דֶּרֶךְ (derek), from the Hebrew path family: ways; it differs from its sibling אֹרַח, a travelled track, the course a person follows.",
+      "words": [
+        {
+          "strongs": "H1504",
+          "hebrew": "גָּזַר",
+          "translit": "gâzar",
+          "english": "decree"
+        },
+        {
+          "strongs": "H562",
+          "hebrew": "אֹמֶר",
+          "translit": "ʼômer",
+          "english": "thing"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "established"
+        },
+        {
+          "strongs": "H5050",
+          "hebrew": "נָגַהּ",
+          "translit": "nâgahh",
+          "english": "shine"
+        },
+        {
+          "strongs": "H216",
+          "hebrew": "אוֹר",
+          "translit": "ʼôwr",
+          "english": "Light"
+        },
+        {
+          "strongs": "H1870",
+          "hebrew": "דֶּרֶךְ",
+          "translit": "derek",
+          "english": "ways"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "When they cast down, you shall say, ‘be lifted up.’ He will save the humble person.",
+      "understanding": "וְשַׁח עֵינַיִם יוֹשִׁעַ, “When they cast down, you shall say, ‘be lifted up.’ He will save the humble person.” — The Hebrew is terse: they bring low, and you say גֵּוָה, ‘up!’, and the one with lowered eyes He saves. Someone is thrown down, and a word from the restored Job lifts him. The second half is Scripture’s own teaching in many places; “God resists the proud, but gives grace to the humble.” (James 4:6). שַׁח עֵינַיִם, bent of eye, is the look of a person who no longer expects anything. God moves toward that face. Eliphaz means that Job ought to try it. He is speaking from a comfortable height to a man on the ground, about the blessings of being low. And yet he has told the truth about God, and you may have the truth without the tone; שָׁפֵל (shaphel), from the Hebrew humble family: cast down; it differs from its sibling שָׁפָל, low, humble, of little account; יָשַׁע (yasha), from the Hebrew salvation family: save; it differs from its sibling יְשׁוּעָה, salvation, deliverance, victory.",
+      "words": [
+        {
+          "strongs": "H8213",
+          "hebrew": "שָׁפֵל",
+          "translit": "shâphêl",
+          "english": "cast down"
+        },
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "say"
+        },
+        {
+          "strongs": "H1466",
+          "hebrew": "גֵּוָה",
+          "translit": "gêvâh",
+          "english": "be lifted up"
+        },
+        {
+          "strongs": "H7807",
+          "hebrew": "שַׁח",
+          "translit": "shach",
+          "english": "humble"
+        },
+        {
+          "strongs": "H3467",
+          "hebrew": "יָשַׁע",
+          "translit": "yâshaʻ",
+          "english": "save"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "He will even deliver him who is not innocent. Yes, he shall be delivered through the cleanness of your hands.”",
+      "understanding": "וְנִמְלַט בְּבֹר כַּפֶּיךָ, “‘He will even deliver him who is not innocent. Yes, he shall be delivered through the cleanness of your hands.’” — He ends with a promise he does not understand. God will rescue even the אִי נָקִי, the one who is not innocent, through ‘the cleanness of your hands’. In his mind this is a distant prospect: once you have repented, your prayers may do somebody some good. But go to the end of the book. God’s anger is burning, a guilty man needs rescuing, and he is sent to one whose hands are clean: “my servant Job shall pray for you, for I will accept him” (Job 42:8). The guilty man is Eliphaz. He has just foretold his own deliverance and named the person who would bring it about. The hands he called filthy in verse 6 will be lifted for him. That is how God answered the slander. He let it be forgiven by its victim; מָלַט (malat), from the Hebrew salvation family: deliver; it differs from its sibling פָּלַט, to slip out, escape; נָקִי (naqi), from the Hebrew righteous family: innocent; it differs from its sibling צַדִּיק, righteous, just; בֹּר (bor), from the Hebrew clean family: cleanness; it differs from its sibling בָּרַר, to cleanse, to make pure.",
+      "words": [
+        {
+          "strongs": "H4422",
+          "hebrew": "מָלַט",
+          "translit": "mâlaṭ",
+          "english": "deliver"
+        },
+        {
+          "strongs": "H336",
+          "hebrew": "אִי",
+          "translit": "ʼîy",
+          "english": "not"
+        },
+        {
+          "strongs": "H5355",
+          "hebrew": "נָקִי",
+          "translit": "nâqîy",
+          "english": "innocent"
+        },
+        {
+          "strongs": "H1252",
+          "hebrew": "בֹּר",
+          "translit": "bôr",
+          "english": "cleanness"
+        },
+        {
+          "strongs": "H3709",
+          "hebrew": "כַּף",
+          "translit": "kaph",
+          "english": "hands"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Charge Sheet",
+      "verseRef": "v. 6-9",
+      "image": "A dignified old man counts on his fingers. A cloak. A cup of water. A loaf. A widow. An orphan. At each one he looks up, waiting for the other man to flinch.",
+      "meaning": "He has no witness for any of it. He has a theory with a gap in it the shape of a crime, and he has filled the gap. Lies told in defence of God are still lies, and they land on a real person."
+    },
+    {
+      "title": "The Cup That Was Given",
+      "verseRef": "v. 7",
+      "image": "A traveller sits against a warm wall with a clay cup in both hands. A servant is already coming back with bread. In the doorway the owner of the house has turned aside so as not to be thanked.",
+      "meaning": "This is what did happen at Job’s gate. The hungry knew it, and God knew it. Slander can cover a good deed over for a time, and it cannot undo it."
+    },
+    {
+      "title": "Gold in the Streambed",
+      "verseRef": "v. 24-25",
+      "image": "A hand opens over a dry wadi and lets a lump of yellow metal drop among grey stones. From three steps away you can no longer tell which one it was.",
+      "meaning": "A true picture from an untrustworthy preacher. When God Himself is your gold, the rest can lie where it falls. Job had already lived this. He needed a friend who had noticed."
+    },
+    {
+      "title": "Clean Hands",
+      "verseRef": "v. 30",
+      "image": "Smoke rises from seven bulls and seven rams. A man with scarred palms stands with his arms raised, and behind him, heads down, stand three others who can hardly look at him.",
+      "meaning": "Eliphaz’s last sentence came true in a way that must have burned his ears. The one he accused became the one who prayed. Grace often reaches us through people we have wronged."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "God Gains Nothing From You (v. 1-4)",
+        "body": "A true premise about God’s self-sufficiency, and the sarcastic question that nearly hits the truth."
+      },
+      {
+        "label": "The Invented Crimes (v. 5-11)",
+        "body": "Pledges, water, bread, widows, orphans; and a ‘therefore’ that ties them to Job’s snares."
+      },
+      {
+        "label": "The Invented Speech (v. 12-20)",
+        "body": "Words Job never said, the road of wicked men, and the innocent who laugh."
+      },
+      {
+        "label": "The Invitation (v. 21-26)",
+        "body": "Make peace, receive His words, return, and have the Almighty for gold."
+      },
+      {
+        "label": "The Promises (v. 27-30)",
+        "body": "Prayer heard, light on the road, and rescue for the guilty through clean hands."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "How a Good Man Comes to Lie",
+        "paragraphs": [
+          "Eliphaz was the best of the three. He travelled, he wept, he sat on the ground for seven days, and when he first spoke he picked his words. Eighteen chapters later he is telling a sick and bereaved man that he robbed orphans. Nobody arrives there in one step. He began with a rule, that people reap what they sow, and he believed it had no exceptions. When Job would not confess, there were only two possibilities. Either the rule was incomplete, or Job was hiding something dreadful. He protected the rule.",
+          "That is how religious people learn to bear false witness. It seldom begins with malice. It begins when a system of ours matters more to us than the person in front of it. The commandment is plain: “You shall not give false testimony against your neighbor.” (Exodus 20:16). It has no clause that allows it when we are defending God. Job had already asked them the question that exposes the whole business: “Will you speak unrighteously for God, and talk deceitfully for him?” (Job 13:7)."
+        ]
+      },
+      {
+        "heading": "What Did Job Really Do?",
+        "paragraphs": [
+          "Put Eliphaz’s list beside chapters 29 and 31 and it reads like a photographic negative. He says that Job stripped the naked; Job says that the needy were warmed with the fleece of his sheep (31:19-20). He says that Job refused bread; Job had never eaten his morsel alone while an orphan went without (31:17). He says that widows were sent away empty; Job says that he made the widow’s heart sing (29:13). Job’s account is given on oath, with curses called down on himself if it is false. And God, who does not need the oath, has already called him upright.",
+          "Job does not answer these charges at once. In the next chapter he hardly mentions them. He turns away from Eliphaz and starts looking for God, because that is the only court whose verdict he wants. It takes him until chapter 31 to go through the list. There is wisdom in the order. When you have been slandered, the first thing you need is not a reply. It is the presence of the One who knows."
+        ]
+      },
+      {
+        "heading": "May I Keep Verses 21 to 30?",
+        "paragraphs": [
+          "Many believers have come to God through ‘Acquaint yourself with him, now, and be at peace’, and they were not deceived. God can be known. He does teach. He is better than gold, He hears prayer, and He saves the person whose eyes are on the ground. Each of these stands elsewhere in Scripture from the mouth of someone God approved. You may keep every one of them.",
+          "What you may not keep is the use Eliphaz makes of them. He hangs them on a confession that would have been false, and he presents them as wages: repent, and the silver will come. Truth handed over with a wrong ‘if’ can crush a person. So when you speak of these good things to someone who is suffering, take the ‘if’ off. Say ‘God can be known, and I will sit here with you while you look for Him.’"
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: He Didn’t Curse Back",
+      "paragraphs": [
+        "Peter wrote to Christian slaves who were beaten for things they had not done, and he did not tell them that they must have earned it somehow. He told them that God sees the difference: “For it is commendable if someone endures pain, suffering unjustly, because of conscience toward God.” (1 Peter 2:19). Eliphaz had no place in his mind for such a thing as suffering unjustly. The New Testament has made it into a road, with footprints on it: “because Christ also suffered for us, leaving you an example, that you should follow his steps” (1 Peter 2:21).",
+        "At His trial they looked for false testimony, and even when many false witnesses came forward they could not make a case (Matthew 26:59-60). Peter remembered how He bore it: “Who, when he was cursed, didn’t curse back. When he suffered, didn’t threaten, but committed himself to him who judges righteously.” (1 Peter 2:23). Job half did this and half did not; he handed his case to God, and he was also bitter. Jesus did it entirely, and He did it for the slanderers. The guilty person who is delivered through the cleanness of another’s hands, as verse 30 has it, is every one of us. You may leave your name with the same Judge."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "Acquaint yourself",
+      "hebrew": "סָכַן",
+      "translit": "çâkan",
+      "strongs": "H5532",
+      "verses": "v. 2, 21",
+      "insight": "Strong's: “to be familiar with; by implication, to minister to, be serviceable to, be customary” Eliphaz uses this verb three times in the chapter. In verse 2 it is about usefulness, a servant being of service to a master: can a man be ‘profitable’ to God? In verse 21 it takes the form that means to be on familiar terms, to be used to someone. The old idea underneath joins the two, for the servant who is always at hand comes to know the house. His own word could have corrected him. God does not keep Job because he is profitable. He knows him, and is known."
+    },
+    {
+      "english": "taken pledges",
+      "hebrew": "חָבַל",
+      "translit": "châbal",
+      "strongs": "H2254",
+      "verses": "v. 6",
+      "insight": "Strong's: “to wind tightly (as a rope), i.e. to bind; specifically, by a pledge; figuratively, to pervert, destroy; also to writhe in pain (especially of parturition)” To bind as with a rope, and so to hold something as security for a loan. The law hedged the practice about with mercy: no millstone could be taken, because that was the family’s bread (Deuteronomy 24:6), and a widow’s garment not at all (Deuteronomy 24:17). Eliphaz accuses Job of it here without evidence. In 24:3 and 24:9 Job uses the same verb twice of men who really do it, taking the widow’s ox and preying on the poor. He knows what the crime looks like, and he hates it."
+    },
+    {
+      "english": "arms",
+      "hebrew": "זְרוֹעַ",
+      "translit": "zᵉrôwaʻ",
+      "strongs": "H2220",
+      "verses": "v. 8, 9",
+      "insight": "Strong's: “the arm (as stretched out), or (of animals) the foreleg; figuratively, force” The arm is what a person can do. In verse 8 the ‘mighty man’ is literally a man of arm; in verse 9 it is the arms of orphans that are broken, the little strength they had. When Bildad has finished, Job will ask with heavy irony how he has saved ‘the arm that has no strength’ (26:2). And God will put the word to Job himself: “Or do you have an arm like God?” (Job 40:9). Eliphaz believed that Job had used his arm to crush. In 31:22 Job offers to have it torn off if that is so."
+    },
+    {
+      "english": "treasure",
+      "hebrew": "בֶּצֶר",
+      "translit": "betser",
+      "strongs": "H1220",
+      "verses": "v. 24, 25",
+      "insight": "Strong's: “strictly a clipping, i.e. gold (as dug out)” A rare word for gold in the lump, as it is broken out of the ground, before anyone has made it into anything. Eliphaz tells Job to throw it down in the dust, and then says that the Almighty will be it. The turn is fine poetry and good doctrine. Jesus said the same thing about where the heart goes: “for where your treasure is, there your heart will be also.” (Matthew 6:21). Job’s reply in the next chapter also speaks of gold, and there the gold is Job, coming out of the fire (23:10)."
+    },
+    {
+      "english": "cleanness",
+      "hebrew": "בֹּר",
+      "translit": "bôr",
+      "strongs": "H1252",
+      "verses": "v. 30",
+      "insight": "Strong's: “purify” בֹּר (bor), from the Hebrew clean family: cleanness; it differs from its sibling טֹהַר, brightness, clearness. Purity, used in the Old Testament especially of hands. David sings that God rewarded him according to the cleanness of his hands (Psalm 18:20, 24). Hands are where a person’s inner life touches other people, so clean hands mean that no one has been hurt by them. Eliphaz has just spent four verses saying that Job’s were filthy, and he ends by promising that one day they will be clean enough to rescue the guilty. They were clean already, and he was the one who would need them."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The Spirit is searching out how you speak of others when their lives do not fit your ideas, how you stand when others do it to you, and what in God you would still want if nothing came with Him.",
+    "items": [
+      {
+        "title": "The Gap I Filled In",
+        "body": "Eliphaz did not know, so he supposed; and because his supposing fitted, he said it as a fact. Is there someone about whom you have a settled opinion that rests on a guess? Have you passed the guess on? What would it cost you to go back to whoever heard it and say, ‘I did not know that. I should not have said it’?"
+      },
+      {
+        "title": "When the List Is Read Out Against You",
+        "body": "It may be that you have sat and listened while someone you trusted described a person you have never been. Few things leave you so alone. Christ knows that chair. He handed Himself over to the One who judges righteously, and He has room in those same hands for your name. Can you tell Him today exactly what was said, and leave the verdict with Him?"
+      },
+      {
+        "title": "Gold of Another Kind",
+        "body": "‘The Almighty will be your treasure.’ Strip out the bargain and let the sentence stand in front of you by itself. If God gave you back nothing that you have lost, and gave you Himself, what in you would rejoice and what in you would feel cheated? Will you tell Him both?"
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Therefore Check",
+        "body": "Think of the last person whose trouble you explained, aloud or in your head. Did you see the cause, or did you work backward from the trouble? If you worked backward, cross out the ‘therefore’."
+      },
+      {
+        "title": "The Quotation Check",
+        "body": "Eliphaz said ‘You say …’ and followed it with words Job never spoke. In your last disagreement, could you repeat the other person’s position so that they would say, ‘Yes, that is what I meant’?"
+      },
+      {
+        "title": "The Real Widow Check",
+        "body": "Job’s defence was that he had actually fed someone. Leaving accusers aside, who in the past month has been warmer or less hungry because of you?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Put a Name Right",
+        "body": "This week choose one person who has been spoken of unfairly in your hearing, and say something true and good about them to someone who heard the other thing. Keep it short and factual, and do it without attacking whoever said it."
+      },
+      {
+        "title": "Ten Minutes to Be at Home",
+        "body": "Take verse 21 without the threat. Sit for ten minutes a day with no request and no list. Read a few lines from one of the Gospels, and then stay, as you would with someone you have known for years. The aim is to get used to Him."
+      }
+    ]
+  },
+  "prayerReflection": "“Father, You know what my hands have done and what they have not done. When my name is read out beside things that never happened, be the Judge I turn to, and keep me from cursing back. Forgive me for every time I have filled the gap in my knowledge with someone else’s guilt, and said ‘therefore’ where You had said nothing. I take the good words from a harsh mouth: teach me to be at home with You, and to lay up Your words in my heart. Be my gold. Let whatever I have called treasure lie in the dust where it belongs, and let me lift my face to You without shame. Thank You for Jesus, whose hands were clean, and who delivered me when I was not innocent. Give me grace to pray for those who have wronged me, as Job prayed for Eliphaz. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "The Garment Left Behind",
+      "ref": "Genesis 39:7-20",
+      "relatedVerses": "v. 6-9",
+      "summary": "Joseph refused his master’s wife day after day, because it would be a sin against God. She kept the cloak he had fled from and used it as proof of a crime that never took place, and his integrity earned him a prison cell. Like Job he had done right and was treated as though he had done wrong. No one in the house spoke up for him. But the chapter closes by saying that Yahweh was with Joseph, and in the end that was the testimony that counted."
+    },
+    {
+      "title": "Ziba’s Two Donkeys",
+      "ref": "2 Samuel 16:1-4; 19:24-30",
+      "relatedVerses": "v. 5, 13",
+      "summary": "As David fled from Jerusalem, Ziba met him with food and a story: lame Mephibosheth had stayed behind, hoping to get his grandfather’s kingdom. David believed it on the spot and gave the man’s land away. When he came home he found Mephibosheth unwashed and unshaven, in mourning for him since the day he left. A slander that fits what we already fear is easily swallowed. Mephibosheth’s answer was to let the land go, because the king had come home in peace."
+    }
+  ]
+}
