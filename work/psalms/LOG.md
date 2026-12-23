@@ -17,6 +17,7 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 
 - 22:16: ‘pierced’ kept (Greek, and a Dead Sea copy); the ‘like a lion’ reading is stated. Scholars still dispute it.
 - 23:6: ‘I will dwell’ kept (Psalm 27:4 and the Greek); the note says that the written vowels give ‘I will come back’.
+- 7:4: ‘delivered’ kept, following the WEB; many modern versions read ‘plundered’, and the grammar leans that way. The note gives both.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
