@@ -90,3 +90,11 @@ Pet phrases to avoid: ‘Notice’, ‘Here is’, ‘sit with that’, ‘not X
 Read each finished study in `content/psalms/chapter-N.json` once as a teacher would: who speaks right? anything untrue, repeated, padded or unkind?
 Then report in under 200 words: psalms done and clean; any reading or historical claim you want checked; ledger swaps; family or
 other-sense requests (id, English, verse). Nothing else, and no model banner.
+
+## What second readers have had to fix most (Waves 1 and 2)
+- **A verse cited for more than it says** (manna ‘baked with oil’, a widow ‘going to bake’, a saying placed after an event it was spoken during).
+  Open every reference with `node build/verse.mjs` and write only what is on the page.
+- **Detail stated as fact that the text never gives** (a man’s feelings, what ‘you had been told’, how a place looked). Cut it, or say it is a guess.
+- **A change of speaker** between God, the psalmist and the people, left unmarked or given to the wrong one.
+- **The New Testament section claiming too much:** say when the New Testament does not quote the verse; never make an application sound like its own.
+- **Advice that could hurt:** never tell a reader their trouble may be God against them, and suggest nothing physically unsafe.
