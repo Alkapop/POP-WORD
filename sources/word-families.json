@@ -5676,6 +5676,12 @@
               ],
               "gloss": "a double share (literally ‘of two faces’)",
               "not": "anger"
+            },
+            {
+              "en": [
+                "face"
+              ],
+              "gloss": "the face, the nose held high"
             }
           ]
         },
@@ -6420,6 +6426,12 @@
                 "fall"
               ],
               "gloss": "to whirl down upon, to come to rest on"
+            },
+            {
+              "en": [
+                "prosperous"
+              ],
+              "gloss": "to stand firm, to last"
             }
           ]
         },
@@ -8685,7 +8697,16 @@
           "strongs": "H1875",
           "sense": "To seek, to inquire (of God), to consult.",
           "anchor": "Exodus 18:15",
-          "en": "inquire"
+          "en": "inquire",
+          "other": {
+            "en": [
+              "avenges",
+              "avenge",
+              "require",
+              "call to account"
+            ],
+            "gloss": "to require an account of"
+          }
         },
         {
           "strongs": "H1245",
@@ -9102,13 +9123,23 @@
           "sense": "To throw, to shoot, to point out; to teach, instruct — the root of תּוֹרָה (torah).",
           "anchor": "Exodus 24:12",
           "en": "teach",
-          "other": {
-            "en": [
-              "laid",
-              "cast"
-            ],
-            "gloss": "to throw or set down, the verb’s first sense"
-          }
+          "other": [
+            {
+              "en": [
+                "laid",
+                "cast"
+              ],
+              "gloss": "to throw or set down, the verb’s first sense"
+            },
+            {
+              "en": [
+                "shoot",
+                "shot",
+                "archers"
+              ],
+              "gloss": "to throw or shoot, the verb’s first sense"
+            }
+          ]
         },
         {
           "strongs": "H1881",
@@ -10895,7 +10926,7 @@
         },
         {
           "strongs": "H5382",
-          "sense": "To forget; causatively, to make forget, to cause to recede from memory.",
+          "sense": "To let slip from mind, to be made to forget — to neglect.",
           "anchor": "Genesis 41:51",
           "en": "forget"
         }
@@ -11002,6 +11033,13 @@
             {
               "en": [
                 "cords"
+              ],
+              "gloss": "a cord or bowstring (a word spelled the same way)"
+            },
+            {
+              "en": [
+                "strings",
+                "string"
               ],
               "gloss": "a cord or bowstring (a word spelled the same way)"
             }
