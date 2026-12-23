@@ -7010,7 +7010,13 @@
           "strongs": "H2114",
           "sense": "Strange, foreign — an outsider; what does not belong, unauthorized.",
           "anchor": "Leviticus 10:1",
-          "en": "strange"
+          "en": "strange",
+          "other": {
+            "en": [
+              "turn"
+            ],
+            "gloss": "to turn aside, to draw away"
+          }
         }
       ]
     },
@@ -9319,12 +9325,20 @@
           "sense": "To deceive, to betray, to cheat.",
           "anchor": "Genesis 29:25",
           "en": "deceived",
-          "other": {
-            "en": [
-              "thrown"
-            ],
-            "gloss": "to hurl, to throw (a verb spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "thrown"
+              ],
+              "gloss": "to hurl, to throw (a verb spelled the same way)"
+            },
+            {
+              "en": [
+                "carrying"
+              ],
+              "gloss": "to shoot, to draw a bow (a verb spelled the same way)"
+            }
+          ]
         },
         {
           "strongs": "H2048",
@@ -11170,16 +11184,24 @@
           "sense": "To be sick, weak, worn.",
           "anchor": "Genesis 48:1",
           "en": "sick",
-          "other": {
-            "en": [
-              "entreated",
-              "intercede",
-              "begged",
-              "court",
-              "entreat"
-            ],
-            "gloss": "to soften someone’s face, to plead for favour (the same letters)"
-          }
+          "other": [
+            {
+              "en": [
+                "entreated",
+                "intercede",
+                "begged",
+                "court",
+                "entreat"
+              ],
+              "gloss": "to soften someone’s face, to plead for favour (the same letters)"
+            },
+            {
+              "en": [
+                "appeal"
+              ],
+              "gloss": "to plead for favour (the same letters)"
+            }
+          ]
         },
         {
           "strongs": "H4245",
