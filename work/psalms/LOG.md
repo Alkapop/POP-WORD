@@ -24,6 +24,7 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 24:4: ‘my soul’ kept from our Hebrew text. ‘His soul’ in other copies rests on one published note.
 - 26, prayer: ‘You were counted with sinners so that I need not be gathered with them’ is the study's own application of Luke 22:37 to verse 9; the New Testament does not quote the verse.
 - 34, title: ‘Abimelech’ is read as a throne name. Some take it as a slip for Achish; the study does not say so.
+- 36:1: our copy of the WEB reads ‘An inner sanctuary’ (and so at 2 Samuel 16:23); some online copies read ‘An oracle’. The study quotes our copy and says the Hebrew word means ‘oracle’.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
