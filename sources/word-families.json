@@ -2964,7 +2964,8 @@
               "warfare",
               "service",
               "company",
-              "divisions"
+              "divisions",
+              "armies"
             ],
             "gloss": "an army, a host, or service in war"
           }
@@ -4177,7 +4178,21 @@
           "strongs": "H2416",
           "sense": "Living, with life in it — alive; life.",
           "anchor": "Genesis 1:20",
-          "en": "living"
+          "en": "living",
+          "other": [
+            {
+              "en": [
+                "congregation"
+              ],
+              "gloss": "a living company, a troop"
+            },
+            {
+              "en": [
+                "animal"
+              ],
+              "gloss": "a wild beast, a living creature"
+            }
+          ]
         },
         {
           "strongs": "H2421",
@@ -4526,7 +4541,8 @@
               "wounded",
               "kill",
               "killed",
-              "dead"
+              "dead",
+              "hurt"
             ],
             "gloss": "literally pierced: the slain, the fatally wounded"
           }
@@ -9791,12 +9807,21 @@
           "sense": "To bind tight, to hem in; to be an adversary.",
           "anchor": "Exodus 23:22",
           "en": "adversary",
-          "other": {
-            "en": [
-              "binds"
-            ],
-            "gloss": "to tie up, to wrap in a bundle"
-          }
+          "other": [
+            {
+              "en": [
+                "binds"
+              ],
+              "gloss": "to tie up, to wrap in a bundle"
+            },
+            {
+              "en": [
+                "distress"
+              ],
+              "gloss": "to be hard pressed, in a tight place",
+              "not": "to be an adversary"
+            }
+          ]
         },
         {
           "strongs": "H6862",
