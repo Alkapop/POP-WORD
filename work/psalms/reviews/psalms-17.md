@@ -10,6 +10,7 @@ Checked against the Hebrew, the worksheet and every reference. Confirmed: five p
 - Lexicon, apple: ‘Four times’ → five, one of them (Proverbs 20:20) only as the text was written.
 - Commentary 2: the Pharisee ‘at the front’ (Luke does not say) → in the temple; ‘arrows in the air’ (none in this psalm) → the lion in the grass.
 - NT: ‘laid down his sword’ → left the sword with God. Story 1: ‘No sword was drawn’ (not said) → the two of them did not meet that day.
+- 17:11: tag ‘surrounded’ (H5437) removed. The composed sentence set ‘to close in on every side’ against ‘the family’s to turn around, go around, surround’, which contradicts itself.
 
 ## Asked by the writer
 - 17:14: sound, and the strongest reading. Kept, with the WEB’s beside it.
@@ -17,4 +18,5 @@ Checked against the Hebrew, the worksheet and every reference. Confirmed: five p
 
 Doubts:
 - 17:14: some hear a threat in the line (‘what You have stored up for them’, a judgement that fills even their children). ‘Satisfied’ and ‘what is over’ sound like plenty, so the note does not raise it.
+- H5437 needs a `not` field in word-families.json (for example ‘to turn back’) before ‘surrounded’ (17:11) and ‘around’ (18:5) can be tagged.
 DONE

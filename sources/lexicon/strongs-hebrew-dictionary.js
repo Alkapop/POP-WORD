@@ -1824,7 +1824,7 @@ var strongsHebrewDictionary = {"H1":{"lemma":"אָב","xlit":"ʼâb","pron":"awb
 "H1799":{"lemma":"דִּכְרוֹן","xlit":"dikrôwn","pron":"dik-rone'","derivation":"(Aramaic) or דׇּכְרָן (Aramaic); corresponding to H2146 (זִכְרוֹן);","strongs_def":"a register","kjv_def":"record."},
 "H1800":{"lemma":"דַּל","xlit":"dal","pron":"dal","derivation":"from H1809 (דָּלַל);","strongs_def":"properly, dangling, i.e. (by implication) weak or thin","kjv_def":"lean, needy, poor (man), weaker."},
 "H1801":{"lemma":"דָּלַג","xlit":"dâlag","pron":"daw-lag'","derivation":"a primitive root;","strongs_def":"to spring","kjv_def":"leap."},
-"H1802":{"lemma":"דָּלָה","xlit":"dâlâh","pron":"daw-law'","derivation":"a primitive root (compare H1809 (דָּלַל));","strongs_def":"properly, to dangle, i.e. to let down abucket (for drawing out water); figuratively, to deliver","kjv_def":"draw (out), [idiom] enough, lift up."},
+"H1802":{"lemma":"דָּלָה","xlit":"dâlâh","pron":"daw-law'","derivation":"a primitive root (compare H1809 (דָּלַל));","strongs_def":"properly, to dangle, i.e. to let down a bucket (for drawing out water); figuratively, to deliver","kjv_def":"draw (out), [idiom] enough, lift up."},
 "H1803":{"lemma":"דַּלָּה","xlit":"dallâh","pron":"dal-law'","derivation":"from H1802 (דָּלָה);","strongs_def":"properly, something dangling, i.e. a loose thread or hair; figuratively, indigent","kjv_def":"hair, pining sickness, poor(-est sort)."},
 "H1804":{"lemma":"דָּלַח","xlit":"dâlach","pron":"daw-lakh'","derivation":"a primitive root;","strongs_def":"to roil water","kjv_def":"trouble."},
 "H1805":{"lemma":"דְּלִי","xlit":"dᵉlîy","pron":"del-ee'","derivation":"or דֳּלִי; from H1802 (דָּלָה);","strongs_def":"a pail or jar (for drawing water)","kjv_def":"bucket."},

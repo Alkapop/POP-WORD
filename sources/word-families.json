@@ -5687,7 +5687,8 @@
               "en": [
                 "face"
               ],
-              "gloss": "the face, the nose held high"
+              "gloss": "the face, at root the nose",
+              "not": "anger"
             }
           ]
         },
@@ -7474,20 +7475,13 @@
           "sense": "סָבַב (sabab) — to turn around, go around, surround; to turn something back or about.",
           "anchor": "1 Kings 18:37",
           "en": "turned",
-          "other": [
-            {
-              "en": [
-                "surround"
-              ],
-              "gloss": "to go round, to close in on every side"
-            },
-            {
-              "en": [
-                "around"
-              ],
-              "gloss": "to surround, to close in on every side"
-            }
-          ]
+          "other": {
+            "en": [
+              "surround"
+            ],
+            "gloss": "to go round, to close in on every side",
+            "not": "to turn back"
+          }
         }
       ]
     },
@@ -8718,9 +8712,10 @@
               "avenge",
               "require",
               "call to account",
-                "account"
+              "account"
             ],
-            "gloss": "to require an account of"
+            "gloss": "to require, to call to account",
+            "not": "to seek God"
           }
         },
         {
@@ -9144,7 +9139,8 @@
                 "laid",
                 "cast"
               ],
-              "gloss": "to throw or set down, the verb’s first sense"
+              "gloss": "to throw or set down, the verb’s first sense",
+              "not": "to teach"
             },
             {
               "en": [
@@ -9152,7 +9148,8 @@
                 "shot",
                 "archers"
               ],
-              "gloss": "to throw or shoot, the verb’s first sense"
+              "gloss": "to throw or shoot, the verb’s first sense",
+              "not": "to teach"
             }
           ]
         },

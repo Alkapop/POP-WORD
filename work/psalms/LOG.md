@@ -18,6 +18,8 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 22:16: ‘pierced’ kept (Greek, and a Dead Sea copy); the ‘like a lion’ reading is stated. Scholars still dispute it.
 - 23:6: ‘I will dwell’ kept (Psalm 27:4 and the Greek); the note says that the written vowels give ‘I will come back’.
 - 7:4: ‘delivered’ kept, following the WEB; many modern versions read ‘plundered’, and the grammar leans that way. The note gives both.
+- 16:10: ‘your holy one’ is singular in our Hebrew text; many printed Bibles note a written plural. The study does not mention it.
+- 17:14: the filled belly is read as the worldly men's; a reading as a threat of judgement is left out.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
@@ -27,3 +29,5 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 2026-12-23 The 5-hour limit cut off six agents at once (12 finished, 25 drafted; all saved). Wave 2 writing had overlapped Wave 1 reviews.
   From now: at most 4 agents, and a wave is second-read before the next is written. About 8-10 more limits for the book.
   Resumed: reviews of 6-9, 10-14, 17-18, and a new one for 27 and 30.
+- 2026-12-23 Wave 1 finished (Psalms 1-23 all second-read). Several other senses I added had left 7 older books failing the audit; 15 sentences rewritten, all books clean again.
+  Run `node build/audit-book.mjs` on every book after any change to word-families.json.
