@@ -1,0 +1,741 @@
+{
+  "type": "chapterStudy",
+  "book": "Psalms",
+  "chapter": 57,
+  "chapterTitle": "Singing in the Cave",
+  "themeTitle": "I Will Wake Up the Dawn",
+  "scripture": [
+    {
+      "v": 0,
+      "text": "For the Chief Musician. To the tune of “Do Not Destroy.” A poem by David, when he fled from Saul, in the cave.",
+      "understanding": "בְּבָרְחוֹ מִפְּנֵי שָׁאוּל בַּמְּעָרָה, “For the Chief Musician. To the tune of ‘Do Not Destroy.’ A poem by David, when he fled from Saul, in the cave.” — Two caves are remembered from the years when David ran from Saul. One was at Adullam, where four hundred frightened and indebted people gathered to him (1 Samuel 22:1-2). The other was near the sheep pens in the wilderness of En Gedi, and there Saul himself walked in, alone, not knowing who was sitting further back in the dark (1 Samuel 24:3-4). The title leaves the choice open, and Psalm 142 has a cave in its title too. The tune is called אַל תַּשְׁחֵת, ‘Do Not Destroy’. Three psalms in a row carry it, this one and the two that follow, and then Psalm 75. We cannot be sure why it was chosen. Moses had once prayed those very words for Israel, “don’t destroy your people” (Deuteronomy 9:26). And David would one day say something very like them beside Saul, asleep on the ground, to a friend who was ready with the spear: “Don’t destroy him” (1 Samuel 26:9). If you sing this psalm with those two stories in your ears, the name of the tune begins to sound like a prayer that goes in both directions, for the man in the cave and for the king outside. מִכְתָּם (miktam), from the Hebrew song family: poem; it differs from its sibling מִזְמוֹר, a psalm: a song set to instruments; בָּרַח (barach), from the Hebrew flee family: fled; it differs from its sibling נוּס, to flee, to escape, to run away.",
+      "words": [
+        {
+          "strongs": "H5329",
+          "hebrew": "נָצַח",
+          "translit": "nâtsach",
+          "english": "Chief Musician"
+        },
+        {
+          "strongs": "H516",
+          "hebrew": "אַל תַּשְׁחֵת",
+          "translit": "ʼAl tashchêth",
+          "english": "Do Not Destroy"
+        },
+        {
+          "strongs": "H4387",
+          "hebrew": "מִכְתָּם",
+          "translit": "miktâm",
+          "english": "poem"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H1272",
+          "hebrew": "בָּרַח",
+          "translit": "bârach",
+          "english": "fled"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H4631",
+          "hebrew": "מְעָרָה",
+          "translit": "mᵉʻârâh",
+          "english": "cave"
+        }
+      ]
+    },
+    {
+      "v": 1,
+      "text": "Be merciful to me, God, be merciful to me, for my soul takes refuge in you. Yes, in the shadow of your wings, I will take refuge, until disaster has passed.",
+      "understanding": "וּבְצֵל כְּנָפֶיךָ אֶחְסֶה, “Be merciful to me, God, be merciful to me, for my soul takes refuge in you. Yes, in the shadow of your wings, I will take refuge, until disaster has passed.” — Psalm 56 began with the same cry, and here it comes twice before he can get any further. ‘Be merciful to me, God, be merciful to me.’ Then he gives his reason, and it is only that he has come. He does not list what he deserves. He says that his soul has run in under God, as you run in under a roof. חָסָה is used twice, once for what he has already done and once for what he is going to go on doing. If you were in his place you might have said that you had taken refuge in the cave. It was a good cave. But David looks at the rock over his head and calls it something else: the shadow of Your wings. The stone kept off the wind, and Someone else was keeping him. A shadow is thin stuff, yet you have to be very near to a bird to be in the shade of its feathers. And he expects to stay ‘until disaster has passed’. The word for that disaster is plural in Hebrew, one ruin after another, like a storm with several fronts. It will go over. He does not know when, and in the meantime he knows where to be. חָנַן (chanan), from the Hebrew love family: merciful; it differs from its sibling רָחַם, to love tenderly, to have compassion, to show mercy; חָסָה (chasah), from the Hebrew refuge family: refuge; it differs from its sibling מַחֲסֶה, a shelter to run into, from חָסָה (chasah), to take refuge; נֶפֶשׁ (nephesh), from the Hebrew life family: soul; it differs from its sibling חַי, living, with life in it.",
+      "words": [
+        {
+          "strongs": "H2603",
+          "hebrew": "חָנַן",
+          "translit": "chânan",
+          "english": "merciful"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H2620",
+          "hebrew": "חָסָה",
+          "translit": "châçâh",
+          "english": "refuge"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        },
+        {
+          "strongs": "H6738",
+          "hebrew": "צֵל",
+          "translit": "tsêl",
+          "english": "shadow"
+        },
+        {
+          "strongs": "H3671",
+          "hebrew": "כָּנָף",
+          "translit": "kânâph",
+          "english": "wings"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "passed"
+        },
+        {
+          "strongs": "H1942",
+          "hebrew": "הַוָּה",
+          "translit": "havvâh",
+          "english": "disaster"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "I cry out to God Most High, to God who accomplishes my requests for me.",
+      "understanding": "אֶקְרָא לֵאלֹהִים עֶלְיוֹן, “I cry out to God Most High, to God who accomplishes my requests for me.” — Now he is telling somebody about God. Four hundred men could hear him, if this was Adullam. He uses two names in one line. עֶלְיוֹן, ‘Most High’, is the name Melchizedek used when he came out to bless Abram with bread and wine (Genesis 14:18-19), and it suits a man whose own position could hardly be lower. He is under the ground, calling on the One above whom there is nothing. The second name, אֵל, is God as the strong one, and it is followed by a rare verb, גֹּמֵר, ‘finishing’. Our translation has “who accomplishes my requests for me”, and the Hebrew is shorter still and leaves out what is accomplished. ‘To the God who brings to an end, on my behalf.’ He finishes things. What had He begun with David? There had been a horn of oil, years ago now, and a kingdom promised, and since then it had all seemed to run backwards, from the palace to a hole in a hill. David prays to a God who does not leave His work half done. He will say the same as an older man with the same verb: “Yahweh will fulfill that which concerns me” (Psalm 138:8).",
+      "words": [
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "cry"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5945",
+          "hebrew": "עֶלְיוֹן",
+          "translit": "ʻelyôwn",
+          "english": "Most High"
+        },
+        {
+          "strongs": "H410",
+          "hebrew": "אֵל",
+          "translit": "ʼêl",
+          "english": "God"
+        },
+        {
+          "strongs": "H1584",
+          "hebrew": "גָּמַר",
+          "translit": "gâmar",
+          "english": "accomplishes"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "He will send from heaven, and save me, he rebukes the one who is pursuing me. Selah. God will send out his loving kindness and his truth.",
+      "understanding": "יִשְׁלַח אֱלֹהִים חַסְדּוֹ וַאֲמִתּוֹ, “He will send from heaven, and save me, he rebukes the one who is pursuing me. Selah. God will send out his loving kindness and his truth.” — ‘He will send’, and at the end of the verse again, ‘God will send’. Saul had been sending people out after David for a long time. Now David says that there is another king who sends, and His messengers start from heaven. Between the two comes a rough line. The one pursuing him is, in Hebrew, the one who pants after him, the same open mouth that we met twice in the psalm before. God ‘rebukes’ him; the verb is חָרַף, to taunt or to put to shame, and it is what Goliath did to the ranks of Israel (1 Samuel 17:10). The mocker finds himself mocked. Selah falls there, in the middle of the verse. Then we learn who it is that God has sent. We might have hoped for an angel with a sword. The names are חֶסֶד and אֱמֶת, His love that keeps its promises and His truth that does not shift. Those two go about together in the Old Testament from the day when God passed by Moses and spoke His own name, “abundant in loving kindness and truth” (Exodus 34:6). They are what He is like. To send them is not a small thing to do instead of coming; it is as near as the verse can get to saying that He comes Himself. יָשַׁע (yasha), from the Hebrew salvation family: save; it differs from its sibling נָצַל, to snatch away, rescue, deliver out of a hand; חָרַף (charaph), from the Hebrew reproach family: rebukes; it differs from its sibling כָּלַם, to be humiliated, hurt, put to disgrace; חֵסֵד (chesed), from the Hebrew love family: loving kindness; it differs from its sibling רַחַם, compassion, tender mercy; אֶמֶת (emeth), from the Hebrew believe family: truth; it differs from its sibling אֱמוּנָה, firmness, steadiness, faithfulness.",
+      "words": [
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "send"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "heaven"
+        },
+        {
+          "strongs": "H3467",
+          "hebrew": "יָשַׁע",
+          "translit": "yâshaʻ",
+          "english": "save"
+        },
+        {
+          "strongs": "H2778",
+          "hebrew": "חָרַף",
+          "translit": "châraph",
+          "english": "rebukes"
+        },
+        {
+          "strongs": "H7602",
+          "hebrew": "שָׁאַף",
+          "translit": "shâʼaph",
+          "english": "pursuing"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "loving kindness"
+        },
+        {
+          "strongs": "H571",
+          "hebrew": "אֶמֶת",
+          "translit": "ʼemeth",
+          "english": "truth"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "My soul is among lions. I lie among those who are set on fire, even the sons of men, whose teeth are spears and arrows, and their tongue a sharp sword.",
+      "understanding": "נַפְשִׁי בְּתוֹךְ לְבָאִם, “My soul is among lions. I lie among those who are set on fire, even the sons of men, whose teeth are spears and arrows, and their tongue a sharp sword.” — He is still under the wings, and this is what lies all round the outside of them. Lions, first of all. The word is לָבִיא, for the lion that Balaam thought no one would dare to rouse (Numbers 24:9). David had fought them when he kept his father’s sheep (1 Samuel 17:34-36), and he was not using the name lightly. Then the lions turn out to be people, ‘sons of men’, and they are alight, as if you had to lie down to sleep beside a fire that was looking for something to catch. And the danger is all in their mouths. Teeth that are spears and arrows, a tongue that is a sharpened sword: he has counted a whole armoury there, and every piece of it is for talking with. We know of some of the talk. Men were telling Saul that David was out to harm him (1 Samuel 24:9), which was a lie, and Saul was hunting him on the strength of it. In the middle of it stands a very quiet verb. ‘I lie down.’ The Hebrew form can carry a decision in it, ‘let me lie down’, ‘I will’. It is getting dark, and he will have to sleep somewhere, and these are the neighbours. נֶפֶשׁ (nephesh), from the Hebrew life family: soul; it differs from its sibling חָיָה, to live, to stay alive; לָבִיא (labi), from the Hebrew lion family: lions; it differs from its sibling אֲרִי, a lion, the ordinary word; שָׁכַב (shakab), from the Hebrew sleep family: lie; it differs from its sibling יָשֵׁן, to sleep; אָדָם (adam), from the Hebrew man family: men; it differs from its sibling אִישׁ, man as an individual, a male, a husband; לָשׁוֹן (lashon), from the Hebrew language family: tongue; it differs from its sibling שָׂפָה, lip, and so speech, language.",
+      "words": [
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        },
+        {
+          "strongs": "H3833",
+          "hebrew": "לָבִיא",
+          "translit": "lâbîyʼ",
+          "english": "lions"
+        },
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "lie"
+        },
+        {
+          "strongs": "H3857",
+          "hebrew": "לָהַט",
+          "translit": "lâhaṭ",
+          "english": "set on fire"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "men"
+        },
+        {
+          "strongs": "H8127",
+          "hebrew": "שֵׁן",
+          "translit": "shên",
+          "english": "teeth"
+        },
+        {
+          "strongs": "H2595",
+          "hebrew": "חֲנִית",
+          "translit": "chănîyth",
+          "english": "spears"
+        },
+        {
+          "strongs": "H2671",
+          "hebrew": "חֵץ",
+          "translit": "chêts",
+          "english": "arrows"
+        },
+        {
+          "strongs": "H3956",
+          "hebrew": "לָשׁוֹן",
+          "translit": "lâshôwn",
+          "english": "tongue"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "Be exalted, God, above the heavens! Let your glory be above all the earth!",
+      "understanding": "רוּמָה עַל הַשָּׁמַיִם אֱלֹהִים, “Be exalted, God, above the heavens! Let your glory be above all the earth!” — Nobody would have guessed that this was the next verse. A man has just told us about the teeth, and we wait for him to ask that they be kept away from him. He asks that God would be exalted above the heavens. He speaks to God directly now, for the first time since verse 1, and he does not mention himself at all. Everything in the line goes upwards and outwards, ‘above the heavens’, ‘above all the earth’, and the person saying it is lying on the floor of a cave. It is worth asking how anyone gets from verse 4 to verse 5. It may be that he had looked at the lions as long as was good for him. It may be that he saw what was at stake: if liars could hunt down the man God had anointed, then God’s own name would be the poorer for it, all over the earth. Then to pray for His glory is to pray about the lions after all, from higher up. Whatever the road was, there is relief at the end of it. For the length of one sentence his trouble is not the most important thing in the world, and he is glad that it is not. רוּם (rum), from the Hebrew exalt family: exalted; it differs from its sibling שָׂגַב, to be set high, out of reach; כָּבוֹד (kabod), from the Hebrew glory family: glory; it differs from its sibling הוֹד, majesty, the splendour that belongs to a king; אֶרֶץ (erets), from the Hebrew earth family: earth; it differs from its sibling תֵּבֵל, the world, the inhabited earth.",
+      "words": [
+        {
+          "strongs": "H7311",
+          "hebrew": "רוּם",
+          "translit": "rûwm",
+          "english": "exalted"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "heavens"
+        },
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kâbôwd",
+          "english": "glory"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "They have prepared a net for my steps. My soul is bowed down. They dig a pit before me. They fall into the middle of it themselves. Selah.",
+      "understanding": "רֶשֶׁת הֵכִינוּ לִפְעָמַי, “They have prepared a net for my steps. My soul is bowed down. They dig a pit before me. They fall into the middle of it themselves. Selah.” — The enemies have changed their trade. They were lions, and now they are trappers, with a net for his feet and a pit dug across his path. Someone has studied where he walks. And then he admits that it has worked on him in one way already: ‘My soul is bowed down.’ כָּפַף is to be bent over. Isaiah uses it of a head hanging like a reed (Isaiah 58:5), and in Psalm 145:14 it is said of the people whom Yahweh lifts up. He sang a moment ago for the glory of God, and he is bent double, and he does not think that he has to choose which of the two to tell us. Then the ground gives way, under somebody else. They dug it ‘before me’, and they have fallen ‘into the middle of it’. He was ‘among’ the lions in verse 4 with the same Hebrew word, תָּוֶךְ, so they have now got the middle place. It is told as something done. David will not need to push them. Often enough in life the diggers do not fall, or not where we can see it, and a good many of the innocent have gone down into such pits. The psalm does not deny that. It says which way the ground slopes in a world that belongs to God. רֶשֶׁת (resheth), from the Hebrew snare family: net; it differs from its sibling פַּח, a fowler’s spring-trap; נֶפֶשׁ (nephesh), from the Hebrew life family: soul; it differs from its sibling חַי, living, with life in it.",
+      "words": [
+        {
+          "strongs": "H7568",
+          "hebrew": "רֶשֶׁת",
+          "translit": "resheth",
+          "english": "net"
+        },
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "prepared"
+        },
+        {
+          "strongs": "H6471",
+          "hebrew": "פַּעַם",
+          "translit": "paʻam",
+          "english": "steps"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        },
+        {
+          "strongs": "H3721",
+          "hebrew": "כָּפַף",
+          "translit": "kâphaph",
+          "english": "bowed down"
+        },
+        {
+          "strongs": "H3738",
+          "hebrew": "כָּרָה",
+          "translit": "kârâh",
+          "english": "dig"
+        },
+        {
+          "strongs": "H7882",
+          "hebrew": "שִׁיחָה",
+          "translit": "shîychâh",
+          "english": "pit"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fall"
+        },
+        {
+          "strongs": "H8432",
+          "hebrew": "תָּוֶךְ",
+          "translit": "tâvek",
+          "english": "middle"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "My heart is steadfast, God, my heart is steadfast. I will sing, yes, I will sing praises.",
+      "understanding": "נָכוֹן לִבִּי אֱלֹהִים נָכוֹן לִבִּי, “My heart is steadfast, God, my heart is steadfast. I will sing, yes, I will sing praises.” — In the first verse he had said ‘be merciful to me’ twice. Now something else is said twice, and it is about his heart. נָכוֹן means fixed, set firm on its base, and it is from the verb that was used in verse 6 for the net. They had prepared a net; his heart has been prepared as well. The trap is ready, and so is he. This does not mean that he feels strong. His soul was bent over in verse 6, and nobody has come to tell him that Saul has gone home. A thing can be firmly fixed and still have a gale blowing on it. Another psalm explains the word when it says of the good man, “He will not be afraid of evil news. His heart is steadfast, trusting in Yahweh.” (Psalm 112:7). The bad news still arrives, but it does not find him loose. And what does a heart do when it has been made fast? It sings. There are two verbs, for singing and for making music, and in Hebrew each has the ring of a decision: ‘let me sing’. The rest of the psalm, all but a few words, will be used again for the opening of Psalm 108. לֵב (leb), from the Hebrew heart family: heart; it differs from its sibling לֵבָב, the heart (fuller form): the same inner person; שִׁיר (shir), sing and זָמַר (zamar), sing praises: two members of the Hebrew song family meet here.",
+      "words": [
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "steadfast"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H7891",
+          "hebrew": "שִׁיר",
+          "translit": "shîyr",
+          "english": "sing"
+        },
+        {
+          "strongs": "H2167",
+          "hebrew": "זָמַר",
+          "translit": "zâmar",
+          "english": "sing praises"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Wake up, my glory! Wake up, lute and harp! I will wake up the dawn.",
+      "understanding": "עוּרָה כְבוֹדִי עוּרָה הַנֵּבֶל וְכִנּוֹר, “Wake up, my glory! Wake up, lute and harp! I will wake up the dawn.” — He goes round the cave in the dark, waking everyone up. First he wakes ‘my glory’. In verse 5 כָּבוֹד was God’s and was to fill the earth. Here the same word is David’s, and it must mean something like the best and deepest part of him, the part that was made to honour God and has been asleep under the worry. Then he wakes the instruments, as if they too had been lying down with their cloaks over them. And then comes one of the boldest lines in the book. Everybody else is woken by the dawn. David says that he will wake the dawn. The verb is the same all three times, and in the last it means that he will be the cause of it. God once asked Job whether he had ever ordered the morning about (Job 38:12), so David knows that he cannot really bring the sun up. But he can be singing before it comes. He will start on the day’s praise while it is still night, on the strength of who God is, and let the light find him already at it. If you are awake at that hour with nothing to be glad about yet, you might try one line under your breath. The dawn is not a reward for having sung well. It is on its way in any case. כָּבוֹד (kabod), from the Hebrew glory family: glory; it differs from its sibling תִּפְאָרָה, beauty, splendour, glory, adornment; נֶבֶל (nebel), lute and כִּנּוֹר (kinnor), harp: two members of the Hebrew instrument family meet here.",
+      "words": [
+        {
+          "strongs": "H5782",
+          "hebrew": "עוּר",
+          "translit": "ʻûwr",
+          "english": "Wake up"
+        },
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kâbôwd",
+          "english": "glory"
+        },
+        {
+          "strongs": "H5035",
+          "hebrew": "נֶבֶל",
+          "translit": "nebel",
+          "english": "lute"
+        },
+        {
+          "strongs": "H3658",
+          "hebrew": "כִּנּוֹר",
+          "translit": "kinnôwr",
+          "english": "harp"
+        },
+        {
+          "strongs": "H7837",
+          "hebrew": "שַׁחַר",
+          "translit": "shachar",
+          "english": "dawn"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "I will give thanks to you, Lord, among the peoples. I will sing praises to you among the nations.",
+      "understanding": "אוֹדְךָ בָעַמִּים אֲדֹנָי, “I will give thanks to you, Lord, among the peoples. I will sing praises to you among the nations.” — Look at the size of the congregation he has in mind. He is hidden in a hole with his voice kept down, or it ought to have been, and he announces that he is going to give thanks among the peoples and make music among the nations. Until now it has been ‘God’ and ‘God Most High’ in this psalm. Here he says אֲדֹנָי, my Lord, my Master, the word a servant uses. Saul was his master in Israel, and David never raised a hand against him, but above Saul there is another, and He has servants to win in every country. It came true, more widely than David can have expected. He did become a king to whom foreigners listened. And you are reading his cave song in a language that did not exist when he made it. Paul was fond of the very similar line at the end of Psalm 18, “Therefore I will give thanks to you, Yahweh, among the nations” (Psalm 18:49), and set it down in Romans to show that God had always meant the Gentiles to be singing too (Romans 15:9). What is happening to you in private, and how God meets you there, may turn out to have been for people you have not met. יָדָה (yadah), from the Hebrew praise family: give thanks; it differs from its sibling הָלַל, to praise, to boast of, to celebrate; עַם (am), peoples and לְאֹם (leom), nations: two members of the Hebrew nation family meet here; זָמַר (zamar), from the Hebrew song family: sing praises; it differs from its sibling שִׁיר, a song.",
+      "words": [
+        {
+          "strongs": "H3034",
+          "hebrew": "יָדָה",
+          "translit": "yâdâh",
+          "english": "give thanks"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H136",
+          "hebrew": "אֲדֹנָי",
+          "translit": "ʼĂdônây",
+          "english": "Lord"
+        },
+        {
+          "strongs": "H2167",
+          "hebrew": "זָמַר",
+          "translit": "zâmar",
+          "english": "sing praises"
+        },
+        {
+          "strongs": "H3816",
+          "hebrew": "לְאֹם",
+          "translit": "lᵉʼôm",
+          "english": "nations"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "For your great loving kindness reaches to the heavens, and your truth to the skies.",
+      "understanding": "כִּי גָדֹל עַד שָׁמַיִם חַסְדֶּךָ, “For your great loving kindness reaches to the heavens, and your truth to the skies.” — ‘For’: this is why he sings. In verse 3 the two messengers were sent down from heaven, loving kindness and truth. Now he looks at where they came from, and they reach all the way back up. The same pair fills the whole distance between the sky and the floor of the cave. Psalm 36 measured God’s love in very nearly these words, but there David seems to be standing in the open. Here there is stone over his head. He cannot see the heavens that he is talking about, and he uses them as his measure from memory. The second word, שְׁחָקִים, is for the high thin clouds, and seems to come from a word for fine dust. They are as far up as an eye can follow. What ought to strike us is the word ‘great’. He has been betrayed and libelled and chased into a hole, and if you had asked him that night what was big he might have been forgiven for saying Saul’s army. When you cannot see any evidence for the kindness of God from where you are, this verse can still be said. It does not depend on the view. חֵסֵד (chesed), from the Hebrew love family: loving kindness; it differs from its sibling חֵן, grace, favour; אֶמֶת (emeth), from the Hebrew believe family: truth; it differs from its sibling אָמֵן, amen; שַׁחַק (shachaq), from the Hebrew cloud family: skies; it differs from its sibling עָנָן, a cloud.",
+      "words": [
+        {
+          "strongs": "H1419",
+          "hebrew": "גָּדוֹל",
+          "translit": "gâdôwl",
+          "english": "great"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "loving kindness"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "heavens"
+        },
+        {
+          "strongs": "H571",
+          "hebrew": "אֶמֶת",
+          "translit": "ʼemeth",
+          "english": "truth"
+        },
+        {
+          "strongs": "H7834",
+          "hebrew": "שַׁחַק",
+          "translit": "shachaq",
+          "english": "skies"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "Be exalted, God, above the heavens. Let your glory be over all the earth.",
+      "understanding": "עַל כָּל הָאָרֶץ כְּבוֹדֶךָ, “Be exalted, God, above the heavens. Let your glory be over all the earth.” — The refrain closes the psalm in almost the same words as in verse 5. One would hardly see the difference in Hebrew: a single small letter, the ‘the’ of ‘the heavens’, has gone. The words are the same, and they have been moved. The first time, there were lions in front of them and a net behind. This time they come after a song. What was cried out in the evening from the ground is sung in the morning, and it has not needed to be changed, because it was about God, and He was as high at the worst of the night as He was at the end. So this is where the psalm stops. We are not told that Saul gave up, and as a matter of history he did not, not for a long time. David asks for one thing only, that the glory of God should be over all the earth. The prophet Isaiah heard the seraphs say that it is so already, “The whole earth is full of his glory!” (Isaiah 6:3). David prays for it to be seen. That includes the piece of ground he is sitting on. רוּם (rum), from the Hebrew exalt family: exalted; it differs from its sibling גָּבַהּ, to be high, to soar; כָּבוֹד (kabod), from the Hebrew glory family: glory; it differs from its sibling הָדָר, splendour, majesty; אֶרֶץ (erets), from the Hebrew earth family: earth; it differs from its sibling אֲדָמָה, ground, soil.",
+      "words": [
+        {
+          "strongs": "H7311",
+          "hebrew": "רוּם",
+          "translit": "rûwm",
+          "english": "exalted"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "heavens"
+        },
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kâbôwd",
+          "english": "glory"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Feathers and Rock",
+      "verseRef": "v. 1",
+      "image": "It is raining on the hillside. Just inside the mouth of the cave a partridge has settled on the dry floor, and four or five sets of small feet are showing beneath her. A man with his back against the wall has been watching them for some time. He looks up at the stone over his own head, and then back at the bird.",
+      "meaning": "The picture is imagined, but the prayer is David’s. He had a roof of solid rock and he thanked God for feathers. He knew that hiding places can be found by others, and that he was being hidden by a Person."
+    },
+    {
+      "title": "Bedding Down With Lions",
+      "verseRef": "v. 4",
+      "image": "In the last of the light he spreads a cloak. There are eyes out there, low to the ground, and small fires that seem to move about. From somewhere there comes the noise of a blade being drawn over a stone, back and forth. He listens to it. Then he lies down on his side and pulls the cloak up.",
+      "meaning": "Some people have to sleep every night close to those whose words can cut them. The verse does not tell you to stay with them if you can get out, for David had got out. It tells you that God has heard of beds like that."
+    },
+    {
+      "title": "The Harp Under the Cloak",
+      "verseRef": "v. 7-8",
+      "image": "It is quite black, and four hundred people are breathing. A hand feels along the wall and finds the frame, and cold strings. He tunes them so softly that only the nearest sleepers stir. Outside there is not even a grey line yet. He clears his throat.",
+      "meaning": "He does not wait to be given a reason by the weather. The mercy he has to sing about does not come up with the sun, and it did not go down with it either."
+    },
+    {
+      "title": "The Colour Comes Into the Hills",
+      "verseRef": "v. 11",
+      "image": "The song has been going for some time when somebody touches his arm and points. Beyond the mouth of the cave there is a hill, where a moment ago there was nothing, and beyond it another. The light goes along the ridges one by one, as far as they can see, and it does not stop at the border.",
+      "meaning": "‘Over all the earth’ is a large thing to ask from a small place. The morning gives him a picture of the answer. It reaches the cave as well, but it was never meant only for the cave."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Title",
+        "body": "David in hiding from Saul, in a cave that is not named."
+      },
+      {
+        "label": "Under the Wings (v. 1-3)",
+        "body": "He runs to God for shelter, and then tells what God will send: loving kindness and truth."
+      },
+      {
+        "label": "Among the Lions (v. 4)",
+        "body": "The neighbours are described, and their weapons are all in their mouths."
+      },
+      {
+        "label": "First Refrain (v. 5)",
+        "body": "Out of the lions’ den, a prayer that God would be exalted over everything."
+      },
+      {
+        "label": "Net and Pit (v. 6)",
+        "body": "His soul is bent low, and the trappers fall into their own trap."
+      },
+      {
+        "label": "Before the Dawn (v. 7-11)",
+        "body": "A heart made firm, a song started in the dark, and the refrain sung again as praise."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What to Call the Cave",
+        "paragraphs": [
+          "Much depends on what you call the place you are in. David’s men could have called theirs a hole, a hide-out or the end of the road, and they would have been right each time. David called it the shadow of God’s wings. He was not pretending. The psalm is quite plain about the lions, and he does not say that the cave is comfortable. He is saying that there was more over his head than rock.",
+          "It would be easy to make this into a trick of the mind, a way of putting a good face on bad quarters. But it rests on something that had happened. ‘My soul takes refuge in You’ describes an act; he had gone to God, as surely as he had gone to the cave. After that he could say whose shadow he was sitting in. The person in the next bed may have the same ceiling to look at as you, and it need not be the same shelter. And if you have run to God and the ceiling is still only a ceiling, you are under the wings all the same. David says that he is in the shade of them. He does not say that he can feel the feathers."
+        ]
+      },
+      {
+        "heading": "The Two Refrains",
+        "paragraphs": [
+          "Read verse 5 and then verse 11, and ask what is different. The words are practically identical. In verse 5 they come out of the middle of the danger, with teeth on one side and a net on the other. In verse 11 they come at the end of a song of thanks. The enemy has not been seen to leave in between, though he is spoken of as having fallen. What has altered is the singer. He has put his whole weight on something, and has found that it holds.",
+          "This is one of the uses of a refrain, or of a prayer that you know by heart. You say it on Friday with your teeth clenched, and it seems much too big for you. You say it again a week later or a year later and find that you have grown into it. The Lord’s Prayer has carried people in that way, for its first request is close to this one: that the Father’s name should be kept holy, before a word is said about bread or about evil. David had not been given that prayer. He had found the same order for himself, among the lions."
+        ]
+      },
+      {
+        "heading": "The Knife and the Song",
+        "paragraphs": [
+          "If the cave was the one near En Gedi, there was one day when the whole trouble could have been ended with a single stroke. Saul came in alone. David’s men told him that this was the day God had promised. He got up and secretly cut a piece from the king’s robe, and then his heart struck him even for that (1 Samuel 24:3-6). The word for the skirt of the robe is כָּנָף, the word that is ‘wing’ in verse 1 of our psalm. He held a piece of Saul’s in his hand, and he hid under God’s.",
+          "We do not know that the song belongs to that day, and nothing should be built on it. What the two have in common is certain enough. In the story David says to Saul that Yahweh may avenge him, “but my hand will not be on you.” (1 Samuel 24:12). In the psalm he says that God will send, God will save, God will put the hunter to shame, and that the men who dug the pit are in it. Nowhere does he say what he himself will do to anybody. He says that he will sing. It takes a steadfast heart to have an enemy within reach and to pick up a harp."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: As a Hen Gathers Her Chicks",
+      "paragraphs": [
+        "No one in the New Testament quotes this psalm, but there is a day in the Gospels when somebody speaks from the other side of verse 1. In the Psalms we hear those who run in under the wings. In the temple, a few days before His death, we hear the One whose wings they are: “How often I would have gathered your children together, even as a hen gathers her chicks under her wings, and you would not!” (Matthew 23:37). David told people to take shelter in God. Jesus says ‘I would have gathered’, and ‘how often’. It is a very homely picture to choose. A lion or an eagle would have sounded grander. A hen has nothing to fight with, and when something comes for the chicks, all that she can do is to spread herself over them and let it reach her first.",
+        "That is about what He did. The people He wanted to gather were the ones whose teeth were soon to be spears and arrows, and He knew it as He spoke. He was hunted like David, and lied about like David, but there was no cave for Him at the end of that week and nobody came between Him and the lions. He put Himself between. Then, very early on the first day of the week, while women were walking to a different cave with spices in their hands, the stone was already rolled back and the place was empty (Luke 24:1-3). He had been up before the dawn. The sad words in His saying are the last ones, ‘you would not’. The wings were open, and they stayed outside. David’s plea shows how simple the other answer is. He gives God no reason for mercy except that he has come in."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "refuge",
+      "hebrew": "חָסָה",
+      "translit": "châçâh",
+      "strongs": "H2620",
+      "verses": "v. 1 (twice)",
+      "insight": "Strong's: “to flee for protection; figuratively, to confide in” חָסָה (chasah), from the Hebrew refuge family: refuge; it differs from its sibling מַחֲסֶה, a shelter to run into, from חָסָה (chasah), to take refuge. This is a verb for your feet. You are in the open, something is coming, and you get under cover. What matters is the strength of the cover and not the speed of the runner. Boaz blessed Ruth with it, “under whose wings you have come to take refuge” (Ruth 2:12), and she had come from Moab with nothing to offer but her loyalty to a widow. David uses it here in two tenses, for he has already gone in and he means to stay in. Another psalm draws the lesson for everyone, “Blessed are all those who take refuge in him.” (Psalm 2:12). Nobody is asked first how he came to be out in such weather."
+    },
+    {
+      "english": "wings",
+      "hebrew": "כָּנָף",
+      "translit": "kânâph",
+      "strongs": "H3671",
+      "verses": "v. 1",
+      "insight": "Strong's: “an edge or extremity; specifically (of a bird or army) a wing, (of a garment or bedclothing) a flap, (of the earth) a quarter, (of a building) a pinnacle” Hebrew has one word for the wing of a bird and the edge of a garment, since either can be spread over someone. So when Ruth asked Boaz to “spread the corner of your garment over your servant” (Ruth 3:9), she was using the word he had used for the wings of God. God said at Sinai that He had carried Israel “on eagles’ wings” (Exodus 19:4), and those are wings for travelling. The ones here are for sitting still. The psalms come back to this shelter again and again (Psalm 61:4; 63:7; 91:4), and it is always near, always warm, and never something that you have to hold up for yourself."
+    },
+    {
+      "english": "accomplishes",
+      "hebrew": "גָּמַר",
+      "translit": "gâmar",
+      "strongs": "H1584",
+      "verses": "v. 2",
+      "insight": "Strong's: “to end (in the sense of completion or failure)” This small verb means to come to an end, or to bring something there, and all of its five places are in the Psalms. Twice it is a sad word. “The godly man ceases” (Psalm 12:1), David complains, and another singer wonders at night whether God’s promise can have come to its end (Psalm 77:8). Here and in one other place it is God who does the finishing, on behalf of a person: “Yahweh will fulfill that which concerns me” (Psalm 138:8). People come to an end of things because they run out. God comes to the end of a thing because it is done. You may be living at present in the middle of something that He has not yet finished."
+    },
+    {
+      "english": "steadfast",
+      "hebrew": "כּוּן",
+      "translit": "kûwn",
+      "strongs": "H3559",
+      "verses": "v. 7 (‘prepared’ in v. 6)",
+      "insight": "Strong's: “properly, to be erect (i.e. stand perpendicular); hence (causatively) to set up, in a great variety of applications, whether literal (establish, fix, prepare, apply), or figurative (appoint, render sure, proper or prosperous)” The word is used of a throne that will stand, and of a house on its pillars, and of the world that cannot be moved. In verse 6 the enemies have set up a net, and in verse 7 David’s heart is set up as well, and it is the same verb. One was made ready to bring him down, the other to stand. What sort of heart is this? The psalms do not say that it never shakes. Psalm 112:7 tells us where it leans, “trusting in Yahweh”. It is firm in the way that a tent is firm, by being pegged to something that is not a tent. And David says it to God, as a thing that he is as glad to discover as anyone."
+    },
+    {
+      "english": "dawn",
+      "hebrew": "שַׁחַר",
+      "translit": "shachar",
+      "strongs": "H7837",
+      "verses": "v. 8",
+      "insight": "Strong's: “dawn (literal, figurative or adverbial)” It is the first reddening of the sky, before there is any sun. Jacob wrestled all night until it came, and would not let go without a blessing (Genesis 32:24-26). Joshua’s men got up at it for the seventh day at Jericho (Joshua 6:15). Isaiah promised it to those who feed the hungry: “Then your light will break out as the morning” (Isaiah 58:8). Usually people wait for the dawn, or work until it stops them. Here, and where these words are sung again in Psalm 108:2, David talks of rousing it. He has something to say that he does not think should be kept until daylight."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The psalm moves from a hiding place to a song that is meant for the nations, and nothing outside the cave has visibly altered. The Spirit was at work in the man. Ask Him to go with you over the same ground.",
+    "items": [
+      {
+        "title": "What Is Your Roof?",
+        "body": "David could have trusted the cave. It was dry and deep and he knew the way in. We all have some such place: savings, a reputation, a locked door, a person who always copes. They may be real gifts, as the cave was. But whose shadow do you think that you are sitting in? If the roof were taken away tonight, would you still be under anything?"
+      },
+      {
+        "title": "Glory in the Wrong Verse",
+        "body": "The great prayer for God’s glory comes straight after the lions, long before it feels suitable. Perhaps you have put off worship until things should be settled. Could you say verse 5 now, in the untidy middle, and for that minute want God’s honour more than your own relief? What do you find in yourself when you try?"
+      },
+      {
+        "title": "The Part of You That Is Asleep",
+        "body": "‘Wake up, my glory!’ Under tiredness and worry there may be something in you that used to sing, or make things, or pray aloud, and has not stirred for a long time. It has not died, and David does not scold his for sleeping. What was it? When did it lie down? Would you let the Spirit put a hand on its shoulder?"
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "What Do You Call This Place?",
+        "body": "Write down the words you have used lately for your present circumstances, to other people and to yourself. David had ‘cave’ and he had ‘the shadow of Your wings’. Are all your words of the first kind?"
+      },
+      {
+        "title": "Spears, Arrows, Sword",
+        "body": "David lists what was in other men’s mouths. List what was in yours at your own table this week. Was there anything with a point on it? Who had to lie down that night next to what you had said?"
+      },
+      {
+        "title": "Holding the Skirt of the Robe",
+        "body": "Is there someone whom you could hurt just now with one sentence or one email, and everybody would say that you had been given the chance? What have you got in your hand? What would it mean to put it down and leave him to God?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Sing Before It Is Light",
+        "body": "On one morning this week set an alarm for a quarter of an hour before dawn; look up the time. Sit at a window and leave the lamp off and the phone face down. Say or sing verses 7 to 11 while it is still dark, quietly if others are asleep, and then stay until you can make out the colour of something. If your nights are broken as it is, do not set any alarm. Keep the words by the bed for the next time you are awake at that hour."
+      },
+      {
+        "title": "Lend Someone a Wing",
+        "body": "Four hundred people in trouble found their way to a man who was in trouble himself, and there was room. Think of one person who is out in the weather: newly alone, in debt, new to the country, afraid to go home. Offer a definite piece of shelter, such as a meal on Thursday, a lift, a spare room for two nights, or an hour in a waiting room. If they are in danger from someone, help them to reach people who are trained for that. Do not explain about wings unless they ask."
+      }
+    ]
+  },
+  "prayerReflection": "“Be merciful to me, God, be merciful to me. I have come in under Your wings, and that is all the reason I have. Let me stay until these storms have gone over. God Most High, You finish what You begin; finish what You have begun in me. Send from heaven. Send Your loving kindness and Your truth to find me in this low place. You know who is lying near me, and how sharp their words are, and You know the sharp things in my own mouth. Take them out. My soul is bent over, Lord, and there is a net across the path. I will not dig one in return. Be exalted above the heavens; let Your glory be over all the earth, and over this small piece of it. Fix my heart, God, and let it hold. Wake up what has gone to sleep in me. I would like to be singing when the light comes. Lord Jesus, You wanted to gather us like a hen with her chicks, and You spread Yourself over us and were struck. I will not stay outside. I come in. And when it is morning, let me tell the people round me how great Your loving kindness is. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Four Hundred in a Cave",
+      "ref": "1 Samuel 22:1-5",
+      "relatedVerses": "v. 1-4",
+      "summary": "From Gath David escaped to the cave of Adullam, and he was not left alone there for long. His brothers and all his father’s house went down to him, and after them came “Everyone who was in distress, everyone who was in debt, and everyone who was discontented” (1 Samuel 22:2). It was not an army that anybody would have picked. He saw to his father and mother first, and took them over to Moab, “until I know what God will do for me.” (1 Samuel 22:3). Those are the words of a man who is waiting under something until it passes. The prophet Gad then told him not to stay in the stronghold but to go back into Judah, so even a good shelter was only for a time."
+    },
+    {
+      "title": "The Corner of the Garment",
+      "ref": "Ruth 3:7-13",
+      "relatedVerses": "v. 1, 8",
+      "summary": "Boaz had prayed that Ruth would be rewarded by the God under whose wings she had come. When the harvest was in, at midnight on the threshing floor, she asked him to spread his own ‘wing’ over her, for the edge of a cloak has the same name in Hebrew. She was asking him to be part of the answer to his own prayer. He did not take advantage of her or send her off. He told her not to be afraid, promised to see to the matter, and bade her stay where she was until the morning. Obed was born of that marriage, and Jesse was his son, and David was Jesse’s (Ruth 4:17). The man in the cave owed his life to a wing that somebody had been willing to spread."
+    }
+  ]
+}
