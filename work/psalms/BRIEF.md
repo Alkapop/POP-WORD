@@ -102,3 +102,5 @@ other-sense requests (id, English, verse). Nothing else, and no model banner.
   (`node build/verse.mjs --find "phrase"`). Several such claims were false.
 - **Stock sentences come back book-wide** (‘The New Testament does not quote Psalm …’, ‘in the old Greek translation of the …’,
   ‘At the end of the week write …’). Say it in words that belong to this psalm.
+- **Practices must be safe for a reader at their lowest.** Where a psalm voices despair, never send them to a height, to water or
+  out alone; keep them on level ground with someone, and say where to get help if they have thought of ending their life.

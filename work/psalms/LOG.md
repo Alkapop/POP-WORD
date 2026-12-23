@@ -45,3 +45,4 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
   Run `node build/audit-book.mjs` on every book after any change to word-families.json.
 - 2026-12-23 09:45 UTC: Wave 2 finished (Psalms 24-41 all second-read). verify --strict clean (1054 quotations), one repeat (WEB text at 2:12 / 18:30), 41 psalms render in Chromium (G3 passed). Wave 3 writers next.
 - 2026-12-23 14:35 UTC: Wave 3 finished (42-58 all second-read). verify --strict clean (1428 quotations), no thin study, 58 psalms render (G3 passed). check-repeats lists 20 ordinary phrases shared across the book: for the whole-book repetition reader. Wave 4 writers next.
+- 2026-12-23 14:55 UTC: Wave 4 finished (59-72 all second-read). verify --strict clean (1742 quotations), no thin study, 72 psalms render (G3 passed), practices searched for risky advice (Psalm 61 fixed by its reviewer; none other). Wave 5 writers next.
