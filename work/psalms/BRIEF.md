@@ -31,10 +31,13 @@ rerun until `clean`. Real Unicode quote marks; the straight " only as a JSON del
 - Poetry: Hebrew poets say a thing twice, and the second line sharpens, extends or turns the first. Show that. Name the picture.
 - Vary openings, length and landings. Not every note ends with a question, a moral or an epigram; perhaps one in three asks something.
   Never pad. If two verses make one sentence, share the work between the notes.
-- Hebrew inside a note is copied from the worksheet and stands in that verse or a neighbour, or the check flags it.
+- Hebrew inside a note is copied from the worksheet and stands in that verse or a neighbour, or the check flags it. Never put a bracket straight
+  after a dictionary-form Hebrew word (`תּוֹרָה (Proverbs 1:8)`): the tool then drops that word's family sentence. Put a word between them.
 - Tags: 4-10 a verse (fewer in a short one), only words in the Hebrew of that verse, `english` copied word for word from the WEB verse,
   capitals too. Tag every member of a family whose English you can point to. Two members of one family in a verse: tag both, make the
   contrast the point. A third element, `["H2398","sinned","H6588"]`, chooses the sibling to contrast with.
+  **After the check, read the composed sentences** in `content/psalms/chapter-N.json`: a contrast that says nothing (‘goodness … its sibling,
+  goodness’) needs a better sibling, or no tag.
 
 ## The other sections (all required, even in a two-verse psalm)
 4 visual meditations · commentary: 4-6 structure lines, 3 sections of 2-3 paragraphs, NT connection of 2 paragraphs with its own heading ·
@@ -45,6 +48,7 @@ A psalm of one to four verses leans on these: make them fuller.
 
 ## Quotation rules (a checker enforces them)
 - “…” only for exact WEB text, followed at once by its reference: “…” (Romans 8:28). One reference per quote. Copy it with verse.mjs.
+  A quote inside a “…” quote takes ‘single marks’, even where the Bible prints double ones.
   Inside a psalm's own study: “…” (v. 4). A title: “A Psalm by David, …” (Psalm 3, title).
 - Everything else (glosses, paraphrase, this verse's words re-quoted in a note, imagined speech) takes ‘…’.
 - Held: Genesis-Esther, Job, Psalms, Proverbs, Ecclesiastes, Isaiah, Jonah, Zephaniah, Haggai, Zechariah, Malachi, all the New Testament.
@@ -63,7 +67,7 @@ A psalm of one to four verses leans on these: make them fuller.
    Neither excuse nor scold. Never hand a curse to the reader to use on a neighbour.
 5. **Promises are not guarantees that a believer will not suffer** (1, 34, 37, 91, 121, 128). Say what is promised, set it beside a
    faithful sufferer, and never let a reader think their pain proves their unbelief. Do not tidy a dark psalm: 88 stays dark.
-6. **Hard readings: the strongest reading, with its evidence**, and one sentence for another reading if it matters: 2:12 ‘Kiss the Son’;
+6. **Hard readings: the strongest reading, with its evidence**, and one sentence for another reading if it matters: 2:12 (the WEB has “Give sincere homage to the Son”; the Hebrew verb is ‘kiss’, so ‘Kiss the Son’ goes in ‘…’);
    8:5; 22:16 ‘They have pierced my hands and feet’ (the Leningrad text reads כָּאֲרִי, ‘like a lion’; the WEB follows the older Greek and
    a Dead Sea copy); 45:6; 100:3 (לוֹ read, לֹא written); 110:3; 145:13 (the נ line). Never write that the text is unclear or does not say.
 7. **Selah, and musical terms:** do not explain them with confidence nobody has. One honest clause at most, and not in every psalm.
