@@ -25,6 +25,8 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 26, prayer: ‘You were counted with sinners so that I need not be gathered with them’ is the study's own application of Luke 22:37 to verse 9; the New Testament does not quote the verse.
 - 34, title: ‘Abimelech’ is read as a throne name. Some take it as a slip for Achish; the study does not say so.
 - 36:1: our copy of the WEB reads ‘An inner sanctuary’ (and so at 2 Samuel 16:23); some online copies read ‘An oracle’. The study quotes our copy and says the Hebrew word means ‘oracle’.
+- 45:6: ‘Your throne, God’ kept, addressed to the king. One older commentary prefers ‘your throne is of God’; the note names that reading and answers it.
+- 48:14: some take the last two words as a musical direction; the study does not say so.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.

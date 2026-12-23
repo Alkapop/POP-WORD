@@ -1,0 +1,811 @@
+{
+  "type": "chapterStudy",
+  "book": "Psalms",
+  "chapter": 56,
+  "chapterTitle": "Tears in the Bottle",
+  "themeTitle": "This I Know, That God Is for Me",
+  "scripture": [
+    {
+      "v": 0,
+      "text": "For the Chief Musician. To the tune of “Silent Dove in Distant Lands.” A poem by David, when the Philistines seized him in Gath.",
+      "understanding": "בֶּאֱחֹז אֹתוֹ פְלִשְׁתִּים בְּגַת, “For the Chief Musician. To the tune of ‘Silent Dove in Distant Lands.’ A poem by David, when the Philistines seized him in Gath.” — Gath had sent out Goliath, and David, in flight from Saul, went there with Goliath’s own sword (1 Samuel 21:9-10). He was known at once. First Samuel says that he was afraid and that he acted the madman in their hands; it does not say in so many words that he had been arrested. The title does. The verb is אָחַז, to seize and keep hold. So this is a prayer from inside somebody’s grip. Psalm 34 looks back on the same visit once the king had sent him off. Here he is still in it. The tune is named after a dove. The Hebrew is three words, יוֹנַת אֵלֶם רְחֹקִים, something like ‘a dove of silence, far ones’, and how it went nobody can tell us now. But we met a dove one psalm ago, when David wished for wings so that he might ‘wander far off’ (Psalm 55:6-7), and now the far-off dove has a song of its own. David is about as far from home as a man of Bethlehem could be. He is among people who have every reason to hate him, with his mouth full of nonsense for the guards and something else entirely for God. מִכְתָּם (miktam), from the Hebrew song family: poem; it differs from its sibling מִזְמוֹר, a psalm: a song set to instruments.",
+      "words": [
+        {
+          "strongs": "H5329",
+          "hebrew": "נָצַח",
+          "translit": "nâtsach",
+          "english": "Chief Musician"
+        },
+        {
+          "strongs": "H3123",
+          "hebrew": "יוֹנָה",
+          "translit": "yôwnâh",
+          "english": "Dove"
+        },
+        {
+          "strongs": "H482",
+          "hebrew": "אֵלֶם",
+          "translit": "ʼêlem",
+          "english": "Silent"
+        },
+        {
+          "strongs": "H7350",
+          "hebrew": "רָחוֹק",
+          "translit": "râchôwq",
+          "english": "Distant"
+        },
+        {
+          "strongs": "H4387",
+          "hebrew": "מִכְתָּם",
+          "translit": "miktâm",
+          "english": "poem"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H270",
+          "hebrew": "אָחַז",
+          "translit": "ʼâchaz",
+          "english": "seized"
+        },
+        {
+          "strongs": "H6430",
+          "hebrew": "פְּלִשְׁתִּי",
+          "translit": "Pᵉlishtîy",
+          "english": "Philistines"
+        },
+        {
+          "strongs": "H1661",
+          "hebrew": "גַּת",
+          "translit": "Gath",
+          "english": "Gath"
+        }
+      ]
+    },
+    {
+      "v": 1,
+      "text": "Be merciful to me, God, for man wants to swallow me up. All day long, he attacks and oppresses me.",
+      "understanding": "חָנֵּנִי אֱלֹהִים כִּי שְׁאָפַנִי אֱנוֹשׁ, “Be merciful to me, God, for man wants to swallow me up. All day long, he attacks and oppresses me.” — Psalm 51 opened with this same first word, and there David was asking for mercy because of what he had done. Here he asks for it because of what is being done to him. The word stretches to both, since it means to stoop to someone in kindness, and a person can need that whether he is guilty or cornered. Then he says what he is up against. The verb שָׁאַף is to gulp air, to pant after a thing with the mouth open. Job says it of a labourer longing for the evening shade (Job 7:2). These people want him the way a tired man wants the evening. Over against אֱלֹהִים stands אֱנוֹשׁ, a word for man in his frailty, so the sizes have already been set down side by side before David has begun to feel any better for it. ‘Oppresses’ is a verb for squeezing. When Balaam’s donkey pressed up against the vineyard wall and crushed his foot there, Hebrew used it twice in one verse (Numbers 22:25). It goes on all day long. Those three words will come three times in five verses, and anyone who has lived with a threat that does not go home at night will know why. חָנַן (chanan), from the Hebrew love family: merciful; it differs from its sibling רָחַם, to love tenderly, to have compassion, to show mercy; אֱנוֹשׁ (enosh), from the Hebrew man family: man; it differs from its sibling גֶּבֶר, a man in his strength, a warrior; יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, time, season; לָחַם (lacham), from the Hebrew war family: attacks; it differs from its sibling מִלְחָמָה, war, battle, the fighting itself; לָחַץ (lachats), from the Hebrew afflict family: oppresses; it differs from its sibling עָשַׁק, to oppress.",
+      "words": [
+        {
+          "strongs": "H2603",
+          "hebrew": "חָנַן",
+          "translit": "chânan",
+          "english": "merciful"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "man"
+        },
+        {
+          "strongs": "H7602",
+          "hebrew": "שָׁאַף",
+          "translit": "shâʼaph",
+          "english": "swallow me up"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H3898",
+          "hebrew": "לָחַם",
+          "translit": "lâcham",
+          "english": "attacks"
+        },
+        {
+          "strongs": "H3905",
+          "hebrew": "לָחַץ",
+          "translit": "lâchats",
+          "english": "oppresses"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "My enemies want to swallow me up all day long, for they are many who fight proudly against me.",
+      "understanding": "שָׁאֲפוּ שׁוֹרְרַי כָּל הַיּוֹם, “My enemies want to swallow me up all day long, for they are many who fight proudly against me.” — He says it over again, almost word for word, with two things altered. In verse 1 it was ‘man’, one figure, as a frightened person speaks of ‘them’ and ‘it’. Now he counts, and there are many. The enemies also have a name of their own. שׁוֹרְרַי, ‘those who are hostile to me’, is a rare word that the Old Testament has only in the Psalms, always for people who are watching the speaker and wishing him ill. The last word in Hebrew is מָרוֹם, ‘height’. The WEB takes it of the way they fight, from high up, looking down on him. Others have heard it as a cry to God, ‘O Most High’, but the word is not a usual name for Him, and the picture of men attacking from above suits the line well. Isaiah and other psalms use it for the height where God dwells (Psalm 93:4). Men have climbed up there and are fighting from it. David is low down, on the ground outside a foreign gate, and he does not try to look taller than he is. He leaves the high place to the One it belongs to and tells Him who is standing on it. יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, time, season; לָחַם (lacham), from the Hebrew war family: fight; it differs from its sibling מִלְחָמָה, war, battle, the fighting itself; מָרוֹם (marom), from the Hebrew exalt family: proudly; it differs from its sibling רוּם, to be high, to rise.",
+      "words": [
+        {
+          "strongs": "H8324",
+          "hebrew": "שָׁרַר",
+          "translit": "shârar",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H7602",
+          "hebrew": "שָׁאַף",
+          "translit": "shâʼaph",
+          "english": "swallow me up"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H7227",
+          "hebrew": "רַב",
+          "translit": "rab",
+          "english": "many"
+        },
+        {
+          "strongs": "H3898",
+          "hebrew": "לָחַם",
+          "translit": "lâcham",
+          "english": "fight"
+        },
+        {
+          "strongs": "H4791",
+          "hebrew": "מָרוֹם",
+          "translit": "mârôwm",
+          "english": "proudly"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "When I am afraid, I will put my trust in you.",
+      "understanding": "יוֹם אִירָא אֲנִי אֵלֶיךָ אֶבְטָח, “When I am afraid, I will put my trust in you.” — Six Hebrew words, and he does not hide the first two. ‘The day I am afraid.’ First Samuel tells us that he “was very afraid of Achish the king of Gath” (1 Samuel 21:12), with the very verb David uses here of himself. This was the boy who had run at the giant, and grown men had sung about his courage. He could have kept his fear out of the hymn book, and he put it in. Then comes ‘I’, which the Hebrew grammar did not need, and next to it ‘to you’. Fear generally turns us in on ourselves or sends us looking for a door. This one is carried somewhere. בָּטַח is to rely on, to put your weight down, and David does not say that he will do it when the fear has passed. It is the same day. The trust starts while his hands are still shaking. If you have been told that real faith feels no fear, this verse will be a kindness to you. It is a small enough prayer to learn in one breath, and it was made for people who have no more breath than that. יוֹם (yom), from the Hebrew time family: When; it differs from its sibling עֵת, time, season; יָרֵא (yare), from the Hebrew fear family: afraid; it differs from its sibling חָרַד, to tremble, to shudder with fear; בָּטַח (batach), from the Hebrew believe family: trust; it differs from its sibling אָמַן, to be firm, trustworthy.",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "When"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "afraid"
+        },
+        {
+          "strongs": "H589",
+          "hebrew": "אֲנִי",
+          "translit": "ʼănîy",
+          "english": "I"
+        },
+        {
+          "strongs": "H982",
+          "hebrew": "בָּטַח",
+          "translit": "bâṭach",
+          "english": "trust"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "In God, I praise his word. In God, I put my trust. I will not be afraid. What can flesh do to me?",
+      "understanding": "בֵּאלֹהִים אֲהַלֵּל דְּבָרוֹ, “In God, I praise his word. In God, I put my trust. I will not be afraid. What can flesh do to me?” — Until now he was speaking to God. In this verse he speaks about Him, as if to steady himself or to be overheard by somebody. What he praises is a word. David does not tell us which. We know of one that he had been given: Samuel had poured oil on him in front of his brothers (1 Samuel 16:13), and while it stood unfulfilled there was something that Gath could not be allowed to finish. Praise for a promise is praise in advance. You are thanking God for what He has said while you can see nothing but the guards. Now look at the order of the last lines. ‘When I am afraid’ in verse 3 has become ‘I will not be afraid’ in verse 4, and what stands between them is God’s word and David’s trust. Then the question. The enemy who was אֱנוֹשׁ is now only בָּשָׂר, ‘flesh’, which wears out. It is not a silly question. Flesh had done a good deal to the priests of Nob for helping him, or was just about to (1 Samuel 22:18-19), and it can kill. What it cannot do is undo the word he is praising. הָלַל (halal), from the Hebrew praise family: praise; it differs from its sibling יָדָה, to praise, to give thanks, to confess openly; דָּבָר (dabar), from the Hebrew word family: word; it differs from its sibling אִמְרָה, a saying, an utterance, speech; בָּטַח (batach), from the Hebrew believe family: trust; it differs from its sibling אָמַן, to be firm, trustworthy; יָרֵא (yare), from the Hebrew fear family: afraid; it differs from its sibling חָרַד, to tremble, to shudder with fear; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create.",
+      "words": [
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H1984",
+          "hebrew": "הָלַל",
+          "translit": "hâlal",
+          "english": "praise"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "word"
+        },
+        {
+          "strongs": "H982",
+          "hebrew": "בָּטַח",
+          "translit": "bâṭach",
+          "english": "trust"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "afraid"
+        },
+        {
+          "strongs": "H1320",
+          "hebrew": "בָּשָׂר",
+          "translit": "bâsâr",
+          "english": "flesh"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "All day long they twist my words. All their thoughts are against me for evil.",
+      "understanding": "כָּל הַיּוֹם דְּבָרַי יְעַצֵּבוּ, “All day long they twist my words. All their thoughts are against me for evil.” — The fear has been answered, and the trouble is still there. That is how it goes, and the psalm does not pretend otherwise. ‘All day long’ comes back for the third time. Look at what it lands on. One verse ago it was דְּבָרוֹ, ‘his word’, and David was praising it. Now it is דְּבָרַי, ‘my words’, and they are in other people’s hands. The verb עָצַב usually means to hurt or to grieve. Isaiah says it of Israel, who “grieved his holy Spirit” (Isaiah 63:10). Here it is the words that are made to suffer; they are pulled about until they say something he never said. Anyone who has seen a private message read out, or has heard their own sentence come back to them with the kindness taken out, will not need this explained. The second line goes behind the mouths to the planning. מַחֲשָׁבָה is a thing worked out, as a craftsman works out a design, and every design they have is for his harm. David makes no speech in his own defence. He tells God what is happening to his words, using words that God will not twist. יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, time, season; דָּבָר (dabar), from the Hebrew word family: words; it differs from its sibling אִמְרָה, a saying, an utterance, speech; עָצַב (atsab), from the Hebrew pain family: twist; it differs from its sibling עִצָּבוֹן, painful toil, sorrow; מַחֲשָׁבָה (machashabah), from the Hebrew devise family: thoughts; it differs from its sibling חָשַׁב, to weave together; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling אָוֶן, wrong that ends in nothing.",
+      "words": [
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H6087",
+          "hebrew": "עָצַב",
+          "translit": "ʻâtsab",
+          "english": "twist"
+        },
+        {
+          "strongs": "H4284",
+          "hebrew": "מַחֲשָׁבָה",
+          "translit": "machăshâbâh",
+          "english": "thoughts"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "They conspire and lurk, watching my steps, they are eager to take my life.",
+      "understanding": "הֵמָּה עֲקֵבַי יִשְׁמֹרוּ, “They conspire and lurk, watching my steps, they are eager to take my life.” — Three verbs close in on him one after the other. They band together, they hide, they watch. What they watch is his עֲקֵבַי, his heels, the part of you that you cannot see for yourself and the place where a snake strikes (Genesis 3:15). And the watching is שָׁמַר, the verb for a shepherd or a guard. A few pages on, Israel will sing that Yahweh is the one who keeps you and “will neither slumber nor sleep” (Psalm 121:4), with this same word. So attention can be paid to a person in two ways. There are eyes that follow your steps to protect you, and there are eyes that follow them to see you slip. The last verb is a strange one to find here, קָוָה, the great word for waiting on God in hope. These men have a hope too. They look forward to his life, that is, to having it. For someone who is being stalked, or whose messages are being read, this verse is not a figure of speech. It gives you words for God, and it is also good evidence to take to people who are able to protect you. גּוּר (gur), conspire: here in its other sense, to gather for a quarrel, not the Hebrew sojourn family’s ‘to sojourn, to live as a foreigner’; צָפַן (tsaphan), from the Hebrew hide family: lurk; it differs from its sibling סָתַר, to hide, cover from view; שָׁמַר (shamar), from the Hebrew keep family: watching; it differs from its sibling נָצַר, to guard, to keep watch over, to preserve; קָוָה (qavah), from the Hebrew wait family: eager; it differs from its sibling יָחַל, to wait, hope, be patient, hold out; נֶפֶשׁ (nephesh), from the Hebrew life family: life; it differs from its sibling חַי, living, with life in it.",
+      "words": [
+        {
+          "strongs": "H1481",
+          "hebrew": "גּוּר",
+          "translit": "gûwr",
+          "english": "conspire"
+        },
+        {
+          "strongs": "H6845",
+          "hebrew": "צָפַן",
+          "translit": "tsâphan",
+          "english": "lurk"
+        },
+        {
+          "strongs": "H8104",
+          "hebrew": "שָׁמַר",
+          "translit": "shâmar",
+          "english": "watching"
+        },
+        {
+          "strongs": "H6119",
+          "hebrew": "עָקֵב",
+          "translit": "ʻâqêb",
+          "english": "steps"
+        },
+        {
+          "strongs": "H6960",
+          "hebrew": "קָוָה",
+          "translit": "qâvâh",
+          "english": "eager"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "life"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Shall they escape by iniquity? In anger cast down the peoples, God.",
+      "understanding": "עַל אָוֶן פַּלֶּט לָמוֹ, “Shall they escape by iniquity? In anger cast down the peoples, God.” — He turns back to God, and with some heat. The first line is short and tight in Hebrew: ‘On account of wickedness, escape for them?’ The language has no question mark, but it is hard to hear these words as anything other than a question, and the WEB prints one. אָוֶן is evil that does damage and comes to nothing in the end. Can that be a way out? Will they really get off by means of the very thing they have done? It often looks so. Then he makes his request, and the scale of it is surprising. We expected him to name the men at the gate of Gath, and he says ‘the peoples’. Seen from under one heavy hand, he asks God to deal with every heavy hand. And the verb is to bring down, which is where people who fight from the heights would have to be brought. He asks it of God and in God’s anger, not with his own arm; the sword of Goliath had been in his reach that very week. Someone will say that he ought to have prayed for them. The Son of David did pray for those who seized Him (Luke 23:34). But a cry that wickedness should not be allowed to work is a cry on behalf of everyone it would work on next. אָוֶן (aven), from the Hebrew evil family: iniquity; it differs from its sibling רַע, bad, evil; אַף (aph), from the Hebrew anger family: anger; it differs from its sibling חֵמָה, heat, fury, rage; עַם (am), from the Hebrew nation family: peoples; it differs from its sibling גּוֹי, a nation with its own land.",
+      "words": [
+        {
+          "strongs": "H205",
+          "hebrew": "אָוֶן",
+          "translit": "ʼâven",
+          "english": "iniquity"
+        },
+        {
+          "strongs": "H6405",
+          "hebrew": "פַּלֵּט",
+          "translit": "pallêṭ",
+          "english": "escape"
+        },
+        {
+          "strongs": "H639",
+          "hebrew": "אַף",
+          "translit": "ʼaph",
+          "english": "anger"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "cast down"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "You count my wanderings. You put my tears into your bottle. Aren’t they in your book?",
+      "understanding": "שִׂימָה דִמְעָתִי בְנֹאדֶךָ, “You count my wanderings. You put my tears into your bottle. Aren’t they in your book?” — From all the nations he comes down to one wet face. נֹד is a going to and fro without a home. Cain was sent to live in a land with that name (Genesis 4:16), and David’s life had turned into it: his house, then Samuel’s, then Nob, then this. He says that God has kept the tally. The enemy counted his steps to catch him, and God counted them because they were his. Then the ear is given something that English cannot keep. ‘My wandering’ is נֹדִי, and ‘your bottle’ is נֹאדֶךָ, and the two sound almost alike, as if there were a place exactly his shape. A נֹאד is a skin for wine or milk or water. As a boy David had gone to Saul with one of them on the donkey (1 Samuel 16:20). You put into it what you mean to keep, on a journey where every drop matters. The middle line can also be heard as a request, ‘put my tears in your skin’, for that is the form of the verb. He asks for it, and then he remembers that it has been done already: aren’t they in Your book? Nothing here says why he had to weep, or for how long. It says that not one of the tears has fallen where God was not looking. You may have cried in a car, or in a hospital toilet with the tap running, and told nobody. It is written down. סָפַר (saphar), count and סֵפֶר (sepher), book: two members of the Hebrew book family meet here; דִּמְעָה (dimah), from the Hebrew mourn family: tears; it differs from its sibling בְּכִי, weeping, tears.",
+      "words": [
+        {
+          "strongs": "H5608",
+          "hebrew": "סָפַר",
+          "translit": "çâphar",
+          "english": "count"
+        },
+        {
+          "strongs": "H5112",
+          "hebrew": "נוֹד",
+          "translit": "nôwd",
+          "english": "wanderings"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "put"
+        },
+        {
+          "strongs": "H1832",
+          "hebrew": "דִּמְעָה",
+          "translit": "dimʻâh",
+          "english": "tears"
+        },
+        {
+          "strongs": "H4997",
+          "hebrew": "נֹאד",
+          "translit": "nôʼd",
+          "english": "bottle"
+        },
+        {
+          "strongs": "H5612",
+          "hebrew": "סֵפֶר",
+          "translit": "çêpher",
+          "english": "book"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Then my enemies shall turn back in the day that I call. I know this, that God is for me.",
+      "understanding": "זֶה יָדַעְתִּי כִּי אֱלֹהִים לִי, “Then my enemies shall turn back in the day that I call. I know this, that God is for me.” — ‘Then’ is a word for something that has not come yet. The enemies are still in front of him, and he can see the day when they will be showing their backs. It will be the day he calls. Verse 3 had ‘the day I am afraid’, and here is ‘the day I call’, and it was one and the same day all along. After that he puts his foot on the one thing he is sure of. ‘This I know.’ He does not claim to know when he will leave Gath, or how, or what the king will say to his servants in the next hour. He knows a sentence of three words: אֱלֹהִים לִי, ‘God, for me’. The little word לִי has been in the psalm before. The many fight ‘against me’, and what can flesh do ‘to me’? In Hebrew it is לִי both times. Now it stands beside the name of God and everything has changed hands. Paul will write to people who were facing hunger and the sword, “If God is for us, who can be against us?” (Romans 8:31), and he points to God’s own Son as the proof. David had less to go on than you have, and he staked his life on it. אֹיֵב (oyeb), from the Hebrew enemy family: enemies; it differs from its sibling צַר, a foe, an adversary; שׁוּב (shub), from the Hebrew return family: turn back; it differs from its sibling סָבַב, to turn around, go around, surround; יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, time, season; יָדַע (yada), from the Hebrew know family: know; it differs from its sibling נָכַר, to look intently, recognize, take notice of.",
+      "words": [
+        {
+          "strongs": "H227",
+          "hebrew": "אָז",
+          "translit": "ʼâz",
+          "english": "Then"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "turn back"
+        },
+        {
+          "strongs": "H268",
+          "hebrew": "אָחוֹר",
+          "translit": "ʼâchôwr",
+          "english": "back"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "call"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "In God, I will praise his word. In Yahweh, I will praise his word.",
+      "understanding": "בַּיהוָה אֲהַלֵּל דָּבָר, “In God, I will praise his word. In Yahweh, I will praise his word.” — יְהֹוָה, from the god-names family: Yahweh. The refrain has come round again, and it has grown. In verse 4 it was one line, and now it is two. The first line is the old one, except that ‘his’ has dropped away in the Hebrew: it is simply דָּבָר, ‘a word’, as though there were only one worth speaking of. The second says the same thing with one change, and the change is the Name. Everywhere else in this psalm David has said אֱלֹהִים, ‘God’, as a Philistine could also have said of his own gods. Here for the only time he says ‘Yahweh’. That is the name by which God had bound Himself to Israel, and he is saying it inside the walls of a city that belongs to Dagon’s people. It was the name he had shouted at their champion in the valley (1 Samuel 17:45). He says it more quietly now. When you are far from every place where God’s name is spoken with love, in a ward or a cell or an office where it is only a swear word, you can still say it, and praise the word that came with it. הָלַל (halal), from the Hebrew praise family: praise; it differs from its sibling יָדָה, to praise, to give thanks, to confess openly; דָּבָר (dabar), from the Hebrew word family: word; it differs from its sibling מִלָּה, a word, a speech, an utterance.",
+      "words": [
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H1984",
+          "hebrew": "הָלַל",
+          "translit": "hâlal",
+          "english": "praise"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "word"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "I have put my trust in God. I will not be afraid. What can man do to me?",
+      "understanding": "מַה יַּעֲשֶׂה אָדָם לִי, “I have put my trust in God. I will not be afraid. What can man do to me?” — Verse 4 said that he would not be afraid and asked what flesh could do. This says it once more, and the reader who thinks that he has already dealt with it has perhaps never been afraid for very long. Fear does not stay answered. You settle it at breakfast and it is back at noon, and you say the same true thing to it again. One word is new. The opponent began the psalm as אֱנוֹשׁ, became בָּשָׂר, and now is אָדָם, the creature made from the ground. He has not grown stronger with each new name. There is an honest answer to David’s question, and Jesus gave it to His friends: men can “kill the body, and after that have no more that they can do” (Luke 12:4). That is a great deal. It is also the end of the list. Christians were soon singing this question themselves, from another psalm where it stands almost word for word (Psalm 118:6), and some of those who sang it had lost their houses for it and knew people in chains. בָּטַח (batach), from the Hebrew believe family: trust; it differs from its sibling אֱמוּנָה, firmness, steadiness, faithfulness; יָרֵא (yare), from the Hebrew fear family: afraid; it differs from its sibling פָּחַד, to tremble, to be startled with dread; עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling בָּרָא, to create; אָדָם (adam), from the Hebrew man family: man; it differs from its sibling אֱנוֹשׁ, man, men.",
+      "words": [
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H982",
+          "hebrew": "בָּטַח",
+          "translit": "bâṭach",
+          "english": "trust"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "afraid"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "man"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "Your vows are on me, God. I will give thank offerings to you.",
+      "understanding": "עָלַי אֱלֹהִים נְדָרֶיךָ, “Your vows are on me, God. I will give thank offerings to you.” — He speaks to God again, and stays with Him to the end. ‘Your vows’ are the ones David has made to Him; they are called God’s because once a vow is spoken it is not yours any more. And they are ‘on me’. That small word has had a bad time in this psalm, for in verse 5 all their thoughts were ‘against me’, and it is the same עָלַי. Two weights are resting on him, what men mean to do to him and what he has promised to God, and he has decided which of them he will carry. שָׁלַם is to make a thing whole, and so to pay what is owing. What he owes is a תּוֹדָה, a thank offering, with its bread and its meat, to be eaten the same day in company (Leviticus 7:12-15). You cannot do that alone, and not in Gath. So the promise has a homecoming folded inside it. He is planning a meal with friends in the house of God, and as far as we can tell from the title he is still under guard. Do not read a bargain into it. Nothing he offers is given to buy his freedom; it is thanks, and thanks comes after. נֶדֶר (neder), from the Hebrew vow family: vows; it differs from its sibling נָדַר, to vow; שָׁלַם (shalam), from the Hebrew whole family: give; it differs from its sibling שָׁלֵם, whole, complete, full; תּוֹדָה (todah), from the Hebrew praise family: thank offerings; it differs from its sibling הָלַל, to praise, to boast of, to celebrate.",
+      "words": [
+        {
+          "strongs": "H5088",
+          "hebrew": "נֶדֶר",
+          "translit": "neder",
+          "english": "vows"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H7999",
+          "hebrew": "שָׁלַם",
+          "translit": "shâlam",
+          "english": "give"
+        },
+        {
+          "strongs": "H8426",
+          "hebrew": "תּוֹדָה",
+          "translit": "tôwdâh",
+          "english": "thank offerings"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "For you have delivered my soul from death, and prevented my feet from falling, that I may walk before God in the light of the living.",
+      "understanding": "לְהִתְהַלֵּךְ לִפְנֵי אֱלֹהִים בְּאוֹר הַחַיִּים, “For you have delivered my soul from death, and prevented my feet from falling, that I may walk before God in the light of the living.” — It is spoken as something finished: ‘you have delivered’. Either he is out by now, or he is so sure of God that he can talk of tomorrow in yesterday’s tense. The second line is really a question in the Hebrew, ‘have You not kept my feet from being pushed over?’ It begins with the same word as ‘Aren’t they in your book?’ and expects the same yes. Those are the feet whose heels were being watched in verse 6. דְּחִי is a shove, and only one other verse has the word, in a psalm that seems to be singing this one over again: “For you have delivered my soul from death, my eyes from tears, and my feet from falling.” (Psalm 116:8). Then David says what he was rescued for. It was more than staying alive. He wants to walk up and down in the presence of God, as Abraham was told to do (Genesis 17:1), out in the open where living people are. For a man who has been hiding, and pretending to be someone else, that is a great deal to ask. ‘The light of the living’ is daylight first of all, the ordinary sun on the road out of Gath. Jesus took up words very like these and gave them a longer reach: “He who follows me will not walk in the darkness, but will have the light of life.” (John 8:12). נָצַל (natsal), from the Hebrew salvation family: delivered; it differs from its sibling יָשַׁע, to save, to deliver, to bring to safety; נֶפֶשׁ (nephesh), soul and חַי (chay), living: two members of the Hebrew life family meet here; מָוֶת (maveth), from the Hebrew death family: death; it differs from its sibling מוּת, to die; אוֹר (or), from the Hebrew darkness family: light; it differs from its sibling חֹשֶׁךְ, darkness.",
+      "words": [
+        {
+          "strongs": "H5337",
+          "hebrew": "נָצַל",
+          "translit": "nâtsal",
+          "english": "delivered"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        },
+        {
+          "strongs": "H4194",
+          "hebrew": "מָוֶת",
+          "translit": "mâveth",
+          "english": "death"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "feet"
+        },
+        {
+          "strongs": "H1762",
+          "hebrew": "דְּחִי",
+          "translit": "dᵉchîy",
+          "english": "falling"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "walk"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H216",
+          "hebrew": "אוֹר",
+          "translit": "ʼôwr",
+          "english": "light"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "living"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Open Mouths",
+      "verseRef": "v. 1-2",
+      "image": "A man sits on the ground inside a city gate with spears on both sides of him. More people keep arriving to see. They lean over one another to look, and he can hear them breathing. Nobody has touched him for a while. From where he sits he sees mostly chins and teeth.",
+      "meaning": "David’s verb is the panting of something that wants to be fed. He does not tell God that he is managing. He says that they are many and high up, and that he would like some mercy."
+    },
+    {
+      "title": "The Skin on the Saddle",
+      "verseRef": "v. 8",
+      "image": "A traveller’s water skin, dark with use, hangs from a peg inside a tent. Someone takes it down and holds the neck open with two fingers. He is bending over a sleeper who has been crying, and he is very careful. When He has finished He ties it shut, and opens a book, and writes a line.",
+      "meaning": "Nobody keeps in a skin what he means to throw away. The psalm does not say that the crying was quickly over. It says who had been there, and that He thought it worth the keeping."
+    },
+    {
+      "title": "Three Small Words on a Wall",
+      "verseRef": "v. 9-11",
+      "image": "The gate of Gath had scratches on it by evening, and the guards took them for a madman’s scribble. Imagine that you could read them. They run crookedly down the wood, and under all the loops there is one line that is quite straight: God, for me.",
+      "meaning": "This is a picture and not a report, for nobody recorded what he scratched. But both things were true at once, the raving outside and the sentence inside. Faith is sometimes hidden under behaviour that no one would call brave."
+    },
+    {
+      "title": "Out Into the Morning",
+      "verseRef": "v. 13",
+      "image": "The road climbs from the plain towards the hills of Judah. A man is walking on it by himself. His beard is still dirty. He keeps looking round, and there is nobody behind him. The sun has come up in his face, and after a while he stops looking round and starts to walk like someone who has been asked to come along.",
+      "meaning": "He asked to walk before God in the light. Rescue is for that. The One who counted his wanderings now has a companion on the road, and it makes no difference that the next stop is a cave."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Title",
+        "body": "A poem by David, from the time when the Philistines had hold of him in Gath."
+      },
+      {
+        "label": "Mouths Wide Open (v. 1-2)",
+        "body": "To God: a plea for mercy, because men are panting after him all day long."
+      },
+      {
+        "label": "The Day I Am Afraid (v. 3-4)",
+        "body": "Trust is placed in God in the middle of the fear, and the refrain is sung for the first time."
+      },
+      {
+        "label": "Watched Heels (v. 5-7)",
+        "body": "Twisted words, hidden watchers, and an appeal to God to bring the violent down."
+      },
+      {
+        "label": "Counted Tears (v. 8-11)",
+        "body": "God has kept the record, God is for him, and the refrain comes back with the name Yahweh in it."
+      },
+      {
+        "label": "Light (v. 12-13)",
+        "body": "Vows to be paid, a life delivered, and a walk before God among the living."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What the Story Leaves Out",
+        "paragraphs": [
+          "First Samuel gives this visit six verses, and from the outside it is close to comic. The most famous soldier in Israel dribbles into his beard and scratches at a door, and a king asks irritably whether he looks short of madmen. If that were all we had, we would know how David got away and nothing about what it was like. The narrator allows himself one glance within: he was very afraid.",
+          "The psalm is the inside of the same hour. The man with spit on his chin was praying. He was counting his enemies, telling God that his words were being twisted, taking hold of a promise and losing his grip and taking hold of it again. You would not have guessed it to look at him. It is a good thing to remember about the people you pass, and about yourself on the days when you are not at all proud of how you are getting through. The psalm neither praises the trick nor blames it. It gives the credit for his life to God.",
+          "He was also there by his own choice, for nobody had driven him to Gath in particular. He had run to the wrong place because he was frightened. God did not wait for him to get back to the right side of the border before He began to count the tears."
+        ]
+      },
+      {
+        "heading": "Afraid, and Not Afraid",
+        "paragraphs": [
+          "‘When I am afraid, I will trust’, says verse 3. ‘I will trust, I will not be afraid’, says verse 4. Preachers sometimes make these into two grades of believer, a lower and a higher. David says both in one breath, and then in verse 5 he goes back to describing his enemies, and in verse 11 he has to say it over again. It is less like climbing a stair than like leaning on a door that someone is pushing from the other side.",
+          "What he leans on is a word. Three times he praises it, and each time the trust follows close behind. This is worth copying, because an anxious mind will not usually obey if it is simply told to stop. It needs something to be occupied with. David gave his something that God had said. He did not do it by thinking less of the danger. He thought more of the promise, aloud, as often as the fear came round. For some people fear is also an illness of the body, and they will need a doctor’s help as well as a psalm. There is no shame in it, and verse 3 belongs to them quite as much as to anyone."
+        ]
+      },
+      {
+        "heading": "Two Sets of Records",
+        "paragraphs": [
+          "Somebody is keeping a file on David. They have his words, with alterations, and the times of his coming and going, and a list of plans. Verses 5 and 6 could be written today by anyone who has lived under a violent husband or an unjust government. It is dreadful to be known so well by people who wish you harm.",
+          "Then in verse 8 it turns out that there are two files. God has been counting as well. In His are the miles, and the tears, which the others had not thought worth recording. Job in his worst hour was afraid of exactly this, that God was numbering his steps in order to hold them against him (Job 14:16-17). David has found the count to be on his side. The same All-seeing eye that a guilty man might dread is the best news a hunted man could be given.",
+          "The psalm does not promise that every watcher will be stopped in time. The priests of Nob died for a loaf of bread and a sword, and David would weep about that too. It promises that nothing done to God’s people in the dark has gone unrecorded, and that the book is in the hands of someone who is for them."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: So That With Good Courage We Say",
+      "paragraphs": [
+        "The letter to the Hebrews was sent to Christians who had already paid something for their faith. They had been insulted in public and had stood by others who were; they had “joyfully accepted the plundering of your possessions” (Hebrews 10:34). Near the end the writer tells them to be content with what they have, and gives a reason: “for he has said, ‘I will in no way leave you, neither will I in any way forsake you.’” (Hebrews 13:5). Then he puts an answer into their mouths, “So that with good courage we say, ‘The Lord is my helper. I will not fear. What can man do to me?’” (Hebrews 13:6). He is quoting Psalm 118:6, not this psalm. But it is the same cry, and it is made in the same way. First God says something. Then, on the strength of it, a frightened person says something back. That is verse 4 and verse 10, where the word is praised before the question is asked.",
+        "Those readers could have told you what man can do. He can take the furniture, and he can take you. The letter has just reminded them of believers who were tortured and sawn apart, as well as of those who escaped the sword (Hebrews 11:34-37). It does not say that man can do nothing. It says that he cannot part you from the One who has promised to stay. And the letter knows of someone who prayed from inside the grip, “with strong crying and tears to him who was able to save him from death” (Hebrews 5:7). The New Testament does not quote Psalm 56 of Jesus. Yet He too was seized, His words were twisted at His trial, and He wept. He was heard, and He went through death to the other side of it. So when you say ‘God is for me’, you are saying it in the company of One who has been where flesh can do its worst, and who came back alive."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "swallow me up",
+      "hebrew": "שָׁאַף",
+      "translit": "shâʼaph",
+      "strongs": "H7602",
+      "verses": "v. 1-2",
+      "insight": "Strong's: “to inhale eagerly; figuratively, to cover; by implication, to be angry; also to hasten” It is a word about breath before it is a word about eating. A woman in labour gasps with it (Isaiah 42:14), and the sun, in Ecclesiastes, goes panting back to the place where it rises (Ecclesiastes 1:5). One psalmist turns it to the best use of all: “I opened my mouth wide and panted, for I longed for your commandments.” (Psalm 119:131). So the word is neither good nor bad. It tells you how much somebody wants something. David’s enemies want him with their mouths open, and he will meet the same verb again in the next psalm (Psalm 57:3). There is an old comfort for people who are hunted like this. He who is panted after by men has a God who is not out of breath."
+    },
+    {
+      "english": "trust",
+      "hebrew": "בָּטַח",
+      "translit": "bâṭach",
+      "strongs": "H982",
+      "verses": "v. 3-4, 11",
+      "insight": "Strong's: “figuratively, to trust, be confident or sure” בָּטַח (batach), from the Hebrew believe family: trust; it differs from its sibling אָמַן, to be firm, trustworthy. Everyone leans on something, and Hebrew uses this word for all of it, wise or foolish. The Assyrian officer stood under the wall of Jerusalem and asked with a sneer, “What confidence is this in which you trust?” (2 Kings 18:19), and went on to call Egypt a reed that runs into the hand of anyone who leans on it. That is the test of trust: what happens when the weight goes on? In this psalm it is first something David says that he will do, ‘I will put my trust in you’, and by the next verse he speaks of it as done. He uses it three times and each time fear is standing next to it."
+    },
+    {
+      "english": "bottle",
+      "hebrew": "נֹאד",
+      "translit": "nôʼd",
+      "strongs": "H4997",
+      "verses": "v. 8",
+      "insight": "Strong's: “a (skin or leather) bag (for fluids)” Do not think of glass. It is the whole skin of an animal, sewn up and tied at the neck. Jael opened one to give Sisera milk (Judges 4:19), and the men of Gibeon showed Joshua some that were “old, torn-up and bound up” (Joshua 9:4) to make him think that they had come a long way. One psalmist says that he himself has become like one, shrivelled in the smoke (Psalm 119:83). It belongs to people who travel. That is why it suits this verse so well, because the line before is about David’s wanderings. God has not been waiting at the far end of the journey with a jar on a shelf. He has the travelling sort."
+    },
+    {
+      "english": "count",
+      "hebrew": "סָפַר",
+      "translit": "çâphar",
+      "strongs": "H5608",
+      "verses": "v. 8 (its noun is ‘book’ in the same verse)",
+      "insight": "Strong's: “properly, to score with a mark as a tally or record, i.e. (by implication) to inscribe, and also to enumerate; intensively, to recount, i.e. celebrate” סָפַר (saphar), from the Hebrew book family: count; it differs from its sibling כָּתַב, to write, to engrave, to record in writing. The verb gives Hebrew its word for a book, so ‘You count’ and ‘your book’ are two ends of one line. Abram was told to go outside and “count the stars, if you are able to count them” (Genesis 15:5), and of course he could not. God can: “He counts the number of the stars. He calls them all by their names.” (Psalm 147:4). The verse before that one says that He “heals the broken in heart” (Psalm 147:3). It is the same God doing the same sort of thing. He can number what is far too many for us, and He gives His attention to what is far too small for anyone else, such as the nights a fugitive has slept badly."
+    },
+    {
+      "english": "light",
+      "hebrew": "אוֹר",
+      "translit": "ʼôwr",
+      "strongs": "H216",
+      "verses": "v. 13",
+      "insight": "Strong's: “illumination or (concrete) luminary (in every sense, including lightning, happiness, etc.)” אוֹר (or), from the Hebrew darkness family: light; it differs from its sibling חֹשֶׁךְ, darkness. ‘The light of the living’ is a rare phrase. Elihu uses it to Job, when he says that God brings a man back from the pit “that he may be enlightened with the light of the living” (Job 33:30). To see the light is to be alive, and the dead do not see it. David wants to go on seeing the sun, and there is nothing unspiritual in that; “Truly the light is sweet” (Ecclesiastes 11:7). But he has joined it to walking ‘before God’, and then it becomes more than the sun. John opens his Gospel with the same two words together: “In him was life, and the life was the light of men.” (John 1:4). What David prayed for one morning has turned out to have a face."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "This is a psalm for people who are doing two things at once, being afraid and trusting God. The Spirit does not ask you to give up the one before you begin the other. He may ask you some things about how you are living with both.",
+    "items": [
+      {
+        "title": "The Mask You Wore to Get Out",
+        "body": "David got through Gath by pretending to be what he was not, and while he did it he was telling God the truth. Perhaps there is somewhere you go each week in a disguise: cheerful, or stupid, or hard, because you do not feel safe there. God is not deceived by it, and He is not disgusted by it. What are you really saying under it, and have you said that to Him? Is it time to ask someone to help you to leave?"
+      },
+      {
+        "title": "The Tears Nobody Entered",
+        "body": "Families keep records of births and weddings and leave the crying out. There may be a grief of yours that was never mentioned again, because it was awkward, or long ago, or because other people had it worse. Which one comes to mind now? Can you believe that it is in the book, with the date? What would you want to say to the One who wrote it there?"
+      },
+      {
+        "title": "What Do You Know?",
+        "body": "‘This I know’, said David, with a great many things that he did not know pressing in on him. Make the two lists in your mind. Which of them do you spend more time with? If you were allowed only one line in the first list, could you write there that God is for you? If you cannot yet, will you tell Him honestly what makes it hard to believe?"
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Three Words for Him",
+        "body": "David’s enemy is mortal man, then flesh, then a son of the ground. Think of the person whose opinion frightens you most. What do you call them in your head? Is it a name that is bigger than the truth?"
+      },
+      {
+        "title": "Whose Words Are Being Twisted?",
+        "body": "David suffered from people who bent what he said. Before you count yourself among the sufferers, go back over the last argument you retold to a friend. Did you repeat the other person’s sentence as they said it, or as it felt?"
+      },
+      {
+        "title": "Promises Made at the Gate",
+        "body": "‘Your vows are on me.’ What did you tell God that you would do if He got you through: the operation, the exam, the court date, the lost child found? Were you got through? Has it been paid?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Verse 3 in Your Pocket",
+        "body": "Copy out verse 3 on a slip of paper and carry it for a week in the pocket your hand goes into when you are nervous. Each time you are afraid, name the fear to God in half a sentence, and then say the verse with one breath in and one breath out. Do not judge the prayer by whether you feel calmer. At the end of the week write on the back of the slip the days when you used it. Those were days of trust, and you may have thought that they were only days of fear."
+      },
+      {
+        "title": "A Page for the Book",
+        "body": "Draw a line down a sheet of paper. On the left put your wanderings: the houses, jobs, hospitals and towns you have had to move through, in order. On the right, against each, put what you wept over there, if you did. It need only be a word. When it is finished read verse 8 over it and let God have it. If some of it is too heavy to look at alone, ask a trusted friend or a counsellor to sit beside you while you write, or leave that line empty. He has the whole of it already."
+      }
+    ]
+  },
+  "prayerReflection": "“God, be merciful to me. There are mouths open all round me, and it goes on all day. I am afraid. I am telling You so on the very day that it is true, and today I put my weight on You. I praise what You have said, though I cannot see it yet. You have heard what I really said, before they bent it. You know who is watching my heels, and I ask You to watch them better. Do not let wickedness be anyone’s way out. Bring down what has climbed too high, and let me leave it in Your hands. You have counted every place I have had to leave. Keep my tears in Your skin; I had thought that they were wasted. This I know, Yahweh: You are for me. What can flesh do to me? It can do much, but it cannot take me from You. My promises to You are still on me, and I will pay them with thanks, at a table, among friends. Lord Jesus, You were seized, and Your words were twisted, and You wept, and death could not keep its hold. Hold my feet when I am pushed. Let me walk in front of You without a disguise, in the light of the living, today and when the last night is over. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "‘Isn’t This David?’",
+      "ref": "1 Samuel 21:10-12",
+      "relatedVerses": "v. 1-5",
+      "summary": "David crosses into Philistine country to be safe from Saul, and the servants of Achish know him before he can say a word. They call him “the king of the land” (1 Samuel 21:11), which he is not yet, and they quote the song about his ten thousands, which in Gath meant ten thousand of their own dead. What had been sung in his honour is now the evidence against him. He turned their words over in his heart and was very much afraid. That is the day verse 3 is talking about, and the king who asked for a madman to be taken out of his sight had no idea what he was hearing the end of."
+    },
+    {
+      "title": "Tears on His Feet",
+      "ref": "Luke 7:36-50",
+      "relatedVerses": "v. 8",
+      "summary": "A woman whom the whole town called a sinner came in behind Jesus at a dinner and wept until His feet were wet. The host saw it and thought that it proved Jesus could not be a prophet. Jesus had been keeping count. He told Simon, item by item, what she had done since He came in, “she has wet my feet with her tears” (Luke 7:44), and what Simon had left undone. No one else at that table had thought her crying was worth a mention. He sent her away forgiven and in peace. If you wonder what the God of verse 8 looks like when He is keeping someone’s tears, look at Him here."
+    }
+  ]
+}
