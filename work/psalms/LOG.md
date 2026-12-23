@@ -23,3 +23,6 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 2026-12-23 Pilot: 1 and 3 written and reviewed (benchmark: Psalm 3). 22 and 23 written, in review. 26 bare family meanings sharpened. The brief gained:
   no closing line on every note, banned stock phrases, no implied blame for a sufferer, mark every change of address. Wave 1 launched, five writers.
 - 2026-12-23 Pilot finished: 1, 3, 22, 23 reviewed and sent to the owner as PDFs (`build/preview-pdf.cjs`).
+- 2026-12-23 The 5-hour limit cut off six agents at once (12 finished, 25 drafted; all saved). Wave 2 writing had overlapped Wave 1 reviews.
+  From now: at most 4 agents, and a wave is second-read before the next is written. About 8-10 more limits for the book.
+  Resumed: reviews of 6-9, 10-14, 17-18, and a new one for 27 and 30.
