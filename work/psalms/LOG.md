@@ -32,6 +32,8 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 55:17: the Hebrew can also be heard as ‘and he heard’; the note does not say so.
 - 56:7: read as a question (‘Shall they escape’). Some translations correct the verb to ‘weigh out’ or ‘repay’; the note does not say so.
 - 68:22: the study reads God as bringing back the enemies, against the ‘you’ the WEB supplies, and says so.
+- 81:5: the unknown language is read as Egyptian; many modern versions hear God’s own voice. The note gives both.
+- 82:1, 6: the ‘gods’ are read as human judges (John 10:35); many careful scholars hold that they are heavenly beings. The study states that view and answers it.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
