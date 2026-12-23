@@ -3209,12 +3209,20 @@
           "sense": "To be evil, to do harm, to treat badly; to be displeasing.",
           "anchor": "Genesis 19:7",
           "en": "act so wickedly",
-          "other": {
-            "en": [
-              "breaks"
-            ],
-            "gloss": "to break, to shatter (spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "breaks"
+              ],
+              "gloss": "to break, to shatter (spelled the same way)"
+            },
+            {
+              "en": [
+                "break"
+              ],
+              "gloss": "to break, to shatter"
+            }
+          ]
         },
         {
           "strongs": "H2154",
@@ -5232,7 +5240,13 @@
           "strongs": "H5258",
           "sense": "נָסַךְ (nasakh) — to pour out, especially a drink offering; to cast metal.",
           "anchor": "2 Samuel 23:16",
-          "en": "poured"
+          "en": "poured",
+          "other": {
+            "en": [
+              "set"
+            ],
+            "gloss": "to install, to set in office"
+          }
         }
       ]
     },
@@ -6731,7 +6745,15 @@
           "strongs": "H2505",
           "sense": "To divide, to share out, to apportion — also to divide forces for battle.",
           "anchor": "Genesis 14:15",
-          "en": "divided"
+          "en": "divided",
+          "other": {
+            "en": [
+              "flatter",
+              "flatters",
+              "smooth"
+            ],
+            "gloss": "to make smooth, to flatter"
+          }
         },
         {
           "strongs": "H1334",
@@ -10067,6 +10089,13 @@
                 "fools"
               ],
               "gloss": "to act like a madman, to be made to look a fool (the same letters)"
+            },
+            {
+              "en": [
+                "arrogant",
+                "boastful"
+              ],
+              "gloss": "to boast"
             }
           ]
         },
@@ -12161,7 +12190,15 @@
           "strongs": "H5749",
           "sense": "To testify, to warn solemnly — to bear witness, protest.",
           "anchor": "Genesis 43:3",
-          "en": "solemnly warned"
+          "en": "solemnly warned",
+          "other": {
+            "en": [
+              "stand upright",
+              "upholds",
+              "uphold"
+            ],
+            "gloss": "to stand firm, to hold up"
+          }
         },
         {
           "strongs": "H5715",
@@ -12525,7 +12562,14 @@
           "strongs": "H3245",
           "sense": "יָסַד (yasad) — to lay a foundation, to found.",
           "anchor": "Ezra 3:10",
-          "en": "foundation"
+          "en": "foundation",
+          "other": {
+            "en": [
+              "take counsel",
+              "conspired"
+            ],
+            "gloss": "to sit together in council"
+          }
         },
         {
           "strongs": "H3247",
