@@ -5568,12 +5568,21 @@
           "sense": "To kindle, to burn, to blaze; to consume.",
           "anchor": "Exodus 3:2",
           "en": "burned",
-          "other": {
-            "en": [
-              "graze"
-            ],
-            "gloss": "to let cattle graze, to eat a field bare"
-          }
+          "other": [
+            {
+              "en": [
+                "graze"
+              ],
+              "gloss": "to let cattle graze, to eat a field bare"
+            },
+            {
+              "en": [
+                "senseless",
+                "brutish"
+              ],
+              "gloss": "to be brutish, as dull as cattle (a verb spelled the same way)"
+            }
+          ]
         },
         {
           "strongs": "H7004",
@@ -6493,6 +6502,12 @@
                 "calve"
               ],
               "gloss": "to bring to birth"
+            },
+            {
+              "en": [
+                "had formed"
+              ],
+              "gloss": "to bring forth in labour, to give birth"
             }
           ]
         },
@@ -7413,6 +7428,13 @@
                 "stay all night"
               ],
               "gloss": "to lodge, to stay the night"
+            },
+            {
+              "en": [
+                "rest",
+                "will rest"
+              ],
+              "gloss": "to lodge, to stay the night"
             }
           ]
         },
@@ -7536,6 +7558,12 @@
                 "cleared"
               ],
               "gloss": "to clear a space, to make ready"
+            },
+            {
+              "en": [
+                "passed away"
+              ],
+              "gloss": "to turn away, to decline, as a day does"
             }
           ]
         },
@@ -8039,14 +8067,23 @@
           "sense": "מוּל (mul) — to cut short, circumcise; the covenant sign, and figuratively the cutting away of a hard heart.",
           "anchor": "Genesis 17:10",
           "en": "circumcised",
-          "other": {
-            "en": [
-              "blunt",
-              "made blunt"
-            ],
-            "gloss": "to cut off, to cut short",
-            "not": "to circumcise"
-          }
+          "other": [
+            {
+              "en": [
+                "blunt",
+                "made blunt"
+              ],
+              "gloss": "to cut off, to cut short",
+              "not": "to circumcise"
+            },
+            {
+              "en": [
+                "withered"
+              ],
+              "gloss": "to be cut down",
+              "not": "to circumcise"
+            }
+          ]
         },
         {
           "strongs": "H6190",
@@ -8756,12 +8793,20 @@
           "sense": "To pray, to intercede — to plead a case before God for someone.",
           "anchor": "Genesis 20:7",
           "en": "pray",
-          "other": {
-            "en": [
-              "think"
-            ],
-            "gloss": "to judge or expect, a rare sense of the verb"
-          }
+          "other": [
+            {
+              "en": [
+                "think"
+              ],
+              "gloss": "to judge or expect, a rare sense of the verb"
+            },
+            {
+              "en": [
+                "executed judgment"
+              ],
+              "gloss": "to step in and judge, another sense of the verb"
+            }
+          ]
         },
         {
           "strongs": "H6279",
@@ -10255,6 +10300,12 @@
               ],
               "gloss": "to boast",
               "not": "to praise, to celebrate"
+            },
+            {
+              "en": [
+                "mad"
+              ],
+              "gloss": "to rage, to act like a madman"
             }
           ]
         },
@@ -12303,7 +12354,13 @@
           "strongs": "H4294",
           "sense": "A staff, a rod; a branch; a tribe.",
           "anchor": "Genesis 38:18",
-          "en": "staff"
+          "en": "staff",
+          "other": {
+            "en": [
+              "supplies"
+            ],
+            "gloss": "a staff, here the ‘staff of bread’, the food a person leans on"
+          }
         },
         {
           "strongs": "H8275",
@@ -13040,7 +13097,15 @@
           "strongs": "H6148",
           "sense": "To give as a pledge; also to mix or share.",
           "anchor": "Nehemiah 5:3",
-          "en": "mortgaging"
+          "en": "mortgaging",
+          "other": {
+            "en": [
+              "mixed",
+              "mingled"
+            ],
+            "gloss": "to mix, to mingle",
+            "not": "to give as a pledge"
+          }
         }
       ]
     },
