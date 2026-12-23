@@ -23,6 +23,9 @@ export const OT = { genesis: 'Gen', exodus: 'Exod', leviticus: 'Lev', numbers: '
 
 /* Hebrew verses that the WEB counts as part of the verse before. */
 const JOINED = new Set(['Num.26.1', '1Sam.21.1', '1Kgs.22.44', '1Chr.12.5']);
+/* A Hebrew verse that the WEB counts as two: the second begins at the word with this id.
+ * Isaiah 63:19 ends with ‘Oh that you would tear the heavens’, which is the WEB’s 64:1. */
+const SPLIT = { 'Isa.63.19': 'H3863' };
 /* A verse the WEB has and this manuscript lacks, taken from its parallel: Nehemiah 7:68 (the horses and mules)
  * stands in other Hebrew copies and in Ezra 2:66, but not in the Leningrad text we check against. */
 const MISSING = { 'Neh.7.67': ['Ezra', 'Ezra.2.66'] };
@@ -69,7 +72,11 @@ function byPosition(texts, book, refs) {
   const flat = [];
   for (const v of verseXml(texts, book)) {
     const words = wordsOf(v[2]);
-    if (JOINED.has(v[1])) flat.at(-1).push(...words); else flat.push(words);
+    if (JOINED.has(v[1])) flat.at(-1).push(...words);
+    else if (SPLIT[v[1]]) {
+      const cut = words.findIndex(w => w.ids.includes(SPLIT[v[1]]));
+      flat.push(words.slice(0, cut), words.slice(cut));
+    } else flat.push(words);
     if (MISSING[v[1]]) {
       const [from, id] = MISSING[v[1]];
       flat.push(wordsOf(verseXml(texts, from).find(x => x[1] === id)[2]));
