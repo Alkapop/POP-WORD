@@ -40,6 +40,9 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 84:9: ‘our shield’ is read as God; the Hebrew parallel leans more to the king than the note says.
 - 89:37: the moon is read as the witness, following the WEB; the Hebrew could mean another witness, and the note does not say so.
 - Psalm 88 (story note): ‘thirty men’ at Jeremiah 38:10 kept from the Hebrew; some translations read ‘three’.
+- 90:5: ‘sleep’ is not read as the sleep of death, though it may be; the note does not say so.
+- 92:10: ‘I am anointed’ follows the WEB; the Hebrew verb is disputed and the note does not say so.
+- 94:20: ‘by statute’ follows the WEB; ‘against statute’ is also possible, and the note does not say so.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
