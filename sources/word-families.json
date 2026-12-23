@@ -3611,7 +3611,17 @@
           "strongs": "H4150",
           "sense": "Appointed time — a fixed meeting or feast.",
           "anchor": "Zechariah 8:19",
-          "en": "feasts"
+          "en": "feasts",
+          "other": [
+            {
+              "en": [
+                "assembly",
+                "places"
+              ],
+              "gloss": "an appointed meeting, or the place of it",
+              "not": "an appointed time"
+            }
+          ]
         },
         {
           "strongs": "H5769",
@@ -4188,7 +4198,8 @@
             },
             {
               "en": [
-                "animal"
+                "animal",
+                "beasts"
               ],
               "gloss": "a wild beast, a living creature"
             }
