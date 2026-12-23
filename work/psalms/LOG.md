@@ -21,6 +21,8 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 16:10: ‘your holy one’ is singular in our Hebrew text; many printed Bibles note a written plural. The study does not mention it.
 - 17:14: the filled belly is read as the worldly men's; a reading as a threat of judgement is left out.
 - 28:8: the note says a few Hebrew copies share the Greek ‘strength of his people’; that rests on web sources, not on texts held here.
+- 24:4: ‘my soul’ kept from our Hebrew text. ‘His soul’ in other copies rests on one published note.
+- 26, prayer: ‘You were counted with sinners so that I need not be gathered with them’ is the study's own application of Luke 22:37 to verse 9; the New Testament does not quote the verse.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
