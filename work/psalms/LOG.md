@@ -34,6 +34,7 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 68:22: the study reads God as bringing back the enemies, against the ‘you’ the WEB supplies, and says so.
 - 81:5: the unknown language is read as Egyptian; many modern versions hear God’s own voice. The note gives both.
 - 82:1, 6: the ‘gods’ are read as human judges (John 10:35); many careful scholars hold that they are heavenly beings. The study states that view and answers it.
+- 84:9: ‘our shield’ is read as God; the Hebrew parallel leans more to the king than the note says.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
