@@ -5867,6 +5867,12 @@
                 "friend"
               ],
               "gloss": "to keep company with, to be a companion"
+            },
+            {
+              "en": [
+                "feed on it"
+              ],
+              "gloss": "to graze on, to eat off"
             }
           ]
         },
@@ -7494,13 +7500,21 @@
           "sense": "פָּנָה (panah) — to turn the face toward, look, set off in a direction.",
           "anchor": "Numbers 21:33",
           "en": "turned",
-          "other": {
-            "en": [
-              "empty",
-              "prepared"
-            ],
-            "gloss": "to clear away, to make a house ready"
-          }
+          "other": [
+            {
+              "en": [
+                "empty",
+                "prepared"
+              ],
+              "gloss": "to clear away, to make a house ready"
+            },
+            {
+              "en": [
+                "cleared"
+              ],
+              "gloss": "to clear a space, to make ready"
+            }
+          ]
         },
         {
           "strongs": "H2015",
