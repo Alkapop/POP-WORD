@@ -19,4 +19,4 @@ You did not write these. You are the last careful reader before people who will 
    Then `sh build/check-draft.sh psalms N` until clean. Touch nothing else.
 5. **The moment a psalm is finished**, write `work/psalms/reviews/psalms-N.md`: what was wrong and what you changed (verse: before → after, in
    brief), then `Doubts:` with anything you did not change and why. The last line is exactly `DONE`. Then start the next psalm.
-6. Report in under 200 words: psalms done, the two or three most serious faults found, doubts for the lead. No praise.
+6. Report in under 200 words: psalms done, the two or three most serious faults found, doubts for the lead. No praise, no model banner.

@@ -2,7 +2,7 @@
  * Shared note composition for OT chapter studies (used by expand-draft.mjs and audit-book.mjs).
  *
  * House style of a verse's understanding note:
- *   <Hebrew phrase>, “<the WEB verse>” — [יְהֹוָה, from the god-names family: Yahweh; ]<note>;
+ *   <Hebrew phrase>, “<the WEB verse>” — [יְהֹוָה, from the god-names family: Yahweh. ]<note>.
  *   <lemma> (<tr>), from the Hebrew <fam> family: <english>; it differs from its sibling <lemma>, <gloss>; …
  * One family clause per tagged word whose Strong's id is a member of a Hebrew family.
  *   - The sibling is chosen: a tag's own `vs` id if given; else a member sharing the root
@@ -228,8 +228,8 @@ export function composeNote(raw, verseText, words, dict, fams) {
   const clauses = familyClauses(words.filter(w => !body0.includes(`${dict[w.strongs].lemma} (`)), dict, fams);
   const body = body0.trim().replace(/[.;]\s*$/, '');
   const asks = /[?!][’”']?$/.test(body);          // a note ending on a question or a cry keeps its own mark
-  const tail = clauses.length ? `${asks ? ' ' : '; '}${clauses.join('; ')}.` : asks ? '' : '.';
-  return `${heb.trim()}, “${embedVerse(verseText)}” — ${yah ? 'יְהֹוָה, from the god-names family: Yahweh; ' : ''}${body}${tail}`;
+  const tail = (asks ? '' : '.') + (clauses.length ? ` ${clauses.join('; ')}.` : '');   // the note ends; then the words
+  return `${heb.trim()}, “${embedVerse(verseText)}” — ${yah ? 'יְהֹוָה, from the god-names family: Yahweh. ' : ''}${body}${tail}`;
 }
 
 /** Prefix a lexicon insight with its Strong's definition (and family clause), unless already done. */

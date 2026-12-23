@@ -80,8 +80,12 @@ Direct, warm, plain, reverent; second person (‘you’, never a personal name);
 night, after a funeral. No clichés, no jokes, no academic hedging. British spelling (honour, grey). Few em dashes.
 Pet phrases to avoid: ‘Notice’, ‘Here is’, ‘sit with that’, ‘not X but Y’, ‘do not hurry past’, ‘three in the morning’, ‘That is the whole …’.
 **150 studies must not sound alike.** Practices and audits are the easiest to repeat: make each one possible only for this psalm.
+- **Many notes should simply stop** when the thing has been said. A polished closing line on every note is the benchmark's one weakness: do not copy it.
+- Banned stock: ‘The Spirit is dealing with…’, audits named ‘The … Check’ (name each after this psalm's own picture), ‘This is a man who…’.
+- **When a sufferer reads it:** never imply that an illness, a loss or an enemy is the reader's punishment unless the psalm says so of its own speaker.
+- Mark each change of address where it happens (3:1 to God, 3:4 about Him, 3:7 to Him again). It is the easiest thing to get wrong.
 
 ## Before you report
 Read each finished study in `content/psalms/chapter-N.json` once as a teacher would: who speaks right? anything untrue, repeated, padded or unkind?
 Then report in under 200 words: psalms done and clean; any reading or historical claim you want checked; ledger swaps; family or
-other-sense requests (id, English, verse). Nothing else.
+other-sense requests (id, English, verse). Nothing else, and no model banner.
