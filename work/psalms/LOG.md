@@ -27,6 +27,7 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 36:1: our copy of the WEB reads ‘An inner sanctuary’ (and so at 2 Samuel 16:23); some online copies read ‘An oracle’. The study quotes our copy and says the Hebrew word means ‘oracle’.
 - 45:6: ‘Your throne, God’ kept, addressed to the king. One older commentary prefers ‘your throne is of God’; the note names that reading and answers it.
 - 48:14: some take the last two words as a musical direction; the study does not say so.
+- 51:18-19: read as David’s own words; some hold these lines were added later, and the study does not say so.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
