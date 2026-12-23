@@ -15,7 +15,11 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 ## For the owner to judge
 - 3:8: ‘your people’ is read as including Absalom's followers. The psalm makes no exception, but does not say so outright.
 
+- 22:16: ‘pierced’ kept (Greek, and a Dead Sea copy); the ‘like a lion’ reading is stated. Scholars still dispute it.
+- 23:6: ‘I will dwell’ kept (Psalm 27:4 and the Greek); the note says that the written vowels give ‘I will come back’.
+
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
 - 2026-12-23 Pilot: 1 and 3 written and reviewed (benchmark: Psalm 3). 22 and 23 written, in review. 26 bare family meanings sharpened. The brief gained:
   no closing line on every note, banned stock phrases, no implied blame for a sufferer, mark every change of address. Wave 1 launched, five writers.
+- 2026-12-23 Pilot finished: 1, 3, 22, 23 reviewed and sent to the owner as PDFs (`build/preview-pdf.cjs`).
