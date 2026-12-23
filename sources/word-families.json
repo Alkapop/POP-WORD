@@ -4538,6 +4538,12 @@
                 "piped"
               ],
               "gloss": "to begin, to open a thing up"
+            },
+            {
+              "en": [
+                "dance"
+              ],
+              "gloss": "to play the pipe, which the WEB reads here as dancing"
             }
           ]
         },
@@ -11997,7 +12003,13 @@
           "strongs": "H6697",
           "sense": "A great rock, a cliff — a solid mass of stone; figuratively God as a firm refuge.",
           "anchor": "Exodus 17:6",
-          "en": "rock"
+          "en": "rock",
+          "other": {
+            "en": [
+              "edge"
+            ],
+            "gloss": "a sharp edge, as of a blade"
+          }
         },
         {
           "strongs": "H5553",
@@ -15622,13 +15634,21 @@
           "sense": "To support one who leans; to lean the hand on.",
           "anchor": "Psalm 3:5",
           "en": "sustains",
-          "other": {
-            "en": [
-              "lay",
-              "laid"
-            ],
-            "gloss": "to lay the hand on, leaning one’s weight"
-          }
+          "other": [
+            {
+              "en": [
+                "lay",
+                "laid"
+              ],
+              "gloss": "to lay the hand on, leaning one’s weight"
+            },
+            {
+              "en": [
+                "lies"
+              ],
+              "gloss": "to lean, to press its whole weight down"
+            }
+          ]
         },
         {
           "strongs": "H8551",

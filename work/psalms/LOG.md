@@ -38,6 +38,8 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 81:5: the unknown language is read as Egyptian; many modern versions hear God’s own voice. The note gives both.
 - 82:1, 6: the ‘gods’ are read as human judges (John 10:35); many careful scholars hold that they are heavenly beings. The study states that view and answers it.
 - 84:9: ‘our shield’ is read as God; the Hebrew parallel leans more to the king than the note says.
+- 89:37: the moon is read as the witness, following the WEB; the Hebrew could mean another witness, and the note does not say so.
+- Psalm 88 (story note): ‘thirty men’ at Jeremiah 38:10 kept from the Hebrew; some translations read ‘three’.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
@@ -52,3 +54,4 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 2026-12-23 09:45 UTC: Wave 2 finished (Psalms 24-41 all second-read). verify --strict clean (1054 quotations), one repeat (WEB text at 2:12 / 18:30), 41 psalms render in Chromium (G3 passed). Wave 3 writers next.
 - 2026-12-23 14:35 UTC: Wave 3 finished (42-58 all second-read). verify --strict clean (1428 quotations), no thin study, 58 psalms render (G3 passed). check-repeats lists 20 ordinary phrases shared across the book: for the whole-book repetition reader. Wave 4 writers next.
 - 2026-12-23 14:55 UTC: Wave 4 finished (59-72 all second-read). verify --strict clean (1742 quotations), no thin study, 72 psalms render (G3 passed), practices searched for risky advice (Psalm 61 fixed by its reviewer; none other). Wave 5 writers next.
+- 2026-12-23 19:45 UTC: Wave 5 finished (73-89 all second-read; 73-77 reviewed again after the session cut). Three second senses added (H2490 ‘dance’, H5564 ‘lies’, H6697 ‘edge’).
