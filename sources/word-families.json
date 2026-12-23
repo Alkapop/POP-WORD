@@ -6381,9 +6381,11 @@
           "en": "melted away",
           "other": {
             "en": [
-              "dissolve"
+              "dissolve",
+              "soften",
+              "softened"
             ],
-            "gloss": "to melt away, to come apart"
+            "gloss": "to melt, to come apart, to grow soft"
           }
         },
         {
@@ -9935,9 +9937,10 @@
           "en": "stronghold",
           "other": {
             "en": [
-              "net"
+              "net",
+              "prison"
             ],
-            "gloss": "a hunting net, the word’s other use",
+            "gloss": "a net or hold one is caught in",
             "not": "a stronghold"
           }
         },
@@ -12443,12 +12446,21 @@
           "sense": "כַּר (kar) — a young ram, a fat lamb.",
           "anchor": "1 Samuel 15:9",
           "en": "lambs",
-          "other": {
-            "en": [
-              "saddle"
-            ],
-            "gloss": "a camel’s basket-saddle (a word spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "saddle"
+              ],
+              "gloss": "a camel’s basket-saddle (a word spelled the same way)"
+            },
+            {
+              "en": [
+                "pastures",
+                "pasture"
+              ],
+              "gloss": "a meadow, a pasture (a word spelled the same way)"
+            }
+          ]
         }
       ]
     },
