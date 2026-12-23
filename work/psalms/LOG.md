@@ -20,6 +20,7 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 7:4: ‘delivered’ kept, following the WEB; many modern versions read ‘plundered’, and the grammar leans that way. The note gives both.
 - 16:10: ‘your holy one’ is singular in our Hebrew text; many printed Bibles note a written plural. The study does not mention it.
 - 17:14: the filled belly is read as the worldly men's; a reading as a threat of judgement is left out.
+- 28:8: the note says a few Hebrew copies share the Greek ‘strength of his people’; that rests on web sources, not on texts held here.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
