@@ -5025,7 +5025,13 @@
           "strongs": "H995",
           "sense": "To discern, to understand — to separate mentally, to see clearly.",
           "anchor": "Genesis 41:33",
-          "en": "discreet"
+          "en": "discreet",
+          "other": {
+            "en": [
+              "feel"
+            ],
+            "gloss": "to notice, to perceive"
+          }
         },
         {
           "strongs": "H2449",
@@ -7970,7 +7976,14 @@
           "strongs": "H4135",
           "sense": "מוּל (mul) — to cut short, circumcise; the covenant sign, and figuratively the cutting away of a hard heart.",
           "anchor": "Genesis 17:10",
-          "en": "circumcised"
+          "en": "circumcised",
+          "other": {
+            "en": [
+              "blunt",
+              "made blunt"
+            ],
+            "gloss": "to cut off, to cut short"
+          }
         },
         {
           "strongs": "H6190",
@@ -9534,12 +9547,20 @@
           "sense": "מָאַס (maas) — to reject, refuse, cast away; to loathe.",
           "anchor": "1 Samuel 8:7",
           "en": "rejected",
-          "other": {
-            "en": [
-              "breaks out"
-            ],
-            "gloss": "to run or ooze (spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "breaks out"
+              ],
+              "gloss": "to run or ooze (spelled the same way)"
+            },
+            {
+              "en": [
+                "vanish"
+              ],
+              "gloss": "to flow away (a verb spelled the same way)"
+            }
+          ]
         },
         {
           "strongs": "H5240",
