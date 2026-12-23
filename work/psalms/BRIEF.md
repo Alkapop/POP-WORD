@@ -83,6 +83,7 @@ Pet phrases to avoid: ‘Notice’, ‘Here is’, ‘sit with that’, ‘not X
 - **Many notes should simply stop** when the thing has been said. A polished closing line on every note is the benchmark's one weakness: do not copy it.
 - Banned stock: ‘The Spirit is dealing with…’, audits named ‘The … Check’ (name each after this psalm's own picture), ‘This is a man who…’.
 - **When a sufferer reads it:** never imply that an illness, a loss or an enemy is the reader's punishment unless the psalm says so of its own speaker.
+- A hard line is not softened by a kinder example: before writing ‘but these were spared’, look for the ones who were not.
 - Mark each change of address where it happens (3:1 to God, 3:4 about Him, 3:7 to Him again). It is the easiest thing to get wrong.
 
 ## Before you report

@@ -4,7 +4,7 @@
  *
  *   node build/worksheet.mjs <bookId> <chapter> [firstVerse-lastVerse]      e.g. psalms 3 · psalms 119 1-88
  *
- * ‘×71/74’ = 71 times in this book, 74 in the whole Hebrew Bible (words tagged with that number, titles included).
+ * ‘×71/74’ = 71 times in this book, 74 in the whole Hebrew Bible (every word tagged with that number, titles and written forms (ketiv) included).
  */
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -22,7 +22,7 @@ const web = JSON.parse(readFileSync(join(ROOT, 'sources', 'bible', `${book}-${ch
 const here = {}, all = {};
 for (const f of readdirSync(join(TEXTS, 'wlc'))) {
   const x = readFileSync(join(TEXTS, 'wlc', f), 'utf8').replace(/<note[\s\S]*?<\/note>/g, '');
-  for (const m of x.matchAll(/<w lemma="([^"]*)"/g)) for (const n of m[1].match(/\d+/g) || []) {
+  for (const m of x.matchAll(/<w [^>]*?lemma="([^"]*)"/g)) for (const n of m[1].match(/\d+/g) || []) {
     all['H' + n] = (all['H' + n] || 0) + 1;
     if (f === OT[book] + '.xml') here['H' + n] = (here['H' + n] || 0) + 1;
   }

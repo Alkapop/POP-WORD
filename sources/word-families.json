@@ -4164,7 +4164,13 @@
           "strongs": "H5315",
           "sense": "Soul, living being — the whole breathing creature or person.",
           "anchor": "Genesis 2:7",
-          "en": "soul"
+          "en": "soul",
+          "other": {
+            "en": [
+              "deadly"
+            ],
+            "gloss": "against one’s very life"
+          }
         },
         {
           "strongs": "H2416",
@@ -7468,12 +7474,20 @@
           "sense": "סָבַב (sabab) — to turn around, go around, surround; to turn something back or about.",
           "anchor": "1 Kings 18:37",
           "en": "turned",
-          "other": {
-            "en": [
-              "surround"
-            ],
-            "gloss": "to go round, to close in on every side"
-          }
+          "other": [
+            {
+              "en": [
+                "surround"
+              ],
+              "gloss": "to go round, to close in on every side"
+            },
+            {
+              "en": [
+                "around"
+              ],
+              "gloss": "to surround, to close in on every side"
+            }
+          ]
         }
       ]
     },
@@ -10126,7 +10140,8 @@
                 "arrogant",
                 "boastful"
               ],
-              "gloss": "to boast"
+              "gloss": "to boast",
+              "not": "to praise, to celebrate"
             }
           ]
         },
@@ -11828,12 +11843,20 @@
           "sense": "To go on foot as a spy; a spy.",
           "anchor": "Genesis 42:9",
           "en": "spies",
-          "other": {
-            "en": [
-              "slandered"
-            ],
-            "gloss": "to go about with tales, to slander"
-          }
+          "other": [
+            {
+              "en": [
+                "slandered"
+              ],
+              "gloss": "to go about with tales, to slander"
+            },
+            {
+              "en": [
+                "slander"
+              ],
+              "gloss": "to go about with the tongue, to slander"
+            }
+          ]
         }
       ]
     },
