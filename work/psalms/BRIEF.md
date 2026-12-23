@@ -98,3 +98,7 @@ other-sense requests (id, English, verse). Nothing else, and no model banner.
 - **A change of speaker** between God, the psalmist and the people, left unmarked or given to the wrong one.
 - **The New Testament section claiming too much:** say when the New Testament does not quote the verse; never make an application sound like its own.
 - **Advice that could hurt:** never tell a reader their trouble may be God against them, and suggest nothing physically unsafe.
+- **‘Only here’, ‘nobody else’, ‘the first time’, ‘nowhere in Scripture’:** search before you say it
+  (`node build/verse.mjs --find "phrase"`). Several such claims were false.
+- **Stock sentences come back book-wide** (‘The New Testament does not quote Psalm …’, ‘in the old Greek translation of the …’,
+  ‘At the end of the week write …’). Say it in words that belong to this psalm.
