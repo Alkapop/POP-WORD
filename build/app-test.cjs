@@ -450,10 +450,12 @@ async function main() {
     await p.click('#btn-music'); await p.waitForSelector('#music-layer.open');
     ok(await p.evaluate(() => location.hash === '#/music'), label + ': the music button opens the panel');
     await p.click('.mu-power');
-    ok(await until(p, () => POPSongs.state().on && POPMusic.sounding()), label + ': the built-in score still plays');
+    ok(await until(p, () => POPSongs.state().on && POPMusic.sounding()), label + ': the built-in flute track still plays');
+    ok(await p.evaluate(() => document.querySelector('.mu-sources [data-mu="built-in"]').textContent === POPMusic.name && POPMusic.name === 'Psalm 42 · flute, original'),
+      label + ': the flute track is named on its button');
     await p.click('.mu-sources [data-mu="songs"]');
     ok(await p.evaluate(() => !POPMusic.sounding() && /No songs yet/.test(document.querySelector('.mu-now').textContent) && document.querySelector('#btn-music').classList.contains('off')),
-      label + ': choosing my songs stops the score and says there are none');
+      label + ': choosing my songs stops the flute and says there are none');
     await p.setInputFiles('.mu-file', [wav('Morning psalm.wav', 2.5, 330), wav('Still waters.wav', 2.5, 440), { name: 'notes.txt', mimeType: 'text/plain', buffer: Buffer.from('no') }]);
     ok(await until(p, () => POPSongs.state().playing && POPSongs.state().current === 'Morning psalm'), label + ': added songs start playing', await state(p));
     ok(await p.evaluate(() => document.querySelectorAll('.mu-track').length === 2 && /notes\.txt/.test(document.querySelector('.mu-note').textContent) && !document.querySelector('#btn-music').classList.contains('off')),
@@ -497,6 +499,18 @@ async function main() {
     await p.keyboard.press('Escape');
     ok(await until(p, () => !POPSongs.isOpen() && !document.documentElement.classList.contains('music-open')), label + ': Escape closes the panel');
     if (base === HTTP) await ctx.setOffline(false);
+    await ctx.close();
+  }
+  {
+    // a reader who saved the old 'POP·WORD score' choice keeps the built-in track, now named
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    await ctx.addInitScript(() => {
+      if (!localStorage.getItem('popword-seeded')) { localStorage.setItem('popword-music-source', 'score'); localStorage.setItem('popword-seeded', '1'); }
+    });
+    const p = await ctx.newPage(); watch(p, 'migrate');
+    await p.goto(FILE + '#/music'); await ready(p); await p.waitForSelector('#music-layer.open');
+    ok(await p.evaluate(() => POPSongs.state().source === 'built-in' && document.querySelector('.mu-sources [data-mu="built-in"]').getAttribute('aria-pressed') === 'true'),
+      'music: a saved score choice becomes the built-in track');
     await ctx.close();
   }
   {
