@@ -54,12 +54,17 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 139:16: the written ‘not’ is followed, as the WEB does; the note names the read form ‘and for him’.
 - 145:13: the נ line is treated as original; scholars are divided, and the note gives the other view one sentence.
 - 149, commentary: the case of Thomas Müntzer and the revolt of 1525 rests on two secondary web sources (one citing Franz Delitzsch). Cut the passage if you want a primary source.
-- 135-141: the paraphrases of Jeremiah, Lamentations, Ezekiel and Hosea were not checked against a text, since those books are not held in English.
 - Introduction: Athanasius’s letter was checked only through search extracts; ‘through David’ (Hebrews 4:7) may mean only ‘in the Psalms’.
 - Final Review: that Books Four and Five answer Psalm 89 is a reader’s hearing; no verse says it.
 - 119: the notes run about 190 words, over the outline’s 130-160.
 - 58, practice ‘In the Public Seats’: praying outside a court could upset a victim; the practice offers doing it at home with someone.
 - 98, practice ‘Clap for Somebody Else’: the examples of good news include a baby and a clear scan; a gentler way out was added.
+
+## Checked before the merge (2026-12-24)
+- Every reference in the Psalms documents to a book with no English text in `sources/bible/` (Jeremiah, Ezekiel, Daniel, Hosea and the
+  rest; 89 distinct references) read beside the WEB from bible-api.com, and the rare-word counts beside them counted in the Hebrew.
+- The claims that rested on web sources were searched again and held: Delitzsch on Müntzer (Psalm 149), the ESV footnote at 28:8,
+  the old Greek at 100 and 102:25, Athanasius’s mirror (excerpts only, not the whole letter).
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.

@@ -1317,4 +1317,6 @@ Master Introduction, all ten chapters and the Final Review are there.
   reader over those changes (27 studies corrected).
 - **Passed:** `check-all.sh` on all books; G3 (150 psalms and the review); G4; G5 (186 of 186). The Psalms book page clipped its first row of numbers to blank stubs; fixed, with a test. First load is as fast
   as before. The app grew from 86 MB to 102 MB.
+- **Before the merge:** 89 references to books with no English text here were read beside the WEB from bible-api.com; three
+  sentences reworded (Psalms 59, 132, 145). `check-all.sh`, G3 on the 27 changed books, G5 and offline saving rechecked.
 - **No tool can check, for the owner to judge:** listed in `work/psalms/LOG.md`, ‘For the owner to judge’.
