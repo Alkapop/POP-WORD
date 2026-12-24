@@ -1,28 +1,31 @@
-/* POP-WORD background music — an original, generative instrumental score
-   synthesized entirely in WebAudio. No audio files, no streaming, nothing
+/* POP-WORD background music — an original instrumental made entirely in WebAudio: a slow warm
+   pad under a flute melody written for this app. No audio files, no streaming, nothing
    copyrighted: it runs fully offline and never repeats exactly.
 
-   Character: reverent and calm — a slow warm pad breathing underneath a
-   sparse, bell-like piano that drifts through a gentle chord progression,
-   bathed in synthesized reverb. Low volume by design, meant to sit under
-   reading, not over it. */
+   Character: reverent and calm — the pad breathes underneath a sparse, breathy flute that
+   drifts through a gentle chord progression, bathed in synthesized reverb. Low volume by
+   design, meant to sit under reading, not over it. */
 window.POPMusic = (function () {
-  var ctx = null, master = null, verb = null, running = false;
+  var ctx = null, master = null, verb = null, noise = null, running = false;
   var timers = [];
   var step = 0;
+  var melodyAt = 0;                  // where the melody was last, so each bar moves on from it
+  var BAR = 7.5;                     // seconds — slow and unhurried
+  var NAME = 'Psalm 42 · flute, original';
 
   // A slow, hymn-like progression (frequencies, A-based just-ish major).
-  // Chords as arrays of frequencies; the pad plays the chord, the piano
-  // picks notes from an extended voicing above it.
+  // Each chord has its pad voicing, and the melody notes (indexes into MELODY) that suit it.
   var A = 55; // low A
   function n(semi) { return A * Math.pow(2, semi / 12); }
   // Progression in D major feel: D  A/C#  Bm  G   (I  V  vi  IV) — warm, resolved.
   var prog = [
-    { pad: [n(5), n(9), n(12), n(17)], color: [n(21), n(24), n(28), n(29)] }, // D
-    { pad: [n(4), n(9), n(12), n(16)], color: [n(21), n(24), n(28), n(31)] }, // A/C#
-    { pad: [n(2), n(9), n(14), n(17)], color: [n(21), n(26), n(29), n(33)] }, // Bm
-    { pad: [n(10), n(14), n(17), n(21)], color: [n(21), n(26), n(29), n(31)] } // G
+    { pad: [n(5), n(9), n(12), n(17)], tones: [0, 2, 3, 5] },   // D: D F# A
+    { pad: [n(4), n(9), n(12), n(16)], tones: [1, 3] },          // A/C#: E A
+    { pad: [n(2), n(9), n(14), n(17)], tones: [0, 2, 4] },       // Bm: D F# B
+    { pad: [n(10), n(14), n(17), n(21)], tones: [0, 4, 5] }      // G: D B D
   ];
+  // The flute's notes: D major pentatonic (D E F# A B), from D4 up to D5.
+  var MELODY = [n(29), n(31), n(33), n(36), n(38), n(41)];
 
   function makeReverb() {
     var len = ctx.sampleRate * 3.2;
@@ -53,6 +56,9 @@ window.POPMusic = (function () {
     verb.connect(verbGain);
     verbGain.connect(master);
     master.connect(ctx.destination);
+    noise = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);   // the breath of the flute
+    var nd = noise.getChannelData(0);
+    for (var i = 0; i < nd.length; i++) nd[i] = Math.random() * 2 - 1;
     POPMusic._verb = verb;
     return true;
   }
@@ -85,7 +91,57 @@ window.POPMusic = (function () {
     });
   }
 
-  // A bell/piano-like note: two partials with fast attack, long decay.
+  // A flute-like voice: a soft sine with a little second harmonic, slow vibrato, and a breath of
+  // band-passed noise at the start. It fades in and out, so notes do not click.
+  function flute(freq, when, dur, vel) {
+    var t0 = ctx.currentTime + when, end = t0 + dur;
+    var peak = 0.1 * (vel || 1);
+    var g = ctx.createGain();
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(peak, t0 + 0.22);
+    g.gain.setValueAtTime(peak, Math.max(t0 + 0.23, end - 0.35));
+    g.gain.exponentialRampToValueAtTime(0.0001, end + 0.45);
+    g.connect(master);
+    g.connect(verb);
+
+    var tone = ctx.createOscillator();
+    tone.type = 'sine';
+    tone.frequency.value = freq;
+    var vib = ctx.createOscillator();
+    vib.frequency.value = 5.2;
+    var vibDepth = ctx.createGain();
+    vibDepth.gain.value = freq * 0.006;
+    vib.connect(vibDepth);
+    vibDepth.connect(tone.frequency);
+    tone.connect(g);
+
+    var air = ctx.createOscillator();
+    air.type = 'sine';
+    air.frequency.value = freq * 2;
+    var airGain = ctx.createGain();
+    airGain.gain.value = 0.12;
+    air.connect(airGain);
+    airGain.connect(g);
+
+    var breath = ctx.createBufferSource();
+    breath.buffer = noise;
+    var band = ctx.createBiquadFilter();
+    band.type = 'bandpass';
+    band.frequency.value = freq * 3;
+    band.Q.value = 1.5;
+    var breathGain = ctx.createGain();
+    breathGain.gain.setValueAtTime(0.0001, t0);
+    breathGain.gain.exponentialRampToValueAtTime(0.02, t0 + 0.1);
+    breathGain.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.6);
+    breath.connect(band);
+    band.connect(breathGain);
+    breathGain.connect(g);
+
+    var stopAt = end + 0.5;
+    [tone, vib, air, breath].forEach(function (s) { s.start(t0); s.stop(stopAt); });
+  }
+
+  // A bell-like note for the low root: two partials with fast attack, long decay.
   function pluck(freq, when, vel) {
     var t0 = ctx.currentTime + when;
     [1, 2.01].forEach(function (mult, idx) {
@@ -102,27 +158,29 @@ window.POPMusic = (function () {
     });
   }
 
-  // One bar: lay the pad, then sprinkle a few piano notes over the chord.
+  // One bar of melody: three or four flute notes, moving mostly by step, with a chord tone now and then.
+  function phrase(chord) {
+    var count = 3 + Math.floor(Math.random() * 2);
+    var slot = (BAR - 0.8) / count;
+    for (var k = 0; k < count; k++) {
+      var idx;
+      if (Math.random() < 0.3) idx = chord.tones[Math.floor(Math.random() * chord.tones.length)];
+      else idx = Math.min(MELODY.length - 1, Math.max(0, melodyAt + (Math.random() < 0.5 ? -1 : 1)));
+      melodyAt = idx;
+      var last = k === count - 1;
+      flute(MELODY[idx], 0.4 + k * slot, slot * (last ? 1.3 : 0.92), 0.9 + 0.2 * Math.random());
+    }
+  }
+
+  // One bar: lay the pad, sing the melody over the chord, and now and then a low root for warmth.
   function bar() {
     if (!running) return;
-    var barLen = 7.5; // seconds — slow and unhurried
     var chord = prog[step % prog.length];
-    pad(chord.pad, barLen);
-
-    var notes = chord.color;
-    // deterministic-but-varying pattern (no Math.random dependency for pitch order)
-    var pattern = [0, 2, 1, 3, 2];
-    var count = 3 + (step % 2);
-    for (var k = 0; k < count; k++) {
-      var idx = pattern[(step + k) % pattern.length];
-      var when = 0.2 + k * (barLen / (count + 0.5)) + (k % 2 ? 0.35 : 0);
-      pluck(notes[idx], when, 0.7 + 0.3 * ((step + k) % 2));
-    }
-    // occasional low root for warmth
+    pad(chord.pad, BAR);
+    phrase(chord);
     if (step % 2 === 0) pluck(chord.pad[0] / 2, 0.05, 0.5);
-
     step++;
-    timers.push(setTimeout(bar, barLen * 1000));
+    timers = [setTimeout(bar, BAR * 1000)];
   }
 
   function start() {
@@ -149,6 +207,7 @@ window.POPMusic = (function () {
 
   /* whether it is on or off is the reader's choice, kept by js/songs.js */
   return {
+    name: NAME,
     play: start,
     stop: stop,
     sounding: function () { return !!(running && ctx && ctx.state === 'running'); }

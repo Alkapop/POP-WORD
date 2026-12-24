@@ -1,4 +1,4 @@
-/* POP-WORD music — the reader's choice of what plays while they read: the built-in score
+/* POP-WORD music — the reader's choice of what plays while they read: the built-in flute track
    (js/music.js) or their own song files. Songs are chosen with the phone's file picker, kept
    on the phone in IndexedDB and played by one audio element. Nothing is ever uploaded.
    The panel opens over the page (#/music), so the phone's Back button closes it. */
@@ -9,7 +9,7 @@ window.POPSongs = (function () {
   var EXT = /\.(mp3|m4a|m4b|aac|ogg|oga|opus|wav|flac|weba|webm|mp4)$/i;
 
   var on = lsGet('popword-music', 'off') === 'on';
-  var source = lsGet('popword-music-source', 'score') === 'songs' ? 'songs' : 'score';
+  var source = lsGet('popword-music-source', 'built-in') === 'songs' ? 'songs' : 'built-in';   // 'score', saved before, reads as built-in
   var repeatOne = lsGet('popword-songs-repeat', 'all') === 'one';
   var shuffle = lsGet('popword-songs-shuffle', '0') === '1';
   var volume = parseFloat(lsGet('popword-songs-volume', '0.8'));
@@ -162,7 +162,7 @@ window.POPSongs = (function () {
   function setOn(v) {
     on = !!v;
     lsSet('popword-music', on ? 'on' : 'off');
-    if (on && source === 'score') {
+    if (on && source === 'built-in') {
       if (audio) audio.pause();
       window.POPMusic.play();
     } else {
@@ -182,12 +182,12 @@ window.POPSongs = (function () {
   /* Audio may only start from a tap or key. Returns true once there is nothing left to start. */
   function sounding() {
     if (!on) return true;
-    if (source === 'score') return window.POPMusic.sounding();
+    if (source === 'built-in') return window.POPMusic.sounding();
     return loaded && (!list.length || heard);
   }
   function prime() {
     if (sounding()) return true;
-    if (source === 'score') window.POPMusic.play();
+    if (source === 'built-in') window.POPMusic.play();
     else if (loaded) playCurrent();
     return sounding();
   }
@@ -224,8 +224,8 @@ window.POPSongs = (function () {
       '<div class="gt-body">' +
       '<button class="mu-power" data-mu="power" role="switch"><span>Music while you read</span><span class="mu-state"></span></button>' +
       '<div class="mu-sources" role="group" aria-label="What plays">' +
-      '<button data-mu="score">POP·WORD score</button><button data-mu="songs">My songs</button></div>' +
-      '<p class="gt-hint mu-about">A quiet instrumental made on your phone as you read. No files and no streaming.</p>' +
+      '<button data-mu="built-in">' + window.POPMusic.name + '</button><button data-mu="songs">My songs</button></div>' +
+      '<p class="gt-hint mu-about">A quiet flute instrumental, made on your phone as you read. No files and no streaming.</p>' +
       '<div class="mu-songs">' +
       '<p class="mu-now" aria-live="polite"></p>' +
       '<div class="mu-transport">' + btn('mu-btn', 'shuffle', 'shuffle', 'Shuffle') + btn('mu-btn', 'prev', 'skipBack', 'Previous song') +
@@ -256,7 +256,7 @@ window.POPSongs = (function () {
       var act = t.getAttribute('data-mu'), id = +t.getAttribute('data-id');
       if (act === 'close') close();
       else if (act === 'power') setOn(!on);
-      else if (act === 'score' || act === 'songs') setSource(act);
+      else if (act === 'built-in' || act === 'songs') setSource(act);
       else if (act === 'add') file.click();
       else if (act === 'play') setOn(!(on && audio && !audio.paused));
       else if (act === 'prev') step(-1);
@@ -276,7 +276,7 @@ window.POPSongs = (function () {
   }
   function paint() {
     var button = document.getElementById('btn-music');
-    if (button) button.classList.toggle('off', !(on && (source === 'score' || !loaded || list.length)));
+    if (button) button.classList.toggle('off', !(on && (source === 'built-in' || !loaded || list.length)));
     var playing = !!(on && source === 'songs' && audio && !audio.paused);
     var ms = navigator.mediaSession;
     if (ms) ms.playbackState = playing ? 'playing' : (current != null ? 'paused' : 'none');
@@ -284,8 +284,8 @@ window.POPSongs = (function () {
     var q = function (s) { return layer.querySelector(s); };
     q('.mu-power').setAttribute('aria-checked', on ? 'true' : 'false');
     q('.mu-state').textContent = on ? 'On' : 'Off';
-    ['score', 'songs'].forEach(function (s) { q('.mu-sources [data-mu="' + s + '"]').setAttribute('aria-pressed', source === s ? 'true' : 'false'); });
-    q('.mu-about').hidden = source !== 'score';
+    ['built-in', 'songs'].forEach(function (s) { q('.mu-sources [data-mu="' + s + '"]').setAttribute('aria-pressed', source === s ? 'true' : 'false'); });
+    q('.mu-about').hidden = source !== 'built-in';
     q('.mu-songs').hidden = source !== 'songs';
     label(q('.mu-play'), playing ? 'Pause' : 'Play', playing ? 'pause' : 'play');
     label(q('[data-mu="repeat"]'), repeatOne ? 'Repeating this song' : 'Repeating all songs', repeatOne ? 'repeatOne' : 'repeat');
