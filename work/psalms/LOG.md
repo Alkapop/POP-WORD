@@ -48,6 +48,7 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 102:23: the written Hebrew is ‘his strength’, the form read is ‘my strength’; the note does not mention it.
 - 109:22: the hunted man of verse 16 is taken to be David; that is an inference.
 - 110:3: the dew is read as the king’s own youth; the reading of volunteers coming to him is at least as widely held.
+- 122:6 and the practice ‘Three Askings for the City’: the prayer is applied to Jerusalem today, for Jews, Arabs and those of both who follow Jesus, without taking a side.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
@@ -64,3 +65,4 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 2026-12-23 14:55 UTC: Wave 4 finished (59-72 all second-read). verify --strict clean (1742 quotations), no thin study, 72 psalms render (G3 passed), practices searched for risky advice (Psalm 61 fixed by its reviewer; none other). Wave 5 writers next.
 - 2026-12-23 19:45 UTC: Wave 5 finished (73-89 all second-read; 73-77 reviewed again after the session cut). Three second senses added (H2490 ‘dance’, H5564 ‘lies’, H6697 ‘edge’).
 - 2026-12-23 20:25 UTC: Wave 6 finished (90-106 all second-read; 106 of 150). verify --strict, audits, quotes, refs, words and the render check all pass. More second senses added. Found: build/hebrew.mjs read Isaiah 64-66 one verse out (fixed; Isaiah is not written yet). Wave 7 next.
+- 2026-12-24: Wave 7 finished (107-126 but 119, all second-read; 125 of 150). check-all psalms passes. Render check, in a throwaway copy with the source verses standing in for 119: the 125 and the stand-in pass. check-repeats lists 33 ordinary phrases, left for the whole-book repetition reader. The writers’ family requests are answered in the families; 116:3 keeps the ‘cord’ sense, as 18:4-5 do. Lead sample read: the notes on 122:6 and 125:3 and their practices. Next: Psalm 119 (the outline is saved).
