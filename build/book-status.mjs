@@ -53,5 +53,5 @@ else {
     if (write.length) console.log(`  WRITE  ${write.join(', ')}:  “Work in ${ROOT}. Read work/${book}/BRIEF.md and follow it. Write ${plan.name} ${write.join(', ')}.”`);
     if (review.length) console.log(`  REVIEW ${review.join(', ')}:  “Work in ${ROOT}. Read work/${book}/REVIEW.md and follow it. Review ${plan.name} ${review.join(', ')}.”`);
   }
-  console.log('  A reviewer must not be the agent that wrote the psalm. Afterwards: family requests, checks, a sample read, LOG.md, commit, push.');
+  console.log('  A reviewer must not be the agent that wrote the study. Afterwards: family requests, checks, a sample read, LOG.md, commit, push.');
 }

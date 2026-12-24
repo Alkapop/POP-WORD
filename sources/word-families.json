@@ -5039,9 +5039,12 @@
         "discreet",
         "deal wisely",
         "counsel",
-        "understanding"
+        "understanding",
+        "prudent",
+        "prudence",
+        "discretion"
       ],
-      "intro": "שָׂכַל (sakal) is to be prudent, to have insight, to act wisely — the fruit seemed ‘to be desired to make one wise’ (3:6). חָכָם (chakam) is wise, skilful; חׇכְמָה (chokmah) is wisdom, the skill of living well — and of craftsmanship, filled by God’s Spirit (Exodus 31:3). True wisdom begins with the fear of the LORD; the wisdom grasped in the garden was wisdom without Him. תּוּשִׁיָּה (tushiyyah) is sound wisdom, insight that succeeds and holds up (Job 11:6).",
+      "intro": "שָׂכַל (sakal) is to be prudent, to have insight, to act wisely — the fruit seemed ‘to be desired to make one wise’ (3:6). חָכָם (chakam) is wise, skilful; חׇכְמָה (chokmah) is wisdom, the skill of living well — and of craftsmanship, filled by God’s Spirit (Exodus 31:3). True wisdom begins with the fear of the LORD; the wisdom grasped in the garden was wisdom without Him. תּוּשִׁיָּה (tushiyyah) is sound wisdom, insight that succeeds and holds up (Job 11:6). Proverbs adds words that can point either way. עָרוּם (arum) is the prudent man who ‘sees danger, and hides himself’ (Proverbs 22:3), and it is also said of the serpent (Genesis 3:1); its noun is עׇרְמָה (ormah). מְזִמָּה (mezimmah) is discretion when it guards you (Proverbs 2:11) and a wicked plan when it does harm (12:2).",
       "members": [
         {
           "strongs": "H7919",
@@ -5126,6 +5129,54 @@
           "sense": "Sound, effective wisdom: insight that works and holds up.",
           "anchor": "Job 11:6",
           "en": "wisdom"
+        },
+        {
+          "strongs": "H6175",
+          "sense": "עָרוּם (arum): prudent, seeing what is coming and acting on it; Proverbs 22:3.",
+          "anchor": "Proverbs 22:3",
+          "en": "prudent",
+          "other": {
+            "en": [
+              "subtle",
+              "crafty"
+            ],
+            "gloss": "crafty: the same shrewdness bent to harm",
+            "not": "prudent"
+          }
+        },
+        {
+          "strongs": "H6195",
+          "sense": "עׇרְמָה (ormah): prudence, a shrewd good sense; the noun of עָרוּם.",
+          "anchor": "Proverbs 8:5",
+          "en": "prudence",
+          "other": {
+            "en": [
+              "schemes",
+              "ruse"
+            ],
+            "gloss": "a crafty scheme: the same shrewdness bent to harm",
+            "not": "prudence"
+          }
+        },
+        {
+          "strongs": "H4209",
+          "sense": "מְזִמָּה (mezimmah): discretion, a plan thought through beforehand; Proverbs 2:11.",
+          "anchor": "Proverbs 2:11",
+          "en": "Discretion",
+          "other": {
+            "en": [
+              "plan",
+              "purpose",
+              "scheme",
+              "thoughts",
+              "wicked",
+              "evil",
+              "plots",
+              "crafty"
+            ],
+            "gloss": "a plan or purpose, often a wicked one",
+            "not": "discretion"
+          }
         }
       ]
     },
@@ -5169,9 +5220,15 @@
         "foolish",
         "foolishly",
         "fool",
-        "folly"
+        "folly",
+        "fools",
+        "simple",
+        "simplicity",
+        "stupid",
+        "senseless",
+        "foolishness"
       ],
-      "intro": "English ‘fool’ and ‘folly’ hide several Hebrew words, and none of them means simply low intelligence. סָכַל (sakhal) is to act foolishly, to go wrong by not trusting God: Saul ‘has done foolishly’ (1 Samuel 13:13) and later confesses, ‘I have played the fool’ (1 Samuel 26:21). נָבָל (naval) is the fool who is morally empty and godless, the man who says in his heart there is no God; Nabal of Carmel bears the name (1 Samuel 25:25). נְבָלָה (nevalah) is the shameful deed such a fool does, ‘folly in Israel’ (Genesis 34:7). Proverbs adds כְּסִיל and אֱוִיל, the dull and the stubborn fool. In Scripture folly is a moral and spiritual failure, not a lack of brains.",
+      "intro": "English ‘fool’ and ‘folly’ hide several Hebrew words, and none of them means simply low intelligence. Proverbs sets the fools side by side. פְּתִי (peti) is the simple one, open to anyone’s lead: ‘a simple man believes everything’ (Proverbs 14:15), and he can still be taught (1:4). כְּסִיל (kesil) is the settled fool, who trusts himself (28:26) and ‘has no delight in understanding’ (18:2). אֱוִיל (evil) is the fool who despises correction (1:7; 15:5), and אִוֶּלֶת (ivvelet) is his folly. בַּעַר (baar) is brutish, stupid as cattle (12:1). נָבָל (naval) is the fool who is morally empty and godless, the man who says in his heart there is no God; Nabal of Carmel bears the name (1 Samuel 25:25). נְבָלָה (nevalah) is the shameful deed such a fool does, ‘folly in Israel’ (Genesis 34:7). סָכַל (sakhal) is to act foolishly, to go wrong by not trusting God: Saul ‘has done foolishly’ (1 Samuel 13:13). The scoffer, לֵץ, stands in the laugh family. In Scripture folly is a moral and spiritual failure, not a lack of brains.",
       "members": [
         {
           "strongs": "H5528",
@@ -5190,6 +5247,48 @@
           "sense": "נְבָלָה (nevalah) — folly, a shameful, wicked deed.",
           "anchor": "Genesis 34:7",
           "en": "folly"
+        },
+        {
+          "strongs": "H6612",
+          "sense": "פְּתִי (peti): the simple one, open to anyone’s lead; he can still be taught (Proverbs 1:4).",
+          "anchor": "Proverbs 14:15",
+          "en": "simple"
+        },
+        {
+          "strongs": "H3684",
+          "sense": "כְּסִיל (kesil): the settled fool, who trusts himself and will not learn; Proverbs 28:26 and 18:2.",
+          "anchor": "Proverbs 28:26",
+          "en": "fool"
+        },
+        {
+          "strongs": "H191",
+          "sense": "אֱוִיל (evil): the fool who despises correction; Proverbs 1:7 and 15:5.",
+          "anchor": "Proverbs 15:5",
+          "en": "fool"
+        },
+        {
+          "strongs": "H200",
+          "sense": "אִוֶּלֶת (ivvelet): folly, what a fool lives by and speaks; from the same root as אֱוִיל.",
+          "anchor": "Proverbs 26:11",
+          "en": "folly"
+        },
+        {
+          "strongs": "H3687",
+          "sense": "כְּסִילוּת (kesilut): foolishness, the noun of כְּסִיל; the woman of Proverbs 9:13.",
+          "anchor": "Proverbs 9:13",
+          "en": "foolish"
+        },
+        {
+          "strongs": "H6615",
+          "sense": "פְּתַיּוּת (petayyut): simpleness, the noun of פְּתִי; a mind with no guard on it.",
+          "anchor": "Proverbs 9:13",
+          "en": "undisciplined"
+        },
+        {
+          "strongs": "H1198",
+          "sense": "בַּעַר (baar): brutish, stupid as cattle; the one who hates reproof (Proverbs 12:1).",
+          "anchor": "Proverbs 12:1",
+          "en": "stupid"
         }
       ]
     },
@@ -7350,9 +7449,15 @@
         "strife",
         "quarrel",
         "argued",
-        "contended"
+        "contended",
+        "contention",
+        "contentious",
+        "disputes",
+        "discord",
+        "quarrels",
+        "quarreling"
       ],
-      "intro": "רִיב (riv) is a quarrel, a dispute — even a lawsuit; the herdsmen of Abram and Lot had riv over pasture (13:7). מְרִיבָה (merivah), from the same root, is strife, contention — the word that names Meribah, the place where Israel quarrelled with God over water (Exodus 17:7). Abram’s answer to strife is to yield: ‘let there be no strife between you and me’.",
+      "intro": "רִיב (riv) is a quarrel, a dispute — even a lawsuit; the herdsmen of Abram and Lot had riv over pasture (13:7). מְרִיבָה (merivah), from the same root, is strife, contention — the word that names Meribah, the place where Israel quarrelled with God over water (Exodus 17:7). Abram’s answer to strife is to yield: ‘let there be no strife between you and me’. Proverbs has a word of its own for the quarrel that a hot temper or a loose tongue keeps alive: מָדוֹן (madon), with its forms מִדְיָן (midyan) and מְדָן (medan), from דִּין, to judge a case.",
       "members": [
         {
           "strongs": "H7379",
@@ -7383,6 +7488,24 @@
           "sense": "To strive, struggle — to fight hand to hand.",
           "anchor": "Leviticus 24:10",
           "en": "strove"
+        },
+        {
+          "strongs": "H4066",
+          "sense": "מָדוֹן (madon): contention, a quarrel between people; from דִּין, to judge a case.",
+          "anchor": "Proverbs 15:18",
+          "en": "contention"
+        },
+        {
+          "strongs": "H4079",
+          "sense": "מִדְיָן (midyan): a dispute, a quarrel; a form of מָדוֹן.",
+          "anchor": "Proverbs 18:18",
+          "en": "disputes"
+        },
+        {
+          "strongs": "H4090",
+          "sense": "מְדָן (medan): discord, quarrelling; a form of מָדוֹן.",
+          "anchor": "Proverbs 6:14",
+          "en": "discord"
         }
       ]
     },
@@ -9511,7 +9634,18 @@
           "strongs": "H7423",
           "sense": "Slackness that lets others down: deceit.",
           "anchor": "Psalm 32:2",
-          "en": "deceit"
+          "en": "deceit",
+          "other": {
+            "en": [
+              "lazy",
+              "laziness",
+              "slothful",
+              "idle",
+              "slack"
+            ],
+            "gloss": "slackness, a hand that hangs loose",
+            "not": "deceit"
+          }
         }
       ]
     },
@@ -10544,7 +10678,10 @@
         "entertain",
         "mocked",
         "scoffers",
-        "scoff"
+        "scoff",
+        "mockery",
+        "mockers",
+        "scoffer"
       ],
       "intro": "צָחַק (tsachaq) is to laugh — Abraham ‘fell on his face, and laughed’ (Genesis 17:17), and Sarah laughed in the tent (18:12). The same verb names Isaac, יִצְחָק (Yitschaq), ‘he laughs’. But laughter can turn: Ishmael was ‘mocking’ (21:9), Isaac was ‘caressing’ Rebekah (26:8), Potiphar's wife said the Hebrew came ‘to mock us’ (39:14), and at the golden calf the people ‘rose up to play’ (Exodus 32:6). צְחֹק (tsechoq) is laughter itself: ‘God has made me laugh’ (Genesis 21:6). שָׂחַק (sachaq) is a later spelling of the same idea, to laugh, play or make sport. Laughter in Scripture can be joyful faith, unbelief, mockery or idolatrous revelry. לוּץ (luts) is to scoff, to mock what is holy: ‘the seat of scoffers’ (Psalm 1:1).",
       "members": [
@@ -10585,6 +10722,12 @@
             "gloss": "one who speaks for another, an interpreter",
             "not": "to scoff"
           }
+        },
+        {
+          "strongs": "H3944",
+          "sense": "לָצוֹן (latson): scoffing, the talk of the scoffer; the noun of לוּץ.",
+          "anchor": "Proverbs 1:22",
+          "en": "mockery"
         }
       ]
     },
@@ -12550,9 +12693,14 @@
       "english": [
         "discipline",
         "chastise",
-        "chastisement"
+        "chastisement",
+        "reproof",
+        "rebuke",
+        "rebuked",
+        "correction",
+        "instruction"
       ],
-      "intro": "Hebrew יָסַר (yasar) is to discipline — to correct, instruct and, when needed, chastise, as a father trains a son (Deuteronomy 8:5). מוּסָר (musar) is the discipline itself: correction, instruction, warning. In Leviticus 26 God disciplines Israel step by step, each time aiming at repentance, not destruction.",
+      "intro": "Hebrew יָסַר (yasar) is to discipline — to correct, instruct and, when needed, chastise, as a father trains a son (Deuteronomy 8:5). מוּסָר (musar) is the discipline itself: correction, instruction, warning. In Leviticus 26 God disciplines Israel step by step, each time aiming at repentance, not destruction. תּוֹכַחַת (tokhachat) is reproof, the correction that is spoken, and in Proverbs it often stands beside musar (3:11; 5:12; 12:1). גָּעַר (gaar) is to rebuke, to check someone or something with a sharp word: God ‘rebuked the Red Sea’ (Psalm 106:9); גְּעָרָה (gearah) is the rebuke itself.",
       "members": [
         {
           "strongs": "H3256",
@@ -12583,6 +12731,41 @@
             ],
             "gloss": "to decide on, to mark out as the chosen one"
           }
+        },
+        {
+          "strongs": "H8433",
+          "sense": "תּוֹכַחַת (tokhachat): reproof, correction put into words; the noun of יָכַח.",
+          "anchor": "Proverbs 1:23",
+          "en": "reproof",
+          "other": [
+            {
+              "en": [
+                "reasoning",
+                "arguments"
+              ],
+              "gloss": "a case argued, the reasons set out",
+              "not": "reproof"
+            },
+            {
+              "en": [
+                "punish"
+              ],
+              "gloss": "correction carried out in deeds",
+              "not": "reproof"
+            }
+          ]
+        },
+        {
+          "strongs": "H1605",
+          "sense": "גָּעַר (gaar): to rebuke, to check with a sharp word.",
+          "anchor": "Genesis 37:10",
+          "en": "rebuked"
+        },
+        {
+          "strongs": "H1606",
+          "sense": "גְּעָרָה (gearah): a rebuke, the sharp word itself; the noun of גָּעַר.",
+          "anchor": "Proverbs 17:10",
+          "en": "rebuke"
         }
       ]
     },
@@ -16138,6 +16321,382 @@
             ],
             "gloss": "to sift, to search through"
           }
+        }
+      ]
+    },
+    {
+      "id": "diligence-hebrew",
+      "name": "Sluggard & Diligent",
+      "lang": "Hebrew",
+      "english": [
+        "sluggard",
+        "slothfulness",
+        "idleness",
+        "diligent",
+        "skilled",
+        "skillful"
+      ],
+      "intro": "Proverbs watches the lazy and the diligent closely. עָצֵל (atsel) is the sluggard, a word the Old Testament uses only in Proverbs; he turns on his bed as a door turns on its hinges (26:14). עַצְלָה (atslah) and עַצְלוּת (atslut) are his idleness. Over against him stands חָרוּץ (charuts), the diligent, a word that means ‘cut’ or ‘sharp’ and is also used for gold and for a threshing sledge. מָהִיר (mahir) is the quick and skilled worker who ‘will serve kings’ (22:29). The ‘lazy hand’ of 10:4 is another word, רְמִיָּה, slackness, which stands in the deceive family.",
+      "members": [
+        {
+          "strongs": "H6102",
+          "sense": "עָצֵל (atsel): the sluggard, who will not begin and will not finish.",
+          "anchor": "Proverbs 6:6",
+          "en": "sluggard"
+        },
+        {
+          "strongs": "H6103",
+          "sense": "עַצְלָה (atslah): slothfulness, the way of the sluggard; the noun of עָצֵל.",
+          "anchor": "Proverbs 19:15",
+          "en": "Slothfulness"
+        },
+        {
+          "strongs": "H6104",
+          "sense": "עַצְלוּת (atslut): idleness; the bread the worthy woman does not eat (Proverbs 31:27).",
+          "anchor": "Proverbs 31:27",
+          "en": "idleness"
+        },
+        {
+          "strongs": "H2742",
+          "sense": "חָרוּץ (charuts): diligent, keen at the work; a word that means cut or sharp.",
+          "anchor": "Proverbs 10:4",
+          "en": "diligent",
+          "other": [
+            {
+              "en": [
+                "gold",
+                "fine gold",
+                "choice gold",
+                "yellow gold"
+              ],
+              "gloss": "gold",
+              "not": "diligent"
+            },
+            {
+              "en": [
+                "threshing"
+              ],
+              "gloss": "a threshing sledge with sharp teeth",
+              "not": "diligent"
+            }
+          ]
+        },
+        {
+          "strongs": "H4106",
+          "sense": "מָהִיר (mahir): quick and skilled at the work.",
+          "anchor": "Proverbs 22:29",
+          "en": "skilled"
+        }
+      ]
+    },
+    {
+      "id": "wealth-hebrew",
+      "name": "Wealth & Riches",
+      "lang": "Hebrew",
+      "english": [
+        "wealth",
+        "riches",
+        "rich",
+        "substance"
+      ],
+      "intro": "Two Hebrew nouns share the English ‘wealth’ and ‘riches’. הוֹן (hon) is what a household owns, its substance: ‘Honor Yahweh with your substance’ (Proverbs 3:9). עֹשֶׁר (osher) is riches, great plenty, the noun of עָשַׁר (ashar), to be or become rich; עָשִׁיר (ashir) is the rich man. נֶכֶס (nekhes) is goods and possessions (Joshua 22:8).",
+      "members": [
+        {
+          "strongs": "H1952",
+          "sense": "הוֹן (hon): wealth, what a household owns; its substance.",
+          "anchor": "Proverbs 3:9",
+          "en": "substance",
+          "other": {
+            "en": [
+              "nothing"
+            ],
+            "gloss": "a price: the Hebrew says ‘for no wealth’",
+            "not": "wealth"
+          }
+        },
+        {
+          "strongs": "H6239",
+          "sense": "עֹשֶׁר (osher): riches, great plenty; the noun of עָשַׁר.",
+          "anchor": "Proverbs 3:16",
+          "en": "riches"
+        },
+        {
+          "strongs": "H6223",
+          "sense": "עָשִׁיר (ashir): the rich man.",
+          "anchor": "Proverbs 10:15",
+          "en": "rich"
+        },
+        {
+          "strongs": "H6238",
+          "sense": "עָשַׁר (ashar): to be rich, to become or make rich.",
+          "anchor": "Proverbs 10:4",
+          "en": "wealth"
+        },
+        {
+          "strongs": "H5233",
+          "sense": "נֶכֶס (nekhes): goods, possessions.",
+          "anchor": "2 Chronicles 1:11",
+          "en": "wealth"
+        }
+      ]
+    },
+    {
+      "id": "lack-hebrew",
+      "name": "Lack, Want & Poverty",
+      "lang": "Hebrew",
+      "english": [
+        "lack",
+        "lacks",
+        "lacked",
+        "want",
+        "scarcity",
+        "poverty",
+        "need",
+        "void"
+      ],
+      "intro": "חָסֵר (chaser) is to lack, to run short: ‘Yahweh is my shepherd: I shall lack nothing’ (Psalm 23:1). As an adjective it is the word behind ‘void of understanding’ in Proverbs, literally ‘lacking heart’ (6:32). מַחְסוֹר (machsor), חֶסֶר (cheser) and חֹסֶר (choser) are its nouns, want and need. רֵישׁ (resh) is poverty, the state of a poor man, a word found only in Proverbs. The poor themselves (רָשׁ, דַּל, אֶבְיוֹן, עָנִי) have words of their own in the afflict family.",
+      "members": [
+        {
+          "strongs": "H2637",
+          "sense": "חָסֵר (chaser): to lack, to run short.",
+          "anchor": "Psalm 23:1",
+          "en": "lack",
+          "other": {
+            "en": [
+              "decreased",
+              "receded",
+              "lower"
+            ],
+            "gloss": "to grow or make less",
+            "not": "to lack"
+          }
+        },
+        {
+          "strongs": "H2638",
+          "sense": "חָסֵר (chaser): lacking, short of something; ‘void of understanding’ is literally ‘lacking heart’.",
+          "anchor": "Proverbs 6:32",
+          "en": "void"
+        },
+        {
+          "strongs": "H4270",
+          "sense": "מַחְסוֹר (machsor): want, going without what is needed; the noun of חָסֵר.",
+          "anchor": "Proverbs 14:23",
+          "en": "poverty"
+        },
+        {
+          "strongs": "H2639",
+          "sense": "חֶסֶר (cheser): want, need.",
+          "anchor": "Proverbs 28:22",
+          "en": "poverty"
+        },
+        {
+          "strongs": "H2640",
+          "sense": "חֹסֶר (choser): lack, being without.",
+          "anchor": "Deuteronomy 28:48",
+          "en": "lack"
+        },
+        {
+          "strongs": "H7389",
+          "sense": "רֵישׁ (resh): poverty, the state of the poor man.",
+          "anchor": "Proverbs 10:15",
+          "en": "poverty"
+        }
+      ]
+    },
+    {
+      "id": "friend-hebrew",
+      "name": "Friend & Neighbour",
+      "lang": "Hebrew",
+      "english": [
+        "friend",
+        "friends",
+        "neighbor",
+        "neighbors",
+        "companion",
+        "companions",
+        "another"
+      ],
+      "intro": "English ‘friend’ and ‘neighbor’ rest on several Hebrew words. רֵעַ (rea) is the widest: the one beside you, a friend (Proverbs 17:17) or simply your neighbor (Leviticus 19:18), and with ‘a man’ it means ‘one another’. אַלּוּף (alluph) is the close friend, whom a whisperer can separate from you (Proverbs 16:28); the same letters name a clan chief. שָׁכֵן (shakhen) lives next door (27:10). מֵרֵעַ (merea) and רֵעֶה (reeh) are companions, and ‘the king’s friend’ served at court (1 Kings 4:5). עָמִית (amit) is a fellow member of the people, a word of Leviticus that comes once more in Zechariah 13:7. חָבֵר (chaver) is one joined to another. When Proverbs 18:24 speaks of the friend who sticks closer than a brother, the word is אֹהֵב, one who loves, from the love family.",
+      "members": [
+        {
+          "strongs": "H7453",
+          "sense": "רֵעַ (rea): the one beside you, friend or neighbour.",
+          "anchor": "Proverbs 17:17",
+          "en": "friend",
+          "other": {
+            "en": [
+              "another",
+              "other",
+              "one another"
+            ],
+            "gloss": "the other of two, ‘one another’",
+            "not": "friend or neighbour"
+          }
+        },
+        {
+          "strongs": "H441",
+          "sense": "אַלּוּף (alluph): a close friend.",
+          "anchor": "Proverbs 16:28",
+          "en": "friends",
+          "other": [
+            {
+              "en": [
+                "chief"
+              ],
+              "gloss": "a chief, the head of a clan",
+              "not": "a close friend"
+            },
+            {
+              "en": [
+                "oxen"
+              ],
+              "gloss": "a tame ox, used to the yoke",
+              "not": "a close friend"
+            }
+          ]
+        },
+        {
+          "strongs": "H7934",
+          "sense": "שָׁכֵן (shakhen): a neighbour, one who lives near.",
+          "anchor": "Proverbs 27:10",
+          "en": "neighbor"
+        },
+        {
+          "strongs": "H4828",
+          "sense": "מֵרֵעַ (merea): a companion, one of a man’s own circle.",
+          "anchor": "Proverbs 19:7",
+          "en": "friends"
+        },
+        {
+          "strongs": "H7463",
+          "sense": "רֵעֶה (reeh): a friend, a companion.",
+          "anchor": "1 Kings 4:5",
+          "en": "friend"
+        },
+        {
+          "strongs": "H5997",
+          "sense": "עָמִית (amit): a fellow member of the people.",
+          "anchor": "Leviticus 19:17",
+          "en": "neighbor",
+          "other": {
+            "en": [
+              "another"
+            ],
+            "gloss": "the other of two, ‘one another’",
+            "not": "a fellow member of the people"
+          }
+        },
+        {
+          "strongs": "H2270",
+          "sense": "חָבֵר (chaver): one joined to another, a partner.",
+          "anchor": "Proverbs 28:24",
+          "en": "partner"
+        }
+      ]
+    },
+    {
+      "id": "crooked-hebrew",
+      "name": "Crooked & Perverse",
+      "lang": "Hebrew",
+      "english": [
+        "perverse",
+        "perverseness",
+        "crooked",
+        "wayward",
+        "corrupt",
+        "perverts",
+        "subverts"
+      ],
+      "intro": "English ‘perverse’ covers several pictures of what is bent. עִקֵּשׁ (iqqesh) is twisted, and עָקַשׁ (aqash) is to twist one’s ways (Proverbs 10:9); עִקְּשׁוּת (iqqeshut) is a twisted mouth. לוּז (luz) is to turn aside, to be devious; לְזוּת (lezut) is its noun (4:24). תַּהְפֻּכָה (tahpukhah), from הָפַךְ, to overturn, is talk that turns things upside down. סָלַף (salaph) is to twist or overturn, and סֶלֶף (seleph) is the crookedness itself.",
+      "members": [
+        {
+          "strongs": "H6141",
+          "sense": "עִקֵּשׁ (iqqesh): twisted, crooked.",
+          "anchor": "Proverbs 2:15",
+          "en": "crooked"
+        },
+        {
+          "strongs": "H6140",
+          "sense": "עָקַשׁ (aqash): to twist, to make crooked.",
+          "anchor": "Proverbs 10:9",
+          "en": "perverts"
+        },
+        {
+          "strongs": "H6143",
+          "sense": "עִקְּשׁוּת (iqqeshut): crookedness, of the mouth.",
+          "anchor": "Proverbs 4:24",
+          "en": "perverse"
+        },
+        {
+          "strongs": "H8419",
+          "sense": "תַּהְפֻּכָה (tahpukhah): a turning upside down, perverse talk; from הָפַךְ, to overturn.",
+          "anchor": "Proverbs 8:13",
+          "en": "perverse"
+        },
+        {
+          "strongs": "H3868",
+          "sense": "לוּז (luz): to turn aside, to be devious.",
+          "anchor": "Proverbs 3:32",
+          "en": "perverse",
+          "other": {
+            "en": [
+              "depart"
+            ],
+            "gloss": "to slip away, to go out of sight",
+            "not": "to be devious"
+          }
+        },
+        {
+          "strongs": "H3891",
+          "sense": "לְזוּת (lezut): deviousness, of the lips; the noun of לוּז.",
+          "anchor": "Proverbs 4:24",
+          "en": "corrupt"
+        },
+        {
+          "strongs": "H5557",
+          "sense": "סָלַף (salaph): to twist, to overturn.",
+          "anchor": "Proverbs 19:3",
+          "en": "subverts"
+        },
+        {
+          "strongs": "H5558",
+          "sense": "סֶלֶף (seleph): crookedness, a twist in the character.",
+          "anchor": "Proverbs 11:3",
+          "en": "perverseness"
+        }
+      ]
+    },
+    {
+      "id": "slander-hebrew",
+      "name": "Slander & Gossip",
+      "lang": "Hebrew",
+      "english": [
+        "gossip",
+        "slander",
+        "slanderer",
+        "whisperer",
+        "tale-bearer",
+        "report"
+      ],
+      "intro": "Three words for the harm done by talk. נִרְגָּן (nirgan) is the whisperer who ‘separates close friends’ (Proverbs 16:28). רָכִיל (rakhil) is the talebearer, who in Hebrew ‘walks about’ with his tales (11:13; Leviticus 19:16). דִּבָּה (dibbah) is the damaging report itself: Joseph brought one of his brothers (Genesis 37:2), and the spies brought one of the land (Numbers 13:32).",
+      "members": [
+        {
+          "strongs": "H5372",
+          "sense": "נִרְגָּן (nirgan): the whisperer, whose talk divides friends.",
+          "anchor": "Proverbs 16:28",
+          "en": "whisperer"
+        },
+        {
+          "strongs": "H7400",
+          "sense": "רָכִיל (rakhil): the talebearer, who goes about with it.",
+          "anchor": "Proverbs 11:13",
+          "en": "gossip"
+        },
+        {
+          "strongs": "H1681",
+          "sense": "דִּבָּה (dibbah): a damaging report, slander.",
+          "anchor": "Proverbs 10:18",
+          "en": "slander"
         }
       ]
     }
