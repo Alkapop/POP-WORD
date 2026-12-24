@@ -46,6 +46,8 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 99:8: ‘their doings’ is read as the sins of Moses, Aaron, Samuel and the people; some take it as wrongs done to the three.
 - 100 and 102:25: the remarks on the old Greek (‘sacrifice of praise’, ‘Lord’ in Hebrews 1:10) rest on web sources, not on texts held here.
 - 102:23: the written Hebrew is ‘his strength’, the form read is ‘my strength’; the note does not mention it.
+- 109:22: the hunted man of verse 16 is taken to be David; that is an inference.
+- 110:3: the dew is read as the king’s own youth; the reading of volunteers coming to him is at least as widely held.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
