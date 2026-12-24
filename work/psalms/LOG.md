@@ -49,6 +49,15 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 109:22: the hunted man of verse 16 is taken to be David; that is an inference.
 - 110:3: the dew is read as the king’s own youth; the reading of volunteers coming to him is at least as widely held.
 - 122:6 and the practice ‘Three Askings for the City’: the prayer is applied to Jerusalem today, for Jews, Arabs and those of both who follow Jesus, without taking a side.
+- 129:5: the note says that Christians have ploughed Jewish backs through the centuries.
+- 132:6: ‘it’ is read as the ark, though the Hebrew word for ‘it’ is feminine and ‘ark’ is usually masculine (feminine at 1 Samuel 4:17); the note does not mention the grammar.
+- 139:16: the written ‘not’ is followed, as the WEB does; the note names the read form ‘and for him’.
+- 145:13: the נ line is treated as original; scholars are divided, and the note gives the other view one sentence.
+- 149, commentary: the case of Thomas Müntzer and the revolt of 1525 rests on two secondary web sources (one citing Franz Delitzsch). Cut the passage if you want a primary source.
+- 135-141: the paraphrases of Jeremiah, Lamentations, Ezekiel and Hosea were not checked against a text, since those books are not held in English.
+- Introduction: Athanasius’s letter was checked only through search extracts; ‘through David’ (Hebrews 4:7) may mean only ‘in the Psalms’.
+- Final Review: that Books Four and Five answer Psalm 89 is a reader’s hearing; no verse says it.
+- 119: the notes run about 190 words, over the outline’s 130-160.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
