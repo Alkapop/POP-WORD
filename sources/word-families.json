@@ -4524,7 +4524,8 @@
           "other": [
             {
               "en": [
-                "pierced"
+                "pierced",
+                "wounded"
               ],
               "gloss": "to pierce (spelled the same way)"
             },
@@ -8082,6 +8083,13 @@
               ],
               "gloss": "to be cut down",
               "not": "to circumcise"
+            },
+            {
+              "en": [
+                "cut them off"
+              ],
+              "gloss": "to cut off, to cut short",
+              "not": "to circumcise"
             }
           ]
         },
@@ -9430,7 +9438,13 @@
           "strongs": "H3584",
           "sense": "To deal falsely, deny, lie — to be untrue in word.",
           "anchor": "Leviticus 6:2",
-          "en": "deals falsely"
+          "en": "deals falsely",
+          "other": {
+            "en": [
+              "thin"
+            ],
+            "gloss": "to grow lean, to fail"
+          }
         },
         {
           "strongs": "H8266",
@@ -9930,6 +9944,12 @@
               "en": [
                 "anguish",
                 "distress"
+              ],
+              "gloss": "a narrow place, distress"
+            },
+            {
+              "en": [
+                "trouble"
               ],
               "gloss": "a narrow place, distress"
             }
