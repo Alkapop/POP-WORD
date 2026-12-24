@@ -520,6 +520,7 @@ async function main() {
     const fits = () => p.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
     await go('#/book/psalms', '[data-view="journey"]');
     ok((await p.$$eval('.path-part', a => a.map(x => x.textContent).join('|'))) === 'Book I · Psalms 1–41|Book II · Psalms 42–72|Book III · Psalms 73–89|Book IV · Psalms 90–106|Book V · Psalms 107–150', L + 'the five Books head the list');
+    ok(await p.evaluate(() => { const g = document.querySelector('.jump-box .gt-grid'), c = g.querySelector('[data-goto="1"]'), a = g.getBoundingClientRect(), r = c.getBoundingClientRect(); return r.bottom <= a.top + a.height * 0.85; }), L + 'the first psalm numbers show before ‘Show all’');
     ok(await fits(), L + 'the list fits the screen');
     await p.evaluate(() => { const s = [...document.querySelectorAll('.station')]; s[s.length - 2].scrollIntoView(); });
     ok(await p.waitForFunction(() => { const s = [...document.querySelectorAll('.station')]; return +getComputedStyle(s[s.length - 2]).opacity > 0.95; }, null, { timeout: 3000 }).then(() => true, () => false), L + 'Psalm 150 does not wait to appear');

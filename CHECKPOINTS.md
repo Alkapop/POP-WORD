@@ -1315,6 +1315,6 @@ Master Introduction, all ten chapters and the Final Review are there.
 - **Read a second time:** every psalm, the introduction and the review, by a reader other than the writer. Then one
   reader across all 150 for repetition (134 studies changed; it worked from lists, not line by line), and a second
   reader over those changes (27 studies corrected).
-- **Passed:** `check-all.sh` on all books; G3 (150 psalms and the review); G4; G5 (184 of 184). First load is as fast
+- **Passed:** `check-all.sh` on all books; G3 (150 psalms and the review); G4; G5 (186 of 186). The Psalms book page clipped its first row of numbers to blank stubs; fixed, with a test. First load is as fast
   as before. The app grew from 86 MB to 102 MB.
 - **No tool can check, for the owner to judge:** listed in `work/psalms/LOG.md`, ‘For the owner to judge’.

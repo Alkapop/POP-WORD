@@ -1140,5 +1140,6 @@ html.search-open, html.goto-open, html.music-open { overflow: hidden; }
 .home-tools { position: relative; z-index: 2; }
 .hero-verse { padding-top: 0; }
 .jump-box.clip .gt-grid { max-height: 6.5rem; overflow: hidden; mask-image: linear-gradient(#000 70%, transparent); }
+.jump-box.clip .gt-grid.parted { max-height: 11rem; }  /* a part's heading takes a row of its own */
 .jump-more { display: block; margin: 0.6rem auto 0; }
 .sr-ref .sr-preview { display: block; margin-top: 0.35rem; font-style: italic; font-size: 0.92rem; color: var(--ink); line-height: 1.5; }

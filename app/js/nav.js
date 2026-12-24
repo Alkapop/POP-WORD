@@ -332,7 +332,7 @@ window.POPNav = (function () {
     var cell = function (key, label, cls) {
       return '<button class="gt-cell ch ' + (cls || '') + (p[b.id + ':' + key] ? ' done' : '') + '" data-goto="' + key + '"><b>' + label + '</b></button>';
     };
-    var h = '<div class="jump-head"><span>' + ico('grid') + ' Jump to a ' + POP.unit(b.id).toLowerCase() + '</span>' + offlineButton(b) + '</div><div class="gt-grid docs">' + cell('intro', 'Intro', 'wide');
+    var h = '<div class="jump-head"><span>' + ico('grid') + ' Jump to a ' + POP.unit(b.id).toLowerCase() + '</span>' + offlineButton(b) + '</div><div class="gt-grid docs' + (b.parts ? ' parted' : '') + '">' + cell('intro', 'Intro', 'wide');
     h += numberCells(b, cell);
     h += cell('review', 'Review', 'wide') + '</div>';
     if (b.chapters > 16) {
