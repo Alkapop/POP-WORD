@@ -58,6 +58,8 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - Introduction: Athanasius’s letter was checked only through search extracts; ‘through David’ (Hebrews 4:7) may mean only ‘in the Psalms’.
 - Final Review: that Books Four and Five answer Psalm 89 is a reader’s hearing; no verse says it.
 - 119: the notes run about 190 words, over the outline’s 130-160.
+- 58, practice ‘In the Public Seats’: praying outside a court could upset a victim; the practice offers doing it at home with someone.
+- 98, practice ‘Clap for Somebody Else’: the examples of good news include a baby and a clear scan; a gentler way out was added.
 
 ## Journal
 - 2026-12-22 Groundwork: titles, verse map, tools, families, ledger, briefs. Also fixed: notes cut off on phones; Psalm and Isaiah quotes now checked.
@@ -75,3 +77,4 @@ and the owner says ‘merge’. In a fresh container first run `sh build/check-a
 - 2026-12-23 19:45 UTC: Wave 5 finished (73-89 all second-read; 73-77 reviewed again after the session cut). Three second senses added (H2490 ‘dance’, H5564 ‘lies’, H6697 ‘edge’).
 - 2026-12-23 20:25 UTC: Wave 6 finished (90-106 all second-read; 106 of 150). verify --strict, audits, quotes, refs, words and the render check all pass. More second senses added. Found: build/hebrew.mjs read Isaiah 64-66 one verse out (fixed; Isaiah is not written yet). Wave 7 next.
 - 2026-12-24: Wave 7 finished (107-126 but 119, all second-read; 125 of 150). check-all psalms passes. Render check, in a throwaway copy with the source verses standing in for 119: the 125 and the stand-in pass. check-repeats lists 33 ordinary phrases, left for the whole-book repetition reader. The writers’ family requests are answered in the families; 116:3 keeps the ‘cord’ sense, as 18:4-5 do. Lead sample read: the notes on 122:6 and 125:3 and their practices. Next: Psalm 119 (the outline is saved).
+- 2026-12-24: Introduction and Final Review written and second-read. Then the repetition read across all 150 (`reviews/repeats.md`), and a second reading of its changes (`reviews/repeats-second.md`, 27 studies corrected). check-all passes on every book. Next: gates G3-G5, then draft PRs for the owner.
