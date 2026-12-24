@@ -1,0 +1,107 @@
+# Brief for everyone writing Proverbs (POP-WORD)
+You write for a believer who studies to *walk out* the Word. The owner has asked for the deepest depth of any book so far, very great care, and
+**nothing assumed: bring out the truth that is there.** Depth and truth come before speed. Work from `/home/user/POP-WORD`.
+
+## Read first, once
+1. This brief. 2. `work/proverbs/HARD.md`: readings already settled, and sayings people misquote. 3. `work/proverbs/LEDGER.md`: your row, the twin
+sayings, the shared subjects. 4. The benchmark for shape and voice: `work/proverbs/drafts/proverbs-1.json` and `proverbs-10.json`; if they are not
+there yet, `work/psalms/drafts/psalms-3.json`, **but go deeper than it does**. Skip the model banner, git and gates in CLAUDE.md.
+
+## Tools (do not build your own)
+- `node build/worksheet.mjs proverbs N [a-b]`: English, Hebrew, every word's id, meaning, family, and how often it stands in Proverbs and in the Old
+  Testament. **Take counts from here only.** It ends with every member of each family met. A long chapter: read it in parts (1-12, 13-24 …).
+- `node build/verse.mjs "romans 8:28" "proverbs 3:5-7"`: exact text, many at once. `--find "phrase" [book]`: where an English phrase stands.
+- `sh build/check-draft.sh proverbs N`: expands your draft, lists every problem, the depth, and phrases shared with other studies.
+
+## What you write
+One file, `work/proverbs/drafts/proverbs-N.json`, in exactly the shape of the benchmark. **Write the file early and add to it as you go** (six to eight
+verses at a time, valid JSON each time): if a limit stops you, whatever is on disk is kept. Real Unicode quote marks; the straight " only as a JSON
+delimiter. **Touch nothing else**: no other chapter, no word-families.json, no app/, no build/, no git.
+
+## The verse notes: the heart of the work
+- `"N": ["<Hebrew phrase> | <note>", [["H####","english word"], …]]`. The tool adds the full WEB verse, the ‘Yahweh’ line and the word-family
+  sentences. **Do not write the WEB verse or any family sentence**, nor the pattern `lemma (translit), from the Hebrew … family`.
+- The Hebrew phrase is **copied** from the HEB line: 2-6 words, unbroken, at the start of the note.
+- **Every verse gets its own note of about 250 written words**; 300-400 where the verse is great or misused; never under 150. No verse is minor.
+- What a note does, in whatever order suits the verse. **Never the same mould twice running:**
+  what the Hebrew says that the English hides (its shortness, its word order, a sound or a word repeated, a word the WEB supplies); how the two
+  lines work (contrast, echo, ‘better than’, a picture and its meaning) and *which word carries the weight*; what it means in a market, a kitchen, a
+  court; where Scripture shows it lived or broken; **what it does not promise**; what to do about it. You need not do all six every time.
+- Think before writing. A proverb is a few words made to be turned over: turn it over. What does the second line say that you would not have
+  expected? Whose side does the reader assume they are on? What would it cost to believe it? Say what you found, not that you looked.
+- 250 words are for more truth, never for padding. If a note repeats itself, cut it and look at the Hebrew again.
+- Hebrew inside a note is copied from the worksheet and stands in that verse or a neighbour, or the check flags it. Never put a bracket straight after
+  a dictionary-form Hebrew word (`תּוֹרָה (Proverbs 1:8)`): the tool then drops that word's family sentence. Put a word between them.
+- Tags: 4-10 a verse, only words in the Hebrew of that verse, `english` copied word for word from the WEB verse, capitals too. Tag every member of a
+  family whose English you can point to. Two members of one family in a verse: tag both, make the contrast the point. A third element,
+  `["H2398","sinned","H6588"]`, chooses the sibling to contrast with.
+- **The three fools must never blur.** פְּתִי H6612, the simple: open to anything, still teachable. כְּסִיל H3684, the fool: thick, settled in it. אֱוִיל H191, the fool who
+  despises correction. The scoffer לֵץ H3887 is worse than all three. **Always choose the sibling yourself:** `["H6612","simple","H3684"]`,
+  `["H3684","fool","H6612"]`, `["H191","foolish","H3684"]`, `["H3887","mocker","H3932"]`. Left alone, the tool compares a word with its own noun.
+- **After the check, read the composed sentences** in `content/proverbs/chapter-N.json`: a contrast that says nothing (‘goodness … its sibling,
+  goodness’) needs a better sibling, or no tag. Where a chapter uses one word many times, vary the sibling.
+
+## The other sections (all required)
+4 visual meditations · commentary: 4-6 structure lines, 3 sections of 3 paragraphs, NT connection of 2-3 paragraphs with its own heading ·
+**5 lexicon entries** (the word is in the verses cited; `english` is the verse's own word; the tool adds the Strong's definition) ·
+holySpiritRevelation: intro + 3 items ending in challenge questions · lifeApplication: 3 audit checks, 2 concrete practices ·
+prayerReflection: first person, this chapter's own images, ending In Jesus' name, Amen. · 2 story connections (3-6 sentences each; use the ledger's).
+- **Chapters 1-9, 30, 31 are speeches and poems:** show how the argument moves.
+- **Chapters 10-29 are mostly single sayings.** Do not invent a chapter theme. The structure lines and sections *map* them: gather verses by subject
+  (with their numbers), show clusters only where a repeated word, a sound or a frame proves one, and say when a verse stands alone.
+
+## Quotation rules (a checker enforces them)
+- “…” only for exact WEB text, followed at once by its reference: “…” (Romans 8:28). One reference per quote. Copy it with verse.mjs. A quote inside a
+  “…” quote takes ‘single marks’. Inside your own chapter: “…” (v. 4).
+- Everything else (glosses, paraphrase, this verse's words re-quoted in a note, imagined speech) takes ‘…’.
+- Held: Genesis-Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Solomon (cite it by that name), Isaiah, Jonah, Zephaniah, Haggai, Zechariah, Malachi, all the New Testament.
+  Not held: Jeremiah, Lamentations, Ezekiel, Daniel, Hosea-Obadiah, Micah-Habakkuk. Paraphrase those with the reference, never in “…”.
+- No Hebrew or Greek inside “…”. **Look up every cross-reference with verse.mjs, including those you only paraphrase.**
+
+## Truth rules for Proverbs
+1. **A proverb shows where a road leads. It is not a contract.** Set beside a saying the one that balances it: “but the hand of the diligent brings
+   wealth” (Proverbs 10:4) and “but injustice sweeps it away” (Proverbs 13:23). Never work backwards from someone's trouble to their sin: that is what
+   Job's friends did. **A reader's poverty, illness, single life, childlessness or grief is never called proof of folly.**
+2. **Say what the Hebrew says first**, then what it means, then what to do. Say what the WEB supplies.
+3. **No invented links or themes.** If two neighbours share no word, sound or subject, let them stand apart.
+4. **Misquoted sayings** (HARD.md): give what the text says, gently, without sneering at those who learned it otherwise.
+5. **Written and read forms** that change the sense: name both in a sentence. Never write that a text is unclear or does not say; give the strongest
+   reading with its evidence.
+6. **Modest history.** Customs, Egypt, the old Greek, Jewish tradition: only what you are sure of, worded modestly, and listed in your report.
+   ‘Solomon’ only where a heading names him (1:1; 10:1; 25:1); elsewhere ‘the father’, ‘the teacher’, ‘the saying’.
+7. **Christ** where the New Testament quotes, echoes or answers the saying; say first what it meant in Proverbs. No forced types. Say ‘the New
+   Testament quotes’ only when you can show it. Wisdom is a picture, a woman who calls; see HARD.md on 8:22-31.
+8. **Reporting is not approving:** some sayings only watch how the world works (bribes, presents, the friends of the rich). Say so.
+9. **Never fabricate**: no invented word studies, statistics, stories or quotations. A word's picture only when Strong's or the usage shows it.
+
+## Safety: these outrank everything above except truth
+- **The rod sayings:** follow HARD.md. State what is written; no practice, audit or prayer ever tells anyone to strike; abuse is never discipline.
+- **Quarrels, covering, forgiving:** covering a wrong never means hiding a crime, staying in danger, or silencing the one who was hurt. Say so once where it
+  matters. Reconciliation is never sent back alone to a violent home.
+- **Adultery and the strange woman:** a father is warning a son, so the danger is pictured as a woman. Turn it on the reader of either sex, and never blame a
+  woman for a man's choice. A reader who was abused was not ‘led astray’.
+- **Drink:** no advice to drink (31:6-7). Where a chapter speaks of wine, point a reader who cannot stop to a doctor and to people who help with it.
+- **A crushed spirit** (12:25; 14:13; 15:13; 17:22; 18:14): never ‘cheer up’. Tell the reader to tell someone, and to get help now if they think of ending their life.
+- **Money practices** must be possible for a reader who has none, and never tell anyone to give away rent, food or medicine, or to stop treatment.
+
+## Voice
+Direct, warm, plain, reverent; second person (‘you’, never a personal name); concrete pictures from ordinary life; short sentences for weight. Proverbs is
+often funny and sharp: let it be, without jokes of your own. No clichés, no academic hedging. British spelling (honour, grey). Few em dashes.
+Pet phrases to avoid: ‘Notice’, ‘Here is’, ‘sit with that’, ‘not X but Y’, ‘do not hurry past’, ‘That is the whole …’, ‘The Hebrew is blunt/bare/terse’
+as a routine opening, ‘This proverb …’, ‘The second line …’ as a routine turn, ‘Ask yourself’.
+- **A chapter has some thirty notes: no two may open or end alike.** Many should simply stop when the thing has been said. Perhaps one in four ends with a question.
+- Practices and audits: possible only for this chapter, each named after its own picture; never ‘The … Check’, never ‘The Spirit is dealing with …’.
+- Do not write one landing three times. Before you finish, list the last sentences of all your notes and change the ones that rhyme.
+
+## What second readers have had to fix most (from Psalms)
+- **A verse cited for more than it says.** Open every reference and write only what is on the page.
+- **Detail stated as fact that the text never gives** (feelings, motives, how a place looked). Cut it, or call it a guess.
+- **The New Testament section claiming too much.** Never make an application sound like the New Testament's own.
+- **‘Only here’, ‘nobody else’, ‘the first time’:** use the worksheet's counts, or search. Several such claims were false.
+- **Advice that could hurt** a reader at their lowest.
+- **Grammar claims** (plural, tense, word order, ‘three verbs’) made from memory. Look at the HEB line.
+
+## Before you report
+Read the finished study in `content/proverbs/chapter-N.json` once as a teacher would: anything untrue, repeated, padded or unkind? any saying turned into a
+guarantee? Then report in under 200 words: chapter done and clean; readings and historical claims you want checked; ledger swaps; family or
+other-sense requests (id, English, verse); disagreements with HARD.md. No model banner.

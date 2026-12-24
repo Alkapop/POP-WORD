@@ -1,0 +1,26 @@
+# Proverbs: working log
+**To continue:** run `node build/book-status.mjs proverbs` and do what it prints. It reads the files, so it is right even if this log is behind.
+Nothing goes live until all 31, the introduction and the review are done and second-read, and the owner says ‘merge’. In a fresh container first run
+`sh build/check-all.sh genesis` (it fetches the Hebrew and Greek texts).
+
+## The owner's choices (2026-12-23)
+- About 250 written words a verse, more on the great verses (Psalms measured 198). Each study is written by one agent and second-read by another, both on the model the owner chose.
+- Chapters 1 and 10 first as a sample. **Stop there until the owner has judged them**, then change the brief to match.
+- Extra care on the fear of Yahweh and wisdom, heart and tongue, work and money, people, ‘and everything’: no chapter is minor. The four become the topic guide of the Introduction.
+- This book changed the owner's life. That story is theirs and stays out of the public app.
+
+## Decisions
+- Readings settled before writing: `HARD.md`. Centres, New Testament links, stories and twin sayings: `LEDGER.md` (every reference opened).
+- Word families first: the fools, reproof, the scoffer, diligence, wealth, lack, friend, crooked, slander, strife were added or widened, and older books got the new sentences.
+- Depth, checked by `node build/depth.mjs proverbs`: notes average 240 or more, none under 120, a study 6,500 or more.
+- `content/proverbs` is always made from `work/proverbs/drafts`: correct the draft, then `sh build/check-draft.sh proverbs N`.
+- One chapter per writer. A wave is second-read before the next is written, so that its lessons reach the brief.
+- Last: Introduction (bridge from Psalms), Final Review (Road Ahead: Ecclesiastes, Song of Songs), one reader across all 31, a second checking those changes.
+
+## For the owner to judge
+- 12:9: our copy of the WEB prints ‘little know’, a slip for ‘known’. Shown as it stands, and not quoted in the note.
+- 8:22: ‘possessed’ kept, with the WEB; many modern versions read ‘created’ or ‘brought forth’.
+- 22:6: read as the road of wisdom; the Hebrew has no ‘should’, and other readings are named.
+
+## Journal
+- 2026-12-24: groundwork done: families, hard readings, ledger, briefs, depth targets, Song of Songs text.
