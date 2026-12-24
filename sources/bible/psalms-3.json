@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 3,
+      "verse": 0,
+      "text": "A Psalm by David, when he fled from Absalom his son."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 3,
       "verse": 1,
       "text": "Yahweh, how my adversaries have increased!\nMany are those who rise up against me."
     },

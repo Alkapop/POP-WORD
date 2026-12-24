@@ -1,0 +1,535 @@
+{
+  "type": "chapterStudy",
+  "book": "Psalms",
+  "chapter": 53,
+  "chapterTitle": "The Same Song, With an Army Round the Wall",
+  "themeTitle": "Afraid Where Nothing Was",
+  "scripture": [
+    {
+      "v": 0,
+      "text": "For the Chief Musician. To the tune of “Mahalath.” A contemplation by David.",
+      "understanding": "לַמְנַצֵּחַ עַל מָחֲלַת, “For the Chief Musician. To the tune of ‘Mahalath.’ A contemplation by David.” — You have read this psalm before. It is Psalm 14 again, with some words exchanged and one verse almost wholly new. A song that is worth singing twice may be sung in another setting, and the title is the first sign of that. Psalm 14 had David’s name and the choirmaster’s. This has two things more. The first is מָחֲלַת, a word that stands in the titles of this psalm and of Psalm 88 and nowhere else as a musical term. Our translation makes it the name of a tune. Others have connected it with a Hebrew word for sickness, which would suit Psalm 88 well enough, but it is a guess, and nobody now can hum it. The second is that the poem is called a מַשְׂכִּיל, a contemplation. That has a little sting in it, as verse 2 will show, for God is about to look down from heaven for a מַשְׂכִּיל of another sort, a person with understanding, and not find one. We are told of no occasion. If the new verse 5 sounds like a siege, the title does not say which. מַשְׂכִּיל (maskil), from the Hebrew song family: contemplation; it differs from its sibling זָמַר, to make music, to sing praise with instruments.",
+      "words": [
+        {
+          "strongs": "H5329",
+          "hebrew": "נָצַח",
+          "translit": "nâtsach",
+          "english": "Chief Musician"
+        },
+        {
+          "strongs": "H4257",
+          "hebrew": "מַחֲלַת",
+          "translit": "machălath",
+          "english": "Mahalath"
+        },
+        {
+          "strongs": "H4905",
+          "hebrew": "מַשְׂכִּיל",
+          "translit": "maskîyl",
+          "english": "contemplation"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        }
+      ]
+    },
+    {
+      "v": 1,
+      "text": "The fool has said in his heart, “There is no God.” They are corrupt, and have done abominable iniquity. There is no one who does good.",
+      "understanding": "אָמַר נָבָל בְּלִבּוֹ אֵין אֱלֹהִים, “The fool has said in his heart, ‘There is no God.’ They are corrupt, and have done abominable iniquity. There is no one who does good.” — The opening words have not been touched. Whatever else had to be altered, the fool says exactly what he said before. He is a נָבָל, whose trouble is less in his head than in his heart, where he has settled it with himself that there is nobody to answer to. One word in the next line is different. In Psalm 14 such people had done abominable ‘deeds’. Here it is עָוֶל, crookedness, the thing that a judge must never have on his bench: “You shall do no injustice in judgment.” (Leviticus 19:15). Moses used the same word to say what God is without, “A God of faithfulness who does no wrong” (Deuteronomy 32:4). So the two halves of the verse are tied more closely than before. When a man has put away the One in whom there is no עָוֶל, he soon has a good deal of it himself, and he has nobody over him to call it by its name. And the first person in the psalm to say the word ‘God’ is somebody who is denying Him. It will be heard six times more, and never again from that mouth. נָבָל (nabal), from the Hebrew fool family: fool; it differs from its sibling סָכַל, to act foolishly, to do something senseless or wrong; לֵב (leb), from the Hebrew heart family: heart; it differs from its sibling כִּלְיָה, the kidneys: the deepest, most hidden part of a person, where conscience and feeling lie; שָׁחַת (shachath), from the Hebrew destroy family: corrupt; it differs from its sibling שָׁמַד, to destroy, to wipe out completely; תַּעָב (taab), from the Hebrew clean family: abominable; it differs from its sibling שָׁקַץ, to detest; עֶוֶל (evel), from the Hebrew righteous family: iniquity; it differs from its sibling יָשָׁר, straight, upright, right; טוֹב (tob), from the Hebrew good family: good; it differs from its sibling טוּב, goodness, the good things God gives.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "said"
+        },
+        {
+          "strongs": "H5036",
+          "hebrew": "נָבָל",
+          "translit": "nâbâl",
+          "english": "fool"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H7843",
+          "hebrew": "שָׁחַת",
+          "translit": "shâchath",
+          "english": "corrupt"
+        },
+        {
+          "strongs": "H8581",
+          "hebrew": "תַּעָב",
+          "translit": "taʻâb",
+          "english": "abominable"
+        },
+        {
+          "strongs": "H5766",
+          "hebrew": "עֶוֶל",
+          "translit": "ʻevel",
+          "english": "iniquity"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "God looks down from heaven on the children of men, to see if there are any who understood, who seek after God.",
+      "understanding": "אֱלֹהִים מִשָּׁמַיִם הִשְׁקִיף, “God looks down from heaven on the children of men, to see if there are any who understood, who seek after God.” — Psalm 14 has ‘Yahweh’ here. This psalm says אֱלֹהִים, and it makes the same change every time the Name occurred. It is the way of this part of the book, where from Psalm 42 onwards God is far more often called Elohim. We need not look for a hidden reason, but we can hear what it does to the verse. The fool has said ‘no Elohim’, and the first word of this verse in Hebrew is ‘Elohim’, looking down. He is contradicted by his own noun. The verb is one used of leaning out to see, and it was said of Yahweh on the morning when He looked out on the Egyptians through the pillar of fire and cloud and threw them into confusion (Exodus 14:24). It can be a look that is fearful to be under. Another psalm says that He looks down “to hear the groans of the prisoner” (Psalm 102:20). In this verse He is looking for someone who is looking for Him. The seeker and the person of understanding are one and the same, and to find even one is all that He asks. אָדָם (adam), from the Hebrew man family: men; it differs from its sibling אִישׁ, man as an individual, a male, a husband; רָאָה (raah), from the Hebrew see family: see; it differs from its sibling נָבַט, to look intently, gaze at, regard; שָׂכַל (sakal), from the Hebrew wisdom family: understood; it differs from its sibling חָכָם, wise, skilful; דָּרַשׁ (darash), from the Hebrew pray family: seek; it differs from its sibling בָּקַשׁ, to seek, to search for.",
+      "words": [
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H8259",
+          "hebrew": "שָׁקַף",
+          "translit": "shâqaph",
+          "english": "looks down"
+        },
+        {
+          "strongs": "H8064",
+          "hebrew": "שָׁמַיִם",
+          "translit": "shâmayim",
+          "english": "heaven"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "men"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H7919",
+          "hebrew": "שָׂכַל",
+          "translit": "sâkal",
+          "english": "understood"
+        },
+        {
+          "strongs": "H1875",
+          "hebrew": "דָּרַשׁ",
+          "translit": "dârash",
+          "english": "seek"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Every one of them has gone back. They have become filthy together. There is no one who does good, no, not one.",
+      "understanding": "כֻּלּוֹ סָג יַחְדָּו נֶאֱלָחוּ, “Every one of them has gone back. They have become filthy together. There is no one who does good, no, not one.” — Between this line and its twin the difference is very small to the eye. Psalm 14 has סָר, he has turned aside. Here it is סָג, he has gone back. One letter has been changed, and the picture with it. The first is a traveller who leaves the road. The second belongs to a person who gives way, who had been facing something and shrinks from it. In Psalm 44 the people of God could protest, “Our heart has not turned back” (Psalm 44:18), and that is this verb. Now each of them has done it. After that comes the word for going bad, as food does when it has been left, and then the count: no one who does good, not so much as one. Read it slowly and include yourself, because the singers had to. But keep in your ears one voice from Isaiah, which uses this very verb: “I was not rebellious. I have not turned back.” (Isaiah 50:5). The Servant says it as He gives His back to those who beat Him. He is the one exception, and He was not found among us by searching. He was sent. טוֹב (tob), from the Hebrew good family: good; it differs from its sibling יָטַב, to be good, to do well, to deal well.",
+      "words": [
+        {
+          "strongs": "H5472",
+          "hebrew": "סוּג",
+          "translit": "çûwg",
+          "english": "gone back"
+        },
+        {
+          "strongs": "H3162",
+          "hebrew": "יַחַד",
+          "translit": "yachad",
+          "english": "together"
+        },
+        {
+          "strongs": "H444",
+          "hebrew": "אָלַח",
+          "translit": "ʼâlach",
+          "english": "filthy"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H259",
+          "hebrew": "אֶחָד",
+          "translit": "ʼechâd",
+          "english": "one"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "Have the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on God?",
+      "understanding": "הֲלֹא יָדְעוּ פֹּעֲלֵי אָוֶן, “Have the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on God?” — ‘Don’t they know?’ It is asked in astonishment more than in anger. Psalm 14 asked it of ‘all’ the workers of iniquity, and the ‘all’ has gone, perhaps because the singers now have particular ones in view. אָוֶן is trouble that comes to nothing, and to be a פֹּעֵל of it is to have it as your trade. They get up in the morning and go to it. What they live on is ‘my people’, and it is David who says it, for he speaks of God by name at the end of the line. Hebrew puts the eating twice, one straight after the other: eaters of my people, they have eaten bread. An occupying army is very like that. When Midian came up against Israel in the days of the judges they took the harvest and the sheep and the oxen and the donkeys, until nothing was left to live on (Judges 6:4-5). The people themselves were eaten, by way of their food. The last charge sounds mild after that, and David thinks it the root of the rest. ‘They don’t call on God.’ Anyone who prays has to admit that he is not at the top. These have never had to ask for anything, and so they take. יָדַע (yada), from the Hebrew know family: knowledge; it differs from its sibling נָכַר, to look intently, recognize, take notice of; אָוֶן (aven), from the Hebrew evil family: iniquity; it differs from its sibling רַע, bad, evil; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, a nation with its own land.",
+      "words": [
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "knowledge"
+        },
+        {
+          "strongs": "H6466",
+          "hebrew": "פָּעַל",
+          "translit": "pâʻal",
+          "english": "workers"
+        },
+        {
+          "strongs": "H205",
+          "hebrew": "אָוֶן",
+          "translit": "ʼâven",
+          "english": "iniquity"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat up"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3899",
+          "hebrew": "לֶחֶם",
+          "translit": "lechem",
+          "english": "bread"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "call"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "There they were in great fear, where no fear was, for God has scattered the bones of him who encamps against you. You have put them to shame, because God has rejected them.",
+      "understanding": "שָׁם פָּחֲדוּ פַחַד לֹא הָיָה פָחַד, “There they were in great fear, where no fear was, for God has scattered the bones of him who encamps against you. You have put them to shame, because God has rejected them.” — Now the song leaves its old path. Psalm 14 spoke at this point of a God who is found among the righteous, and of the poor man’s plan. All that has been taken out, and in its place there is an army. Somebody ‘encamps against you’, and the ‘you’ in Hebrew is a single one, spoken to as one person: most likely the people or the city, shut in behind the wall. It cannot be God, because God is named in the same breath as the One who acts. The terror falls on the besiegers. The word for sudden fright comes three times, ‘they feared a fear, there was no fear’, which is to say that they fled from nothing. It is what had been written in the Law about running when nobody pursues (Leviticus 26:36), and the wicked in Proverbs do it too (Proverbs 28:1). After that comes a picture that ought not to be made prettier than it is. Bones are lying about on a field, with nobody to bury them. Men who ate a people like bread are themselves the leavings. ‘You have put them to shame’ gives the honour of the victory to those who were trapped, and the reason that follows gives it back to God. He had rejected them. By then they had long since rejected Him. פָּחַד (pachad), fear and פַּחַד (pachad), fear: two members of the Hebrew fear family meet here; פָּזַר (pazar), from the Hebrew scatter family: scattered; it differs from its sibling זָרָה, to winnow, to toss to the wind; חָנָה (chanah), from the Hebrew camp family: encamps; it differs from its sibling נָסַע, to set out, travel; בּוּשׁ (bush), from the Hebrew reproach family: put them to shame; it differs from its sibling כָּלַם, to be humiliated, hurt, put to disgrace; מָאַס (maas), from the Hebrew despise family: rejected; it differs from its sibling בָּזָה, to despise, hold in contempt, think little of.",
+      "words": [
+        {
+          "strongs": "H6342",
+          "hebrew": "פָּחַד",
+          "translit": "pâchad",
+          "english": "fear"
+        },
+        {
+          "strongs": "H6343",
+          "hebrew": "פַּחַד",
+          "translit": "pachad",
+          "english": "fear"
+        },
+        {
+          "strongs": "H6340",
+          "hebrew": "פָּזַר",
+          "translit": "pâzar",
+          "english": "scattered"
+        },
+        {
+          "strongs": "H6106",
+          "hebrew": "עֶצֶם",
+          "translit": "ʻetsem",
+          "english": "bones"
+        },
+        {
+          "strongs": "H2583",
+          "hebrew": "חָנָה",
+          "translit": "chânâh",
+          "english": "encamps"
+        },
+        {
+          "strongs": "H954",
+          "hebrew": "בּוּשׁ",
+          "translit": "bûwsh",
+          "english": "put them to shame"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3988",
+          "hebrew": "מָאַס",
+          "translit": "mâʼaç",
+          "english": "rejected"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Oh that the salvation of Israel would come out of Zion! When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.",
+      "understanding": "מִי יִתֵּן מִצִּיּוֹן יְשֻׁעוֹת יִשְׂרָאֵל, “Oh that the salvation of Israel would come out of Zion! When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.” — You might have thought that they had been saved already. The camp outside the wall has been broken up, and still the psalm ends by longing. Being rescued from one enemy is not the same as being rescued. The Hebrew carries this in a tiny change: Psalm 14 has ‘salvation’ in the singular, and here it is יְשֻׁעוֹת, a plural, which can mean many deliverances or one that is very full. ‘Who will give it?’ they ask. It must come out of Zion, from where God is, and the verse ends by being sure of what it began by wishing: ‘when God brings back’. The WEB has ‘from captivity’ in this psalm and ‘the fortunes of his people’ in the other, for the same Hebrew words. שְׁבוּת can lean either way, and what is certain is that something lost is going to be turned round. שׁוּב is the opposite of the ‘gone back’ in verse 3. They had drawn back from God, and He brings back those who had. The last two verbs are both for gladness, the one that spins and the one that shines, and both of them are still in the future. יְשׁוּעָה (yeshuah), from the Hebrew salvation family: salvation; it differs from its sibling יָשַׁע, to save, to deliver, to bring to safety; שׁוּב (shub), from the Hebrew return family: brings back; it differs from its sibling סוּר, to turn aside, turn off the way, depart from; שְׁבוּת (shebuth), from the Hebrew exile family: captivity; it differs from its sibling שָׁבָה, to take captive, to carry off; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, a nation with its own land; גִּיל (gil), rejoice and שָׂמַח (samach), glad: two members of the Hebrew joy family meet here.",
+      "words": [
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "Oh that"
+        },
+        {
+          "strongs": "H3444",
+          "hebrew": "יְשׁוּעָה",
+          "translit": "yᵉshûwʻâh",
+          "english": "salvation"
+        },
+        {
+          "strongs": "H6726",
+          "hebrew": "צִיּוֹן",
+          "translit": "Tsîyôwn",
+          "english": "Zion"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "brings back"
+        },
+        {
+          "strongs": "H7622",
+          "hebrew": "שְׁבוּת",
+          "translit": "shᵉbûwth",
+          "english": "captivity"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H1523",
+          "hebrew": "גִּיל",
+          "translit": "gîyl",
+          "english": "rejoice"
+        },
+        {
+          "strongs": "H8055",
+          "hebrew": "שָׂמַח",
+          "translit": "sâmach",
+          "english": "glad"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Second Copy",
+      "verseRef": "Title",
+      "image": "Two sheets of an old song lie next to each other on a table. A finger goes down both of them, line by line. Same, same, a word altered, same. Near the bottom of the second sheet the finger stops, because there the ink is different, and a line about a camp has been written where something else used to be.",
+      "meaning": "God’s people have always taken the words they were given and prayed them again in a new trouble. You may do that with this one. Your own siege can be spoken of in the place where theirs is."
+    },
+    {
+      "title": "One Letter Off the Road",
+      "verseRef": "v. 3",
+      "image": "A long line of walkers is going up a hill towards a gate. The first man stops, takes half a step backwards, and glances to see if anybody noticed. The woman behind him has to step back too. It goes down the whole line like that, each one yielding a little, until they are all walking downhill and nobody remembers having turned round.",
+      "meaning": "Nobody decided it. Each of them went back a little because the next one did. The psalm counts them one at a time all the same, and gets to the end without finding one who had kept his place."
+    },
+    {
+      "title": "Kettles Still Warm",
+      "verseRef": "v. 5",
+      "image": "Dawn over an army’s camp. The tents are standing. A pot is hanging over a fire that has not gone out, and a donkey, still tied, is pulling at some hay. A sandal lies on its side, and there is another further on, and then a cloak. There is no sound at all. No one has come out of the city yet, because no one inside knows.",
+      "meaning": "They were delivered some hours before they heard of it. You may be lying awake over something that has already been dealt with. It is also possible that you are not, and then this psalm’s last verse is the one to pray."
+    },
+    {
+      "title": "The Watcher at Zion’s Gate",
+      "verseRef": "v. 6",
+      "image": "The danger is over and the gate is open. Children have gone out to look at the empty tents. But one old man has stayed on the wall, and he is looking the other way, along the road by which people are taken away and by which they might come home. He has his hand up against the light.",
+      "meaning": "He is thankful, and he is not finished. There are still some missing. The verse was made for people who have been helped and who are waiting for more than that."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Title",
+        "body": "A contemplation by David, set to a tune that is now lost."
+      },
+      {
+        "label": "No God (v. 1)",
+        "body": "The fool’s sentence, and the crooked lives that go with it."
+      },
+      {
+        "label": "God Looks (v. 2-3)",
+        "body": "Elohim leans down from heaven to find one who seeks Him; all have drawn back."
+      },
+      {
+        "label": "The Eaters (v. 4)",
+        "body": "They live upon God’s people and never pray."
+      },
+      {
+        "label": "The Siege Broken (v. 5)",
+        "body": "New in this psalm: panic with no cause, and the besieger’s bones scattered by God."
+      },
+      {
+        "label": "Still Longing (v. 6)",
+        "body": "Salvation is awaited from Zion, and the bringing back of God’s people."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What Changed, and What Did Not",
+        "paragraphs": [
+          "Put the two psalms next to each other and count. The fool’s words are the same, and so is God’s finding that no one does good. The bread is there in both, and the longing for Zion. In the three lines where both psalms speak of Him and Psalm 14 has ‘Yahweh’, this one has ‘God’. A few single words have shifted. And the lines about the generation of the righteous and the refuge of the poor have given way to lines about an army that ran.",
+          "The psalms do not tell us who made the alterations, or when. Both carry David’s name. What we can see is the use to which the song was put. In its first form it comforts poor people who are being devoured by their own neighbours. In its second it comforts a people with an enemy camped at the wall. The diagnosis did not need changing. The man in the next street who cheats the poor and the general with his tents have the same creed, that there is nobody above them who minds.",
+          "It is a comfort to find this in the Bible itself. You are allowed to take old words into a new trouble. People have long done it with the psalms at bedsides and in prisons, and here you can see it being done inside the book of Psalms."
+        ]
+      },
+      {
+        "heading": "Seven Times God",
+        "paragraphs": [
+          "In seven verses, counting the title as one, the word Elohim is written seven times. The first belongs to the fool: ‘there is no Elohim’. The six that come after it say what the God who is not there has been doing. He looks down. He is the One who ought to be sought, and the One on whom they do not call. He scatters. He rejects. He brings His people home.",
+          "The psalm offers no argument for the existence of God, and does not stop to refute the man. It just goes on saying the word he had crossed out, with a verb after it. There may be something here for you if you live or work with people who find your faith absurd. You will seldom be able to talk anyone out of what he has said in his heart. You can go on using the word as the name of Someone who acts, and you can call on Him, which is the one thing that the psalm complains that they never did.",
+          "Those who honestly cannot see Him, and wish that they could, are in verse 2 and not in verse 1. He is looking for people who seek."
+        ]
+      },
+      {
+        "heading": "The Bones on the Field",
+        "paragraphs": [
+          "Verse 5 is hard, and it should be read without relish. To lie unburied was among the worst things that could happen to a man in Israel, and it is one of the curses with which the Law had warned Israel itself (Deuteronomy 28:26). The psalm says that God did it to those who had surrounded His people. It is not told as something that His people did, and nobody is told to go and do the like.",
+          "What does it protect? Think of who was inside. An encircled city holds the old and the newly born, and a besieger does not need to be cruel in order to kill them; he needs only to wait. The word of comfort for them is that God is not neutral about hunger that has been arranged. He ‘rejected’ the men who arranged it, and the verb is the one that Samuel used to King Saul, “Because you have rejected Yahweh’s word, he has also rejected you from being king.” (1 Samuel 15:23).",
+          "It must be said too that there were sieges in which the camp did not flee. Jerusalem was starved and burned in the end, and faithful people were in it. The psalm’s last verse knows that rescue on one morning is not yet the salvation of Israel. It teaches us to thank God for the panic in the night, when He gives it, and to go on asking for what only Zion’s God can give."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: But Now",
+      "paragraphs": [
+        "Paul built his case against the whole human race with words that stand in both these psalms, about nobody doing good (Romans 3:12). His next step matters just as much. “But now apart from the law, a righteousness of God has been revealed, being testified by the law and the prophets” (Romans 3:21). ‘But now’ is where the light comes in. He keeps the finding of verse 3 entire, and says it over again in his own way, “for all have sinned, and fall short of the glory of God” (Romans 3:23), and he does not even stop for breath before he goes on: “being justified freely by his grace through the redemption that is in Christ Jesus” (Romans 3:24). The ‘all’ who went back are the very people for whom the gift is meant. If there had been one who did good, Paul would have had to write a different letter for him.",
+        "The psalm asked who would give salvation out of Zion. Paul says that God has given it, and that it was done in the open, by the blood of Jesus (Romans 3:25). Later in the same letter he quotes Isaiah about a Deliverer who will come out of Zion (Romans 11:26). He does not quote our verse 5, and we should not say that he does. But think of what became of its hard words, the ring of enemies, the shame, the rejection. There was a Man who was scorned by those who stood round Him, who was put to open shame, and who cried out as one forsaken. He had not gone back. He stood in the place of those who had. So there is a fear that you can put down, if you belong to Him, because it is now fear ‘where no fear was’: “For you didn’t receive the spirit of bondage again to fear, but you received the Spirit of adoption, by whom we cry, ‘Abba! Father!’” (Romans 8:15). The complaint in verse 4 was that they did not call on God. ‘Abba’ is somebody calling."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "God",
+      "hebrew": "אֱלֹהִים",
+      "translit": "ʼĕlôhîym",
+      "strongs": "H430",
+      "verses": "v. 1, 2, 4, 5, 6",
+      "insight": "Strong's: “gods in the ordinary sense; but specifically used (in the plural thus, especially with the article) of the supreme God; occasionally applied by way of deference to magistrates; and sometimes as a superlative” This is the general word, and it can even be used of other peoples’ gods. It speaks of God as the One who is over everything, Maker and Judge. ‘Yahweh’ is His own Name, the one He gave to Moses for Israel to know Him by. Psalm 14 used both. In Psalm 53 only this one is left, and it suits a song in which the fool, the invading army and the people of Israel are all under the same eyes. Nobody can say that He is merely the god of somebody else. When you speak of Him to a neighbour who does not know the Name, this is probably the word you begin with. It is as well to remember then that He is the same God, with a Name and a history of keeping His promises."
+    },
+    {
+      "english": "gone back",
+      "hebrew": "סוּג",
+      "translit": "çûwg",
+      "strongs": "H5472",
+      "verses": "v. 3",
+      "insight": "Strong's: “properly, to flinch, i.e. (by implication) to go back, literally (to retreat) or figuratively (to apostatize)” Eight of the fourteen places where this verb is used are in the Psalms, and in half of those it is the enemy who is to do it: “Let them be turned backward and brought to dishonor who delight in my hurt.” (Psalm 40:14). It is what the besiegers of verse 5 would be glad enough to do. How startling, then, to find it said in verse 3 of every one of the children of men. Before any army recoiled from God’s people, all of us had recoiled from God. The word leaves room for having once been nearer. If you know that you have slipped back from something you used to have with God, it describes you without calling you anything worse than it calls everybody. And the same psalm ends with God bringing people back."
+    },
+    {
+      "english": "scattered",
+      "hebrew": "פָּזַר",
+      "translit": "pâzar",
+      "strongs": "H6340",
+      "verses": "v. 5",
+      "insight": "Strong's: “to scatter, whether in enmity or bounty” פָּזַר (pazar), from the Hebrew scatter family: scattered; it differs from its sibling פּוּץ, to scatter, to disperse. It is to fling a thing about, with an open hand. The Old Testament has the verb only ten times. In this verse it is terrible, for what is thrown about is bones. Yet it is also the word for a generous person giving to those who have nothing: “He has dispersed, he has given to the poor.” (Psalm 112:9). Paul takes up that line to encourage a church in its giving (2 Corinthians 9:9). In Psalm 147 God Himself scatters frost with it, like ashes (Psalm 147:16). The hand is open in every case. The men in this psalm had gathered everything to themselves, other people’s bread included, and at the end what was left of them was thrown away. There is another way of being poured out."
+    },
+    {
+      "english": "encamps",
+      "hebrew": "חָנָה",
+      "translit": "chânâh",
+      "strongs": "H2583",
+      "verses": "v. 5",
+      "insight": "Strong's: “properly, to incline; by implication, to decline (of the slanting rays of evening); specifically, to pitch atent; gen. to encamp (for abode or siege)” חָנָה (chanah), from the Hebrew camp family: encamps; it differs from its sibling מַחֲנֶה, camp. To pitch your tents, for one night or for a year. Israel did it all through the wilderness, and armies did it around cities. When it is followed by ‘against’ it is a frightening word. David says in another place, “Though an army should encamp against me, my heart shall not fear.” (Psalm 27:3), and another psalm tells us of somebody else who has a camp: “Yahweh’s angel encamps around those who fear him, and delivers them.” (Psalm 34:7). Hebrew has one verb for both camps. There may be a ring around you, and the ring that you can see may not be the only one. The psalm does not explain how God frightened them. It tells us who was left standing on the ground when it was over."
+    },
+    {
+      "english": "captivity",
+      "hebrew": "שְׁבוּת",
+      "translit": "shᵉbûwth",
+      "strongs": "H7622",
+      "verses": "v. 6",
+      "insight": "Strong's: “exile, concretely, prisoners; figuratively, a former state of prosperity” שְׁבוּת (shebuth), from the Hebrew exile family: captivity; it differs from its sibling שְׁבִי, captivity, or the captives: the state of being held by an enemy. It is hard to know whether to hear in this word people being led away or a life that has come down in the world. The Old Testament uses it for both, and nearly always with the verb ‘to turn’. After Job had prayed for his friends, “Yahweh turned the captivity of Job” (Job 42:10), and Job had never been in chains, though he had lost everything else. So you may pray this verse for somebody who is actually in prison or in exile. You may also pray it over what was carried off from you by an illness or a bereavement, or by the years. It does not say that each lost thing will be handed back here. It says that turning things round is in God’s hands, and that gladness is where He is taking His people."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "A psalm that has been altered to fit a new trouble invites you to bring yours. There are three places in it where the Spirit might ask you to stop.",
+    "items": [
+      {
+        "title": "What You Ran From",
+        "body": "‘In great fear, where no fear was.’ The army fled from something that was not there. Many of our worst nights are spent like that, and to say so is no insult, for the fright is quite real while it lasts. Think back to something that you dreaded for weeks and that never came. What did it cost you? And what are you running from at present? Have you ever asked God to tell you whether there is anything behind you?"
+      },
+      {
+        "title": "A Small Step Backward",
+        "body": "The word in verse 3 is about giving ground. It is rarely done all at once. You stopped going, or stopped asking, or stopped saying what you believed when a certain person was in the room. Where have you drawn back a little from God in this last year? Can you put your finger on the day? You need not work your way up the hill again before He will speak to you. Tell Him where you are standing."
+      },
+      {
+        "title": "Still Something Missing",
+        "body": "The people had been rescued by verse 5 and were still sighing in verse 6. Has God done something real for you, and are you ashamed that you still long for more? The psalm does not find that ungrateful. What is the larger thing you are waiting for, beyond the trouble that has just been settled? For whom are you waiting?"
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Seven Mentions",
+        "body": "The fool’s sentence has ‘God’ in it once. The psalm goes on to say the word six more times. In what you said yesterday, out loud or to yourself, was God ever the subject of a verb? Or was He only a thing you hold an opinion about?"
+      },
+      {
+        "title": "What Is Camped Against You?",
+        "body": "Name the thing that sits outside your wall and waits: a letter from the bank, a date in court, a result that has not come. How many hours a day do you spend up on the wall watching it? Have you spent any of them speaking to God about it?"
+      },
+      {
+        "title": "Living Off My People",
+        "body": "An army of occupation eats what other people grew. Is there a household, an employee, a parent or a church that is being used up by you? If they had to say how long they could keep it going, what would they answer?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Write Your Own Verse 5",
+        "body": "Copy Psalm 14 by hand, or as much of it as you can manage. When you reach verses 5 and 6, stop and read Psalm 53:5, and see how the old song made room for a new trouble. Then leave a gap in your copy, and in it write to God about the thing that has surrounded you, in two or three plain sentences. Ask Him to break it up. Close with the last verse as it stands. Keep the page, and put a date beside the gap if the siege is ever lifted."
+      },
+      {
+        "title": "Go and Look at the Camp",
+        "body": "Choose one fear that you have been avoiding and that can safely be looked at in daylight: the unopened envelope, the balance, the telephone call. Pray ‘God, You look down; look at this with me’, and open it, with a friend sitting by you if that helps. It may turn out to be nothing at all. If it turns out to be real, you will at least know its size, and you will not be alone with it. When the fear concerns your health or your safety, take it to a doctor or to someone who can protect you."
+      }
+    ]
+  },
+  "prayerReflection": "“God, You are, and You look down. I am one of those You see when You look. I have not kept to my place on the hill. I went back a little at a time, and hoped that it would not be noticed, and I have eaten what others worked for without a thought. There is no one who does good, not one, and I do not ask You to make me an exception. Thank You that You did not leave it there. Lord Jesus, You did not turn back. You stood where I had given way, and bore the shame, so that I could be brought home. I tell You now what has set up its camp around me. You know its name and how long it has been there. Frighten off what needs to be frightened, and show me what I have been running from that was never there. Feed those who are shut in tonight behind real walls, in real hunger, and break up the armies that are waiting for them to die. I cannot call down bones on anyone; I leave the field to You. And when You have helped me, keep me longing, for some of Your people are not home yet. Turn us again. Let Jacob spin for joy, and let Israel be glad, and let me be there to see it. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Four Lepers in an Empty Camp",
+      "ref": "2 Kings 7:3-16",
+      "relatedVerses": "v. 5",
+      "summary": "Samaria was shut in by a Syrian army and was starving. Four men with leprosy sat outside the gate, reckoned that they would die whatever they did, and walked over to the enemy at dusk. “Behold, no man was there.” (2 Kings 7:5). The Lord had made the soldiers hear the sound of chariots, and they had run for their lives and left the tents, the horses and the food just as they were. All the way to the Jordan the road was littered with what they had thrown off. The lepers ate and hid some silver, and then it came to them that they had no right to keep the news to themselves. Inside the wall people were still hungry, and the siege had been over for hours."
+    },
+    {
+      "title": "Torches Around Midian",
+      "ref": "Judges 7:19-22",
+      "relatedVerses": "v. 4-5",
+      "summary": "Midian had eaten Israel bare for seven years. When God sent Gideon against them He cut his army down to three hundred, “lest Israel brag against me, saying, ‘My own hand has saved me.’” (Judges 7:2). In the middle watch they stood around the camp with torches and trumpets, and broke their pitchers, and shouted. They each stayed where they were. It was the army that ran, and Yahweh set every man’s sword against the man beside him. The fear was inside the camp already, for one of the Midianites had been dreaming of defeat before a trumpet was blown (Judges 7:13-14). The bones on that field were very many, and the victory was not Gideon’s own."
+    }
+  ]
+}

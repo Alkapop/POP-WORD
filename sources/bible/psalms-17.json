@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 17,
+      "verse": 0,
+      "text": "A Prayer by David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 17,
       "verse": 1,
       "text": "Hear, Yahweh, my righteous plea;\nGive ear to my prayer, that doesn’t go out of deceitful lips."
     },

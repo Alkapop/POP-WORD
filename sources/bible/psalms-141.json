@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 141,
+      "verse": 0,
+      "text": "A Psalm by David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 141,
       "verse": 1,
       "text": "Yahweh, I have called on you.\nCome to me quickly!\nListen to my voice when I call to you."
     },

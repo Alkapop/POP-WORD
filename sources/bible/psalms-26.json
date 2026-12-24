@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 26,
+      "verse": 0,
+      "text": "By David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 26,
       "verse": 1,
       "text": "Judge me, Yahweh, for I have walked in my integrity.\nI have trusted also in Yahweh without wavering."
     },

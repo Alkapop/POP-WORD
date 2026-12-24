@@ -249,6 +249,15 @@ window.POPNav = (function () {
     '3john': '3 John', jude: 'Jude', revelation: 'Rev'
   };
   function abbr(b) { return ABBR[b.id] || b.name.slice(0, 4); }
+  /* the numbered cells, with a heading where a part begins (the five Books of Psalms) */
+  function numberCells(b, cell) {
+    var h = '';
+    for (var i = 1; i <= b.chapters; i++) {
+      (b.parts || []).forEach(function (p) { if (p[0] === i) h += '<span class="gt-part">' + esc(p[1]) + '</span>'; });
+      h += cell(String(i), String(i));
+    }
+    return h;
+  }
   function chaptersGrid(id) {
     var b = book(id), p = progress();
     var c = POP.catalog && POP.catalog.books[id];
@@ -261,9 +270,9 @@ window.POPNav = (function () {
     };
     var h = '<p class="gt-hint">' + esc(b.tagline) + '</p>';
     h += '<div class="gt-grid docs">' + cell('intro', 'Intro', 'wide');
-    for (var i = 1; i <= b.chapters; i++) h += cell(String(i), String(i));
+    h += numberCells(b, cell);
     h += cell('review', 'Review', 'wide') + '</div>';
-    h += '<button class="btn-ghost gt-journey" data-gt-journey="' + id + '">' + ico('route') + ' See every chapter with its title</button>';
+    h += '<button class="btn-ghost gt-journey" data-gt-journey="' + id + '">' + ico('route') + ' See every ' + POP.unit(id).toLowerCase() + ' with its title</button>';
     return h;
   }
 
@@ -323,12 +332,12 @@ window.POPNav = (function () {
     var cell = function (key, label, cls) {
       return '<button class="gt-cell ch ' + (cls || '') + (p[b.id + ':' + key] ? ' done' : '') + '" data-goto="' + key + '"><b>' + label + '</b></button>';
     };
-    var h = '<div class="jump-head"><span>' + ico('grid') + ' Jump to a chapter</span>' + offlineButton(b) + '</div><div class="gt-grid docs">' + cell('intro', 'Intro', 'wide');
-    for (var i = 1; i <= b.chapters; i++) h += cell(String(i), String(i));
+    var h = '<div class="jump-head"><span>' + ico('grid') + ' Jump to a ' + POP.unit(b.id).toLowerCase() + '</span>' + offlineButton(b) + '</div><div class="gt-grid docs' + (b.parts ? ' parted' : '') + '">' + cell('intro', 'Intro', 'wide');
+    h += numberCells(b, cell);
     h += cell('review', 'Review', 'wide') + '</div>';
     if (b.chapters > 16) {
       box.classList.add('clip');
-      h += '<button class="btn-ghost jump-more" data-jump-all="1">Show all ' + b.chapters + ' chapters</button>';
+      h += '<button class="btn-ghost jump-more" data-jump-all="1">Show all ' + b.chapters + ' ' + POP.unit(b.id).toLowerCase() + 's</button>';
     }
     box.innerHTML = h;
     var more = box.querySelector('[data-jump-all]');
@@ -343,7 +352,7 @@ window.POPNav = (function () {
     var btn = document.createElement('button');
     btn.setAttribute('data-open-goto', b.id);
     btn.className = 'doc-nav-goto';
-    btn.innerHTML = '<span class="nav-ico">' + ico('grid') + '</span> Chapters';
+    btn.innerHTML = '<span class="nav-ico">' + ico('grid') + '</span> ' + (POP.unit(b.id) === 'Psalm' ? 'All ' + b.chapters : POP.unit(b.id) + 's');
     nav.insertBefore(btn, nav.lastChild);
   }
 

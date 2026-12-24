@@ -40,6 +40,15 @@ These books are critical: depth and quality come before speed. Job is the yardst
 - **Every document gets a second reader** who did not write it, introductions and reviews included.
 Depth means more that is true and useful, never padding. Say what was measured and checked.
 
+## A book in progress: how to continue
+When the owner says ‘continue Psalms’ (or any book with a `work/<book>/` folder): read `work/<book>/LOG.md`, run
+`node build/book-status.mjs <book>`, and do what it prints. The folder holds the briefs, the ledger, every draft and every review, so
+nothing depends on memory or on temporary files. Drafts are the source: correct the draft, then `sh build/check-draft.sh <book> <chapter>`.
+Run `sh work/autosave.sh <book> &` while agents write. Launch 4 to 6 writers at a time, then their reviewers, so that a limit stops little.
+- `node build/worksheet.mjs <book> <ch>`: Hebrew beside English with ids, families and counts · `node build/verse.mjs "job 1:1"`: exact WEB
+  text (`--find "phrase"`) · `node build/depth.mjs <book>` · `node build/check-repeats.mjs <book>`: the same phrase in two studies.
+- **Psalms:** a title is verse 0, quoted as (Psalm 3, title). The app says ‘Psalm 23’, never ‘Psalms Chapter 23’ (`POP.unit`, `POP.place`).
+
 ## Quotation rules (the verifier enforces them)
 - Double quotes “…” are only for **exact WEB text**, each followed by its own reference
   `(Book C:V)` or `(C:V)` / `(v. N)`. Split combined references (“Ephesians 2:1, 5” → two quotes).

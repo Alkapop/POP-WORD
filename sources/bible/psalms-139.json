@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 139,
+      "verse": 0,
+      "text": "For the Chief Musician. A Psalm by David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 139,
       "verse": 1,
       "text": "Yahweh, you have searched me,\nand you know me."
     },

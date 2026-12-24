@@ -10,6 +10,7 @@
  * Draft shape (JSON):
  * {
  *   "chapter": 1, "chapterTitle": "...", "themeTitle": "...",
+ *   (in Psalms, verse "0" is the title: ‘A Psalm by David …’)
  *   "verses": { "1": ["understanding note", [["G652","apostle"], ["G1577","assembly"]]], ... },
  *     (a Hebrew tag may add a third element, the family sibling to contrast with: ["H802","wife","H376"];
  *      a lexicon entry may set "vs" the same way)
@@ -91,7 +92,7 @@ for (const draftPath of drafts) {
 
     const out = {
       type: 'chapterStudy', book: bookName, chapter: d.chapter,
-      chapterTitle: d.chapterTitle, themeTitle: d.themeTitle, scripture,
+      chapterTitle: d.chapterTitle, themeTitle: d.themeTitle, ...(src.headings ? { headings: src.headings } : {}), scripture,
       visualMeditations: d.visualMeditations, commentary: d.commentary, lexicon,
       holySpiritRevelation: d.holySpiritRevelation,
       lifeApplication: {

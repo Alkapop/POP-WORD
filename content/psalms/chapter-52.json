@@ -1,0 +1,688 @@
+{
+  "type": "chapterStudy",
+  "book": "Psalms",
+  "chapter": 52,
+  "chapterTitle": "The Razor and the Olive Tree",
+  "themeTitle": "Planted Where the Boaster Is Uprooted",
+  "scripture": [
+    {
+      "v": 0,
+      "text": "For the Chief Musician. A contemplation by David, when Doeg the Edomite came and told Saul, “David has come to Ahimelech’s house.”",
+      "understanding": "בְּבוֹא דּוֹאֵג הָאֲדֹמִי, “For the Chief Musician. A contemplation by David, when Doeg the Edomite came and told Saul, ‘David has come to Ahimelech’s house.’” — The title sends us to a day in 1 Samuel. David, running from Saul, had stopped at Nob, and the priest Ahimelech gave him bread and Goliath’s sword. One of Saul’s servants was there, “and his name was Doeg the Edomite, the best of the herdsmen who belonged to Saul.” (1 Samuel 21:7). Hebrew uses one verb for both men in this title: Doeg came, and he said that David had come. The report it gives is only a few words long, and every one of them was true. David had been to Ahimelech’s house. Because of it eighty-five priests died, and it was Doeg who killed them (1 Samuel 22:18). So when the psalm begins to speak of a razor, we already know what the cut looked like. David calls this poem a מַשְׂכִּיל, ‘a contemplation’ in the WEB, from a root that has to do with having insight. He could have made a howl of it. He made something to be thought about, and gave it to the choirmaster, and so it has been thought about ever since. מַשְׂכִּיל (maskil), from the Hebrew song family: contemplation; it differs from its sibling מִזְמוֹר, a psalm: a song set to instruments.",
+      "words": [
+        {
+          "strongs": "H5329",
+          "hebrew": "נָצַח",
+          "translit": "nâtsach",
+          "english": "Chief Musician"
+        },
+        {
+          "strongs": "H4905",
+          "hebrew": "מַשְׂכִּיל",
+          "translit": "maskîyl",
+          "english": "contemplation"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "came"
+        },
+        {
+          "strongs": "H1673",
+          "hebrew": "דֹּאֵג",
+          "translit": "Dôʼêg",
+          "english": "Doeg"
+        },
+        {
+          "strongs": "H5046",
+          "hebrew": "נָגַד",
+          "translit": "nâgad",
+          "english": "told"
+        },
+        {
+          "strongs": "H7586",
+          "hebrew": "שָׁאוּל",
+          "translit": "Shâʼûwl",
+          "english": "Saul"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        }
+      ]
+    },
+    {
+      "v": 1,
+      "text": "Why do you boast of mischief, mighty man? God’s loving kindness endures continually.",
+      "understanding": "מַה תִּתְהַלֵּל בְּרָעָה הַגִּבּוֹר, “Why do you boast of mischief, mighty man? God’s loving kindness endures continually.” — David does not begin with God, as so many of the psalms do. He turns on the man and asks him a question. הַגִּבּוֹר is a hero, a word for soldiers, and Saul’s household had used it of David when he was first brought to court (1 Samuel 16:18). To give it to somebody whose great deed was killing priests, and children after them, is bitter irony. The boast is spelled with the letters of ‘hallelujah’: this man sings a hallelujah to himself, and evil is the subject of the song. Then the second half of the verse arrives with no ‘but’ to join it on. In Hebrew it is four short words, ‘the loving kindness of God, all the day’. It seems to have nothing to do with the question, and it is the reason for the question. The boaster has had his day. God’s loyal love has every day, that one included. We may find this hard to say about a day on which so many died, and David, who loved those who had died, says it first, before he says anything about judgement. הָלַל (halal), from the Hebrew praise family: boast; it differs from its sibling יָדָה, to praise, to give thanks, to confess openly; רַע (ra), from the Hebrew evil family: mischief; it differs from its sibling אָוֶן, wrong that ends in nothing; גִּבּוֹר (gibbor), from the Hebrew power family: mighty man; it differs from its sibling חַיִל, force, the strength of resources and numbers; חֵסֵד (chesed), from the Hebrew love family: loving kindness; it differs from its sibling אַהֲבָה, love (noun); יוֹם (yom), from the Hebrew time family: continually; it differs from its sibling תָּמִיד, continually, without a gap: regularly, always.",
+      "words": [
+        {
+          "strongs": "H1984",
+          "hebrew": "הָלַל",
+          "translit": "hâlal",
+          "english": "boast"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "mischief"
+        },
+        {
+          "strongs": "H1368",
+          "hebrew": "גִּבּוֹר",
+          "translit": "gibbôwr",
+          "english": "mighty man"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "loving kindness"
+        },
+        {
+          "strongs": "H410",
+          "hebrew": "אֵל",
+          "translit": "ʼêl",
+          "english": "God"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "continually"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "Your tongue plots destruction, like a sharp razor, working deceitfully.",
+      "understanding": "הַוּוֹת תַּחְשֹׁב לְשׁוֹנֶךָ, “Your tongue plots destruction, like a sharp razor, working deceitfully.” — A tongue that plans. We think of the mind as doing the plotting and the tongue as giving it away, but here the tongue has a mind of its own. תַּחְשֹׁב is the verb for working something out, and the Law uses it of the craftsmen who devised the patterns for the tabernacle (Exodus 35:35). The same patience goes into this. What it works at is הַוּוֹת, a plural, ruin upon ruin. Then we are given the tool. A razor makes hardly any noise. It is used close to the skin, by someone you have allowed to stand near you, and for a moment you may not know that you have been cut. This one has been sharpened: מְלֻטָּשׁ comes from the verb for sharpening a ploughshare (1 Samuel 13:20) or a sword (Psalm 7:12). Somebody had gone over the sentence beforehand. The word for ‘deceitfully’, רְמִיָּה, can also mean slackness, like the lazy hand that makes a man poor (Proverbs 10:4). It is a thing that lets you down when you put your weight on it. לָשׁוֹן (lashon), from the Hebrew language family: tongue; it differs from its sibling שָׂפָה, lip, and so speech, language; חָשַׁב (chashab), from the Hebrew devise family: plots; it differs from its sibling מַחֲשָׁבָה, a thought, a plan, a design or device; רְמִיָּה (remiah), from the Hebrew deceive family: deceitfully; it differs from its sibling שֶׁקֶר, a lie, falsehood, deception.",
+      "words": [
+        {
+          "strongs": "H3956",
+          "hebrew": "לָשׁוֹן",
+          "translit": "lâshôwn",
+          "english": "tongue"
+        },
+        {
+          "strongs": "H2803",
+          "hebrew": "חָשַׁב",
+          "translit": "châshab",
+          "english": "plots"
+        },
+        {
+          "strongs": "H1942",
+          "hebrew": "הַוָּה",
+          "translit": "havvâh",
+          "english": "destruction"
+        },
+        {
+          "strongs": "H3913",
+          "hebrew": "לָטַשׁ",
+          "translit": "lâṭash",
+          "english": "sharp"
+        },
+        {
+          "strongs": "H8593",
+          "hebrew": "תַּעַר",
+          "translit": "taʻar",
+          "english": "razor"
+        },
+        {
+          "strongs": "H7423",
+          "hebrew": "רְמִיָּה",
+          "translit": "rᵉmîyâh",
+          "english": "deceitfully"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "You love evil more than good, lying rather than speaking the truth. Selah.",
+      "understanding": "אָהַבְתָּ רָּע מִטּוֹב, “You love evil more than good, lying rather than speaking the truth. Selah.” — Now David goes behind the tongue and asks what the man loves. It might have been easier to say that he was afraid of Saul, or ambitious, or that he had only passed on what he saw. ‘You love evil more than good.’ The Hebrew sets the two side by side with the smallest of links, so that he has had both in front of him and has made his choice. The second line does the same with speech, and has a surprise in it. We expect ‘lying rather than truth’. Hebrew says ‘lying rather than speaking צֶדֶק’, what is right. That fits the day at Nob exactly, for Doeg’s facts were correct. He had seen the bread and the sword handed over. He did not say that David had told the priest he was on the king’s own business (1 Samuel 21:2), and Saul went on believing that the priests were traitors. A set of accurate statements had been made to serve a lie, and David’s name for it is שֶׁקֶר, falsehood. To speak what is right means more than getting the details right. It asks what will be believed when you have finished, and who will pay for it. אָהַב (ahab), from the Hebrew love family: love; it differs from its sibling חָמַל, to have compassion, to spare; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling בְּלִיַּעַל, worthlessness, ‘no-profit’; טוֹב (tob), from the Hebrew good family: good; it differs from its sibling טוּב, goodness, the good things God gives; שֶׁקֶר (sheqer), from the Hebrew deceive family: lying; it differs from its sibling כָּזָב, a lie, falsehood; צֶדֶק (tsedeq), from the Hebrew righteous family: truth; it differs from its sibling רֶשַׁע, wickedness, a wrong.",
+      "words": [
+        {
+          "strongs": "H157",
+          "hebrew": "אָהַב",
+          "translit": "ʼâhab",
+          "english": "love"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H8267",
+          "hebrew": "שֶׁקֶר",
+          "translit": "sheqer",
+          "english": "lying"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "speaking"
+        },
+        {
+          "strongs": "H6664",
+          "hebrew": "צֶדֶק",
+          "translit": "tsedeq",
+          "english": "truth"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "You love all devouring words, you deceitful tongue.",
+      "understanding": "אָהַבְתָ כָל דִּבְרֵי בָלַע, “You love all devouring words, you deceitful tongue.” — ‘You love’, a second time, and the thing he loves has grown. In verse 3 it was falsehood. Here it is words that swallow. בֶּלַע is a gulp, and the noun is so rare that only Jeremiah uses it besides this psalm (Jeremiah 51:44), but its verb is well known. The earth swallowed Korah’s company, and the greedy in Proverbs say, “Let’s swallow them up alive like Sheol” (Proverbs 1:12). A sentence of a few words had opened its mouth at Nob and a whole town had gone down it, “both men and women, children and nursing babies” (1 Samuel 22:19). A razor cuts one person at a time. This is bigger. And there is appetite in it: he loves them all, any word at all, as long as it devours. At the end of the verse David stops saying ‘your tongue’ and speaks to the tongue itself, as though there were nothing else left of the man to talk to. That is the last thing he says to him about what he has done. After this we hear what God will do. אָהַב (ahab), from the Hebrew love family: love; it differs from its sibling חָנַן, to be gracious, to show favour; דָּבָר (dabar), from the Hebrew word family: words; it differs from its sibling אִמְרָה, a saying, an utterance, speech; מִרְמָה (mirmah), from the Hebrew deceive family: deceitful; it differs from its sibling שֶׁקֶר, a lie, falsehood, deception; לָשׁוֹן (lashon), from the Hebrew language family: tongue; it differs from its sibling שָׂפָה, lip, and so speech, language.",
+      "words": [
+        {
+          "strongs": "H157",
+          "hebrew": "אָהַב",
+          "translit": "ʼâhab",
+          "english": "love"
+        },
+        {
+          "strongs": "H1105",
+          "hebrew": "בֶּלַע",
+          "translit": "belaʻ",
+          "english": "devouring"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H4820",
+          "hebrew": "מִרְמָה",
+          "translit": "mirmâh",
+          "english": "deceitful"
+        },
+        {
+          "strongs": "H3956",
+          "hebrew": "לָשׁוֹן",
+          "translit": "lâshôwn",
+          "english": "tongue"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "God will likewise destroy you forever. He will take you up, and pluck you out of your tent, and root you out of the land of the living. Selah.",
+      "understanding": "גַּם אֵל יִתָּצְךָ לָנֶצַח, “God will likewise destroy you forever. He will take you up, and pluck you out of your tent, and root you out of the land of the living. Selah.” — The man has done his work, and ‘likewise’ God will do His. Four verbs come down one after another, and in Hebrew every one of them has ‘you’ fastened to the end of it. The first is for pulling down a building, as Gideon pulled down a tower (Judges 8:17). The second, חָתָה, is a rare one, for snatching up a live coal from a hearth. The third tears him out of his tent. The fourth is made from the word for a root: God will ‘un-root’ him from the land of the living. Building, coal, tent, plant; he is taken hold of from every side. All of this is addressed to one murderer who boasts of it, and it must not be turned on people whose lives have collapsed in other ways. David announces it as God’s act. Samuel never tells us how Doeg ended. There was a time when David had men and swords about him and could have gone looking for him, and we hear of no such thing. He put it in a song and left it with God. נָתַץ (nathats), from the Hebrew break family: destroy; it differs from its sibling פֶּרֶץ, a breach, a break in a wall; נֶצַח (netsach), from the Hebrew time family: forever; it differs from its sibling עוֹלָם, time beyond sight, age upon age; אֹהֶל (ohel), from the Hebrew dwell family: tent; it differs from its sibling מִשְׁכָּן, a dwelling-place; אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil; חַי (chay), from the Hebrew life family: living; it differs from its sibling נֶפֶשׁ, soul, living being.",
+      "words": [
+        {
+          "strongs": "H410",
+          "hebrew": "אֵל",
+          "translit": "ʼêl",
+          "english": "God"
+        },
+        {
+          "strongs": "H5422",
+          "hebrew": "נָתַץ",
+          "translit": "nâthats",
+          "english": "destroy"
+        },
+        {
+          "strongs": "H5331",
+          "hebrew": "נֶצַח",
+          "translit": "netsach",
+          "english": "forever"
+        },
+        {
+          "strongs": "H2846",
+          "hebrew": "חָתָה",
+          "translit": "châthâh",
+          "english": "take you up"
+        },
+        {
+          "strongs": "H5255",
+          "hebrew": "נָסַח",
+          "translit": "nâçach",
+          "english": "pluck"
+        },
+        {
+          "strongs": "H168",
+          "hebrew": "אֹהֶל",
+          "translit": "ʼôhel",
+          "english": "tent"
+        },
+        {
+          "strongs": "H8327",
+          "hebrew": "שָׁרַשׁ",
+          "translit": "shârash",
+          "english": "root"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "living"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "The righteous also will see it, and fear, and laugh at him, saying,",
+      "understanding": "וְיִרְאוּ צַדִּיקִים וְיִירָאוּ, “The righteous also will see it, and fear, and laugh at him, saying,” — Read the Hebrew aloud and you will hear a play on two verbs that sound almost the same: they will see, and they will fear. “Many shall see it, and fear” (Psalm 40:3) was said of a rescue, and here the same pair is said of a downfall. The righteous do not come to it as spectators at a show. When the strong man goes over, what first runs through them is awe, for the God who has done this is their God too, and they have tongues. Only then do they laugh. This troubles us, and there is another word from God that ought to be kept beside it: “Don’t rejoice when your enemy falls.” (Proverbs 24:17). David kept that one when Saul was killed, and wept and fasted (2 Samuel 1:12). So what is the laughter about? The next verse will give the words that go with it, and they are all about a boast that turned out to be hollow. It is the laughter of people who had been terrified of something and have found out that it could not stand. צַדִּיק (tsaddiq), from the Hebrew righteous family: righteous; it differs from its sibling רָשָׁע, wicked, guilty, in the wrong; רָאָה (raah), from the Hebrew see family: see; it differs from its sibling נָבַט, to look intently, gaze at, regard; יָרֵא (yare), from the Hebrew fear family: fear; it differs from its sibling פָּחַד, to tremble, to be startled with dread; שָׂחַק (sachaq), from the Hebrew laugh family: laugh; it differs from its sibling לָעַג, to mock, to jeer at.",
+      "words": [
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "righteous"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "fear"
+        },
+        {
+          "strongs": "H7832",
+          "hebrew": "שָׂחַק",
+          "translit": "sâchaq",
+          "english": "laugh"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "“Behold, this is the man who didn’t make God his strength, but trusted in the abundance of his riches, and strengthened himself in his wickedness.”",
+      "understanding": "הִנֵּה הַגֶּבֶר לֹא יָשִׂים אֱלֹהִים מָעוּזּוֹ, “‘Behold, this is the man who didn’t make God his strength, but trusted in the abundance of his riches, and strengthened himself in his wickedness.’” — The righteous are speaking now, and this is what they say as they stand looking at the place where he used to be. They call him הַגֶּבֶר, a plainer relative of the ‘mighty man’ in verse 1. The title has shrunk a little. Their verdict passes over the massacre, which everybody knew about, and goes to what lay under it. He would not make God his מָעוֹז, his fortified place. Everyone must have one, and he found another in ‘the abundance of his riches’. Samuel does not call Doeg rich, only chief of the herdsmen, but on the day he spoke up Saul had just been asking who would hand out fields and vineyards (1 Samuel 22:7). Then comes a play on words that English loses. מָעוּזּוֹ, ‘his stronghold’, is echoed by יָעֹז, ‘he made himself strong’, and the thing he was strong in is הַוָּתוֹ, the same word that was translated ‘destruction’ in verse 2. He had moved into his own ruin and thought that it was a castle. גֶּבֶר (geber), from the Hebrew man family: man; it differs from its sibling אָדָם, man, humanity, a human being; מָעוֹז (maoz), from the Hebrew refuge family: strength; it differs from its sibling מַחֲסֶה, a shelter to run into, from חָסָה (chasah), to take refuge; בָּטַח (batach), from the Hebrew believe family: trusted; it differs from its sibling אָמַן, to be firm, trustworthy.",
+      "words": [
+        {
+          "strongs": "H2009",
+          "hebrew": "הִנֵּה",
+          "translit": "hinnêh",
+          "english": "Behold"
+        },
+        {
+          "strongs": "H1397",
+          "hebrew": "גֶּבֶר",
+          "translit": "geber",
+          "english": "man"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "make"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H4581",
+          "hebrew": "מָעוֹז",
+          "translit": "mâʻôwz",
+          "english": "strength"
+        },
+        {
+          "strongs": "H982",
+          "hebrew": "בָּטַח",
+          "translit": "bâṭach",
+          "english": "trusted"
+        },
+        {
+          "strongs": "H7230",
+          "hebrew": "רֹב",
+          "translit": "rôb",
+          "english": "abundance"
+        },
+        {
+          "strongs": "H6239",
+          "hebrew": "עֹשֶׁר",
+          "translit": "ʻôsher",
+          "english": "riches"
+        },
+        {
+          "strongs": "H5810",
+          "hebrew": "עָזַז",
+          "translit": "ʻâzaz",
+          "english": "strengthened"
+        },
+        {
+          "strongs": "H1942",
+          "hebrew": "הַוָּה",
+          "translit": "havvâh",
+          "english": "wickedness"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "But as for me, I am like a green olive tree in God’s house. I trust in God’s loving kindness forever and ever.",
+      "understanding": "וַאֲנִי כְּזַיִת רַעֲנָן בְּבֵית אֱלֹהִים, “But as for me, I am like a green olive tree in God’s house. I trust in God’s loving kindness forever and ever.” — ‘But as for me.’ After five verses about ‘you’ and two about ‘him’, David speaks of himself, and says that he is a tree. One man has been torn out by the roots, and another is standing green. He was not green because he was safe. The title puts him in the days when he was running from Saul, and the house of God that he had last visited had been emptied of its priests. Even so he says ‘in God’s house’. An olive is slow and rather plain, and it goes on bearing for a very long time. Its oil burned in the lamp before Yahweh (Exodus 27:20), and in Jotham’s fable it refuses to leave off making oil in order to be king over the other trees (Judges 9:9). The rich man ‘trusted’ in verse 7; בָּטַחְתִּי is that verb again, and what differs is what it is resting on. David leans upon חֶסֶד, the loving kindness that he set against the boast in verse 1. There he said that it lasts all the day. Now he has gone further, עוֹלָם וָעֶד, forever and ever. If your own life feels more like a stump at present, the verse does not ask you to feel green. It tells you where the roots are. בָּטַח (batach), from the Hebrew believe family: trust; it differs from its sibling אָמַן, to be firm, trustworthy; חֵסֵד (chesed), from the Hebrew love family: loving kindness; it differs from its sibling רַחַם, compassion, tender mercy; עוֹלָם (olam), forever and עַד (ad), ever: two members of the Hebrew time family meet here.",
+      "words": [
+        {
+          "strongs": "H589",
+          "hebrew": "אֲנִי",
+          "translit": "ʼănîy",
+          "english": "as for me"
+        },
+        {
+          "strongs": "H7488",
+          "hebrew": "רַעֲנָן",
+          "translit": "raʻănân",
+          "english": "green"
+        },
+        {
+          "strongs": "H2132",
+          "hebrew": "זַיִת",
+          "translit": "zayith",
+          "english": "olive tree"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H982",
+          "hebrew": "בָּטַח",
+          "translit": "bâṭach",
+          "english": "trust"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "loving kindness"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "forever"
+        },
+        {
+          "strongs": "H5703",
+          "hebrew": "עַד",
+          "translit": "ʻad",
+          "english": "ever"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.",
+      "understanding": "אוֹדְךָ לְעוֹלָם כִּי עָשִׂיתָ, “I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.” — At last he talks to God. The psalm has been spoken to an enemy and about an enemy, and then to anyone who would listen, and it ends with ‘you’ in a very different voice. It opened with a man giving himself the praise. It closes with a man giving thanks to Somebody else, and he can say why in two Hebrew words, כִּי עָשִׂיתָ, ‘because you have done’. Done what? The Hebrew leaves it at that, and the WEB supplies ‘it’. Nothing we know of had yet been done to Doeg. David speaks as if it were settled, and then in the same breath says that he will hope, or wait, which is something we do only when a thing has not yet come. Both are true for him together. What he waits for is God’s name, all that God has shown Himself to be, ‘for it is good’. טוֹב was the thing the other man loved less than evil in verse 3. And he does his waiting in company, before God’s חֲסִידִים, the people marked by His own חֶסֶד. That is a good deal to say for someone who has just heard what became of the town that fed him. יָדָה (yadah), from the Hebrew praise family: give you thanks; it differs from its sibling הָלַל, to praise, to boast of, to celebrate; עוֹלָם (olam), from the Hebrew time family: forever; it differs from its sibling יוֹם, day; קָוָה (qavah), from the Hebrew wait family: hope; it differs from its sibling יָחַל, to wait, hope, be patient, hold out; טוֹב (tob), from the Hebrew good family: good; it differs from its sibling טוּב, goodness, the good things God gives; חָסִיד (chasid), from the Hebrew love family: saints; it differs from its sibling חֵסֵד, loyal love that keeps its promises.",
+      "words": [
+        {
+          "strongs": "H3034",
+          "hebrew": "יָדָה",
+          "translit": "yâdâh",
+          "english": "give you thanks"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "forever"
+        },
+        {
+          "strongs": "H6960",
+          "hebrew": "קָוָה",
+          "translit": "qâvâh",
+          "english": "hope"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H5048",
+          "hebrew": "נֶגֶד",
+          "translit": "neged",
+          "english": "in the presence"
+        },
+        {
+          "strongs": "H2623",
+          "hebrew": "חָסִיד",
+          "translit": "châçîyd",
+          "english": "saints"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Man by the Wall",
+      "verseRef": "Title",
+      "image": "A small stone room, and a loaf being passed from one hand to another. An old sword is unwrapped from its cloth. The two men talk low and quickly. By the wall a third man is standing, one who looks after the king’s herds. He is saying nothing. He is looking at the bread, and then at the sword.",
+      "meaning": "Nothing evil has been said yet. He has seen something, and he is going to choose what to do with it. Much harm begins in that small gap between knowing a thing and telling it."
+    },
+    {
+      "title": "Going Over the Edge",
+      "verseRef": "v. 2",
+      "image": "Someone sits by a lamp drawing a blade along a strip of leather, away and back, away and back. He stops and tries it with his thumb. He is quite calm. It is the calm of a person who has found exactly the right words and is saying them over to himself on the way to the meeting.",
+      "meaning": "The psalm is speaking of wounds that were planned. Most of us have sharpened a sentence. It can be put down again before it touches anyone."
+    },
+    {
+      "title": "A Hole in the Ground",
+      "verseRef": "v. 5-7",
+      "image": "After the storm there is a pit where the great tree was. The roots are up in the air with earth still hanging from them. Some people have come out of their houses to look. Nobody speaks at first. Then a woman gives a short laugh and puts her hand over her mouth, because for years she had walked the long way round to keep out of its shadow.",
+      "meaning": "They see, and they fear, and after that they laugh. What had seemed to be the most solid thing in the district had almost nothing under it."
+    },
+    {
+      "title": "Silver Leaves in a Courtyard",
+      "verseRef": "v. 8",
+      "image": "Inside a wall, in the quiet, an olive tree is standing. Its trunk is twisted and grey and split halfway up, and out of all that old wood come thin leaves, green on one side and silver on the other. The wind gets over the wall and turns them. There are small hard olives among them, not ready yet.",
+      "meaning": "Green does not mean untouched. This tree has clearly been through things. It is alive because of where it has been planted, and Someone else owns the courtyard."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Title",
+        "body": "A contemplation by David, from the day Doeg told Saul where he had been."
+      },
+      {
+        "label": "To the Boaster (v. 1-4)",
+        "body": "David questions the mighty man, describes his tongue, and names what he loves."
+      },
+      {
+        "label": "The Sentence (v. 5)",
+        "body": "God will pull him down and uproot him."
+      },
+      {
+        "label": "The Onlookers (v. 6-7)",
+        "body": "The righteous see, fear and laugh, and say what the man had trusted in."
+      },
+      {
+        "label": "The Olive Tree (v. 8)",
+        "body": "David says where he himself is planted and on what he leans."
+      },
+      {
+        "label": "To God (v. 9)",
+        "body": "He gives thanks and waits, in the company of God’s people."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Killed by a True Report",
+        "paragraphs": [
+          "If you had stopped Doeg on his way out and accused him of lying, he could have defended himself. He had been at Nob. He saw the bread and he saw the sword. Ahimelech’s own answer to the king did not deny any of it. And yet David calls his tongue deceitful twice and says that he loves lying. The psalm will not let us shelter behind accuracy.",
+          "What was missing was the one thing that would have saved them. The priest had believed that David was on the king’s errand, and when he was accused he answered that he knew nothing of any plot (1 Samuel 22:15). Whether Doeg had overheard that part of the conversation we are not told. What we are told is that Saul was asking for evidence of a conspiracy, and that Doeg gave him something which looked like it, and no word of correction from him is recorded when he saw what the king made of it. When the guards refused to touch the priests of Yahweh, he did it himself.",
+          "You may have been on the receiving end of this: the email forwarded without the one before it, the true remark repeated to the person who would take it worst. It is very hard to answer, because each piece of it is so. God can tell the difference. He weighs what a sentence was sent out to do."
+        ]
+      },
+      {
+        "heading": "The Other Tongue at Nob",
+        "paragraphs": [
+          "There is something that the psalm does not mention and Samuel does. Doeg’s was not the only tongue that did harm that day. David had told Ahimelech a story about a secret errand, and because of it the priest did not know the danger he was in. When the one survivor reached him, David did not hide behind the wickedness of the other man. He said, “I knew on that day, when Doeg the Edomite was there, that he would surely tell Saul.” (1 Samuel 22:22), and he took responsibility for the dead.",
+          "Does that spoil the psalm? It would if David had claimed in it to be a man of spotless speech. Look at what he does claim. He does not say ‘but as for me, I tell the truth’. He says ‘I trust in God’s loving kindness’. The difference between the two men lies there. One of them boasted of the harm he had done. The other owned the harm he had helped to cause, took the survivor under his protection, and leaned on mercy.",
+          "So a person whose own words have hurt somebody can still pray this psalm, as long as he does not pray it as Doeg’s innocent opposite. Come to it by verse 8."
+        ]
+      },
+      {
+        "heading": "Two Trees and the Time They Take",
+        "paragraphs": [
+          "The Psalter opened with a tree and has another to show us here. The wicked can look like one also. In Psalm 37 David had seen a violent man “spreading himself like a green tree in its native soil.” (Psalm 37:35), and the word for green is the one he now uses of himself. You cannot always tell by the leaves. For a time the man of verse 1 looked far healthier than the fugitive.",
+          "The psalm says that there are two questions to ask of any life: what is it rooted in, and what will be left when God has dealt with it? The man was rooted in what he owned, and in his power to destroy. Both are pulled up in one verse. David’s soil is a house that belongs to God and a love that God has promised to keep up, and these cannot be carried off by an informer.",
+          "It was no guarantee of an easy life. A great deal of hiding still lay ahead of him, and Ahimelech, who had served in that house faithfully, had been killed. Being planted in God’s house did not save the priest from the sword. It meant that the sword could not reach the thing that he was rooted in. ‘Forever and ever’ has to be long enough to include him, or it is no comfort at all."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: Who Can Tame It?",
+      "paragraphs": [
+        "No verse of this psalm is quoted by James, though he has thought hard about the same small weapon. “So the tongue is also a little member, and boasts great things. See how a small fire can spread to a large forest!” (James 3:5). There is the boasting of verse 1, and the few words which consumed a town. David’s picture is a blade and James’s is a spark, and either will do for what happened at Nob. But James takes away the comfortable distance. He is not writing about a murderer in another man’s court. He is writing to church people, and says of the tongue that “nobody can tame” it (James 3:8), and that they use theirs to bless God and then to curse those who are made in His image. He even asks whether a fig tree can yield olives (James 3:12). What comes off the branch shows what kind of tree it is.",
+        "Jesus had said the same: “For out of the abundance of the heart, the mouth speaks.” (Matthew 12:34). If so, better manners will not cure it; the tree itself has to be made different. He was also the one Man who could have sung verse 8 with nothing to regret. Peter says of Him, “neither was deceit found in his mouth.” (1 Peter 2:22). Against Him too somebody brought a report that was nearly true. Two witnesses came forward with a sentence about the temple being destroyed and built in three days (Matthew 26:61). He had said something very like it, and He had been speaking of His own body (John 2:21). A twisted quotation helped to send Him to His death. He did not answer with a sharper one. He was cut off out of the land of the living, as Isaiah had said of the servant (Isaiah 53:8), which is the very thing that verse 5 announces to the wicked man; and He rose. People with ruined tongues can be planted in Him. That is not something this psalm says, but it is where a reader who has been cut by verse 2, from either side of the blade, may go."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "boast",
+      "hebrew": "הָלַל",
+      "translit": "hâlal",
+      "strongs": "H1984",
+      "verses": "v. 1",
+      "insight": "Strong's: “to be clear (orig. of sound, but usually of color); to shine; hence, to make ashow, to boast; and thus to be (clamorously) foolish; to rave; causatively, to celebrate; also to stultify” הָלַל (halal), from the Hebrew praise family: boast; it differs from its sibling יָדָה, to praise, to give thanks, to confess openly. The psalm uses this verb once and answers it in its last verse with another, ‘I will give you thanks’. Everybody praises something. The form used here turns the praising back upon the one who does it, and the same form can be put to a good use: “Let the poor and needy praise your name” has the plain verb (Psalm 74:21), while “My soul shall boast in Yahweh” has this one (Psalm 34:2). So the Bible does not cure boasting by telling us to have nothing to boast of. It gives us a better subject. Ask what you find yourself telling people about, a little more often than is needed."
+    },
+    {
+      "english": "destruction",
+      "hebrew": "הַוָּה",
+      "translit": "havvâh",
+      "strongs": "H1942",
+      "verses": "v. 2 (‘wickedness’ in v. 7)",
+      "insight": "Strong's: “desire; also ruin” English has two words where David has one, and so we miss the circle that he has drawn. The tongue plots הַוּוֹת for others in verse 2. In verse 7 the man is found making himself strong in his own הַוָּה. He has gone to live in the thing he used to send to other people’s houses. Eight of the fifteen times this word is used are in the Psalms. It can lean towards ‘craving’ as well as ‘ruin’, and perhaps the two are not so far apart: he wanted something so badly that he did not mind who fell. The righteous in verse 7 can see what he could not, that a person is never kept safe by the damage that he is able to do."
+    },
+    {
+      "english": "razor",
+      "hebrew": "תַּעַר",
+      "translit": "taʻar",
+      "strongs": "H8593",
+      "verses": "v. 2",
+      "insight": "Strong's: “a knife or razor (as making bare); also a scabbard (as being bare, i.e. empty)” The word can mean the blade and it can also mean the sheath that a blade is kept in. When David killed the Philistine he drew the giant’s sword out of its תַּעַר (1 Samuel 17:51), and that was the sword that the priest was seen handing to him at Nob. As a razor it belongs to the Nazirite, who was not to let one touch his head (Numbers 6:5). It was an ordinary object, kept in the house, and in the right hand it did no harm. This is part of the force of the picture. The tongue was not made to be a weapon. Somebody has to sharpen it."
+    },
+    {
+      "english": "olive tree",
+      "hebrew": "זַיִת",
+      "translit": "zayith",
+      "strongs": "H2132",
+      "verses": "v. 8",
+      "insight": "Strong's: “an olive (as yielding illuminating oil), the tree, the branch or the berry” This was food, light, and medicine for a household, and the oil that set apart priests and kings came from it. One was brought back as a fresh leaf in the beak of Noah’s dove (Genesis 8:11). When you had beaten your olives down you were not to go over the boughs again, for what was left belonged to “the foreigner, for the fatherless, and for the widow.” (Deuteronomy 24:20). A tree of that kind stands for the benefit of other people, and David says that he is one while the other man is a mouth that swallows. Paul takes up the olive to tell Gentile believers that they were wild branches, grafted in, and adds, “it is not you who support the root, but the root supports you.” (Romans 11:18). He does not mention this psalm, but David would have agreed with him."
+    },
+    {
+      "english": "trusted",
+      "hebrew": "בָּטַח",
+      "translit": "bâṭach",
+      "strongs": "H982",
+      "verses": "v. 7 (‘trust’ in v. 8)",
+      "insight": "Strong's: “figuratively, to trust, be confident or sure” בָּטַח (batach), from the Hebrew believe family: trusted; it differs from its sibling אָמַן, to be firm, trustworthy. The two men in this psalm have the same verb, one verse apart. The first leaned on the size of his fortune and the second leans on the loving kindness of God. We all rest our weight somewhere. Job knew it, and swore that he had never said to fine gold, “You are my confidence” (Job 31:24). Riches make a poor support because they have no loyalty to us; חֶסֶד is loyalty itself. You will find out which one you have been leaning on when one of them is taken away. It is possible to find out sooner by asking what you would be most afraid to lose."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The psalm moves from another person’s mouth to the place where your own life has its roots. The Spirit can take you along the same road, and He is gentle with those who have been cut as well as truthful with those who cut.",
+    "items": [
+      {
+        "title": "What Did You Want Them to Think?",
+        "body": "Doeg could have said ‘I only told him what I saw’. Think of something you passed on this month that was perfectly accurate. When you had finished, what did the other person believe? Was it true? If you left something out, did you know that you were leaving it out? You need not be crushed by the answer. There may still be time to go back and supply the missing half."
+      },
+      {
+        "title": "The Sentence Still in the Skin",
+        "body": "You may have come to this psalm as somebody who was cut. A report went round, a job or a friendship was lost, and nobody ever took it back. God does not tell you here that it was a small thing. He calls it a razor. What was said? Have you been able to tell Him the exact words? And can you hear that ‘God’s loving kindness endures continually’ was written about a day like that one, by someone who was still bleeding from it?"
+      },
+      {
+        "title": "Where You Are Planted",
+        "body": "Verse 7 asks everyone what their stronghold is. Money can be one, and so can a good reputation, or being the person who knows things about other people. What makes you feel strong when you enter a room? If that were pulled up tomorrow, what would still be holding you?"
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Read Back the Report",
+        "body": "Take the last message you sent about a person who was not included in it. Read it again as if that person were standing behind you. Is it accurate? Is it also right? What would they want added?"
+      },
+      {
+        "title": "Which Do You Repeat?",
+        "body": "Over two days, compare how often you pass on something good about somebody with how often you pass on something bad. ‘You love evil more than good’ is a hard thing to say of anyone. Which kind of news do you hurry to tell?"
+      },
+      {
+        "title": "Leaves or Roots",
+        "body": "David looked like the loser when he called himself green. Is there somebody whose success has made you wonder whether honesty is worth it? What do you know about their roots, and what do you know about your own?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Put the Missing Half Back",
+        "body": "Choose one conversation in which you left a person looking worse than they deserved. This week go to the one you told, and say plainly, ‘There was something I didn’t mention’, and then mention it. Do not explain yourself at length. If your words have done someone real damage, go to him as well, and do what can be done to repair it. If you hold back a fact because someone is in danger, that is a different matter: tell it to a person who can protect them."
+      },
+      {
+        "title": "An Olive for the Table",
+        "body": "Buy some olives, or a small bottle of oil, and put it where you eat. Each evening for a week, take one, or dip a piece of bread, and say verse 8 aloud before you do. Then use your tongue for the good of one other person before you go to bed: a letter, a call, a word of thanks to somebody in the house. An olive is grown for other people’s sake."
+      }
+    ]
+  },
+  "prayerReflection": "“God, Your loving kindness lasts all the day, and I need it for the whole of this one. You have heard what was said about me. You know each word that was true and what it was sharpened for. I give You the razor and the hand that held it. I will not go looking for that man. Pulling down belongs to You, and I leave it with You. And You have heard me too. I have told things that were accurate and were not right. I have left out the half that would have helped, and enjoyed the look on the other person’s face. Forgive me, and send me back with the missing words. Take my tongue out of the hands of my fear and my pride. Lord Jesus, no deceit was found in Your mouth, and they twisted what You said and killed You for it, and You did not answer them in kind. Plant me in You. I am not very green today. Hold my roots where nobody can get at them, in Your house, in Your love, forever and ever, and let there be some fruit on me for people who are hungry. I will wait for Your name, for it is good, and I will wait among Your people. Thank You for what You have done. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "Silence After the Question",
+      "ref": "1 Samuel 21:7; 22:9-23",
+      "relatedVerses": "Title, v. 1-5",
+      "summary": "Saul sat under a tamarisk with his spear in his hand and complained that none of his men would tell him anything. They were silent, and it was the Edomite who answered. When the king ordered his guard to kill the priests, they would not lift a hand against them, and it was the same man who did. So there were servants of Saul who could refuse, and that takes away the excuse that he had no choice. Abiathar alone escaped, and David said to him, “Stay with me.” (1 Samuel 22:23). He carried the ephod to David, and he was still a priest when David was king (2 Samuel 20:25). Nob had been emptied of its priests, and one of them was kept alive in David’s camp."
+    },
+    {
+      "title": "The Price of the Field",
+      "ref": "Acts 5:1-11",
+      "relatedVerses": "v. 2-3, 7",
+      "summary": "Ananias and Sapphira sold some land, kept part of the money, and laid the rest at the apostles’ feet. Nobody had asked them for all of it. Peter told them that the land had been theirs, and so had the price. The wrong lay in what they let the church believe, and when Sapphira was asked directly she gave the false figure. “You haven’t lied to men, but to God.” (Acts 5:4). Both of them died that day, and great fear came on the whole assembly. It is one of the severest passages in the New Testament and it says nothing about others who fall ill or die suddenly. It shows that the God of verse 5 still minds about a true-looking lie, and that He minds about it inside the church."
+    }
+  ]
+}

@@ -1,0 +1,1002 @@
+{
+  "type": "chapterStudy",
+  "book": "Psalms",
+  "chapter": 7,
+  "chapterTitle": "If I Have Done This",
+  "themeTitle": "Judge Me, Yahweh",
+  "scripture": [
+    {
+      "v": 0,
+      "text": "A meditation by David, which he sang to Yahweh, concerning the words of Cush, the Benjamite.",
+      "understanding": "שִׁגָּיוֹן לְדָוִד, “A meditation by David, which he sang to Yahweh, concerning the words of Cush, the Benjamite.” — יְהֹוָה, from the god-names family: Yahweh. Two things here are strange to us. The first is שִׁגָּיוֹן, a kind of song named in no other psalm; Habakkuk’s prayer has the plural of it (Habakkuk 3:1). The WEB calls it a meditation. Strong’s dictionary thinks of something that wanders, a ‘rambling poem’, and the way this psalm lurches from oath to courtroom to battlefield to birth to a hole in the ground would suit that, though nobody can be sure. The second is Cush. He is a Benjamite, one of Saul’s tribe, and Samuel does not mention him. All we have is the cause of the song, which is his words. No sword is spoken of, only something he said. We do know that words of that sort once reached King Saul, for David asked him, “Why do you listen to men’s words, saying, ‘Behold, David seeks to harm you?’” (1 Samuel 24:9). The title also tells us what David did with the slander. He sang it to Yahweh. A false report was going about, and he took it to the one hearer who could not be taken in by it. שִׁגָּיוֹן (shiggayon), meditation and שִׁיר (shir), sang: two members of the Hebrew song family meet here; דָּבָר (dabar), from the Hebrew word family: words; it differs from its sibling אִמְרָה, a saying, an utterance, speech.",
+      "words": [
+        {
+          "strongs": "H7692",
+          "hebrew": "שִׁגָּיוֹן",
+          "translit": "shiggâyôwn",
+          "english": "meditation"
+        },
+        {
+          "strongs": "H1732",
+          "hebrew": "דָּוִד",
+          "translit": "Dâvid",
+          "english": "David"
+        },
+        {
+          "strongs": "H7891",
+          "hebrew": "שִׁיר",
+          "translit": "shîyr",
+          "english": "sang"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "words"
+        },
+        {
+          "strongs": "H3568",
+          "hebrew": "כּוּשׁ",
+          "translit": "Kûwsh",
+          "english": "Cush"
+        },
+        {
+          "strongs": "H1145",
+          "hebrew": "בֶּן־יְמִינִי",
+          "translit": "Ben-yᵉmîynîy",
+          "english": "Benjamite"
+        }
+      ]
+    },
+    {
+      "v": 1,
+      "text": "Yahweh, my God, I take refuge in you. Save me from all those who pursue me, and deliver me,",
+      "understanding": "יְהוָה אֱלֹהַי בְּךָ חָסִיתִי, “Yahweh, my God, I take refuge in you. Save me from all those who pursue me, and deliver me,” — יְהֹוָה, from the god-names family: Yahweh. ‘In you I have taken refuge.’ The verb is a finished one. Before he says a word about Cush, or about his own innocence, David is already inside. חָסָה is what you do in a storm or under fire: you get behind something. Boaz used it of Ruth, who had come to shelter under the wings of Israel’s God (Ruth 2:12). Everything else in this psalm is spoken from there, and that makes a great difference to its tone, because a man who is defending himself out in the open has to sound braver than he is. The danger is close behind, and it is not one man only: ‘all those who pursue me’. רָדַף is a hunter’s word, and David put the same verb to Saul: “Whom do you pursue? A dead dog? A flea?” (1 Samuel 24:14). Then two cries for help. The first, ‘save’, asks for room and safety. The second, ‘deliver’, is a snatching verb, used for getting something out of a mouth or a fist, and it is this one that leads straight on into the lion of verse 2. חָסָה (chasah), from the Hebrew refuge family: refuge; it differs from its sibling מִשְׂגָּב, a high place out of reach; יָשַׁע (yasha), Save and נָצַל (natsal), deliver: two members of the Hebrew salvation family meet here.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H2620",
+          "hebrew": "חָסָה",
+          "translit": "châçâh",
+          "english": "refuge"
+        },
+        {
+          "strongs": "H3467",
+          "hebrew": "יָשַׁע",
+          "translit": "yâshaʻ",
+          "english": "Save"
+        },
+        {
+          "strongs": "H7291",
+          "hebrew": "רָדַף",
+          "translit": "râdaph",
+          "english": "pursue"
+        },
+        {
+          "strongs": "H5337",
+          "hebrew": "נָצַל",
+          "translit": "nâtsal",
+          "english": "deliver"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "lest they tear apart my soul like a lion, ripping it in pieces, while there is no one to deliver.",
+      "understanding": "פֶּן יִטְרֹף כְּאַרְיֵה נַפְשִׁי, “lest they tear apart my soul like a lion, ripping it in pieces, while there is no one to deliver.” — The many of verse 1 have run together into one animal. In Hebrew the verb is singular, ‘lest he tear’, and what he tears is נַפְשִׁי, my living self. Two violent words describe it. טָרַף is what a beast does to its prey. פָּרַק is to wrench apart; it is said of the wind that broke the mountains when Elijah stood on Horeb (1 Kings 19:11). David knew what he was describing. As a boy he had gone after a lion with a lamb in its jaws, “and rescued it out of his mouth.” (1 Samuel 17:35). The word for ‘rescued’ in that story is נָצַל, the same that he prays in verse 1 and uses again here at the end of the line: ‘and no one delivering’. So he once did for a sheep what he is asking God to do for him, and he cannot do it for himself. It may seem a large picture for a man who has been talked about. But talk of that kind did once bring three thousand men out after him (1 Samuel 24:2, 9), and even where there is no army, people who have been slandered will tell you that it feels like being pulled to pieces while others look on. טָרַף (taraph), tear apart and פָּרַק (paraq), ripping: two members of the Hebrew tear family meet here; אֲרִי (ari), from the Hebrew lion family: lion; it differs from its sibling שַׁחַל, a fierce lion, a word found only in poetry; נֶפֶשׁ (nephesh), from the Hebrew life family: soul; it differs from its sibling חַי, living, with life in it; נָצַל (natsal), from the Hebrew salvation family: deliver; it differs from its sibling יָשַׁע, to save, to deliver, to bring to safety.",
+      "words": [
+        {
+          "strongs": "H2963",
+          "hebrew": "טָרַף",
+          "translit": "ṭâraph",
+          "english": "tear apart"
+        },
+        {
+          "strongs": "H738",
+          "hebrew": "אֲרִי",
+          "translit": "ʼărîy",
+          "english": "lion"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        },
+        {
+          "strongs": "H6561",
+          "hebrew": "פָּרַק",
+          "translit": "pâraq",
+          "english": "ripping"
+        },
+        {
+          "strongs": "H5337",
+          "hebrew": "נָצַל",
+          "translit": "nâtsal",
+          "english": "deliver"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Yahweh, my God, if I have done this, if there is iniquity in my hands,",
+      "understanding": "אִם עָשִׂיתִי זֹאת, “Yahweh, my God, if I have done this, if there is iniquity in my hands,” — יְהֹוָה, from the god-names family: Yahweh. He never tells us what ‘this’ is. The charge was so well known between him and God that he can point at it. We are left with a gap where the accusation stood, and most readers will find that they can put something into it. Now he begins an oath. Three times in two verses he says אִם, ‘if’, and each ‘if’ is a hand held out to be looked at. Job swears his innocence in the same way, chapter after chapter of it in one long ‘if’ (Job 31:5-8). The hands themselves are here: בְּכַפָּי, ‘in my palms’, the open side, where a thing would be hidden if you were hiding it. When David stood outside the cave at En Gedi with a piece of the king’s robe, he called up to Saul that there was “neither evil nor disobedience in my hand” (1 Samuel 24:11). עָוֶל is crookedness, dealing that has been bent. He does not begin by saying that he is innocent. He says ‘if’, to a God who can see. It takes either a clear conscience or a very foolish one to do that. עֶוֶל (evel), from the Hebrew righteous family: iniquity; it differs from its sibling צֶדֶק, what is right and just.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5766",
+          "hebrew": "עֶוֶל",
+          "translit": "ʻevel",
+          "english": "iniquity"
+        },
+        {
+          "strongs": "H3709",
+          "hebrew": "כַּף",
+          "translit": "kaph",
+          "english": "hands"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "if I have rewarded evil to him who was at peace with me (yes, I have delivered him who without cause was my adversary),",
+      "understanding": "אִם גָּמַלְתִּי שׁוֹלְמִי רָע, “if I have rewarded evil to him who was at peace with me (yes, I have delivered him who without cause was my adversary),” — Now we can guess the shape of the slander. It said that David had turned on a friend. שׁוֹלְמִי is ‘the one at peace with me’, with שָׁלוֹם sounding inside it, and to repay such a person with harm is treachery of the lowest kind. He asks God to look for it. The second half of the verse is hard, and the WEB puts it in brackets. The verb, חָלַץ, means to pull off or pull out, and everywhere else in the Psalms it is used for pulling someone out of danger, as in the psalm before this one (Psalm 6:4). Taken so, David breaks off in the middle of his oath to protest: far from harming a friend, I have rescued my enemy, a man who had no cause to hate me. David did treat an enemy so, when he let Saul walk out of the cave alive, and Saul himself admitted it: “you have done good to me, whereas I have done evil to you.” (1 Samuel 24:17). Others take the verb as ‘stripped’ or ‘plundered’, because a noun from it is the gear taken off a beaten man (2 Samuel 2:21) and because the line runs straight on from the ‘if’. Then it is one more thing he swears that he never did. On either reading David says that his enemies too had a claim on his honesty, and he expects God to ask how he treated them. גָּמַל (gamal), rewarded and שָׁלַם (shalam), at peace: two members of the Hebrew whole family meet here; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling אָוֶן, wrong that ends in nothing; חָלַץ (chalats), from the Hebrew salvation family: delivered; it differs from its sibling נָצַל, to snatch away, rescue, deliver out of a hand; צָרַר (tsarar), from the Hebrew enemy family: adversary; it differs from its sibling אֹיֵב, an enemy, a hostile person.",
+      "words": [
+        {
+          "strongs": "H1580",
+          "hebrew": "גָּמַל",
+          "translit": "gâmal",
+          "english": "rewarded"
+        },
+        {
+          "strongs": "H7999",
+          "hebrew": "שָׁלַם",
+          "translit": "shâlam",
+          "english": "at peace"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H2502",
+          "hebrew": "חָלַץ",
+          "translit": "châlats",
+          "english": "delivered"
+        },
+        {
+          "strongs": "H6887",
+          "hebrew": "צָרַר",
+          "translit": "tsârar",
+          "english": "adversary"
+        },
+        {
+          "strongs": "H7387",
+          "hebrew": "רֵיקָם",
+          "translit": "rêyqâm",
+          "english": "without cause"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "let the enemy pursue my soul, and overtake it; yes, let him tread my life down to the earth, and lay my glory in the dust. Selah.",
+      "understanding": "יִרַדֹּף אוֹיֵב נַפְשִׁי, “let the enemy pursue my soul, and overtake it; yes, let him tread my life down to the earth, and lay my glory in the dust. Selah.” — The three ‘ifs’ come down on this. If any of it is true, let my enemy have me. He takes the hunt of verse 1, with the same verb, and gives it leave to succeed, step by step: let him pursue, let him catch up, let him trample, let him leave me lying there. The things at risk are listed along with the steps. There is his soul, and his life, and last of all כְּבוֹדִי, ‘my glory’, his name and his weight among men, laid to live in the dust; the verb is the one for settling down in a place, as if his honour would never get up again. An oath like this was a solemn thing in Israel, and it is not a pattern for you to copy. Jesus tells us to let our ‘yes’ be ‘yes’ (Matthew 5:37). What you can learn from it is how much David dreads being the man they say he is. He would rather be dead than be a traitor and get away with it. Many of us, when we are accused, fear being thought guilty. He has gone further in than that, and is afraid of being guilty. אֹיֵב (oyeb), from the Hebrew enemy family: enemy; it differs from its sibling צָרַר, to bind tight, to hem in; נֶפֶשׁ (nephesh), soul and חַי (chay), life: two members of the Hebrew life family meet here; אֶרֶץ (erets), earth and עָפָר (aphar), dust: two members of the Hebrew earth family meet here; כָּבוֹד (kabod), from the Hebrew glory family: glory; it differs from its sibling הָדָר, splendour, majesty; שָׁכַן (shakan), from the Hebrew dwell family: lay; it differs from its sibling יָשַׁב, to sit, to stay, to live, to dwell.",
+      "words": [
+        {
+          "strongs": "H7291",
+          "hebrew": "רָדַף",
+          "translit": "râdaph",
+          "english": "pursue"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemy"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "life"
+        },
+        {
+          "strongs": "H5381",
+          "hebrew": "נָשַׂג",
+          "translit": "nâsag",
+          "english": "overtake"
+        },
+        {
+          "strongs": "H7429",
+          "hebrew": "רָמַס",
+          "translit": "râmaç",
+          "english": "tread"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H6083",
+          "hebrew": "עָפָר",
+          "translit": "ʻâphâr",
+          "english": "dust"
+        },
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kâbôwd",
+          "english": "glory"
+        },
+        {
+          "strongs": "H7931",
+          "hebrew": "שָׁכַן",
+          "translit": "shâkan",
+          "english": "lay"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "Arise, Yahweh, in your anger. Lift up yourself against the rage of my adversaries. Awake for me. You have commanded judgment.",
+      "understanding": "קוּמָה יְהוָה בְּאַפֶּךָ, “Arise, Yahweh, in your anger. Lift up yourself against the rage of my adversaries. Awake for me. You have commanded judgment.” — יְהֹוָה, from the god-names family: Yahweh. A few lines ago, in Psalm 6, David begged Yahweh not to rebuke him in His anger. Now he is calling for it, by the same word, אַף. The change is not hard to understand. When we have been wronged we discover that we do want there to be a God who can be angry. Three commands follow each other up: arise, lift yourself up, awake. David knew as well as anyone that God does not need waking. He is saying what it is like when wrong is being done and nobody stops it. The ‘rage’ of the adversaries is another word, עֶבְרָה, wrath that floods over its banks, and in Hebrew it is plural here. So one anger is set against the other, the measured against the overflowing. All of it is asked of God. David had men who would gladly have done the thing for him, and he held them back: “my hand will not be on you.” (1 Samuel 24:12). His last words are the ground he is standing on, ‘you have commanded judgment’. Justice was God’s idea before it was David’s. He is asking the Lawgiver to carry out His own order. אַף (aph), anger and עֶבְרָה (ebrah), rage: two members of the Hebrew anger family meet here; צָרַר (tsarar), from the Hebrew enemy family: adversaries; it differs from its sibling צַר, a foe, an adversary; מִשְׁפָּט (mishpat), from the Hebrew judge family: judgment; it differs from its sibling שָׁפַט, to judge, to govern, to put right.",
+      "words": [
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "Arise"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H639",
+          "hebrew": "אַף",
+          "translit": "ʼaph",
+          "english": "anger"
+        },
+        {
+          "strongs": "H5375",
+          "hebrew": "נָשָׂא",
+          "translit": "nâsâʼ",
+          "english": "Lift up"
+        },
+        {
+          "strongs": "H5678",
+          "hebrew": "עֶבְרָה",
+          "translit": "ʻebrâh",
+          "english": "rage"
+        },
+        {
+          "strongs": "H6887",
+          "hebrew": "צָרַר",
+          "translit": "tsârar",
+          "english": "adversaries"
+        },
+        {
+          "strongs": "H5782",
+          "hebrew": "עוּר",
+          "translit": "ʻûwr",
+          "english": "Awake"
+        },
+        {
+          "strongs": "H6680",
+          "hebrew": "צָוָה",
+          "translit": "tsâvâh",
+          "english": "commanded"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "judgment"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Let the congregation of the peoples surround you. Rule over them on high.",
+      "understanding": "וַעֲדַת לְאֻמִּים תְּסוֹבְבֶךָּ, “Let the congregation of the peoples surround you. Rule over them on high.” — The court assembles. A quarrel that began with one Benjamite’s remarks is now to be heard before the peoples of the world, standing in a ring round the Judge. It looks out of proportion, until you think what David is claiming. If God is going to put anything right, then He is Judge of everything, and one man’s case can be heard only because all cases will be. Abraham reasoned the same way when he pleaded over Sodom: “Shouldn’t the Judge of all the earth do right?” (Genesis 18:25). In the second line the WEB has ‘Rule over them on high’. The Hebrew says ‘return’ to the height above them, and the picture is of a judge who goes back up and takes his seat, so that the whole assembly has to look up. עֵדָה is usually Israel’s own word for itself, the gathered congregation, and here it is opened to the לְאֻמִּים, the peoples outside. You may be waiting for a small hearing, in a family, a church or an office, that never seems to be called. David lifts his eyes to a larger one that has already been appointed. עֵדָה (edah), from the Hebrew assembly family: congregation; it differs from its sibling קָהָל, an assembly, a company called together; לְאֹם (leom), from the Hebrew nation family: peoples; it differs from its sibling גּוֹי, a nation with its own land; סָבַב (sabab), surround: here in its other sense, to go round, to close in on every side, not the Hebrew return family’s ‘to turn back’; מָרוֹם (marom), from the Hebrew exalt family: on high; it differs from its sibling רוּם, to be high, to rise.",
+      "words": [
+        {
+          "strongs": "H5712",
+          "hebrew": "עֵדָה",
+          "translit": "ʻêdâh",
+          "english": "congregation"
+        },
+        {
+          "strongs": "H3816",
+          "hebrew": "לְאֹם",
+          "translit": "lᵉʼôm",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H5437",
+          "hebrew": "סָבַב",
+          "translit": "çâbab",
+          "english": "surround"
+        },
+        {
+          "strongs": "H4791",
+          "hebrew": "מָרוֹם",
+          "translit": "mârôwm",
+          "english": "on high"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Yahweh administers judgment to the peoples. Judge me, Yahweh, according to my righteousness, and to my integrity that is in me.",
+      "understanding": "שָׁפְטֵנִי יְהוָה כְּצִדְקִי, “Yahweh administers judgment to the peoples. Judge me, Yahweh, according to my righteousness, and to my integrity that is in me.” — יְהֹוָה, from the god-names family: Yahweh. The first line speaks about the Judge, and in the second David steps forward and speaks to Him. He uses two verbs. דִּין is to try a cause; שָׁפַט is to give judgement and set things right. The first goes out to ‘the peoples’, and the second stops at ‘me’. Then comes a phrase that worries many Christians, ‘according to my righteousness’. Is he boasting? Elsewhere David knows perfectly well how he would fare if God looked into everything: “in your sight no man living is righteous.” (Psalm 143:2). He is not claiming here to be a sinless man. He is answering a charge. On this matter, the one Cush has raised, his hands are clean, and it would be false humility to say that they were not. תֹּם is wholeness, being one thing all the way through; Abimelech pleads it before God when he has taken Sarah without knowing that she was married (Genesis 20:5). You are allowed to say ‘I did not do that’, both to people and to God. Accepting blame that isn’t yours does not make you holier, and it leaves the lie standing. דִּין (din), administers judgment and שָׁפַט (shaphat), Judge: two members of the Hebrew judge family meet here; עַם (am), from the Hebrew nation family: peoples; it differs from its sibling גּוֹי, a nation with its own land; צֶדֶק (tsedeq), from the Hebrew righteous family: righteousness; it differs from its sibling רָשָׁע, wicked, guilty, in the wrong; תֹּם (tom), from the Hebrew whole family: integrity; it differs from its sibling תָּמִים, whole, complete, without blemish.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1777",
+          "hebrew": "דִּין",
+          "translit": "dîyn",
+          "english": "administers judgment"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "Judge"
+        },
+        {
+          "strongs": "H6664",
+          "hebrew": "צֶדֶק",
+          "translit": "tsedeq",
+          "english": "righteousness"
+        },
+        {
+          "strongs": "H8537",
+          "hebrew": "תֹּם",
+          "translit": "tôm",
+          "english": "integrity"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "Oh let the wickedness of the wicked come to an end, but establish the righteous; their minds and hearts are searched by the righteous God.",
+      "understanding": "יִגְמָר נָא רַע רְשָׁעִים, “Oh let the wickedness of the wicked come to an end, but establish the righteous; their minds and hearts are searched by the righteous God.” — Listen to what he asks should come to an end. It is the wickedness of the wicked. He could have asked for an end to the wicked, and he will have stern things to say about them shortly, but the verb גָּמַר, to be finished, is aimed at what they do. The other half is a building word, ‘establish’, set firm on its base, and he prays it for the righteous. One thing is to be used up and another made to stand. After that he explains why such a prayer is safe in God’s hands. God tests לִבּוֹת וּכְלָיוֹת, hearts and kidneys, for the kidneys were to a Hebrew what the ‘gut’ is to us, the place of the feelings you do not discuss. The verb is the assayer’s: “The refining pot is for silver, and the furnace for gold, but Yahweh tests the hearts.” (Proverbs 17:3). Slander works on the outside of a person. This Judge begins at the other end. And David must have known, when he said it, that he had walked in under the same light himself. In the book of Revelation the risen Jesus takes these words as His own: “I am he who searches the minds and hearts.” (Revelation 2:23). רַע (ra), from the Hebrew evil family: wickedness; it differs from its sibling אָוֶן, wrong that ends in nothing; רָשָׁע (rasha), wicked and צַדִּיק (tsaddiq), righteous: two members of the Hebrew righteous family meet here; בָּחַן (bachan), from the Hebrew test family: searched; it differs from its sibling נָסָה, to test, to prove, to put to the trial; כִּלְיָה (kilyah), from the Hebrew heart family: minds; it differs from its sibling לֵב, the heart: the inner person, mind, will and memory.",
+      "words": [
+        {
+          "strongs": "H1584",
+          "hebrew": "גָּמַר",
+          "translit": "gâmar",
+          "english": "come to an end"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "wickedness"
+        },
+        {
+          "strongs": "H7563",
+          "hebrew": "רָשָׁע",
+          "translit": "râshâʻ",
+          "english": "wicked"
+        },
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "establish"
+        },
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "righteous"
+        },
+        {
+          "strongs": "H974",
+          "hebrew": "בָּחַן",
+          "translit": "bâchan",
+          "english": "searched"
+        },
+        {
+          "strongs": "H3826",
+          "hebrew": "לִבָּה",
+          "translit": "libbâh",
+          "english": "hearts"
+        },
+        {
+          "strongs": "H3629",
+          "hebrew": "כִּלְיָה",
+          "translit": "kilyâh",
+          "english": "minds"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "My shield is with God, who saves the upright in heart.",
+      "understanding": "מָגִנִּי עַל אֱלֹהִים, “My shield is with God, who saves the upright in heart.” — In Hebrew this is odder than in English: ‘my shield is upon God’. In Psalm 3 God was the shield. Here God is carrying it. A great fighter might have someone to bear his shield in front of him, as Goliath had (1 Samuel 17:41), and David says that the weight of his protection rests on God’s arm and is not on his own. That is a relief to a man whose name is under attack, because defending your own reputation is a full day’s work, and you are never finished. The God who carries it is described as one ‘who saves the upright in heart’. יָשָׁר is straight, level, the opposite of the crooked dealing in verse 3. And the straightness is looked for ‘in heart’, the very place that verse 9 says is being tested. David has turned from asking to stating: from here to the end of the psalm he talks about God and no longer to Him. The plea has been handed in, and he begins to go over what he knows of the Judge. מָגֵן (magen), from the Hebrew shield family: shield; it differs from its sibling צִנָּה, the great shield that covers the whole body; יָשַׁע (yasha), from the Hebrew salvation family: saves; it differs from its sibling נָצַל, to snatch away, rescue, deliver out of a hand; יָשָׁר (yashar), from the Hebrew righteous family: upright; it differs from its sibling צַדִּיק, in the right, and living rightly; לֵב (leb), from the Hebrew heart family: heart; it differs from its sibling כִּלְיָה, the kidneys: the deepest, most hidden part of a person, where conscience and feeling lie.",
+      "words": [
+        {
+          "strongs": "H4043",
+          "hebrew": "מָגֵן",
+          "translit": "mâgên",
+          "english": "shield"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3467",
+          "hebrew": "יָשַׁע",
+          "translit": "yâshaʻ",
+          "english": "saves"
+        },
+        {
+          "strongs": "H3477",
+          "hebrew": "יָשָׁר",
+          "translit": "yâshâr",
+          "english": "upright"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "heart"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "God is a righteous judge, yes, a God who has indignation every day.",
+      "understanding": "אֱלֹהִים שׁוֹפֵט צַדִּיק, “God is a righteous judge, yes, a God who has indignation every day.” — There are judges who are clever and judges who are for sale. David says that this one is צַדִּיק, right in Himself, and he has just used the word twice in verse 9, once of the people God establishes and once of God. Then he adds something that we would probably leave out: God is indignant, and He is so ‘every day’. זָעַם is a strong word, close to denouncing. It is the one Balak used when he wanted Israel cursed (Numbers 23:7). But hear it from the side of someone who is being crushed. Cruelty that we grow used to by the end of the week, He has never grown used to. There is no day on which a lie told to ruin someone leaves Him indifferent, and none on which a child is hurt and He thinks of something else. His anger is steady because His goodness is. The psalm holds these two lines side by side, a righteous judge and a daily indignation, and we lose something if we keep only one. A God without the second would have no quarrel with what has been done to you. If it frightens you, for your own sake, read the next verse slowly, because it starts with ‘if’. שָׁפַט (shaphat), from the Hebrew judge family: judge; it differs from its sibling דִּין, to judge, to plead a cause, to vindicate; צַדִּיק (tsaddiq), from the Hebrew righteous family: righteous; it differs from its sibling צֶדֶק, what is right and just; זָעַם (zaam), from the Hebrew bless family: indignation; it differs from its sibling אָרַר, to curse; יוֹם (yom), from the Hebrew time family: day; it differs from its sibling עֵת, time, season.",
+      "words": [
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H8199",
+          "hebrew": "שָׁפַט",
+          "translit": "shâphaṭ",
+          "english": "judge"
+        },
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "righteous"
+        },
+        {
+          "strongs": "H410",
+          "hebrew": "אֵל",
+          "translit": "ʼêl",
+          "english": "God"
+        },
+        {
+          "strongs": "H2194",
+          "hebrew": "זָעַם",
+          "translit": "zâʻam",
+          "english": "indignation"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "day"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "If a man doesn’t relent, he will sharpen his sword; he has bent and strung his bow.",
+      "understanding": "אִם לֹא יָשׁוּב, “If a man doesn’t relent, he will sharpen his sword; he has bent and strung his bow.” — ‘If he does not turn.’ The Hebrew has no name here and no ‘man’, just ‘he’, and we have to work out who is meant. The one who may or may not turn is the wrongdoer; the one with the sword is best taken as God. He was the subject of the verse before, and Moses’ song had already pictured Him in this way: “if I sharpen my glittering sword, my hand grasps it in judgment” (Deuteronomy 32:41). Some read the whole of it as the enemy, honing his weapons again. But the warning needs a Judge, and David has just named Him. See how much time the picture gives. A sword is being sharpened, which takes a while and can be heard. The bow has been bent by a foot set on it, and is held ready. Nothing has been let go. יָשׁוּב is the verb for turning back, for coming home, and the entire armoury waits on whether that one small thing will happen. Peter says of the Lord’s delay that He is “not wishing that any should perish, but that all should come to repentance.” (2 Peter 3:9). שׁוּב (shub), from the Hebrew return family: relent; it differs from its sibling סוּר, to turn aside, turn off the way, depart from; דָּרַךְ (darak), bent: here in its other sense, to bend a bow by treading on it, not the Hebrew lead family’s ‘to tread a way’.",
+      "words": [
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "relent"
+        },
+        {
+          "strongs": "H3913",
+          "hebrew": "לָטַשׁ",
+          "translit": "lâṭash",
+          "english": "sharpen"
+        },
+        {
+          "strongs": "H2719",
+          "hebrew": "חֶרֶב",
+          "translit": "chereb",
+          "english": "sword"
+        },
+        {
+          "strongs": "H1869",
+          "hebrew": "דָּרַךְ",
+          "translit": "dârak",
+          "english": "bent"
+        },
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "strung"
+        },
+        {
+          "strongs": "H7198",
+          "hebrew": "קֶשֶׁת",
+          "translit": "qesheth",
+          "english": "bow"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "He has also prepared for himself the instruments of death. He makes ready his flaming arrows.",
+      "understanding": "וְלוֹ הֵכִין כְּלֵי מָוֶת, “He has also prepared for himself the instruments of death. He makes ready his flaming arrows.” — The weapons are laid out. כְּלֵי is a plain word for tools or vessels, the things on a workbench, and these are for death. The arrows are being made into burning ones. Again the verbs are about readiness: he ‘has prepared’, and he ‘makes’. The first is the verb that was used in verse 9 for establishing the righteous, so the same steady hand that sets one man on his feet is getting ready to deal with the other. There is no getting round the severity of this. David believed that God would finally act against people who would not stop, with the seriousness of a soldier, and Jesus spoke of judgement at least as plainly. What David does with the belief should be watched closely. He leaves the arrows on God’s bench. He never asks to borrow one. Once he had Saul’s own spear in his hand, taken from beside the sleeping king, and he gave it back (1 Samuel 26:22). To believe in God’s judgement is what allows you to put your own weapons down, since the matter will not be dropped if you do. מָוֶת (maveth), from the Hebrew death family: death; it differs from its sibling מוּת, to die.",
+      "words": [
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "prepared"
+        },
+        {
+          "strongs": "H3627",
+          "hebrew": "כְּלִי",
+          "translit": "kᵉlîy",
+          "english": "instruments"
+        },
+        {
+          "strongs": "H4194",
+          "hebrew": "מָוֶת",
+          "translit": "mâveth",
+          "english": "death"
+        },
+        {
+          "strongs": "H6466",
+          "hebrew": "פָּעַל",
+          "translit": "pâʻal",
+          "english": "makes ready"
+        },
+        {
+          "strongs": "H1814",
+          "hebrew": "דָּלַק",
+          "translit": "dâlaq",
+          "english": "flaming"
+        },
+        {
+          "strongs": "H2671",
+          "hebrew": "חֵץ",
+          "translit": "chêts",
+          "english": "arrows"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "Behold, he travails with iniquity. Yes, he has conceived mischief, and brought out falsehood.",
+      "understanding": "יְחַבֶּל אָוֶן וְהָרָה עָמָל, “Behold, he travails with iniquity. Yes, he has conceived mischief, and brought out falsehood.” — With ‘Behold’ he points at somebody. The subject is now plainly the wicked man, and the picture is a pregnancy. He is in labour, he has conceived, he gives birth. The poet starts with the pains and then goes back to where they came from, and three nouns tell us what the child is: אָוֶן, wrong that comes to nothing; עָמָל, trouble that wears people down; and when it is finally born, שָׁקֶר, a lie. After all that carrying, what he holds in his arms is untrue. This is where Cush comes back into view, for a false word was what began the psalm. David is saying that slander is not a slip of the tongue. It had been growing in the dark for a good while before anybody heard it. Eliphaz has the same image (Job 15:35), and Isaiah has it too: “They conceive mischief, and give birth to iniquity.” (Isaiah 59:4). James carries it one generation further, to what sin itself gives birth to: “the sin, when it is full grown, produces death.” (James 1:15). It is worth asking of a resentment, while it is still very small, what it would look like fully grown. אָוֶן (aven), from the Hebrew evil family: iniquity; it differs from its sibling רַע, bad, evil; עָמָל (amal), from the Hebrew pain family: mischief; it differs from its sibling יָגוֹן, sorrow, grief; שֶׁקֶר (sheqer), from the Hebrew deceive family: falsehood; it differs from its sibling מִרְמָה, deceit, fraud, treachery.",
+      "words": [
+        {
+          "strongs": "H2009",
+          "hebrew": "הִנֵּה",
+          "translit": "hinnêh",
+          "english": "Behold"
+        },
+        {
+          "strongs": "H2254",
+          "hebrew": "חָבַל",
+          "translit": "châbal",
+          "english": "travails"
+        },
+        {
+          "strongs": "H205",
+          "hebrew": "אָוֶן",
+          "translit": "ʼâven",
+          "english": "iniquity"
+        },
+        {
+          "strongs": "H2029",
+          "hebrew": "הָרָה",
+          "translit": "hârâh",
+          "english": "conceived"
+        },
+        {
+          "strongs": "H5999",
+          "hebrew": "עָמָל",
+          "translit": "ʻâmâl",
+          "english": "mischief"
+        },
+        {
+          "strongs": "H3205",
+          "hebrew": "יָלַד",
+          "translit": "yâlad",
+          "english": "brought out"
+        },
+        {
+          "strongs": "H8267",
+          "hebrew": "שֶׁקֶר",
+          "translit": "sheqer",
+          "english": "falsehood"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "He has dug a hole, and has fallen into the pit which he made.",
+      "understanding": "בּוֹר כָּרָה וַיַּחְפְּרֵהוּ, “He has dug a hole, and has fallen into the pit which he made.” — A hunter who wants to catch something large digs a pit, deep enough that it cannot climb out, and hides the mouth of it. The Hebrew takes its time over the work: he dug a hole, and hollowed it out. Two verbs for the digging, and then one short one for the end of it: ‘and he fell’. The last word goes back over the irony, for the form it uses, יִפְעָל, can mean that he was making it still. It is also the word that closed verse 13, where God was making His arrows. The man goes in with the spade in his hand. No arrow has been fired and nobody has pushed him. In verses 12 and 13 God’s weapons were ready, and it turns out that this man never needed them. Often the judgement of God is to let a thing arrive where it was always going. Proverbs says it in general terms: “Whoever digs a pit shall fall into it.” (Proverbs 26:27). It is not a law that works by Friday. Plenty of pits have caught the innocent first, as David was well aware, being the one it was dug for. He sings it here as something he has seen and is sure he will see again. בּוֹר (bor), hole and שַׁחַת (shachath), pit: two members of the Hebrew grave family meet here.",
+      "words": [
+        {
+          "strongs": "H953",
+          "hebrew": "בּוֹר",
+          "translit": "bôwr",
+          "english": "hole"
+        },
+        {
+          "strongs": "H3738",
+          "hebrew": "כָּרָה",
+          "translit": "kârâh",
+          "english": "dug"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "fallen"
+        },
+        {
+          "strongs": "H7845",
+          "hebrew": "שַׁחַת",
+          "translit": "shachath",
+          "english": "pit"
+        },
+        {
+          "strongs": "H6466",
+          "hebrew": "פָּעַל",
+          "translit": "pâʻal",
+          "english": "made"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "The trouble he causes shall return to his own head. His violence shall come down on the crown of his own head.",
+      "understanding": "יָשׁוּב עֲמָלוֹ בְרֹאשׁוֹ, “The trouble he causes shall return to his own head. His violence shall come down on the crown of his own head.” — The turning that the man refused comes about without him. In verse 12 it was ‘if he does not turn’, יָשׁוּב, and now the same word, in the same form, has his trouble as its subject. He would not come back, and so it has. Whoever will not turn will be turned upon by what he has done. עָמָל was the child he was carrying in verse 14; it comes home to its father. The second line repeats the thought and aims it higher: the violence comes down on the very crown of his head, like something thrown into the air by a man who did not think about where it would land. חָמָס, violence, is the word for what filled the earth before the flood (Genesis 6:11), and it can be done with the mouth. In another psalm it is the ‘cruelty’ that false witnesses breathe out (Psalm 27:12). All this can sound like gloating if you read it fast. Read it beside verse 12, and it is the saddest line in the psalm. It could have gone otherwise. שׁוּב (shub), from the Hebrew return family: return; it differs from its sibling סָבַב, to turn around, go around, surround; עָמָל (amal), from the Hebrew pain family: trouble; it differs from its sibling עִצָּבוֹן, painful toil, sorrow; חָמָס (chamas), from the Hebrew violence family: violence; it differs from its sibling שֹׁד, ruin, plundering.",
+      "words": [
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "return"
+        },
+        {
+          "strongs": "H5999",
+          "hebrew": "עָמָל",
+          "translit": "ʻâmâl",
+          "english": "trouble"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "head"
+        },
+        {
+          "strongs": "H2555",
+          "hebrew": "חָמָס",
+          "translit": "châmâç",
+          "english": "violence"
+        },
+        {
+          "strongs": "H3381",
+          "hebrew": "יָרַד",
+          "translit": "yârad",
+          "english": "come down"
+        },
+        {
+          "strongs": "H6936",
+          "hebrew": "קׇדְקֹד",
+          "translit": "qodqôd",
+          "english": "crown"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "I will give thanks to Yahweh according to his righteousness, and will sing praise to the name of Yahweh Most High.",
+      "understanding": "אוֹדֶה יְהוָה כְּצִדְקוֹ, “I will give thanks to Yahweh according to his righteousness, and will sing praise to the name of Yahweh Most High.” — יְהֹוָה, from the god-names family: Yahweh. In verse 8 David asked to be judged ‘according to my righteousness’. He gives thanks ‘according to his’. The word is the same, צֶדֶק, and only the owner has changed. His own was real, on that one matter, and he needed to say so; but it is nothing to sing about. As far as we are told, the slander is still in circulation. Cush has not withdrawn a word. The verbs look ahead, ‘I will give thanks’, ‘I will sing’, and the thing David is sure of is the character of the Judge. So the psalm that the title says he ‘sang to Yahweh’ ends with a promise of singing. The name he gives God at the last is עֶלְיוֹן, Most High, and the Psalms have not used it before this. It is what Melchizedek called Him when he blessed Abram after a battle and gave God the credit for it (Genesis 14:20). In verse 7 David asked God to go up to the height. Here he sees Him there, above Cush and above everyone who is after him, with the case in His hands. יָדָה (yadah), from the Hebrew praise family: thanks; it differs from its sibling הָלַל, to praise, to boast of, to celebrate; צֶדֶק (tsedeq), from the Hebrew righteous family: righteousness; it differs from its sibling צְדָקָה, right standing and right conduct; זָמַר (zamar), from the Hebrew song family: sing praise; it differs from its sibling שִׁיר, to sing.",
+      "words": [
+        {
+          "strongs": "H3034",
+          "hebrew": "יָדָה",
+          "translit": "yâdâh",
+          "english": "thanks"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H6664",
+          "hebrew": "צֶדֶק",
+          "translit": "tsedeq",
+          "english": "righteousness"
+        },
+        {
+          "strongs": "H2167",
+          "hebrew": "זָמַר",
+          "translit": "zâmar",
+          "english": "sing praise"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H5945",
+          "hebrew": "עֶלְיוֹן",
+          "translit": "ʻelyôwn",
+          "english": "Most High"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "The Lamb in the Mouth",
+      "verseRef": "v. 1-2",
+      "image": "A shepherd boy stands in long grass with a stone in his fist. In front of him a lion has stopped and turned its head, and there is a lamb hanging from its jaws, still moving. The boy is shouting. Then you look again and see that the face of the one in the lion’s mouth is his own, some years older.",
+      "meaning": "David had once been the one who came running. Now he needs someone to come. There is no shame in changing places like this, and the prayer he makes has the same verb in it that was used of what he did for the lamb."
+    },
+    {
+      "title": "Palms Up",
+      "verseRef": "v. 3-5",
+      "image": "A man walks into a bright room where someone is waiting to examine him. Nobody tells him what to do. He pushes back his sleeves and lays both hands on the table with the palms upward and the fingers spread, and he leaves them there while they are looked at.",
+      "meaning": "He is accused of holding something. He does not hide his hands behind his back, and he does not close them into fists to fight about it. He lets them be seen by eyes that miss nothing, and he waits for whatever those eyes will find."
+    },
+    {
+      "title": "Someone Sharpening a Sword",
+      "verseRef": "v. 12-13",
+      "image": "From behind a half-open door comes the sound of a blade being drawn along a stone, slowly, and then again. On the wall is a bow, already strung. There is a man out in the passage. He has heard it. The passage behind him leads back the way he came, and nothing is blocking it.",
+      "meaning": "The sound is a warning, and a warning is a kindness to somebody who can still walk. God could have made no noise at all. David lets the wicked hear the stone at work so that they may turn round while the arrows are still on the bench."
+    },
+    {
+      "title": "The Careful Digger",
+      "verseRef": "v. 14-16",
+      "image": "He has been at it since dawn. The sides are smooth and he has made it good and deep. He takes a step back to look at his work, and the edge that he has undercut gives way without a sound. A little earth trickles down after him. His hat is lying on the grass.",
+      "meaning": "He put real craft into it, and that is part of the sadness. All those hours of skill went into making a place for himself. Nobody stands at the edge laughing, and the psalm does not ask us to."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Title",
+        "body": "A song to Yahweh about what Cush the Benjamite had been saying."
+      },
+      {
+        "label": "Refuge (v. 1-2)",
+        "body": "To God: hide me from my pursuers, before the lion tears me."
+      },
+      {
+        "label": "The Oath (v. 3-5)",
+        "body": "To God: if I have betrayed a friend, let my enemy have my life and my honour."
+      },
+      {
+        "label": "The Court (v. 6-9)",
+        "body": "To God: arise, take Your seat above the peoples, judge me, end the wrong and make the righteous stand."
+      },
+      {
+        "label": "The Judge (v. 10-13)",
+        "body": "About God: He carries the shield, He is indignant daily, and He makes ready while He waits for a man to turn."
+      },
+      {
+        "label": "The Pit and the Song (v. 14-17)",
+        "body": "The wrongdoer gives birth to a lie, falls into his own hole and meets his own violence; David promises to sing."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "May You Say That You Are Innocent?",
+        "paragraphs": [
+          "Some believers have been taught that the only spiritual answer to an accusation is to accept it. If you are not guilty of this, the thinking goes, you are guilty of something, so bow your head. David does not pray like that. He had plenty to confess in his life and he confessed it, but when he was charged with a thing that he had not done he said so, under oath, with God as his witness.",
+          "He goes about it in an unusual order, though. Before he asks God to judge the others he asks to be examined himself, and he names what should happen to him if the charge is true. That is the difference between pleading innocent and being self-righteous. The self-righteous man compares himself with his accuser and is satisfied with the result. David puts his hands under a light that shows everything and says, ‘If it is there, I want it dealt with.’",
+          "Paul drew the same line with great care. He knew of nothing against himself, he told the Corinthians, and then he added, “Yet I am not justified by this, but he who judges me is the Lord.” (1 Corinthians 4:4). A clear conscience about one matter is a good thing to have. It is not the ground on which any of us will stand at the end. You can hold on to the first without leaning on it as though it were the second."
+        ]
+      },
+      {
+        "heading": "Anger With an Address",
+        "paragraphs": [
+          "This psalm asks God to be angry with people. It would be dishonest to soften that, and those who have never been badly wronged should be slow to disapprove of it. When a lie has cost you your work, your children’s trust or your place in the church, you will be angry. The question is only where the anger will go.",
+          "David gives his an address. He sends it to the One who ‘commanded judgment’ before David was born, who knows what is in the kidneys as well as the heart, and whose own indignation has never been a matter of hurt pride. And having sent it there he does not take it back. In all these verses he does not once say what he himself is going to do to Cush. He says what he is going to sing. Paul would later put it into a sentence for the church: “Don’t seek revenge yourselves, beloved, but give place to God’s wrath.” (Romans 12:19).",
+          "Leaving vengeance to God does not mean that you must keep quiet in front of people. David spoke up to Saul’s face, with evidence in his hand. When Paul was falsely accused he used his rights as a citizen and appealed to Caesar (Acts 25:11). If you have been harmed, you may report it, and you may go to law, and you may need to, for the sake of the next person. What you hand over to God is the wish to make them suffer for it."
+        ]
+      },
+      {
+        "heading": "How the Wicked Fall",
+        "paragraphs": [
+          "Two pictures of judgement stand next to each other here, and they seem at first to disagree. In one, God is a warrior with a sword on the whetstone. In the other nobody lifts a finger, and a man falls into a hole he has dug. David saw no contradiction. The world in which pits catch their diggers is a world that God made and governs. Its justice is His, whether He acts openly or lets a deed ripen.",
+          "The psalm does not say that this always happens quickly, or even where we can see it. David spent years in caves and borrowed towns while Saul listened to the people who lied about him. If you have waited for years for the truth to come out, you have not misread God, and you have not been forgotten. What David rests on in the last verse is God’s righteousness. He does not claim to have seen the end of the story.",
+          "There is a question in it for the digger too. Verse 12 begins with ‘if’, and that word was put there for him. If you have been the one passing on the story, or if you are now some way down in a plan to make a certain person pay, the earth under your feet is still firm enough to climb out on. The same verb that warns you is the one that means ‘come home’."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: Him Who Judges Righteously",
+      "paragraphs": [
+        "Peter was writing to servants, some of whom had harsh masters and were suffering unjustly (1 Peter 2:18-20). He did not tell them that it did not matter. He told them about Someone else: “Who, when he was cursed, didn’t curse back. When he suffered, didn’t threaten, but committed himself to him who judges righteously.” (1 Peter 2:23). Peter does not quote our psalm, but the God he describes is the God of verse 11, and what Jesus did is what David was learning to do. He put His case into those hands. False witnesses had stood up against Him in the night (Matthew 26:59-60). When an officer struck Him He asked, quite calmly, what He had said that was wrong (John 18:23), and there He let it rest.",
+        "He is also the only one who could have prayed verse 8 without any limit. David was innocent of one charge. Jesus could ask, “Which of you convicts me of sin?” (John 8:46), and the centurion who watched Him die said, “Certainly this was a righteous man.” (Luke 23:47). Yet look at what came to Him. David had said, if my hands are guilty, let my life be trodden into the ground and my honour laid in the dust. There was nothing in Jesus’ hands, and that is what they did to Him. Peter tells us why in the next breath: “He himself bore our sins in his body on the tree” (1 Peter 2:24). So the Judge who tests hearts and kidneys, and who would find in yours more than Cush ever thought of, is one before whom you can bear to be known. He has not lowered the standard for you. The righteous one has stood where the guilty should have been, and prayed there for those who were doing it (Luke 23:34)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "refuge",
+      "hebrew": "חָסָה",
+      "translit": "châçâh",
+      "strongs": "H2620",
+      "verses": "v. 1",
+      "insight": "Strong's: “to flee for protection; figuratively, to confide in” חָסָה (chasah), from the Hebrew refuge family: refuge; it differs from its sibling מִשְׂגָּב, a high place out of reach. The Psalms use this verb more than all the rest of the Old Testament together, and the book has already said what it thinks of those who do it: “Blessed are all those who take refuge in him.” (Psalm 2:12). It is a verb of movement. You are out in the open and you run in under something. Again and again the shelter is under wings (Psalm 57:1; 61:4; 91:4), which tells you how close the hiding place is. David says ‘I have’, and leaves it at that; he does not tell God how long he intends to stay or how well he has behaved on the way there. The one qualification for a shelter is that you are outside and want to be in."
+    },
+    {
+      "english": "integrity",
+      "hebrew": "תֹּם",
+      "translit": "tôm",
+      "strongs": "H8537",
+      "verses": "v. 8",
+      "insight": "Strong's: “completeness; figuratively, prosperity; usually (morally) innocence” תֹּם (tom), from the Hebrew whole family: integrity; it differs from its sibling שָׁלֵם, whole, complete, full. The word is about being entire. Job is told that this ought to be his hope (Job 4:6). It is used, surprisingly, of the soldier who hit King Ahab when he “drew his bow at random” (1 Kings 22:34); in Hebrew he drew it ‘in his integrity’, meaning in all simplicity, with no private purpose. That is a good way into it. A person of integrity has nothing folded away. God said of David years afterwards that he had walked “in integrity of heart” (1 Kings 9:4), and He said it knowing all about Uriah. So it cannot mean a life with no failures in it. It has to do with a man who, when he was found out, did not go on pretending."
+    },
+    {
+      "english": "searched",
+      "hebrew": "בָּחַן",
+      "translit": "bâchan",
+      "strongs": "H974",
+      "verses": "v. 9",
+      "insight": "Strong's: “to test (especially metals); generally and figuratively, to investigate” בָּחַן (bachan), from the Hebrew test family: searched; it differs from its sibling צָרַף, to smelt, refine metal. The assayer’s verb. He heats the metal to learn what it is, and good metal loses nothing by it. Job in his misery held on to this: “When he has tried me, I shall come out like gold.” (Job 23:10). In the Psalms God examines the righteous (Psalm 11:5) and tests His whole people (Psalm 66:10), and twice somebody asks for it to be done to him (Psalm 26:2; 139:23). That would be madness before an unjust judge. It is also uncomfortable before a just one, and the people who ask for it seem to have found that being fully known by God was safer than being half known by everybody else."
+    },
+    {
+      "english": "indignation",
+      "hebrew": "זָעַם",
+      "translit": "zâʻam",
+      "strongs": "H2194",
+      "verses": "v. 11",
+      "insight": "Strong's: “properly, to foam at the mouth, i.e. to be enraged” זָעַם (zaam), from the Hebrew bless family: indignation; it differs from its sibling קָלַל, to treat lightly, to treat with contempt. This is the verb’s only appearance in the Psalms. Balaam was hired to do it to Israel and found that he could not: “How shall I defy whom Yahweh has not defied?” (Numbers 23:8). His difficulty shows what the word means here. This indignation is no loss of temper that anybody might talk God into. It falls only where He Himself has judged that it belongs, and all the money in Moab could not move it. In Zechariah an angel asks how much longer it will last over Jerusalem, and the answer he is given is made of “kind and comforting words.” (Zechariah 1:13). It is real, and in the case of people who turn to Him it comes to an end."
+    },
+    {
+      "english": "mischief",
+      "hebrew": "עָמָל",
+      "translit": "ʻâmâl",
+      "strongs": "H5999",
+      "verses": "v. 14 (‘trouble’ in v. 16)",
+      "insight": "Strong's: “toil, i.e. wearing effort; hence, worry, wheth. of body or mind” עָמָל (amal), from the Hebrew pain family: mischief; it differs from its sibling עֶצֶב, pain, a pang. The Hebrew word has a foot in each camp. It can be the hard labour that you suffer: Joseph named his first son in gratitude that God had made him forget “all my toil” (Genesis 41:51), and Moses says that even our best years are full of it (Psalm 90:10). It can also be the hardship that you make for others. English has to choose between ‘trouble’ and ‘mischief’, and so we may miss David’s point, that they are one thing seen from two ends. The mischief a man conceives in verse 14 is somebody’s wearying burden, and in verse 16 it becomes his. Before you send trouble out, it is as well to remember that it knows its way back."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "A slander makes us look outwards, at the person who said it and at everyone who might have believed it. In this psalm David looks in three other directions: at his own hands, up at the Judge, and down into the hole. Ask the Spirit to turn your head.",
+    "items": [
+      {
+        "title": "What Goes in the Gap",
+        "body": "‘If I have done this.’ David does not say what ‘this’ was, and the space is still there in the verse. What accusation would you write into it? It may be one that was made out loud, or one that you make against yourself in the dark. Bring it to the Judge as David did, with ‘if’ in front of it. Is it true? Is a part of it true? If it is false, whom have you allowed to go on saying it to you?"
+      },
+      {
+        "title": "The Thing You Are Carrying",
+        "body": "Verse 14 describes something that grows in secret and is delivered as a lie. Resentment is like that. It is fed on conversations that we only imagine, and the day it is born everyone is surprised except us. The Spirit is kind enough to speak while it is still small. Against whom have you been rehearsing a speech? If you let it come to full term, what will it be? Are you willing for God to end it now?"
+      },
+      {
+        "title": "Whose Righteousness Will You Sing About?",
+        "body": "Between verse 8 and verse 17 one small word changes, ‘my’ to ‘his’. It is possible to be completely in the right and to grow very poor by living on it. Some people have been wronged, truly wronged, and for twenty years have had no other song. When you tell the story of that time, who is the hero of it? What would it be like to be finished with being right, and to thank God for being righteous?"
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "How You Treated the Enemy",
+        "body": "David expects God to ask about ‘him who without cause was my adversary’. Think of the person who has been most unfair to you. Leave out what they did. If God looked only at what you have done and said about them this year, what would He find in your hands?"
+      },
+      {
+        "title": "The Shield Arm",
+        "body": "How many hours in the past week went on defending yourself: explaining, drafting replies, going over it with people who already agree with you? Verse 10 says that God carries the shield. Which of those conversations could you leave out next week and lose nothing by it?"
+      },
+      {
+        "title": "Words Like Cush’s",
+        "body": "Cush is remembered for one thing only, for something he said about somebody. What have you repeated lately that you had not checked? Did you know it, or did you hear it? Would the person it concerns recognise themselves in it?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Swear It Once, to the Right Person",
+        "body": "If you are being falsely accused, write out your whole defence, every fact and date. Then read it aloud to God, starting with the words of verse 3, ‘Yahweh, my God, if I have done this’. Stop wherever you hear yourself exaggerate, and correct it. What is left is true, and it has been heard in the highest court there is. Keep the paper, for you may need it if there is a proper hearing. But unless there is a deadline to meet, do not send it to anyone for seven days, and each evening of those days read only verse 17."
+      },
+      {
+        "title": "Fill In a Hole",
+        "body": "Choose one false or careless thing that you have said about another person, and go back to the very people you said it to. Tell them, ‘What I told you about her was not fair, and I want to take it back.’ It will take two minutes and feel like twenty. If you started nothing yourself but let someone else’s story pass without a word, you can fill in that hole as well: ‘I should have said at the time that I don’t believe it.’"
+      }
+    ]
+  },
+  "prayerReflection": "“Yahweh, my God, I have come in under Your cover, and I am out of breath. Something has been said about me, and it is tearing at me, and I cannot make it stop. Look at my hands. If I have done this, show me, and I will not argue. If I have paid back a friend with harm, or enjoyed the fall of an enemy, tell me, and lead me to put it right. And if I have not done it, then You know, and let that be enough for me to sleep on. Arise, Judge of all the earth. Take Your seat above all of us. Bring the wrong to an end, and make those who love what is right stand firm. You are never used to cruelty, not for a single day, and I am glad of it. Carry my shield, for my arm is tired. I leave the sword on Your bench and the arrows with it. For those who have been digging, let them hear You and turn while they can; and if I have a spade in my own hand, make me drop it. Lord Jesus, they lied about You, and You had done nothing, and You committed Yourself to the One who judges righteously. You bore my sins on the tree. Teach me to be known by You and not to be afraid. I will give thanks, though nothing has been settled yet, because You are righteous, and I will sing to the name of Yahweh Most High. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "A Piece of the King’s Robe",
+      "ref": "1 Samuel 24:4-15",
+      "relatedVerses": "v. 3-6, 8",
+      "summary": "Saul comes alone into the cave where David and his men are hiding at the back. They whisper that this is the day God promised. David creeps forward and cuts off a corner of the robe, and even that troubles his heart. Outside, he bows to the ground and holds up the cloth: there is no evil in his hand, he says, and yet he is being hunted. Then he gives the matter away, “May Yahweh therefore be judge, and give sentence between me and you” (1 Samuel 24:15). The title of our psalm names Cush and not this day, but the hands, the hunt and the Judge are the same."
+    },
+    {
+      "title": "The Gallows Fifty Cubits High",
+      "ref": "Esther 7:7-10",
+      "relatedVerses": "v. 14-16",
+      "summary": "Haman was enraged that one man would not bow to him, and he planned to destroy that man’s whole people. For Mordecai himself he had a gallows built, on his wife’s advice, next to his own house. At the queen’s table the truth comes out, and a servant remarks to the king that the thing is standing there ready. “So they hanged Haman on the gallows that he had prepared for Mordecai.” (Esther 7:10). The book looks back on it in words very like verse 16: his wicked plan would “return on his own head” (Esther 9:25). God is not named anywhere in Esther, and nobody fires an arrow. The builder simply arrives at what he has built."
+    }
+  ]
+}

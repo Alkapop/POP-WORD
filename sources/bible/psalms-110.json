@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 110,
+      "verse": 0,
+      "text": "A Psalm by David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 110,
       "verse": 1,
       "text": "Yahweh says to my Lord, “Sit at my right hand,\nuntil I make your enemies your footstool for your feet.”"
     },

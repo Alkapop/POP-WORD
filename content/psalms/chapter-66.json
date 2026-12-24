@@ -1,0 +1,1034 @@
+{
+  "type": "chapterStudy",
+  "book": "Psalms",
+  "chapter": 66,
+  "chapterTitle": "Through Fire and Through Water",
+  "themeTitle": "Come and See, Come and Hear",
+  "scripture": [
+    {
+      "v": 0,
+      "text": "For the Chief Musician. A song. A Psalm.",
+      "understanding": "לַמְנַצֵּחַ שִׁיר מִזְמוֹר, “For the Chief Musician. A song. A Psalm.” — A song, a psalm, for the director of music. This time there is no name. For fifteen psalms in a row, from Psalm 51 to Psalm 65, the title has said ‘David’, and now it stops. We do not know who wrote this one, and we should leave it at that. It is rather fitting. This is a person who tells us that he went through something terrible and that God listened to him, and who asks everybody to come and hear about it, and he has not signed it. He has not told us what the trouble was either. You will find a prison in the poem, and a burden, and men riding over people’s heads, and none of it has a date. So there is room in it. Israel could sing it about Egypt, and somebody who had just got up from a sickbed could sing it on the way to the temple. The two words for the poem stand the other way round from those over Psalm 65, but they are the same two, and the praise that began in the fields there goes straight on here. שִׁיר (shir), song and מִזְמוֹר (mizmor), Psalm: two members of the Hebrew song family meet here.",
+      "words": [
+        {
+          "strongs": "H5329",
+          "hebrew": "נָצַח",
+          "translit": "nâtsach",
+          "english": "Chief Musician"
+        },
+        {
+          "strongs": "H7892",
+          "hebrew": "שִׁיר",
+          "translit": "shîyr",
+          "english": "song"
+        },
+        {
+          "strongs": "H4210",
+          "hebrew": "מִזְמוֹר",
+          "translit": "mizmôwr",
+          "english": "Psalm"
+        }
+      ]
+    },
+    {
+      "v": 1,
+      "text": "Make a joyful shout to God, all the earth!",
+      "understanding": "הָרִיעוּ לֵאלֹהִים כָּל הָאָרֶץ, “Make a joyful shout to God, all the earth!” — The same call to all the earth is heard in the middle of Psalm 98 (98:4) and at the head of Psalm 100 (100:1). The verb was the last but one in the psalm before, where the fields were doing the shouting. It is the noise of an army that has seen the enemy run, or of a crowd when the king comes out. This is not a hum. Nobody who hears it could suppose that the people making it were embarrassed. And who is asked to make it? The writer is an Israelite who has a private reason for thankfulness, as we shall find out in the second half. He might have begun with that. He starts with the whole planet. He seems to feel that what God has done for him is too big to be praised by one man, and that he must have help. Most of those he is speaking to had never heard of him or of his God. He asks them all the same. There is something generous in that, and rather bold: he believes that the God who heard him is theirs too, and that they would be glad if they knew. רוּעַ (rua), from the Hebrew trumpet family: joyful shout; it differs from its sibling תְּרוּעָה, a shout, a trumpet blast; אֶרֶץ (erets), from the Hebrew earth family: earth; it differs from its sibling תֵּבֵל, the world, the inhabited earth.",
+      "words": [
+        {
+          "strongs": "H7321",
+          "hebrew": "רוּעַ",
+          "translit": "rûwaʻ",
+          "english": "joyful shout"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "Sing to the glory of his name! Offer glory and praise!",
+      "understanding": "זַמְּרוּ כְבוֹד שְׁמוֹ, “Sing to the glory of his name! Offer glory and praise!” — After the shout comes something with a tune to it. זָמַר is to make music, and it often has strings in it. The word that comes twice in the verse is כָּבוֹד, glory, which has to do with weight. They are to sing of the glory of His name, and then, literally, to ‘set glory’ as His praise, as you might set something heavy on a table. It is an odd thing to ask, when you think of it. We cannot give God any glory that He has not got. But praise can be light. It can be mumbled, with half an eye on the clock, or sung with great spirit by people who are mostly enjoying the band. He wants it to have some weight, to be in some proportion to the One whom it is about. A name is what is known of a person. So the way to put weight into a song is to know more about Him, and the writer sees to that directly. He will not leave them with a general feeling. In the next verses he tells the earth what it is to say, and what there is to look at. זָמַר (zamar), from the Hebrew song family: Sing; it differs from its sibling שִׁיר, to sing; כָּבוֹד (kabod), from the Hebrew glory family: glory; it differs from its sibling הָדָר, splendour, majesty; תְּהִלָּה (tehillah), from the Hebrew praise family: praise; it differs from its sibling תּוֹדָה, thanksgiving.",
+      "words": [
+        {
+          "strongs": "H2167",
+          "hebrew": "זָמַר",
+          "translit": "zâmar",
+          "english": "Sing"
+        },
+        {
+          "strongs": "H3519",
+          "hebrew": "כָּבוֹד",
+          "translit": "kâbôwd",
+          "english": "glory"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "Offer"
+        },
+        {
+          "strongs": "H8416",
+          "hebrew": "תְּהִלָּה",
+          "translit": "tᵉhillâh",
+          "english": "praise"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Tell God, “How awesome are your deeds! Through the greatness of your power, your enemies submit themselves to you.",
+      "understanding": "אִמְרוּ לֵאלֹהִים מַה נּוֹרָא מַעֲשֶׂיךָ, “Tell God, ‘How awesome are your deeds! Through the greatness of your power, your enemies submit themselves to you.’” — He puts words into their mouths. ‘Tell God’, he says, and it is to God that they are to speak, not only about Him. The first thing to say is ‘How awesome!’ Children say it at a waterfall. Then comes a line that needs a careful look: ‘your enemies submit themselves to you.’ The Hebrew verb generally means to deny something or to pretend. Sarah did it when she said that she had not laughed (Genesis 18:15). So these are people who bow because they have no choice, and in their hearts they are where they always were. God’s power is great enough to make anyone kneel. The psalmist sees that and he is not altogether satisfied with it, I think, for the next verse speaks of a very different kind of bowing. It might make us ask what sort of submission we have been giving. A person can keep all the rules out of dread, and say the right words, and be feigning from beginning to end. God is not taken in by that, and He does not want it. In the rest of the psalm we meet a man who was brought to his knees and found that he loved the One he was kneeling to. יָרֵא (yare), from the Hebrew fear family: awesome; it differs from its sibling פַּחַד, sudden alarm, trembling; מַעֲשֶׂה (maaseh), from the Hebrew work family: deeds; it differs from its sibling פֹּעַל, a deed, an act done; עֹז (oz), from the Hebrew power family: power; it differs from its sibling כֹּחַ, the strength to do a thing; כָּחַשׁ (kachash), from the Hebrew deceive family: submit; it differs from its sibling שָׁקַר, to deal falsely, to deceive; אֹיֵב (oyeb), from the Hebrew enemy family: enemies; it differs from its sibling צַר, a foe, an adversary.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "Tell"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "awesome"
+        },
+        {
+          "strongs": "H4639",
+          "hebrew": "מַעֲשֶׂה",
+          "translit": "maʻăseh",
+          "english": "deeds"
+        },
+        {
+          "strongs": "H5797",
+          "hebrew": "עֹז",
+          "translit": "ʻôz",
+          "english": "power"
+        },
+        {
+          "strongs": "H3584",
+          "hebrew": "כָּחַשׁ",
+          "translit": "kâchash",
+          "english": "submit"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemies"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "All the earth will worship you, and will sing to you; they will sing to your name.” Selah.",
+      "understanding": "כָּל הָאָרֶץ יִשְׁתַּחֲווּ לְךָ, “‘All the earth will worship you, and will sing to you; they will sing to your name.’ Selah.” — The enemies of verse 3 cringe, and in verse 4 the whole earth bows down and sings. Those are different things. You can force a man to his knees, but you cannot make him sing, not really; it has to come up from inside. And they do it twice in one line, ‘will sing to you; they will sing to your name’. The verse is the last part of what the nations were told to say, so when they say it they are talking about themselves. They stand there and tell God that one day everybody will be doing this. It had not happened when the words were written, and it has not altogether happened yet. An unnamed man in a small country put it down as a plain fact about the future. Paul wrote that every knee will bow at the name of Jesus and that every tongue will confess Him as Lord (Philippians 2:10-11), and there is the same picture, with the Name now spoken. When you sing in a half-empty building on a wet Sunday, with eleven other people and a poor piano, you are not taking part in something that is dying out. You have come early. אֶרֶץ (erets), from the Hebrew earth family: earth; it differs from its sibling אֲדָמָה, ground, soil; שָׁחָה (shachah), from the Hebrew bow family: worship; it differs from its sibling קָדַד, to bow the head in reverence; זָמַר (zamar), from the Hebrew song family: sing; it differs from its sibling שִׁיר, a song.",
+      "words": [
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H7812",
+          "hebrew": "שָׁחָה",
+          "translit": "shâchâh",
+          "english": "worship"
+        },
+        {
+          "strongs": "H2167",
+          "hebrew": "זָמַר",
+          "translit": "zâmar",
+          "english": "sing"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "Come, and see God’s deeds— awesome work on behalf of the children of men.",
+      "understanding": "לְכוּ וּרְאוּ מִפְעֲלוֹת אֱלֹהִים, “Come, and see God’s deeds— awesome work on behalf of the children of men.” — ‘Come and see.’ He is speaking to the peoples again now, like someone who has taken hold of your sleeve. He does not offer to prove anything by argument. He wants to show them something, and what he has to show is a piece of history. That is the way of the Bible in general. Its faith is about things that God did, in places that you could walk to, among people who had names. ‘Awesome’ is there for the second time. The WEB says that the work was ‘on behalf of’ the children of men; the Hebrew preposition is a plain one, ‘over’ or ‘towards’, and it may be that he means only that God’s dealings with human beings take your breath away. Both things turn out to be true in this psalm. The invitation has had a long life. In John’s Gospel Philip has met Jesus and tells his friend, and his friend is scornful about Nazareth, and Philip does not argue. He says, “Come and see.” (John 1:46). He was not borrowing it from here, as far as we are told. It is simply what people say when they have found something good. רָאָה (raah), from the Hebrew see family: see; it differs from its sibling נָבַט, to look intently, gaze at, regard; יָרֵא (yare), from the Hebrew fear family: awesome; it differs from its sibling אֵימָה, terror, horror; עֲלִילָה (alilah), from the Hebrew work family: work; it differs from its sibling מַעֲשֶׂה, work, deed; אָדָם (adam), from the Hebrew man family: men; it differs from its sibling אֱנוֹשׁ, man, men.",
+      "words": [
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H4659",
+          "hebrew": "מִפְעָל",
+          "translit": "miphʻâl",
+          "english": "deeds"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "awesome"
+        },
+        {
+          "strongs": "H5949",
+          "hebrew": "עֲלִילָה",
+          "translit": "ʻălîylâh",
+          "english": "work"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "men"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "He turned the sea into dry land. They went through the river on foot. There, we rejoiced in him.",
+      "understanding": "הָפַךְ יָם לְיַבָּשָׁה, “He turned the sea into dry land. They went through the river on foot. There, we rejoiced in him.” — This is what he wants them to look at. The sea was turned into dry land, and they walked. It is the crossing out of Egypt, when “The children of Israel went into the middle of the sea on the dry ground” (Exodus 14:22). ‘The river’ is most likely the Jordan, which the next generation crossed at the other end of the journey. Joshua put the two together just as this verse does (Joshua 4:23). They went ‘on foot’, and there is a kind of delight in that plain word. There were grandmothers and goats. Nobody swam. Then something strange happens in the grammar. ‘There, we rejoiced in him.’ We? It was centuries ago, or at any rate long before this man was born. But he says ‘we’, and ‘there’, as though he could point to the spot where he had stood. In Israel you were taught to speak like that about what God had done for your people. It is not a mistake about dates. It is what belonging means. Christians do the same when they sing about the cross and ask one another whether they were there. הָפַךְ (haphak), from the Hebrew return family: turned; it differs from its sibling שׁוּב, to turn back, return, come home again; יַבָּשָׁה (yabbashah), from the Hebrew earth family: dry land; it differs from its sibling חָרָבָה, dry land, dry ground; שָׂמַח (samach), from the Hebrew joy family: rejoiced; it differs from its sibling שׂוּשׂ, to be bright, cheerful.",
+      "words": [
+        {
+          "strongs": "H2015",
+          "hebrew": "הָפַךְ",
+          "translit": "hâphak",
+          "english": "turned"
+        },
+        {
+          "strongs": "H3220",
+          "hebrew": "יָם",
+          "translit": "yâm",
+          "english": "sea"
+        },
+        {
+          "strongs": "H3004",
+          "hebrew": "יַבָּשָׁה",
+          "translit": "yabbâshâh",
+          "english": "dry land"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "went"
+        },
+        {
+          "strongs": "H5104",
+          "hebrew": "נָהָר",
+          "translit": "nâhâr",
+          "english": "river"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "foot"
+        },
+        {
+          "strongs": "H8055",
+          "hebrew": "שָׂמַח",
+          "translit": "sâmach",
+          "english": "rejoiced"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "He rules by his might forever. His eyes watch the nations. Don’t let the rebellious rise up against him. Selah.",
+      "understanding": "עֵינָיו בַּגּוֹיִם תִּצְפֶּינָה, “He rules by his might forever. His eyes watch the nations. Don’t let the rebellious rise up against him. Selah.” — From something that happened once he goes on to something that is always the case. God rules, ‘forever’, and the form of the verb means that He is doing so now. The strength which held back the sea has not been put away in a museum since. Then he speaks about God’s eyes. The verb belongs to a lookout, a man on a tower who leans forward to see what is moving on the road. Here it is God’s own eyes which keep that watch, and what they are watching is the nations. It would be a frightening verse if you were planning to march on a neighbour. If you are the neighbour, you will be glad of it. The last line is a warning, and it is aimed at ‘the rebellious’. The word is used of a son who will not listen to his father and mother (Deuteronomy 21:18), and of an animal that will not take the yoke. They are told not to lift themselves up. It is the advice of someone who has seen the sea move and who would be sorry for anybody who tried his strength against that. Selah follows, for the second time, and we have a moment to think about it. מָשַׁל (mashal), from the Hebrew rule family: rules; it differs from its sibling מָלַךְ, to reign as king, to become king; גְּבוּרָה (geburah), from the Hebrew power family: might; it differs from its sibling חַיִל, force, the strength of resources and numbers; עוֹלָם (olam), from the Hebrew time family: forever; it differs from its sibling עֵת, time, season; צָפָה (tsaphah), from the Hebrew keep family: watch; it differs from its sibling שָׁמַר, to keep, to guard, to watch over; גּוֹי (goy), from the Hebrew nation family: nations; it differs from its sibling עַם, a people bound by kinship and belonging; סָרַר (sarar), from the Hebrew rebel family: rebellious; it differs from its sibling מָרָה, to be rebellious, defiant, contrary; רוּם (rum), from the Hebrew exalt family: rise up; it differs from its sibling שָׂגַב, to be set high, out of reach.",
+      "words": [
+        {
+          "strongs": "H4910",
+          "hebrew": "מָשַׁל",
+          "translit": "mâshal",
+          "english": "rules"
+        },
+        {
+          "strongs": "H1369",
+          "hebrew": "גְּבוּרָה",
+          "translit": "gᵉbûwrâh",
+          "english": "might"
+        },
+        {
+          "strongs": "H5769",
+          "hebrew": "עוֹלָם",
+          "translit": "ʻôwlâm",
+          "english": "forever"
+        },
+        {
+          "strongs": "H5869",
+          "hebrew": "עַיִן",
+          "translit": "ʻayin",
+          "english": "eyes"
+        },
+        {
+          "strongs": "H6822",
+          "hebrew": "צָפָה",
+          "translit": "tsâphâh",
+          "english": "watch"
+        },
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nations"
+        },
+        {
+          "strongs": "H5637",
+          "hebrew": "סָרַר",
+          "translit": "çârar",
+          "english": "rebellious"
+        },
+        {
+          "strongs": "H7311",
+          "hebrew": "רוּם",
+          "translit": "rûwm",
+          "english": "rise up"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "Praise our God, you peoples! Make the sound of his praise heard,",
+      "understanding": "בָּרְכוּ עַמִּים אֱלֹהֵינוּ, “Praise our God, you peoples! Make the sound of his praise heard,” — ‘Praise our God, you peoples!’ He has asked the nations to praise ‘God’, and to look at what He did for Israel, and now he says ‘our’. You might expect a fence to go up at that word: ours and not yours. He uses it the other way, as you might say to a visitor ‘come and meet our grandmother’. The verb is to bless, which people do to God by saying how good He is. The second line says that the sound of it must be heard. Psalm 65, on the page before, began with silence, and this man would hardly have quarrelled with it. There is a time for each. But when a person has been helped, and those who live near him know nothing about it, then something has gone wrong. A thing like that ought to have a sound. What follows in the next four verses is the reason why, and it is not at all what we should have picked out as a reason for making a noise. He is about to tell the nations how badly it went. בָרַךְ (barak), from the Hebrew bless family: Praise; it differs from its sibling אָרַר, to curse; עַם (am), from the Hebrew nation family: peoples; it differs from its sibling גּוֹי, a nation with its own land; שָׁמַע (shama), from the Hebrew hear family: heard; it differs from its sibling אָזַן, to give ear, to listen closely (from אֹזֶן, ear); תְּהִלָּה (tehillah), from the Hebrew praise family: praise; it differs from its sibling הָלַל, to praise, to boast of, to celebrate.",
+      "words": [
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "Praise"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "heard"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "sound"
+        },
+        {
+          "strongs": "H8416",
+          "hebrew": "תְּהִלָּה",
+          "translit": "tᵉhillâh",
+          "english": "praise"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "who preserves our life among the living, and doesn’t allow our feet to be moved.",
+      "understanding": "הַשָּׂם נַפְשֵׁנוּ בַּחַיִּים, “who preserves our life among the living, and doesn’t allow our feet to be moved.” — First the end of the story, so that we shall not be too anxious while he tells it. They are alive. In Hebrew it is ‘who has set our soul among the living’, with the same plain verb that was used in verse 2 for setting glory before Him. God had taken hold of them and set them down among those who live. It sounds as if they had been somewhere else, or very near to it. Then he speaks of feet. God did not give their foot over to slipping. On a mountain path that is the whole matter, and you do not think about your feet at all until the stones begin to go. He does not claim that they had walked well. They were kept. It is a modest thing to give thanks for, after the parting of a sea, and most of us have more to do with this kind of mercy than with the other. You are alive this morning. There were times when it might have gone differently, some that you know of and others that you never noticed. Somebody has set you here, among the living, for today. נֶפֶשׁ (nephesh), life and חַי (chay), living: two members of the Hebrew life family meet here.",
+      "words": [
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "preserves"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "life"
+        },
+        {
+          "strongs": "H2416",
+          "hebrew": "חַי",
+          "translit": "chay",
+          "english": "living"
+        },
+        {
+          "strongs": "H5414",
+          "hebrew": "נָתַן",
+          "translit": "nâthan",
+          "english": "allow"
+        },
+        {
+          "strongs": "H4132",
+          "hebrew": "מוֹט",
+          "translit": "môwṭ",
+          "english": "moved"
+        },
+        {
+          "strongs": "H7272",
+          "hebrew": "רֶגֶל",
+          "translit": "regel",
+          "english": "feet"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "For you, God, have tested us. You have refined us, as silver is refined.",
+      "understanding": "כִּי בְחַנְתָּנוּ אֱלֹהִים, “For you, God, have tested us. You have refined us, as silver is refined.” — Now he turns and speaks to God Himself: you tested us. Two words are used, both from the workshop. בָּחַן is to put something to the proof. צָרַף is to melt it, so that what does not belong there comes away. Nobody does either to a lump of clay. Silver goes into the fire because it is silver. He doesn’t say here that they were being punished. The Bible does say that about some of the nation’s troubles, but in this psalm there is not a word about it. So if you are in the fire at present, you should not let anyone tell you from this verse that God must be angry with you. It is a testimony, and it matters who is giving it. He is looking back. He speaks about himself and his own people, and he has come out. In the middle of it he might have had other words. It would be cruel to hand him this sentence while he was still burning, and we should be slow to say it to anyone else. We can say it to God about ourselves when we are ready, and that may take years. בָּחַן (bachan), tested and צָרַף (tsaraph), refined: two members of the Hebrew test family meet here.",
+      "words": [
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H974",
+          "hebrew": "בָּחַן",
+          "translit": "bâchan",
+          "english": "tested"
+        },
+        {
+          "strongs": "H6884",
+          "hebrew": "צָרַף",
+          "translit": "tsâraph",
+          "english": "refined"
+        },
+        {
+          "strongs": "H3701",
+          "hebrew": "כֶּסֶף",
+          "translit": "keçeph",
+          "english": "silver"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "You brought us into prison. You laid a burden on our backs.",
+      "understanding": "הֲבֵאתָנוּ בַמְּצוּדָה, “You brought us into prison. You laid a burden on our backs.” — ‘You brought us’, ‘you laid’, and in the next verse ‘you allowed’. He does not go round it. Whoever may have been holding the keys, he believed that God was over it, and so it was with God that he had to have it out. The word for the prison can be used of a stronghold that keeps enemies out. Here it is the other thing, a net or a hold that keeps you in, and you cannot get yourself out. מוּעָקָה, the ‘burden’, is found in this verse and nowhere else, and it means a pressing down. It was on their backs, or rather on their hips and loins, where a porter feels it. Israel had carried loads for Pharaoh (Exodus 1:11), and people singing this may well have thought of that. Is it a hard thing to say to God? It is, and he says it in a hymn of praise. He would sooner have a God who can be asked about it than believe that he had been the plaything of chance or of wicked men. He does not say that what those men did was right. A few verses back God’s eyes were on them. If you need to tell Him today, ‘you let this be put on me’, the words have been written down for you in His own book. מָצוּד (matsud), prison: here in its other sense, a net or hold one is caught in, not the Hebrew refuge family’s ‘a stronghold’.",
+      "words": [
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "brought"
+        },
+        {
+          "strongs": "H4686",
+          "hebrew": "מָצוּד",
+          "translit": "mâtsûwd",
+          "english": "prison"
+        },
+        {
+          "strongs": "H7760",
+          "hebrew": "שׂוּם",
+          "translit": "sûwm",
+          "english": "laid"
+        },
+        {
+          "strongs": "H4157",
+          "hebrew": "מוּעָקָה",
+          "translit": "mûwʻâqâh",
+          "english": "burden"
+        },
+        {
+          "strongs": "H4975",
+          "hebrew": "מֹתֶן",
+          "translit": "môthen",
+          "english": "backs"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "You allowed men to ride over our heads. We went through fire and through water, but you brought us to the place of abundance.",
+      "understanding": "בָּאנוּ בָאֵשׁ וּבַמַּיִם, “You allowed men to ride over our heads. We went through fire and through water, but you brought us to the place of abundance.” — It gets worse, and then it is over. Men rode over their heads. We may think of beaten people lying on the ground, and of chariots, or at least of someone who rode past as if they were not there. The word for ‘men’ is אֱנוֹשׁ, which is often used of human beings in their weakness, so that even the riders were only mortal. Fire and water are the two ways to be destroyed that have nothing in common, and between them they stand for everything. ‘We went through’ is the whole of what he says about how it was. Not all were spared who went into such fires, and this verse does not say that they were. Then, ‘but you brought us out’. It is the great verb of the exodus. The place to which God brings them is, in one Hebrew word, רְוָיָה, a soaking, drinking your fill, and the only other time that we find it is in ‘My cup runs over’ (Psalm 23:5). They had been through water that would have drowned them and now they have water to drink. Isaiah has the promise which goes with this: “When you pass through the waters, I will be with you” (Isaiah 43:2). He said ‘when’, and he said ‘through’. אֱנוֹשׁ (enosh), from the Hebrew man family: men; it differs from its sibling אָדָם, man, humanity, a human being.",
+      "words": [
+        {
+          "strongs": "H7392",
+          "hebrew": "רָכַב",
+          "translit": "râkab",
+          "english": "ride"
+        },
+        {
+          "strongs": "H582",
+          "hebrew": "אֱנוֹשׁ",
+          "translit": "ʼĕnôwsh",
+          "english": "men"
+        },
+        {
+          "strongs": "H7218",
+          "hebrew": "רֹאשׁ",
+          "translit": "rôʼsh",
+          "english": "heads"
+        },
+        {
+          "strongs": "H784",
+          "hebrew": "אֵשׁ",
+          "translit": "ʼêsh",
+          "english": "fire"
+        },
+        {
+          "strongs": "H4325",
+          "hebrew": "מַיִם",
+          "translit": "mayim",
+          "english": "water"
+        },
+        {
+          "strongs": "H3318",
+          "hebrew": "יָצָא",
+          "translit": "yâtsâʼ",
+          "english": "brought"
+        },
+        {
+          "strongs": "H7310",
+          "hebrew": "רְוָיָה",
+          "translit": "rᵉvâyâh",
+          "english": "abundance"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "I will come into your temple with burnt offerings. I will pay my vows to you,",
+      "understanding": "אָבוֹא בֵיתְךָ בְעוֹלוֹת, “I will come into your temple with burnt offerings. I will pay my vows to you,” — Here the ‘we’ comes to an end, and somebody steps out of the crowd by himself. ‘I will come.’ Up to now we have heard about the sea, and the nations, and all of us. Now there is one man leading an animal up the hill. Some have thought that it was a king acting for his people, and it could have been. But anybody in Israel might come with an offering, and the words fit any person who has something to be thankful for. It is good to thank God along with everybody else. Sooner or later it has to be done in the singular. The burnt offering was the one that went up in smoke completely (Leviticus 1:9). Of a thank offering the worshipper had his share to eat (Leviticus 7:15), and of this one he kept nothing back. The verb for ‘pay’ has the idea of making whole. A vow leaves something open between you and God, and to pay it is to close the gap. He cannot be buying anything, since he has already been given it. He is bringing the thanks that he said he would bring. עֹלָה (olah), from the Hebrew offering family: burnt offerings; it differs from its sibling זֶבַח, sacrifice; שָׁלַם (shalam), from the Hebrew whole family: pay; it differs from its sibling תָּמִים, whole, complete, without blemish; נֶדֶר (neder), from the Hebrew vow family: vows; it differs from its sibling נָדַר, to vow.",
+      "words": [
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "temple"
+        },
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offerings"
+        },
+        {
+          "strongs": "H7999",
+          "hebrew": "שָׁלַם",
+          "translit": "shâlam",
+          "english": "pay"
+        },
+        {
+          "strongs": "H5088",
+          "hebrew": "נֶדֶר",
+          "translit": "neder",
+          "english": "vows"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "which my lips promised, and my mouth spoke, when I was in distress.",
+      "understanding": "אֲשֶׁר פָּצוּ שְׂפָתָי, “which my lips promised, and my mouth spoke, when I was in distress.” — He remembers the night when he made the promise. The first verb is to open wide. It sounds as if his lips flew open and out it came. צַר, ‘distress’, is a narrow place, where you are squeezed. That is where vows are made. Most people have done it at some time, beside a bed in intensive care or in a car that was going much too fast, and a good number of us felt a little foolish about it afterwards. He could have said that he had not been himself, and that God would understand. He says that it was my lips and my mouth, and he owns every word. Not every such promise ought to have been made. Jephthah used the same Hebrew verb about his own rash mouth (Judges 11:35), and what came of that was dreadful; if you once promised God something wrong, He does not want it from you. Talk it over with someone wise. But much of what we said in the dark was good. We said that we should be kinder, or go to church, or ring our brother. It was perhaps the most honest hour that we ever had, and it would be a pity to be cleverer than that now. שָׂפָה (saphah), from the Hebrew language family: lips; it differs from its sibling לָשׁוֹן, tongue, language; צַר (tsar), distress: here in its other sense, a narrow place, distress, not the Hebrew enemy family’s ‘a foe, an adversary’.",
+      "words": [
+        {
+          "strongs": "H6475",
+          "hebrew": "פָּצָה",
+          "translit": "pâtsâh",
+          "english": "promised"
+        },
+        {
+          "strongs": "H8193",
+          "hebrew": "שָׂפָה",
+          "translit": "sâphâh",
+          "english": "lips"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "spoke"
+        },
+        {
+          "strongs": "H6310",
+          "hebrew": "פֶּה",
+          "translit": "peh",
+          "english": "mouth"
+        },
+        {
+          "strongs": "H6862",
+          "hebrew": "צַר",
+          "translit": "tsar",
+          "english": "distress"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "I will offer to you burnt offerings of fat animals, with the offering of rams, I will offer bulls with goats. Selah.",
+      "understanding": "עֹלוֹת מֵחִים אַעֲלֶה לָּךְ, “I will offer to you burnt offerings of fat animals, with the offering of rams, I will offer bulls with goats. Selah.” — He goes through the list like a man counting on his fingers: fat animals, rams, bulls, goats. It would have been an expensive morning. Rams and bulls were a farmer’s wealth on four legs. We may find the verse hard to enjoy, with the noise and blood of it, and some of us will hurry on to the next. It is as well to stop for a minute and see what it says about him. He is not giving God what was left over. Hebrew has a word for the smoke, קְטֹרֶת, which nearly always means incense; he thinks of all this going up as something fragrant. God did not need it. Another psalm says that every animal of the forest is His already (Psalm 50:10). But love likes to spend. Christians do not bring rams, because the one offering has been made that those could only point to. We have not been let off thankfulness, though. Hebrews has a place for “a sacrifice of praise” (Hebrews 13:15) and in the very next sentence of doing good and sharing, “for with such sacrifices God is well pleased.” (Hebrews 13:16). What would it be, for you, to bring something with fat on it. עֹלָה (olah), from the Hebrew offering family: burnt offerings; it differs from its sibling מִנְחָה, a gift, a tribute; קְטֹרֶת (qetoreth), from the Hebrew burn family: offering; it differs from its sibling קָטַר, to burn as an offering.",
+      "words": [
+        {
+          "strongs": "H5930",
+          "hebrew": "עֹלָה",
+          "translit": "ʻôlâh",
+          "english": "burnt offerings"
+        },
+        {
+          "strongs": "H4220",
+          "hebrew": "מֵחַ",
+          "translit": "mêach",
+          "english": "fat animals"
+        },
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "offer"
+        },
+        {
+          "strongs": "H7004",
+          "hebrew": "קְטֹרֶת",
+          "translit": "qᵉṭôreth",
+          "english": "offering"
+        },
+        {
+          "strongs": "H352",
+          "hebrew": "אַיִל",
+          "translit": "ʼayil",
+          "english": "rams"
+        },
+        {
+          "strongs": "H1241",
+          "hebrew": "בָּקָר",
+          "translit": "bâqâr",
+          "english": "bulls"
+        },
+        {
+          "strongs": "H6260",
+          "hebrew": "עַתּוּד",
+          "translit": "ʻattûwd",
+          "english": "goats"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "Come, and hear, all you who fear God. I will declare what he has done for my soul.",
+      "understanding": "לְכוּ שִׁמְעוּ וַאֲסַפְּרָה, “Come, and hear, all you who fear God. I will declare what he has done for my soul.” — In verse 5 he said ‘come and see’, and it was about what God did at the sea for everybody. Now he says ‘come and hear’, and it is about what He did ‘for my soul’. The two belong together. If all you have is the sea, God is a chapter of history. If all you have is your own soul, you might have imagined it. He has both, and he puts the large one first. The people whom he calls are different too. Before, it was all the earth, and now it is ‘all you who fear God’, those who will know what he is talking about. Some things can be shouted in the street, and some are better told to friends. סָפַר can mean to count as well as to tell, so we may expect him to go through it carefully. It is a surprise, after that, how little he tells. There is no account of the illness or the lawsuit or whatever it was. He says that he prayed, and that God listened. It is worth remembering when we are asked to give a testimony and are afraid that ours is not exciting enough. The interesting person in the story is the One who heard. שָׁמַע (shama), from the Hebrew hear family: hear; it differs from its sibling קָשַׁב, to listen closely, pay attention, heed; יָרֵא (yare), from the Hebrew fear family: fear; it differs from its sibling פָּחַד, to tremble, to be startled with dread; סָפַר (saphar), from the Hebrew book family: declare; it differs from its sibling סֵפֶר, a writing, document, book; עָשָׂה (asah), from the Hebrew create family: done; it differs from its sibling בָּרָא, to create; נֶפֶשׁ (nephesh), from the Hebrew life family: soul; it differs from its sibling חַי, living, with life in it.",
+      "words": [
+        {
+          "strongs": "H3212",
+          "hebrew": "יָלַךְ",
+          "translit": "yâlak",
+          "english": "Come"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "hear"
+        },
+        {
+          "strongs": "H3373",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "fear"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5608",
+          "hebrew": "סָפַר",
+          "translit": "çâphar",
+          "english": "declare"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "done"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "I cried to him with my mouth. He was extolled with my tongue.",
+      "understanding": "אֵלָיו פִּי קָרָאתִי, “I cried to him with my mouth. He was extolled with my tongue.” — ‘To him, with my mouth, I called.’ He is telling his friends now, so God is ‘he’ again. Then there is a phrase that is lovely in Hebrew and cannot quite be got into English: praise was ‘under my tongue’. The WEB has ‘with my tongue’. In other places what is under the tongue is mischief (Psalm 10:7), or something sweet that a man is keeping there so as to go on tasting it (Job 20:12). So while he was crying out for help there was something else in his mouth, just beneath, ready to come up. He was calling and praising in one breath. We are inclined to do these in order, to ask first, and wait, and give thanks when we have seen the result. He did not wait. It could be that he knew God well enough to be sure of Him beforehand. It could also be that praise is simply what happens to a cry when you go on with it for long enough in the right direction. A cry and a song use the same mouth. If at present you can only manage the first, the other may be there under your tongue, and you have not lost it. לָשׁוֹן (lashon), from the Hebrew language family: tongue; it differs from its sibling שָׂפָה, lip, and so speech, language.",
+      "words": [
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "cried"
+        },
+        {
+          "strongs": "H6310",
+          "hebrew": "פֶּה",
+          "translit": "peh",
+          "english": "mouth"
+        },
+        {
+          "strongs": "H7318",
+          "hebrew": "רוֹמָם",
+          "translit": "rôwmâm",
+          "english": "extolled"
+        },
+        {
+          "strongs": "H3956",
+          "hebrew": "לָשׁוֹן",
+          "translit": "lâshôwn",
+          "english": "tongue"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "If I cherished sin in my heart, the Lord wouldn’t have listened.",
+      "understanding": "אָוֶן אִם רָאִיתִי בְלִבִּי, “If I cherished sin in my heart, the Lord wouldn’t have listened.” — This verse has lain like a stone on many tender people, and it needs to be read slowly. The verb is ‘to see’. If I had looked at wickedness in my heart, and gone on looking, with liking, if I had known that it was there and made it comfortable, then the Lord would not have listened. It is about the person who asks God for help while he keeps a bargain with evil in a back room and has no intention of ending it. Proverbs is as strict: “He who turns away his ear from hearing the law, even his prayer is an abomination.” (Proverbs 28:9). It is not about having sinned. If it were, nobody’s prayer would ever have been heard. And it is not about the thought that comes to you unasked and makes you ashamed; you do not cherish what you are fighting. Above all, it does not say that when a prayer seems to go unanswered there must be some hidden sin behind it. He is talking about his own heart and no one else’s. Psalm 88 is the prayer of a man who called every day and was left in the dark, and it names no sin of his to explain it. If there is something that you have been cherishing, bring it out. If you have looked and found nothing, then stop digging. אָוֶן (aven), from the Hebrew evil family: sin; it differs from its sibling רַע, bad, evil; רָאָה (raah), from the Hebrew see family: cherished; it differs from its sibling נָבַט, to look intently, gaze at, regard; לֵב (leb), from the Hebrew heart family: heart; it differs from its sibling לֵבָב, the heart (fuller form): the same inner person; שָׁמַע (shama), from the Hebrew hear family: listened; it differs from its sibling קָשַׁב, to listen closely, pay attention, heed.",
+      "words": [
+        {
+          "strongs": "H205",
+          "hebrew": "אָוֶן",
+          "translit": "ʼâven",
+          "english": "sin"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "cherished"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listened"
+        },
+        {
+          "strongs": "H136",
+          "hebrew": "אֲדֹנָי",
+          "translit": "ʼĂdônây",
+          "english": "Lord"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "But most certainly, God has listened. He has heard the voice of my prayer.",
+      "understanding": "אָכֵן שָׁמַע אֱלֹהִים, “But most certainly, God has listened. He has heard the voice of my prayer.” — ‘But most certainly.’ It is one short word in Hebrew, and it is what people say when they find out how things really are. Jacob said it when he woke up at Bethel: “Surely Yahweh is in this place, and I didn’t know it.” (Genesis 28:16). There had been an ‘if’ in the last verse and a cold possibility behind it, and he walks out from under it into the open. God has heard. How did he know? He does not say, ‘because I was good enough’. What he had been through had come to an end, he had been brought out, and it seems that he took that for his answer. Others have been heard and have had to wait much longer to know it. He says it twice over, and the second verb is stronger than the first. קָשַׁב is to give your whole attention, as an animal pricks up its ears. We all know the difference between being heard by someone who goes on reading the paper and being heard by someone who puts it down. That is what he wants his friends to know about God. All those riders had gone over his head and had not listened. And in heaven Somebody was leaning forward so as not to miss a word. שָׁמַע (shama), listened and קָשַׁב (qashab), heard: two members of the Hebrew hear family meet here; תְּפִלָּה (tephillah), from the Hebrew pray family: prayer; it differs from its sibling פָּלַל, to pray, to intercede.",
+      "words": [
+        {
+          "strongs": "H403",
+          "hebrew": "אָכֵן",
+          "translit": "ʼâkên",
+          "english": "certainly"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listened"
+        },
+        {
+          "strongs": "H7181",
+          "hebrew": "קָשַׁב",
+          "translit": "qâshab",
+          "english": "heard"
+        },
+        {
+          "strongs": "H6963",
+          "hebrew": "קוֹל",
+          "translit": "qôwl",
+          "english": "voice"
+        },
+        {
+          "strongs": "H8605",
+          "hebrew": "תְּפִלָּה",
+          "translit": "tᵉphillâh",
+          "english": "prayer"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "Blessed be God, who has not turned away my prayer, nor his loving kindness from me.",
+      "understanding": "לֹא הֵסִיר תְּפִלָּתִי וְחַסְדּוֹ מֵאִתִּי, “Blessed be God, who has not turned away my prayer, nor his loving kindness from me.” — He finishes as he told the nations to begin, by blessing God. And he has two things in his hand, held together by one verb. God has not turned away ‘my prayer’, and He has not turned away ‘his loving kindness’. One went up and the other came down, and neither of them was stopped on the way. He might have mentioned that he was well again, or free, or rich. It seems that when he looked back over the whole affair, that was what stood out, that he had been listened to and loved all the way through it. The Hebrew ends on ‘from me’. The psalm opened with ‘all the earth’, and it has come down in twenty verses to one person who cannot get over it. We should like to be told what became of him after that. I expect that he had other troubles, for people do. But he had found out something in the fire which would still be true when they came. Whoever he was, he has been saying it to the rest of us ever since. בָרַךְ (barak), from the Hebrew bless family: Blessed; it differs from its sibling קָלַל, to treat lightly, to treat with contempt; סוּר (sur), from the Hebrew return family: turned away; it differs from its sibling שׁוּב, to turn back, return, come home again; תְּפִלָּה (tephillah), from the Hebrew pray family: prayer; it differs from its sibling תַּחֲנוּן, pleas for favour, supplications; חֵסֵד (chesed), from the Hebrew love family: loving kindness; it differs from its sibling רַחַם, compassion, tender mercy.",
+      "words": [
+        {
+          "strongs": "H1288",
+          "hebrew": "בָרַךְ",
+          "translit": "bârak",
+          "english": "Blessed"
+        },
+        {
+          "strongs": "H430",
+          "hebrew": "אֱלֹהִים",
+          "translit": "ʼĕlôhîym",
+          "english": "God"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "turned away"
+        },
+        {
+          "strongs": "H8605",
+          "hebrew": "תְּפִלָּה",
+          "translit": "tᵉphillâh",
+          "english": "prayer"
+        },
+        {
+          "strongs": "H2617",
+          "hebrew": "חֵסֵד",
+          "translit": "chêçêd",
+          "english": "loving kindness"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Footprints on the Sea Bed",
+      "verseRef": "v. 5-6",
+      "image": "Wet sand, ribbed as the tide leaves it, with a wall of dark water on each side. There are the marks of sandals, and of bare feet, and of a donkey, and the thin line of a wheel. A child has stopped to pick up a shell. Somebody is calling to her to come along.",
+      "meaning": "Nobody in that crowd had planned to walk there. The psalmist takes the nations by the sleeve to look at these footprints, and then he looks down and says that some of them are his."
+    },
+    {
+      "title": "The Refiner’s Bench",
+      "verseRef": "v. 10",
+      "image": "The silver has gone soft and has begun to shine, and a grey scum is moving on the top. The man at the furnace has not gone off for his dinner. He sits quite close, with his face red in the light, and his eyes stay on the crucible.",
+      "meaning": "We cannot see much from inside the pot. It is hot, and we do not know how long it will be. What the picture can tell us is that he would not have put something there which he did not value, and that he has not left the room."
+    },
+    {
+      "title": "Out on the Other Side",
+      "verseRef": "v. 11-12",
+      "image": "They come up out of a ravine, black with smoke and wet to the skin, some of them holding on to others. Then the ground levels. There is grass, and a spring that runs over its stone basin. No one speaks. An old man gets down on his knees and puts his whole face in the water.",
+      "meaning": "This is the soaking place, the word that is used of the cup in Psalm 23. They don’t explain the ravine. They drink. Some who are reading this are not up there yet, and the picture is of what lies ahead."
+    },
+    {
+      "title": "One Man, One Rope",
+      "verseRef": "v. 13-16",
+      "image": "He is climbing the temple hill with a ram that does not wish to come. He has clean clothes on, and there is a scar that you would not notice unless you knew. At the top he will say what he came to say. After that he means to sit down in the shade with anyone who has time, and tell them.",
+      "meaning": "He promised this on a night when he had nothing to promise with. No one would have known if he had stayed at home. He has come to close the gap between what he said and what he did."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "All the Earth (v. 1-4)",
+        "body": "The world is called to shout, sing and speak to God about His awesome deeds."
+      },
+      {
+        "label": "Come and See (v. 5-7)",
+        "body": "The sea made dry land, the river crossed on foot, and a rule that has not ended."
+      },
+      {
+        "label": "The Fire (v. 8-12)",
+        "body": "The peoples are to praise the God who tested His own like silver and brought them through to abundance."
+      },
+      {
+        "label": "The Vow (v. 13-15)",
+        "body": "One worshipper comes with the offerings that he promised in distress."
+      },
+      {
+        "label": "Come and Hear (v. 16-19)",
+        "body": "He tells those who fear God that he cried out with a sincere heart, and was heard."
+      },
+      {
+        "label": "The Blessing (v. 20)",
+        "body": "Neither his prayer nor God’s love was turned away."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "From All the Earth to Me",
+        "paragraphs": [
+          "The psalm is built like a funnel. It starts with every person on earth, and goes on to one nation at the edge of the sea. Then we hear of a company of people who had been through the fire together, and then there is one worshipper with his ram. At the narrow end you hear a single voice saying ‘my soul’, ‘my mouth’, ‘my heart’, ‘my prayer’. You could also read it from the other direction. One man’s prayer was heard, and when he had thought about it, he found that he had to go out and tell the world.",
+          "That is how testimony works when it is healthy. He does not separate what God did for him from what God did at the Red Sea. His own rescue is one more small crossing, and he knows whom he is dealing with because of the great one. If you should ever lose hold of your own story, because the feelings have gone or the facts are disputed, the large story still stands and you are inside it. ‘There, we rejoiced in him.’",
+          "There is an opposite lack. Some people know the great story very well, and could draw you the map of the exodus, and they have never been able to say ‘for my soul’. The psalmist would like to have a word with them. There is a sentence that only you can finish: come and hear what God has done for me."
+        ]
+      },
+      {
+        "heading": "You Brought Us Into It, and You Brought Us Out",
+        "paragraphs": [
+          "Five times in verses 10 to 12 he says to God that He did it. You tested, you refined, you brought us into prison, you laid the burden on, you let men ride over us. The sixth time it is ‘you brought us out’. We may wish that he had put it more gently. But try leaving the first five out, and you will see what happens to the last. If God had nothing to do with their being there, then He came along late and did what He could. The writer believes in a God who was in it from the start.",
+          "It must not be used to call evil good. The men who rode over them were guilty of what they did. Nor does it mean that you must thank God for the thing itself, for the cancer or the cell or the hand that struck you. This psalm never does. It gives thanks for being kept, and for being brought through, and for being heard. And if a person is hurting you now, the lesson is not that you should stay under him in order to be refined. God’s last word in the matter was ‘out’.",
+          "Were all of them brought out? He says ‘us’, and there must have been some whom he had known who were not there to sing. The Bible is honest about that. In one chapter it tells of those who passed through the sea by faith (Hebrews 11:29) and of others who were tortured and not delivered, and who looked for “a better resurrection” (Hebrews 11:35). There is an abundance on the far side of death too. We are not promised that we shall all see it on this one."
+        ]
+      },
+      {
+        "heading": "A Heart That Is Not Hiding Anything",
+        "paragraphs": [
+          "Near the end, just when he is about to say that God heard him, he stops and speaks of what would have prevented it. He knows of no charm by which God can be made to listen. If he had come with offerings in his hands and an evil that he was fond of in his heart, all those rams would have been no use. Samuel had said so to a king who brought the best of the flock with a disobedient heart: “to obey is better than sacrifice, and to listen than the fat of rams.” (1 Samuel 15:22).",
+          "This has been good news to some people and torment to others. It is good news if you have been doing something in secret and have wondered why your prayers have gone wooden. You need not try to pray harder. You can open the door and let the thing be seen, and the promise is that “If we confess our sins, he is faithful and righteous to forgive us the sins” (1 John 1:9). But if you are the sort who wakes at night and searches yourself again for the sin that must have caused your child’s illness, this verse is not addressed to you. Jesus had nothing at all in His heart that He should not have had. He asked for the cup to pass, and it did not pass (Matthew 26:42). He was heard (Hebrews 5:7), and He was still given it to drink."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: More Precious Than Gold",
+      "paragraphs": [
+        "Peter wrote to Christians scattered through what is now Turkey who were having a bad time. They have been put to grief in various trials, he says, so “that the proof of your faith, which is more precious than gold that perishes even though it is tested by fire, may be found to result in praise, glory, and honor at the revelation of Jesus Christ” (1 Peter 1:7). He doesn’t name this psalm. But he has gone to the same workshop for his picture, and it is noticeable what he does there. He says that they have been put to grief, and he lets that stand. He puts in ‘if need be’ and ‘for a little while’ (1 Peter 1:6). He never says that he knows what the need was. And he says that the thing which is being tested is worth more than the gold. The fire is not there to find out if God will have you. It was He who gave you the faith, and its worth will be seen by everybody one day, and by you as well, perhaps for the first time.",
+        "The psalmist had come out when he wrote his verse. Peter’s readers were still in it, and he does not tell them that they will be out by the spring. They have something that the psalmist did not have. They have been born again “to a living hope through the resurrection of Jesus Christ from the dead” (1 Peter 1:3). There was One who went through the fire and the water before them. Men rode over Him. A burden was laid on His back. He prayed with nothing hidden in His heart, and when He was cursed He did not curse back, “but committed himself to him who judges righteously.” (1 Peter 2:23). And God brought Him out. That is why the end of this story is no longer in doubt for anybody who belongs to Him, even if the middle of it is very dark."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "submit",
+      "hebrew": "כָּחַשׁ",
+      "translit": "kâchash",
+      "strongs": "H3584",
+      "verses": "v. 3",
+      "insight": "Strong's: “to be untrue, in word (to lie, feign, disown) or deed (to disappoint, fail, cringe)” כָּחַשׁ (kachash), from the Hebrew deceive family: submit; it differs from its sibling שָׁקַר, to deal falsely, to deceive. Usually it is a word for untruth. Joshua set up a stone to be a witness against Israel “lest you deny your God” (Joshua 24:27), and it is this verb. But when it is used of beaten enemies it means that they come cringing and make a show of obedience. Moses’ last blessing has it like that, “Your enemies will submit themselves to you.” (Deuteronomy 33:29), and so has Psalm 18:44. So it is a bow with nothing behind it. God’s power can get that out of anyone. The psalm goes on to tell of a man who had been through God’s fire and might have come out of it cringing. He came out singing, and with a ram."
+    },
+    {
+      "english": "dry land",
+      "hebrew": "יַבָּשָׁה",
+      "translit": "yabbâshâh",
+      "strongs": "H3004",
+      "verses": "v. 6",
+      "insight": "Strong's: “dry ground” יַבָּשָׁה (yabbashah), from the Hebrew earth family: dry land; it differs from its sibling חָרָבָה, dry land, dry ground. It is first heard on the third day, when God told the waters to draw back, “and let the dry land appear” (Genesis 1:9). Then it is under Israel’s feet in the sea (Exodus 14:22) and again in the Jordan (Joshua 4:22), and it is where the fish puts Jonah down (Jonah 2:10). Every time there has been too much water, and God makes a place where a person can stand. When He saves, He does over again what He did in the beginning. You may not be able to see any ground at present. Neither could they, the evening before."
+    },
+    {
+      "english": "abundance",
+      "hebrew": "רְוָיָה",
+      "translit": "rᵉvâyâh",
+      "strongs": "H7310",
+      "verses": "v. 12",
+      "insight": "Strong's: “satisfaction” Twice in the whole Old Testament, once here and once in the house of the Shepherd: “My cup runs over.” (Psalm 23:5). It is made from the verb for being soaked, which we met in Psalm 65:10, where the furrows were drenched. So it does not mean riches. It means that you were parched and now you have had as much as you can hold. In Psalm 23 the cup is filled while the enemies are still looking on, and in this psalm it comes after they have ridden over you. The same God gives it at both times, and there is nothing to show that He measures it out more carefully at one than at the other."
+    },
+    {
+      "english": "burnt offerings",
+      "hebrew": "עֹלָה",
+      "translit": "ʻôlâh",
+      "strongs": "H5930",
+      "verses": "v. 13, 15",
+      "insight": "Strong's: “a step or (collectively, stairs, as ascending); usually a holocaust (as going up in smoke)” עֹלָה (olah), from the Hebrew offering family: burnt offerings; it differs from its sibling זֶבַח, sacrifice. The word is from the verb ‘to go up’, and verse 15 has them side by side, as if to say ‘I will send up what goes up’. Everything was given to the fire; the priest was to burn all of it on the altar (Leviticus 1:9). Abraham was asked for one on Moriah, and it was Isaac (Genesis 22:2), and God gave him a ram in the boy’s place. This man too was put into the fire, and he has come out, and he brings a ram. He knows what it means to have had someone else go up in the smoke. We know it better than he did."
+    },
+    {
+      "english": "heard",
+      "hebrew": "קָשַׁב",
+      "translit": "qâshab",
+      "strongs": "H7181",
+      "verses": "v. 19",
+      "insight": "Strong's: “to prick up the ears, i.e. hearken” קָשַׁב (qashab), from the Hebrew hear family: heard; it differs from its sibling שָׁמַע, to hear, listen, obey. To listen with your ears up. Isaiah uses it for a lookout who is told to listen “diligently with great attentiveness” (Isaiah 21:7). On Carmel the prophets of Baal called and called, and the story says that “there was no voice, no answer, and nobody paid attention.” (1 Kings 18:29), and the last words of that have the noun from this root. A great many people are afraid that this is how it is with prayer, that you may call as long as you like and there is nobody up there with his head turned. The psalmist had wondered too, perhaps. He sets down what he found: ‘most certainly’."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "The psalm asks people to come and see, and then to come and hear. The Spirit may be asking the same of you: to look again at something God did, and to listen to what your own heart has been saying in the background.",
+    "items": [
+      {
+        "title": "Two Ways to Kneel",
+        "body": "Verse 3 has people bowing who don’t mean it, and in verse 4 there are others who bow and sing. From the outside they might be hard to tell apart. You may have obeyed God for years in the way that one obeys a policeman. The Spirit was given so that we should not be slaves again to fear (Romans 8:15). Where in your life do you do what God says and resent it? What are you afraid that He would do if you told Him so? What have you seen of Him that could turn that into a song?"
+      },
+      {
+        "title": "Speaking of the Fire",
+        "body": "Between ‘it was nothing’ and ‘it destroyed me’ there is the sentence of verse 12, ‘We went through’. It took this man some time to be able to say it, and more to say ‘you’ to God about it. You need not hurry. Which part of what happened to you have you never yet said to Him in so many words? Is there a ‘you let’ that you have been too polite to mention? And can you see, anywhere, even one cup of water on the far side?"
+      },
+      {
+        "title": "What Is in the Back Room?",
+        "body": "He had looked into his heart, and was able to say that he was not keeping anything there on purpose. If you ask the Spirit to look with you, He is truthful and He is kind, and He generally points at one thing. A vague sense of being bad all through does not come from Him. Is there one definite thing that you would rather God did not bring up? What do you get from it, that you have been unwilling to let it go? If nothing comes to light, are you able to believe that, and to pray like someone who is heard?"
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Who Would Come and Hear?",
+        "body": "Name two people who fear God and to whom you could tell what He has done for you. Have you told them? If not, what has stopped you: that it is too small, or too private, or that you have not finished being angry about it?"
+      },
+      {
+        "title": "‘We’ and ‘I’",
+        "body": "Listen to your prayers for a few days. Do you always say ‘we’, so that nobody could tell what you yourself were asking for? Or do you always say ‘I’, as if nobody else had ever crossed the sea? Which of the two would be harder for you to begin saying?"
+      },
+      {
+        "title": "Fat Ones or Thin Ones",
+        "body": "He brought good animals. Think of what you have given to God this month in time and in money. Was any of it something that you would have enjoyed keeping?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "Twelve Stones in a Jar",
+        "body": "Collect twelve small stones and put them in a jar where people will see it. On a slip of paper beside each one write a time when God brought you, or your family, or His people, through something: begin with the Red Sea, put the empty tomb in the middle, and end with the most recent. Do it over several days. If you cannot find twelve of your own, borrow some from an older Christian and ask for the story that goes with them. When a child or a visitor asks what the stones are for, you have your chance."
+      },
+      {
+        "title": "Keep the Appointment",
+        "body": "Recall a night when you were really frightened, and what you said to God in it. If there was a promise in it, and it was a good one, get out the calendar and write down the day on which you are going to keep it, and tell somebody, so that you will have to go. If you made none, bring Him a thank offering all the same: something good, that costs you a little, given to a person who is in the fire at the moment. Take it to them yourself. Do not explain their trouble to them. Stay for a while, and listen with your ears up."
+      }
+    ]
+  },
+  "prayerReflection": "“God, how awesome are Your deeds. I was not at the sea, and yet I was, for those are my people and You are my God. You rule still, and Your eyes are on the nations tonight. You have set me among the living. I want to tell You about the fire. You tested us. You let the weight be put on my back, and there were people who rode over me and did not look down. I do not understand all of it, and I have not always been able to speak to You about it. But I went through, and You were there, and You brought me out to where there was water. For those who are still in it I ask You to sit close to the furnace and not to look away. I remember what I said to You when I was in distress. I am coming to keep my promise, and I do not want to bring You something thin. Look into my heart. If there is anything that I have been cherishing there, show me, and I will let it go. If there is not, then give me peace. You have listened to me. You put down everything else, and You heard my voice. Lord Jesus, You went through fire and through water for my sake, and nothing was hidden in Your heart. Blessed be God, who has not turned away my prayer, nor His love from me. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "‘What Do These Stones Mean?’",
+      "ref": "Joshua 4:19-24",
+      "relatedVerses": "v. 5-6, 16",
+      "summary": "When Israel had crossed the Jordan on dry ground, Joshua had twelve stones taken out of the river bed and set up at Gilgal. They were there to make children ask questions. Their fathers were to say that Yahweh had dried up the river, just as He had dried up the sea ‘before us’, though those fathers had been young or not yet born when that happened. It was done for Israel, and also so “that all the peoples of the earth may know that Yahweh’s hand is mighty” (Joshua 4:24). That is the whole plan of this psalm, sea and river and all the earth, done in stone."
+    },
+    {
+      "title": "Hannah Keeps Her Word",
+      "ref": "1 Samuel 1:24-28",
+      "relatedVerses": "v. 13-14, 19",
+      "summary": "Hannah had promised, in bitter tears, that if God gave her a son she would give him back. He was born, and she nursed him until he was weaned, and nobody would have been surprised if she had found a reason to keep him a little longer. She went up to Shiloh with the boy, three bulls, flour and wine. She found the priest who had once taken her for a drunk, and told him who she was: “I prayed for this child; and Yahweh has given me my petition which I asked of him.” (1 Samuel 1:27). There is a testimony, an offering and a vow paid, all in one short visit. The next thing we hear from her is a prayer that is almost a song."
+    }
+  ]
+}

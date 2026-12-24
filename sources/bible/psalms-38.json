@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 38,
+      "verse": 0,
+      "text": "A Psalm by David, for a memorial."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 38,
       "verse": 1,
       "text": "Yahweh, don’t rebuke me in your wrath,\nneither chasten me in your hot displeasure."
     },

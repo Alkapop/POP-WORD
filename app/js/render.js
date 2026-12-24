@@ -67,7 +67,7 @@ window.POPRender = (function () {
         var docs = bookDocKeys(b);
         var done = docs.filter(function (k) { return progress[b.id + ':' + k]; }).length;
         h += '<button class="book-card reveal ' + (b.available ? '' : 'locked') + '" style="transition-delay:' + Math.min(i * 45, 400) + 'ms" data-book="' + b.id + '" ' + attrs(b, progress) + ' ' + (b.available ? '' : 'disabled') + '>';
-        h += '<div class="book-num">Book ' + b.order + ' · ' + b.chapters + ' chapter' + (b.chapters === 1 ? '' : 's') + '</div>';
+        h += '<div class="book-num">Book ' + b.order + ' · ' + count(b) + '</div>';
         h += '<h3>' + esc(b.name) + '</h3>';
         h += '<div class="book-tag">' + esc(b.tagline) + '</div>';
         h += '<div class="book-meta"><span>' + (b.available ? (done === docs.length ? '<span class="meta-ico">' + ico('check') + '</span> Mastered' : done + ' / ' + docs.length + ' walked') : 'Coming soon') + '</span>';
@@ -120,7 +120,7 @@ window.POPRender = (function () {
       h += '<div class="scroll-list">';
       books.forEach(function (b, i) {
         var d = 'style="--i:' + i + '"';
-        var ch = b.chapters + ' chapter' + (b.chapters === 1 ? '' : 's');
+        var ch = count(b);
         if (b.available) {
           var docs = bookDocKeys(b);
           var done = docs.filter(function (k) { return progress[b.id + ':' + k]; }).length;
@@ -147,6 +147,13 @@ window.POPRender = (function () {
     return h;
   }
 
+  /* ‘50 chapters’, ‘150 psalms’ */
+  function count(b) { return b.chapters + ' ' + POP.unit(b.id).toLowerCase() + (b.chapters === 1 ? '' : 's'); }
+  /* the heading of the part a chapter begins (the five Books of Psalms), or '' */
+  function partAt(b, i) {
+    var p = (b.parts || []).filter(function (x) { return x[0] === i; })[0];
+    return p ? p[1] : '';
+  }
   function bookDocKeys(b) {
     var keys = ['intro'];
     for (var i = 1; i <= b.chapters; i++) keys.push(String(i));
@@ -171,8 +178,8 @@ window.POPRender = (function () {
     for (var i = 1; i <= book.chapters; i++) {
       var ch = content && content.chapters ? content.chapters[i - 1] : null;
       stations.push({
-        key: String(i), kind: 'Chapter ' + i,
-        title: ch ? ch.chapterTitle : 'Chapter ' + i,
+        key: String(i), kind: POP.unit(book.id) + ' ' + i, part: partAt(book, i),
+        title: ch ? ch.chapterTitle : POP.unit(book.id) + ' ' + i,
         sub: ch ? '“' + unq(ch.themeTitle) + '”' : ''
       });
     }
@@ -184,7 +191,8 @@ window.POPRender = (function () {
     stations.forEach(function (s, i) {
       var done = progress[book.id + ':' + s.key];
       var node = s.key === 'intro' ? ico('spark') : (s.key === 'review' ? ico('crown') : s.key);
-      h += '<button class="station reveal ' + (done ? 'done' : '') + '" style="transition-delay:' + (i * 70) + 'ms" data-doc="' + s.key + '">';
+      if (s.part) h += '<h2 class="path-part">' + esc(s.part) + '</h2>';
+      h += '<button class="station reveal ' + (done ? 'done' : '') + '" style="transition-delay:' + (i < 8 ? i * 70 : 0) + 'ms" data-doc="' + s.key + '">';
       h += '<span class="station-node">' + node + '</span>';
       h += '<span class="station-body"><span class="station-kind">' + esc(s.kind) + (done ? ' · walked' : '') + '</span>';
       h += '<h3>' + esc(s.title) + '</h3>';
@@ -245,18 +253,19 @@ window.POPRender = (function () {
 
   /* ── Chapter Study ────────────────────────────────────────── */
   function chapter(d, opts) {
-    var h = '';
-    h += '<div class="rise"><h1 class="doc-title">' + tt('bookOpen', esc(d.book) + ' Chapter ' + d.chapter + ' — ' + esc(d.chapterTitle)) + '</h1>';
-    h += '<div class="doc-kind">Chapter Study</div></div>';
+    var h = '', psalm = d.book === 'Psalms';
+    h += '<div class="rise"><h1 class="doc-title">' + tt('bookOpen', (psalm ? 'Psalm ' : esc(d.book) + ' Chapter ') + d.chapter + ' — ' + esc(d.chapterTitle)) + '</h1>';
+    h += '<div class="doc-kind">' + (psalm ? 'Psalm' : 'Chapter') + ' Study</div></div>';
     var i = 0;
 
     h += section(++i, hd('target', 'Theme Title'), '<p class="lead-cap" style="font-size:1.25em;font-style:italic">“' + esc(unq(d.themeTitle)) + '”</p>');
 
     var sv = '<div class="scripture-frame">';
     (d.scripture || []).forEach(function (v) {
-      sv += '<button class="verse" data-verse="' + v.v + '"><span class="vnum">' + v.v + '</span>' + nl(v.text) + '</button>';
+      if (d.headings && d.headings[v.v]) sv += '<h3 class="stanza-head">' + esc(d.headings[v.v]) + '</h3>';
+      sv += '<button class="verse' + (v.v ? '' : ' psalm-title') + '" data-verse="' + v.v + '">' + (v.v ? '<span class="vnum">' + v.v + '</span>' : '') + nl(v.text) + '</button>';
       sv += '<div class="verse-x" data-verse-x="' + v.v + '"><div class="verse-x-inner">';
-      sv += '<span class="u-label">Understanding · v. ' + v.v + '</span>' + nl(v.understanding);
+      sv += '<span class="u-label">Understanding · ' + (v.v ? 'v. ' + v.v : 'the title') + '</span>' + nl(v.understanding);
       if (v.words && v.words.length) {
         sv += '<div class="word-chips">' + v.words.map(function (w) {
           return '<button class="chip" data-strongs="' + esc(w.strongs) + '" data-en="' + esc(w.english || '') + '"><span class="heb">' + esc(w.hebrew) + '</span><span>' + esc(w.translit) + '</span><span class="strong-id">' + esc(w.strongs) + '</span></button>';
@@ -265,7 +274,7 @@ window.POPRender = (function () {
       sv += '</div></div>';
     });
     sv += '</div><p class="lex-note" style="text-align:center;margin-top:0.7rem;font-style:italic;color:var(--ink-faint);font-size:0.82rem">Tap any verse to open its understanding. Tap a Greek, Hebrew or Aramaic word to see its meaning, its word family, and everywhere it is used.</p>';
-    h += section(++i, hd('scroll', 'Full Scripture — ' + esc(d.book) + ' ' + d.chapter + ' (Focus Study Translation)'), sv);
+    h += section(++i, hd('scroll', 'Full Scripture — ' + (psalm ? 'Psalm' : esc(d.book)) + ' ' + d.chapter + ' (Focus Study Translation)'), sv);
 
     h += section(++i, hd('eye', 'Visual Meditations (Clarifying the Imagery)'),
       (d.visualMeditations || []).map(function (m) {
@@ -415,7 +424,7 @@ window.POPRender = (function () {
   function verseBlock(key, ctx) {
     var v = findVerse(ctx.book, ctx.ch, ctx.v);
     if (!v) return '';
-    var h = '<div class="ws-block ws-verse"><span class="ws-label">In this verse · ' + esc(bookName(ctx.book)) + ' ' + esc(ctx.ch) + ':' + esc(ctx.v) + '</span>';
+    var h = '<div class="ws-block ws-verse"><span class="ws-label">In this verse · ' + esc(POP.place(ctx.book, ctx.ch, ctx.v)) + '</span>';
     if (ctx.en) h += '<div class="ws-rendered">Translated here as <b>‘' + esc(ctx.en) + '’</b></div>';
     h += '<p class="ws-text">' + markText(v.text, ctx.en) + '</p>';
     families(key).forEach(function (f) {
@@ -446,7 +455,7 @@ window.POPRender = (function () {
           '<span class="strong-id">' + esc(m.strongs) + '</span>' + (me ? '<span class="ws-here">this word</span>' : '') + '</span>' +
           '<span class="ws-m-sense">' + esc(m.sense) + '</span>' +
           (m.cousin ? '<span class="ws-m-cousin">Hebrew cousin: <span class="heb">' + esc(m.cousin.lemma) + '</span> ‘' + esc(m.cousin.gloss) + '’</span>' : '') +
-          '<span class="ws-m-anchor"><b>' + esc(m.anchor) + '</b>' + (m.text ? ' — ' + markText(m.text, m.en) : '') + '</span></button>';
+          '<span class="ws-m-anchor"><b>' + esc(m.anchor).replace(/:0$/, ', title') + '</b>' + (m.text ? ' — ' + markText(m.text, m.en) : '') + '</span></button>';
       }).join('');
       return h + '</div>';
     }).join('');
@@ -473,7 +482,7 @@ window.POPRender = (function () {
       .map(function (r) { return '<span class="ws-render">‘' + esc(r) + '’ <i>' + counts[r] + '</i></span>'; }).join('') + '</div>';
     h += '<div class="ws-occ">' + list.map(function (o, i) {
       return '<button class="ws-ref' + (isHere(o) ? ' here' : '') + (i >= 12 ? ' extra' : '') + '" data-jump="#/read/' + esc(o.book) + '/' + o.ch + '/' + esc(o.v) + '">' +
-        '<span>' + esc(o.name) + ' ' + o.ch + ':' + esc(o.v) + '</span><span class="ws-ref-en">‘' + esc(o.en) + '’</span></button>';
+        '<span>' + esc(POP.place(o.book, o.ch, o.v)) + '</span><span class="ws-ref-en">‘' + esc(o.en) + '’</span></button>';
     }).join('') + '</div>';
     if (list.length > 12) h += '<button class="ws-more" data-more="1">Show all ' + list.length + '</button>';
     h += '<p class="lex-note">Counts the places this word is tagged in these studies, not every occurrence in the Bible. Tap a reference to open that verse.</p>';

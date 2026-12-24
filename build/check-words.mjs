@@ -18,6 +18,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadDict } from './notes.mjs';
+import { OT, hebrewBook } from './hebrew.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -27,12 +28,6 @@ const TEXTS = args.splice(at, 2)[1];
 const show = args.includes('--show');
 const books = args.filter(a => a !== '--show');
 
-const OT = { genesis: 'Gen', exodus: 'Exod', leviticus: 'Lev', numbers: 'Num', deuteronomy: 'Deut', joshua: 'Josh',
-  judges: 'Judg', ruth: 'Ruth', '1samuel': '1Sam', '2samuel': '2Sam', '1kings': '1Kgs', '2kings': '2Kgs',
-  '1chronicles': '1Chr', '2chronicles': '2Chr', ezra: 'Ezra', nehemiah: 'Neh', esther: 'Esth', job: 'Job', psalms: 'Ps', psalm: 'Ps',
-  proverbs: 'Prov', ecclesiastes: 'Eccl', songofsolomon: 'Song', isaiah: 'Isa', jeremiah: 'Jer', lamentations: 'Lam', ezekiel: 'Ezek',
-  daniel: 'Dan', hosea: 'Hos', joel: 'Joel', amos: 'Amos', obadiah: 'Obad', jonah: 'Jonah', micah: 'Mic', nahum: 'Nah',
-  habakkuk: 'Hab', zephaniah: 'Zeph', haggai: 'Hag', zechariah: 'Zech', malachi: 'Mal' };
 const NT = { matthew: 'MAT', mark: 'MAR', luke: 'LUK', john: 'JOH', acts: 'ACT', romans: 'ROM', '1corinthians': '1CO',
   '2corinthians': '2CO', galatians: 'GAL', ephesians: 'EPH', philippians: 'PHP', colossians: 'COL',
   '1thessalonians': '1TH', '2thessalonians': '2TH', '1timothy': '1TI', '2timothy': '2TI', titus: 'TIT',
@@ -57,30 +52,6 @@ const bareHeb = s => String(s || '').normalize('NFD').replace(/־/g, ' ').replac
 const bareGrk = s => String(s || '').normalize('NFD').replace(/[^\p{Script=Greek}]/gu, '').replace(/\p{M}/gu, '').toLowerCase().replace(/ς/g, 'σ');
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const inVerse = (en, text) => new RegExp(`(^|[^\\p{L}])${esc(en)}($|[^\\p{L}])`, 'u').test(text);
-
-/** The verses of one Hebrew book, in order: [{ surface, ids }] with vowel points; a written form (ketiv) is
- *  followed by the form that is read (qere). */
-/* Hebrew verses that the WEB counts as part of the verse before. */
-const JOINED = new Set(['Num.26.1', '1Sam.21.1', '1Kgs.22.44', '1Chr.12.5']);
-/* A verse the WEB has and this manuscript lacks, taken from its parallel: Nehemiah 7:68 (the horses and mules)
- * stands in other Hebrew copies and in Ezra 2:66, but not in the Leningrad text we check against. */
-const MISSING = { 'Neh.7.67': ['Ezra', 'Ezra.2.66'] };
-const verseXml = book => [...readFileSync(join(TEXTS, 'wlc', `${book}.xml`), 'utf8')
-  .matchAll(/<verse osisID="([^"]*)">([\s\S]*?)<\/verse>/g)];
-const wordsOf = xml => [...xml.matchAll(/<w ([^>]*)>([\s\S]*?)<\/w>/g)].map(w => ({ surface: w[2].replace(/<[^>]*>|\//g, ''),
-  ids: (/lemma="([^"]*)"/.exec(w[1])?.[1].match(/\d+/g) || []).map(n => 'H' + n) }));
-function hebrewBook(book) {
-  const out = [];
-  for (const v of verseXml(book)) {
-    const words = wordsOf(v[2]);
-    if (JOINED.has(v[1])) out.at(-1).push(...words); else out.push(words);
-    if (MISSING[v[1]]) {
-      const [from, id] = MISSING[v[1]];
-      out.push(wordsOf(verseXml(from).find(x => x[1] === id)[2]));
-    }
-  }
-  return out;
-}
 
 /** The words of one Greek verse: { surface, ids }. */
 const greekBooks = new Map();
@@ -171,10 +142,9 @@ for (const book of books.length ? books : written) {
   const dir = join(ROOT, 'content', book);
   const chapters = readdirSync(dir).filter(f => /^chapter-\d+\.json$/.test(f))
     .map(f => JSON.parse(readFileSync(join(dir, f), 'utf8'))).sort((a, b) => a.chapter - b.chapter);
-  // The Hebrew text numbers some chapters differently, so its verses are matched by position in the book.
-  const flat = greek ? null : hebrewBook(OT[book]);
+  const heb = greek ? null : hebrewBook(TEXTS, book);
   const n = { word: 0, english: 0, opening: 0, quoted: 0, lexicon: 0, kept: 0 };
-  let pos = 0, tags = 0;
+  let tags = 0;
   const flag = (kind, key, msg) => {
     if (KEEP[book]?.[key]) { n.kept++; return; }
     n[kind]++;
@@ -183,7 +153,7 @@ for (const book of books.length ? books : written) {
   const at = new Map();                     // ‘ch:v’ → { words, text }, for the lexicon check
   for (const d of chapters) for (const v of d.scripture) {
     const ref = `${d.chapter}:${v.v}`;
-    const words = greek ? greekVerse(NT[book], d.chapter, v.v) : flat[pos++];
+    const words = greek ? greekVerse(NT[book], d.chapter, v.v) : heb.words(ref);
     at.set(ref, { words, text: v.text.replace(/’/g, "'").toLowerCase() });
     const tagged = new Set((v.words ?? []).flatMap(w => w.strongs.match(/[HG]\d+/g) || []));
     for (const w of v.words ?? []) {
@@ -205,7 +175,7 @@ for (const book of books.length ? books : written) {
       flag('opening', `${ref} opening`, `${ref} opening [${gk[0].trim()}] || ${(words ?? []).map(w => w.surface).join(' ')}`);
     const note = v.understanding || '';
     const near = greek ? [-1, 0, 1].flatMap(k => greekVerse(NT[book], d.chapter, v.v + k) ?? [])
-      : [pos - 2, pos - 1, pos].flatMap(i => flat[i] ?? []);
+      : heb.near(ref);
     for (const m of note.matchAll(QUOTED[greek ? 'greek' : 'hebrew'])) {
       if (!m.index) continue;                                              // the opening, checked above
       if (greek && m[0].split(/\s+/).every(w => LEMMAS.has(bareGrk(w)))) continue;   // a list of dictionary forms

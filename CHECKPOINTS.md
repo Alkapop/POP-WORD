@@ -1307,3 +1307,16 @@ Master Introduction, all ten chapters and the Final Review are there.
   - Babylon's sea myth and the habits of deer: a web search returned nothing either way.
 - **Left as they are:** where a family's description has its own quote marks, an other-sense sentence nests them
   (38:37), as in older books. H995 at 30:20 and 31:1, and H6213 ‘do’ at 31:14, sit loosely in their families.
+
+## 2026-12-24 — Psalms (150 psalms, 2,461 verses)
+
+- **Written:** Master Introduction (about 4,500 words, bridging from Job), every psalm with a note on each verse and
+  title, Final Review (about 5,500). About 1.21 million words in the studies; they average about 8,000, none under 3,500.
+- **Read a second time:** every psalm, the introduction and the review, by a reader other than the writer. Then one
+  reader across all 150 for repetition (134 studies changed; it worked from lists, not line by line), and a second
+  reader over those changes (27 studies corrected).
+- **Passed:** `check-all.sh` on all books; G3 (150 psalms and the review); G4; G5 (186 of 186). The Psalms book page clipped its first row of numbers to blank stubs; fixed, with a test. First load is as fast
+  as before. The app grew from 86 MB to 102 MB.
+- **Before the merge:** 89 references to books with no English text here were read beside the WEB from bible-api.com; three
+  sentences reworded (Psalms 59, 132, 145). `check-all.sh`, G3 on the 27 changed books, G5 and offline saving rechecked.
+- **No tool can check, for the owner to judge:** listed in `work/psalms/LOG.md`, ‘For the owner to judge’.

@@ -207,7 +207,7 @@
     var seq = [{ key: 'intro', title: 'Master Introduction' }];
     for (var i = 1; i <= b.chapters; i++) {
       var ch = t.chapters[i - 1];
-      seq.push({ key: String(i), title: 'Chapter ' + i + (ch ? ' — ' + ch.chapterTitle : '') });
+      seq.push({ key: String(i), title: window.POP.unit(b.id) + ' ' + i + (ch ? ' — ' + ch.chapterTitle : '') });
     }
     seq.push({ key: 'review', title: 'The Final Masterclass Review' });
     return seq;

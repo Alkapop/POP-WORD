@@ -85,11 +85,11 @@ window.POPSearch = (function () {
     if (/^review/i.test(m[2])) { r.kind = 'doc'; r.key = 'review'; r.label = b.name + ' · Final Masterclass Review'; return r; }
     var ch = parseInt(m[2], 10);
     if (b.chapters === 1 && m[2] && !m[3] && ch > 1) { m[3] = m[2]; ch = 1; } // "Jude 3" → verse 3
-    if (ch < 1 || ch > b.chapters) { r.kind = 'bad'; r.label = b.name + ' has ' + b.chapters + ' chapter' + (b.chapters > 1 ? 's' : ''); return r; }
-    r.kind = 'doc'; r.key = String(ch); r.label = b.name + ' ' + ch;
+    if (ch < 1 || ch > b.chapters) { r.kind = 'bad'; r.label = b.name + ' has ' + b.chapters + ' ' + POP.unit(id).toLowerCase() + (b.chapters > 1 ? 's' : ''); return r; }
+    r.kind = 'doc'; r.key = String(ch); r.label = POP.place(id, ch);
     if (m[3]) {
       var v = parseInt(m[3], 10), max = verseCount(id, ch);
-      if (max && (v < 1 || v > max)) { r.kind = 'bad'; r.label = b.name + ' ' + ch + ' has ' + max + ' verses'; return r; }
+      if (max && (v < 1 || v > max)) { r.kind = 'bad'; r.label = POP.place(id, ch) + ' has ' + max + ' verses'; return r; }
       r.verse = v; r.label += ':' + v;
       if (m[4]) { r.to = parseInt(m[4], 10); r.label += '–' + r.to; }
     }
@@ -524,12 +524,12 @@ window.POPSearch = (function () {
     }
     if (want('chapters') && res.chapters.length) {
       h += group('Chapters', res.chapters.length, 'chapters', res.chapters.map(function (x) {
-        return '<button class="sr-item" data-href="#/read/' + x.b.id + '/' + x.key + '" data-remember="1"><span class="sr-badge num">' + x.key + '</span><span class="sr-main"><b>' + esc(x.b.name) + ' ' + x.key + ' — ' + hi(x.title, toks) + '</b><small>‘' + hi(String(x.theme || '').replace(/^[“"'‘]+|[”"'’]+$/g, ''), toks) + '’</small></span></button>';
+        return '<button class="sr-item" data-href="#/read/' + x.b.id + '/' + x.key + '" data-remember="1"><span class="sr-badge num">' + x.key + '</span><span class="sr-main"><b>' + esc(POP.place(x.b.id, x.key)) + ' — ' + hi(x.title, toks) + '</b><small>‘' + hi(String(x.theme || '').replace(/^[“"'‘]+|[”"'’]+$/g, ''), toks) + '’</small></span></button>';
       }));
     }
     if (want('verses') && res.verses.length) {
       h += group('Verses', res.verses.length, 'verses', res.verses.map(function (x) {
-        return '<button class="sr-item sr-verse" data-href="#/read/' + x.b.id + '/' + x.ch + '/' + x.v + '" data-remember="1"><span class="sr-main"><b class="sr-refname">' + esc(x.b.name) + ' ' + x.ch + ':' + x.v + '</b><span class="sr-text">' + hi(x.text, toks) + '</span></span></button>';
+        return '<button class="sr-item sr-verse" data-href="#/read/' + x.b.id + '/' + x.ch + '/' + x.v + '" data-remember="1"><span class="sr-main"><b class="sr-refname">' + esc(POP.place(x.b.id, x.ch, x.v)) + '</b><span class="sr-text">' + hi(x.text, toks) + '</span></span></button>';
       }));
     }
     if (want('words') && res.words.length) {
@@ -542,7 +542,7 @@ window.POPSearch = (function () {
     }
     if (S.notes && want('notes') && res.notes.length) {
       h += group('Study notes', res.notes.length, 'notes', res.notes.map(function (x) {
-        return '<button class="sr-item sr-note" data-href="#/read/' + x.b.id + '/' + x.key + (x.v ? '/' + x.v : '') + '" data-remember="1"><span class="sr-badge">' + ico('notes') + '</span><span class="sr-main"><b>' + esc(x.label) + '</b><span class="sr-text">' + hi(snippet(x.text, toks), toks) + '</span></span></button>';
+        return '<button class="sr-item sr-note" data-href="#/read/' + x.b.id + '/' + x.key + (x.v ? '/' + x.v : / \d+, title · /.test(x.label) ? '/0' : '') + '" data-remember="1"><span class="sr-badge">' + ico('notes') + '</span><span class="sr-main"><b>' + esc(x.label) + '</b><span class="sr-text">' + hi(snippet(x.text, toks), toks) + '</span></span></button>';
       }));
     }
 

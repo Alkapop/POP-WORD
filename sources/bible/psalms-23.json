@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 23,
+      "verse": 0,
+      "text": "A Psalm by David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 23,
       "verse": 1,
       "text": "Yahweh is my shepherd:\nI shall lack nothing."
     },

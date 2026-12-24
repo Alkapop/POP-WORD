@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 123,
+      "verse": 0,
+      "text": "A Song of Ascents."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 123,
       "verse": 1,
       "text": "To you I do lift up my eyes,\nyou who sit in the heavens."
     },

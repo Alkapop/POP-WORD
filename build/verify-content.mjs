@@ -41,7 +41,7 @@ const BOOK_IDS = {
   'deuteronomy': 'deuteronomy', 'joshua': 'joshua', 'judges': 'judges', 'ruth': 'ruth', '1 samuel': '1samuel',
   '2 samuel': '2samuel', '1 kings': '1kings', '2 kings': '2kings', '1 chronicles': '1chronicles',
   '2 chronicles': '2chronicles', 'ezra': 'ezra', 'nehemiah': 'nehemiah', 'esther': 'esther', 'job': 'job',
-  'psalms': 'psalms', 'proverbs': 'proverbs', 'ecclesiastes': 'ecclesiastes',
+  'psalms': 'psalms', 'psalm': 'psalms', 'proverbs': 'proverbs', 'ecclesiastes': 'ecclesiastes',
   'song of solomon': 'songofsolomon', 'isaiah': 'isaiah', 'jeremiah': 'jeremiah',
   'lamentations': 'lamentations', 'ezekiel': 'ezekiel', 'daniel': 'daniel', 'hosea': 'hosea', 'joel': 'joel',
   'amos': 'amos', 'obadiah': 'obadiah', 'jonah': 'jonah', 'micah': 'micah', 'nahum': 'nahum',
@@ -96,6 +96,7 @@ function quoteFrags(q) {
   return ok(dropped) ? dropped : ok(kept) ? kept : dropped;
 }
 function checkQuotes(text, defaultBook, where, out) {
+  text = text.replace(/(Psalm \d{1,3}), title/g, '$1:0');       // a psalm's title is verse 0 of its source file
   const re = /“([^“”]{14,}?)”([^“]{0,40})/g;
   let m;
   while ((m = re.exec(text))) {

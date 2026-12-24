@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 144,
+      "verse": 0,
+      "text": "By David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 144,
       "verse": 1,
       "text": "Blessed be Yahweh, my rock,\nwho teaches my hands to war,\nand my fingers to battle:"
     },

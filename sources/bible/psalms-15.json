@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 15,
+      "verse": 0,
+      "text": "A Psalm by David."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 15,
       "verse": 1,
       "text": "Yahweh, who shall dwell in your sanctuary?\nWho shall live on your holy hill?"
     },

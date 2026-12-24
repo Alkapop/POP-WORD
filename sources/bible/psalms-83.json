@@ -5,6 +5,13 @@
       "book_id": "PSA",
       "book_name": "Psalms",
       "chapter": 83,
+      "verse": 0,
+      "text": "A song. A Psalm by Asaph."
+    },
+    {
+      "book_id": "PSA",
+      "book_name": "Psalms",
+      "chapter": 83,
       "verse": 1,
       "text": "God, don’t keep silent.\nDon’t keep silent,\nand don’t be still, God."
     },
