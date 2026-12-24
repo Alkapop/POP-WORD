@@ -3381,13 +3381,21 @@
           "sense": "For nothing, freely — ‘gratis’, from חֵן, grace.",
           "anchor": "Numbers 11:5",
           "en": "for nothing",
-          "other": {
-            "en": [
-              "without cause",
-              "without a cause"
-            ],
-            "gloss": "with no reason given, undeserved"
-          }
+          "other": [
+            {
+              "en": [
+                "without cause",
+                "without a cause"
+              ],
+              "gloss": "with no reason given, undeserved"
+            },
+            {
+              "en": [
+                "in vain"
+              ],
+              "gloss": "for nothing, with nothing to show for it"
+            }
+          ]
         },
         {
           "strongs": "H2623",
