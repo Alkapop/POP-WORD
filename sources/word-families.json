@@ -4076,7 +4076,13 @@
           "strongs": "H5387",
           "sense": "A prince, a ruler, a chief.",
           "anchor": "Exodus 16:22",
-          "en": "rulers"
+          "en": "rulers",
+          "other": {
+            "en": [
+              "clouds"
+            ],
+            "gloss": "a rising mist, a cloud (the same letters)"
+          }
         },
         {
           "strongs": "H4428",
@@ -11279,7 +11285,8 @@
                 "intercede",
                 "begged",
                 "court",
-                "entreat"
+                "entreat",
+                "sought"
               ],
               "gloss": "to soften someone’s face, to plead for favour (the same letters)"
             },
