@@ -114,6 +114,8 @@ From Proverbs 1-5 and 10:
 - **Signs of guilt that frightened people also show:** a deleted message, a hidden phone, a careful face. Never treat one as proof.
 - **A harmed reader handed a psalm of confession.** What was done to them did not make them unclean.
 - **How often a word is used one way** (‘as often a warning as a welcome’): count it, or do not say it.
+- **A detail cited from the wrong Gospel** (the ‘empty’ house is Matthew 12, not Luke). Open the parallel before you cite it.
+- **An example that does not show what it is offered for.** Check what Scripture actually says of the person.
 - The teacher's voice in the poem is not the Holy Spirit; do not make it so in the New Testament section.
 
 ## Before you report
