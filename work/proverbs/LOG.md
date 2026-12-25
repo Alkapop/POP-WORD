@@ -30,3 +30,4 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 ## Journal
 - 2026-12-24: groundwork done: families, hard readings, ledger, briefs, depth targets, Song of Songs text.
 - 2026-12-25: chapters 1 and 10 written and second-read. Notes average 284 and 280 words. Sample sent to the owner; waiting for their judgement.
+- 2026-12-25: the owner saw the sample and said ‘continue with the rest’. Voice, depth and layout stay as the sample has them. Waves begin with chapters 2-5.

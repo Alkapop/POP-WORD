@@ -21,14 +21,14 @@ delimiter. **Touch nothing else**: no other chapter, no word-families.json, no a
 - `"N": ["<Hebrew phrase> | <note>", [["H####","english word"], …]]`. The tool adds the full WEB verse, the ‘Yahweh’ line and the word-family
   sentences. **Do not write the WEB verse or any family sentence**, nor the pattern `lemma (translit), from the Hebrew … family`.
 - The Hebrew phrase is **copied** from the HEB line: 2-6 words, unbroken, at the start of the note.
-- **Every verse gets its own note of about 250 written words**; 300-400 where the verse is great or misused; never under 150. No verse is minor.
+- **Every verse gets its own note of about 280 written words, as in the sample the owner approved**; 300-400 where the verse is great or misused; never under 150. No verse is minor.
 - What a note does, in whatever order suits the verse. **Never the same mould twice running:**
   what the Hebrew says that the English hides (its shortness, its word order, a sound or a word repeated, a word the WEB supplies); how the two
   lines work (contrast, echo, ‘better than’, a picture and its meaning) and *which word carries the weight*; what it means in a market, a kitchen, a
   court; where Scripture shows it lived or broken; **what it does not promise**; what to do about it. You need not do all six every time.
 - Think before writing. A proverb is a few words made to be turned over: turn it over. What does the second line say that you would not have
   expected? Whose side does the reader assume they are on? What would it cost to believe it? Say what you found, not that you looked.
-- 250 words are for more truth, never for padding. If a note repeats itself, cut it and look at the Hebrew again.
+- The words are for more truth, never for padding. If a note repeats itself, cut it and look at the Hebrew again.
 - Hebrew inside a note is copied from the worksheet and stands in that verse or a neighbour, or the check flags it. Never put a bracket straight after
   a dictionary-form Hebrew word (`תּוֹרָה (Proverbs 1:8)`): the tool then drops that word's family sentence. Put a word between them.
 - Tags: 4-10 a verse, only words in the Hebrew of that verse, `english` copied word for word from the WEB verse, capitals too. Tag every member of a
