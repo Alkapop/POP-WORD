@@ -99,6 +99,8 @@ as a routine opening, ‘This proverb …’, ‘The second line …’ as a rou
 - **The New Testament section claiming too much.** Never make an application sound like the New Testament's own.
 - **‘Only here’, ‘nobody else’, ‘the first time’:** use the worksheet's counts, or search. Several such claims were false.
 - **Advice that could hurt** a reader at their lowest.
+- **One English word may be two Hebrew words** (‘fill’ in 1:13 and ‘filled’ in 1:31 are different verbs). Before saying ‘the same word’, compare the ids.
+- **A sibling that is only the word's own verb or noun** says nothing. Choose one with a different meaning.
 - **Grammar claims** (plural, tense, word order, ‘three verbs’) made from memory. Look at the HEB line.
 
 ## Before you report
