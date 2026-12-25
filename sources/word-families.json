@@ -3987,7 +3987,16 @@
           "strongs": "H2506",
           "sense": "A portion, share — what is allotted to someone.",
           "anchor": "Numbers 18:20",
-          "en": "portion"
+          "en": "portion",
+          "other": {
+            "en": [
+              "flattering",
+              "flattery",
+              "smooth"
+            ],
+            "gloss": "smoothness of speech (a word spelt the same way)",
+            "not": "a share that is allotted"
+          }
         },
         {
           "strongs": "H3424",
@@ -5398,9 +5407,10 @@
             "en": [
               "lifted up",
               "use",
-              "lift up"
+              "lift up",
+              "perfumed"
             ],
-            "gloss": "to raise or swing over something, a hand or a tool"
+            "gloss": "to raise, swing or shake over something: a hand, a tool, or drops of scent"
           }
         },
         {
@@ -12732,7 +12742,8 @@
           "en": "chastisement",
           "other": {
             "en": [
-              "bond"
+              "bond",
+              "noose"
             ],
             "gloss": "a bond that ties (the same letters as the word for correction)"
           }
