@@ -26,9 +26,16 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 - 10:6 and 10:11: the shared line is read with the WEB in verse 6, ‘violence covers’ his mouth, and heard the other way round in verse 11, beside the spring.
 - 10:17: the teachable person is read as a path for others as well as on one.
 - 10:10, 10:12, 10:7: the old Greek and the Jewish blessing rest on web search results, not on texts held here.
+- 2:7: the shield is read as Yahweh (the Hebrew has no ‘He is’; 30:5); the reading that wisdom itself is the shield is not named.
+- 2:17: ‘the covenant of her God’ is read as her marriage (Malachi 2:14); the Sinai reading has one sentence.
+- 3:15: ‘rubies’ is kept; coral is mentioned on the strength of Lamentations 4:7, not held here.
+- 3:20: the deeps that broke open are read as springs and rivers at creation, with the flood as an echo.
+- 4:7: ‘the beginning of wisdom is: get wisdom’ preferred; the WEB’s ‘supreme’ named.
+- 5:9: who ‘the cruel one’ is stays open; the husband of 6:34 is offered as the likeliest.
 
 ## Journal
 - 2026-12-24: groundwork done: families, hard readings, ledger, briefs, depth targets, Song of Songs text.
 - 2026-12-25: chapters 1 and 10 written and second-read. Notes average 284 and 280 words. Sample sent to the owner; waiting for their judgement.
 - 2026-12-25: the owner saw the sample and said ‘continue with the rest’. Voice, depth and layout stay as the sample has them. Waves begin with chapters 2-5.
 - 2026-12-25: chapters 3, 4 and 5 second-read. Chapter 2's second reader was held at a permission prompt, so chapters 6-9 were started without waiting for it.
+- 2026-12-25: chapters 2-5 all second-read; a sample read by the lead found nothing to change. Chapters 6-9 being written.
