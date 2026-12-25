@@ -4,8 +4,7 @@ You write for a believer who studies to *walk out* the Word. The owner has asked
 
 ## Read first, once
 1. This brief. 2. `work/proverbs/HARD.md`: readings already settled, and sayings people misquote. 3. `work/proverbs/LEDGER.md`: your row, the twin
-sayings, the shared subjects. 4. The benchmark for shape and voice: `work/proverbs/drafts/proverbs-1.json` and `proverbs-10.json`; if they are not
-there yet, `work/psalms/drafts/psalms-3.json`, **but go deeper than it does**. Skip the model banner, git and gates in CLAUDE.md.
+sayings, the shared subjects. 4. The benchmark for shape, voice and depth: `work/proverbs/drafts/proverbs-1.json` (speeches and poems) or `proverbs-10.json` (single sayings). Skip the model banner, git and gates in CLAUDE.md.
 
 ## Tools (do not build your own)
 - `node build/worksheet.mjs proverbs N [a-b]`: English, Hebrew, every word's id, meaning, family, and how often it stands in Proverbs and in the Old
@@ -101,6 +100,11 @@ as a routine opening, ‘This proverb …’, ‘The second line …’ as a rou
 - **Advice that could hurt** a reader at their lowest.
 - **One English word may be two Hebrew words** (‘fill’ in 1:13 and ‘filled’ in 1:31 are different verbs). Before saying ‘the same word’, compare the ids.
 - **A sibling that is only the word's own verb or noun** says nothing. Choose one with a different meaning.
+- **A count of one id can miss the same word under the id next to it** (the ‘fear’ of 10:24 is H4034, and Isaiah 66:4 has it as H4035). Before ‘only’ or ‘nowhere else’, look at
+  the ids either side and search `.texts/wlc` for the spelling.
+- **‘You would expect …’** as the way into a second line: once or twice a chapter at most. It stood in nine notes of one chapter.
+- **Images beside pain:** no rope, height, water or blade near a word about despair; no thrown or broken things between partners as a picture of ‘covering’; no smile, silence or
+  secret blamed when a frightened person needs it to stay safe.
 - **Grammar claims** (plural, tense, word order, ‘three verbs’) made from memory. Look at the HEB line.
 
 ## Before you report

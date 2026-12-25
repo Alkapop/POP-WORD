@@ -21,6 +21,12 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 - 12:9: our copy of the WEB prints ‘little know’, a slip for ‘known’. Shown as it stands, and not quoted in the note.
 - 8:22: ‘possessed’ kept, with the WEB; many modern versions read ‘created’ or ‘brought forth’.
 - 22:6: read as the road of wisdom; the Hebrew has no ‘should’, and other readings are named.
+- 1:14: ‘cast your lot’ is read as an equal share in the spoil (Psalm 22:18). 1:17: the bird sees the net and escapes; the other reading is named.
+- 1:28: Wisdom, come too late, is the one who does not answer; the study denies that God refuses anyone who turns to Him late.
+- 10:6 and 10:11: the shared line is read with the WEB in verse 6, ‘violence covers’ his mouth, and heard the other way round in verse 11, beside the spring.
+- 10:17: the teachable person is read as a path for others as well as on one.
+- 10:10, 10:12, 10:7: the old Greek and the Jewish blessing rest on web search results, not on texts held here.
 
 ## Journal
 - 2026-12-24: groundwork done: families, hard readings, ledger, briefs, depth targets, Song of Songs text.
+- 2026-12-25: chapters 1 and 10 written and second-read. Notes average 284 and 280 words. Sample sent to the owner; waiting for their judgement.

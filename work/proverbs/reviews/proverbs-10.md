@@ -56,4 +56,6 @@ Doubts:
 - H8193 beside H3956 (‘lips’ / ‘tongue’) is composed nine times, because the family has only two members. The tags are right, so they stay.
 - The Jewish custom and both Greek readings rest on web search results; the pages themselves could not be opened from here.
 
+Lead's reading afterwards: v. 24 said its word for ‘fear’ stands in only one other verse. False: Isaiah 66:4 has the same noun under a neighbouring id (H4035). Corrected, and Isaiah 66:4 added.
+
 DONE
