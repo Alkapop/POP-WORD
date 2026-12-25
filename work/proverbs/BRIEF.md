@@ -16,6 +16,7 @@ sayings, the shared subjects. 4. The benchmark for shape, voice and depth: `work
 One file, `work/proverbs/drafts/proverbs-N.json`, in exactly the shape of the benchmark. **Write the file early and add to it as you go** (six to eight
 verses at a time, valid JSON each time): if a limit stops you, whatever is on disk is kept. Real Unicode quote marks; the straight " only as a JSON
 delimiter. **Touch nothing else**: no other chapter, no word-families.json, no app/, no build/, no git.
+Other writers share your scratchpad: keep any working file in a folder of your own, `scratchpad/proverbs-N/`, never at its top level.
 
 ## The verse notes: the heart of the work
 - `"N": ["<Hebrew phrase> | <note>", [["H####","english word"], …]]`. The tool adds the full WEB verse, the ‘Yahweh’ line and the word-family
