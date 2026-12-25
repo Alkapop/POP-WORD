@@ -39,3 +39,4 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 - 2026-12-25: the owner saw the sample and said ‘continue with the rest’. Voice, depth and layout stay as the sample has them. Waves begin with chapters 2-5.
 - 2026-12-25: chapters 3, 4 and 5 second-read. Chapter 2's second reader was held at a permission prompt, so chapters 6-9 were started without waiting for it.
 - 2026-12-25: chapters 2-5 all second-read; a sample read by the lead found nothing to change. Chapters 6-9 being written.
+- 2026-12-25: chapters 6, 7 and 9 second-read; chapter 8 with its reader. Writers once shared a temporary file name (chapter 8 briefly held chapter 6's sections; rebuilt); each now keeps its own folder. Chapters 11-13 started.

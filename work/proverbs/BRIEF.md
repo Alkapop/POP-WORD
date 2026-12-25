@@ -117,6 +117,9 @@ From Proverbs 1-5 and 10:
 - **How often a word is used one way** (‘as often a warning as a welcome’): count it, or do not say it.
 - **A detail cited from the wrong Gospel** (the ‘empty’ house is Matthew 12, not Luke). Open the parallel before you cite it.
 - **An example that does not show what it is offered for.** Check what Scripture actually says of the person.
+- **Half a verse quoted for the other half's point.** Read the whole of a verse you lean on and cite the line that says it.
+- **A Gospel figure given a sin the text never names** (the woman of Luke 7), or an apostle made to answer a sentence he does not quote.
+- **A claim about Jesus that another Gospel scene contradicts** (‘did not plead to be let off’ against Gethsemane).
 - The teacher's voice in the poem is not the Holy Spirit; do not make it so in the New Testament section.
 
 ## Before you report
