@@ -37,7 +37,7 @@ give the other view one sentence where it matters. If the evidence convinces you
   Hold: ‘possessed’, with the WEB. Wisdom here is God’s own wisdom, pictured as a person. God was never without it. The New Testament calls Christ ‘the
   wisdom of God’ (1 Corinthians 1:24) and says that all things were made through him (John 1:3), so he is not one of the things made. **Do not say that Proverbs 8 is
   simply Christ speaking**, nor that ‘I was born’ (8:24-25) says when the Son began: it is the language of the picture.
-- **8:30** אָמוֹן: ‘craftsman’ (WEB, and the older translations) or ‘little child’, which suits ‘I was born’ and the playing in 8:30-31. Hold ‘craftsman’, name the other in one sentence.
+- **8:30** אָמוֹן: ‘craftsman’ (WEB, and the oldest translations) or ‘little child’, which suits ‘I was born’ and the playing in 8:30-31. Hold ‘craftsman’, name the other in one sentence.
 - **10:12** 1 Peter 4:8 echoes it (‘covers a multitude of sins’); so does James 5:20. To cover a wrong is to refuse to spread it, never to hide a crime or silence someone who was hurt.
 - **11:31** 1 Peter 4:18 quotes the old Greek, ‘If it is hard for the righteous to be saved’. The Hebrew: the righteous are repaid ‘in the earth’, how much more the wicked.
 - **12:28** ‘no death’: the Hebrew is terse, and some copies and versions read ‘to death’ (web). Hold ‘no death’: the road of righteousness does not end there. It is not a full
@@ -77,5 +77,5 @@ beaten as a child must be able to read the note without being told it was for th
 **12:9** prints ‘little know’ (for ‘known’). Our text is shown as it stands; do not quote that phrase in a note.
 
 ## Written and read forms that change the sense (name both)
-3:34, 14:21 and 16:19 (poor / humble) · 15:14 (face / mouth) · 17:27 (cool / precious) · 19:7 (not / to him) · 19:19 (harsh / great) ·
+3:34, 14:21 and 16:19 (poor / humble) · 8:17 (love her / love me) · 15:14 (face / mouth) · 17:27 (cool / precious) · 19:7 (not / to him) · 19:19 (harsh / great) ·
 20:21 (loathed / hurried) · 21:29 (establishes / discerns) · 22:20 (formerly / noble things) · 23:26 (take delight in / keep) · 26:2 (not / to him). Other differences are spelling: say nothing.
