@@ -3311,7 +3311,8 @@
           "en": "kindness",
           "other": {
             "en": [
-              "shameful thing"
+              "shameful thing",
+              "disgrace"
             ],
             "gloss": "a disgrace (a word spelled the same way)",
             "not": "loyal love"
@@ -6722,6 +6723,7 @@
             "en": [
               "plow",
               "plot",
+              "plan",
               "devising",
               "devise",
               "devises"
@@ -7569,6 +7571,8 @@
                 "remain",
                 "spent the night",
                 "dwells",
+                "be at home",
+                "at home",
                 "makes his home",
                 "lie all night"
               ],
@@ -12448,7 +12452,8 @@
           "strongs": "H7081",
           "sense": "Divination — seeking omens by casting lots or reading signs.",
           "anchor": "Numbers 22:7",
-          "en": "divination"
+          "en": "divination",
+          "other": {"en": ["Inspired"], "gloss": "a king’s weighty verdict", "not": "foretelling by omens"}
         },
         {
           "strongs": "H5173",
@@ -13363,7 +13368,8 @@
           "other": {
             "en": [
               "mixed",
-              "mingled"
+              "mingled",
+              "share"
             ],
             "gloss": "to mix, to mingle",
             "not": "to give as a pledge"

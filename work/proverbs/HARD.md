@@ -42,7 +42,7 @@ give the other view one sentence where it matters. If the evidence convinces you
 - **11:31** 1 Peter 4:18 quotes the old Greek, ‘If it is hard for the righteous to be saved’. The Hebrew: the righteous are repaid ‘in the earth’, how much more the wicked.
 - **12:28** ‘no death’: the Hebrew is terse, and a number of Hebrew manuscripts and the ancient versions read ‘to death’ (web). Hold ‘no death’: the road of righteousness does not end there. It is not a full
   doctrine of resurrection; let the New Testament say that.
-- **14:9** ‘Fools mock at making atonement’: the Hebrew word is guilt, or the guilt offering. **14:32** ‘in his death’ follows the Hebrew; the old Greek has ‘in his integrity’ (web).
+- **14:9** ‘Fools mock at making atonement’: the Hebrew word is guilt, or the guilt offering. **14:32** ‘in his death’ follows the Hebrew; the old Greek has ‘in his own holiness’, which probably stands on a Hebrew ‘in his integrity’ (web).
 - **15:11; 27:20** Sheol is the grave, the world of the dead; Abaddon is ‘destruction’.
 - **16:4** ‘for its own end’ is literally ‘for its answer’. God makes even the wicked man’s day of evil answer to justice. It does not say that God made anyone wicked;
   the next verses hold people guilty for their own pride. **16:10** ‘Inspired judgments’: the Hebrew is the word for divination, used here of a king’s weighty verdict.
