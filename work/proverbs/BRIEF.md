@@ -107,6 +107,15 @@ as a routine opening, ‘This proverb …’, ‘The second line …’ as a rou
   secret blamed when a frightened person needs it to stay safe.
 - **Grammar claims** (plural, tense, word order, ‘three verbs’) made from memory. Look at the HEB line.
 
+From Proverbs 1-5 and 10:
+- **A comfort that is really a promise** (‘you do not become poor by putting God first’). Say what God gives, never what a reader is sure to keep.
+- **A sweeping word about God or about ‘always’** (‘God has never dealt with us so’, ‘it has always been taken from somewhere’). Read it as someone still waiting for an answer.
+- **A guess told as the man's life** (‘he had sat in the congregation all his years’; ‘Solomon could have recited it’).
+- **Signs of guilt that frightened people also show:** a deleted message, a hidden phone, a careful face. Never treat one as proof.
+- **A harmed reader handed a psalm of confession.** What was done to them did not make them unclean.
+- **How often a word is used one way** (‘as often a warning as a welcome’): count it, or do not say it.
+- The teacher's voice in the poem is not the Holy Spirit; do not make it so in the New Testament section.
+
 ## Before you report
 Read the finished study in `content/proverbs/chapter-N.json` once as a teacher would: anything untrue, repeated, padded or unkind? any saying turned into a
 guarantee? Then report in under 200 words: chapter done and clean; readings and historical claims you want checked; ledger swaps; family or
