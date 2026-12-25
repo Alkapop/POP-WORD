@@ -3162,7 +3162,13 @@
           "strongs": "H7686",
           "sense": "To stray, err — wander off course without meaning to.",
           "anchor": "Numbers 15:22",
-          "en": "err"
+          "en": "err",
+          "other": {
+            "en": [
+              "captivated"
+            ],
+            "gloss": "to be carried away, swept off course by delight or by folly"
+          }
         },
         {
           "strongs": "H7683",
@@ -6701,7 +6707,9 @@
           "other": {
             "en": [
               "plow",
-              "devising"
+              "devising",
+              "devise",
+              "devises"
             ],
             "gloss": "to plough or engrave, and so to devise (the same letters)"
           }
