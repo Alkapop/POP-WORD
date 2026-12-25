@@ -40,7 +40,7 @@ give the other view one sentence where it matters. If the evidence convinces you
 - **8:30** אָמוֹן: ‘craftsman’ (WEB, and the oldest translations) or ‘little child’, which suits ‘I was born’ and the playing in 8:30-31. Hold ‘craftsman’, name the other in one sentence.
 - **10:12** 1 Peter 4:8 echoes it (‘covers a multitude of sins’); so does James 5:20. To cover a wrong is to refuse to spread it, never to hide a crime or silence someone who was hurt.
 - **11:31** 1 Peter 4:18 quotes the old Greek, ‘If it is hard for the righteous to be saved’. The Hebrew: the righteous are repaid ‘in the earth’, how much more the wicked.
-- **12:28** ‘no death’: the Hebrew is terse, and some copies and versions read ‘to death’ (web). Hold ‘no death’: the road of righteousness does not end there. It is not a full
+- **12:28** ‘no death’: the Hebrew is terse, and a number of Hebrew manuscripts and the ancient versions read ‘to death’ (web). Hold ‘no death’: the road of righteousness does not end there. It is not a full
   doctrine of resurrection; let the New Testament say that.
 - **14:9** ‘Fools mock at making atonement’: the Hebrew word is guilt, or the guilt offering. **14:32** ‘in his death’ follows the Hebrew; the old Greek has ‘in his integrity’ (web).
 - **15:11; 27:20** Sheol is the grave, the world of the dead; Abaddon is ‘destruction’.

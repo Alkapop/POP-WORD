@@ -32,6 +32,7 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 - 3:20: the deeps that broke open are read as springs and rivers at creation, with the flood as an echo.
 - 4:7: ‘the beginning of wisdom is: get wisdom’ preferred; the WEB’s ‘supreme’ named.
 - 5:9: who ‘the cruel one’ is stays open; the husband of 6:34 is offered as the likeliest.
+- 12:28: ‘no death’ is kept, with the WEB. A number of Hebrew manuscripts and the ancient versions read ‘to death’ (from web sources, not texts held here).
 
 ## Journal
 - 2026-12-24: groundwork done: families, hard readings, ledger, briefs, depth targets, Song of Songs text.

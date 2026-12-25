@@ -120,6 +120,11 @@ From Proverbs 1-5 and 10:
 - **Half a verse quoted for the other half's point.** Read the whole of a verse you lean on and cite the line that says it.
 - **A Gospel figure given a sin the text never names** (the woman of Luke 7), or an apostle made to answer a sentence he does not quote.
 - **A claim about Jesus that another Gospel scene contradicts** (‘did not plead to be let off’ against Gethsemane).
+From Proverbs 8 and 11-13:
+- **A promise the verse never gives**, slipped into the advice (relief must be near; it will come back to you).
+- **The reader who is worn out or afraid blamed in passing** (the exhausted carer as ‘troubling the house’, a household ‘secret’).
+- **A spelling said to prove one reading** when another word is written the same way. Check before saying ‘the spelling shows’.
+- **A text cited for how someone took something** when it shows only something else (2 Peter 3:15 and Paul's rebuke).
 - The teacher's voice in the poem is not the Holy Spirit; do not make it so in the New Testament section.
 
 ## Before you report
