@@ -1,0 +1,1595 @@
+{
+  "type": "chapterStudy",
+  "book": "Proverbs",
+  "chapter": 24,
+  "chapterTitle": "Seven Falls and a Rescue",
+  "themeTitle": "Go After the One Being Led Away, and Do Not Cheer When an Enemy Falls",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Don’t be envious of evil men; neither desire to be with them:",
+      "understanding": "אַל תְּקַנֵּא בְּאַנְשֵׁי רָעָה, “Don’t be envious of evil men; neither desire to be with them:” — Four times this book tells somebody not to envy the wrong people, and this chapter has two of the four (3:31; 23:17; 24:1, 19). That is a great deal of attention for a feeling most of us would deny having. We say that we are disgusted by them. The teacher suspects something else, and he follows it one step further in: do not crave ‘to be with them’. The second verb is an appetite word, used of longing for food or for a thing one must have. So the picture is of someone standing outside a lit window. He has no plan to do what they do. He would only like to be asked in. It is the end of the road that began in chapter 1, where the gang said “Come with us” (Proverbs 1:11), and the young man was told not to walk there. Here nobody has invited him. He has begun inviting himself. Envy of that sort seldom fixes on the wickedness. It fixes on the ease: how they are never kept waiting, how others laugh when they laugh, how little they seem to worry about the bill. And since the envied thing looks harmless, the envy looks harmless too. You could test it by whom you are glad to be seen with, or by whose approval changes your day. The saying does not forbid knowing such people. Jesus ate with them, and they did not set His table for Him; He went to them in order to give something, and envy goes in order to get. What the teacher offers in place of the feeling is not a scolding. He asks you to listen, for the length of one more verse, to what is being said inside the house. קָנָא (qana), from the Hebrew jealous family: envious; it differs from its sibling עָוַן, to eye with suspicion, watch jealously; אִישׁ (ish), from the Hebrew man family: men; it differs from its sibling אָדָם, man, humanity, a human being; רַע (ra), from the Hebrew evil family: evil; it differs from its sibling אָוֶן, wrong that ends in nothing; אָוָה (avah), from the Hebrew desire family: desire; it differs from its sibling חָמַד, to desire, to delight in.",
+      "words": [
+        {
+          "strongs": "H7065",
+          "hebrew": "קָנָא",
+          "translit": "qânâʼ",
+          "english": "envious"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "men"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H183",
+          "hebrew": "אָוָה",
+          "translit": "ʼâvâh",
+          "english": "desire"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "for their hearts plot violence, and their lips talk about mischief.",
+      "understanding": "כִּי שֹׁד יֶהְגֶּה לִבָּם, “for their hearts plot violence, and their lips talk about mischief.” — The verb behind ‘plot’ has a holy history. It is to murmur, to go over words under the breath, and Joshua was told to do it with the book of the law: “you shall meditate on it day and night” (Joshua 1:8). These men meditate too. They have a text, and the text is שֹׁד, ruin, the stripping of what belongs to somebody else. They turn it over in the quiet the way another man turns over a psalm. That is worth knowing about evil. We picture it as a loss of control, and much of it is patient, regular and thoughtful, with set hours. Their lips have the other half of the work. עָמָל, ‘mischief’, is a word that usually means toil, the wearing trouble of a hard life, and here it is trouble that they make for others to carry. The wicked man of Psalm 10 keeps the same thing in the same place, under his tongue (Psalm 10:7). So heart and lips agree perfectly. These people have integrity, of a kind: inside and outside match. This is the answer to the envy of verse 1, and it is a strange one, for the teacher says nothing yet about their being caught. That comes later. He tells you what it is like in there. You wanted to be with them; this is the conversation. You would have to sit through it every evening, and laugh in the right places, and after a while you would be murmuring it on your own. For everybody has a text that the heart goes back to when nothing else is asked of it, in the bath, at the traffic lights, at three in the morning. What does yours say over to itself? שֹׁד (shod), from the Hebrew violence family: violence; it differs from its sibling חָמָס, violence, wrong done by force or false word; הָגָה (hagah), from the Hebrew meditate family: plot; it differs from its sibling שִׂיחַ, to turn over in the mind and talk through; לֵב (leb), from the Hebrew heart family: hearts; it differs from its sibling כִּלְיָה, the kidneys: the deepest, most hidden part of a person, where conscience and feeling lie; עָמָל (amal), from the Hebrew pain family: mischief; it differs from its sibling עִצָּבוֹן, painful toil, sorrow; שָׂפָה (saphah), from the Hebrew language family: lips; it differs from its sibling לָשׁוֹן, tongue, language.",
+      "words": [
+        {
+          "strongs": "H7701",
+          "hebrew": "שֹׁד",
+          "translit": "shôd",
+          "english": "violence"
+        },
+        {
+          "strongs": "H1897",
+          "hebrew": "הָגָה",
+          "translit": "hâgâh",
+          "english": "plot"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "hearts"
+        },
+        {
+          "strongs": "H5999",
+          "hebrew": "עָמָל",
+          "translit": "ʻâmâl",
+          "english": "mischief"
+        },
+        {
+          "strongs": "H8193",
+          "hebrew": "שָׂפָה",
+          "translit": "sâphâh",
+          "english": "lips"
+        },
+        {
+          "strongs": "H1696",
+          "hebrew": "דָבַר",
+          "translit": "dâbar",
+          "english": "talk"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "Through wisdom a house is built; by understanding it is established;",
+      "understanding": "בְּחָכְמָה יִבָּנֶה בָּיִת, “Through wisdom a house is built; by understanding it is established;” — Wisdom, understanding, and in the next verse knowledge: the three stand in this order in a few memorable places. By them Yahweh founded the earth, established the heavens and broke open the deeps (Proverbs 3:19-20). With them He filled the craftsman who was to make His tent (Exodus 31:3), and Solomon’s bronze-worker, a widow’s son, had all three as well (1 Kings 7:14). Now they are wanted for a house in an ordinary street. That is a large thing to say about a kitchen. The skill that holds up the sky is the skill for keeping a home standing, and there is no second, smaller kind for domestic use. The two verbs divide the labour. ‘Built’ is the raising of it, which people come to look at. ‘Established’ is a word for making a thing stand firm, so that it does not shift, and it is slow work with nothing to show for it: the bill paid on the day, the apology made before bed, the promise to a child kept when it had become a nuisance. Both verbs are passive, and no builder is named. It might be a father, or a widow, or four friends who share a flat; ‘house’ in Hebrew takes in the walls and the people. Nor does the saying claim that every house which fell was foolishly built. Job lost his children under the roof of one, brought down by a wind from the wilderness (Job 1:19), and God Himself had called him upright (Job 1:8). It tells you what to build with. If your own has come down, by someone else’s doing or by your own, the materials are still to be had, and Yahweh “gives wisdom” (Proverbs 2:6). חׇכְמָה (chokmah), wisdom and תָּבוּן (tabun), understanding: two members of the Hebrew wisdom family meet here.",
+      "words": [
+        {
+          "strongs": "H2451",
+          "hebrew": "חׇכְמָה",
+          "translit": "chokmâh",
+          "english": "wisdom"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        },
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "built"
+        },
+        {
+          "strongs": "H8394",
+          "hebrew": "תָּבוּן",
+          "translit": "tâbûwn",
+          "english": "understanding"
+        },
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "established"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "by knowledge the rooms are filled with all rare and beautiful treasure.",
+      "understanding": "כָּל הוֹן יָקָר וְנָעִים, “by knowledge the rooms are filled with all rare and beautiful treasure.” — You have heard these words before, from other mouths. In chapter 1 the gang promised the boy ‘all valuable wealth’, כָּל הוֹן יָקָר, and said “We’ll fill our houses with plunder.” (Proverbs 1:13). Here are the same three Hebrew words, and the same verb of filling, and a house. Two ways of furnishing a room have been set in front of him, and the finished rooms might look alike to a visitor. One was filled in a night. The other is filled ‘by knowledge’, which is about the slowest way there is. And the teacher, who is no enemy of nice things, lets the second house have one word more than the first: נָעִים, ‘beautiful’, or rather lovely, pleasant to be with. It is the word for brothers who live together in unity (Psalm 133:1), and in chapter 22 for the sayings of the wise when they are kept inside you (22:18). The thieves could offer costly. They had nothing to say about pleasant. So what are the treasures? Some of them may be things you could sell. The old love of a good table and a well-made chest is in this book, and nobody need be ashamed of it. But knowledge fills rooms with what is harder to steal: they know how she takes her tea, they know which subject to leave alone tonight, they know the story behind the crack in the jug. A stranger could walk through and see nothing much. Nobody may turn this round, and tell a poor family that their bare rooms prove them ignorant; “Better is little, with the fear of Yahweh” (Proverbs 15:16) comes from the same shelf. Look round the place where you are sitting. What in it did you come by slowly? דַּעַת (daath), from the Hebrew know family: knowledge; it differs from its sibling נָכַר, to look intently, recognize, take notice of; הוֹן (hon), from the Hebrew wealth family: treasure; it differs from its sibling עֹשֶׁר, riches, great plenty.",
+      "words": [
+        {
+          "strongs": "H1847",
+          "hebrew": "דַּעַת",
+          "translit": "daʻath",
+          "english": "knowledge"
+        },
+        {
+          "strongs": "H2315",
+          "hebrew": "חֶדֶר",
+          "translit": "cheder",
+          "english": "rooms"
+        },
+        {
+          "strongs": "H4390",
+          "hebrew": "מָלֵא",
+          "translit": "mâlêʼ",
+          "english": "filled"
+        },
+        {
+          "strongs": "H1952",
+          "hebrew": "הוֹן",
+          "translit": "hôwn",
+          "english": "treasure"
+        },
+        {
+          "strongs": "H3368",
+          "hebrew": "יָקָר",
+          "translit": "yâqâr",
+          "english": "rare"
+        },
+        {
+          "strongs": "H5273",
+          "hebrew": "נָעִים",
+          "translit": "nâʻîym",
+          "english": "beautiful"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "A wise man has great power; and a knowledgeable man increases strength;",
+      "understanding": "גֶּבֶר חָכָם בַּעוֹז, “A wise man has great power; and a knowledgeable man increases strength;” — Hebrew has several words for a man, and גֶּבֶר is the one with muscles in it, close kin to the words for a hero and for might. ‘A strong man who is wise is in strength’, the line runs, and all the weight falls on the quiet adjective. The old Greek translation makes it a plain comparison, a wise man better than a strong one, and that is near the sense. The Hebrew is a little subtler. It does not despise strength; it asks where strength comes from and whether it lasts. A body has its best years and then hands them back. The man of knowledge ‘makes power firm’, and the verb is the one Yahweh used to Joshua at the river, translated there ‘be courageous’ (Joshua 1:9): it is to brace a thing so that it holds. That sort of power can go on growing in somebody who needs a hand with the stairs. The Preacher once saw it happen. A great king had built his siege works round a little city with few men in it, and there was a poor man inside, and he was wise, and he saved the place. The story has a sour ending: “yet no man remembered that same poor man” (Ecclesiastes 9:15). So the saying is true, and it leaves out the thanks. Nor does it say that you will always be listened to. It may still change what you ask for. When we feel weak we pray for more force: more money, more energy, a louder voice in the meeting. Often what we are short of is one piece of understanding, such as what the other person is actually afraid of. Ten minutes of that will sometimes move what a year of pushing has not. גֶּבֶר (geber), from the Hebrew man family: man; it differs from its sibling אָדָם, man, humanity, a human being; חָכָם (chakam), from the Hebrew wisdom family: wise; it differs from its sibling שָׂכַל, to be prudent, to have insight; עֹז (oz), power and כֹּחַ (koach), strength: two members of the Hebrew power family meet here; דַּעַת (daath), from the Hebrew know family: knowledgeable; it differs from its sibling נָכַר, to look intently, recognize, take notice of; אָמַץ (amats), from the Hebrew harden family: increases; it differs from its sibling קָשָׁה, to be hard, severe, stubborn.",
+      "words": [
+        {
+          "strongs": "H1397",
+          "hebrew": "גֶּבֶר",
+          "translit": "geber",
+          "english": "man"
+        },
+        {
+          "strongs": "H2450",
+          "hebrew": "חָכָם",
+          "translit": "châkâm",
+          "english": "wise"
+        },
+        {
+          "strongs": "H5797",
+          "hebrew": "עֹז",
+          "translit": "ʻôz",
+          "english": "power"
+        },
+        {
+          "strongs": "H1847",
+          "hebrew": "דַּעַת",
+          "translit": "daʻath",
+          "english": "knowledgeable"
+        },
+        {
+          "strongs": "H553",
+          "hebrew": "אָמַץ",
+          "translit": "ʼâmats",
+          "english": "increases"
+        },
+        {
+          "strongs": "H3581",
+          "hebrew": "כֹּחַ",
+          "translit": "kôach",
+          "english": "strength"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "for by wise guidance you wage your war; and victory is in many advisors.",
+      "understanding": "בְתַחְבֻּלוֹת תַּעֲשֶׂה לְּךָ מִלְחָמָה, “for by wise guidance you wage your war; and victory is in many advisors.” — Two older sayings have been joined here with hardly a seam. The first half is close to 20:18, and the second repeats, word for word, the end of 11:14, where the ropes and the steering that lie behind תַּחְבֻּלוֹת have been looked at. What does the new place add? For one thing, a small ‘for’, which ties it to the strong man of verse 5. He has knowledge, and the proof of it is that he asks. We might have thought that to be wise was to need no advice. In this book the need for advice grows with wisdom, and it is the fool who is sure that he can manage. For another thing, there is the little word לְּךָ, ‘for yourself’, which the WEB shows as ‘your’ war. Everyone has one sooner or later. It may be an illness, a tribunal, a son in trouble, a habit that has beaten you more often than you have told anyone. The reflex in such a time is to pull up the drawbridge, and to call it courage or privacy, or not wanting to be a burden. But the strategy is made with other people. The Hebrew for the last phrase is ‘in the abundance of one who advises’, and what they bring is תְּשׁוּעָה, deliverance, which an earlier saying had put in one pair of hands only: “The horse is prepared for the day of battle; but victory is with Yahweh.” (Proverbs 21:31). The two belong together. Take the best counsel you can find, and do not worship it. If the war you are in is one that you have been fighting in secret, then tonight’s wise guidance may be as simple as a telephone call to one steady person, beginning with the words ‘I have not told you this’. מִלְחָמָה (milchamah), from the Hebrew war family: war; it differs from its sibling לָחַם, to fight, make war, do battle; תְּשׁוּעָה (teshuah), from the Hebrew salvation family: victory; it differs from its sibling מָלַט, to slip away, escape; יָעַץ (yaats), from the Hebrew wisdom family: advisors; it differs from its sibling בִּין, to discern, to understand.",
+      "words": [
+        {
+          "strongs": "H8458",
+          "hebrew": "תַּחְבֻּלָה",
+          "translit": "tachbulâh",
+          "english": "guidance"
+        },
+        {
+          "strongs": "H4421",
+          "hebrew": "מִלְחָמָה",
+          "translit": "milchâmâh",
+          "english": "war"
+        },
+        {
+          "strongs": "H8668",
+          "hebrew": "תְּשׁוּעָה",
+          "translit": "tᵉshûwʻâh",
+          "english": "victory"
+        },
+        {
+          "strongs": "H7230",
+          "hebrew": "רֹב",
+          "translit": "rôb",
+          "english": "many"
+        },
+        {
+          "strongs": "H3289",
+          "hebrew": "יָעַץ",
+          "translit": "yâʻats",
+          "english": "advisors"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "Wisdom is too high for a fool: he doesn’t open his mouth in the gate.",
+      "understanding": "רָאמוֹת לֶאֱוִיל חָכְמוֹת, “Wisdom is too high for a fool: he doesn’t open his mouth in the gate.” — It is an odd first word. As the WEB has it, wisdom is ‘too high’, up on a shelf that the fool cannot reach. The same letters, though, spell the Hebrew for some rare thing out of the sea, which stands beside wisdom in Job: “No mention shall be made of coral or of crystal. Yes, the price of wisdom is above rubies.” (Job 28:18). A listener may well have caught both, wisdom as far above him and as costly as a jewel he has no means to buy. The fool in question is the אֱוִיל, the one who despises correction, and that explains the height. Nobody put wisdom out of his reach. The book has had her in the street and at the crossroads, calling. But the way up to her is by being told that you are wrong, and he will not set his foot on that step. Then the scene moves to the gate, where the elders sat, cases were heard and a town made up its mind. There, for once, he ‘doesn’t open his mouth’. He has had plenty to say everywhere else. It is a sharp little picture of a man who is loud at home and in the tavern and has nothing to offer on the one morning when words are needed. It has to be handled with care, because silence at the gate has many causes. Some are quiet in meetings since they were laughed at when they last spoke, or because the meeting is not in their language, or nobody has asked. Chapter 31 tells the king to open his mouth for those very people (31:8-9). This man’s trouble began long before the meeting, in all the evenings when somebody tried to teach him something. Every town needs a few who did their listening early. רוּם (rum), from the Hebrew exalt family: high; it differs from its sibling שָׂגַב, to be set high, out of reach; אֱוִיל (evil), from the Hebrew fool family: fool; it differs from its sibling כְּסִיל, the settled fool, who trusts himself and will not learn; שַׁעַר (shaar), from the Hebrew gate family: gate; it differs from its sibling דֶּלֶת, a door leaf, the part that swings.",
+      "words": [
+        {
+          "strongs": "H7311",
+          "hebrew": "רוּם",
+          "translit": "rûwm",
+          "english": "high"
+        },
+        {
+          "strongs": "H191",
+          "hebrew": "אֱוִיל",
+          "translit": "ʼĕvîyl",
+          "english": "fool"
+        },
+        {
+          "strongs": "H2454",
+          "hebrew": "חׇכְמוֹת",
+          "translit": "chokmôwth",
+          "english": "Wisdom"
+        },
+        {
+          "strongs": "H6605",
+          "hebrew": "פָּתַח",
+          "translit": "pâthach",
+          "english": "open"
+        },
+        {
+          "strongs": "H6310",
+          "hebrew": "פֶּה",
+          "translit": "peh",
+          "english": "mouth"
+        },
+        {
+          "strongs": "H8179",
+          "hebrew": "שַׁעַר",
+          "translit": "shaʻar",
+          "english": "gate"
+        }
+      ]
+    },
+    {
+      "v": 8,
+      "text": "One who plots to do evil will be called a schemer.",
+      "understanding": "מְחַשֵּׁב לְהָרֵעַ, “One who plots to do evil will be called a schemer.” — He ends up with a title. בַּעַל מְזִמּוֹת, they call him, ‘master of schemes’, as one might say master of hounds. It sounds nearly like a compliment, and perhaps he would take it for one. Hebrew uses בַּעַל for the owner of a thing, and so there is a question folded into the nickname: which of the two is owned? The noun after it has fallen a long way. At the start of the book מְזִמָּה was one of the gifts on offer, translated ‘discretion’, the ability to think ahead (1:4). It is a good mind’s best tool. Nothing in the tool has changed between chapter 1 and here. This man thinks ahead beautifully, and what he thinks about is how to do harm. His verb, חָשַׁב, belongs also to the skilled designers of the tabernacle (Exodus 35:35), who had to see the pattern before there was any cloth. So he has imagination, patience and foresight, and the teacher’s regret is in the choice of words: what a waste of a mind. Then there is the matter of who gives him the name. It is ‘they’, people in general. He has supposed that it was all inside his own head, since nothing has been done yet; he is only ‘plotting’. But a mind with that much traffic in it cannot be kept private. It gets into the pause before he answers, and into the way he remembers things about you, and one day he finds that the room has gone careful. Nobody can prove anything. They merely count the spoons. It is a lonely sort of cleverness. You may have a gift for seeing several moves ahead, and it can be spent on a neighbour’s good quite as well as on his harm. Plan somebody a kindness that he will never trace. חָשַׁב (chashab), from the Hebrew devise family: plots; it differs from its sibling בָּדָא, to invent, make up out of one’s own mind; רָעַע (raa), from the Hebrew evil family: do evil; it differs from its sibling זִמָּה, wickedness, lewdness; מְזִמָּה (mezimmah), schemer: here in its other sense, a plan or purpose, often a wicked one, not the Hebrew wisdom family’s ‘discretion’.",
+      "words": [
+        {
+          "strongs": "H2803",
+          "hebrew": "חָשַׁב",
+          "translit": "châshab",
+          "english": "plots"
+        },
+        {
+          "strongs": "H7489",
+          "hebrew": "רָעַע",
+          "translit": "râʻaʻ",
+          "english": "do evil"
+        },
+        {
+          "strongs": "H4209",
+          "hebrew": "מְזִמָּה",
+          "translit": "mᵉzimmâh",
+          "english": "schemer"
+        },
+        {
+          "strongs": "H7121",
+          "hebrew": "קָרָא",
+          "translit": "qârâʼ",
+          "english": "called"
+        }
+      ]
+    },
+    {
+      "v": 9,
+      "text": "The schemes of folly are sin. The mocker is detested by men.",
+      "understanding": "זִמַּת אִוֶּלֶת חַטָּאת, “The schemes of folly are sin. The mocker is detested by men.” — The schemer of verse 8 and the ‘schemes’ of this one come from a single Hebrew root, so his portrait goes on, and the question is what God calls the thing he does. The answer is one short word: sin. It is striking because nothing has happened yet. A plan of this kind is already the wrong itself, some way before the deed, and it is called folly too, with the word for the folly of the man who will not be told. So he who thought himself the cleverest person in the street is filed under two headings he would not have chosen. The next line moves from what the thing is to how it is felt. ‘Detested’ is תּוֹעֲבַת, the strong word that Proverbs often uses for what Yahweh cannot stand: false scales, a lying mouth, a proud heart. Here it is people who are sickened. Even a society that is not very particular about sin finds, in the end, that it cannot live with the scoffer. He laughs at every attempt to do better, and everyone he laughs at has gone home a little smaller. You can enjoy such a man for an evening. Try running a hospital ward with him, or a marriage. We tend to grade sins by the damage reported. This verse goes in at the planning stage, and so it reaches people with quite clean records: the speech you have been rehearsing which is meant to wound, the email in the drafts folder, the little trap laid for a colleague that may never be needed. A passing thought that you hate and send away is another matter. A scheme is a thought that has been given a chair and asked to stay. It can still be told to go, and tonight is sooner than the day after it has worked. זִמָּה (zimmah), from the Hebrew evil family: schemes; it differs from its sibling רַע, bad, evil; אִוֶּלֶת (ivveleth), from the Hebrew fool family: folly; it differs from its sibling כְּסִיל, the settled fool, who trusts himself and will not learn; חַטָּאָה (chattaah), from the Hebrew sin family: sin; it differs from its sibling פֶּשַׁע, rebellion, a deliberate revolt; לוּץ (luts), from the Hebrew laugh family: mocker; it differs from its sibling לָעַג, to mock, to jeer at; תּוֹעֵבַה (toebah), from the Hebrew clean family: detested; it differs from its sibling טָמֵא, unclean, defiled; אָדָם (adam), from the Hebrew man family: men; it differs from its sibling אִישׁ, man as an individual, a male, a husband.",
+      "words": [
+        {
+          "strongs": "H2154",
+          "hebrew": "זִמָּה",
+          "translit": "zimmâh",
+          "english": "schemes"
+        },
+        {
+          "strongs": "H200",
+          "hebrew": "אִוֶּלֶת",
+          "translit": "ʼivveleth",
+          "english": "folly"
+        },
+        {
+          "strongs": "H2403",
+          "hebrew": "חַטָּאָה",
+          "translit": "chaṭṭâʼâh",
+          "english": "sin"
+        },
+        {
+          "strongs": "H3887",
+          "hebrew": "לוּץ",
+          "translit": "lûwts",
+          "english": "mocker"
+        },
+        {
+          "strongs": "H8441",
+          "hebrew": "תּוֹעֵבַה",
+          "translit": "tôwʻêbah",
+          "english": "detested"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "men"
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "text": "If you falter in the time of trouble, your strength is small.",
+      "understanding": "צַר כֹּחֶכָה, “If you falter in the time of trouble, your strength is small.” — Two words side by side make the saying, and they are nearly the same word: צָרָה, ‘trouble’, and צַר, ‘small’. Both mean narrow. On a narrow day your strength is narrow; you are squeezed, and find that there was less of you than you had supposed. The verb before them is not a word for wickedness. It is to go slack, as hands do that have been holding on for too long. Read harshly, the verse could be thrown at someone who has collapsed, and it has been. Read slowly, it is closer to a doctor’s remark than to a judge’s. Trouble does not make weakness; it shows it, at a time when it can no longer be hidden by a full diary. And a thing that has been shown can be seen to. What should be done for slack hands? Isaiah was told, in this verse’s own word for slack and in the verb of verse 5: “Strengthen the weak hands, and make firm the feeble knees.” (Isaiah 35:3). It is said to other people about you. Paul’s order for a church is alike: “encourage the faint-hearted, support the weak” (1 Thessalonians 5:14). And of God it is written that “He increases the strength of him who has no might” (Isaiah 40:29), which would be an empty promise if nobody ever ran out. When Elijah had had enough, and said so, he was given sleep, and bread, and the plain word that the journey was too much for him (1 Kings 19:4-8). If you are past the end of your strength today, let this line send you to someone rather than into hiding. Say to them that you are not managing. If you have thoughts of ending your life, tell somebody now, a doctor or an emergency line or the person in the next room. And if today happens to be a wide day, it is a good one for finding out how strong you are, and for getting to know the people you may need. רָפָה (raphah), from the Hebrew weary family: falter; it differs from its sibling יָגַע, to toil, to labour until worn out; יוֹם (yom), from the Hebrew time family: time; it differs from its sibling עֵת, time, season; צָרָה (tsarah), from the Hebrew afflict family: trouble; it differs from its sibling עֳנִי, affliction, misery, being pressed down; כֹּחַ (koach), from the Hebrew power family: strength; it differs from its sibling חַיִל, force, the strength of resources and numbers.",
+      "words": [
+        {
+          "strongs": "H7503",
+          "hebrew": "רָפָה",
+          "translit": "râphâh",
+          "english": "falter"
+        },
+        {
+          "strongs": "H3117",
+          "hebrew": "יוֹם",
+          "translit": "yôwm",
+          "english": "time"
+        },
+        {
+          "strongs": "H6869",
+          "hebrew": "צָרָה",
+          "translit": "tsârâh",
+          "english": "trouble"
+        },
+        {
+          "strongs": "H3581",
+          "hebrew": "כֹּחַ",
+          "translit": "kôach",
+          "english": "strength"
+        }
+      ]
+    },
+    {
+      "v": 11,
+      "text": "Rescue those who are being led away to death! Indeed, hold back those who are staggering to the slaughter!",
+      "understanding": "הַצֵּל לְקֻחִים לַמָּוֶת, “Rescue those who are being led away to death! Indeed, hold back those who are staggering to the slaughter!” — After ten verses on houses, counsel and strength, we learn what the strength was for. ‘Snatch out those who are being taken to death.’ The people themselves are given in two passive pictures. They are ‘taken’, with somebody else’s hand on their arm; and they are ‘staggering’, a word for a foot that slips, which the Law uses of a poor neighbour whose hand can no longer support him, where the instruction is “you shall uphold him” (Leviticus 25:35). Who they are is not said. They might be condemned on false evidence, or captives, or sold. Nor does the teacher add that they are innocent and grateful, or of your own nation. Death is where they are being led, and that is given as reason enough. The close of the verse has been heard in two ways. The WEB takes it as a second order, to hold them back from the edge. Others hear a plea to the rescuer: ‘oh, do not hold yourself back!’ The Hebrew verb means to withhold, and it carries both; anyone who keeps himself back has let them go forward. It would be a mistake to read this as heroics. Nobody can answer every cry there is, and the next verse will ask about what you knew, never about what was beyond you. For most of us rescue is a duller word. It is a number rung when there are screams through the wall; a report made, with a name signed to it; a lawyer paid; a seat kept beside an addict at the clinic; a girl believed. If the danger is violent, call those whose work it is and do not go in alone. If you are yourself the one being led, this verse is God’s command to other people about you. You are allowed to shout for them. נָצַל (natsal), from the Hebrew salvation family: Rescue; it differs from its sibling יָשַׁע, to save, to deliver, to bring to safety; מָוֶת (maveth), from the Hebrew death family: death; it differs from its sibling גָּוַע, to breathe out one’s last, to expire; מוֹט (mot), from the Hebrew stumble family: staggering; it differs from its sibling כָּשַׁל, to stumble and go down.",
+      "words": [
+        {
+          "strongs": "H5337",
+          "hebrew": "נָצַל",
+          "translit": "nâtsal",
+          "english": "Rescue"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "led away"
+        },
+        {
+          "strongs": "H4194",
+          "hebrew": "מָוֶת",
+          "translit": "mâveth",
+          "english": "death"
+        },
+        {
+          "strongs": "H4131",
+          "hebrew": "מוֹט",
+          "translit": "môwṭ",
+          "english": "staggering"
+        },
+        {
+          "strongs": "H2027",
+          "hebrew": "הֶרֶג",
+          "translit": "hereg",
+          "english": "slaughter"
+        },
+        {
+          "strongs": "H2820",
+          "hebrew": "חָשַׂךְ",
+          "translit": "châsak",
+          "english": "hold back"
+        }
+      ]
+    },
+    {
+      "v": 12,
+      "text": "If you say, “Behold, we didn’t know this”; doesn’t he who weighs the hearts consider it? He who keeps your soul, doesn’t he know it? Shall he not render to every man according to his work?",
+      "understanding": "הֵן לֹא יָדַעְנוּ זֶה, “If you say, ‘Behold, we didn’t know this’; doesn’t he who weighs the hearts consider it? He who keeps your soul, doesn’t he know it? Shall he not render to every man according to his work?” — ‘We did not know’: he says it in the plural, though the teacher has been speaking to one person. An excuse feels safer in company. It is a very old sentence. The first man to use it had his brother’s blood in the ground, and he was asked where Abel was: “I don’t know. Am I my brother’s keeper?” (Genesis 4:9). Three questions come back, and between them they leave no corner. The One who weighs hearts, does He not see through it? The One who keeps your own soul, does He not know? Will He not give back to a man what his work deserves? Look at the middle one. It names God by a kindness. All the time you were deciding that somebody else’s life was not your affair, there was One for whom yours was, and He did not once say that He had not noticed. There is a good deal of careful not-knowing in the world, and it takes effort: the question you do not ask because of what the answer might oblige you to, the subject changed, the other route home. He weighs that too. Yet the same scales are the hope of a tender conscience. If you truly did not know, He knows it. Perhaps someone you loved was being led away, by an illness or a despair that they kept hidden, and you have gone over every day since for the sign that you missed. This verse was written against a man who makes a pretence, and it is not aimed at you. The Weigher of hearts can tell grief from guilt, though you may not be able to, and He is the keeper of your soul as well. The last words, about each man’s work, will come back in verse 29, in the wrong mouth. יָדַע (yada), from the Hebrew know family: know; it differs from its sibling נָכַר, to look intently, recognize, take notice of; בִּין (bin), from the Hebrew wisdom family: consider; it differs from its sibling שָׂכַל, to be prudent, to have insight; נָצַר (natsar), from the Hebrew keep family: keeps; it differs from its sibling שָׁמַר, to keep, to guard, to watch over; נֶפֶשׁ (nephesh), from the Hebrew life family: soul; it differs from its sibling חַי, living, with life in it; שׁוּב (shub), from the Hebrew return family: render; it differs from its sibling סוּר, to turn aside, turn off the way, depart from; אָדָם (adam), from the Hebrew man family: man; it differs from its sibling אִישׁ, man as an individual, a male, a husband; פֹּעַל (poal), from the Hebrew work family: work; it differs from its sibling עֲבֹדָה, work, service.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "say"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H8505",
+          "hebrew": "תָּכַן",
+          "translit": "tâkan",
+          "english": "weighs"
+        },
+        {
+          "strongs": "H3826",
+          "hebrew": "לִבָּה",
+          "translit": "libbâh",
+          "english": "hearts"
+        },
+        {
+          "strongs": "H995",
+          "hebrew": "בִּין",
+          "translit": "bîyn",
+          "english": "consider"
+        },
+        {
+          "strongs": "H5341",
+          "hebrew": "נָצַר",
+          "translit": "nâtsar",
+          "english": "keeps"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "render"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "man"
+        },
+        {
+          "strongs": "H6467",
+          "hebrew": "פֹּעַל",
+          "translit": "pôʻal",
+          "english": "work"
+        }
+      ]
+    },
+    {
+      "v": 13,
+      "text": "My son, eat honey, for it is good; the droppings of the honeycomb, which are sweet to your taste:",
+      "understanding": "אֱכָל בְּנִי דְבַשׁ, “My son, eat honey, for it is good; the droppings of the honeycomb, which are sweet to your taste:” — Eat! After the scales and the slaughter there is a father holding out a spoon. The command is as real as any other in the chapter, and the reason he gives is simply that it is good. That should correct some of our ideas about what God’s teachers are like. This one has noticed honey. He knows the difference between the common sort and נֹפֶת, the drops that fall from the comb by themselves before anyone presses it, and he knows where on the palate it is sweetest. He will spoil nothing by hurrying on to the lesson, which waits for a verse of its own. Jonathan, worn out in a long day’s fighting, once put honey to his mouth on the end of his staff, “and his eyes brightened” (1 Samuel 14:27). Every parent has watched something like it. Honey has a darker use elsewhere in the book, on the lips of someone who means harm (5:3), and later a sensible limit is set, for a man can make himself sick on it (25:16). Neither of those is mentioned here, and it would be a pity to rush them in. There are earnest people who cannot enjoy a good thing without an apology or a warning attached. If you are one, the verse has been put here for you, and it comes from the wise. Pleasure is one of the ways a child learns to trust a parent’s judgement: he said it was good, I tried it, he was right. Then one day he holds out something that does not look sweet at all, and you have a reason to open your mouth. When did you last eat something slowly, and thank God for exactly how it tasted? טוֹב (tob), from the Hebrew good family: good; it differs from its sibling מֵיטָב, the best, the best part (from יָטַב, to be good).",
+      "words": [
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H398",
+          "hebrew": "אָכַל",
+          "translit": "ʼâkal",
+          "english": "eat"
+        },
+        {
+          "strongs": "H1706",
+          "hebrew": "דְּבַשׁ",
+          "translit": "dᵉbash",
+          "english": "honey"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        },
+        {
+          "strongs": "H5317",
+          "hebrew": "נֹפֶת",
+          "translit": "nôpheth",
+          "english": "honeycomb"
+        },
+        {
+          "strongs": "H4966",
+          "hebrew": "מָתוֹק",
+          "translit": "mâthôwq",
+          "english": "sweet"
+        },
+        {
+          "strongs": "H2441",
+          "hebrew": "חֵךְ",
+          "translit": "chêk",
+          "english": "taste"
+        }
+      ]
+    },
+    {
+      "v": 14,
+      "text": "so you shall know wisdom to be to your soul; if you have found it, then there will be a reward, your hope will not be cut off.",
+      "understanding": "כֵּן דְּעֶה חָכְמָה לְנַפְשֶׁךָ, “so you shall know wisdom to be to your soul; if you have found it, then there will be a reward, your hope will not be cut off.” — ‘Know wisdom like that, for your soul.’ It is an order again, the partner of ‘eat’, and it tells you what kind of knowing is meant. Nobody was ever told that honey is sweet and so came to know it. There is a knowledge that can be passed over a counter, and another kind that has to be put in the mouth, and wisdom belongs to the second. You may have a shelf of books on patience. The first time that you hold your tongue in a real quarrel, and see the other face change, you have tasted it, and nobody can afterwards persuade you that it is only a theory. The little ‘if you have found it’ is honest: not everybody who hears about her does find her. Then come two lines you met a chapter ago, almost to the letter, where they steadied someone who was envying sinners (23:18). Here they are attached to wisdom herself. The WEB’s ‘reward’ is אַחֲרִית, which is really an afterwards, what there is at the end. And ‘hope’, תִּקְוָה, is a word that can also mean a cord, as it does of the scarlet thread in Rahab’s window; so it suits the verb, for a cord is a thing that might be cut. Yours will not be. How far does the promise reach? The verse does not say, and a fair number of wise people have died with their dearest hopes unmet. The New Testament will have a good deal more to say about an afterwards that not even dying can cut short. What this line does settle is the direction. Folly is sweet first. Wisdom is sweet and there is more of it ahead, and an old woman who has followed her for sixty years will tell you that the best was not at the beginning. יָדַע (yada), from the Hebrew know family: know; it differs from its sibling נָכַר, to look intently, recognize, take notice of; חׇכְמָה (chokmah), from the Hebrew wisdom family: wisdom; it differs from its sibling בִּינָה, understanding, discernment; נֶפֶשׁ (nephesh), from the Hebrew life family: soul; it differs from its sibling חָיָה, to live, to stay alive; תִּקְוָה (tiqvah), from the Hebrew wait family: hope; it differs from its sibling יָחַל, to wait, hope, be patient, hold out.",
+      "words": [
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "know"
+        },
+        {
+          "strongs": "H2451",
+          "hebrew": "חׇכְמָה",
+          "translit": "chokmâh",
+          "english": "wisdom"
+        },
+        {
+          "strongs": "H5315",
+          "hebrew": "נֶפֶשׁ",
+          "translit": "nephesh",
+          "english": "soul"
+        },
+        {
+          "strongs": "H4672",
+          "hebrew": "מָצָא",
+          "translit": "mâtsâʼ",
+          "english": "found"
+        },
+        {
+          "strongs": "H319",
+          "hebrew": "אַחֲרִית",
+          "translit": "ʼachărîyth",
+          "english": "reward"
+        },
+        {
+          "strongs": "H8615",
+          "hebrew": "תִּקְוָה",
+          "translit": "tiqvâh",
+          "english": "hope"
+        },
+        {
+          "strongs": "H3772",
+          "hebrew": "כָּרַת",
+          "translit": "kârath",
+          "english": "cut off"
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "text": "Don’t lay in wait, wicked man, against the habitation of the righteous. Don’t destroy his resting place:",
+      "understanding": "אַל תֶּאֱרֹב רָשָׁע, “Don’t lay in wait, wicked man, against the habitation of the righteous. Don’t destroy his resting place:” — For a moment the teacher turns his head and speaks to somebody else. The son has been addressed all along; now it is the man behind the hedge. ‘Do not lie in wait, wicked man.’ He had supposed that he could not be seen. The two words for the house he is watching both have grass on them. נָוֶה can be a pasture or a fold, and רֵבֶץ is a place where animals lie down; Isaiah uses the pair together for flocks and herds at rest (Isaiah 65:10). So the righteous man’s home is drawn as a sheepfold at evening, and we know what it makes of the one who is circling it. And the verb for what he wants to do, to ‘destroy’, belongs with the noun that was in the hearts of the men in verse 2. This is the plot, then, on its way to somebody’s door. Violence against a home is a particular kind of cruelty. A person who has been robbed or beaten where he sleeps will tell you that the things can be replaced, and what cannot be got back for a long time is the lying down. It may also be that the watcher is already inside. A home ought to be the place where nobody has to listen for footsteps, and if yours is not, then this ‘Don’t’ is spoken on your side of the door, and the resting place that God is defending is yours. Get help to be safe in it, or out of it. There are respectable ways of doing the same thing, too. One can empty a street with a rent rise, or undermine a good man’s place at work, quietly, over some months, and never once feel like a wolf. Why should a wicked man heed any of this? The next verse gives him a reason that he will understand: it does not work. רָשָׁע (rasha), wicked and צַדִּיק (tsaddiq), righteous: two members of the Hebrew righteous family meet here; נָוֶה (naveh), from the Hebrew dwell family: habitation; it differs from its sibling אֹהֶל, a tent; שָׁדַד (shadad), from the Hebrew violence family: destroy; it differs from its sibling חָמָס, violence, wrong done by force or false word.",
+      "words": [
+        {
+          "strongs": "H693",
+          "hebrew": "אָרַב",
+          "translit": "ʼârab",
+          "english": "lay in wait"
+        },
+        {
+          "strongs": "H7563",
+          "hebrew": "רָשָׁע",
+          "translit": "râshâʻ",
+          "english": "wicked"
+        },
+        {
+          "strongs": "H5116",
+          "hebrew": "נָוֶה",
+          "translit": "nâveh",
+          "english": "habitation"
+        },
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "righteous"
+        },
+        {
+          "strongs": "H7703",
+          "hebrew": "שָׁדַד",
+          "translit": "shâdad",
+          "english": "destroy"
+        },
+        {
+          "strongs": "H7258",
+          "hebrew": "רֵבֶץ",
+          "translit": "rêbets",
+          "english": "resting place"
+        }
+      ]
+    },
+    {
+      "v": 16,
+      "text": "for a righteous man falls seven times, and rises up again; but the wicked are overthrown by calamity.",
+      "understanding": "כִּי שֶׁבַע יִפּוֹל צַדִּיק וָקָם, “for a righteous man falls seven times, and rises up again; but the wicked are overthrown by calamity.” — He falls. That is said first, and said of the righteous man, and with the number that the Bible uses for the full measure of a thing. The verse is often quoted to somebody who has sinned again, as if it said that a good man sins seven times a day. God is indeed that patient; Jesus told us to forgive a brother seven times in a day, and He would hardly ask of us what the Father does not do (Luke 17:4). But this line is about something else. It begins with ‘for’, and it hangs on the raid of verse 15, and its last word is ‘calamity’. The falling is what trouble does to a man: the house attacked, the health gone, the business lost, and then another blow before he had his breath back. So the first thing that it takes away is a cruel idea. If someone goes down again and again, that is no proof that he was not righteous. It is what the verse expects of him. Now weigh the two halves. The righteous has seven falls and the wicked, in the Hebrew, needs only one stumble. The difference is not in how hard they were hit. It is all in one small word, וָקָם, ‘and rises’. Nothing is said of how. Paul could tell you something of it: “struck down, yet not destroyed” (2 Corinthians 4:9). He knew who had hold of him. Must every good person, then, be seen to get up in this life? Naboth did not, nor Stephen, and this book has a saying for that, too: “in death, the righteous has a refuge” (Proverbs 14:32). If you are on the ground as you read, you are not being told to spring up. He rose seven times, and no one has timed him. Turning your face the right way may be all of today’s rising. צַדִּיק (tsaddiq), righteous and רָשָׁע (rasha), wicked: two members of the Hebrew righteous family meet here; כָּשַׁל (kashal), from the Hebrew stumble family: overthrown; it differs from its sibling מוֹט, to totter, to be moved from one’s place; רַע (ra), from the Hebrew evil family: calamity; it differs from its sibling אָוֶן, wrong that ends in nothing.",
+      "words": [
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "righteous"
+        },
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "falls"
+        },
+        {
+          "strongs": "H7651",
+          "hebrew": "שֶׁבַע",
+          "translit": "shebaʻ",
+          "english": "seven"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "rises"
+        },
+        {
+          "strongs": "H7563",
+          "hebrew": "רָשָׁע",
+          "translit": "râshâʻ",
+          "english": "wicked"
+        },
+        {
+          "strongs": "H3782",
+          "hebrew": "כָּשַׁל",
+          "translit": "kâshal",
+          "english": "overthrown"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "calamity"
+        }
+      ]
+    },
+    {
+      "v": 17,
+      "text": "Don’t rejoice when your enemy falls. Don’t let your heart be glad when he is overthrown;",
+      "understanding": "בִּנְפֹל אוֹיִבְךָ אַל תִּשְׂמָח, “Don’t rejoice when your enemy falls. Don’t let your heart be glad when he is overthrown;” — The two verbs of verse 16 come back at once, and they have been put together. There the righteous man fell and the wicked stumbled. Here your enemy does both. So when you see somebody go down, the falling does not tell you which kind of man you are looking at. You may be sure that you know, and that is just the moment at which the teacher takes hold of your sleeve. He goes further in than behaviour. He does not only say that you should not cheer; he says that your heart is not to dance, for the second verb has a whirl in it. You may keep a perfectly straight face and be spinning inside. Who is not? The news comes that the manager who humiliated you has been walked out of the building, and something in your chest leaps up before you can stop it. The leap itself is nearly a reflex. The saying is about what you do next, whether you let it: whether you go and find someone to tell, and look for the details. When a man came to David with Saul’s crown, thinking to be thanked, David tore his clothes, and he and his men wept and fasted until evening (2 Samuel 1:10-12). Saul had hunted him for years. Job could put it on his list of things that he had not done, to be glad at the ruin of a man who hated him (Job 31:29). None of this asks you to call the enemy a friend, or to be sorry that a violent man can no longer reach you. Being able to sleep again is relief, and Proverbs itself has a city shout when the wicked perish (11:10). To enjoy his pain is something else, and you will know the difference by whether you want him to have more. אֹיֵב (oyeb), from the Hebrew enemy family: enemy; it differs from its sibling צַר, a foe, an adversary; שָׂמַח (samach), rejoice and גִּיל (gil), glad: two members of the Hebrew joy family meet here; לֵב (leb), from the Hebrew heart family: heart; it differs from its sibling כִּלְיָה, the kidneys: the deepest, most hidden part of a person, where conscience and feeling lie; כָּשַׁל (kashal), from the Hebrew stumble family: overthrown; it differs from its sibling מָעַד, to slip, as when the ankle turns.",
+      "words": [
+        {
+          "strongs": "H5307",
+          "hebrew": "נָפַל",
+          "translit": "nâphal",
+          "english": "falls"
+        },
+        {
+          "strongs": "H341",
+          "hebrew": "אֹיֵב",
+          "translit": "ʼôyêb",
+          "english": "enemy"
+        },
+        {
+          "strongs": "H8055",
+          "hebrew": "שָׂמַח",
+          "translit": "sâmach",
+          "english": "rejoice"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "heart"
+        },
+        {
+          "strongs": "H1523",
+          "hebrew": "גִּיל",
+          "translit": "gîyl",
+          "english": "glad"
+        },
+        {
+          "strongs": "H3782",
+          "hebrew": "כָּשַׁל",
+          "translit": "kâshal",
+          "english": "overthrown"
+        }
+      ]
+    },
+    {
+      "v": 18,
+      "text": "lest Yahweh see it, and it displease him, and he turn away his wrath from him.",
+      "understanding": "וְהֵשִׁיב מֵעָלָיו אַפּוֹ, “lest Yahweh see it, and it displease him, and he turn away his wrath from him.” — יְהֹוָה, from the god-names family: Yahweh. The reason given is startling, and it can sound almost sly: do not gloat, or God may let him off. Is that all, then, keep a sober face so that he gets the full dose? It cannot be, since in eleven verses’ time the same teacher will forbid you to wish him paid back at all. Listen to where the word ‘evil’ has gone. ‘Displease’ is, in Hebrew, ‘it is evil in His eyes’. Until now the evil in this chapter has lived at the other man’s address, and in this verse it has moved to yours. Yahweh was dealing with your enemy. Then He looked up and saw your face. The saying does not tell us what happens to the anger once it is turned back from him, and people have liked to finish the sentence. It is enough that the gloater’s own arithmetic is broken. He was so pleased to be on God’s side against that man, and he finds that God is not on a side in the way that he imagined. For what is the anger for? The God who sends disaster on Nineveh, and then relents when the city turns, does not enjoy the falling of anyone, and He asked His sulking prophet whether it was right to be angry (Jonah 4:4). To take pleasure in a judgement is to have mistaken it for entertainment. Those who have been badly hurt sometimes fear that if they stop hating, the one who did it will go free. This verse does not say so. The justice of the case never hung on your hatred. It is safe with One who saw it all before you did, and it leaves your heart at liberty for something better than keeping watch at another man’s ruin. רָאָה (raah), from the Hebrew see family: see; it differs from its sibling נָבַט, to look intently, gaze at, regard; רָעַע (raa), from the Hebrew evil family: displease; it differs from its sibling אָוֶן, wrong that ends in nothing; שׁוּב (shub), from the Hebrew return family: turn away; it differs from its sibling סוּר, to turn aside, turn off the way, depart from; אַף (aph), from the Hebrew anger family: wrath; it differs from its sibling חֵמָה, heat, fury, rage.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "see"
+        },
+        {
+          "strongs": "H7489",
+          "hebrew": "רָעַע",
+          "translit": "râʻaʻ",
+          "english": "displease"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "turn away"
+        },
+        {
+          "strongs": "H639",
+          "hebrew": "אַף",
+          "translit": "ʼaph",
+          "english": "wrath"
+        }
+      ]
+    },
+    {
+      "v": 19,
+      "text": "Don’t fret yourself because of evildoers; neither be envious of the wicked:",
+      "understanding": "אַל תִּתְחַר בַּמְּרֵעִים, “Don’t fret yourself because of evildoers; neither be envious of the wicked:” — Psalm 37 opens with this line, and the first three Hebrew words of it are the same there and here: “Don’t fret because of evildoers, neither be envious against those who work unrighteousness.” (Psalm 37:1). So it was a saying that people had by heart, and it could be sung. ‘Fret’ is a weak translation of a warm word. It comes from burning, as anger burns, and it stands in a form that turns it back upon the person: do not heat yourself up. It is an exact description. The wicked man is not made uncomfortable by your indignation. He is at dinner. You are the one lying awake at one in the morning, composing replies. Verse 1 had only the envy. Now the anger is set beside it, and that is shrewd, because they are often a single feeling in two coats. We should like to believe that we are angry at the injustice of it, and so we may be. But suppose that you were offered his house and his ease tomorrow, with no questions asked. How much of the heat would be left? Some would, in a good many people, and that part is worth keeping, for God is angry at wrong as well and has told us to rescue those it tramples (v. 11). Anger that gets up and does something for the victim is not fretting. Fretting stays where it is and re-reads the news. The psalm has a cure to offer that this line leaves out: “Rest in Yahweh, and wait patiently for him.” (Psalm 37:7). You may find that hard to do by an effort of will. It is a little easier to put the thing down that you were reading, and say to Him aloud what it was that made you hot. חָרָה (charah), from the Hebrew anger family: fret; it differs from its sibling אַף, nose, nostrils; רָעַע (raa), from the Hebrew evil family: evildoers; it differs from its sibling בְּלִיַּעַל, worthlessness, ‘no-profit’; קָנָא (qana), from the Hebrew jealous family: envious; it differs from its sibling עָוַן, to eye with suspicion, watch jealously; רָשָׁע (rasha), from the Hebrew righteous family: wicked; it differs from its sibling יָשָׁר, straight, upright, right.",
+      "words": [
+        {
+          "strongs": "H2734",
+          "hebrew": "חָרָה",
+          "translit": "chârâh",
+          "english": "fret"
+        },
+        {
+          "strongs": "H7489",
+          "hebrew": "רָעַע",
+          "translit": "râʻaʻ",
+          "english": "evildoers"
+        },
+        {
+          "strongs": "H7065",
+          "hebrew": "קָנָא",
+          "translit": "qânâʼ",
+          "english": "envious"
+        },
+        {
+          "strongs": "H7563",
+          "hebrew": "רָשָׁע",
+          "translit": "râshâʻ",
+          "english": "wicked"
+        }
+      ]
+    },
+    {
+      "v": 20,
+      "text": "for there will be no reward to the evil man; and the lamp of the wicked shall be snuffed out.",
+      "understanding": "כִּי לֹא תִהְיֶה אַחֲרִית לָרָע, “for there will be no reward to the evil man; and the lamp of the wicked shall be snuffed out.” — Set this under verse 14 and read them together. There, for the one who has found wisdom, ‘there is an afterwards’. Here, for the evil man, ‘there will be no afterwards’. It is one Hebrew noun both times, and both times the WEB calls it ‘reward’. That is good sense, but it lets something slip. The trouble with the wicked man’s life is less that he will miss a prize than that it has no next chapter. He has put the whole of himself into what he has now. The lamp says the same thing more quietly. You have had the line already in 13:9, where it was asked what use Bildad made of it, and what Job answered; so nobody may take it to a house that has gone dark and say why. What this place adds is the ‘for’. It has been brought here for the sake of a person who is awake at night, burning (v. 19), to be a reason to let go. Look at what he is envying. It is a lamp. A lamp in a dark street looks splendid, and the darker the street, the better it looks. It lives on what somebody pours into it. The one who envied the prosperous in Psalm 73 had his eyes opened in just this way, when he went into the sanctuary and “considered their latter end” (Psalm 73:17), and there it is again, this same noun. He was not told that they would be punished before Tuesday. He saw where it stopped. And you cannot see an ending like that and go on being merely envious, or merely pleased. If the man has no afterwards, and there is still oil in the lamp tonight, then he is one of those being led away, and you are back at verse 11. רַע (ra), from the Hebrew evil family: evil; it differs from its sibling חָנֵף, godless, profane: one who has turned from God while still keeping company with His people; רָשָׁע (rasha), from the Hebrew righteous family: wicked; it differs from its sibling צַדִּיק, in the right, and living rightly.",
+      "words": [
+        {
+          "strongs": "H319",
+          "hebrew": "אַחֲרִית",
+          "translit": "ʼachărîyth",
+          "english": "reward"
+        },
+        {
+          "strongs": "H7451",
+          "hebrew": "רַע",
+          "translit": "raʻ",
+          "english": "evil"
+        },
+        {
+          "strongs": "H5216",
+          "hebrew": "נִיר",
+          "translit": "nîyr",
+          "english": "lamp"
+        },
+        {
+          "strongs": "H7563",
+          "hebrew": "רָשָׁע",
+          "translit": "râshâʻ",
+          "english": "wicked"
+        },
+        {
+          "strongs": "H1846",
+          "hebrew": "דָּעַךְ",
+          "translit": "dâʻak",
+          "english": "snuffed out"
+        }
+      ]
+    },
+    {
+      "v": 21,
+      "text": "My son, fear Yahweh and the king. Don’t join those who are rebellious:",
+      "understanding": "יְרָא אֶת יְהוָה בְּנִי וָמֶלֶךְ, “My son, fear Yahweh and the king. Don’t join those who are rebellious:” — יְהֹוָה, from the god-names family: Yahweh. One verb, and two who are to be feared, and between them the words ‘my son’, as if he put a hand on the boy’s shoulder before he added the second name. The order counts. Yahweh is first; the king comes after, and is a man. Under a decent king the two duties run the same way, since keeping the law of the land and paying what is owed are part of living quietly before God. The New Testament takes up the pair, and it is careful with the verbs: “Fear God. Honor the king.” (1 Peter 2:17). What if they part? The Bible has already shown it. Saul once ordered his guards to kill the priests of Yahweh, and they “wouldn’t put out their hand” (1 Samuel 22:17). They were the king’s men, and there was a thing that they would not do for him, though he found another man who would. So the line cannot be used to demand obedience to whatever a ruler may command. The people we are warned against are called שׁוֹנִים, which the WEB renders ‘rebellious’. The word is really ‘those who change’, or who are otherwise. It is the verb in “For I, Yahweh, don’t change” (Malachi 3:6). That makes them a recognisable sort: people who are loyal until it costs something, who are in every plot because it is a plot. They can be very good company, and there is a pleasure in belonging to a small group that sees through everyone. The son is not forbidden to speak up, and the prophets did, to kings’ faces. He is told not to throw in his lot with those for whom nothing holds. Before you join them, find out what they would never do. יָרֵא (yare), from the Hebrew fear family: fear; it differs from its sibling פָּחַד, to tremble, to be startled with dread; מֶלֶךְ (melek), from the Hebrew rule family: king; it differs from its sibling מָשַׁל, to rule, to govern.",
+      "words": [
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "fear"
+        },
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H1121",
+          "hebrew": "בֵּן",
+          "translit": "bên",
+          "english": "son"
+        },
+        {
+          "strongs": "H4428",
+          "hebrew": "מֶלֶךְ",
+          "translit": "melek",
+          "english": "king"
+        },
+        {
+          "strongs": "H8138",
+          "hebrew": "שָׁנָה",
+          "translit": "shânâh",
+          "english": "rebellious"
+        }
+      ]
+    },
+    {
+      "v": 22,
+      "text": "for their calamity will rise suddenly; the destruction from them both—who knows?",
+      "understanding": "כִּי פִתְאֹם יָקוּם אֵידָם, “for their calamity will rise suddenly; the destruction from them both—who knows?” — ‘Rise’ is the verb that had such hope in it six verses ago. The righteous man fell seven times, and rose. Here something else gets to its feet, and it is disaster, and it does so all at once. For the restless people of verse 21 had thought of themselves as the ones who would do the rising. ‘From them both’ is most simply Yahweh and the king, the two who were to be feared, so that the ruin is the kind either of them can bring. The word for that ruin, פִּיד, is rare. It is in the oath in Job where he swears that he never rejoiced at the ‘destruction’ of one who hated him (Job 31:29), and that is a good companion for it, or else a reader might take this verse and go off to enjoy it. Then the sentence breaks off in a question: ‘who knows?’ That is how the sayings of the wise, in the collection that began at 22:17, come to their close. They have been full of things worth knowing, and they finish by owning a limit. Nobody can tell you when, or how far it will go. Is it right to teach by alarm like this? A parent does it, at the kerb. The warning is a fair one, for a state that has been shaken by people who only wanted it shaken has often fallen on the heads of those who had no part in the quarrel. But the verse cannot be turned into a rule that rebels always fail or that whoever suffers under a government deserved to. Jesus of Nazareth was put to death beside two others with a charge over His head about being a king. ‘Who knows?’ is a good thing to have to say about judgement. It keeps us from announcing it. יָדַע (yada), from the Hebrew know family: knows; it differs from its sibling מוֹדַע, an acquaintance, a known relative (from יָדַע, to know).",
+      "words": [
+        {
+          "strongs": "H6597",
+          "hebrew": "פִּתְאוֹם",
+          "translit": "pithʼôwm",
+          "english": "suddenly"
+        },
+        {
+          "strongs": "H6965",
+          "hebrew": "קוּם",
+          "translit": "qûwm",
+          "english": "rise"
+        },
+        {
+          "strongs": "H343",
+          "hebrew": "אֵיד",
+          "translit": "ʼêyd",
+          "english": "calamity"
+        },
+        {
+          "strongs": "H6365",
+          "hebrew": "פִּיד",
+          "translit": "pîyd",
+          "english": "destruction"
+        },
+        {
+          "strongs": "H8147",
+          "hebrew": "שְׁנַיִם",
+          "translit": "shᵉnayim",
+          "english": "both"
+        },
+        {
+          "strongs": "H3045",
+          "hebrew": "יָדַע",
+          "translit": "yâdaʻ",
+          "english": "knows"
+        }
+      ]
+    },
+    {
+      "v": 23,
+      "text": "These also are sayings of the wise. To show partiality in judgment is not good.",
+      "understanding": "גַּם אֵלֶּה לַחֲכָמִים, “These also are sayings of the wise. To show partiality in judgment is not good.” — ‘These also are for the wise’, or ‘belong to the wise’: a new heading, only three Hebrew words long, and a small appendix opens which runs to the end of the chapter. Somebody had a few more sayings and could not bear to lose them. Whoever he was, he put the law court first. ‘To show partiality’ is, literally, to recognise faces. You can see it happen. A judge looks up as the door opens, and for a moment something crosses his eyes: ah, it is you. That is all, and the case is already leaning. The phrase is the one that Moses used when he appointed the first judges, and he gave a reason that has never been improved on: “You shall not show partiality in judgment; you shall hear the small and the great alike.” (Deuteronomy 1:17), and then, because the face of the great can frighten, he told them that the judgement belongs to God. The Law had thought of the opposite lean as well, and forbade favouring a man because he was poor (Leviticus 19:15). In chapter 28 the saying returns with a price attached, a piece of bread (28:21). Here it has none. It is content to say ‘not good’, in the plainest words there are. We are most of us judges oftener than we think. Two children come in from the garden, both talking. A form is handed over the counter, and there is a name on it, or an accent behind it. You mark an essay by somebody you like. The warm feeling of recognising one’s own is among the nicest in the world, and in that chair it has to be left at the door. If you have been on the wrong side of such a look, you may like to know that God is not turned by a face, and that this was written down for you. חָכָם (chakam), from the Hebrew wisdom family: wise; it differs from its sibling בִּין, to discern, to understand; נָכַר (nakar), from the Hebrew know family: show partiality; it differs from its sibling יָדַע, to know by experience and relationship; מִשְׁפָּט (mishpat), from the Hebrew judge family: judgment; it differs from its sibling דִּין, to judge, to plead a cause, to vindicate; טוֹב (tob), from the Hebrew good family: good; it differs from its sibling מֵיטָב, the best, the best part (from יָטַב, to be good).",
+      "words": [
+        {
+          "strongs": "H2450",
+          "hebrew": "חָכָם",
+          "translit": "châkâm",
+          "english": "wise"
+        },
+        {
+          "strongs": "H5234",
+          "hebrew": "נָכַר",
+          "translit": "nâkar",
+          "english": "show partiality"
+        },
+        {
+          "strongs": "H4941",
+          "hebrew": "מִשְׁפָּט",
+          "translit": "mishpâṭ",
+          "english": "judgment"
+        },
+        {
+          "strongs": "H2896",
+          "hebrew": "טוֹב",
+          "translit": "ṭôwb",
+          "english": "good"
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "text": "He who says to the wicked, “You are righteous”; peoples will curse him, and nations will abhor him—",
+      "understanding": "אֹמֵר לְרָשָׁע צַדִּיק אָתָּה, “He who says to the wicked, ‘You are righteous’; peoples will curse him, and nations will abhor him—” — Two words make the crime: צַדִּיק אָתָּה, ‘righteous, you’. That was a verdict. It was what a court said when a man was cleared, and once it had been said to the wrong one, the widow whose field he had taken could go home. An earlier saying told us what Yahweh thinks of such a judge (17:15). This one turns to the public gallery. ‘Peoples’ will curse him and ‘nations’ will be indignant, words large enough for the whole world, and all for a sentence spoken in some small-town gate. Is it exaggerated? It is what one unjust acquittal does. The news of it travels, and everybody who hears of it is a little less safe. People who agree on nothing else know when the guilty have been waved through. One should be honest and add that the cursing often comes late, and that crowds have cursed good judges and cheered bad ones. The saying shows which way the common conscience leans. You need not sit in a court to say ‘you are righteous’ to the wrong person. A family says it when everyone knows what an uncle is like and it is the child who is told to be polite. A church can say it about a gifted man, by asking those he harmed to think of his ministry. Few things are heavier to carry than to hear the one who hurt you called good by people who have been told. If you have had to listen to it, this verse is angry on your behalf, and so is God. He says of Himself, “I will not justify the wicked” (Exodus 23:7). How He then came to forgive any of us at all, without calling evil good, is what the cross had to answer. רָשָׁע (rasha), wicked and צַדִּיק (tsaddiq), righteous: two members of the Hebrew righteous family meet here; עַם (am), peoples and לְאֹם (leom), nations: two members of the Hebrew nation family meet here; זָעַם (zaam), from the Hebrew bless family: abhor; it differs from its sibling אָרַר, to curse.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "says"
+        },
+        {
+          "strongs": "H7563",
+          "hebrew": "רָשָׁע",
+          "translit": "râshâʻ",
+          "english": "wicked"
+        },
+        {
+          "strongs": "H6662",
+          "hebrew": "צַדִּיק",
+          "translit": "tsaddîyq",
+          "english": "righteous"
+        },
+        {
+          "strongs": "H5344",
+          "hebrew": "נָקַב",
+          "translit": "nâqab",
+          "english": "curse"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "peoples"
+        },
+        {
+          "strongs": "H2194",
+          "hebrew": "זָעַם",
+          "translit": "zâʻam",
+          "english": "abhor"
+        },
+        {
+          "strongs": "H3816",
+          "hebrew": "לְאֹם",
+          "translit": "lᵉʼôm",
+          "english": "nations"
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "text": "but it will go well with those who convict the guilty, and a rich blessing will come on them.",
+      "understanding": "וְלַמּוֹכִיחִים יִנְעָם, “but it will go well with those who convict the guilty, and a rich blessing will come on them.” — ‘But to those who reprove, it will be pleasant.’ Pleasant is the last thing one would call the job. The verb is of the same stock as the ‘beautiful’ treasure in the rooms of verse 4, and as the word for how good it is when brothers live as one. It has been given to the people who had to say the hard thing out loud. מוֹכִיחִים are those who set a matter straight; the WEB, keeping us in court, says that they ‘convict the guilty’, and the Hebrew leaves it to the verse before to tell us whom they are facing. What they get is, word for word, ‘a blessing of good’, and it ‘comes upon them’, as rain does. That stands over against the curse that came upon the flatterer. Now, those who have reported a powerful man will be entitled to a hollow laugh at this point. Many of them lost their jobs over it. Some lost their friends. The saying is not a forecast of the first year. Isaiah describes a time when one could be made an offender for a word, with a trap laid for the one who reproves in the gate (Isaiah 29:21), and Proverbs knows that a mocker who is put right will repay you with insults (9:7). What there is, sooner or later, is the pleasantness of having nothing to hide and nobody to avoid. There is the woman who writes, years afterwards, to say that she would have been the next one, if you had kept quiet. It is a goodness that belongs to the whole town, too, where anyone may bring a case and be heard. Let no one use the verse as a licence to enjoy correcting people. The ones who find it easy are seldom the ones it means. And if it is fear that keeps you quiet, and you have good reason to be afraid, nobody is asking you to face him in public; find one safe person and begin there. יָכַח (yakach), from the Hebrew discipline family: convict; it differs from its sibling יָסַר, to discipline, chastise; בְּרָכָה (berakah), from the Hebrew bless family: blessing; it differs from its sibling קְלָלָה, a curse, a word of contempt.",
+      "words": [
+        {
+          "strongs": "H3198",
+          "hebrew": "יָכַח",
+          "translit": "yâkach",
+          "english": "convict"
+        },
+        {
+          "strongs": "H5276",
+          "hebrew": "נָעֵם",
+          "translit": "nâʻêm",
+          "english": "go well"
+        },
+        {
+          "strongs": "H1293",
+          "hebrew": "בְּרָכָה",
+          "translit": "Bᵉrâkâh",
+          "english": "blessing"
+        }
+      ]
+    },
+    {
+      "v": 26,
+      "text": "An honest answer is like a kiss on the lips.",
+      "understanding": "שְׂפָתַיִם יִשָּׁק מֵשִׁיב, “An honest answer is like a kiss on the lips.” — ‘Lips he kisses, who gives back straight words.’ There is no ‘like’ in the Hebrew. The kiss is put first, and for two words you may think that you are in the Song of Solomon, until you learn what sort of kiss it was. The adjective is נְכֹחִים, a word for what lies straight ahead of you, with no bend in it. It is so rare that its company is worth looking at. Absalom used it at the city gate, when he was after his father’s throne. To every man who came with a lawsuit he said that his “matters are good and right” (2 Samuel 15:3), and ‘right’ is this very word; and when the man bowed, Absalom “took hold of him, and kissed him” (2 Samuel 15:5). So the straight word and the kiss were both there, and both of them were false, and he stole the hearts of Israel with them. The saying knows that game. It tells you which of the two to value, since the honest answer is a kiss already, and a kiss without it is a theft. Many of us have been taught to think of truth and tenderness as a pair of scales, so that if one goes up the other must come down. Here they are one act of the same mouth. To be told the truth by a person who has taken the trouble to say it plainly is to be treated as someone near, someone who can be trusted with it. Think who has done it for you. Probably you did not feel kissed at the time. Of course a blunt remark may be only a blunt remark, and people who pride themselves on speaking their mind are not always giving anything. The answer meant here comes ‘back’; there was a question, and somebody had listened to it. שָׂפָה (saphah), from the Hebrew language family: lips; it differs from its sibling לָשׁוֹן, tongue, language; דָּבָר (dabar), from the Hebrew word family: answer; it differs from its sibling מִלָּה, a word, a speech, an utterance.",
+      "words": [
+        {
+          "strongs": "H8193",
+          "hebrew": "שָׂפָה",
+          "translit": "sâphâh",
+          "english": "lips"
+        },
+        {
+          "strongs": "H5401",
+          "hebrew": "נָשַׁק",
+          "translit": "nâshaq",
+          "english": "kiss"
+        },
+        {
+          "strongs": "H1697",
+          "hebrew": "דָּבָר",
+          "translit": "dâbâr",
+          "english": "answer"
+        },
+        {
+          "strongs": "H5228",
+          "hebrew": "נָכֹחַ",
+          "translit": "nâkôach",
+          "english": "honest"
+        }
+      ]
+    },
+    {
+      "v": 27,
+      "text": "Prepare your work outside, and get your fields ready. Afterwards, build your house.",
+      "understanding": "הָכֵן בַּחוּץ מְלַאכְתֶּךָ, “Prepare your work outside, and get your fields ready. Afterwards, build your house.” — Outside first, and then inside. A young man in a farming country wants a house of his own, and very likely somebody to share it, and the wise man says: is the field ready? For it is the field that will feed the house. A roof put up beside unploughed ground is a handsome place to be hungry in. The verb ‘prepare’ is the one that ‘established’ the house in verse 3, so the firmness of the building starts out there in the mud, where no visitor will ever admire it. And אַחַר, ‘afterwards’, is a humble little word with a good deal of rest in it. It is not ‘never’. The house is a good thing to want, and he may have it, in its turn. Our own age likes to do this the other way about, and to furnish on credit the life that we have not yet the means to live. Jesus told of a man who laid a foundation for a tower and then could not finish, and of how the neighbours laughed (Luke 14:28-30). The order holds in things that are not made of stone. Learn the trade before you print the cards. Find out how the two of you handle money, and a bad week, before you choose the wedding hymns. Look after the hidden life with God before you put up a ministry on top of it. But a wise order can become a hard master, too. Some couples have waited ten years to be ready, and nobody ever is; and many people have done all the outside work there was and still cannot afford a door to shut, which is a matter for those in the gate and no fault in their ploughing. For them it is no rebuke. The saying gives a sequence to those who have a choice about it. What would be the first furrow? מְלָאכָה (melakah), from the Hebrew work family: work; it differs from its sibling עֲבֹדָה, work, service.",
+      "words": [
+        {
+          "strongs": "H3559",
+          "hebrew": "כּוּן",
+          "translit": "kûwn",
+          "english": "Prepare"
+        },
+        {
+          "strongs": "H4399",
+          "hebrew": "מְלָאכָה",
+          "translit": "mᵉlâʼkâh",
+          "english": "work"
+        },
+        {
+          "strongs": "H6257",
+          "hebrew": "עָתַד",
+          "translit": "ʻâthad",
+          "english": "ready"
+        },
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "fields"
+        },
+        {
+          "strongs": "H310",
+          "hebrew": "אַחַר",
+          "translit": "ʼachar",
+          "english": "Afterwards"
+        },
+        {
+          "strongs": "H1129",
+          "hebrew": "בָּנָה",
+          "translit": "bânâh",
+          "english": "build"
+        },
+        {
+          "strongs": "H1004",
+          "hebrew": "בַּיִת",
+          "translit": "bayith",
+          "english": "house"
+        }
+      ]
+    },
+    {
+      "v": 28,
+      "text": "Don’t be a witness against your neighbor without cause. Don’t deceive with your lips.",
+      "understanding": "אַל תְּהִי עֵד חִנָּם בְּרֵעֶךָ, “Don’t be a witness against your neighbor without cause. Don’t deceive with your lips.” — A witness ‘for nothing’: חִנָּם is the word for what is done free of charge, and so for what is done without any reason. Satan put it into his question about Job (Job 1:9). In this place it describes somebody who comes forward against a neighbour when he need not have. Nobody summoned him. Nothing had been done to him. Perhaps what he says is not even a lie, to begin with. He simply offers it, in the shop or to the landlord, or under a post on the internet where a stranger is being judged by four thousand people who were not there. It is astonishing how much harm is done to people by those who have nothing at all against them. The second half in Hebrew looks like a question, with a raised eyebrow: ‘and would you deceive with your lips?’ The verb is related to the word for the simple, the wide-open person who will believe anything, and it means to work on somebody’s openness. A false witness needs a hearer who trusts him, so he wrongs two people, the one he speaks about and the one he speaks to. There are people whom the verse does not silence. If you have been wronged, or have seen a wrong, you have a cause, and the Law could hold a man guilty who had seen a thing and would not report it (Leviticus 5:1). Two verses back an honest answer was as good as a kiss, and the three before that wanted the guilty named in court. The test is in the one word. Before you add what you know about someone, ask what it is for. If the true answer is ‘nothing really’, you have just been told what to do with it. עֵד (ed), from the Hebrew witness family: witness; it differs from its sibling עוּד, to testify, to warn solemnly; חִנָּם (chinnam), without cause: here in its other sense, with no reason given, undeserved, not the Hebrew love family’s ‘for nothing, freely’; רֵעַ (rea), from the Hebrew friend family: neighbor; it differs from its sibling שָׁכֵן, a neighbour, one who lives near; פָּתָה (pathah), from the Hebrew deceive family: deceive; it differs from its sibling שֶׁקֶר, a lie, falsehood, deception; שָׂפָה (saphah), from the Hebrew language family: lips; it differs from its sibling לָשׁוֹן, tongue, language.",
+      "words": [
+        {
+          "strongs": "H5707",
+          "hebrew": "עֵד",
+          "translit": "ʻêd",
+          "english": "witness"
+        },
+        {
+          "strongs": "H2600",
+          "hebrew": "חִנָּם",
+          "translit": "chinnâm",
+          "english": "without cause"
+        },
+        {
+          "strongs": "H7453",
+          "hebrew": "רֵעַ",
+          "translit": "rêaʻ",
+          "english": "neighbor"
+        },
+        {
+          "strongs": "H6601",
+          "hebrew": "פָּתָה",
+          "translit": "pâthâh",
+          "english": "deceive"
+        },
+        {
+          "strongs": "H8193",
+          "hebrew": "שָׂפָה",
+          "translit": "sâphâh",
+          "english": "lips"
+        }
+      ]
+    },
+    {
+      "v": 29,
+      "text": "Don’t say, “I will do to him as he has done to me; I will render to the man according to his work.”",
+      "understanding": "כַּאֲשֶׁר עָשָׂה לִי כֵּן אֶעֱשֶׂה לּוֹ, “Don’t say, ‘I will do to him as he has done to me; I will render to the man according to his work.’” — It has the swing of a nursery rhyme, and it is the oldest tune in the world: as he did to me, so I’ll do to him. Samson sang it, very nearly in these words. The Philistines had come to do to him “as he has done to us” (Judges 15:10), and when his own people asked him for an explanation he said, “As they did to me, so I have done to them.” (Judges 15:11). Each side was only answering the other. Each was certain that the other had begun it, and there were a great many dead before it stopped. Then listen to what the angry man says next. ‘I will render to the man according to his work.’ That is verse 12, where the One who weighs hearts was going to ‘render to every man according to his work’, and in Hebrew the verb and the last word are the same. He has taken God’s sentence and put ‘I’ in front of it. This is why the saying will not have it, however fair the sum may be. The scales are not his. He sees what was done, and has to guess at the rest, and he has been hurt, which does nothing to steady the hand. To say this is not to say that nothing should be done. The verses above send wrong to a judge and bless those who convict, and you may take someone to court with a clean heart, or bar your door to him for good. What is taken from you is the private pleasure of making him feel it. Jesus took the same shape of sentence and changed one thing. The measure was no longer what they did; it was “whatever you desire for men to do to you” (Matthew 7:12). It is the only version of the rhyme that ever comes to an end. עָשָׂה (asah), from the Hebrew create family: do; it differs from its sibling יָצַר, to form, to mould; שׁוּב (shub), from the Hebrew return family: render; it differs from its sibling הָפַךְ, to turn over, overturn, change into something else; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling גֶּבֶר, a man in his strength, a warrior; פֹּעַל (poal), from the Hebrew work family: work; it differs from its sibling מַעֲשֶׂה, work, deed.",
+      "words": [
+        {
+          "strongs": "H559",
+          "hebrew": "אָמַר",
+          "translit": "ʼâmar",
+          "english": "say"
+        },
+        {
+          "strongs": "H6213",
+          "hebrew": "עָשָׂה",
+          "translit": "ʻâsâh",
+          "english": "do"
+        },
+        {
+          "strongs": "H7725",
+          "hebrew": "שׁוּב",
+          "translit": "shûwb",
+          "english": "render"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H6467",
+          "hebrew": "פֹּעַל",
+          "translit": "pôʻal",
+          "english": "work"
+        }
+      ]
+    },
+    {
+      "v": 30,
+      "text": "I went by the field of the sluggard, by the vineyard of the man void of understanding;",
+      "understanding": "עַל שְׂדֵה אִישׁ עָצֵל עָבַרְתִּי, “I went by the field of the sluggard, by the vineyard of the man void of understanding;” — The sayings stop, and somebody goes for a walk. ‘I went by.’ After so much ‘do’ and ‘do not’, it is a pleasure to meet a person with a pair of feet, telling us what he saw one day. He names the owner twice. He is a sluggard, and he is a man ‘lacking heart’, the Hebrew way of saying that he has no sense, for the heart is where one thinks. The book has a whole gallery of people who lack it, among them the boy outside the wrong woman’s window and the man who shakes hands on another’s debt (7:7; 17:18). They are not wicked. There is a hollow in them at the place where deciding is done. Observe, too, what he has. It is a field and a vineyard as well: bread and wine. He is not a poor man, or he was not. A vineyard takes years to bring into bearing, and someone had cleared that ground, and planted, and built a wall, and it may have been his father. Chapter 6 showed us a man in bed. This one shows us land. He himself never appears in the whole scene, and nobody on the road has to be told his name. We leave a likeness of ourselves in whatever has been put into our hands, and it goes on being looked at when we are not in the room: the inbox, the garden, the child who has stopped asking to be read to. A word is needed here for those who are ill, or who grieve, or who have been knocked flat by a depression, and whose field looks just like this. The passer-by would be wrong about you. Laziness is having the strength, and saying ‘later’. If yours has gone, then you are in verse 10, and somebody ought to come over the wall and help you with the weeds. עָצֵל (atsel), from the Hebrew diligence family: sluggard; it differs from its sibling חֲרוּץ, diligent, keen at the work; אָדָם (adam), from the Hebrew man family: man; it differs from its sibling אִישׁ, man as an individual, a male, a husband; חָסֵר (chaser), from the Hebrew lack family: void; it differs from its sibling רֵישׁ, poverty, the state of the poor man; לֵב (leb), from the Hebrew heart family: understanding; it differs from its sibling כִּלְיָה, the kidneys: the deepest, most hidden part of a person, where conscience and feeling lie.",
+      "words": [
+        {
+          "strongs": "H7704",
+          "hebrew": "שָׂדֶה",
+          "translit": "sâdeh",
+          "english": "field"
+        },
+        {
+          "strongs": "H6102",
+          "hebrew": "עָצֵל",
+          "translit": "ʻâtsêl",
+          "english": "sluggard"
+        },
+        {
+          "strongs": "H5674",
+          "hebrew": "עָבַר",
+          "translit": "ʻâbar",
+          "english": "went"
+        },
+        {
+          "strongs": "H3754",
+          "hebrew": "כֶּרֶם",
+          "translit": "kerem",
+          "english": "vineyard"
+        },
+        {
+          "strongs": "H120",
+          "hebrew": "אָדָם",
+          "translit": "ʼâdâm",
+          "english": "man"
+        },
+        {
+          "strongs": "H2638",
+          "hebrew": "חָסֵר",
+          "translit": "châçêr",
+          "english": "void"
+        },
+        {
+          "strongs": "H3820",
+          "hebrew": "לֵב",
+          "translit": "lêb",
+          "english": "understanding"
+        }
+      ]
+    },
+    {
+      "v": 31,
+      "text": "Behold, it was all grown over with thorns. Its surface was covered with nettles, and its stone wall was broken down.",
+      "understanding": "וְהִנֵּה עָלָה כֻלּוֹ קִמְּשֹׂנִים, “Behold, it was all grown over with thorns. Its surface was covered with nettles, and its stone wall was broken down.” — ‘And look!’ He stops at the wall and we stop with him. Everything in the sentence is busy except the owner. The thorns ‘went up’, all over it. Weeds ‘covered its face’, as if a cloth had been drawn over somebody. Two names for prickly growth are used, and one of them is found in this verse alone, so that ‘thorns’ and ‘nettles’ are sensible guesses at exactly which plants they were. Adam was told that the ground would do this (Genesis 3:18). It needs no help. A field does not have to be attacked in order to be lost; it has only to be left. And then there is the wall. It ‘was broken down’, and no one is named as having broken it. Picture it as a wall of field stones, laid dry, one on another. Such a wall needs somebody to walk along it now and then and put back what has slipped. One stone comes off in the winter rains. It would be the work of a minute. By the third year there is a gap that a goat can use, and then the wild pig, and after that it hardly matters what you plant. That is how marriages go, and faith, and friendships of thirty years: with no enemy, no quarrel, and no day on which anybody could have said that it happened. When Isaiah’s vineyard was to lose its wall, it was the owner who said that he would take it down, in judgement, after he had done everything for it that could be done (Isaiah 5:4-5). Here the owner did nothing, and the field looks no better for it. But there is this to be said for a wall that has slipped. Its stones are all still there, lying in the nettles, and they are the right ones. You could begin with whichever is nearest.",
+      "words": [
+        {
+          "strongs": "H5927",
+          "hebrew": "עָלָה",
+          "translit": "ʻâlâh",
+          "english": "grown"
+        },
+        {
+          "strongs": "H7063",
+          "hebrew": "קִמָּשׁוֹן",
+          "translit": "qimmâshôwn",
+          "english": "thorns"
+        },
+        {
+          "strongs": "H3680",
+          "hebrew": "כָּסָה",
+          "translit": "kâçâh",
+          "english": "covered"
+        },
+        {
+          "strongs": "H6440",
+          "hebrew": "פָּנִים",
+          "translit": "pânîym",
+          "english": "surface"
+        },
+        {
+          "strongs": "H2738",
+          "hebrew": "חָרוּל",
+          "translit": "chârûwl",
+          "english": "nettles"
+        },
+        {
+          "strongs": "H68",
+          "hebrew": "אֶבֶן",
+          "translit": "ʼeben",
+          "english": "stone"
+        },
+        {
+          "strongs": "H1444",
+          "hebrew": "גֶּדֶר",
+          "translit": "geder",
+          "english": "wall"
+        },
+        {
+          "strongs": "H2040",
+          "hebrew": "הָרַס",
+          "translit": "hâraç",
+          "english": "broken down"
+        }
+      ]
+    },
+    {
+      "v": 32,
+      "text": "Then I saw, and considered well. I saw, and received instruction:",
+      "understanding": "וָאֶחֱזֶה אָנֹכִי אָשִׁית לִבִּי, “Then I saw, and considered well. I saw, and received instruction:” — Four verbs, and every one of them is ‘I’: I gazed, I set my heart, I saw, I took. The first is the verb that is used of prophets, when Isaiah saw what he saw concerning Judah, and it is spent on a patch of nettles. The second gives him what the owner lacked. That man had no ‘heart’ (v. 30), and this one takes his own and sets it on the thing in front of him. One field, and two men who had it before their eyes, and only one of them looked. He could have done several other things there. He might have laughed. He might have gone on into the town with an amusing story, and by evening everybody would have had it. Or he might have thanked God that he was not as other men are. What he did was to ask what it had to say to him, and he came away with מוּסָר, which is the word for discipline, the correction that a father gives. Elsewhere in the book the reader is told to listen for it (1:8; 19:20). This time nobody spoke. A broken wall did it, and it was free, and it did not even hurt, as it was another man’s. To learn only from your own mistakes is an expensive education. This is how wisdom gets most of its material: with the feet, on an ordinary road, and with a mind that is prepared to be told. It suggests something about how to look at the wreck of another person’s life, when you hear of one. Curiosity wants the details, and contempt wants the moral for somebody else. There is a third way of standing at a wall, with your hat off, and it says, ‘Lord, where is mine down?’ What did you pass today without stopping? חָזָה (chazah), from the Hebrew vision family: saw; it differs from its sibling חָלַם, to dream; רָאָה (raah), from the Hebrew see family: saw; it differs from its sibling נָבַט, to look intently, gaze at, regard; מוּסָר (musar), from the Hebrew discipline family: instruction; it differs from its sibling תּוֹכֵחָה, reproof, correction put into words.",
+      "words": [
+        {
+          "strongs": "H2372",
+          "hebrew": "חָזָה",
+          "translit": "châzâh",
+          "english": "saw"
+        },
+        {
+          "strongs": "H7896",
+          "hebrew": "שִׁית",
+          "translit": "shîyth",
+          "english": "considered"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "saw"
+        },
+        {
+          "strongs": "H3947",
+          "hebrew": "לָקַח",
+          "translit": "lâqach",
+          "english": "received"
+        },
+        {
+          "strongs": "H4148",
+          "hebrew": "מוּסָר",
+          "translit": "mûwçâr",
+          "english": "instruction"
+        }
+      ]
+    },
+    {
+      "v": 33,
+      "text": "a little sleep, a little slumber, a little folding of the hands to sleep;",
+      "understanding": "מְעַט שֵׁנוֹת מְעַט תְּנוּמוֹת, “a little sleep, a little slumber, a little folding of the hands to sleep;” — We know this voice. In chapter 6 it answered the question ‘How long will you sleep?’, and every word of the Hebrew is the same (6:10). What was said there about its three little ‘littles’, and its folded arms, need not be said again. It is where we hear it that has changed. There the man was still in bed and the harvest still ahead; one could shake him. Now the sentence is spoken over the field, by someone who has seen what it came to. It is like a card on the door of a shop that has been shut for years, saying ‘back in five minutes’. Nobody in the verse is named as the speaker, either. It could be the owner whom the traveller hears in his mind. It could also be the traveller, trying it on his own tongue to find out how it sounds, because the lesson that he took away was for himself. So stand where he stands, and work the sum. A little, and a little, and a little: how many of them are there in a wall? Each was so small that he could truthfully have said that it made no difference. Not one of those mornings ruined him. This is what makes the thing so hard to repent of, for there is no large sin to point to. And it may be the reason why the cure is of the same size. He does not need a new character by Friday. ‘A little’ is just as strong when it works the other way: a little weeding, one stone, ten minutes with the letter that you have been afraid to open. Sleep itself is God’s kind gift, and those who are short of it, with a baby or with pain or on night work, are not in this picture at all. Let them lie down. שֵׁנָה (shenah), sleep and שָׁכַב (shakab), to sleep: two members of the Hebrew sleep family meet here.",
+      "words": [
+        {
+          "strongs": "H4592",
+          "hebrew": "מְעַט",
+          "translit": "mᵉʻaṭ",
+          "english": "little"
+        },
+        {
+          "strongs": "H8142",
+          "hebrew": "שֵׁנָה",
+          "translit": "shênâh",
+          "english": "sleep"
+        },
+        {
+          "strongs": "H8572",
+          "hebrew": "תְּנוּמָה",
+          "translit": "tᵉnûwmâh",
+          "english": "slumber"
+        },
+        {
+          "strongs": "H2264",
+          "hebrew": "חִבֻּק",
+          "translit": "chibbuq",
+          "english": "folding"
+        },
+        {
+          "strongs": "H3027",
+          "hebrew": "יָד",
+          "translit": "yâd",
+          "english": "hands"
+        },
+        {
+          "strongs": "H7901",
+          "hebrew": "שָׁכַב",
+          "translit": "shâkab",
+          "english": "to sleep"
+        }
+      ]
+    },
+    {
+      "v": 34,
+      "text": "so your poverty will come as a robber, and your want as an armed man.",
+      "understanding": "וּבָא מִתְהַלֵּךְ רֵישֶׁךָ, “so your poverty will come as a robber, and your want as an armed man.” — Compare it with 6:11 and you will find two very small differences. There poverty came ‘like’ a man on the road, and in this verse the ‘like’ is gone from the first half: it comes walking, your poverty, on its own legs. And ‘want’, which was single, has become a plural, your wants, one behind another. It is as if they had drawn nearer since chapter 6. The figure with a shield is still there, and he still cannot be argued with. Everything that was said in the earlier place about not reading the line backwards holds here, and perhaps it needs to be said more loudly, because this time there is a real field to be looked at, and passers-by are quick. A bare plot may belong to a widow whose sons were taken for the war, or to somebody whose water was cut off by a richer man upstream. The one who tells us this knew whose field it was. We as a rule do not. For him it is a warning to be used at home. And so the words of the wise come to an end, not on a high note, but at a gap in a wall with somebody armed coming up the road. It seems an odd place to stop, until you remember the rest of the chapter. There is a person being led to death (v. 11), and there are hands folded in a lap (v. 33). They might be a mile apart. The one who does not get up loses more than his own barley, for there was someone who needed him to have some. But he is only ‘coming’, this robber. The verb leaves him on the road. While he is on the road there is a morning left, and a stone within reach, and the voice that says ‘my son’ has not yet gone in and shut the door. רֵישׁ (reysh), poverty and מַחְסוֹר (machsor), want: two members of the Hebrew lack family meet here; אִישׁ (ish), from the Hebrew man family: man; it differs from its sibling אָדָם, man, humanity, a human being; מָגֵן (magen), from the Hebrew shield family: armed; it differs from its sibling צִנָּה, the great shield that covers the whole body.",
+      "words": [
+        {
+          "strongs": "H935",
+          "hebrew": "בּוֹא",
+          "translit": "bôwʼ",
+          "english": "come"
+        },
+        {
+          "strongs": "H7389",
+          "hebrew": "רֵישׁ",
+          "translit": "rêysh",
+          "english": "poverty"
+        },
+        {
+          "strongs": "H1980",
+          "hebrew": "הָלַךְ",
+          "translit": "hâlak",
+          "english": "robber"
+        },
+        {
+          "strongs": "H4270",
+          "hebrew": "מַחְסוֹר",
+          "translit": "machçôwr",
+          "english": "want"
+        },
+        {
+          "strongs": "H376",
+          "hebrew": "אִישׁ",
+          "translit": "ʼîysh",
+          "english": "man"
+        },
+        {
+          "strongs": "H4043",
+          "hebrew": "מָגֵן",
+          "translit": "mâgên",
+          "english": "armed"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Second Floor, Half Past Eleven",
+      "verseRef": "v. 11-12",
+      "image": "A block of flats with thin walls. On the second floor a woman has turned off her television in order to hear better. There it is again, through the wall: a man’s voice, something heavy, and then nothing at all. She has met the girl who lives there twice, on the stairs, carrying shopping. Her hand is on the remote control. Her telephone is on the arm of the chair.",
+      "meaning": "In a moment she will either put the sound back on or make the call, and nobody will ever know which, except One. She is not being asked to go next door by herself. She is asked not to say in the morning that she did not hear."
+    },
+    {
+      "title": "The Box on the Reception Desk",
+      "verseRef": "v. 17-18",
+      "image": "The manager is leaving by the front door with a cardboard box. There is a plant in it, and a framed photograph of two boys. For three years he made people cry in the small meeting room. Upstairs they have gathered at the window. Somebody starts to clap, softly. At the back a man who had more cause than any of them has picked up his cup and gone to wash it.",
+      "meaning": "He is not sorry that it is over, and tonight he will sleep. He has only found that he does not want to look. There are two boys in that photograph."
+    },
+    {
+      "title": "Straight From the Comb",
+      "verseRef": "v. 13-14",
+      "image": "An old man with a veil pushed up on his hat breaks a corner from the frame and holds it out on the flat of his knife handle. The child looks at it doubtfully. There is wax in it, and it is dripping on his shoe. He puts all of it in his mouth. The old man says nothing, and watches the boy’s face.",
+      "meaning": "He could have explained honey for an hour. Now the child knows. One day there will be something else in that hand, a hard piece of advice perhaps, and the boy will remember who it was that gave him this."
+    },
+    {
+      "title": "Where the Goat Gets In",
+      "verseRef": "v. 30-34",
+      "image": "Evening, on a road between terraces. One plot is green to the wall. In the next the thorns are higher than the posts, and you can just see that there were once rows. Seven stones lie in the grass below a gap. A traveller has put down his bag. He has been there long enough for his shadow to reach the other side of the road, and now he turns round and looks back the way he came, towards his own house.",
+      "meaning": "The field has not said a word to him. It is his own wall that he is thinking about. If you know which stone is off yours, you know enough for tomorrow morning."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "How It Is Arranged",
+        "body": "Two collections meet here. Verses 1-22 finish ‘the words of the wise’ that began at 22:17, mostly in sayings of two verses, often addressed to ‘my son’. A new heading in v. 23, ‘These also are sayings of the wise’, opens an appendix that runs to v. 34."
+      },
+      {
+        "label": "Do Not Envy Them (v. 1-2, 19-20)",
+        "body": "The same command and the same verb at the beginning and near the end, each time with a reason: what is in their hearts (v. 2), and what they do not have ahead of them (v. 20)."
+      },
+      {
+        "label": "A House, and the Strength to Defend It (v. 3-7)",
+        "body": "Wisdom, understanding and knowledge build and fill a house; a wise man’s strength is that he takes advice; a fool has nothing to say in the gate. Verses 8-9 are joined by one Hebrew root for scheming, and stand apart from these."
+      },
+      {
+        "label": "Trouble, Rescue and Falling (v. 10-18)",
+        "body": "A narrow day (v. 10), people being taken to death (v. 11-12), an ambush at a good man’s house (v. 15), and three verses tied by the same two verbs of falling and stumbling (v. 16-17), with a warning about the heart that enjoys it (v. 18). Honey and hope (v. 13-14) stand in the middle."
+      },
+      {
+        "label": "Two to Be Feared (v. 21-22)",
+        "body": "Yahweh and the king, and the people who are always for change. ‘Who knows?’ closes the first collection."
+      },
+      {
+        "label": "The Court, the Field and the Wall (v. 23-34)",
+        "body": "Verses 23-26 belong in court: recognising faces, clearing the guilty, reproving them, answering straight. Verses 28-29 return to the witness and to private revenge. Work before house (v. 27) stands alone between them, and the chapter ends with a story about a ruined vineyard, told in the first person (v. 30-34)."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What You Do When Somebody Falls",
+        "paragraphs": [
+          "There is a good deal of falling in the middle of this chapter, and the teacher walks round it and looks at it from every side. In verse 10 it is you who are giving way. Verse 11 has strangers staggering towards their death with a hand on their arm. In verse 16 a righteous man goes down, and gets up, and goes down again. In verse 17 it is your enemy. What is asked of you is a little different each time, and it is worth setting the four side by side, because in life they are easily mixed up.",
+          "When it is you, find out how narrow your strength is, and let someone know. When it is a stranger, go and get him, or send those who can. When it is a good man, do not conclude that he was not good. And when it is the one who hurt you, keep your heart from dancing. The last is by far the oddest of the four, and it protects the other three. For once we have learnt to enjoy a fall, we become unsure what we are seeing. The man on the ground may be an enemy, or a righteous man at number five of his seven, and from the window they look the same.",
+          "So the chapter wants two things of us that seldom live in one person. It wants somebody fierce enough to go after a stranger who is being dragged off, and so tender that he cannot be made to cheer when a bad man is ruined. We usually have to choose. The fierce ones like to win, and the tender ones do not like a scene. Where would you find someone who was both? You would have to look for a man who wept over a city that did not know Him, and who went straight in and drove the traders out of its temple (Luke 19:41-46)."
+        ]
+      },
+      {
+        "heading": "Whose Work Is It to Pay Back?",
+        "paragraphs": [
+          "One Hebrew verb goes through the chapter like a coloured thread, and in English it cannot be seen, because the WEB has had to use three different words for it. The verb means to bring back. In verse 12 God will ‘render’ to every man according to his work. In verse 18 He may ‘turn away’ His anger from the man you hate. Verse 26 has somebody ‘giving back’ a straight answer. And in verse 29 there is the injured man, who says that he will do the rendering himself.",
+          "If you put verses 12 and 29 together you have a good part of what the Bible teaches about revenge. The words are nearly the same: he will pay the man back according to his work. God says it and it is justice. The injured man says it and he is told to be quiet. It is not that he has his facts wrong. He may be entirely right about what was done. But the One in verse 12 weighs hearts, and is the keeper of the soul of the man in question, and knows what the man did not know; and nobody can say ‘I will render’ in that way unless he can also do the things that come before it in the verse.",
+          "This leaves you with something to give back, all the same. There is verse 26. You may return a straight word: ‘This is what you did, and this is what it cost.’ You can give it to him, if that is safe, or to a judge, or to anyone whose work it is to act, and the verses round about want it given. That is no small thing to be allowed. A great many people, when they have been wronged, have been told that they had only two choices, to hit back or to say nothing. In this chapter there is an honest answer, and there is a court, and there is God."
+        ]
+      },
+      {
+        "heading": "Two Houses and a Wall",
+        "paragraphs": [
+          "Houses come into the chapter four times, if you count the fallen one. One is built by wisdom and furnished by knowledge (v. 3-4). One belongs to a righteous man, and has somebody watching it from behind a hedge (v. 15). One has not been started yet, and is told to wait for the field (v. 27). And in the last scene there is no house at all, only the land that should have been feeding it. You could teach a young person a good deal about life from those four.",
+          "The sayings do not say that wise people’s houses are safe. The second house shows that. What they do say is that a house can be lost in two ways, by an enemy at the door and by an owner in his bed, and that the second is the quieter. Against the first, there are neighbours, and judges, and God. About the second no one can do very much but the man himself. The teacher does not shout at him. He tells a story against him, in fact he hardly even does that; he describes some weeds.",
+          "And it is odd how the furnished house and the ruined field answer each other. Both of them were filled a little at a time. Nobody saw the treasure come in, any more than they saw the thorns come up. That is a sober thought and also a very hopeful one, for it means that nothing small is wasted. The evening when you put the phone away and asked your daughter about the thing she had mentioned last week went into the rooms somewhere. It is there now. You will come on it one day, when you are looking for something else."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: He Saw Him",
+      "paragraphs": [
+        "A lawyer asked Jesus, “Who is my neighbor?” (Luke 10:29), and Luke tells us that he wanted to justify himself. It is a cousin of the excuse in our verse 12. ‘We did not know this’ and ‘how was I to know that he counted?’ are both ways of keeping one’s hands in one’s sleeves. Jesus did not define the word for him. He told him about a man lying half dead on the road to Jericho, and He took care to shut the door on the excuse: the priest “saw him” (Luke 10:31), and the Levite, too, “saw him” (Luke 10:32), before each of them passed by on the other side. Jesus does not quote Proverbs here, and His story has robbers in it instead of an execution party. But it is the same question. Someone is on the way to death, and somebody else has seen.",
+        "Who does stop is the surprise, and it reaches as far as verses 17 and 18. One chapter earlier in Luke a Samaritan village had refused to take Jesus in, and two of His disciples had asked whether they might have fire from the sky on it (Luke 9:53-54). He turned and rebuked them. They would, it seems, have been glad to see that enemy fall. Now He tells a story, and He gives the best part in it to a Samaritan. That man is “moved with compassion” (Luke 10:33). He does what is in verse 11 with oil and wine and a donkey, and he does it for a man whose people had no dealings with his (John 4:9). He pays, and he says that he will come back and pay whatever else it costs. ‘Rescue’ turns out to be made of rather ordinary things, such as money, and a changed plan, and a night’s lost sleep.",
+        "“Go and do likewise” (Luke 10:37), says Jesus, and the plain meaning of that must not be softened into something else. But it is right to remember who was speaking, and where He was going. Not very long afterwards He was Himself led away, with two others, to be put to death (Luke 23:32). People stood and watched. The chief priests said, “Let God deliver him now” (Matthew 27:43), and no one came. The One who tells us to hold back those who are staggering to the slaughter was not held back from it, and He went for us, who were on that road already. So when you go after somebody, you are not trying to earn your place with God by rescuing people. You were fetched yourself. The man who has been carried to the inn knows better than most what to do when he sees another one in the road."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "Rescue",
+      "hebrew": "נָצַל",
+      "translit": "nâtsal",
+      "strongs": "H5337",
+      "verses": "v. 11",
+      "insight": "Strong's: “to snatch away, whether in a good or a bad sense” נָצַל (natsal), from the Hebrew salvation family: Rescue; it differs from its sibling מָלַט, to slip away, escape. The verb has hands in it. It is used when a thing is pulled out of the grip of something that means to keep it. David told Saul how he went after a lion or a bear that had taken a lamb, and “rescued it out of his mouth” (1 Samuel 17:35). When Yahweh spoke out of the bush He used it of Himself: “I have come down to deliver them out of the hand of the Egyptians” (Exodus 3:8). So the command in verse 11 tells an ordinary person to do on a small scale what God had said that He would do on a great one. The book uses the word also for what wisdom, righteousness and a truthful witness do. It is said of that witness that he “saves souls” (Proverbs 14:25), and there it is a life saved in court by somebody who told the truth. Not every rescue needs strong arms."
+    },
+    {
+      "english": "falls",
+      "hebrew": "נָפַל",
+      "translit": "nâphal",
+      "strongs": "H5307",
+      "verses": "v. 16, 17",
+      "insight": "Strong's: “to fall, in a great variety of applications (intransitive or causative, literal or figurative)” In verse 16 the righteous man is the subject, in verse 17 your enemy, and the word does not change its meaning in between. It is the common verb for coming down, used of a man from a roof, a city, a soldier in battle, a face that drops. By itself it says nothing about why. That is left for us to ask, and we generally ask too quickly. Of the righteous the psalm says, “Though he stumble, he shall not fall, for Yahweh holds him up with his hand.” (Psalm 37:24), and the ‘stumble’ of that line is this same Hebrew verb, with a stronger one after it: he may go down, but he will not be flung away. Another psalm is wider still: “Yahweh upholds all who fall” (Psalm 145:14). The word ‘all’ leaves the gate open for a good many people whom we should not have thought of, and it may include the one in verse 17."
+    },
+    {
+      "english": "render",
+      "hebrew": "שׁוּב",
+      "translit": "shûwb",
+      "strongs": "H7725",
+      "verses": "v. 12, 29 (‘turn away’ in v. 18, ‘answer’ in v. 26)",
+      "insight": "Strong's: “to turn back (hence, away) transitively or intransitively, literally or figuratively (not necessarily with the idea of return to the starting point); generally to retreat; often adverbial, again” שׁוּב (shub), from the Hebrew return family: render; it differs from its sibling סוּר, to turn aside, turn off the way, depart from. To turn, and then to make something turn: to bring back, give back, send back. It is one of the busiest verbs in the Bible, and people come home to God by it, too. In this chapter it is always the second kind, where somebody makes a thing return. God brings a man’s work back to him. God draws His anger back from someone. An honest friend hands back straight words. And a man with a grievance means to bring the deed home to the one who did it, which is the only one of the four that is forbidden. What is it that you are sending back? The same verb is in the shepherd’s psalm, “He restores my soul.” (Psalm 23:3), where what God brings back is you."
+    },
+    {
+      "english": "envious",
+      "hebrew": "קָנָא",
+      "translit": "qânâʼ",
+      "strongs": "H7065",
+      "verses": "v. 1, 19",
+      "insight": "Strong's: “to be (causatively, make) zealous, i.e. (in a bad sense) jealous or envious” קָנָא (qana), from the Hebrew jealous family: envious; it differs from its sibling עָוַן, to eye with suspicion, watch jealously. One heat, and two very different fires. God uses this verb of His own love for a city, and there the WEB has “I am jealous for Jerusalem” (Zechariah 1:14). When Joseph told his dreams, “His brothers envied him” (Genesis 37:11), and the word is the same. The difference is in a preposition, one might say. Zeal burns for somebody, and envy burns at him. Zeal wants the good of the one it loves, and cannot bear to see him spoiled. Envy wants his coat. The wise tell you, twice in this chapter, not to spend this fire on the wicked, and it would be a poor cure to be left with no fire at all. The heat is a good thing which has gone to the wrong address. Think how it would be to want someone’s good as badly as you have sometimes wanted someone’s life."
+    },
+    {
+      "english": "show partiality",
+      "hebrew": "נָכַר",
+      "translit": "nâkar",
+      "strongs": "H5234",
+      "verses": "v. 23",
+      "insight": "Strong's: “properly, to scrutinize, i.e. look intently at; hence (with recognition implied), to acknowledge, be acquainted with, care for, respect, revere, or (with suspicion implied), to disregard, ignore, be strange toward, reject, resign, dissimulate (as if ignorant or disowning)” נָכַר (nakar), from the Hebrew know family: show partiality; it differs from its sibling יָדַע, to know by experience and relationship. With ‘face’ after it the verb makes a phrase, to recognise a face, and in a court that is a fault. By itself it is a tender word. Jacob looked at a coat with blood on it, and “He recognized it” (Genesis 37:33). Joseph knew his brothers when they did not know him (Genesis 42:8). And Ruth, bowing to the ground in a field at Bethlehem, asked Boaz why he “should take knowledge of me, since I am a foreigner” (Ruth 2:10). So there is a time to know a face and a time to leave it out. Boaz looked hard at someone whom others might have passed over, and it saved her. The judge in verse 23 looks hard at someone he has no need to be shown twice. You can tell the two apart by asking who gains when you recognise him, he or you."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "This chapter gives most of its attention to other people: the ones we envy, the ones we pass, the ones we hope will come to grief. Three of its sayings may have a name attached to them for you. Let the Holy Spirit bring it to mind, and do not go looking for guilt where He brings none.",
+    "items": [
+      {
+        "title": "The Thing You Were Careful Not to Know",
+        "body": "‘We did not know this’ (v. 12). Sometimes that is true, and it is a mercy that God knows when it is. But there may be a matter that you have walked round for some time. You noticed how thin she had become, or that the child goes quiet when a certain person comes in, or where the cheap things you buy are made, and by whom. You chose not to ask the next question. What was it that you were afraid the answer would cost you? And if He who keeps your soul were to sit beside you and ask it, what would you find that you knew already?"
+      },
+      {
+        "title": "Whose Bad News Would Please You?",
+        "body": "Suppose that a message came tonight saying that one particular person had been found out, or had lost it all. Is there anyone about whom you would read it twice (v. 17)? You need not pretend to God that they did you no harm, for He saw it, and He may be angrier about it than you are. It may even be that you are right to keep a locked door between you. He is asking about something smaller and nearer: what has it been like for your own heart, to live all this time next to that window, waiting for them to fall?"
+      },
+      {
+        "title": "Which Fall Are You On?",
+        "body": "It could be the fourth, or the sixth. There are people who have stopped counting, and who believe that God has stopped, too. You were ill, and then you were in debt, and then it was the phone call. Someone has perhaps suggested that there must be a reason for it in you. Verse 16 says ‘righteous’ of the man before it says ‘falls’, and it does not take the word back at the seventh. What would it change, this evening, if you believed that you were still called by that name while you are on the ground? And who might be near enough to give you a hand up, if you told them where you were?"
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "The Lit Window",
+        "body": "Whose life do you look at, on a screen or over a fence, and come away feeling that yours is small? Write the name down, and beside it what it is that they have. Now read verse 2. Do you know what is talked about in that house, or how the thing was paid for? And if you do know, why does it not put you off?"
+      },
+      {
+        "title": "Known at the Door",
+        "body": "Think of the last three people you had to be fair to: at work, among your children, in a church meeting. Which of them did you smile at before they had spoken (v. 23)? Would the outcome have been the same if you had only had the facts, on paper, with the names cut out?"
+      },
+      {
+        "title": "A Little, Added Up",
+        "body": "Choose one thing that was put into your care: a friendship, your health so far as it is in your hands, a skill, your prayers, a room. If a stranger went by it today, as the traveller did in verse 30, what would he say had been happening there lately? If illness has done it, or sheer tiredness, then put a kinder question: whom have you asked for help with it?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "One Name, One Phone Call",
+        "body": "Ask God for the name of one person who is being ‘led away’ by something: a violent home, a debt collector, drink, loneliness, a despair they have hinted at. This week do one plain thing about it. At a time when it is safe for them to talk, ring them and ask the question straight out. Find the number of the people who deal with that kind of trouble and offer to sit beside them while they call. If there is violence, or a child in danger, or talk of suicide, do not wait for the week, and do not try to manage it alone: call the emergency services or the proper helpers today. You are asked to do what is in your reach. The outcome was never put into your hands."
+      },
+      {
+        "title": "Put Back One Stone",
+        "body": "Go and look at the field you thought of in the third audit, whatever it is. Do not plan the whole repair. Find the lowest stone, which is the smallest thing that has slipped, and put it back before you sleep: the reply of two lines, the one drawer, five minutes with the guitar, ‘Lord, I have not talked to You since Sunday.’ Tomorrow put back another one, and leave it at that. For six days let ‘a little’ work for you (v. 33). On the seventh, rest on purpose and without shame, and look along the wall."
+      }
+    ]
+  },
+  "prayerReflection": "“Father, You weigh hearts, and You keep my soul, and tonight I am glad that it is the same God who does both. You know the lit windows I have stood outside. You know whose fall I have been waiting for, and how my heart got up to dance before I could stop it. Turn me round. I give You back the scales that I had taken. You saw what was done to me; let it be Yours to answer, and give me the straight word and the right person to say it to. Where I said that I did not know, forgive me. Show me the one who is being led away, and give me the sense to call for help and the courage not to put the sound back on. When it is my own strength that is narrow, send someone over the wall to me, and make me willing to be found. Teach me to recognise the faces that nobody else has time for, and to forget them when I have to be fair. Build something in me slowly. Fill the rooms with what cannot be stolen. There are thorns in a field that You gave me, and I know which stone was the first to go. I will put it back in the morning, if You will stand there with me. Lord Jesus, You were led away and nobody held them back, and You went, and it was for me. You went down into death itself, and You rose. Hold on to me until I do. In Jesus' name, Amen.”",
+  "storyConnections": [
+    {
+      "title": "If I Am Silent Now",
+      "ref": "Esther 4:10-16",
+      "relatedVerses": "v. 10-12",
+      "summary": "Letters had gone out to every province of the empire that on one day all the Jews were to be destroyed, young and old. Esther was behind the palace walls, and had been told not to say what people she came from. When Mordecai sent word that she must go to the king, she answered with the danger, and it was a real one: whoever went in without being called could be put to death, and she had not been called for thirty days. Mordecai’s reply takes away the last hiding place, that she might keep quiet and be safe in the king’s house. If she was silent, he said, “then relief and deliverance will come to the Jews from another place” (Esther 4:14), and the Hebrew for ‘deliverance’ is the noun that belongs to ‘rescue’ in our verse 11. God would not be short of a rescuer. She was being offered the chance to be one. She did not pretend to be brave, and she did not carry it by herself: she asked all the Jews in Shushan to fast with her for three days. “Then I will go in to the king, which is against the law; and if I perish, I perish.” (Esther 4:16). On a narrow day she found that her strength was small, and she gathered other people round it, and went."
+    },
+    {
+      "title": "By Another Fire",
+      "ref": "Luke 22:54-62; John 21:15-17",
+      "relatedVerses": "v. 16",
+      "summary": "It should be said first that this is a different sort of fall. The proverb is about a good man struck down by trouble, and Peter fell into sin, with his eyes open, after he had been warned. He said three times in a courtyard that he did not know Jesus. The rooster crowed, and “The Lord turned, and looked at Peter.” (Luke 22:61), and he went out and wept bitterly. The verse makes no promise about that. But Jesus had. Before it happened He had told him, “I prayed for you, that your faith wouldn’t fail” (Luke 22:32), and had spoken of the day when he would have turned again. Some time later, on a beach, there was a fire of coals and breakfast, and after they had eaten Jesus asked him whether he loved Him. He asked it three times, and it grieved Peter, and each time He gave him work to do: “Feed my sheep.” (John 21:17). Nobody made light of the fall, and nobody enjoyed it. If the righteous man of the proverb gets up again after calamity, here is the One who can bring a person back even from what he has done himself."
+    }
+  ]
+}
