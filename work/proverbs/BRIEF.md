@@ -141,6 +141,13 @@ From Proverbs 20-24:
 - **Medical danger signs cut short.** For drink: slow or uneven breathing, pale or bluish skin, a fit, or cannot be woken means call an ambulance.
 - **A court formula, custom or ‘fixed phrase’** claimed from one verse. Show a second use or argue from the context.
 
+From Proverbs 26, 27 and 29:
+- **A time or number the text does not give** (‘once’, ‘at once’, ‘the same crowd’, ‘one afternoon’, ‘not long afterwards’). Give the passage's own words for when and how many.
+- **A balance that is missing from the Old Testament picture** (bribes or taxes, rulers called kings after Zedekiah, a blow that did cost the master). Check the exception before you generalise.
+- **Unguarded advice beside a safety point** (‘answer softly’ straight after an unsafe home). Put the safety condition on the advice itself.
+- **A meditation image that could hurt a reader who was abused** (a held wrist, a screaming child). Choose another picture.
+- **How a verse ends or begins**, claimed from the WEB’s word order. Check it against the Hebrew order (25:23 ends on the tongue, not the face).
+
 ## Before you report
 Read the finished study in `content/proverbs/chapter-N.json` once as a teacher would: anything untrue, repeated, padded or unkind? any saying turned into a
 guarantee? Then report in under 200 words: chapter done and clean; readings and historical claims you want checked; ledger swaps; family or
