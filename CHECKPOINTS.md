@@ -1320,3 +1320,17 @@ Master Introduction, all ten chapters and the Final Review are there.
 - **Before the merge:** 89 references to books with no English text here were read beside the WEB from bible-api.com; three
   sentences reworded (Psalms 59, 132, 145). `check-all.sh`, G3 on the 27 changed books, G5 and offline saving rechecked.
 - **No tool can check, for the owner to judge:** listed in `work/psalms/LOG.md`, ‘For the owner to judge’.
+
+## 2026-12-28 — Proverbs (31 chapters, 915 verses)
+
+- **Written:** Master Introduction (about 5,500 words, bridging from Psalms), every chapter with a note on each verse,
+  Final Review (about 5,600). About 521,000 words in the studies; they average about 16,800, none under 12,100.
+- **Read a second time:** every chapter, the introduction and the review, by a reader other than the writer. Then one
+  reader across all 31 for repetition and disagreement (27 studies changed), and a second reader over those changes
+  (16 studies corrected).
+- **Word families:** other senses added for the words the writers and readers found; five older tags in Psalms and
+  2 Kings reworded to match.
+- **Passed:** G1, G2 (2,158 quotations), `check-all.sh` on all books, G3 (Proverbs, Psalms, 2 Kings), G5 (189 of 189).
+  First load is as fast as before. The app grew from 102 MB to 109 MB.
+- **Then:** all 93 commentary sections read in full for repetition (15 studies changed), and that reading checked.
+- **No tool can check, for the owner to judge:** listed in `work/proverbs/LOG.md`, ‘For the owner to judge’.

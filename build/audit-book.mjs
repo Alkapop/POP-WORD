@@ -79,7 +79,9 @@ for (const f of files) {
       tags++;
       if (!inVerse(w.english, v.text)) say('english', `${ch}:${v.v} ${w.strongs} ‘${w.english}’`);
       if (!hasClause(u, w.strongs, DICT, FAMS)) say('family', `${ch}:${v.v} ${w.strongs} ${w.hebrew} ‘${w.english}’`);
-      if (otherSense(w.strongs, w.english, FAMS) && u.includes(`family: ${w.english}; it differs from its sibling`))
+      if (otherSense(w.strongs, w.english, FAMS) && u.split('; ').some((c, i, all) =>      // this word's own clause: a verse may
+        c.startsWith(`${w.hebrew} (`) || c.includes(` ${w.hebrew} (`) ?                       // say one English word for two Hebrew ones
+          c.endsWith(` family: ${w.english}`) && /^it differs from its sibling/.test(all[i + 1] ?? '') : false))
         say('homonym', `${ch}:${v.v} ${w.strongs} ${w.hebrew} ‘${w.english}’`);
       const fl = famEnglish.get(w.english.toLowerCase());
       if (fl && !FAMS.has(w.strongs) && w.strongs !== 'H3068')

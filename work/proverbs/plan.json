@@ -1,0 +1,17 @@
+{
+  "name": "Proverbs",
+  "chapters": 31,
+  "waves": [
+    { "name": "Sample", "batches": [[1], [10]], "note": "Then send the owner PDFs of both and stop until they have judged them." },
+    { "name": "Wave 1a", "batches": [[2], [3], [4], [5]] },
+    { "name": "Wave 1b", "batches": [[6], [7], [8], [9]] },
+    { "name": "Wave 2a", "batches": [[11], [12], [13]] },
+    { "name": "Wave 2b", "batches": [[14], [15], [16]] },
+    { "name": "Wave 3a", "batches": [[17], [18], [19]] },
+    { "name": "Wave 3b", "batches": [[20], [21]] },
+    { "name": "Wave 4", "batches": [[22], [23], [24]] },
+    { "name": "Wave 5a", "batches": [[25], [26], [27]] },
+    { "name": "Wave 5b", "batches": [[28], [29]] },
+    { "name": "Wave 6", "batches": [[30], [31]] }
+  ]
+}
