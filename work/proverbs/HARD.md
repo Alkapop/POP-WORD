@@ -67,6 +67,8 @@ give the other view one sentence where it matters. If the evidence convinces you
 - **31:10-31** an alphabet poem, one letter a verse. חַיִל is strength, the word for an army’s valour; Boaz says it of Ruth, a poor widow (Ruth 3:11). It is a portrait of what the fear of Yahweh looks
   like over a lifetime, not a daily checklist, and not a reproach to a woman who is single, childless, ill or tired. In 31:10 the ‘worthy woman’ gathers up Wisdom of chapters 1-9.
 
+- **17:8** the ‘owner’ of the bribe is the one who holds and gives it, with the WEB; older commentators also read the receiver: one clause for that.
+
 ## The rod: 10:13; 13:24; 22:15; 23:13-14; 26:3; 29:15 (and 17:10; 19:25, 29; 20:30)
 Say what it says: שֵׁבֶט is a stick, and in that world correction could be bodily. Do not pretend that it means only words. Then say what the book itself sets beside it: ‘reproof’ stands
 next to the rod (29:15); one rebuke does more in the wise than a hundred lashes in a fool (17:10); the aim is the child’s life (19:18; 23:14); and fathers are told
@@ -77,5 +79,5 @@ beaten as a child must be able to read the note without being told it was for th
 **12:9** prints ‘little know’ (for ‘known’). Our text is shown as it stands; do not quote that phrase in a note.
 
 ## Written and read forms that change the sense (name both)
-3:34, 14:21 and 16:19 (poor / humble) · 8:17 (love her / love me) · 15:14 (face / mouth) · 17:27 (cool / precious) · 19:7 (not / to him) · 19:19 (harsh / great) ·
+3:34, 14:21 and 16:19 (poor / humble) · 8:17 (love her / love me) · 15:14 (face / mouth) · 17:27 (cool / precious) · 19:7 (not / to him) · 19:16 (be put to death / die) · 19:19 (harsh / great) ·
 20:21 (loathed / hurried) · 21:29 (establishes / discerns) · 22:20 (formerly / noble things) · 23:26 (take delight in / keep) · 26:2 (not / to him). Other differences are spelling: say nothing.

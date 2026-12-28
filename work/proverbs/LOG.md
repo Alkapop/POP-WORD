@@ -45,3 +45,4 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 - 2026-12-25: chapters 8, 11, 12 and 13 second-read (13 of 31). Family senses added for H2790 (‘plot’) and H8628 (‘pledges’). All checks pass on every book; chapters 1-13 render. Lead read a sample note from 11, 12 and 13. Chapters 14-16 started.
 - 2026-12-25: chapters 14-16 second-read (16 of 31). Senses added for H3885, H7081, H2617, H6148, H2790; a misleading H4941 tag removed from 13:23. All checks pass; chapters 1-16 render. Chapters 17-19 started.
 - 2026-12-28: the weekly limit had stopped the writers of 17, 18 and 19. Their verse notes (17:1-14, 18:1-16, 19:1-20) were recovered into `salvage/`; new writers finish from them.
+- 2026-12-28: chapters 17-19 finished and second-read (19 of 31). Senses added for H3885 (‘rests’), H1104 (‘gulps down’), H7489 (‘ruined’). Chapters 20-24 started.

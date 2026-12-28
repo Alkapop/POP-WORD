@@ -129,6 +129,12 @@ From Proverbs 8 and 11-13:
 - **A text cited for how someone took something** when it shows only something else (2 Peter 3:15 and Paul's rebuke).
 - The teacher's voice in the poem is not the Holy Spirit; do not make it so in the New Testament section.
 
+From Proverbs 17-19:
+- **Who did what, and when** (Acts 22:19; Acts 15:39-41; 1 Kings 20:12; 1 Samuel 12:22). Reread the whole passage for who speaks, who acts and at what moment.
+- **A verb or a feeling moved from one verse to another** (‘to his face’ is not in 1 Samuel 10:27; Felix was terrified, not interested).
+- **A hard word of the verse left unexplained** (‘shall die’ in 19:16). Every clause of the verse is dealt with.
+- **A heading that borrows the slogan of the teaching the study corrects** (‘Speak Life’).
+
 ## Before you report
 Read the finished study in `content/proverbs/chapter-N.json` once as a teacher would: anything untrue, repeated, padded or unkind? any saying turned into a
 guarantee? Then report in under 200 words: chapter done and clean; readings and historical claims you want checked; ledger swaps; family or
