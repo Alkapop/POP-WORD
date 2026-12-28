@@ -135,6 +135,12 @@ From Proverbs 17-19:
 - **A hard word of the verse left unexplained** (‘shall die’ in 19:16). Every clause of the verse is dealt with.
 - **A heading that borrows the slogan of the teaching the study corrects** (‘Speak Life’).
 
+From Proverbs 20-24:
+- **A sweeping ‘God has not said…’ or ‘the Bible never…’** (Deuteronomy 25:16 said it). Search before a negative.
+- **A hurt reader’s wound set below their own sin of anger** (20:22). Never rank what was done to them under how they felt.
+- **Medical danger signs cut short.** For drink: slow or uneven breathing, pale or bluish skin, a fit, or cannot be woken means call an ambulance.
+- **A court formula, custom or ‘fixed phrase’** claimed from one verse. Show a second use or argue from the context.
+
 ## Before you report
 Read the finished study in `content/proverbs/chapter-N.json` once as a teacher would: anything untrue, repeated, padded or unkind? any saying turned into a
 guarantee? Then report in under 200 words: chapter done and clean; readings and historical claims you want checked; ledger swaps; family or

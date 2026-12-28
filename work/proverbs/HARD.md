@@ -51,9 +51,11 @@ give the other view one sentence where it matters. If the evidence convinces you
 - **19:18; 23:13-14** ‘he will not die’, ‘his death’: correction is for the child’s life. See the rod.
 - **20:30** a hard line: wounds that scour. It describes how pain can clean; it never licenses anyone to wound another.
 - **21:9, 19; 25:24; 27:15-16** the quarrelsome wife. A father is speaking to a son, so the example is a wife; the misery is the same with a quarrelsome husband (26:21 is a man).
-- **22:17-24:22** ‘the words of the wise’. 22:20: the written word is ‘formerly’, the read word is an officer’s title or ‘noble things’; the WEB’s ‘thirty’ changes the vowels, and matches the
+- **22:17-24:22** ‘the words of the wise’. 22:20: the written word is ‘formerly’, the read word is an officer’s title or ‘noble things’; the WEB’s ‘thirty’ changes the vowels (one vowel letter among them), and matches the
   thirty chapters of the Egyptian *Instruction of Amenemope*, which shares several topics with 22:17-23:11 (web). Most scholars think Proverbs used it; some think the reverse, or a common stock.
   Hold: wise men of Israel could weigh a neighbour’s wisdom and set it under their own God, ‘So that your trust may be in Yahweh’ (22:19). No precise dates.
+- **23:33** ‘your eyes will see strange things’: ‘strange women’ is the same Hebrew form as in 22:14; name it and keep the WEB.
+- **24:18** the gloating is what is ‘evil in his eyes’. The Hebrew stops at ‘from him’: name the supplied ‘and turn it upon you’ once and build nothing on it. It is no advice to hold back so that the enemy suffers more (24:29; 25:21-22).
 - **25:21-22** burning coals: Romans 12:20 quotes it straight after leaving vengeance to God, so the coals are not a cleverer revenge. Strongest: the burning shame that can lead to repentance.
 - **26:2** the written text has ‘not’ (the curse ‘doesn’t come to rest’); the read text has ‘to him’ (it comes home to the one who cursed). Hold the written, name the read.
 - **26:4-5** set side by side on purpose. Which one applies is what wisdom has to discern; each gives its own reason, ‘lest you also be like him’, ‘lest he be wise in his own eyes’.
@@ -79,5 +81,5 @@ beaten as a child must be able to read the note without being told it was for th
 **12:9** prints ‘little know’ (for ‘known’). Our text is shown as it stands; do not quote that phrase in a note.
 
 ## Written and read forms that change the sense (name both)
-3:34, 14:21 and 16:19 (poor / humble) · 8:17 (love her / love me) · 15:14 (face / mouth) · 17:27 (cool / precious) · 19:7 (not / to him) · 19:16 (be put to death / die) · 19:19 (harsh / great) ·
+3:34, 14:21 and 16:19 (poor / humble) · 8:17 (love her / love me) · 15:14 (face / mouth) · 17:27 (cool / precious) · 19:7 (not / to him) · 19:16 (be put to death / die) · 20:16 (foreigners / a foreign woman) · 19:19 (harsh / great) ·
 20:21 (loathed / hurried) · 21:29 (establishes / discerns) · 22:20 (formerly / noble things) · 23:26 (take delight in / keep) · 26:2 (not / to him). Other differences are spelling: say nothing.

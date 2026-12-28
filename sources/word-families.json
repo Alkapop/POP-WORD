@@ -3101,6 +3101,12 @@
                 "purif"
               ],
               "gloss": "to ‘un-sin’, to purify with a sin offering"
+            },
+            {
+              "en": [
+                "forfeit"
+              ],
+              "gloss": "to miss, and so to forfeit"
             }
           ]
         },
@@ -3403,6 +3409,12 @@
                 "in vain"
               ],
               "gloss": "for nothing, with nothing to show for it"
+            },
+            {
+              "en": [
+                "needless"
+              ],
+              "gloss": "for no reason"
             }
           ]
         },
@@ -3947,7 +3959,17 @@
           "strongs": "H3423",
           "sense": "To take possession, inherit; to dispossess, drive out.",
           "anchor": "Genesis 15:7",
-          "en": "inherit"
+          "en": "inherit",
+          "other": [
+            {
+              "en": [
+                "become poor",
+                "come to poverty"
+              ],
+              "gloss": "to be dispossessed, and so to become poor",
+              "not": "to inherit"
+            }
+          ]
         },
         {
           "strongs": "H5159",
@@ -4395,7 +4417,17 @@
           "strongs": "H833",
           "sense": "To call happy, to pronounce blessed — the ‘blessed’ of ‘blessed is the man’.",
           "anchor": "Genesis 30:13",
-          "en": "call me happy"
+          "en": "call me happy",
+          "other": [
+            {
+              "en": [
+                "keep",
+                "walk"
+              ],
+              "gloss": "to go straight on, to keep to the way",
+              "not": "to call happy"
+            }
+          ]
         },
         {
           "strongs": "H837",
@@ -6023,7 +6055,8 @@
             },
             {
               "en": [
-                "friend"
+                "friend",
+                "befriend"
               ],
               "gloss": "to keep company with, to be a companion"
             },
@@ -6533,7 +6566,8 @@
               "hasten",
               "hurried",
               "haste",
-              "thrust"
+              "thrust",
+              "quickly"
             ],
             "gloss": "to hurry, or to hustle someone out"
           }
@@ -9644,7 +9678,8 @@
           "en": "deceived",
           "other": {
             "en": [
-              "enlarge"
+              "enlarge",
+              "opens wide"
             ],
             "gloss": "to open wide, to make room",
             "not": "to entice"
@@ -10119,7 +10154,9 @@
           "other": [
             {
               "en": [
-                "close"
+                "close",
+                "narrow",
+                "small"
               ],
               "gloss": "narrow, pressed tight",
               "not": "an enemy"
@@ -12456,7 +12493,13 @@
           "sense": "Divination — seeking omens by casting lots or reading signs.",
           "anchor": "Numbers 22:7",
           "en": "divination",
-          "other": {"en": ["Inspired"], "gloss": "a king’s weighty verdict", "not": "foretelling by omens"}
+          "other": {
+            "en": [
+              "Inspired"
+            ],
+            "gloss": "a king’s weighty verdict",
+            "not": "foretelling by omens"
+          }
         },
         {
           "strongs": "H5173",
@@ -12474,7 +12517,15 @@
           "strongs": "H2267",
           "sense": "חֶבֶר (chever) — a spell, a binding charm; a ‘tying’ of words to control.",
           "anchor": "Deuteronomy 18:11",
-          "en": "charmer"
+          "en": "charmer",
+          "other": [
+            {
+              "en": [
+                "share"
+              ],
+              "gloss": "company, a sharing (the word’s plain sense of being joined)"
+            }
+          ]
         }
       ]
     },
@@ -13372,7 +13423,9 @@
             "en": [
               "mixed",
               "mingled",
-              "share"
+              "share",
+              "keep company",
+              "join"
             ],
             "gloss": "to mix, to mingle",
             "not": "to give as a pledge"

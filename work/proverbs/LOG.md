@@ -46,3 +46,4 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 - 2026-12-25: chapters 14-16 second-read (16 of 31). Senses added for H3885, H7081, H2617, H6148, H2790; a misleading H4941 tag removed from 13:23. All checks pass; chapters 1-16 render. Chapters 17-19 started.
 - 2026-12-28: the weekly limit had stopped the writers of 17, 18 and 19. Their verse notes (17:1-14, 18:1-16, 19:1-20) were recovered into `salvage/`; new writers finish from them.
 - 2026-12-28: chapters 17-19 finished and second-read (19 of 31). Senses added for H3885 (‘rests’), H1104 (‘gulps down’), H7489 (‘ruined’). Chapters 20-24 started.
+- 2026-12-28: chapters 20-24 written and second-read (24 of 31). Ten other senses added to word-families.json and tagged. Chapters 25-29 started.

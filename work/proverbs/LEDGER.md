@@ -41,7 +41,7 @@ The first chapter named gives the full note. The other **says that the saying re
 word). Both must still be real notes.
 6:10-11 → 24:33-34 (there a field seen with one’s own eyes) · 9:4 → 9:16 · 14:12 → 16:25 · 18:8 → 26:22 · 20:16 → 27:13 · 22:3 → 27:12 · 21:9 → 25:24 (and 21:19) ·
 10:15 → 18:11 · 10:2 → 11:4 · 10:6 → 10:11 · 12:11 → 28:19 · 11:1 → 20:10, 20:23 · 19:1 → 28:6 · 19:5 → 19:9 · 19:24 → 26:15 · 22:13 → 26:13 · 15:18 → 29:22 ·
-10:1 → 15:20 · 13:9 → 24:20 · 11:14 → 15:22, 24:6 · 17:3 → 27:21 · 16:2 → 21:2 · 15:13 → 17:22 · 15:33 → 18:12 · 22:28 → 23:10 · 23:18 → 24:14 · 28:12 → 28:28 · 2:16 → 7:5 · 1:7 → 9:10
+10:1 → 15:20 · 13:9 → 24:20 · 11:14 → 15:22, 24:6 · 17:3 → 27:21 · 16:2 → 21:2 · 15:13 → 17:22 · 15:33 → 18:12 · 22:28 → 23:10 · 23:18 → 24:14 · 28:12 → 28:28 · 2:16 → 7:5 · 1:7 → 9:10 · 10:29 → 21:15 (a shared second line)
 
 ## The same subject across the book: do not say it all in your chapter
 Let each study say what *its* verse adds, and point to one or two others.
