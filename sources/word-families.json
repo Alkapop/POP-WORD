@@ -6252,7 +6252,16 @@
           "strongs": "H2764",
           "sense": "A thing devoted to destruction; the ban; a curse.",
           "anchor": "Malachi 4:6",
-          "en": "curse"
+          "en": "curse",
+          "other": {
+            "en": [
+              "traps",
+              "nets",
+              "net"
+            ],
+            "gloss": "a net, a thing that shuts a creature in",
+            "not": "the ban, a thing devoted"
+          }
         },
         {
           "strongs": "H8074",
@@ -6651,7 +6660,8 @@
               "haste",
               "thrust",
               "quickly",
-              "rash"
+              "rash",
+              "hasty"
             ],
             "gloss": "to hurry, or to hustle someone out"
           }
@@ -10679,7 +10689,8 @@
             {
               "en": [
                 "fools",
-                "foolishness"
+                "foolishness",
+                "foolish"
               ],
               "gloss": "to act like a madman, to be made to look a fool (the same letters)"
             },
