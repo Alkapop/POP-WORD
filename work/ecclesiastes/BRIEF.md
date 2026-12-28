@@ -37,3 +37,12 @@ As in the Proverbs brief: read your finished study once as a teacher would, then
 - **Invented scene detail** in a cross-reference (embraces ‘at a door after long absence’).
 - **‘It does not say …’** came about once a verse. Once or twice a chapter.
 - Where a chapter speaks to despair, the ‘get help now’ line belongs in the audit or Spirit section too, not only in one note.
+
+## From chapters 2, 5, 6 and 8
+- **A word given a meaning it does not have**, with advice built on it (‘struck still’ for ‘astounded’). Check the worksheet's gloss.
+- **‘After him’** in this book is this world after a man's death, not the afterlife.
+- **Claims about copyists, loanwords or other versions** from memory: verify by web search or leave out.
+- **A link you made yourself** (one verse's word to another's) is ‘we may hear’, never ‘the New Testament says’.
+- **A comfort the verse does not give** (‘you did not fail’, ‘it has an end’). Put a safety condition before advice to stay or wait.
+- **A tag whose family offers only the word's own relatives** says nothing: leave it off.
+- Before reporting, ‘get help now’ is worded your own way: several chapters used the same sentence.

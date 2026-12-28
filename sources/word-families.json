@@ -4210,6 +4210,18 @@
           "sense": "מַלְכָּה (malkah) — a queen, a woman who reigns.",
           "anchor": "1 Kings 10:1",
           "en": "queen"
+        },
+        {
+          "strongs": "H7980",
+          "sense": "שָׁלַט (shalat): to have power over, to get the mastery.",
+          "anchor": "Ecclesiastes 2:19",
+          "en": "rule"
+        },
+        {
+          "strongs": "H7983",
+          "sense": "שִׁלְטוֹן (shiltôn): having power, sway.",
+          "anchor": "Ecclesiastes 8:4",
+          "en": "supreme"
         }
       ]
     },
@@ -6638,7 +6650,8 @@
               "hurried",
               "haste",
               "thrust",
-              "quickly"
+              "quickly",
+              "rash"
             ],
             "gloss": "to hurry, or to hustle someone out"
           }
@@ -8679,7 +8692,14 @@
           "strongs": "H6031",
           "sense": "To press down, to afflict, to humble; (reflexive) to humble oneself, submit.",
           "anchor": "Genesis 15:13",
-          "en": "afflict"
+          "en": "afflict",
+          "other": {
+            "en": [
+              "occupies"
+            ],
+            "gloss": "to keep busy, or to answer (the same letters)",
+            "not": "to press down or afflict"
+          }
         },
         {
           "strongs": "H6040",

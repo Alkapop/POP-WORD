@@ -41,3 +41,7 @@ convinces you that a line here is wrong, say so in your report: do not drift.
 - **4:8** ‘for whom’ is the lonely man's own question.
 - **4:12** the third strand is more company, not God, in this verse.
 - **4:14-15** ‘he’ and ‘the second’ are both the lad of 4:13.
+- **3:22; 6:12** ‘after him’ is what happens in this world once he is gone (compare 2:18-19), not the afterlife.
+- **6:3-5** the comparison measures the man's lost rest and poverty, never a child's worth, and ‘rest’ does not describe death.
+- **8:10** some read the forgotten ones as people who had done right; one sentence at most.
+- **5:8** officials cover for one another; **5:14** the empty hand is most likely the father's.

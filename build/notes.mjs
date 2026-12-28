@@ -41,8 +41,10 @@ export function loadDict(root) {
 
 /** Words the dictionary does not mark ‘(Aramaic)’ although they are (names are left alone). */
 const ALSO_ARAMAIC = new Set(['H2819', 'H2869', 'H3679']);
+/** Marked ‘(Aramaic)’ by the dictionary although the Hebrew text uses them (שִׁלְטוֹן, Ecclesiastes 8:4, 8). */
+const NOT_ARAMAIC = new Set(['H7983']);
 export function isAramaic(id, entry) {
-  return ALSO_ARAMAIC.has(id) || /^\s*\(Aramaic\)/.test(String(entry?.derivation || ''));
+  return !NOT_ARAMAIC.has(id) && (ALSO_ARAMAIC.has(id) || /^\s*\(Aramaic\)/.test(String(entry?.derivation || '')));
 }
 
 /** Strong's id → { fam, members } for every Hebrew and Aramaic family (first family wins). */
