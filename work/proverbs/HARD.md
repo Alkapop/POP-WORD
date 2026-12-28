@@ -60,6 +60,8 @@ give the other view one sentence where it matters. If the evidence convinces you
 - **26:2** the written text has ‘not’ (the curse ‘doesn’t come to rest’); the read text has ‘to him’ (it comes home to the one who cursed). Hold the written, name the read.
 - **26:4-5** set side by side on purpose. Which one applies is what wisdom has to discern; each gives its own reason, ‘lest you also be like him’, ‘lest he be wise in his own eyes’.
   This is the book’s own proof that proverbs are not laws or guarantees. **26:10** is very uncertain Hebrew; keep to the WEB and say so in half a sentence.
+- **29:21** hold ‘a son’ with the WEB; the last word is rare, and the old Greek hears grief in it. One sentence.
+- **29:27** the WEB reverses who detests whom in each half; read whole, the verse says both directions either way.
 - **30:1** follow the WEB’s names; other divisions of the same letters give ‘I am weary, God’ (web). One sentence.
 - **30:4** the answer to ‘What is his name?’ is Yahweh. ‘His son’s name, if you know?’ presses the point that nobody has been up to see. Then John 3:13, where Jesus says who has.
   Do not claim that Agur knew the name.
@@ -82,4 +84,4 @@ beaten as a child must be able to read the note without being told it was for th
 
 ## Written and read forms that change the sense (name both)
 3:34, 14:21 and 16:19 (poor / humble) · 8:17 (love her / love me) · 15:14 (face / mouth) · 17:27 (cool / precious) · 19:7 (not / to him) · 19:16 (be put to death / die) · 20:16 (foreigners / a foreign woman) · 19:19 (harsh / great) ·
-20:21 (loathed / hurried) · 21:29 (establishes / discerns) · 22:20 (formerly / noble things) · 23:26 (take delight in / keep) · 26:2 (not / to him). Other differences are spelling: say nothing.
+20:21 (loathed / hurried) · 21:29 (establishes / discerns) · 22:20 (formerly / noble things) · 23:26 (take delight in / keep) · 26:2 (not / to him) · 31:4 (or / where). Other differences are spelling: say nothing.
