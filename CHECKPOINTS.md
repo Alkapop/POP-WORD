@@ -1332,5 +1332,5 @@ Master Introduction, all ten chapters and the Final Review are there.
   2 Kings reworded to match.
 - **Passed:** G1, G2 (2,158 quotations), `check-all.sh` on all books, G3 (Proverbs, Psalms, 2 Kings), G5 (189 of 189).
   First load is as fast as before. The app grew from 102 MB to 109 MB.
-- **Not read:** the middles of the 93 commentary sections were not compared word for word for repetition.
+- **Then:** all 93 commentary sections read in full for repetition (15 studies changed), and that reading checked.
 - **No tool can check, for the owner to judge:** listed in `work/proverbs/LOG.md`, ‘For the owner to judge’.
