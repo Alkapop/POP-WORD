@@ -30,3 +30,10 @@ there.** Depth and truth come before speed. Work from `/home/user/POP-WORD`.
 
 ## Before you report
 As in the Proverbs brief: read your finished study once as a teacher would, then report in under 200 words.
+
+## What second readers have had to fix here (chapters 1 and 3)
+- **A comfort that promises too much** (‘whatever your “if only” is, the Preacher has had it’). Cruel to someone bereaved or ill. Say what the verse covers, no more.
+- **A verse cited against itself** (7:20 offered for what a righteous man does; Joshua 18:7 for a ‘portion’ where the Levites have none). Read the verse you cite.
+- **Invented scene detail** in a cross-reference (embraces ‘at a door after long absence’).
+- **‘It does not say …’** came about once a verse. Once or twice a chapter.
+- Where a chapter speaks to despair, the ‘get help now’ line belongs in the audit or Spirit section too, not only in one note.
