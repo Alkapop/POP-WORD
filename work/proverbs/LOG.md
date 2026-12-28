@@ -33,6 +33,14 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 - 4:7: ‘the beginning of wisdom is: get wisdom’ preferred; the WEB’s ‘supreme’ named.
 - 5:9: who ‘the cruel one’ is stays open; the husband of 6:34 is offered as the likeliest.
 - 12:28: ‘no death’ is kept, with the WEB. A number of Hebrew manuscripts and the ancient versions read ‘to death’ (from web sources, not texts held here).
+- 25:7: the last words are kept with verse 7, as the WEB has them; many translators join them to verse 8.
+- 25:10: the verb is read in the rare ‘disgrace’ sense of the root of חֶסֶד (as at 14:34).
+- 28:17: ‘let them not hold him up’ is read as not helping a killer escape justice; it is no ban on mercy.
+- 29:10: ‘seek his life’ is read as hostile. 29:21: ‘a son’ kept, with the old Greek’s grief named.
+- 30:1: the WEB’s names are kept; 30:31 gives the WEB’s ‘greyhound’ beside the old Greek’s cock.
+- 30: the hyrax, gecko and leech details rest on general knowledge, not on texts held here.
+- 31:6: the drink for the condemned rests on a web source (Sanhedrin 43a); 31:19-20, the hand and palm play, is worded as an impression.
+- Micah’s silver (Judges 17) is told at 28:24 and again at 29:24.
 
 ## Journal
 - 2026-12-24: groundwork done: families, hard readings, ledger, briefs, depth targets, Song of Songs text.
@@ -47,3 +55,4 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 - 2026-12-28: the weekly limit had stopped the writers of 17, 18 and 19. Their verse notes (17:1-14, 18:1-16, 19:1-20) were recovered into `salvage/`; new writers finish from them.
 - 2026-12-28: chapters 17-19 finished and second-read (19 of 31). Senses added for H3885 (‘rests’), H1104 (‘gulps down’), H7489 (‘ruined’). Chapters 20-24 started.
 - 2026-12-28: chapters 20-24 written and second-read (24 of 31). Ten other senses added to word-families.json and tagged. Chapters 25-29 started.
+- 2026-12-28: restarted after the usage limit cut off the readers of 25-28. All 31 chapters written and second-read. Senses added for the words waiting on them (and five older tags in Psalms and 2 Kings reworded to match); check-all passes on every book; all 31 render. Introduction and Final Review being written.

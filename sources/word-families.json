@@ -3216,7 +3216,14 @@
           "strongs": "H7451",
           "sense": "Bad, evil — moral evil, wickedness, harm, misfortune; also ugly, sad, displeasing.",
           "anchor": "Genesis 2:9",
-          "en": "evil"
+          "en": "evil",
+          "other": {
+            "en": [
+              "heavy"
+            ],
+            "gloss": "sad, downcast",
+            "not": "wicked"
+          }
         },
         {
           "strongs": "H7489",
@@ -3330,12 +3337,21 @@
           "sense": "Compassion, tender mercy — related to the word for womb.",
           "anchor": "Zechariah 7:9",
           "en": "compassion",
-          "other": {
-            "en": [
-              "lady"
-            ],
-            "gloss": "a womb, and so a girl"
-          }
+          "other": [
+            {
+              "en": [
+                "lady"
+              ],
+              "gloss": "a womb, and so a girl"
+            },
+            {
+              "en": [
+                "womb"
+              ],
+              "gloss": "the womb itself",
+              "not": "compassion"
+            }
+          ]
         },
         {
           "strongs": "H2580",
@@ -3400,9 +3416,10 @@
             {
               "en": [
                 "without cause",
-                "without a cause"
+                "without a cause",
+                "undeserved"
               ],
-              "gloss": "with no reason given, undeserved"
+              "gloss": "with no reason given"
             },
             {
               "en": [
@@ -3452,7 +3469,14 @@
           "strongs": "H2616",
           "sense": "חָסַד (chasad) — to show kindness, to be faithful in love.",
           "anchor": "2 Samuel 22:26",
-          "en": "show yourself merciful"
+          "en": "show yourself merciful",
+          "other": {
+            "en": [
+              "shame"
+            ],
+            "gloss": "to disgrace, a rare opposite use of the same root",
+            "not": "to show kindness"
+          }
         }
       ]
     },
@@ -3964,7 +3988,8 @@
             {
               "en": [
                 "become poor",
-                "come to poverty"
+                "come to poverty",
+                "poor"
               ],
               "gloss": "to be dispossessed, and so to become poor",
               "not": "to inherit"
@@ -4808,7 +4833,15 @@
           "strongs": "H5234",
           "sense": "נָכַר (nakhar) — to look intently, recognize, take notice of; the root behind נׇכְרִי ‘foreigner’ (one not recognized as kin).",
           "anchor": "Genesis 42:8",
-          "en": "recognized"
+          "en": "recognized",
+          "other": {
+            "en": [
+              "disguises",
+              "acted like a stranger"
+            ],
+            "gloss": "to make oneself strange, to pass for someone else",
+            "not": "to recognise"
+          }
         },
         {
           "strongs": "H4129",
@@ -6652,7 +6685,8 @@
                 "gave you birth",
                 "born",
                 "brought forth",
-                "brings forth"
+                "brings forth",
+                "produces"
               ],
               "gloss": "to writhe in labour, to give birth"
             },
@@ -7453,16 +7487,25 @@
           "sense": "To uncover — to lay bare; also to reveal, and to go into exile.",
           "anchor": "Leviticus 18:6",
           "en": "uncover",
-          "other": {
-            "en": [
-              "carried",
-              "captiv",
-              "depart",
-              "exile",
-              "went into captivity"
-            ],
-            "gloss": "to go into exile, to be carried away"
-          }
+          "other": [
+            {
+              "en": [
+                "carried",
+                "captiv",
+                "depart",
+                "exile",
+                "went into captivity"
+              ],
+              "gloss": "to go into exile, to be carried away"
+            },
+            {
+              "en": [
+                "removed"
+              ],
+              "gloss": "to be gone, to depart",
+              "not": "to uncover"
+            }
+          ]
         },
         {
           "strongs": "H6168",
@@ -7960,7 +8003,15 @@
           "strongs": "H3820",
           "sense": "לֵב (lev) — the heart: the inner person, mind, will and memory; the common form.",
           "anchor": "Genesis 6:5",
-          "en": "heart"
+          "en": "heart",
+          "other": {
+            "en": [
+              "middle",
+              "midst"
+            ],
+            "gloss": "the middle, the heart of a thing",
+            "not": "the inner person"
+          }
         },
         {
           "strongs": "H3824",
@@ -8006,7 +8057,14 @@
           "strongs": "H8150",
           "sense": "שָׁנַן (shanan) — to sharpen, whet; to teach diligently, impressing words by repetition.",
           "anchor": "Deuteronomy 6:7",
-          "en": "teach them diligently"
+          "en": "teach them diligently",
+          "other": {
+            "en": [
+              "sharp"
+            ],
+            "gloss": "to whet, to make sharp",
+            "not": "to teach"
+          }
         }
       ]
     },
@@ -9676,14 +9734,23 @@
           "sense": "פָּתָה (patah) — to open, make room; hence to entice, persuade, deceive: a heart left open to seduction.",
           "anchor": "Deuteronomy 11:16",
           "en": "deceived",
-          "other": {
-            "en": [
-              "enlarge",
-              "opens wide"
-            ],
-            "gloss": "to open wide, to make room",
-            "not": "to entice"
-          }
+          "other": [
+            {
+              "en": [
+                "enlarge",
+                "opens wide"
+              ],
+              "gloss": "to open wide, to make room",
+              "not": "to entice"
+            },
+            {
+              "en": [
+                "persuaded"
+              ],
+              "gloss": "to win over, to talk round",
+              "not": "to deceive"
+            }
+          ]
         },
         {
           "strongs": "H5496",
@@ -10133,9 +10200,11 @@
           "other": [
             {
               "en": [
-                "binds"
+                "binds",
+                "bound"
               ],
-              "gloss": "to tie up, to wrap in a bundle"
+              "gloss": "to tie up, to wrap in a bundle",
+              "not": "to be an adversary"
             },
             {
               "en": [
@@ -10594,7 +10663,8 @@
           "other": {
             "en": [
               "still",
-              "calm"
+              "calm",
+              "control"
             ],
             "gloss": "to still, to calm (a verb spelled the same way)"
           }
@@ -11645,7 +11715,8 @@
               "en": [
                 "fli",
                 "flew",
-                "fly"
+                "fly",
+                "dart"
               ],
               "gloss": "to fly, the verb’s first sense",
               "not": "growing faint"
@@ -15822,7 +15893,14 @@
           "strongs": "H6793",
           "sense": "The great shield that covers the whole body.",
           "anchor": "Psalm 5:12",
-          "en": "shield"
+          "en": "shield",
+          "other": {
+            "en": [
+              "cold"
+            ],
+            "gloss": "coolness, a chill",
+            "not": "a shield"
+          }
         },
         {
           "strongs": "H5507",
@@ -16501,13 +16579,22 @@
           "sense": "הוֹן (hon): wealth, what a household owns; its substance.",
           "anchor": "Proverbs 3:9",
           "en": "substance",
-          "other": {
-            "en": [
-              "nothing"
-            ],
-            "gloss": "a price: the Hebrew says ‘for no wealth’",
-            "not": "wealth"
-          }
+          "other": [
+            {
+              "en": [
+                "nothing"
+              ],
+              "gloss": "a price: the Hebrew says ‘for no wealth’",
+              "not": "wealth"
+            },
+            {
+              "en": [
+                "enough"
+              ],
+              "gloss": "all one could want",
+              "not": "wealth"
+            }
+          ]
         },
         {
           "strongs": "H6239",
