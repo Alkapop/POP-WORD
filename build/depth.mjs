@@ -10,8 +10,10 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const english = s => (String(s).replace(/[\u0590-\u05FF\u0370-\u03FF\u1F00-\u1FFF]+/g, ' ').match(/[A-Za-z0-9]+(?:[’'-][A-Za-z0-9]+)*/g) ?? []).length;
 const strings = o => typeof o === 'string' ? [o] : Array.isArray(o) ? o.flatMap(strings) : o && typeof o === 'object' ? Object.values(o).flatMap(strings) : [];
 
-/** What a study must reach. Psalm 119's 176 verses share one subject, so its notes are shorter by plan; Proverbs goes deeper by the owner's wish. */
-export const least = (book, ch) => book === 'proverbs' ? { note: 240, shortest: 120, study: 6500 }
+/** What a study must reach. Psalm 119's 176 verses share one subject, so its notes are shorter by plan; Proverbs, Ecclesiastes and the
+ *  Song go deeper by the owner's wish (the Song's short chapters have a lower whole-study floor). */
+export const least = (book, ch) => book === 'proverbs' || book === 'ecclesiastes' ? { note: 240, shortest: 120, study: 6500 }
+  : book === 'songofsolomon' ? { note: 240, shortest: 120, study: 5500 }
   : { note: book === 'psalms' && ch === 119 ? 105 : 130, shortest: 60, study: 3500 };
 
 export function depthOf(book, ch) {

@@ -1,0 +1,32 @@
+# Brief for everyone writing Ecclesiastes (POP-WORD)
+You write for a believer who studies to *walk out* the Word. The owner asks for depth, very great care, and **nothing assumed: bring out the truth that is
+there.** Depth and truth come before speed. Work from `/home/user/POP-WORD`.
+
+## Read first, once
+1. **`work/proverbs/BRIEF.md`, all of it.** Its tools, ‘What you write’, the verse notes, the other sections, the quotation rules, the safety rules, the
+   voice and every lesson under ‘What second readers have had to fix’ **bind you here**. Where it says `proverbs`, read `ecclesiastes`. Its rules about
+   single sayings and the three fools apply where the text is made of sayings (chapters 7, 9-11).
+2. `work/ecclesiastes/HARD.md`: readings already settled. 3. `work/ecclesiastes/LEDGER.md`: your row. 4. The benchmark for shape, voice and depth:
+   `work/proverbs/drafts/proverbs-1.json` (a speech) or `proverbs-10.json` (sayings). Skip the model banner, git and gates in CLAUDE.md.
+
+## What differs in this book
+- Files: `work/ecclesiastes/drafts/ecclesiastes-N.json`; your scratch folder `scratchpad/ecclesiastes-N/`; check with `sh build/check-draft.sh ecclesiastes N`.
+- **About 260 written words a verse** (never under 150), 300-400 on the great verses. A chapter needs 6,500 words in all.
+- **The argument matters.** This is one man thinking aloud, turning back on himself. Every note says where the thought stands: what it answers, what it
+  will be answered by. Never smooth a hard line into its opposite, and never let one dark line stand as the book's last word.
+- **Say what he can see and what he cannot.** He reasons from what is seen ‘under the sun’. Say what was later shown (2 Timothy 1:10), after saying what he meant.
+- **‘Vanity’ is הֶבֶל, a breath.** Do not write as if the English ‘meaningless’ were the Hebrew. Vary how you speak of it: it comes some thirty times.
+- The Preacher is ‘the Preacher’, never ‘Solomon’ except to say what the headings suggest (see HARD.md).
+- Held and quotable: Genesis-Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Solomon, Isaiah, Jonah, Zephaniah, Haggai, Zechariah, Malachi, all the New Testament.
+- Tags: 4-10 a verse. New families you will meet: gain (יִתְרוֹן), chase (רְעוּת), chance (מִקְרֶה), pain (עָמָל, עָמַל), fool (סָכָל, סִכְלוּת), vain (הֶבֶל).
+
+## Safety: outranks everything but truth (beside the Proverbs rules)
+- **2:17, 4:2-3, 6:3-5, 7:1-4, 7:17** speak near despair and death. Never call death a relief, or anyone better off unborn, as a thing for the reader to
+  conclude about themself. Say what he says, that he does not end there, and that a reader who is thinking of ending their life should tell someone and
+  get help now. No rope, height, water or blade in any meditation near these verses.
+- **4:1 and 5:8:** oppression is seen and named, never accepted. ‘Don’t marvel’ is not ‘do nothing’.
+- **7:26-28** is not a verdict on women; see HARD.md. **9:7-9** wine and marriage: no advice to drink; care for the single, widowed and unhappily married.
+- **5:4-6 vows:** a vow to stay where one is being harmed does not bind a person to be harmed; say so where vows are pressed.
+
+## Before you report
+As in the Proverbs brief: read your finished study once as a teacher would, then report in under 200 words.
