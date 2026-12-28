@@ -4427,16 +4427,25 @@
           "sense": "To treat lightly, to treat with contempt — to make light of someone.",
           "anchor": "Genesis 12:3",
           "en": "contempt",
-          "other": {
-            "en": [
-              "swift",
-              "abated",
-              "eas",
-              "release",
-              "of small account"
-            ],
-            "gloss": "to be light: swift, small, easy or lifted"
-          }
+          "other": [
+            {
+              "en": [
+                "swift",
+                "abated",
+                "eas",
+                "release",
+                "of small account"
+              ],
+              "gloss": "to be light: swift, small, easy or lifted"
+            },
+            {
+              "en": [
+                "sharpen"
+              ],
+              "gloss": "to whet, to make keen (the same letters)",
+              "not": "to treat with contempt"
+            }
+          ]
         },
         {
           "strongs": "H7045",
@@ -12397,7 +12406,14 @@
           "strongs": "H5265",
           "sense": "To set out, travel — literally to pull up the tent pegs.",
           "anchor": "Numbers 9:17",
-          "en": "traveled"
+          "en": "traveled",
+          "other": {
+            "en": [
+              "carves"
+            ],
+            "gloss": "to pull out stones, to quarry",
+            "not": "to set out on a journey"
+          }
         },
         {
           "strongs": "H4550",
