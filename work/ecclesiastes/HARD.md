@@ -35,3 +35,9 @@ convinces you that a line here is wrong, say so in your report: do not drift.
 - **12:6** the cord, bowl, pitcher and wheel: life broken.
 - **12:11** ‘one shepherd’: God, most likely. **12:12** not a ban on study.
 - **12:13** ‘the whole duty of man’: the Hebrew says ‘this is the whole of man’; ‘duty’ is supplied.
+
+## Settled by the studies of chapters 1-4
+- **4:4** the envy is read as the worker's own (compare 9:6).
+- **4:8** ‘for whom’ is the lonely man's own question.
+- **4:12** the third strand is more company, not God, in this verse.
+- **4:14-15** ‘he’ and ‘the second’ are both the lad of 4:13.
