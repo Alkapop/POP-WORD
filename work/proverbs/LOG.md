@@ -41,6 +41,9 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 - 30: the hyrax, gecko and leech details rest on general knowledge, not on texts held here.
 - 31:6: the drink for the condemned rests on a web source (Sanhedrin 43a); 31:19-20, the hand and palm play, is worded as an impression.
 - Micah’s silver (Judges 17) is told at 28:24 and again at 29:24.
+- Studies 9 and 19 both tell the great supper of Luke 14; left as it is.
+- Introduction: the Aberdeen motto (Psalm 111:10) rests on a web source.
+- Final Review: the Song’s refrain is given to the woman, though the text names no speaker; ‘Christians have long heard’ Jesus at 18:24 rests on general knowledge.
 
 ## Journal
 - 2026-12-24: groundwork done: families, hard readings, ledger, briefs, depth targets, Song of Songs text.
@@ -56,3 +59,4 @@ Nothing goes live until all 31, the introduction and the review are done and sec
 - 2026-12-28: chapters 17-19 finished and second-read (19 of 31). Senses added for H3885 (‘rests’), H1104 (‘gulps down’), H7489 (‘ruined’). Chapters 20-24 started.
 - 2026-12-28: chapters 20-24 written and second-read (24 of 31). Ten other senses added to word-families.json and tagged. Chapters 25-29 started.
 - 2026-12-28: restarted after the usage limit cut off the readers of 25-28. All 31 chapters written and second-read. Senses added for the words waiting on them (and five older tags in Psalms and 2 Kings reworded to match); check-all passes on every book; all 31 render. Introduction and Final Review being written.
+- 2026-12-28: introduction and review written and second-read, the read across all 31 and its second reading done, gates G1-G5 passed. Draft pull requests in both repos. Nothing goes live until the owner says ‘merge’.
