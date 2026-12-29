@@ -49,3 +49,28 @@ Counts are of words found by a search, so they show the direction and are not a 
 `sh build/check-draft.sh songofsolomon 1 2 3 4 5 6 7 8`: clean. Shortest verse note is over 200 words. Introduction and final review not touched.
 
 DONE
+
+## Second reading
+Every changed string between c2a0843 and HEAD was read in its place; every new reference was opened, and the new ids and counts were checked in the Hebrew.
+
+**Found true:** H7799 fifteen times, eight in the Song; H1714 fourteen times, all in Numbers but 2:4; its verb H1713 four times, three in the Song; 3:5 is 2:7 letter for letter;
+the ‘running myrrh’ of 5:5 is in 5:13; the first seven words of 4:1 are those of 1:15.
+
+**Changed**
+- 1:1: ‘one short word’ was wrong: the Hebrew is two, אֲשֶׁר לִשְׁלֹמֹה. The note is rewritten, so that it no longer repeats the introduction (‘-est’, ‘Vanity of vanities’, the
+  1,005 songs quoted, the seven hundred wives).
+- 8:11: it already named the reading of three characters, in nearly the introduction's words; now it says who could then be speaking (she, or the shepherd) and why we keep to her voice.
+- ‘lily’: ‘where cattle walked’ repeated 2:1; reworded. ‘banner’: the Numbers point and the closing application repeated the note on 2:4; now it has Judah's banner on the move.
+- 7, practice 1: it said that there was no business in the fields, but in 7:12 she goes to see the vines, and the note there calls it an errand. Reworded; now ‘Somewhere for the Company’.
+- 7, meditation 3: at sunrise the light comes down a slope, not up it. Corrected.
+- 3:5: ‘It rules out pressure’ had lost its subject; now ‘The oath’.
+- 8, ‘leaning’: put back, in short, that stepping away from a hand that strikes is no failure of love.
+
+**Safety lines:** compared before and after. The warnings on force, control, secrecy, self-harm and getting help all stand; only the line in ‘leaning’ had been weakened.
+
+**Left:** the dictionary's own misprint ‘aflower’ shows in the Strong's definition of ‘lily’; it comes from the source and needs a decision by the lead.
+The introduction itself explains ‘-est’ twice, in its opening and in its bridge from Ecclesiastes; it was not mine to edit.
+
+Checks: `check-draft` clean on all 8; `check-repeats` reports the same two phrases, both the Song's own.
+
+DONE
