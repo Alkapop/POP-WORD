@@ -6189,6 +6189,21 @@
           "sense": "To guard, to keep watch over, to preserve.",
           "anchor": "Exodus 34:7",
           "en": "keeping"
+        },
+        {
+          "strongs": "H5201",
+          "sense": "נָטַר (natar): to guard, to keep watch over; also to keep up anger.",
+          "anchor": "Song of Solomon 1:6",
+          "en": "keeper",
+          "other": {
+            "en": [
+              "bear",
+              "angry",
+              "grudge"
+            ],
+            "gloss": "holding on to anger",
+            "not": "guarding a vineyard"
+          }
         }
       ]
     },
@@ -11993,7 +12008,14 @@
           "strongs": "H3724",
           "sense": "A covering: pitch; a ransom, the price of a life.",
           "anchor": "Exodus 21:30",
-          "en": "ransom"
+          "en": "ransom",
+          "other": {
+            "en": [
+              "henna"
+            ],
+            "gloss": "henna, the flowering shrub",
+            "not": "a ransom"
+          }
         },
         {
           "strongs": "H3725",
@@ -15574,7 +15596,8 @@
       "lang": "Hebrew",
       "english": [
         "crown",
-        "crowned"
+        "crowned",
+        "crowns"
       ],
       "intro": "English ‘crown’ stands for more than one Hebrew word. כֶּתֶר (kether) is the Persian court’s royal crown, found in the Old Testament only in Esther (1:11; 2:17; 6:8). עֲטָרָה (atarah) is a crown or wreath, from a verb meaning to encircle: the crown taken in David’s day (2 Samuel 12:30) and Mordecai’s great crown of gold (Esther 8:15). A third word, נֵזֶר (nezer), the crown of one set apart, belongs with the Nazirite words.",
       "members": [
@@ -15589,6 +15612,20 @@
           "sense": "A crown or wreath that encircles the head.",
           "anchor": "Esther 8:15",
           "en": "crown"
+        },
+        {
+          "strongs": "H5849",
+          "sense": "עָטַר (atar): to encircle, to crown.",
+          "anchor": "Song of Solomon 3:11",
+          "en": "crowned",
+          "other": {
+            "en": [
+              "surround",
+              "surrounded"
+            ],
+            "gloss": "closing round someone",
+            "not": "setting on a crown"
+          }
         }
       ]
     },
@@ -16008,6 +16045,12 @@
           "sense": "A rampart, a defence all round.",
           "anchor": "Psalm 91:4",
           "en": "rampart"
+        },
+        {
+          "strongs": "H7982",
+          "sense": "שֶׁלֶט (shelet): a shield, met where shields are hung up or handed out.",
+          "anchor": "Song of Solomon 4:4",
+          "en": "shields"
         }
       ]
     },
@@ -17074,7 +17117,8 @@
         "lovely",
         "pleasant",
         "fair",
-        "comely"
+        "comely",
+        "adorns"
       ],
       "intro": "The Song has several words for what delights the eye and the heart. יָפֶה (yapheh) is beautiful or fair, the lovers’ favourite word; יָפָה (yaphah) is its verb and יֳפִי (yophi) its noun, the beauty that Proverbs calls vain (31:30). נָאוֶה (naveh) is lovely in the sense of fitting, becoming. נָעִים (naim) is pleasant, sweet to meet with.",
       "members": [
@@ -17107,6 +17151,12 @@
           "sense": "נָעִים (naim): pleasant, delightful.",
           "anchor": "Song of Solomon 1:16",
           "en": "pleasant"
+        },
+        {
+          "strongs": "H4998",
+          "sense": "נָאָה (naah): to be lovely, to be fitting.",
+          "anchor": "Song of Solomon 1:10",
+          "en": "beautiful"
         }
       ]
     },
@@ -17195,7 +17245,9 @@
         "frankincense",
         "spikenard",
         "cinnamon",
-        "perfume"
+        "perfume",
+        "saffron",
+        "aloes"
       ],
       "intro": "The Song is full of scent. רֵיחַ (reach) is a smell carried on the air. בֹּשֶׂם (bosem) is spice or balsam, fragrance that can be bought and blended. מֹר (mor) is myrrh, לְבוֹנָה (levonah) frankincense, נֵרְדְּ (nerd) spikenard and קִנָּמוֹן (qinnamon) cinnamon.",
       "members": [
@@ -17234,6 +17286,18 @@
           "sense": "קִנָּמוֹן (qinnamon): cinnamon.",
           "anchor": "Song of Solomon 4:14",
           "en": "cinnamon"
+        },
+        {
+          "strongs": "H3750",
+          "sense": "כַּרְכֹּם (karkom): saffron.",
+          "anchor": "Song of Solomon 4:14",
+          "en": "saffron"
+        },
+        {
+          "strongs": "H174",
+          "sense": "אֲהָלוֹת (ahaloth): aloes, a fragrant wood.",
+          "anchor": "Song of Solomon 4:14",
+          "en": "aloes"
         }
       ]
     },
@@ -17275,6 +17339,64 @@
           "sense": "פֶּגַע (pega): a chance that strikes.",
           "anchor": "Ecclesiastes 9:11",
           "en": "chance"
+        }
+      ]
+    },
+    {
+      "id": "sweet-hebrew",
+      "name": "Sweet & Sweetness",
+      "lang": "Hebrew",
+      "english": [
+        "sweet",
+        "sweeter",
+        "sweetness"
+      ],
+      "intro": "English ‘sweet’ covers more than one Hebrew word. מָתוֹק (mathoq) is sweet to the taste, like honey, and then sweet to the heart, as a labourer’s sleep or a friend’s counsel. עָרֵב (arev) is pleasing, agreeable: a voice, or bread that tastes good for a while.",
+      "members": [
+        {
+          "strongs": "H4966",
+          "sense": "מָתוֹק (mathoq): sweet.",
+          "anchor": "Song of Solomon 2:3",
+          "en": "sweet"
+        },
+        {
+          "strongs": "H6156",
+          "sense": "עָרֵב (arev): pleasing, pleasant, sweet.",
+          "anchor": "Song of Solomon 2:14",
+          "en": "sweet"
+        }
+      ]
+    },
+    {
+      "id": "shadow-hebrew",
+      "name": "Shadow & Shade",
+      "lang": "Hebrew",
+      "english": [
+        "shadow",
+        "shadows",
+        "shade",
+        "defense"
+      ],
+      "intro": "English ‘shadow’ renders two related Hebrew words. צֵל (tsel) is shade from the heat, so also shelter and protection, and a picture of days that pass. צְלָלִים (tselalim) are the shadows that lengthen and flee at the turn of the day.",
+      "members": [
+        {
+          "strongs": "H6738",
+          "sense": "צֵל (tsel): shade, shadow; shelter.",
+          "anchor": "Song of Solomon 2:3",
+          "en": "shadow",
+          "other": {
+            "en": [
+              "defense"
+            ],
+            "gloss": "the shelter that protects someone",
+            "not": "a shadow that passes"
+          }
+        },
+        {
+          "strongs": "H6752",
+          "sense": "צֵלֶל (tselel): a shadow, as at evening.",
+          "anchor": "Song of Solomon 2:17",
+          "en": "shadows"
         }
       ]
     }
