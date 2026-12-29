@@ -45,3 +45,22 @@ HARD.md: every reading holds in the notes, and no two studies were found to disa
 - 7:7 (H1984), 7:9 (H926) and 7:26 (H2764) need ‘other sense’ entries in `word-families.json` before those words can be tagged again.
 
 DONE
+
+## Second reading
+A second reader compared the drafts before and after with a script: 58 changed strings in 12 studies. Each was read with the whole note or section round it. The new and replaced references were opened in the WEB, and searched for in the other studies.
+
+**Held:** the quotations are exact. Every help line still says now, whom to call, and not to be alone. The care lines in 5's second practice are all there. The new meditation pictures agree with their titles, verses and meanings. No reading in HARD.md is touched and no two studies disagree.
+
+**Changed (nine places, seven drafts):**
+- 2:15: ‘an honest man could only ask’ was too wide, since the next note quotes a psalmist who did more than ask. It now speaks of the Preacher only.
+- 4, commentary: Elijah is no longer introduced at 4:2, so the line now says that he asked to die (1 Kings 19:4).
+- 6, word study of ‘filled’: Ruth sat ‘beside’ the reapers, as in the WEB; and ‘this book’, which after Ruth 2:14 could mean Ruth, is now ‘Ecclesiastes’.
+- 7:1: the crowd murmured when Jesus went home with Zacchaeus, not at his name (Luke 19:7).
+- 8:16: the sleeping farmer is a picture of God’s Kingdom (Mark 4:26), and the note now says so.
+- 10, word study of ‘error’: the claim about the law of Moses had lost its reference. Numbers 15:27-28 and 35:11 are given.
+- 10, word study of ‘profit’: ‘waited for people like Paul’ is now ‘waited for Christ’, whom Paul's own sentence names.
+- 11:5: John 3:8 is about being born of the Spirit, not ‘the same lesson’; that is said again, briefly.
+
+**Checks:** `check-draft` is clean for 2, 4, 6, 7, 8, 10 and 11 (the other five were not edited); `check-repeats` finds 0 phrases in the 12 drafts.
+
+DONE

@@ -11,6 +11,10 @@ then one reader across all, and a second over those changes. Nothing goes live u
 - Settled readings: `HARD.md`. Centres and links: `LEDGER.md`. `content/ecclesiastes` is always made from `work/ecclesiastes/drafts`.
 
 ## For the owner to judge
+- Introduction: ‘the big picture’ is far longer than the format’s 3-5 paragraphs (the book brief asks for it); some chapter 4 verses are still offered to the wronged, tired and lonely.
+- Final Review: step 5 (a secret good deed) rests on 9:8, which says nothing of secrecy; Isaiah 53:11 ‘the light’ is WEB, the received Hebrew has no word for it.
+- Other doubts: the files in `reviews/`.
 
 ## Journal
 - 2026-12-28: groundwork: speaker labels removed from the Song's source text (1:4, 5:1, 6:13); word families added and older notes backfilled; briefs, ledger and hard readings.
+- 2026-12-29: introduction and review second-read; one reader across all 12 for repetition (58 strings changed), and a second over those changes (nine fixes).
