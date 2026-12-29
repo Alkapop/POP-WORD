@@ -3221,7 +3221,7 @@
             "en": [
               "heavy"
             ],
-            "gloss": "sad, downcast",
+            "gloss": "sad or hard to bear",
             "not": "wicked"
           }
         },
@@ -4210,6 +4210,18 @@
           "sense": "מַלְכָּה (malkah) — a queen, a woman who reigns.",
           "anchor": "1 Kings 10:1",
           "en": "queen"
+        },
+        {
+          "strongs": "H7980",
+          "sense": "שָׁלַט (shalat): to have power over, to get the mastery.",
+          "anchor": "Ecclesiastes 2:19",
+          "en": "rule"
+        },
+        {
+          "strongs": "H7983",
+          "sense": "שִׁלְטוֹן (shiltôn): having power, sway.",
+          "anchor": "Ecclesiastes 8:4",
+          "en": "supreme"
         }
       ]
     },
@@ -4232,7 +4244,7 @@
         },
         {
           "strongs": "H5397",
-          "sense": "Breath — the breath of life, given by God.",
+          "sense": "נְשָׁמָה (neshamah): the breathing of a living creature, given by God.",
           "anchor": "Genesis 2:7",
           "en": "breath"
         }
@@ -4415,16 +4427,25 @@
           "sense": "To treat lightly, to treat with contempt — to make light of someone.",
           "anchor": "Genesis 12:3",
           "en": "contempt",
-          "other": {
-            "en": [
-              "swift",
-              "abated",
-              "eas",
-              "release",
-              "of small account"
-            ],
-            "gloss": "to be light: swift, small, easy or lifted"
-          }
+          "other": [
+            {
+              "en": [
+                "swift",
+                "abated",
+                "eas",
+                "release",
+                "of small account"
+              ],
+              "gloss": "to be light: swift, small, easy or lifted"
+            },
+            {
+              "en": [
+                "sharpen"
+              ],
+              "gloss": "to whet, to make keen (the same letters)",
+              "not": "to treat with contempt"
+            }
+          ]
         },
         {
           "strongs": "H7045",
@@ -5041,7 +5062,8 @@
         "labor",
         "toil",
         "grieved",
-        "sorrow"
+        "sorrow",
+        "labors"
       ],
       "intro": "After the fall two related words describe life’s hardness. עִצָּבוֹן (itsavon) is painful toil, sorrow — the same word is used for the woman’s ‘pain’ in childbirth (3:16) and the man’s ‘labor’ on the cursed ground (3:17): both kinds of fruitfulness now come with suffering. עֶצֶב (etsev) is pain, a pang, hard toil. Lamech names Noah hoping for relief from this ‘toil’ (5:29).",
       "members": [
@@ -5086,6 +5108,18 @@
           "sense": "עֹצֶב (otsev) — pain, sorrow, hurt; from the same root as עָצַב, so also a thing shaped, an idol. Jabez’s mother bore him ‘with sorrow’, and his name echoes the word.",
           "anchor": "1 Chronicles 4:9",
           "en": "sorrow"
+        },
+        {
+          "strongs": "H5998",
+          "sense": "עָמַל (amal): to toil, to work until it wears one out.",
+          "anchor": "Ecclesiastes 1:3",
+          "en": "labors"
+        },
+        {
+          "strongs": "H6001",
+          "sense": "עָמֵל (amel): one toiling, a labourer.",
+          "anchor": "Ecclesiastes 2:22",
+          "en": "labors"
         }
       ]
     },
@@ -5317,7 +5351,8 @@
         "simplicity",
         "stupid",
         "senseless",
-        "foolishness"
+        "foolishness",
+        "madness"
       ],
       "intro": "English ‘fool’ and ‘folly’ hide several Hebrew words, and none of them means simply low intelligence. Proverbs sets the fools side by side. פְּתִי (peti) is the simple one, open to anyone’s lead: ‘a simple man believes everything’ (Proverbs 14:15), and he can still be taught (1:4). כְּסִיל (kesil) is the settled fool, who trusts himself (28:26) and ‘has no delight in understanding’ (18:2). אֱוִיל (evil) is the fool who despises correction (1:7; 15:5), and אִוֶּלֶת (ivvelet) is his folly. בַּעַר (baar) is brutish, stupid as cattle (12:1). נָבָל (naval) is the fool who is morally empty and godless, the man who says in his heart there is no God; Nabal of Carmel bears the name (1 Samuel 25:25). נְבָלָה (nevalah) is the shameful deed such a fool does, ‘folly in Israel’ (Genesis 34:7). סָכַל (sakhal) is to act foolishly, to go wrong by not trusting God: Saul ‘has done foolishly’ (1 Samuel 13:13). The scoffer, לֵץ, stands in the laugh family. In Scripture folly is a moral and spiritual failure, not a lack of brains.",
       "members": [
@@ -5380,6 +5415,30 @@
           "sense": "בַּעַר (baar): brutish, stupid as cattle; the one who hates reproof (Proverbs 12:1).",
           "anchor": "Proverbs 12:1",
           "en": "stupid"
+        },
+        {
+          "strongs": "H5531",
+          "sense": "סִכְלוּת (sikhlut): folly, silliness.",
+          "anchor": "Ecclesiastes 1:17",
+          "en": "folly"
+        },
+        {
+          "strongs": "H5530",
+          "sense": "סָכָל (sakhal): a fool.",
+          "anchor": "Ecclesiastes 2:19",
+          "en": "fool"
+        },
+        {
+          "strongs": "H5529",
+          "sense": "סֶכֶל (sekhel): folly, or fools as a crowd.",
+          "anchor": "Ecclesiastes 10:6",
+          "en": "Folly"
+        },
+        {
+          "strongs": "H1947",
+          "sense": "הוֹלֵלוֹת (holelot): madness.",
+          "anchor": "Ecclesiastes 1:17",
+          "en": "madness"
         }
       ]
     },
@@ -6130,6 +6189,21 @@
           "sense": "To guard, to keep watch over, to preserve.",
           "anchor": "Exodus 34:7",
           "en": "keeping"
+        },
+        {
+          "strongs": "H5201",
+          "sense": "נָטַר (natar): to guard, to keep watch over; also to keep up anger.",
+          "anchor": "Song of Solomon 1:6",
+          "en": "keeper",
+          "other": {
+            "en": [
+              "bear",
+              "angry",
+              "grudge"
+            ],
+            "gloss": "holding on to anger",
+            "not": "guarding a vineyard"
+          }
         }
       ]
     },
@@ -6202,7 +6276,16 @@
           "strongs": "H2764",
           "sense": "A thing devoted to destruction; the ban; a curse.",
           "anchor": "Malachi 4:6",
-          "en": "curse"
+          "en": "curse",
+          "other": {
+            "en": [
+              "traps",
+              "nets",
+              "net"
+            ],
+            "gloss": "a net, a thing that shuts a creature in",
+            "not": "the ban, a thing devoted"
+          }
         },
         {
           "strongs": "H8074",
@@ -6600,7 +6683,9 @@
               "hurried",
               "haste",
               "thrust",
-              "quickly"
+              "quickly",
+              "rash",
+              "hasty"
             ],
             "gloss": "to hurry, or to hustle someone out"
           }
@@ -8238,7 +8323,9 @@
         "slept",
         "deep sleep",
         "awoke",
-        "awake"
+        "awake",
+        "stir up",
+        "awaken"
       ],
       "intro": "English ‘sleep’ hides several Hebrew words. יָשֵׁן (yashen) is ordinary sleeping, and because a sleeper is slack it can also mean ‘grown old, long kept’; שֵׁנָה (shenah) is the noun, sleep itself; תַּרְדֵּמָה (tardemah) is the deep sleep or trance God sends — on Adam (Genesis 2:21) and on Abram at the covenant (Genesis 15:12); רָדַם (radam) is to be stunned, dead asleep — Sisera before Jael's tent peg (Judges 4:21). Ordinary rest, God-given trance and fatal stupor are different things. Its opposite is יָקַץ (yaqats), to wake out of sleep — Jacob at Bethel, Samson on Delilah's knees.",
       "members": [
@@ -8307,6 +8394,19 @@
           "sense": "מִשְׁכָּב (mishkav) — a bed, a place of lying down; also the act of lying with someone.",
           "anchor": "2 Samuel 11:2",
           "en": "bed"
+        },
+        {
+          "strongs": "H5782",
+          "sense": "עוּר (ur): to rouse, to stir up, to wake.",
+          "anchor": "Song of Solomon 2:7",
+          "en": "stir up",
+          "other": {
+            "en": [
+              "lifted"
+            ],
+            "gloss": "to raise or brandish a weapon",
+            "not": "to rouse or wake"
+          }
         }
       ]
     },
@@ -8626,7 +8726,14 @@
           "strongs": "H6031",
           "sense": "To press down, to afflict, to humble; (reflexive) to humble oneself, submit.",
           "anchor": "Genesis 15:13",
-          "en": "afflict"
+          "en": "afflict",
+          "other": {
+            "en": [
+              "occupies"
+            ],
+            "gloss": "to keep busy, or to answer (the same letters)",
+            "not": "to press down or afflict"
+          }
         },
         {
           "strongs": "H6040",
@@ -10605,7 +10712,9 @@
             },
             {
               "en": [
-                "fools"
+                "fools",
+                "foolishness",
+                "foolish"
               ],
               "gloss": "to act like a madman, to be made to look a fool (the same letters)"
             },
@@ -11899,7 +12008,14 @@
           "strongs": "H3724",
           "sense": "A covering: pitch; a ransom, the price of a life.",
           "anchor": "Exodus 21:30",
-          "en": "ransom"
+          "en": "ransom",
+          "other": {
+            "en": [
+              "henna"
+            ],
+            "gloss": "henna, the flowering shrub",
+            "not": "a ransom"
+          }
         },
         {
           "strongs": "H3725",
@@ -12312,7 +12428,14 @@
           "strongs": "H5265",
           "sense": "To set out, travel — literally to pull up the tent pegs.",
           "anchor": "Numbers 9:17",
-          "en": "traveled"
+          "en": "traveled",
+          "other": {
+            "en": [
+              "carves"
+            ],
+            "gloss": "to pull out stones, to quarry",
+            "not": "to set out on a journey"
+          }
         },
         {
           "strongs": "H4550",
@@ -15473,7 +15596,8 @@
       "lang": "Hebrew",
       "english": [
         "crown",
-        "crowned"
+        "crowned",
+        "crowns"
       ],
       "intro": "English ‘crown’ stands for more than one Hebrew word. כֶּתֶר (kether) is the Persian court’s royal crown, found in the Old Testament only in Esther (1:11; 2:17; 6:8). עֲטָרָה (atarah) is a crown or wreath, from a verb meaning to encircle: the crown taken in David’s day (2 Samuel 12:30) and Mordecai’s great crown of gold (Esther 8:15). A third word, נֵזֶר (nezer), the crown of one set apart, belongs with the Nazirite words.",
       "members": [
@@ -15488,6 +15612,20 @@
           "sense": "A crown or wreath that encircles the head.",
           "anchor": "Esther 8:15",
           "en": "crown"
+        },
+        {
+          "strongs": "H5849",
+          "sense": "עָטַר (atar): to encircle, to crown.",
+          "anchor": "Song of Solomon 3:11",
+          "en": "crowned",
+          "other": {
+            "en": [
+              "surround",
+              "surrounded"
+            ],
+            "gloss": "closing round someone",
+            "not": "setting on a crown"
+          }
         }
       ]
     },
@@ -15907,6 +16045,12 @@
           "sense": "A rampart, a defence all round.",
           "anchor": "Psalm 91:4",
           "en": "rampart"
+        },
+        {
+          "strongs": "H7982",
+          "sense": "שֶׁלֶט (shelet): a shield, met where shields are hung up or handed out.",
+          "anchor": "Song of Solomon 4:4",
+          "en": "shields"
         }
       ]
     },
@@ -16696,7 +16840,8 @@
         "neighbors",
         "companion",
         "companions",
-        "another"
+        "another",
+        "love"
       ],
       "intro": "English ‘friend’ and ‘neighbor’ rest on several Hebrew words. רֵעַ (rea) is the widest: the one beside you, a friend (Proverbs 17:17) or simply your neighbor (Leviticus 19:18), and with ‘a man’ it means ‘one another’. אַלּוּף (alluph) is the close friend, whom a whisperer can separate from you (Proverbs 16:28); the same letters name a clan chief. שָׁכֵן (shakhen) lives next door (27:10). מֵרֵעַ (merea) and רֵעֶה (reeh) are companions, and ‘the king’s friend’ served at court (1 Kings 4:5). עָמִית (amit) is a fellow member of the people, a word of Leviticus that comes once more in Zechariah 13:7. חָבֵר (chaver) is one joined to another. When Proverbs 18:24 speaks of the friend who sticks closer than a brother, the word is אֹהֵב, one who loves, from the love family.",
       "members": [
@@ -16773,6 +16918,12 @@
           "sense": "חָבֵר (chaver): one joined to another, a partner.",
           "anchor": "Proverbs 28:24",
           "en": "partner"
+        },
+        {
+          "strongs": "H7474",
+          "sense": "רַעְיָה (rayah): a female companion, ‘my love’.",
+          "anchor": "Song of Solomon 1:9",
+          "en": "love"
         }
       ]
     },
@@ -16879,6 +17030,373 @@
           "sense": "דִּבָּה (dibbah): a damaging report, slander.",
           "anchor": "Proverbs 10:18",
           "en": "slander"
+        }
+      ]
+    },
+    {
+      "id": "gain-hebrew",
+      "name": "Gain, Profit & Advantage",
+      "lang": "Hebrew",
+      "english": [
+        "gain",
+        "profit",
+        "advantage"
+      ],
+      "intro": "English ‘gain’, ‘profit’ and ‘advantage’ stand for several Hebrew words. יִתְרוֹן (yitron) is what is left over, the surplus after the work is paid for; it is Ecclesiastes’ own question (Ecclesiastes 1:3). יוֹתֵר (yoter) and מוֹתָר (motar) come from the same root: something over and above, an edge one has over another. כִּשְׁרוֹן (kishron) is success, the good a thing turns out to do. בֶּצַע (betsa) is gain cut off for oneself, usually unjust (Proverbs 1:19). יָעַל (yaal) is to do good to someone, to be of use: treasures of wickedness do not (Proverbs 10:2).",
+      "members": [
+        {
+          "strongs": "H3504",
+          "sense": "יִתְרוֹן (yitron): what is left over; the surplus or gain.",
+          "anchor": "Ecclesiastes 1:3",
+          "en": "gain"
+        },
+        {
+          "strongs": "H3148",
+          "sense": "יוֹתֵר (yoter): what is over and above; an advantage.",
+          "anchor": "Ecclesiastes 6:8",
+          "en": "advantage"
+        },
+        {
+          "strongs": "H4195",
+          "sense": "מוֹתָר (motar): gain, superiority.",
+          "anchor": "Ecclesiastes 3:19",
+          "en": "advantage"
+        },
+        {
+          "strongs": "H3788",
+          "sense": "כִּשְׁרוֹן (kishron): success, the good that comes of a thing.",
+          "anchor": "Ecclesiastes 5:11",
+          "en": "advantage"
+        },
+        {
+          "strongs": "H1215",
+          "sense": "בֶּצַע (betsa): plunder, gain that is usually unjust.",
+          "anchor": "Proverbs 1:19",
+          "en": "gain"
+        },
+        {
+          "strongs": "H3276",
+          "sense": "יָעַל (yaal): to profit, to be of use.",
+          "anchor": "Proverbs 10:2",
+          "en": "profit"
+        }
+      ]
+    },
+    {
+      "id": "chase-hebrew",
+      "name": "Chasing & Pursuit",
+      "lang": "Hebrew",
+      "english": [
+        "chasing",
+        "striving",
+        "vexation"
+      ],
+      "intro": "‘A chasing after wind’ uses words of its own. רְעוּת (reut) and רַעְיוֹן (rayon) are found in the sense of grasping after, or setting the heart on, something that cannot be held; both come from the root of ‘to feed, to shepherd’. רְעוּת comes seven times, always in the phrase with wind; רַעְיוֹן takes its place in 1:17 and 4:16, and in 2:22 names the striving of the heart.",
+      "members": [
+        {
+          "strongs": "H7469",
+          "sense": "רְעוּת (reut): a grasping after.",
+          "anchor": "Ecclesiastes 1:14",
+          "en": "chasing"
+        },
+        {
+          "strongs": "H7475",
+          "sense": "רַעְיוֹן (rayon): a longing, a striving after.",
+          "anchor": "Ecclesiastes 1:17",
+          "en": "chasing"
+        }
+      ]
+    },
+    {
+      "id": "beauty-hebrew",
+      "name": "Beautiful, Lovely & Pleasant",
+      "lang": "Hebrew",
+      "english": [
+        "beautiful",
+        "beauty",
+        "lovely",
+        "pleasant",
+        "fair",
+        "comely",
+        "adorns"
+      ],
+      "intro": "The Song has several words for what delights the eye and the heart. יָפֶה (yapheh) is beautiful or fair, the lovers’ favourite word; יָפָה (yaphah) is its verb and יֳפִי (yophi) its noun, the beauty that Proverbs calls vain (31:30). נָאוֶה (naveh) is lovely in the sense of fitting, becoming. נָעִים (naim) is pleasant, sweet to meet with.",
+      "members": [
+        {
+          "strongs": "H3303",
+          "sense": "יָפֶה (yapheh): beautiful, fair.",
+          "anchor": "Song of Solomon 1:8",
+          "en": "beautiful"
+        },
+        {
+          "strongs": "H3302",
+          "sense": "יָפָה (yaphah): to be beautiful.",
+          "anchor": "Song of Solomon 4:10",
+          "en": "beautiful"
+        },
+        {
+          "strongs": "H3308",
+          "sense": "יֳפִי (yophi): beauty.",
+          "anchor": "Proverbs 31:30",
+          "en": "beauty"
+        },
+        {
+          "strongs": "H5000",
+          "sense": "נָאוֶה (naveh): lovely, fitting.",
+          "anchor": "Song of Solomon 1:5",
+          "en": "lovely"
+        },
+        {
+          "strongs": "H5273",
+          "sense": "נָעִים (naim): pleasant, delightful.",
+          "anchor": "Song of Solomon 1:16",
+          "en": "pleasant"
+        },
+        {
+          "strongs": "H4998",
+          "sense": "נָאָה (naah): to be lovely, to be fitting.",
+          "anchor": "Song of Solomon 1:10",
+          "en": "beautiful"
+        }
+      ]
+    },
+    {
+      "id": "bride-hebrew",
+      "name": "Bride, Bridegroom & Wedding",
+      "lang": "Hebrew",
+      "english": [
+        "bride",
+        "bridegroom",
+        "wedding",
+        "weddings",
+        "daughter-in-law"
+      ],
+      "intro": "כַּלָּה (kallah) is a bride, and also a son’s wife: the same word names Ruth as Naomi’s daughter-in-law (Ruth 1:6). חָתָן (chatan) is a bridegroom, or a man joined to a family by marriage; חֲתֻנָּה (chatunnah) is the wedding.",
+      "members": [
+        {
+          "strongs": "H3618",
+          "sense": "כַּלָּה (kallah): a bride, or a son’s wife.",
+          "anchor": "Song of Solomon 4:12",
+          "en": "bride"
+        },
+        {
+          "strongs": "H2860",
+          "sense": "חָתָן (chatan): a bridegroom.",
+          "anchor": "Isaiah 61:10",
+          "en": "bridegroom"
+        },
+        {
+          "strongs": "H2861",
+          "sense": "חֲתֻנָּה (chatunnah): a wedding.",
+          "anchor": "Song of Solomon 3:11",
+          "en": "weddings"
+        }
+      ]
+    },
+    {
+      "id": "garden-hebrew",
+      "name": "Garden, Orchard & Vineyard",
+      "lang": "Hebrew",
+      "english": [
+        "garden",
+        "gardens",
+        "vineyard",
+        "vineyards",
+        "orchard",
+        "grove"
+      ],
+      "intro": "גַּן (gan) is a garden, a fenced place, the word of Eden (Genesis 2:8); גִּנָּה (ginnah) is another form of it. כֶּרֶם (kerem) is a vineyard. פַּרְדֵּס (pardes), a word taken from Persian, is a park or orchard.",
+      "members": [
+        {
+          "strongs": "H1588",
+          "sense": "גַּן (gan): a fenced garden.",
+          "anchor": "Song of Solomon 4:12",
+          "en": "garden"
+        },
+        {
+          "strongs": "H1594",
+          "sense": "גִּנָּה (ginnah): a garden, a grove.",
+          "anchor": "Song of Solomon 6:11",
+          "en": "grove"
+        },
+        {
+          "strongs": "H3754",
+          "sense": "כֶּרֶם (kerem): a vineyard.",
+          "anchor": "Song of Solomon 1:6",
+          "en": "vineyard"
+        },
+        {
+          "strongs": "H6508",
+          "sense": "פַּרְדֵּס (pardes): a park, an orchard.",
+          "anchor": "Song of Solomon 4:13",
+          "en": "orchard"
+        }
+      ]
+    },
+    {
+      "id": "fragrance-hebrew",
+      "name": "Fragrance & Spices",
+      "lang": "Hebrew",
+      "english": [
+        "fragrance",
+        "spices",
+        "spice",
+        "myrrh",
+        "frankincense",
+        "spikenard",
+        "cinnamon",
+        "perfume",
+        "saffron",
+        "aloes"
+      ],
+      "intro": "The Song is full of scent. רֵיחַ (reach) is a smell carried on the air. בֹּשֶׂם (bosem) is spice or balsam, fragrance that can be bought and blended. מֹר (mor) is myrrh, לְבוֹנָה (levonah) frankincense, נֵרְדְּ (nerd) spikenard and קִנָּמוֹן (qinnamon) cinnamon.",
+      "members": [
+        {
+          "strongs": "H7381",
+          "sense": "רֵיחַ (reach): a smell, a scent.",
+          "anchor": "Song of Solomon 1:3",
+          "en": "fragrance"
+        },
+        {
+          "strongs": "H1314",
+          "sense": "בֹּשֶׂם (bosem): spice, sweet fragrance.",
+          "anchor": "Song of Solomon 4:10",
+          "en": "spices"
+        },
+        {
+          "strongs": "H4753",
+          "sense": "מֹר (mor): myrrh.",
+          "anchor": "Song of Solomon 3:6",
+          "en": "myrrh"
+        },
+        {
+          "strongs": "H3828",
+          "sense": "לְבוֹנָה (levonah): frankincense.",
+          "anchor": "Song of Solomon 3:6",
+          "en": "frankincense"
+        },
+        {
+          "strongs": "H5373",
+          "sense": "נֵרְדְּ (nerd): spikenard.",
+          "anchor": "Song of Solomon 4:13",
+          "en": "spikenard"
+        },
+        {
+          "strongs": "H7076",
+          "sense": "קִנָּמוֹן (qinnamon): cinnamon.",
+          "anchor": "Song of Solomon 4:14",
+          "en": "cinnamon"
+        },
+        {
+          "strongs": "H3750",
+          "sense": "כַּרְכֹּם (karkom): saffron.",
+          "anchor": "Song of Solomon 4:14",
+          "en": "saffron"
+        },
+        {
+          "strongs": "H174",
+          "sense": "אֲהָלוֹת (ahaloth): aloes, a fragrant wood.",
+          "anchor": "Song of Solomon 4:14",
+          "en": "aloes"
+        }
+      ]
+    },
+    {
+      "id": "chance-hebrew",
+      "name": "Chance & What Happens",
+      "lang": "Hebrew",
+      "english": [
+        "chance",
+        "event",
+        "happens",
+        "happened",
+        "befalls"
+      ],
+      "intro": "Ecclesiastes speaks of what ‘happens’ with words of meeting. מִקְרֶה (miqreh) is what meets a person, an event or lot, from קָרָה (qarah), to happen upon: Ruth ‘happened’ to come to Boaz’s field (Ruth 2:3). פֶּגַע (pega) is a chance encounter, a stroke that falls on someone.",
+      "members": [
+        {
+          "strongs": "H4745",
+          "sense": "מִקְרֶה (miqreh): what meets one, an event or lot.",
+          "anchor": "Ecclesiastes 2:14",
+          "en": "event"
+        },
+        {
+          "strongs": "H7136",
+          "sense": "קָרָה (qarah): to happen, to light upon.",
+          "anchor": "Ruth 2:3",
+          "en": "happened",
+          "other": {
+            "en": [
+              "beams",
+              "beam"
+            ],
+            "gloss": "to lay the timbers of a building",
+            "not": "to happen"
+          }
+        },
+        {
+          "strongs": "H6294",
+          "sense": "פֶּגַע (pega): a chance that strikes.",
+          "anchor": "Ecclesiastes 9:11",
+          "en": "chance"
+        }
+      ]
+    },
+    {
+      "id": "sweet-hebrew",
+      "name": "Sweet & Sweetness",
+      "lang": "Hebrew",
+      "english": [
+        "sweet",
+        "sweeter",
+        "sweetness"
+      ],
+      "intro": "English ‘sweet’ covers more than one Hebrew word. מָתוֹק (mathoq) is sweet to the taste, like honey, and then sweet to the heart, as a labourer’s sleep or a friend’s counsel. עָרֵב (arev) is pleasing, agreeable: a voice, or bread that tastes good for a while.",
+      "members": [
+        {
+          "strongs": "H4966",
+          "sense": "מָתוֹק (mathoq): sweet.",
+          "anchor": "Song of Solomon 2:3",
+          "en": "sweet"
+        },
+        {
+          "strongs": "H6156",
+          "sense": "עָרֵב (arev): pleasing, pleasant, sweet.",
+          "anchor": "Song of Solomon 2:14",
+          "en": "sweet"
+        }
+      ]
+    },
+    {
+      "id": "shadow-hebrew",
+      "name": "Shadow & Shade",
+      "lang": "Hebrew",
+      "english": [
+        "shadow",
+        "shadows",
+        "shade",
+        "defense"
+      ],
+      "intro": "English ‘shadow’ renders two related Hebrew words. צֵל (tsel) is shade from the heat, so also shelter and protection, and a picture of days that pass. צְלָלִים (tselalim) are the shadows that lengthen and flee at the turn of the day.",
+      "members": [
+        {
+          "strongs": "H6738",
+          "sense": "צֵל (tsel): shade, shadow; shelter.",
+          "anchor": "Song of Solomon 2:3",
+          "en": "shadow",
+          "other": {
+            "en": [
+              "defense"
+            ],
+            "gloss": "the shelter that protects someone",
+            "not": "a shadow that passes"
+          }
+        },
+        {
+          "strongs": "H6752",
+          "sense": "צֵלֶל (tselel): a shadow, as at evening.",
+          "anchor": "Song of Solomon 2:17",
+          "en": "shadows"
         }
       ]
     }
