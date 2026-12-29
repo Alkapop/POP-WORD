@@ -18,3 +18,4 @@ then one reader across all, and a second over those changes. Nothing goes live u
 ## Journal
 - 2026-12-28: groundwork: speaker labels removed from the Song's source text (1:4, 5:1, 6:13); word families added and older notes backfilled; briefs, ledger and hard readings.
 - 2026-12-29: introduction and review second-read; one reader across all 12 for repetition (58 strings changed), and a second over those changes (nine fixes).
+- 2026-12-29: gates passed. Waiting for ‘merge’.

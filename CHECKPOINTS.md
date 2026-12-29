@@ -1334,3 +1334,18 @@ Master Introduction, all ten chapters and the Final Review are there.
   First load is as fast as before. The app grew from 102 MB to 109 MB.
 - **Then:** all 93 commentary sections read in full for repetition (15 studies changed), and that reading checked.
 - **No tool can check, for the owner to judge:** listed in `work/proverbs/LOG.md`, ‘For the owner to judge’.
+
+## 2026-12-29 — Ecclesiastes (12 chapters, 222 verses) and Song of Solomon (8 chapters, 117 verses)
+
+- **Written:** for each, a Master Introduction, every chapter with a note on each verse, and a Final Review. Ecclesiastes
+  bridges from Proverbs, the Song from Ecclesiastes. Ecclesiastes: about 165,000 words in the studies (average 13,700,
+  none under 10,400), introduction 5,600, review 6,300. Song: about 85,000 (average 10,700, none under 9,400),
+  introduction 5,000, review 6,300.
+- **Read a second time:** every chapter, introduction and review, by a reader other than the writer. Then one reader
+  across each book for repetition and disagreement, and a second reader over those changes.
+- **Source text:** speaker labels had run into the Song's verses at 1:4, 5:1 and 6:13; removed, and checked on screen.
+- **Word families:** new ones (gain, chasing, chance, beauty, bride, garden, fragrance, sweet, shadow) and new members;
+  older notes in published books gained their family sentence.
+- **Passed:** `check-all.sh` on all books (861 quotations in the two new ones), G3 on the 24 books whose content
+  changed, G4, G5 (189 of 189). First load is as fast as before. The app is 112 MB.
+- **No tool can check, for the owner to judge:** listed in `work/ecclesiastes/LOG.md` and `work/songofsolomon/LOG.md`.
