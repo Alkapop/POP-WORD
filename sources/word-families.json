@@ -3169,13 +3169,23 @@
           "sense": "To stray, err — wander off course without meaning to.",
           "anchor": "Numbers 15:22",
           "en": "err",
-          "other": {
-            "en": [
-              "captivated"
-            ],
-            "gloss": "to be carried away, swept off course by delight or by folly",
-            "not": "straying by mistake"
-          }
+          "other": [
+            {
+              "en": [
+                "captivated"
+              ],
+              "gloss": "to be carried away, swept off course by delight or by folly",
+              "not": "straying by mistake"
+            },
+            {
+              "en": [
+                "reel",
+                "stagger"
+              ],
+              "gloss": "to stagger, to lurch from side to side",
+              "not": "straying by mistake"
+            }
+          ]
         },
         {
           "strongs": "H7683",
@@ -6379,13 +6389,21 @@
           "sense": "בָּלַע (bala) — to swallow up, to engulf, to consume utterly.",
           "anchor": "2 Samuel 20:20",
           "en": "swallow up",
-          "other": {
-            "en": [
-              "swallow down",
-              "gulps down"
-            ],
-            "gloss": "to gulp down, as one swallows spittle"
-          }
+          "other": [
+            {
+              "en": [
+                "swallow down",
+                "gulps down"
+              ],
+              "gloss": "to gulp down, as one swallows spittle"
+            },
+            {
+              "en": [
+                "eats"
+              ],
+              "gloss": "to gulp down, to swallow whole"
+            }
+          ]
         },
         {
           "strongs": "H6789",
@@ -9423,7 +9441,16 @@
           "strongs": "H2374",
           "sense": "חֹזֶה (chozeh) — a seer, one who beholds visions; a prophet who serves a king.",
           "anchor": "2 Samuel 24:11",
-          "en": "seer"
+          "en": "seer",
+          "other": [
+            {
+              "en": [
+                "agreement"
+              ],
+              "gloss": "an agreement, a compact (so the word is used here)",
+              "not": "a seer"
+            }
+          ]
         }
       ]
     },
@@ -10416,7 +10443,8 @@
             },
             {
               "en": [
-                "distress"
+                "distress",
+                "narrow"
               ],
               "gloss": "to be hard pressed, in a tight place",
               "not": "to be an adversary"
@@ -16835,7 +16863,8 @@
             },
             {
               "en": [
-                "threshing"
+                "threshing",
+                "sharp"
               ],
               "gloss": "a threshing sledge with sharp teeth",
               "not": "diligent"
