@@ -7172,7 +7172,17 @@
           "strongs": "H6633",
           "sense": "צָבָא (tsava) — to muster, to serve in an organised company; the root of צְבָאוֹת, ‘armies’, used of the Levites' service and of the women who served at the tent door.",
           "anchor": "1 Samuel 2:22",
-          "en": "served"
+          "en": "served",
+          "other": [
+            {
+              "en": [
+                "fight",
+                "fought"
+              ],
+              "gloss": "to go out to war against",
+              "not": "to serve"
+            }
+          ]
         }
       ]
     },
