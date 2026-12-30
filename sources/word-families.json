@@ -3856,7 +3856,18 @@
           "strongs": "H4541",
           "sense": "A molten image, poured metal.",
           "anchor": "Exodus 32:4",
-          "en": "molten"
+          "en": "molten",
+          "other": [
+            {
+              "en": [
+                "veil",
+                "covering",
+                "blanket"
+              ],
+              "gloss": "a covering, something woven and spread over (a word spelled the same way)",
+              "not": "a molten image"
+            }
+          ]
         },
         {
           "strongs": "H8655",
@@ -6271,12 +6282,21 @@
           "sense": "To wipe out, to blot out — to erase completely.",
           "anchor": "Genesis 6:7",
           "en": "destroy",
-          "other": {
-            "en": [
-              "reach"
-            ],
-            "gloss": "to strike against, to reach (a verb spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "reach"
+              ],
+              "gloss": "to strike against, to reach (a verb spelled the same way)"
+            },
+            {
+              "en": [
+                "full of marrow",
+                "marrow"
+              ],
+              "gloss": "to be rich with marrow (a word spelled the same way)"
+            }
+          ]
         },
         {
           "strongs": "H7843",
@@ -9698,7 +9718,18 @@
           "strongs": "H2710",
           "sense": "To engrave, to decree; as a noun, a lawgiver, a ruler’s staff.",
           "anchor": "Genesis 49:10",
-          "en": "ruler’s staff"
+          "en": "ruler’s staff",
+          "other": [
+            {
+              "en": [
+                "chisel",
+                "carv",
+                "cut out"
+              ],
+              "gloss": "to cut into stone, to carve",
+              "not": "to decree"
+            }
+          ]
         },
         {
           "strongs": "H3384",
@@ -11188,7 +11219,8 @@
               "en": [
                 "struck",
                 "fastened",
-                "drove"
+                "drove",
+                "fasten"
               ],
               "gloss": "to strike or drive in",
               "not": "blowing a trumpet"

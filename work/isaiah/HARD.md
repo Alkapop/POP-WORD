@@ -41,6 +41,8 @@ convinces you that a line here is wrong, say so in your report: do not drift.
 - **2:9; 22:14** 2:9 (‘don’t forgive them’) is the prophet's prayer, with pardon still held out to the willing (1:19). 22:14 refuses pardon to those who
   answer the call to repent with a feast: face it, and agree with 2:9. It is no word to a reader who fears they cannot be forgiven (1:18; 1 John 1:9).
 - **22:13** (1 Corinthians 15:32). **22:22** the key of David (Revelation 3:7).
+- **23:13** hard. The WEB: the Chaldeans were once nobody and Assyria founded the land for desert dwellers. The likelier sense: ‘this people is no more;
+  Assyria has assigned it to desert creatures’ (צִיִּים, 13:21), a warning to Tyre from Babylon's ruin. Chapters 13, 21 and 23 agree on it.
 - **24-27** judgement of the whole earth and the feast after it. **25:8** (1 Corinthians 15:54; Revelation 7:17, 21:4). **26:19** a real hope of the dead
   rising, with Daniel 12:2 (not held); ‘My dead bodies’ follows the WEB. **27:1** leviathan: God's defeat of the great evil, in poetry (as Job 41; Psalm
   74:14); other peoples' sea-serpent stories only modestly and only if sure.
