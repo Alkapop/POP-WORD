@@ -26,3 +26,5 @@ Nothing goes live until all 66, the introduction and the review are done and sec
   (22:14). Word senses added to seven entries; sprout family gained נֵצֶר and חֹטֶר. Wave 2 started.
 - 2026-12-30: wave 2 (chapters 7-12) written and second-read; lead read 7:13-16 and 9:6-7. All published books pass check-all (Psalm 18, 2 Samuel 22
   and Job 27 took the new ‘nostrils’ wording). Wave 3 (13-21) started.
+- 2026-12-30: wave 3 (chapters 13-21) written and second-read (21 of 66). Lead read 14:12, 16:5 and 19:24-25: nothing to change. All published books
+  pass check-all. Senses added: H8577 (jackal), H2502 (strip off), H1197 (stupid), H5221 (split). Wave 4 (22-27) started.

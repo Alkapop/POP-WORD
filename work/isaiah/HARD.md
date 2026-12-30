@@ -84,6 +84,9 @@ convinces you that a line here is wrong, say so in your report: do not drift.
 
 ## Chapters 54-66
 - **54:1** (Galatians 4:27). **54:13** (John 6:45). Barrenness and widowhood are pictures of a city; no reader is promised a child.
+- **14:2; 60:10-16; 61:5** Israel set over those who oppressed it: poetry of the great reversal; no such empire followed the return from Babylon. Read it
+  beside the welcome of the nations (56:3-7; 66:18-21). Some Christians expect a literal fulfilment still to come; name that once, take no side, and never
+  turn it into one modern people's right over another.
 - **55:3** (Acts 13:34). **55:8-9** God's higher thoughts are here about **pardon** (55:7); not first a word for unexplained suffering.
 - **56:3-7** the foreigner and the eunuch welcomed (compare Deuteronomy 23:1-8; Acts 8:27-39; Matthew 21:13).
 - **57:1-2** not a rule that the good die young. **57:15** (keep it tender).

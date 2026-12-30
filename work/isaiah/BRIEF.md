@@ -73,3 +73,10 @@ Run `node build/depth.mjs isaiah N` before you report. **If the average note is 
 ## For the nations (chapters 13-23)
 - About 210 words a verse; 300 on the great ones. Do not pad a list of place names: say what can be known, and what the burden is for.
 - A map fact (where a town lay, who held it) only from the Bible or checked by web search, worded modestly. ‘Burden’ is the WEB's word for these oracles (13:1).
+
+## From chapters 13-20
+- No invented onlookers, feelings, places or motives. If the text does not say it, leave it out or mark it as a picture ('you might see').
+- A word said to one nation or person is not a rule for every sufferer ('when He wounds…').
+- Where no New Testament writer applies a line to Jesus, do not name Him as its fulfilment; say what may be heard.
+- Illustrations must not put a child or a vulnerable person in a frightening scene.
+- Before saying a form 'stands only here', search for it.

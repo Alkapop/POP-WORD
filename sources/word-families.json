@@ -5859,7 +5859,8 @@
             {
               "en": [
                 "senseless",
-                "brutish"
+                "brutish",
+                "stupid"
               ],
               "gloss": "to be brutish, as dull as cattle (a verb spelled the same way)"
             }
@@ -12184,15 +12185,24 @@
           "sense": "חָלַץ (chalats) — to draw out, pull off; to rescue, to deliver.",
           "anchor": "2 Samuel 22:20",
           "en": "delivered",
-          "other": {
-            "en": [
-              "armed",
-              "ready",
-              "army",
-              "arm"
-            ],
-            "gloss": "to be girded and equipped for war"
-          }
+          "other": [
+            {
+              "en": [
+                "armed",
+                "ready",
+                "army",
+                "arm"
+              ],
+              "gloss": "to be girded and equipped for war"
+            },
+            {
+              "en": [
+                "take"
+              ],
+              "gloss": "to pull off, to strip",
+              "not": "to rescue"
+            }
+          ]
         },
         {
           "strongs": "H2020",
@@ -12670,7 +12680,16 @@
           "strongs": "H8577",
           "sense": "A great serpent, sea-monster, dragon.",
           "anchor": "Exodus 7:9",
-          "en": "serpent"
+          "en": "serpent",
+          "other": [
+            {
+              "en": [
+                "jackal"
+              ],
+              "gloss": "jackals, beasts of ruined places",
+              "not": "a serpent or sea-monster"
+            }
+          ]
         },
         {
           "strongs": "H8314",
