@@ -6814,7 +6814,8 @@
                 "born",
                 "brought forth",
                 "brings forth",
-                "produces"
+                "produces",
+                "travail"
               ],
               "gloss": "to writhe in labour, to give birth"
             },
@@ -13223,7 +13224,9 @@
         "weeping",
         "sackcloth",
         "ashes",
-        "tears"
+        "tears",
+        "wail",
+        "howl"
       ],
       "intro": "סָפַד (saphad) is to mourn aloud, to lament — the public rites of grief, beating the breast: Abraham came ‘to mourn for Sarah’ (23:2). בָּכָה (bakah) is to weep, the tears themselves: ‘and to weep for her’ (23:2). אָבַל (abal) is to mourn as a state, a period of grief lived through: Jacob ‘mourned for his son many days’ (37:34). Genesis gives grief all three — the cry, the tears and the long sorrow. דִּמְעָה (dimah) is tears (Psalm 56:8).",
       "members": [
@@ -13316,6 +13319,12 @@
           "sense": "Tears.",
           "anchor": "Psalm 56:8",
           "en": "tears"
+        },
+        {
+          "strongs": "H3213",
+          "sense": "יָלַל (yalal) — to howl, to wail aloud.",
+          "anchor": "Isaiah 13:6",
+          "en": "wail"
         }
       ]
     },
