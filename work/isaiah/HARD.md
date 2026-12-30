@@ -51,6 +51,7 @@ convinces you that a line here is wrong, say so in your report: do not drift.
 - **24-27** judgement of the whole earth and the feast after it. **25:8** (1 Corinthians 15:54; Revelation 7:17, 21:4). **26:19** a real hope of the dead
   rising, with Daniel 12:2 (not held); ‘My dead bodies’ follows the WEB. **27:1** leviathan: God's defeat of the great evil, in poetry (as Job 41; Psalm
   74:14); other peoples' sea-serpent stories only modestly and only if sure.
+- **27:10-11** the ruined city is most likely Israel's own (compare 32:13-14), not the city of 25:2.
 
 ## Chapters 28-39
 - **28:10, 13** צַו לָצָו … קַו לָקָו: most likely the drunken leaders' mockery of the prophet as baby-talk, handed back to them as a foreign tongue (28:11;

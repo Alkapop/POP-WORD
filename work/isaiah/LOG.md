@@ -28,3 +28,6 @@ Nothing goes live until all 66, the introduction and the review are done and sec
   and Job 27 took the new ‘nostrils’ wording). Wave 3 (13-21) started.
 - 2026-12-30: wave 3 (chapters 13-21) written and second-read (21 of 66). Lead read 14:12, 16:5 and 19:24-25: nothing to change. All published books
   pass check-all. Senses added: H8577 (jackal), H2502 (strip off), H1197 (stupid), H5221 (split). Wave 4 (22-27) started.
+- 2026-12-30: wave 4 (chapters 22-27) written and second-read (27 of 66). Lead read 24:5 and 26:19: nothing to change. All published books pass
+  check-all. Readings added to HARD.md (23:13, 24:5, 16, 22, the city of 24-26, 27:10-11); senses added for veil, marrow, fasten, chisel, broken,
+  gone, treachery, pangs. Luke 19:41 is used in chapters 1, 3, 15 and 22: for the repetition reader. Wave 5 (28-35) started.
