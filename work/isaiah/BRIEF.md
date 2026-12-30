@@ -49,3 +49,12 @@ there.** Depth and truth come before speed. Work from `/home/user/POP-WORD`.
 ## Before you report
 Read the finished study in `content/isaiah/chapter-N.json` once as a teacher would. Then report in under 200 words: chapter done and clean; readings and
 historical claims you want checked; ledger swaps; family or other-sense requests (id, English, verse); disagreements with HARD.md. No model banner.
+
+## What second readers have had to fix here (chapters 1, 2, 5, 6)
+- **A detail the Hebrew does not have** (hills ‘lifting themselves’; a growl ‘over meat’ when the prey is not yet seized). Look at the HEB line before you paint.
+- **‘The first’, ‘as a rule’, ‘always’** without searching (Genesis 13:13 stood before the ‘first’ report of Sodom; Exodus 29:37 broke a rule about touch).
+- **An invented reason** for what God does (why He hides His eyes). Take the reason from the passage or give none.
+- **Our link told as the New Testament's** (Philippians 2:8-9 with 52:13; a parable's ‘fruit’). Say ‘we may hear’.
+- **Half a New Testament verse** (Matthew 21:43 without ‘taken away from you’). Quote the hard half too.
+- **A promise lifted from the people it was spoken to** (58:11 belongs to those who free the oppressed). Read the verses before it.
+- **A prayer that puts the prophet's words in God's mouth, or God's in the prophet's.** Check who speaks.

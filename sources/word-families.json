@@ -4472,6 +4472,13 @@
               ],
               "gloss": "to go straight on, to keep to the way",
               "not": "to call happy"
+            },
+            {
+              "en": [
+                "relieve"
+              ],
+              "gloss": "to set right, to put on a straight way",
+              "not": "to call happy"
             }
           ]
         },
@@ -5046,7 +5053,9 @@
           "en": "delight",
           "other": {
             "en": [
-              "smear"
+              "smear",
+              "shut",
+              "blind"
             ],
             "gloss": "to smear shut (a verb spelled the same way)"
           }
@@ -5144,7 +5153,16 @@
           "strongs": "H5162",
           "sense": "נָחַם (nacham) — to sigh; to be sorry, regret, relent; to be comforted, to comfort.",
           "anchor": "1 Samuel 15:29",
-          "en": "repent"
+          "en": "repent",
+          "other": [
+            {
+              "en": [
+                "get relief"
+              ],
+              "gloss": "to ease oneself of a burden of anger",
+              "not": "to regret"
+            }
+          ]
         },
         {
           "strongs": "H5150",
@@ -5828,7 +5846,8 @@
           "other": [
             {
               "en": [
-                "graze"
+                "graze",
+                "eaten"
               ],
               "gloss": "to let cattle graze, to eat a field bare"
             },
@@ -5977,7 +5996,8 @@
           "other": [
             {
               "en": [
-                "nose"
+                "nose",
+                "nostril"
               ],
               "gloss": "the nose itself, the word’s bodily sense",
               "not": "anger"
@@ -6591,7 +6611,8 @@
           "en": "Forgive",
           "other": {
             "en": [
-              "cut off"
+              "cut off",
+              "desolate"
             ],
             "gloss": "to be emptied out"
           }
@@ -8525,9 +8546,11 @@
         "grow",
         "Branch",
         "sprouted",
-        "spring"
+        "spring",
+        "branch",
+        "shoot"
       ],
-      "intro": "English ‘grow’, ‘spring up’ and ‘Branch’ hide one Hebrew root. צָמַח (tsamach) is to sprout, to spring up, as God made every tree ‘to grow’ in Eden (Genesis 2:9) and as David hopes God will make his house sprout (2 Samuel 23:5). צֶמַח (tsemach) is the sprout itself, and the prophets use it as a name for the coming King: ‘my servant, the Branch’ (Zechariah 3:8), the man who will build Yahweh’s temple (Zechariah 6:12).",
+      "intro": "English ‘grow’, ‘spring up’ and ‘Branch’ hide one Hebrew root. צָמַח (tsamach) is to sprout, to spring up, as God made every tree ‘to grow’ in Eden (Genesis 2:9) and as David hopes God will make his house sprout (2 Samuel 23:5). צֶמַח (tsemach) is the sprout itself, and the prophets use it as a name for the coming King: ‘my servant, the Branch’ (Zechariah 3:8), the man who will build Yahweh’s temple (Zechariah 6:12). Isaiah adds נֵצֶר (netser), a fresh shoot, and חֹטֶר (choter), a twig from a cut stump (Isaiah 11:1).",
       "members": [
         {
           "strongs": "H6779",
@@ -8540,6 +8563,18 @@
           "sense": "צֶמַח (tsemach) — a sprout, a growth; the Branch, a title of the Messiah.",
           "anchor": "Zechariah 3:8",
           "en": "Branch"
+        },
+        {
+          "strongs": "H5342",
+          "sense": "נֵצֶר (netser): a fresh shoot, as from a root.",
+          "anchor": "Isaiah 11:1",
+          "en": "branch"
+        },
+        {
+          "strongs": "H2415",
+          "sense": "חֹטֶר (choter): a twig or rod that grows from a stump.",
+          "anchor": "Isaiah 11:1",
+          "en": "shoot"
         }
       ]
     },
@@ -10349,6 +10384,13 @@
                 "trouble"
               ],
               "gloss": "a narrow place, distress"
+            },
+            {
+              "en": [
+                "flint"
+              ],
+              "gloss": "flint, a hard stone (a word spelled the same way)",
+              "not": "an enemy"
             }
           ]
         },
@@ -15996,7 +16038,8 @@
           "en": "worms",
           "other": {
             "en": [
-              "scarlet"
+              "scarlet",
+              "crimson"
             ],
             "gloss": "scarlet, from the insect that gives the dye"
           }
