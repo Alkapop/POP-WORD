@@ -5553,7 +5553,11 @@
               "lifted up",
               "use",
               "lift up",
-              "perfumed"
+              "perfumed",
+              "shakes",
+              "saws",
+              "shake",
+              "saw"
             ],
             "gloss": "to raise, swing or shake over something: a hand, a tool, or drops of scent"
           }
@@ -5973,7 +5977,8 @@
         "fury",
         "wrath",
         "hot anger",
-        "provocation"
+        "provocation",
+        "indignation"
       ],
       "intro": "Hebrew pictures anger as heat. חָרָה (charah) is to burn, to blaze up — Cain ‘was very angry’, literally ‘it burned to him’. אַף (aph) is the nose or nostrils, and so anger, from the flaring of the nostrils; the same word is used for God breathing life into the man’s nostrils (2:7). חֵמָה (chemah) is heat, fury, rage that boils over.",
       "members": [
@@ -6085,6 +6090,12 @@
           "sense": "זָעֵף (zaeph) — angry, raging, vexed; inwardly stormy.",
           "anchor": "1 Kings 20:43",
           "en": "angry"
+        },
+        {
+          "strongs": "H2195",
+          "sense": "זַעַם (zaam): indignation, hot displeasure that denounces.",
+          "anchor": "Isaiah 10:5",
+          "en": "indignation"
         }
       ]
     },
@@ -6112,7 +6123,16 @@
           "strongs": "H5221",
           "sense": "To strike, to hit; sometimes to kill.",
           "anchor": "Genesis 4:15",
-          "en": "strike"
+          "en": "strike",
+          "other": [
+            {
+              "en": [
+                "split"
+              ],
+              "gloss": "to strike a thing so that it breaks into parts",
+              "not": "to kill"
+            }
+          ]
         },
         {
           "strongs": "H7523",
@@ -10344,7 +10364,8 @@
             {
               "en": [
                 "binds",
-                "bound"
+                "bound",
+                "wrap"
               ],
               "gloss": "to tie up, to wrap in a bundle",
               "not": "to be an adversary"
@@ -11708,6 +11729,12 @@
               "gloss": "a cord or bowstring (a word spelled the same way)"
             }
           ]
+        },
+        {
+          "strongs": "H7605",
+          "sense": "שְׁאָר (shear): what is left over, the rest.",
+          "anchor": "Isaiah 10:19",
+          "en": "remnant"
         }
       ]
     },

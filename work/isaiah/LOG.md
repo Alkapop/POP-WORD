@@ -24,3 +24,5 @@ Nothing goes live until all 66, the introduction and the review are done and sec
   blind, burden; 303 older notes gained their family sentence; check-all passed).
 - 2026-12-30: wave 1 (chapters 1-6) written and second-read; a sample read by the lead found nothing to change. Lessons added to BRIEF.md and HARD.md
   (22:14). Word senses added to seven entries; sprout family gained נֵצֶר and חֹטֶר. Wave 2 started.
+- 2026-12-30: wave 2 (chapters 7-12) written and second-read; lead read 7:13-16 and 9:6-7. All published books pass check-all (Psalm 18, 2 Samuel 22
+  and Job 27 took the new ‘nostrils’ wording). Wave 3 (13-21) started.
