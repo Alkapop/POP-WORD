@@ -18,6 +18,8 @@ there.** Depth and truth come before speed. Work from `/home/user/POP-WORD`.
   | 13-23, 36-39 | about 210 | 100 | 300 |
   | all others | about 250 | 120 | 350 |
   A whole study: 5,500 words or more (3,500 where the chapter has ten verses or fewer).
+  **The averages are targets, not floors to beat.** The first writers ran 15 to 30 per cent long. Stay within a tenth of the average; when a note has
+  said its thing, stop.
 - **It is poetry and prophecy.** Say who is speaking, to whom, and about what time, whenever it turns. Show how the lines answer each other: the word pairs,
   the plays on sound (only what the Hebrew really shows: 5:7 מִשְׁפָּט/מִשְׂפָּח), the picture and its meaning. Say what the oracle meant when spoken,
   then where the New Testament takes it, then what it asks of the reader now.
