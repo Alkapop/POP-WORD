@@ -20,3 +20,5 @@ Nothing goes live until all 66, the introduction and the review are done and sec
 ## Journal
 - 2026-12-30: plan approved. Groundwork: briefs, hard readings, ledger (269 references opened), depth targets, four word families (wilderness, wither,
   blind, burden; 303 older notes gained their family sentence; check-all passed).
+- 2026-12-30: wave 1 (chapters 1-6) written and second-read; a sample read by the lead found nothing to change. Lessons added to BRIEF.md and HARD.md
+  (22:14). Word senses added to seven entries; sprout family gained נֵצֶר and חֹטֶר. Wave 2 started.
