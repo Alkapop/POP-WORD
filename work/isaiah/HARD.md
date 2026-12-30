@@ -43,6 +43,11 @@ convinces you that a line here is wrong, say so in your report: do not drift.
 - **22:13** (1 Corinthians 15:32). **22:22** the key of David (Revelation 3:7).
 - **23:13** hard. The WEB: the Chaldeans were once nobody and Assyria founded the land for desert dwellers. The likelier sense: ‘this people is no more;
   Assyria has assigned it to desert creatures’ (צִיִּים, 13:21), a warning to Tyre from Babylon's ruin. Chapters 13, 21 and 23 agree on it.
+- **24-26 the city** (24:10; 25:2; 26:5) is left unnamed: the proud city set against God, whatever it was called then. **25:10-12** is Moab; ‘your walls’
+  (25:12) are Moab's.
+- **24:5** ‘the everlasting covenant’: most likely God's covenant with all people through Noah (Genesis 9:16), since the whole earth is judged; some
+  take Sinai. **24:16** ‘the righteous’ is most likely God; the other view (the righteous people) gets a sentence. **24:22** פָּקַד ‘visited’ can be
+  in anger or mercy; after 24:21 it most likely means called to account.
 - **24-27** judgement of the whole earth and the feast after it. **25:8** (1 Corinthians 15:54; Revelation 7:17, 21:4). **26:19** a real hope of the dead
   rising, with Daniel 12:2 (not held); ‘My dead bodies’ follows the WEB. **27:1** leviathan: God's defeat of the great evil, in poetry (as Job 41; Psalm
   74:14); other peoples' sea-serpent stories only modestly and only if sure.

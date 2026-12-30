@@ -3240,7 +3240,8 @@
             },
             {
               "en": [
-                "break"
+                "break",
+                "broken"
               ],
               "gloss": "to break, to shatter"
             }
@@ -7549,7 +7550,16 @@
           "strongs": "H899",
           "sense": "A garment, clothing in general.",
           "anchor": "Exodus 28:2",
-          "en": "garments"
+          "en": "garments",
+          "other": [
+            {
+              "en": [
+                "treacher"
+              ],
+              "gloss": "treachery, faithlessness (a noun spelled the same way)",
+              "not": "a garment"
+            }
+          ]
         },
         {
           "strongs": "H8071",
@@ -7649,7 +7659,8 @@
             },
             {
               "en": [
-                "removed"
+                "removed",
+                "gone"
               ],
               "gloss": "to be gone, to depart",
               "not": "to uncover"
