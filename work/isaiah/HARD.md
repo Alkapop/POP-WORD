@@ -21,7 +21,8 @@ convinces you that a line here is wrong, say so in your report: do not drift.
 - **7:14** עַלְמָה is a young woman of marriageable age; the word itself does not state virginity, though no use of it names a married woman; the old Greek
   put παρθένος, and Matthew 1:22-23 says Jesus' birth fulfilled it. The sign had a time-limit for Ahaz (7:15-16): there was a meaning in his day. The text
   does not name that child; some say Isaiah's own son, some Hezekiah. **Do not decide.** ‘God with us’ then runs on to 8:8, 10, to 9:6-7, and its full
-  weight is only in Jesus. Say ‘fulfilled’ (Matthew does). Never mock the reader of another translation.
+  weight is only in Jesus. Say ‘fulfilled’ (Matthew does). Never mock the reader of another translation. Many Christians hear only Jesus here: say so once
+  in chapter 7. Never state as fact that a child was born in Ahaz's day. Strong's calls Immanuel ‘a type name of Isaiah's son’: that is one opinion.
 - **8:1-4** Maher Shalal Hash Baz, a sign-child with a date; the prophetess is, most naturally, Isaiah's wife.
 - **8:14** the stone of stumbling (Romans 9:33; 1 Peter 2:8). **8:18** (Hebrews 2:13). **8:19-20** no mediums: and grief that longs to hear a dead person is
   met with kindness.

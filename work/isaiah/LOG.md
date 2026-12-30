@@ -16,6 +16,8 @@ Nothing goes live until all 66, the introduction and the review are done and sec
 - After each wave: book-status, a sample read by the lead (all of 7, 9, 53), lessons into BRIEF.md, family requests, commit, push.
 
 ## For the owner to judge
+- 8:14: our WEB text (and bible-api.com's) has no ‘stone of stumbling’ clause, though the Hebrew has it and Romans 9:33 takes it up. ebible.org could not
+  be reached to check the publisher's edition. The text is shown as we hold it; the note says what the Hebrew has.
 
 ## Journal
 - 2026-12-30: plan approved. Groundwork: briefs, hard readings, ledger (269 references opened), depth targets, four word families (wilderness, wither,
