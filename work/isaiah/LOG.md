@@ -1,0 +1,22 @@
+# Isaiah: working log
+**To continue:** run `node build/book-status.mjs isaiah` and do what it prints. It reads the files, so it is right even if this log is behind.
+Nothing goes live until all 66, the introduction and the review are done and second-read, and the owner says ‘merge’. In a fresh container first run
+`sh build/check-all.sh genesis` (it fetches the Hebrew and Greek texts). Writers and reviewers run on Opus (the owner's earlier choice).
+
+## The owner's choices (2026-12-30)
+- Depth mixed: 300 or more words a verse on the great chapters (6, 7, 9, 11, 40, 53, 55, 61, with 42, 49, 50, 52), about 200 on the nations (13-23) and
+  the Hezekiah history (36-39), about 250 on the rest.
+- Straight through: no sample stop.
+- Prophecies of Christ: Isaiah's day first, then the fulfilment as the New Testament gives it; Isaiah 53 plainly of Jesus.
+- One Isaiah; the introduction mentions the other view once, fairly.
+
+## Decisions
+- Settled readings: `HARD.md`. Centres and links: `LEDGER.md`. `content/isaiah` is always made from `work/isaiah/drafts`.
+- At most six agents at once; each batch written, then second-read by another agent. A wave is second-read before the next is written.
+- After each wave: book-status, a sample read by the lead (all of 7, 9, 53), lessons into BRIEF.md, family requests, commit, push.
+
+## For the owner to judge
+
+## Journal
+- 2026-12-30: plan approved. Groundwork: briefs, hard readings, ledger (269 references opened), depth targets, four word families (wilderness, wither,
+  blind, burden; 303 older notes gained their family sentence; check-all passed).

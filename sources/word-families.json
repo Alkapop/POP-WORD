@@ -17399,6 +17399,215 @@
           "en": "shadows"
         }
       ]
+    },
+    {
+      "id": "wilderness-hebrew",
+      "name": "Wilderness & Desert",
+      "lang": "Hebrew",
+      "english": [
+        "wilderness",
+        "desert",
+        "deserts",
+        "dry ground",
+        "dry land",
+        "wasteland"
+      ],
+      "intro": "English ‘wilderness’ and ‘desert’ stand for several Hebrew words. מִדְבָּר (midbar) is open, unfarmed country where flocks can still find grazing: Moses led his sheep there (Exodus 3:1). עֲרָבָה (aravah) is the dry plain, and with ‘the’ the long rift of the Arabah (Deuteronomy 2:8). יְשִׁימוֹן (yeshimon) is waste where nothing lives (Psalm 107:4). צִיָּה (tsiyah) is dryness itself, land with no water (Isaiah 53:2).",
+      "members": [
+        {
+          "strongs": "H4057",
+          "sense": "מִדְבָּר (midbar): open country, unsown; grazing land and wild land.",
+          "anchor": "Exodus 3:1",
+          "en": "wilderness",
+          "other": [
+            {
+              "en": [
+                "south"
+              ],
+              "gloss": "the south, the quarter of the open country"
+            },
+            {
+              "en": [
+                "mouth"
+              ],
+              "gloss": "the organ of speech",
+              "not": "open country"
+            }
+          ]
+        },
+        {
+          "strongs": "H6160",
+          "sense": "עֲרָבָה (aravah): a dry plain; the Arabah.",
+          "anchor": "Deuteronomy 2:8",
+          "en": "Arabah",
+          "other": {
+            "en": [
+              "cloud"
+            ],
+            "gloss": "the clouds God rides upon",
+            "not": "a dry plain"
+          }
+        },
+        {
+          "strongs": "H3452",
+          "sense": "יְשִׁימוֹן (yeshimon): desolate waste.",
+          "anchor": "Psalm 107:4",
+          "en": "desert"
+        },
+        {
+          "strongs": "H6723",
+          "sense": "צִיָּה (tsiyah): drought; parched land.",
+          "anchor": "Isaiah 53:2",
+          "en": "dry ground"
+        }
+      ]
+    },
+    {
+      "id": "wither-hebrew",
+      "name": "Wither & Fade",
+      "lang": "Hebrew",
+      "english": [
+        "wither",
+        "withers",
+        "withered",
+        "fade",
+        "fades",
+        "languish",
+        "languishes",
+        "dried up",
+        "dry up"
+      ],
+      "intro": "Three words tell of life failing. יָבֵשׁ (yavesh) is to dry up, as grass or a river does (Isaiah 40:7). נָבֵל (navel) is to wilt and drop, as a leaf or flower does (Isaiah 40:7, ‘the flower fades’). אָמַל (amal) is to droop and grow weak, said of fields, fishermen and a mother (Isaiah 24:4).",
+      "members": [
+        {
+          "strongs": "H3001",
+          "sense": "יָבֵשׁ (yavesh): to dry up, wither.",
+          "anchor": "Isaiah 40:7",
+          "en": "withers",
+          "other": {
+            "en": [
+              "shame"
+            ],
+            "gloss": "to put to shame",
+            "not": "drying up"
+          }
+        },
+        {
+          "strongs": "H5034",
+          "sense": "נָבֵל (navel): to wilt, fall away, fade.",
+          "anchor": "Isaiah 40:7",
+          "en": "fades",
+          "other": [
+            {
+              "en": [
+                "rejected"
+              ],
+              "gloss": "to treat with contempt",
+              "not": "wilting"
+            },
+            {
+              "en": [
+                "foolish"
+              ],
+              "gloss": "to act like a fool",
+              "not": "wilting"
+            }
+          ]
+        },
+        {
+          "strongs": "H535",
+          "sense": "אָמַל (amal): to droop, languish.",
+          "anchor": "Isaiah 24:4",
+          "en": "languishes"
+        }
+      ]
+    },
+    {
+      "id": "blind-hebrew",
+      "name": "Blind, Deaf & Mute",
+      "lang": "Hebrew",
+      "english": [
+        "blind",
+        "deaf",
+        "mute"
+      ],
+      "intro": "עִוֵּר (ivver) is blind, חֵרֵשׁ (cheresh) deaf, אִלֵּם (illem) unable to speak. Yahweh says that He made each (Exodus 4:11). The prophets use all three of a people who have eyes and ears and will not use them, and promise the day when each is healed (Isaiah 35:5-6).",
+      "members": [
+        {
+          "strongs": "H5787",
+          "sense": "עִוֵּר (ivver): blind, literally or figuratively.",
+          "anchor": "Isaiah 35:5",
+          "en": "blind"
+        },
+        {
+          "strongs": "H2795",
+          "sense": "חֵרֵשׁ (cheresh): deaf.",
+          "anchor": "Isaiah 35:5",
+          "en": "deaf"
+        },
+        {
+          "strongs": "H483",
+          "sense": "אִלֵּם (illem): unable to speak.",
+          "anchor": "Isaiah 35:6",
+          "en": "mute"
+        }
+      ]
+    },
+    {
+      "id": "burden-hebrew",
+      "name": "Burden & Load",
+      "lang": "Hebrew",
+      "english": [
+        "burden",
+        "burdens",
+        "loads"
+      ],
+      "intro": "מַשָּׂא (massa), from ‘to lift’, is a load carried, and also the weighty word a prophet lifts up: ‘The burden of Babylon’ (Isaiah 13:1). סֹבֶל (sovel) is the load laid on a labourer’s shoulder (Isaiah 9:4). Its verb סָבַל (saval) is to bear such a load, and it is said of the Servant: he carried our suffering (Isaiah 53:4).",
+      "members": [
+        {
+          "strongs": "H4853",
+          "sense": "מַשָּׂא (massa): a load; also a solemn utterance.",
+          "anchor": "Isaiah 13:1",
+          "en": "burden",
+          "other": [
+            {
+              "en": [
+                "sing",
+                "choir"
+              ],
+              "gloss": "the lifting up of the voice in song",
+              "not": "a load"
+            },
+            {
+              "en": [
+                "revelation",
+                "oracle"
+              ],
+              "gloss": "a weighty saying",
+              "not": "a load on the back"
+            },
+            {
+              "en": [
+                "tribute"
+              ],
+              "gloss": "what is carried to a king as his due",
+              "not": "a load"
+            }
+          ]
+        },
+        {
+          "strongs": "H5448",
+          "sense": "סֹבֶל (sovel): a load, forced labour.",
+          "anchor": "Isaiah 9:4",
+          "en": "burden"
+        },
+        {
+          "strongs": "H5445",
+          "sense": "סָבַל (saval): to bear a load.",
+          "anchor": "Isaiah 53:4",
+          "en": "carried"
+        }
+      ]
     }
   ]
 }
