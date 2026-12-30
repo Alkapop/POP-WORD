@@ -58,3 +58,14 @@ historical claims you want checked; ledger swaps; family or other-sense requests
 - **Half a New Testament verse** (Matthew 21:43 without ‘taken away from you’). Quote the hard half too.
 - **A promise lifted from the people it was spoken to** (58:11 belongs to those who free the oppressed). Read the verses before it.
 - **A prayer that puts the prophet's words in God's mouth, or God's in the prophet's.** Check who speaks.
+
+## From chapters 7-10
+- **An inference told as fact** (a king's motive; that a child had been born; what a decree ‘must’ mean). Say ‘probably’, ‘it may be’, or rest it on a verse.
+- **Who is speaking:** ‘my people’ may be the prophet's voice. Check where God is still spoken of in the third person.
+- **One verb's tense claimed for a whole verse.** Look at each verb.
+- **The scene of a cited passage** (which temptation was on the temple; who was besieged; which quarrel). Reread it before you use it.
+- **A word-play from memory** (a foreign word ‘sounding like’ a Hebrew one). Cut unless you can source it.
+
+## For the nations (chapters 13-23)
+- About 210 words a verse; 300 on the great ones. Do not pad a list of place names: say what can be known, and what the burden is for.
+- A map fact (where a town lay, who held it) only from the Bible or checked by web search, worded modestly. ‘Burden’ is the WEB's word for these oracles (13:1).
