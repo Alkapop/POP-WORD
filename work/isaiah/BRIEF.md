@@ -59,6 +59,10 @@ historical claims you want checked; ledger swaps; family or other-sense requests
 - **A promise lifted from the people it was spoken to** (58:11 belongs to those who free the oppressed). Read the verses before it.
 - **A prayer that puts the prophet's words in God's mouth, or God's in the prophet's.** Check who speaks.
 
+## Length: a hard limit
+Run `node build/depth.mjs isaiah N` before you report. **If the average note is more than a tenth over its target (more than 231 for 13-23 and 36-39,
+275 for ordinary chapters, 340 for the great ones), cut until it is not.** Aim at the target as you write; cutting afterwards costs more than writing short.
+
 ## From chapters 7-10
 - **An inference told as fact** (a king's motive; that a child had been born; what a decree ‘must’ mean). Say ‘probably’, ‘it may be’, or rest it on a verse.
 - **Who is speaking:** ‘my people’ may be the prophet's voice. Check where God is still spoken of in the third person.

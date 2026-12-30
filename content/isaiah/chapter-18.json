@@ -1,0 +1,604 @@
+{
+  "type": "chapterStudy",
+  "book": "Isaiah",
+  "chapter": 18,
+  "chapterTitle": "Swift Boats and a Quiet God",
+  "themeTitle": "The Lord Who Watches, Waits, and Is Brought a Gift",
+  "scripture": [
+    {
+      "v": 1,
+      "text": "Ah, the land of the rustling of wings, which is beyond the rivers of Ethiopia;",
+      "understanding": "אֶרֶץ צִלְצַל כְּנָפָיִם, “Ah, the land of the rustling of wings, which is beyond the rivers of Ethiopia;” — Isaiah calls out to a country at the edge of his map. Cush, which the WEB gives as Ethiopia, lay south of Egypt, up the Nile; most of it falls within the Sudan of today, so the name should not be laid over any modern border. The cry הוֹי can be a wail, and it can be simply a call for attention. No crime of Cush is named anywhere in the chapter, so ‘Ah’ or ‘Listen!’ suits it better than a curse. Then comes a lovely, puzzling phrase, the land of the tsiltsal of wings. The word is used of clashing cymbals (Psalm 150:5) and of the locusts that eat up a crop (Deuteronomy 28:42). So many think of the insects humming in the river heat; others, with the old Greek version, think of ships, and of sails like wings. Either way the place comes to us first as a sound. In Isaiah’s time kings from Cush also ruled Egypt, and one of them, Tirhakah, will march out against Assyria further on in the book (37:9). To frightened Judah such a power looked like hope. And God already has some of His own there. In chapter 11 Cush was on the list of the places from which He would gather His scattered people (11:11). A country can be far away from you, and strange, and be known street by street to Him. אֶרֶץ (erets), from the Hebrew earth family: land; it differs from its sibling אֲדָמָה, ground, soil.",
+      "words": [
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "land"
+        },
+        {
+          "strongs": "H3671",
+          "hebrew": "כָּנָף",
+          "translit": "kânâph",
+          "english": "wings"
+        },
+        {
+          "strongs": "H5104",
+          "hebrew": "נָהָר",
+          "translit": "nâhâr",
+          "english": "rivers"
+        },
+        {
+          "strongs": "H3568",
+          "hebrew": "כּוּשׁ",
+          "translit": "Kûwsh",
+          "english": "Ethiopia"
+        }
+      ]
+    },
+    {
+      "v": 2,
+      "text": "that sends ambassadors by the sea, even in vessels of papyrus on the waters, saying, “Go, you swift messengers, to a nation tall and smooth, to a people awesome from their beginning onward, a nation that measures out and treads down, whose land the rivers divide!”",
+      "understanding": "הַשֹּׁלֵחַ בַּיָּם צִירִים, “that sends ambassadors by the sea, even in vessels of papyrus on the waters, saying, ‘Go, you swift messengers, to a nation tall and smooth, to a people awesome from their beginning onward, a nation that measures out and treads down, whose land the rivers divide!’” — The envoys come down the water in boats of papyrus, the reed out of which a mother once plaited a basket for her baby (Exodus 2:3). The ‘sea’ is probably the great river itself, as it seems to be in the next chapter (19:5). ‘Saying’ is not in the Hebrew. It has only the order, ‘Go, swift messengers’, and so we must ask who gives it. In verse 7 this same tall people, described in the same words, is Cush. So the prophet is most likely speaking to the ambassadors himself, and sending them home. (Another view hears Cush sending them on to a different nation.) If they had come to Jerusalem to talk of an alliance, as is often supposed, they are given no treaty, but he is courteous. They are מְמֻשָּׁךְ, drawn out, long; and smooth, like something polished, the word’s near relation being used of Solomon’s burnished bronze (1 Kings 7:45). They are awesome, held in fear near and far. The next phrase, qav-qav, is uncertain: ‘measuring line upon line’, as the WEB takes it, or ‘mighty, mighty’. Their rivers cut through the land. A prophet of Israel looks at strangers and admires them. He will not lean on them, but he does not need to look down on them in order to say no. Do you know how to refuse someone, and leave him taller? גּוֹי (goy), from the Hebrew nation family: nation; it differs from its sibling עַם, a people bound by kinship and belonging; יָרֵא (yare), from the Hebrew fear family: awesome; it differs from its sibling חַת, dread, terror that shatters.",
+      "words": [
+        {
+          "strongs": "H7971",
+          "hebrew": "שָׁלַח",
+          "translit": "shâlach",
+          "english": "sends"
+        },
+        {
+          "strongs": "H6735",
+          "hebrew": "צִיר",
+          "translit": "tsîyr",
+          "english": "ambassadors"
+        },
+        {
+          "strongs": "H3220",
+          "hebrew": "יָם",
+          "translit": "yâm",
+          "english": "sea"
+        },
+        {
+          "strongs": "H1573",
+          "hebrew": "גֹּמֶא",
+          "translit": "gômeʼ",
+          "english": "papyrus"
+        },
+        {
+          "strongs": "H7031",
+          "hebrew": "קַל",
+          "translit": "qal",
+          "english": "swift"
+        },
+        {
+          "strongs": "H4397",
+          "hebrew": "מֲלְאָךְ",
+          "translit": "mălʼâk",
+          "english": "messengers"
+        },
+        {
+          "strongs": "H1471",
+          "hebrew": "גּוֹי",
+          "translit": "gôwy",
+          "english": "nation"
+        },
+        {
+          "strongs": "H4900",
+          "hebrew": "מָשַׁךְ",
+          "translit": "mâshak",
+          "english": "tall"
+        },
+        {
+          "strongs": "H4178",
+          "hebrew": "מוֹרָט",
+          "translit": "môwrâṭ",
+          "english": "smooth"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "awesome"
+        }
+      ]
+    },
+    {
+      "v": 3,
+      "text": "All you inhabitants of the world, and you dwellers on the earth, when a banner is lifted up on the mountains, look! When the trumpet is blown, listen!",
+      "understanding": "כָּל יֹשְׁבֵי תֵבֵל, “All you inhabitants of the world, and you dwellers on the earth, when a banner is lifted up on the mountains, look! When the trumpet is blown, listen!” — The message was for one embassy, and suddenly everybody on earth is in the room. ‘All you inhabitants of the world.’ Hebrew has two words for the earth here and two for living on it, and Isaiah uses them all, so that no one can suppose he has been left out. What are they to do? Look, and listen. A banner is a pole set up on a height, where troops can see it, and the ram’s horn carries further than any voice. Isaiah has raised such signals before. In chapter 5 it was to whistle up an army from far away (5:26), and in chapter 13 it was against Babylon (13:2). In chapter 11 the banner was a person, the root of Jesse, and the nations came to him of their own will (11:10). Which is it now? The verse does not explain. It only says that when God acts it will be in the open, and that the whole world will have a stake in it. Kings do their business by private messengers, in fast boats, by night if they can. God puts it on a hill. There is some comfort in this for people to whom nobody sends ambassadors. The verbs mean to see and to hear, and in Scripture to hear is very near to obeying. יָשַׁב (yashab), inhabitants and שָׁכַן (shakan), dwellers: two members of the Hebrew dwell family meet here; תֵּבֵל (tebel), world and אֶרֶץ (erets), earth: two members of the Hebrew earth family meet here; נֵס (nes), from the Hebrew sign family: banner; it differs from its sibling אוֹת, a sign, token, signal or mark that points to something; רָאָה (raah), from the Hebrew see family: look; it differs from its sibling נָבַט, to look intently, gaze at, regard; תָּקַע (taqa), blown and שׁוֹפָר (shophar), trumpet: two members of the Hebrew trumpet family meet here; שָׁמַע (shama), from the Hebrew hear family: listen; it differs from its sibling קָשַׁב, to listen closely, pay attention, heed.",
+      "words": [
+        {
+          "strongs": "H3427",
+          "hebrew": "יָשַׁב",
+          "translit": "yâshab",
+          "english": "inhabitants"
+        },
+        {
+          "strongs": "H8398",
+          "hebrew": "תֵּבֵל",
+          "translit": "têbêl",
+          "english": "world"
+        },
+        {
+          "strongs": "H7931",
+          "hebrew": "שָׁכַן",
+          "translit": "shâkan",
+          "english": "dwellers"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H5251",
+          "hebrew": "נֵס",
+          "translit": "nêç",
+          "english": "banner"
+        },
+        {
+          "strongs": "H7200",
+          "hebrew": "רָאָה",
+          "translit": "râʼâh",
+          "english": "look"
+        },
+        {
+          "strongs": "H8628",
+          "hebrew": "תָּקַע",
+          "translit": "tâqaʻ",
+          "english": "blown"
+        },
+        {
+          "strongs": "H7782",
+          "hebrew": "שׁוֹפָר",
+          "translit": "shôwphâr",
+          "english": "trumpet"
+        },
+        {
+          "strongs": "H8085",
+          "hebrew": "שָׁמַע",
+          "translit": "shâmaʻ",
+          "english": "listen"
+        }
+      ]
+    },
+    {
+      "v": 4,
+      "text": "For Yahweh said to me, “I will be still, and I will see in my dwelling place, like clear heat in sunshine, like a cloud of dew in the heat of harvest.”",
+      "understanding": "אֶשְׁקֳטָה וְאַבִּיטָה בִמְכוֹנִי, “For Yahweh said to me, ‘I will be still, and I will see in my dwelling place, like clear heat in sunshine, like a cloud of dew in the heat of harvest.’” — יְהֹוָה, from the god-names family: Yahweh. We have been told to watch for a banner. What the prophet hears next, spoken to him alone, is ‘I will be still’. The boats are racing, the kings are arming, and God says that He is going to be quiet and look. The verb is שָׁקַט. It is what Isaiah told Ahaz to do when two armies were on the road, “Be careful, and keep calm.” (Isaiah 7:4), and what Judah will be told when she runs to Egypt for horses, “Your strength will be in quietness and in confidence.” (Isaiah 30:15). It turns out that He was asking them to share something of His own. The second verb is ‘look’, the kind of looking that fixes on a thing, and He does it from ‘my dwelling place’, the settled place where Solomon had asked Him to hear the prayers of foreigners too (1 Kings 8:43). Two pictures tell us what the stillness is like. It is like the clear heat that shimmers in full light, and like a cloud of dew in the hot days of harvest. Neither makes any noise. Under both of them the grapes are filling. And yet, if you have prayed and heard nothing, you may find this hard to read. The Psalms do not ask you to pretend. One of them takes this same verb and prays against it: “Don’t keep silent, and don’t be still, God.” (Psalm 83:1). Later God Himself says of Jerusalem, “I will not rest” (Isaiah 62:1), and that is the same word again. What this verse gives you to hold is that His eyes were open the whole time. If someone is hurting you, His quiet is no order to keep quiet yourself. Tell a person who can help. שָׁקַט (shaqat), from the Hebrew rest family: still; it differs from its sibling שָׁבַת, to cease, to stop working; נָבַט (nabat), from the Hebrew see family: see; it differs from its sibling רָאָה, to see, look, perceive, consider; מָכוֹן (makon), from the Hebrew foundation family: dwelling place; it differs from its sibling יָסַד, to lay a foundation, to found; אוֹר (or), from the Hebrew darkness family: sunshine; it differs from its sibling חֹשֶׁךְ, darkness; עָב (ab), from the Hebrew cloud family: cloud; it differs from its sibling עָנָן, a cloud.",
+      "words": [
+        {
+          "strongs": "H3068",
+          "hebrew": "יְהֹוָה",
+          "translit": "Yᵉhôvâh",
+          "english": "Yahweh"
+        },
+        {
+          "strongs": "H8252",
+          "hebrew": "שָׁקַט",
+          "translit": "shâqaṭ",
+          "english": "still"
+        },
+        {
+          "strongs": "H5027",
+          "hebrew": "נָבַט",
+          "translit": "nâbaṭ",
+          "english": "see"
+        },
+        {
+          "strongs": "H4349",
+          "hebrew": "מָכוֹן",
+          "translit": "mâkôwn",
+          "english": "dwelling place"
+        },
+        {
+          "strongs": "H2527",
+          "hebrew": "חֹם",
+          "translit": "chôm",
+          "english": "heat"
+        },
+        {
+          "strongs": "H6703",
+          "hebrew": "צַח",
+          "translit": "tsach",
+          "english": "clear"
+        },
+        {
+          "strongs": "H216",
+          "hebrew": "אוֹר",
+          "translit": "ʼôwr",
+          "english": "sunshine"
+        },
+        {
+          "strongs": "H5645",
+          "hebrew": "עָב",
+          "translit": "ʻâb",
+          "english": "cloud"
+        },
+        {
+          "strongs": "H2919",
+          "hebrew": "טַל",
+          "translit": "ṭal",
+          "english": "dew"
+        },
+        {
+          "strongs": "H7105",
+          "hebrew": "קָצִיר",
+          "translit": "qâtsîyr",
+          "english": "harvest"
+        }
+      ]
+    },
+    {
+      "v": 5,
+      "text": "For before the harvest, when the blossom is over, and the flower becomes a ripening grape, he will cut off the sprigs with pruning hooks, and he will cut down and take away the spreading branches.",
+      "understanding": "כִּי לִפְנֵי קָצִיר כְּתָם פֶּרַח, “For before the harvest, when the blossom is over, and the flower becomes a ripening grape, he will cut off the sprigs with pruning hooks, and he will cut down and take away the spreading branches.” — The vine has done everything right. The blossom is over, the hard green grapes have set and are beginning to swell, and the owner of such a vineyard would be thinking about baskets. ‘Before the harvest’: that is when the knife comes. Whose vine is it? The verse does not say, and some take it to be Cush. But Isaiah has been speaking for chapters of one proud growth that God would cut at its height. He would “lop the boughs with terror” (Isaiah 10:33), and He had sworn, “I will break the Assyrian in my land” (Isaiah 14:25). So this is most naturally Assyria, on the very point of having all that it had reached for. Now we see what the watching was for. God let the plan grow through bud and flower. He was not late, for nothing had been gathered. To people in the vine’s shadow, all the same, it may have looked as if He were helping it along. The Hebrew of the last line is quick and cutting. The shoots are zalzallim, a word that trembles, and then two verbs come side by side, he takes away, he lops, with no ‘and’ between them. Jesus speaks of another pruning, by a Father who trims a fruitful branch so that “it may bear more fruit” (John 15:2). If you belong to Him, this is not the knife that you will feel. Here an empire’s arms are being cut from what they were reaching over to take. תָּמַם (tamam), from the Hebrew whole family: over; it differs from its sibling שָׁלַם, to be whole, to make complete; סוּר (sur), from the Hebrew return family: take away; it differs from its sibling שׁוּב, to turn back, return, come home again.",
+      "words": [
+        {
+          "strongs": "H7105",
+          "hebrew": "קָצִיר",
+          "translit": "qâtsîyr",
+          "english": "harvest"
+        },
+        {
+          "strongs": "H6525",
+          "hebrew": "פֶּרַח",
+          "translit": "perach",
+          "english": "blossom"
+        },
+        {
+          "strongs": "H8552",
+          "hebrew": "תָּמַם",
+          "translit": "tâmam",
+          "english": "over"
+        },
+        {
+          "strongs": "H5328",
+          "hebrew": "נִצָּה",
+          "translit": "nitstsâh",
+          "english": "flower"
+        },
+        {
+          "strongs": "H1155",
+          "hebrew": "בֹּסֶר",
+          "translit": "bôçer",
+          "english": "grape"
+        },
+        {
+          "strongs": "H3772",
+          "hebrew": "כָּרַת",
+          "translit": "kârath",
+          "english": "cut off"
+        },
+        {
+          "strongs": "H2150",
+          "hebrew": "זַלְזַל",
+          "translit": "zalzal",
+          "english": "sprigs"
+        },
+        {
+          "strongs": "H4211",
+          "hebrew": "מַזְמֵרָה",
+          "translit": "mazmêrâh",
+          "english": "pruning hooks"
+        },
+        {
+          "strongs": "H5493",
+          "hebrew": "סוּר",
+          "translit": "çûwr",
+          "english": "take away"
+        },
+        {
+          "strongs": "H5189",
+          "hebrew": "נְטִישָׁה",
+          "translit": "nᵉṭîyshâh",
+          "english": "branches"
+        }
+      ]
+    },
+    {
+      "v": 6,
+      "text": "They will be left together for the ravenous birds of the mountains, and for the animals of the earth. The ravenous birds will summer on them, and all the animals of the earth will winter on them.",
+      "understanding": "לְעֵיט הָרִים וּלְבֶהֱמַת הָאָרֶץ, “They will be left together for the ravenous birds of the mountains, and for the animals of the earth. The ravenous birds will summer on them, and all the animals of the earth will winter on them.” — ‘They will be left together.’ A moment ago we were looking at cut branches, and birds of prey do not come to branches. The picture has slipped, and we see that these are people, lying on the mountains with nobody to bury them. The prophet says it in two plain halves and adds nothing. The birds have the summer and the beasts have the winter. In Hebrew each season is a single verb, as if one were to say that they ‘summered’ there and ‘wintered’ there, the way that a family might speak of a house. In the law it was among the worst things that could befall a people (Deuteronomy 28:26). If the vine is Assyria, these are its soldiers. It is God’s judgement and not a sight to be enjoyed. These men had mothers. In Israel’s own story there was once a woman named Rizpah, who sat on a rock from the beginning of harvest until the rain, and kept the birds from the dead by day and the animals by night (2 Samuel 21:10). Scripture remembers her with honour. If you have come to this verse grieving for somebody who died far off, or was never found, it is not about them. He who watched in verse 4 saw where they lay. עָזַב (azab), from the Hebrew forsake family: left; it differs from its sibling נָטַשׁ, to let go, leave, cast off, abandon; אֶרֶץ (erets), from the Hebrew earth family: earth; it differs from its sibling עָפָר, dust, dry earth.",
+      "words": [
+        {
+          "strongs": "H5800",
+          "hebrew": "עָזַב",
+          "translit": "ʻâzab",
+          "english": "left"
+        },
+        {
+          "strongs": "H3162",
+          "hebrew": "יַחַד",
+          "translit": "yachad",
+          "english": "together"
+        },
+        {
+          "strongs": "H5861",
+          "hebrew": "עַיִט",
+          "translit": "ʻayiṭ",
+          "english": "ravenous birds"
+        },
+        {
+          "strongs": "H2022",
+          "hebrew": "הַר",
+          "translit": "har",
+          "english": "mountains"
+        },
+        {
+          "strongs": "H929",
+          "hebrew": "בְּהֵמָה",
+          "translit": "bᵉhêmâh",
+          "english": "animals"
+        },
+        {
+          "strongs": "H776",
+          "hebrew": "אֶרֶץ",
+          "translit": "ʼerets",
+          "english": "earth"
+        },
+        {
+          "strongs": "H6972",
+          "hebrew": "קוּץ",
+          "translit": "qûwts",
+          "english": "summer"
+        }
+      ]
+    },
+    {
+      "v": 7,
+      "text": "In that time, a present will be brought to Yahweh of Armies from a people tall and smooth, even from a people awesome from their beginning onward, a nation that measures out and treads down, whose land the rivers divide, to the place of the name of Yahweh of Armies, Mount Zion.",
+      "understanding": "יוּבַל שַׁי לַיהוָה צְבָאוֹת, “In that time, a present will be brought to Yahweh of Armies from a people tall and smooth, even from a people awesome from their beginning onward, a nation that measures out and treads down, whose land the rivers divide, to the place of the name of Yahweh of Armies, Mount Zion.” — ‘In that time’, when the trumpet has sounded and the vine is down, the boats come back. We know the travellers at once. Isaiah gives them every one of the words that he gave them in verse 2: tall, smooth, awesome near and far, the nation whose land the rivers cut. It is a long description to repeat, and he does not shorten it. They have not had to become like Judah in order to come. What has changed is the errand. The first time the word was ‘send’. Now something is brought. שַׁי is a rare word for a present, used three times in the Old Testament, and always for one that is carried to God (the other two are in Psalms 68 and 76). It is no tax laid on a beaten enemy, and it does not go to Hezekiah. It goes to Yahweh of Armies, at the place where He has put His name. There may be more here still. Where the WEB says ‘from a people tall and smooth’, the Hebrew has only ‘a people tall and smooth’, and the ‘from’ comes with the second half. Read just as it stands, the people themselves are the present. Whether that is the sense or not, it is where the story goes. Zephaniah hears of worshippers coming with an offering “From beyond the rivers of Cush” (Zephaniah 3:10). A psalm sees Ethiopia hurrying “to stretch out her hands to God” (Psalm 68:31). Paul, a servant of Christ to the nations, calls those who believe his offering, “the offering up of the Gentiles” (Romans 15:16). Judah had looked at Cush and wondered what help could be had from it. God looked at the same people and saw guests. When you meet somebody from very far away, which of the two do you see? עֵת (eth), from the Hebrew time family: time; it differs from its sibling יוֹם, day; עַם (am), from the Hebrew nation family: people; it differs from its sibling גּוֹי, a nation with its own land; יָרֵא (yare), from the Hebrew fear family: awesome; it differs from its sibling מוֹרָא, fear, awe.",
+      "words": [
+        {
+          "strongs": "H6256",
+          "hebrew": "עֵת",
+          "translit": "ʻêth",
+          "english": "time"
+        },
+        {
+          "strongs": "H7862",
+          "hebrew": "שַׁי",
+          "translit": "shay",
+          "english": "present"
+        },
+        {
+          "strongs": "H2986",
+          "hebrew": "יָבַל",
+          "translit": "yâbal",
+          "english": "brought"
+        },
+        {
+          "strongs": "H6635",
+          "hebrew": "צָבָא",
+          "translit": "tsâbâʼ",
+          "english": "Armies"
+        },
+        {
+          "strongs": "H5971",
+          "hebrew": "עַם",
+          "translit": "ʻam",
+          "english": "people"
+        },
+        {
+          "strongs": "H3372",
+          "hebrew": "יָרֵא",
+          "translit": "yârêʼ",
+          "english": "awesome"
+        },
+        {
+          "strongs": "H4725",
+          "hebrew": "מָקוֹם",
+          "translit": "mâqôwm",
+          "english": "place"
+        },
+        {
+          "strongs": "H8034",
+          "hebrew": "שֵׁם",
+          "translit": "shêm",
+          "english": "name"
+        },
+        {
+          "strongs": "H2022",
+          "hebrew": "הַר",
+          "translit": "har",
+          "english": "Mount"
+        },
+        {
+          "strongs": "H6726",
+          "hebrew": "צִיּוֹן",
+          "translit": "Tsîyôwn",
+          "english": "Zion"
+        }
+      ]
+    }
+  ],
+  "visualMeditations": [
+    {
+      "title": "Reed Boats at the Landing",
+      "verseRef": "v. 1-2",
+      "image": "Early light on a wide brown river. Three narrow boats of bundled reeds slide in to the bank with hardly a sound. The men who step out are very tall, and their skin shines with oil. They have come for weeks. A clerk on the landing looks for the right words, and while he is looking an old man with a prophet’s staff walks past him, and bows to them, and says that they must be tired.",
+      "meaning": "The scene is imagined; the courtesy is not. Isaiah had no treaty for these people, and he described them with wonder. You can disappoint what somebody hoped for from you and still honour the one who hoped."
+    },
+    {
+      "title": "Noon in the Vineyard",
+      "verseRef": "v. 4",
+      "image": "The hottest hour. Nothing stirs between the rows. The leaves hang, and the air above the stones trembles like water. A man sits under the wall with his hat tipped forward, and you would say that he was asleep. Come a little nearer. His eyes are open, and they are going slowly along the vines, one after another, all the way to the end.",
+      "meaning": "From the gate he looks as if he were doing nothing. God’s stillness is of this kind. He is at home, and He is looking, and nothing in the whole field is growing without His knowledge."
+    },
+    {
+      "title": "A Flag on the Ridge",
+      "verseRef": "v. 3",
+      "image": "Villages in a deep valley, each with its own quarrels and its own well. One morning a boy points. On the ridge, where there was never anything but sky, a pole is standing with a cloth on it. The women put down their jars. From across the river, where nobody has spoken to them for years, people have come out too, and are looking up with their hands over their eyes.",
+      "meaning": "For as long as they look at the ridge they are all doing the same thing. The prophet expects a day when the whole earth will be drawn to look at what God has done. A church is meant to be a few people who have begun early."
+    },
+    {
+      "title": "Shoes by the Door",
+      "verseRef": "v. 7",
+      "image": "A small church in a northern town, in the rain. A family has come in late, from a country whose name most of the people there could not find on a map. The grandmother is wearing yellow. She has brought a dish wrapped in a cloth, and does not know where to put it. A child runs up and takes one side of it, and they carry it together to the front, where there is not really a place for it, and somebody moves the flowers.",
+      "meaning": "Isaiah did not see the nations coming to have something done for them. He saw them with a present in their hands. There are gifts that God has decided to receive from people who are still on the way to your door."
+    }
+  ],
+  "commentary": {
+    "structure": [
+      {
+        "label": "The Humming Land (v. 1-2)",
+        "body": "Envoys have come from Cush in reed boats; the prophet honours them and sends the swift messengers home."
+      },
+      {
+        "label": "Everyone Is to Look (v. 3)",
+        "body": "The word widens to all who live on earth: watch for the banner, and listen for the horn."
+      },
+      {
+        "label": "God Sits Still (v. 4)",
+        "body": "Yahweh tells Isaiah that He will be quiet and look on, like heat and dew over a ripening field."
+      },
+      {
+        "label": "The Knife Before the Harvest (v. 5-6)",
+        "body": "At the last moment, with the grapes all but ripe, the proud vine is cut down and left lying."
+      },
+      {
+        "label": "The Boats Return (v. 7)",
+        "body": "The same far people come again, and this time they bring a present to Yahweh at Mount Zion."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What Isaiah Did with the Ambassadors",
+        "paragraphs": [
+          "Picture the choice as it would have been put in the king’s council. Assyria is coming. Cush is strong, and has Egypt under its hand, and it is a long way off, which is a good quality in an ally. We are not told the terms that were offered, or even that the talks took place in Jerusalem; but Isaiah has a good deal to say in these years about the envoys who ran up and down to Egypt, and about the disappointment waiting at the end of the road (20:5-6; 30:1-5).",
+          "In this chapter he does not argue. He sends the swift messengers home with a different piece of news from the one that they came for. God has His own time for Assyria. He does not need a coalition. It is not that Cush is wicked, or its army poor. The trouble with leaning on Cush was that it would have been one more way for Judah to avoid leaning on Yahweh.",
+          "There is a lesson here in how to turn down help, and it needs a careful word beside it. Most help is from God. If you are ill, go to the doctor; if you are in danger, ring somebody; a neighbour’s lift to the hospital is not Egypt. What the prophet is afraid of is the bargain made in panic which quietly takes God’s place, and asks for your loyalty in return. You can usually tell the two apart by whether you were able to pray about it first."
+        ]
+      },
+      {
+        "heading": "The Silence That Ripens",
+        "paragraphs": [
+          "Everything in the chapter turns round verse 4, and it is something that Isaiah was told in private. While the world shouts, he is let in to know what God is doing. God is sitting still. It must have been a hard thing to go out and report.",
+          "Many of us have learnt to read God’s quiet as one of two things: He is angry, or He is not there. Isaiah offers a third. The heat and the dew are both around the grapes at every moment, and neither can be heard. In this chapter what ripens under them is an evil thing, and that is the part which troubles us. Why let it get so far? The passage gives no full answer. It tells us that He saw the bud and the flower and the fruit, and that He had fixed on an hour, and that the hour was before the harvest. Peter says of a longer delay that the Lord “is patient with us, not wishing that any should perish” (2 Peter 3:9). The time that looks wasted may be somebody’s time to turn.",
+          "We have to be honest that for many the knife did not come in time. Whole towns had gone under before Assyria was stopped, and there were praying people in some of them. This chapter does not explain that, and no one should use it to tell a sufferer that it will all be put right at the last minute. Scripture itself keeps crying ‘How long?’ But it does let us say this much. God’s stillness was never the stillness of someone who had not noticed."
+        ]
+      },
+      {
+        "heading": "A Nation Described Twice",
+        "paragraphs": [
+          "Few people in the Bible are given such a portrait as these Cushites, and it is hung up twice, at the front door of the chapter and at the back. In between come the trumpet, the heat, the knife and the birds. When we meet the tall, smooth people again they are just as they were. The terrible things in the middle have not been about them.",
+          "Think what the repetition does. Isaiah could have written ‘and Cush will bring a present’. He takes the long way, and goes over every feature again, as you do when you are watching for somebody at a station and at last can say, yes, it is really them. God does not bring a blurred crowd to Zion. He brings this people, with their height and their rivers. John was to see the same thing at the end: a multitude “out of every nation and of all tribes, peoples, and languages” (Revelation 7:9), and he could still tell that they were different.",
+          "This ought to put an end to something. There have been readers of the Bible who held people of dark skin in contempt, and some even tried to prove it from the text. This text calls an African people awesome and gives them a place at the mountain of God. If you have been on the receiving end of such contempt, from Christians perhaps, it was not learnt from Isaiah. And if there is any of it in you, however politely kept, here is the place to bring it."
+        ]
+      }
+    ],
+    "ntConnection": {
+      "heading": "New Testament Connection: The Man in the Chariot",
+      "paragraphs": [
+        "He had come, Luke says, “to Jerusalem to worship” (Acts 8:27). He was an Ethiopian, a high official, who kept the treasury of Candace, the queen of his people. In the Bible’s Greek, Ethiopia is that same country up the Nile which the Hebrew calls Cush. He had travelled for weeks to the place of the name of Yahweh. We do not know how much of it he had been allowed to enter, for he was a eunuch, and there was a law about that (Deuteronomy 23:1). Now he was going home, with a scroll open on his knees, and the scroll was Isaiah.",
+        "It was not our chapter that he was reading aloud when Philip ran up beside him. It was the one about the lamb led to the slaughter (Acts 8:32-33). Luke does not quote Isaiah 18 or say that it was fulfilled that day, and we should not say so for him. But the chapter was there in the same scroll, a good many columns back, and he may well have read it on the way: ‘beyond the rivers of Cush’, a people tall and smooth, a gift for Yahweh at Mount Zion. We may hear it even if he said nothing about it. “Who is the prophet talking about?” he asked (Acts 8:34), and Philip began from that Scripture and told him about Jesus.",
+        "Then look at how the swift messengers have changed. In Isaiah it was Cush that sent envoys to find help. Here God sends one, by an angel and by the Spirit, down a desert road, to run beside one foreigner’s chariot. The man sees water and asks, “What is keeping me from being baptized?” (Acts 8:36). In verse 7 a present is brought to Mount Zion from his country; and what he carried back from Jerusalem was worth more than anything in Candace’s treasury. “He went on his way rejoicing” (Acts 8:39), is the last that Luke tells us of him. Isaiah has a further word for him, on a later page: to the foreigner and to the eunuch who hold fast to His covenant, God promises a name in His own house “better than of sons and of daughters” (Isaiah 56:5)."
+      ]
+    }
+  },
+  "lexicon": [
+    {
+      "english": "rustling",
+      "hebrew": "צְלָצַל",
+      "translit": "tsᵉlâtsal",
+      "strongs": "H6767",
+      "verses": "v. 1",
+      "insight": "Strong's: “a clatter, i.e. (abstractly) whirring (of wings); (concretely) a cricket; also a harpoon (as rattling), a cymbal (as clanging)” צְלָצַל (tselatsal), from the Hebrew instrument family: rustling; it differs from its sibling כִּנּוֹר, the lyre or harp, David’s instrument. It is one of those words that were made by listening. Say tsiltsal quickly and you have a whirr, a jingle, a buzz. In Psalm 150 a close relation of it is a pair of cymbals (Psalm 150:5); when David brought the ark towards Jerusalem there were cymbals of that kind in the procession (2 Samuel 6:5). In Deuteronomy it is a swarm of locusts taking the trees (Deuteronomy 28:42). Which did Isaiah mean? Insects over the river, probably; or the wing-like sails of the ships, as the old Greek translators thought. We do not have to choose in order to hear it. A far country has reached him as a noise, before he knew anyone’s name there. That is how most far countries reach us, as a hum in the news. By the end of the chapter it has become people, walking up to Zion."
+    },
+    {
+      "english": "still",
+      "hebrew": "שָׁקַט",
+      "translit": "shâqaṭ",
+      "strongs": "H8252",
+      "verses": "v. 4",
+      "insight": "Strong's: “to repose (usually figurative)” שָׁקַט (shaqat), from the Hebrew rest family: still; it differs from its sibling שָׁבַת, to cease, to stop working. This is the quiet of something that is not being disturbed. In the book of Judges the land is said to have it when a war is over (Judges 3:11). Naomi used it in a homely way of Boaz, a man who “will not rest until he has settled this today” (Ruth 3:18). Isaiah has it for a king who should not panic (7:4), for a people whose strength lay in it (30:15), and for the work that righteousness does: “quietness and confidence forever” (Isaiah 32:17). In our verse God says it of Himself. That is what makes the other verses possible. He does not order frightened people to calm down while He paces up and down in heaven. When you are quiet before Him, even for the length of a breath, you are resting in something that was there before you came."
+    },
+    {
+      "english": "banner",
+      "hebrew": "נֵס",
+      "translit": "nêç",
+      "strongs": "H5251",
+      "verses": "v. 3",
+      "insight": "Strong's: “a flag; also a sail; by implication, a flagstaff; generally a signal; figuratively, a token” נֵס (nes), from the Hebrew sign family: banner; it differs from its sibling אוֹת, a sign, token, signal or mark that points to something. A pole raised where everyone can see it, with or without a cloth. Moses put the bronze serpent on one, so that the bitten could look and live (Numbers 21:8-9). He called an altar ‘Yahweh our Banner’ after a battle that had gone well only while his hands were up (Exodus 17:15). No other prophet uses the word as much as Isaiah does. With him it calls an army (5:26), it gathers exiles (11:12), and once it is a man, the root of Jesse, “who stands as a banner of the peoples” (Isaiah 11:10). In this chapter it is put before all who live on the earth. Jesus compared His own lifting up to that serpent on its pole (John 3:14), and said, “And I, if I am lifted up from the earth, will draw all people to myself.” (John 12:32). A banner does not chase anyone. It is there, and it can be seen, and people come."
+    },
+    {
+      "english": "harvest",
+      "hebrew": "קָצִיר",
+      "translit": "qâtsîyr",
+      "strongs": "H7105",
+      "verses": "v. 4, 5",
+      "insight": "Strong's: “severed, i.e. harvest (as reaped), the crop, the time, the reaper, or figuratively; also a limb (of a tree, or simply foliage)” From a verb that means to cut short. It names both the crop and the weeks of cutting it, the hottest and most hopeful time of the farmer’s year. Isaiah has just used it for a crop of grief (17:11) and for a nation reaped down to its gleanings (17:5). In this chapter the vine never gets as far. The word stands at the end of verse 4 and the beginning of verse 5, and God’s knife falls in the narrow place between them, ‘before the harvest’. Jesus told of a field in which weeds had been sown among the wheat, and the servants wanted to pull them up at once. “Let both grow together until the harvest” (Matthew 13:30), said the owner, for he was afraid for the wheat. That is another reason, beside those given here, why God may seem slow. He can see roots that we would tear."
+    },
+    {
+      "english": "present",
+      "hebrew": "שַׁי",
+      "translit": "shay",
+      "strongs": "H7862",
+      "verses": "v. 7",
+      "insight": "Strong's: “a gift (as available)” A small word for something great. It stands in three verses only, and each time the present is brought to God. “Because of your temple at Jerusalem, kings shall bring presents to you” (Psalm 68:29), and two verses later Egypt and Ethiopia are named among them. In the other psalm the gifts come after God has broken the weapons of war, and all who live round about bring them “to him who is to be feared” (Psalm 76:11). None of the three tells us what was in the hands of those who came. We should like to know. Perhaps it does not greatly matter, since the One who receives it owns the rivers that it travelled on. What do you have that you have been ashamed to bring, because it seems odd, or foreign, or small? You have not been asked to bring what other people bring."
+    }
+  ],
+  "holySpiritRevelation": {
+    "intro": "This is a chapter with a great deal of movement round the outside and one still place in the middle. Go to the middle first. Read verse 4, and be quiet for two minutes by the clock. Then let the Holy Spirit bring you one of these.",
+    "items": [
+      {
+        "title": "What You Have Told Yourself about His Quiet",
+        "body": "Is there something about which God has seemed silent for a long time? What have you decided that it means? Say that sentence to Him as it stands, even if it is bitter. Now read ‘I will see in my dwelling place’. If His eyes have been open all along, what in that sentence would have to change? And what would you still want to ask Him?"
+      },
+      {
+        "title": "The Boat You Were about to Launch",
+        "body": "Swift messengers are what we send when we cannot bear to wait: the late-night message, the hurried yes, the loan, the call to the person who always takes our side. Is there one ready at the landing now? Not every quick step is wrong, and some should be taken tonight, if anyone is in danger. But is this one trust, or is it fright? What might you hear if you left it tied up until morning?"
+      },
+      {
+        "title": "The People You Have Only Heard of",
+        "body": "Which country, or which street in your own town, is only a noise to you? The Spirit sent Philip to one man from Cush, and he ran. Whose face comes to mind? Is there something about them that you could truthfully admire, as Isaiah did, before you say anything else? And what present might God be bringing to you by their hands?"
+      }
+    ]
+  },
+  "lifeApplication": {
+    "auditIntro": "Ask yourself deeply and honestly:",
+    "audit": [
+      {
+        "title": "Pace",
+        "body": "Look back over last week as if you were watching it from the bank of a river. How much of your hurry was asked of you, by children or work or illness, and how much was only fear in a fast boat? If you are carrying more than one person can, that is no fault in you; whom could you tell? If some of it was fear, what were you afraid would happen if you stopped?"
+      },
+      {
+        "title": "Before the Grapes Are Ripe",
+        "body": "Is there a wrong that seems to be succeeding, and is it making you wonder whether God minds? What have you begun to do because of it: envy it, copy it, or lie awake planning its fall? What part of it is yours to report or resist, and what part must you leave with the One who knows the hour?"
+      },
+      {
+        "title": "How You Describe Them",
+        "body": "Listen to the words that you use for people who are not like you, when none of them is in the room. Would you say them to their faces? Isaiah’s description could be read aloud to the ambassadors. Which of your phrases could not?"
+      }
+    ],
+    "practicesIntro": "Live this chapter by:",
+    "practices": [
+      {
+        "title": "A Quarter of an Hour in the Heat of the Day",
+        "body": "Choose one day this week, and sit down for fifteen minutes in the busiest part of it. In the lunch break will do, or in a parked car, or on the back step while the baby sleeps. Put the phone where you cannot reach it. Say, ‘You are still, and You see’. Then name the things that are troubling you, one at a time, slowly, and after each one say, ‘You see that.’ Do not try to solve any of them. When the time is up, do the next thing that needs doing. If silence brings back memories that frighten you, do it with a friend beside you, or walk while you pray."
+      },
+      {
+        "title": "Learn a Name from beyond the River",
+        "body": "Find out about one believer or one church in a land that you know nothing of; Sudan or Ethiopia would be a good place to begin. Learn one name and how to say it, and one thing for which those people thank God as well as one thing that they suffer. Pray for them by name for a week. If someone from far away lives near you, begin there instead, with a greeting and a question, and let them give you something, if it is only a cup of tea."
+      }
+    ]
+  },
+  "prayerReflection": "Yahweh of Armies, everything round me is moving, and You have said that You will be still. I have sometimes been angry with You for that. I have thought that You were not looking. Teach me what kind of stillness it is, like light over a field, like dew that nobody hears. You saw the thing that frightens me when it was only a bud. You know its hour, and I do not. Hold me up while I wait, and if there is something that I ought to do, or someone I ought to tell, give me the courage to do it today. I confess the boats that I have sent off in a panic, and the friends whom I wanted only for their horses. Forgive me for every time that I have looked at a stranger and seen a use, or a danger, and not a guest of Yours. You made the tall people of the long river, and You wrote them down with honour, twice. Bless Your people in Sudan and in Ethiopia tonight; give them peace and bread, and keep them on their way rejoicing. Lord Jesus, You were lifted up where the whole earth could see You. I am looking. Draw me, and draw the ones who have hardly heard Your name. Holy Spirit, tell me when to run, as You told Philip, and when to sit down. I have not much of a present to bring to Mount Zion. I bring it, and I bring myself with it. In Jesus' name, Amen.",
+  "storyConnections": [
+    {
+      "title": "The Queen Who Came to See",
+      "ref": "1 Kings 10:1-9",
+      "relatedVerses": "v. 2, 7",
+      "summary": "Long before Isaiah, a queen had set out from Sheba with camels, spices and gold, because of something that she had heard. She did not believe the half of it until she came. She asked Solomon everything that was in her heart, and when she had seen it all there was no more breath in her; and it was a foreigner who said to Israel’s king, “Blessed is Yahweh your God” (1 Kings 10:9). Like the envoys of our chapter, she came a very long way to Jerusalem, and like the people of verse 7 she did not come with empty hands. Jesus remembered her. She “came from the ends of the earth to hear the wisdom of Solomon; and behold, someone greater than Solomon is here” (Matthew 12:42). He said it to people who lived a few streets away, and had not troubled to listen."
+    },
+    {
+      "title": "The Cushite Wife",
+      "ref": "Numbers 12:1-10",
+      "relatedVerses": "v. 2, 4",
+      "summary": "“Miriam and Aaron spoke against Moses because of the Cushite woman whom he had married” (Numbers 12:1). The book does not tell us her name, or whether she heard. From her they went on quickly to what seems to have been the real grievance: had God spoken only through Moses? “And Yahweh heard it.” (Numbers 12:2). Moses said nothing in his own defence. God was not still about this one. He called the three of them out, spoke up for His servant, and Miriam was struck with a disease of the skin; Moses prayed for her, and after seven days she was brought back in (Numbers 12:13-15). Not a word of blame for the marriage or the wife comes from God’s mouth in the whole chapter. Isaiah has only honour for her people, and the God who sees from His dwelling place had also been listening at the door of a tent."
+    }
+  ]
+}
