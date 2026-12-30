@@ -80,3 +80,4 @@ Run `node build/depth.mjs isaiah N` before you report. **If the average note is 
 - Where no New Testament writer applies a line to Jesus, do not name Him as its fulfilment; say what may be heard.
 - Illustrations must not put a child or a vulnerable person in a frightening scene.
 - Before saying a form 'stands only here', search for it.
+- Vary how notes end. Do not close note after note on a hurting reader (‘If you have…’): many should simply end on the text, a question or God.
