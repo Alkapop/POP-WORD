@@ -10,9 +10,17 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const english = s => (String(s).replace(/[\u0590-\u05FF\u0370-\u03FF\u1F00-\u1FFF]+/g, ' ').match(/[A-Za-z0-9]+(?:[’'-][A-Za-z0-9]+)*/g) ?? []).length;
 const strings = o => typeof o === 'string' ? [o] : Array.isArray(o) ? o.flatMap(strings) : o && typeof o === 'object' ? Object.values(o).flatMap(strings) : [];
 
+/** Isaiah, by the owner's choice: the call, the royal child, ‘Comfort’ and the Servant deepest; the nations and the Hezekiah history lighter. */
+const ISAIAH_GREAT = [6, 7, 9, 11, 40, 42, 49, 50, 52, 53, 55, 61];
+const isaiah = ch => {
+  const [note, shortest] = ISAIAH_GREAT.includes(+ch) ? [300, 150] : (ch >= 13 && ch <= 23) || (ch >= 36 && ch <= 39) ? [200, 100] : [240, 120];
+  const short = [4, 12, 15, 17, 20].includes(+ch); // ten verses or fewer
+  return { note, shortest, study: short ? 3500 : 5500 };
+};
+
 /** What a study must reach. Psalm 119's 176 verses share one subject, so its notes are shorter by plan; Proverbs, Ecclesiastes and the
  *  Song go deeper by the owner's wish (the Song's short chapters have a lower whole-study floor). */
-export const least = (book, ch) => book === 'proverbs' || book === 'ecclesiastes' ? { note: 240, shortest: 120, study: 6500 }
+export const least = (book, ch) => book === 'isaiah' ? isaiah(ch) : book === 'proverbs' || book === 'ecclesiastes' ? { note: 240, shortest: 120, study: 6500 }
   : book === 'songofsolomon' ? { note: 240, shortest: 120, study: 5500 }
   : { note: book === 'psalms' && ch === 119 ? 105 : 130, shortest: 60, study: 3500 };
 

@@ -1,0 +1,16 @@
+{
+  "name": "Isaiah",
+  "chapters": 66,
+  "waves": [
+    {"name": "Wave 1", "batches": [[1], [2], [3, 4], [5], [6]], "note": "Judah on trial; the call."},
+    {"name": "Wave 2", "batches": [[7], [8], [9], [10], [11, 12]], "note": "Immanuel."},
+    {"name": "Wave 3", "batches": [[13], [14], [15, 16], [17, 18], [19, 20], [21]], "note": "The nations."},
+    {"name": "Wave 4", "batches": [[22], [23], [24], [25], [26], [27]], "note": "Nations end; the whole earth."},
+    {"name": "Wave 5", "batches": [[28], [29], [30], [31, 32], [33], [34, 35]], "note": "The woes; the desert blooms."},
+    {"name": "Wave 6", "batches": [[36], [37], [38, 39], [40], [41]], "note": "Hezekiah; Comfort."},
+    {"name": "Wave 7", "batches": [[42], [43], [44], [45], [46, 47], [48]], "note": "Servant and Cyrus."},
+    {"name": "Wave 8", "batches": [[49], [50], [51], [52], [53], [54]], "note": "The Servant; Zion restored."},
+    {"name": "Wave 9", "batches": [[55], [56], [57], [58], [59], [60]], "note": "Come, everyone."},
+    {"name": "Wave 10", "batches": [[61, 62], [63], [64], [65], [66]], "note": "New heavens and earth."}
+  ]
+}

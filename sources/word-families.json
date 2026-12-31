@@ -3169,13 +3169,23 @@
           "sense": "To stray, err — wander off course without meaning to.",
           "anchor": "Numbers 15:22",
           "en": "err",
-          "other": {
-            "en": [
-              "captivated"
-            ],
-            "gloss": "to be carried away, swept off course by delight or by folly",
-            "not": "straying by mistake"
-          }
+          "other": [
+            {
+              "en": [
+                "captivated"
+              ],
+              "gloss": "to be carried away, swept off course by delight or by folly",
+              "not": "straying by mistake"
+            },
+            {
+              "en": [
+                "reel",
+                "stagger"
+              ],
+              "gloss": "to stagger, to lurch from side to side",
+              "not": "straying by mistake"
+            }
+          ]
         },
         {
           "strongs": "H7683",
@@ -3240,7 +3250,8 @@
             },
             {
               "en": [
-                "break"
+                "break",
+                "broken"
               ],
               "gloss": "to break, to shatter"
             }
@@ -3856,7 +3867,18 @@
           "strongs": "H4541",
           "sense": "A molten image, poured metal.",
           "anchor": "Exodus 32:4",
-          "en": "molten"
+          "en": "molten",
+          "other": [
+            {
+              "en": [
+                "veil",
+                "covering",
+                "blanket"
+              ],
+              "gloss": "a covering, something woven and spread over (a word spelled the same way)",
+              "not": "a molten image"
+            }
+          ]
         },
         {
           "strongs": "H8655",
@@ -4472,6 +4494,14 @@
               ],
               "gloss": "to go straight on, to keep to the way",
               "not": "to call happy"
+            },
+            {
+              "en": [
+                "relieve",
+                "lead"
+              ],
+              "gloss": "to set right, to put on a straight way",
+              "not": "to call happy"
             }
           ]
         },
@@ -5046,7 +5076,9 @@
           "en": "delight",
           "other": {
             "en": [
-              "smear"
+              "smear",
+              "shut",
+              "blind"
             ],
             "gloss": "to smear shut (a verb spelled the same way)"
           }
@@ -5144,7 +5176,16 @@
           "strongs": "H5162",
           "sense": "נָחַם (nacham) — to sigh; to be sorry, regret, relent; to be comforted, to comfort.",
           "anchor": "1 Samuel 15:29",
-          "en": "repent"
+          "en": "repent",
+          "other": [
+            {
+              "en": [
+                "get relief"
+              ],
+              "gloss": "to ease oneself of a burden of anger",
+              "not": "to regret"
+            }
+          ]
         },
         {
           "strongs": "H5150",
@@ -5534,7 +5575,11 @@
               "lifted up",
               "use",
               "lift up",
-              "perfumed"
+              "perfumed",
+              "shakes",
+              "saws",
+              "shake",
+              "saw"
             ],
             "gloss": "to raise, swing or shake over something: a hand, a tool, or drops of scent"
           }
@@ -5828,14 +5873,16 @@
           "other": [
             {
               "en": [
-                "graze"
+                "graze",
+                "eaten"
               ],
               "gloss": "to let cattle graze, to eat a field bare"
             },
             {
               "en": [
                 "senseless",
-                "brutish"
+                "brutish",
+                "stupid"
               ],
               "gloss": "to be brutish, as dull as cattle (a verb spelled the same way)"
             }
@@ -5953,7 +6000,8 @@
         "fury",
         "wrath",
         "hot anger",
-        "provocation"
+        "provocation",
+        "indignation"
       ],
       "intro": "Hebrew pictures anger as heat. חָרָה (charah) is to burn, to blaze up — Cain ‘was very angry’, literally ‘it burned to him’. אַף (aph) is the nose or nostrils, and so anger, from the flaring of the nostrils; the same word is used for God breathing life into the man’s nostrils (2:7). חֵמָה (chemah) is heat, fury, rage that boils over.",
       "members": [
@@ -5977,7 +6025,8 @@
           "other": [
             {
               "en": [
-                "nose"
+                "nose",
+                "nostril"
               ],
               "gloss": "the nose itself, the word’s bodily sense",
               "not": "anger"
@@ -6064,6 +6113,12 @@
           "sense": "זָעֵף (zaeph) — angry, raging, vexed; inwardly stormy.",
           "anchor": "1 Kings 20:43",
           "en": "angry"
+        },
+        {
+          "strongs": "H2195",
+          "sense": "זַעַם (zaam): indignation, hot displeasure that denounces.",
+          "anchor": "Isaiah 10:5",
+          "en": "indignation"
         }
       ]
     },
@@ -6091,7 +6146,16 @@
           "strongs": "H5221",
           "sense": "To strike, to hit; sometimes to kill.",
           "anchor": "Genesis 4:15",
-          "en": "strike"
+          "en": "strike",
+          "other": [
+            {
+              "en": [
+                "split"
+              ],
+              "gloss": "to strike a thing so that it breaks into parts",
+              "not": "to kill"
+            }
+          ]
         },
         {
           "strongs": "H7523",
@@ -6229,12 +6293,21 @@
           "sense": "To wipe out, to blot out — to erase completely.",
           "anchor": "Genesis 6:7",
           "en": "destroy",
-          "other": {
-            "en": [
-              "reach"
-            ],
-            "gloss": "to strike against, to reach (a verb spelled the same way)"
-          }
+          "other": [
+            {
+              "en": [
+                "reach"
+              ],
+              "gloss": "to strike against, to reach (a verb spelled the same way)"
+            },
+            {
+              "en": [
+                "full of marrow",
+                "marrow"
+              ],
+              "gloss": "to be rich with marrow (a word spelled the same way)"
+            }
+          ]
         },
         {
           "strongs": "H7843",
@@ -6316,13 +6389,21 @@
           "sense": "בָּלַע (bala) — to swallow up, to engulf, to consume utterly.",
           "anchor": "2 Samuel 20:20",
           "en": "swallow up",
-          "other": {
-            "en": [
-              "swallow down",
-              "gulps down"
-            ],
-            "gloss": "to gulp down, as one swallows spittle"
-          }
+          "other": [
+            {
+              "en": [
+                "swallow down",
+                "gulps down"
+              ],
+              "gloss": "to gulp down, as one swallows spittle"
+            },
+            {
+              "en": [
+                "eats"
+              ],
+              "gloss": "to gulp down, to swallow whole"
+            }
+          ]
         },
         {
           "strongs": "H6789",
@@ -6591,7 +6672,8 @@
           "en": "Forgive",
           "other": {
             "en": [
-              "cut off"
+              "cut off",
+              "desolate"
             ],
             "gloss": "to be emptied out"
           }
@@ -6771,7 +6853,8 @@
                 "born",
                 "brought forth",
                 "brings forth",
-                "produces"
+                "produces",
+                "travail"
               ],
               "gloss": "to writhe in labour, to give birth"
             },
@@ -7089,7 +7172,17 @@
           "strongs": "H6633",
           "sense": "צָבָא (tsava) — to muster, to serve in an organised company; the root of צְבָאוֹת, ‘armies’, used of the Levites' service and of the women who served at the tent door.",
           "anchor": "1 Samuel 2:22",
-          "en": "served"
+          "en": "served",
+          "other": [
+            {
+              "en": [
+                "fight",
+                "fought"
+              ],
+              "gloss": "to go out to war against",
+              "not": "to serve"
+            }
+          ]
         }
       ]
     },
@@ -7485,7 +7578,16 @@
           "strongs": "H899",
           "sense": "A garment, clothing in general.",
           "anchor": "Exodus 28:2",
-          "en": "garments"
+          "en": "garments",
+          "other": [
+            {
+              "en": [
+                "treacher"
+              ],
+              "gloss": "treachery, faithlessness (a noun spelled the same way)",
+              "not": "a garment"
+            }
+          ]
         },
         {
           "strongs": "H8071",
@@ -7585,7 +7687,8 @@
             },
             {
               "en": [
-                "removed"
+                "removed",
+                "gone"
               ],
               "gloss": "to be gone, to depart",
               "not": "to uncover"
@@ -8525,9 +8628,11 @@
         "grow",
         "Branch",
         "sprouted",
-        "spring"
+        "spring",
+        "branch",
+        "shoot"
       ],
-      "intro": "English ‘grow’, ‘spring up’ and ‘Branch’ hide one Hebrew root. צָמַח (tsamach) is to sprout, to spring up, as God made every tree ‘to grow’ in Eden (Genesis 2:9) and as David hopes God will make his house sprout (2 Samuel 23:5). צֶמַח (tsemach) is the sprout itself, and the prophets use it as a name for the coming King: ‘my servant, the Branch’ (Zechariah 3:8), the man who will build Yahweh’s temple (Zechariah 6:12).",
+      "intro": "English ‘grow’, ‘spring up’ and ‘Branch’ hide one Hebrew root. צָמַח (tsamach) is to sprout, to spring up, as God made every tree ‘to grow’ in Eden (Genesis 2:9) and as David hopes God will make his house sprout (2 Samuel 23:5). צֶמַח (tsemach) is the sprout itself, and the prophets use it as a name for the coming King: ‘my servant, the Branch’ (Zechariah 3:8), the man who will build Yahweh’s temple (Zechariah 6:12). Isaiah adds נֵצֶר (netser), a fresh shoot, and חֹטֶר (choter), a twig from a cut stump (Isaiah 11:1).",
       "members": [
         {
           "strongs": "H6779",
@@ -8540,6 +8645,18 @@
           "sense": "צֶמַח (tsemach) — a sprout, a growth; the Branch, a title of the Messiah.",
           "anchor": "Zechariah 3:8",
           "en": "Branch"
+        },
+        {
+          "strongs": "H5342",
+          "sense": "נֵצֶר (netser): a fresh shoot, as from a root.",
+          "anchor": "Isaiah 11:1",
+          "en": "branch"
+        },
+        {
+          "strongs": "H2415",
+          "sense": "חֹטֶר (choter): a twig or rod that grows from a stump.",
+          "anchor": "Isaiah 11:1",
+          "en": "shoot"
         }
       ]
     },
@@ -9334,7 +9451,16 @@
           "strongs": "H2374",
           "sense": "חֹזֶה (chozeh) — a seer, one who beholds visions; a prophet who serves a king.",
           "anchor": "2 Samuel 24:11",
-          "en": "seer"
+          "en": "seer",
+          "other": [
+            {
+              "en": [
+                "agreement"
+              ],
+              "gloss": "an agreement, a compact (so the word is used here)",
+              "not": "a seer"
+            }
+          ]
         }
       ]
     },
@@ -9640,7 +9766,18 @@
           "strongs": "H2710",
           "sense": "To engrave, to decree; as a noun, a lawgiver, a ruler’s staff.",
           "anchor": "Genesis 49:10",
-          "en": "ruler’s staff"
+          "en": "ruler’s staff",
+          "other": [
+            {
+              "en": [
+                "chisel",
+                "carv",
+                "cut out"
+              ],
+              "gloss": "to cut into stone, to carve",
+              "not": "to decree"
+            }
+          ]
         },
         {
           "strongs": "H3384",
@@ -10308,14 +10445,16 @@
             {
               "en": [
                 "binds",
-                "bound"
+                "bound",
+                "wrap"
               ],
               "gloss": "to tie up, to wrap in a bundle",
               "not": "to be an adversary"
             },
             {
               "en": [
-                "distress"
+                "distress",
+                "narrow"
               ],
               "gloss": "to be hard pressed, in a tight place",
               "not": "to be an adversary"
@@ -10349,6 +10488,13 @@
                 "trouble"
               ],
               "gloss": "a narrow place, distress"
+            },
+            {
+              "en": [
+                "flint"
+              ],
+              "gloss": "flint, a hard stone (a word spelled the same way)",
+              "not": "an enemy"
             }
           ]
         },
@@ -11122,7 +11268,8 @@
               "en": [
                 "struck",
                 "fastened",
-                "drove"
+                "drove",
+                "fasten"
               ],
               "gloss": "to strike or drive in",
               "not": "blowing a trumpet"
@@ -11665,6 +11812,12 @@
               "gloss": "a cord or bowstring (a word spelled the same way)"
             }
           ]
+        },
+        {
+          "strongs": "H7605",
+          "sense": "שְׁאָר (shear): what is left over, the rest.",
+          "anchor": "Isaiah 10:19",
+          "en": "remnant"
         }
       ]
     },
@@ -12114,15 +12267,24 @@
           "sense": "חָלַץ (chalats) — to draw out, pull off; to rescue, to deliver.",
           "anchor": "2 Samuel 22:20",
           "en": "delivered",
-          "other": {
-            "en": [
-              "armed",
-              "ready",
-              "army",
-              "arm"
-            ],
-            "gloss": "to be girded and equipped for war"
-          }
+          "other": [
+            {
+              "en": [
+                "armed",
+                "ready",
+                "army",
+                "arm"
+              ],
+              "gloss": "to be girded and equipped for war"
+            },
+            {
+              "en": [
+                "take"
+              ],
+              "gloss": "to pull off, to strip",
+              "not": "to rescue"
+            }
+          ]
         },
         {
           "strongs": "H2020",
@@ -12600,7 +12762,16 @@
           "strongs": "H8577",
           "sense": "A great serpent, sea-monster, dragon.",
           "anchor": "Exodus 7:9",
-          "en": "serpent"
+          "en": "serpent",
+          "other": [
+            {
+              "en": [
+                "jackal"
+              ],
+              "gloss": "jackals, beasts of ruined places",
+              "not": "a serpent or sea-monster"
+            }
+          ]
         },
         {
           "strongs": "H8314",
@@ -13134,7 +13305,9 @@
         "weeping",
         "sackcloth",
         "ashes",
-        "tears"
+        "tears",
+        "wail",
+        "howl"
       ],
       "intro": "סָפַד (saphad) is to mourn aloud, to lament — the public rites of grief, beating the breast: Abraham came ‘to mourn for Sarah’ (23:2). בָּכָה (bakah) is to weep, the tears themselves: ‘and to weep for her’ (23:2). אָבַל (abal) is to mourn as a state, a period of grief lived through: Jacob ‘mourned for his son many days’ (37:34). Genesis gives grief all three — the cry, the tears and the long sorrow. דִּמְעָה (dimah) is tears (Psalm 56:8).",
       "members": [
@@ -13227,6 +13400,12 @@
           "sense": "Tears.",
           "anchor": "Psalm 56:8",
           "en": "tears"
+        },
+        {
+          "strongs": "H3213",
+          "sense": "יָלַל (yalal) — to howl, to wail aloud.",
+          "anchor": "Isaiah 13:6",
+          "en": "wail"
         }
       ]
     },
@@ -15937,9 +16116,11 @@
             {
               "en": [
                 "sorrows",
-                "labor pain"
+                "labor pain",
+                "pangs"
               ],
-              "gloss": "pangs, above all of childbirth (spelled the same way)"
+              "gloss": "pangs, above all of childbirth (spelled the same way)",
+              "not": "a cord or snare"
             },
             {
               "en": [
@@ -15996,7 +16177,8 @@
           "en": "worms",
           "other": {
             "en": [
-              "scarlet"
+              "scarlet",
+              "crimson"
             ],
             "gloss": "scarlet, from the insect that gives the dye"
           }
@@ -16691,7 +16873,8 @@
             },
             {
               "en": [
-                "threshing"
+                "threshing",
+                "sharp"
               ],
               "gloss": "a threshing sledge with sharp teeth",
               "not": "diligent"
@@ -17397,6 +17580,215 @@
           "sense": "צֵלֶל (tselel): a shadow, as at evening.",
           "anchor": "Song of Solomon 2:17",
           "en": "shadows"
+        }
+      ]
+    },
+    {
+      "id": "wilderness-hebrew",
+      "name": "Wilderness & Desert",
+      "lang": "Hebrew",
+      "english": [
+        "wilderness",
+        "desert",
+        "deserts",
+        "dry ground",
+        "dry land",
+        "wasteland"
+      ],
+      "intro": "English ‘wilderness’ and ‘desert’ stand for several Hebrew words. מִדְבָּר (midbar) is open, unfarmed country where flocks can still find grazing: Moses led his sheep there (Exodus 3:1). עֲרָבָה (aravah) is the dry plain, and with ‘the’ the long rift of the Arabah (Deuteronomy 2:8). יְשִׁימוֹן (yeshimon) is waste where nothing lives (Psalm 107:4). צִיָּה (tsiyah) is dryness itself, land with no water (Isaiah 53:2).",
+      "members": [
+        {
+          "strongs": "H4057",
+          "sense": "מִדְבָּר (midbar): open country, unsown; grazing land and wild land.",
+          "anchor": "Exodus 3:1",
+          "en": "wilderness",
+          "other": [
+            {
+              "en": [
+                "south"
+              ],
+              "gloss": "the south, the quarter of the open country"
+            },
+            {
+              "en": [
+                "mouth"
+              ],
+              "gloss": "the organ of speech",
+              "not": "open country"
+            }
+          ]
+        },
+        {
+          "strongs": "H6160",
+          "sense": "עֲרָבָה (aravah): a dry plain; the Arabah.",
+          "anchor": "Deuteronomy 2:8",
+          "en": "Arabah",
+          "other": {
+            "en": [
+              "cloud"
+            ],
+            "gloss": "the clouds God rides upon",
+            "not": "a dry plain"
+          }
+        },
+        {
+          "strongs": "H3452",
+          "sense": "יְשִׁימוֹן (yeshimon): desolate waste.",
+          "anchor": "Psalm 107:4",
+          "en": "desert"
+        },
+        {
+          "strongs": "H6723",
+          "sense": "צִיָּה (tsiyah): drought; parched land.",
+          "anchor": "Isaiah 53:2",
+          "en": "dry ground"
+        }
+      ]
+    },
+    {
+      "id": "wither-hebrew",
+      "name": "Wither & Fade",
+      "lang": "Hebrew",
+      "english": [
+        "wither",
+        "withers",
+        "withered",
+        "fade",
+        "fades",
+        "languish",
+        "languishes",
+        "dried up",
+        "dry up"
+      ],
+      "intro": "Three words tell of life failing. יָבֵשׁ (yavesh) is to dry up, as grass or a river does (Isaiah 40:7). נָבֵל (navel) is to wilt and drop, as a leaf or flower does (Isaiah 40:7, ‘the flower fades’). אָמַל (amal) is to droop and grow weak, said of fields, fishermen and a mother (Isaiah 24:4).",
+      "members": [
+        {
+          "strongs": "H3001",
+          "sense": "יָבֵשׁ (yavesh): to dry up, wither.",
+          "anchor": "Isaiah 40:7",
+          "en": "withers",
+          "other": {
+            "en": [
+              "shame"
+            ],
+            "gloss": "to put to shame",
+            "not": "drying up"
+          }
+        },
+        {
+          "strongs": "H5034",
+          "sense": "נָבֵל (navel): to wilt, fall away, fade.",
+          "anchor": "Isaiah 40:7",
+          "en": "fades",
+          "other": [
+            {
+              "en": [
+                "rejected"
+              ],
+              "gloss": "to treat with contempt",
+              "not": "wilting"
+            },
+            {
+              "en": [
+                "foolish"
+              ],
+              "gloss": "to act like a fool",
+              "not": "wilting"
+            }
+          ]
+        },
+        {
+          "strongs": "H535",
+          "sense": "אָמַל (amal): to droop, languish.",
+          "anchor": "Isaiah 24:4",
+          "en": "languishes"
+        }
+      ]
+    },
+    {
+      "id": "blind-hebrew",
+      "name": "Blind, Deaf & Mute",
+      "lang": "Hebrew",
+      "english": [
+        "blind",
+        "deaf",
+        "mute"
+      ],
+      "intro": "עִוֵּר (ivver) is blind, חֵרֵשׁ (cheresh) deaf, אִלֵּם (illem) unable to speak. Yahweh says that He made each (Exodus 4:11). The prophets use all three of a people who have eyes and ears and will not use them, and promise the day when each is healed (Isaiah 35:5-6).",
+      "members": [
+        {
+          "strongs": "H5787",
+          "sense": "עִוֵּר (ivver): blind, literally or figuratively.",
+          "anchor": "Isaiah 35:5",
+          "en": "blind"
+        },
+        {
+          "strongs": "H2795",
+          "sense": "חֵרֵשׁ (cheresh): deaf.",
+          "anchor": "Isaiah 35:5",
+          "en": "deaf"
+        },
+        {
+          "strongs": "H483",
+          "sense": "אִלֵּם (illem): unable to speak.",
+          "anchor": "Isaiah 35:6",
+          "en": "mute"
+        }
+      ]
+    },
+    {
+      "id": "burden-hebrew",
+      "name": "Burden & Load",
+      "lang": "Hebrew",
+      "english": [
+        "burden",
+        "burdens",
+        "loads"
+      ],
+      "intro": "מַשָּׂא (massa), from ‘to lift’, is a load carried, and also the weighty word a prophet lifts up: ‘The burden of Babylon’ (Isaiah 13:1). סֹבֶל (sovel) is the load laid on a labourer’s shoulder (Isaiah 9:4). Its verb סָבַל (saval) is to bear such a load, and it is said of the Servant: he carried our suffering (Isaiah 53:4).",
+      "members": [
+        {
+          "strongs": "H4853",
+          "sense": "מַשָּׂא (massa): a load; also a solemn utterance.",
+          "anchor": "Isaiah 13:1",
+          "en": "burden",
+          "other": [
+            {
+              "en": [
+                "sing",
+                "choir"
+              ],
+              "gloss": "the lifting up of the voice in song",
+              "not": "a load"
+            },
+            {
+              "en": [
+                "revelation",
+                "oracle"
+              ],
+              "gloss": "a weighty saying",
+              "not": "a load on the back"
+            },
+            {
+              "en": [
+                "tribute"
+              ],
+              "gloss": "what is carried to a king as his due",
+              "not": "a load"
+            }
+          ]
+        },
+        {
+          "strongs": "H5448",
+          "sense": "סֹבֶל (sovel): a load, forced labour.",
+          "anchor": "Isaiah 9:4",
+          "en": "burden"
+        },
+        {
+          "strongs": "H5445",
+          "sense": "סָבַל (saval): to bear a load.",
+          "anchor": "Isaiah 53:4",
+          "en": "carried"
         }
       ]
     }
