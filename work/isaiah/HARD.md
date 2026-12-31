@@ -59,6 +59,9 @@ convinces you that a line here is wrong, say so in your report: do not drift.
   hastily’: the New Testament follows the old Greek's ‘not be put to shame’.
 - **29:13** (Matthew 15:8-9). **29:16** potter (Romans 9:20-21).
 - **30:26; 34:4** poetry of a changed creation (Revelation 6:13-14 takes up 34:4). **34** Edom stands for proud enemies of God's people.
+- **30:20** ‘your teachers’ or ‘your Teacher’: give both, leaning to God.
+- **31:4** fights **on** Mount Zion (31:5 is all protection); name ‘against’. **31:9** ‘his rock’ is Assyria's king. **32:2** ‘a man’: each prince, leaning;
+  or the king. **32:19** the city is most likely the proud city; Jerusalem is the other view.
 - **34:14** לִילִית stands only here; follow the WEB's ‘night creature’. No Lilith legends.
 - **35** the way through the desert; Jesus' answer to John (Matthew 11:4-6) draws on 35:5-6 with 61:1.
 - **36-39** agree with our 2 Kings 18-20 and 2 Chronicles 32 studies (read them). Isaiah adds Hezekiah's song (38:9-20). Where the three differ, say how.
