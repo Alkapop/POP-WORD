@@ -64,6 +64,8 @@ convinces you that a line here is wrong, say so in your report: do not drift.
   or the king. **32:19** the city is most likely the proud city; Jerusalem is the other view.
 - **34:14** לִילִית stands only here; follow the WEB's ‘night creature’. No Lilith legends.
 - **35** the way through the desert; Jesus' answer to John (Matthew 11:4-6) draws on 35:5-6 with 61:1.
+- **35:8** follow the WEB (wicked fools are kept off the road) and give the other reading too: even the simple will not lose their way; the verb often
+  means plain wandering (Genesis 37:15).
 - **36-39** agree with our 2 Kings 18-20 and 2 Chronicles 32 studies (read them). Isaiah adds Hezekiah's song (38:9-20). Where the three differ, say how.
   God hearing Hezekiah is no promise that prayer will always add years; many who prayed as hard have died.
 

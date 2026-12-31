@@ -32,3 +32,5 @@ Nothing goes live until all 66, the introduction and the review are done and sec
   check-all. Readings added to HARD.md (23:13, 24:5, 16, 22, the city of 24-26, 27:10-11); senses added for veil, marrow, fasten, chisel, broken,
   gone, treachery, pangs. Luke 19:41 is used in chapters 1, 3, 15 and 22: for the repetition reader. Wave 5 (28-35) started.
 - For the owner to judge: the Strong's dictionary entry for H3335 has a typo, ‘apotter’, which shows in the lexicon; left as the dictionary has it.
+- 2026-12-31: wave 5 (chapters 28-35) written and second-read (35 of 66), after a usage-limit stop. Lead read 30:18 and 35:3: nothing to change. Older
+  books pass check-all (2 Kings 18:31 ‘peace’ took an other-sense sentence). Waves 6 (36-41) and 7 started.
